@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
 QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+QUATERNIUS_FIRE = ROOT / "assets" / "third_party" / "quaternius" / "medieval_village" / "bonfire_fire"
 # Native sizes of the exported dressing meshes, in metres, Y-up.
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
@@ -170,11 +171,19 @@ PLACEMENTS = {
         {"model": "wooden_bowl_01", "name": "counter_mortar", "pos": (1.12, 0.95, 0.58), "yaw": 15, "scale": (0.72, 0.85, 0.72)},
         {"books": (0, 3, 6, 9, 12), "name": "counter_books", "pos": (0.78, 0.95, 0.54), "yaw": 188, "gap": 0.008, "lean": 0, "scale": 1.22},
         {"books": (14,), "name": "counter_open_book", "pos": (1.22, 0.95, 0.56), "yaw": 100, "gap": 0.0, "lean": 0, "scale": 1.05, "flat": True},
-        {"books": (2, 5, 8, 11, 15, 17), "name": "shelf_books", "pos": (-2.28, 0.78, 1.18), "yaw": 90, "gap": 0.007, "lean": 4, "scale": 1.05},
+        {"books": (0, 3, 7, 11, 15, 18, 2, 6, 10, 14, 1, 5, 9, 13, 17, 19, 4, 8, 12, 16, 0, 5, 10, 15), "name": "shelf_books_base", "pos": (-2.60, 0.12, 1.92), "yaw": 90, "gap": 0.003, "lean": 2, "scale": 0.84},
+        {"books": (0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 2, 7, 12, 17), "name": "shelf_books_low", "pos": (-2.60, 0.40, 1.92), "yaw": 90, "gap": 0.003, "lean": 3, "scale": 0.86},
+        {"books": (1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 3, 8, 13, 18), "name": "shelf_books_mid", "pos": (-2.60, 0.68, 1.90), "yaw": 90, "gap": 0.003, "lean": -4, "scale": 0.86},
+        {"books": (16, 18, 17, 19, 2, 6, 10, 14, 0, 4, 8, 12, 1, 5, 9, 13, 3, 7, 11, 15), "name": "shelf_books_high", "pos": (-2.60, 1.29, 1.90), "yaw": 90, "gap": 0.003, "lean": 5, "scale": 0.84},
+        {"books": (4, 8, 12, 1, 5, 9, 13, 17, 3, 7, 11, 15, 0, 6, 10, 14, 18, 2), "name": "shelf_books_top", "pos": (-2.60, 1.67, 1.88), "yaw": 90, "gap": 0.003, "lean": -3, "scale": 0.82},
         {"model": "chemistry_set", "name": "counter_chemistry", "pos": (1.28, 0.95, 0.78), "yaw": 20, "scale": (0.82, 0.82, 0.82)},
-        {"model": "painted_wooden_cabinet", "name": "shop_cabinet", "pos": (-2.72, 0.0, -0.15), "yaw": 90, "scale": (1, 1, 1)},
-        {"model": "wicker_basket_01", "name": "herb_basket", "pos": (-2.42, 0.78, 1.55), "yaw": 90, "scale": (0.85, 0.85, 0.85)},
-        {"model": "nettle_plant", "name": "herb_bundle", "pos": (-2.55, 0.86, 1.55), "yaw": 90, "scale": (0.28, 0.55, 0.28)},
+        {"model": "vintage_wooden_drawer_01", "name": "shop_cabinet", "pos": (1.20, 0.0, -2.02), "yaw": 0, "scale": (1, 1, 1)},
+        {"model": "wicker_basket_01", "name": "herb_basket", "pos": (-2.48, 0.97, 0.78), "yaw": 90, "scale": (0.62, 0.62, 0.62)},
+        {"model": "nettle_plant", "name": "herb_bundle", "pos": (-2.48, 1.04, 0.78), "yaw": 90, "scale": (0.22, 0.38, 0.22)},
+        {"model": "ceramic_vase_01", "name": "shelf_jar_a", "pos": (-2.48, 0.97, 1.86), "yaw": 10, "scale": (0.32, 0.32, 0.32)},
+        {"model": "antique_ceramic_vase_01", "name": "shelf_jar_b", "pos": (-2.48, 1.29, 0.76), "yaw": -15, "scale": (0.30, 0.30, 0.30)},
+        {"model": "wine_bottles_01", "name": "shelf_bottles", "pos": (-2.48, 1.67, 0.78), "yaw": 90, "scale": (0.80, 0.80, 0.80)},
+        {"model": "wooden_bowl_01", "name": "shelf_bowl", "pos": (-2.48, 0.12, 0.76), "yaw": 20, "scale": (0.55, 0.62, 0.55)},
         {"model": "lantern_chandelier_01", "name": "shop_ceiling_lamp", "pos": (0.0, 3.09, 0.0), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "street_lamp_01", "name": "alley_gas_lamp", "pos": (-1.35, 0.0, 8.4), "yaw": 90, "scale": (0.62, 0.62, 0.62)},
         {"model": "wooden_lantern_01", "name": "alley_lantern_a", "pos": (0.0, 2.12, 10.5), "yaw": 0, "scale": (1.15, 1.15, 1.15)},
@@ -373,36 +382,62 @@ def box_arrays(sx, sy, sz, tile=1.6):
     return positions, normals, uvs, indices
 
 
-def flame_arrays(radius, height, segments=14):
+def flame_volume_arrays(radius, height, segments=18, twist=1.6, lobes=3, seed=0.0):
+    """Closed, twisting flame body with thickness through the firebox, not a flat card."""
     rings = (
         (0.00, 0.62),
-        (0.16, 1.00),
-        (0.38, 0.82),
-        (0.62, 0.48),
-        (0.82, 0.20),
-        (1.00, 0.03),
+        (0.08, 0.92),
+        (0.20, 1.00),
+        (0.36, 0.86),
+        (0.52, 0.64),
+        (0.68, 0.42),
+        (0.82, 0.24),
+        (0.93, 0.10),
+        (1.00, 0.02),
     )
     positions, normals, uvs, indices = [], [], [], []
-    for i in range(segments):
-        a0 = (i / segments) * math.tau
-        a1 = ((i + 1) / segments) * math.tau
-        nx = math.cos((a0 + a1) / 2.0)
-        nz = math.sin((a0 + a1) / 2.0)
-        for r in range(len(rings) - 1):
-            y0, s0 = rings[r]
-            y1, s1 = rings[r + 1]
-            corners = (
-                (math.cos(a0) * radius * s0, y0 * height, math.sin(a0) * radius * s0),
-                (math.cos(a1) * radius * s0, y0 * height, math.sin(a1) * radius * s0),
-                (math.cos(a1) * radius * s1, y1 * height, math.sin(a1) * radius * s1),
-                (math.cos(a0) * radius * s1, y1 * height, math.sin(a0) * radius * s1),
-            )
+    bend = 0.22 * radius * (1.0 if seed >= 0 else -1.0)
+
+    def ring_point(i, y_frac, scale):
+        ang = (i / segments) * math.tau + twist * y_frac
+        wobble = 1.0 + 0.28 * math.sin(lobes * ang + seed) + 0.12 * math.sin((lobes + 2) * ang + seed * 1.7)
+        rr = radius * scale * wobble
+        # Lean the tongue and keep depth comparable to width so the hearth camera sees a body.
+        lean = bend * (y_frac ** 1.35)
+        return (math.cos(ang) * rr + lean, y_frac * height, math.sin(ang) * rr * 0.92)
+
+    for r in range(len(rings) - 1):
+        y0, s0 = rings[r]
+        y1, s1 = rings[r + 1]
+        for i in range(segments):
+            p00 = ring_point(i, y0, s0)
+            p10 = ring_point(i + 1, y0, s0)
+            p11 = ring_point(i + 1, y1, s1)
+            p01 = ring_point(i, y1, s1)
+            nx = (p00[0] + p10[0]) * 0.5
+            nz = (p00[2] + p10[2]) * 0.5
+            length = math.hypot(nx, nz) or 1.0
+            normal = (nx / length, 0.28, nz / length)
             base = len(positions) // 3
-            for corner, uv in zip(corners, ((i / segments, y0), ((i + 1) / segments, y0), ((i + 1) / segments, y1), (i / segments, y1))):
+            for corner, uv in zip((p00, p10, p11, p01), ((i / segments, y0), ((i + 1) / segments, y0), ((i + 1) / segments, y1), (i / segments, y1))):
                 positions.extend(corner)
-                normals.extend((nx, 0.25, nz))
+                normals.extend(normal)
                 uvs.extend(uv)
             indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    # Cap the root so the tongue reads as a volume sitting in the coals.
+    centre = len(positions) // 3
+    positions.extend((0.0, 0.0, 0.0))
+    normals.extend((0.0, -1.0, 0.0))
+    uvs.extend((0.5, 0.0))
+    for i in range(segments):
+        p0 = ring_point(i, rings[0][0], rings[0][1])
+        p1 = ring_point(i + 1, rings[0][0], rings[0][1])
+        base = len(positions) // 3
+        for corner in (p0, p1):
+            positions.extend(corner)
+            normals.extend((0.0, -1.0, 0.0))
+            uvs.extend((0.5, 0.0))
+        indices.extend((centre, base + 1, base))
     return positions, normals, uvs, indices
 
 
@@ -515,9 +550,13 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
-    mats["window_glass"] = scene.material_pbr("window_glass", (0.72, 0.82, 0.84), metallic=0.18, roughness=0.03, alpha=0.18)
-    mats["flame_outer"] = scene.material_pbr("flame_outer", (0.86, 0.28, 0.05), roughness=0.48, emissive=(0.62, 0.18, 0.03), double_sided=True)
-    mats["flame_inner"] = scene.material_pbr("flame_inner", (0.96, 0.62, 0.16), roughness=0.40, emissive=(0.78, 0.40, 0.08), double_sided=True)
+    mats["window_glass"] = scene.material_pbr("window_glass", (0.70, 0.80, 0.84), metallic=0.22, roughness=0.04, alpha=0.20)
+    mats["sky"] = scene.material_pbr("sky", (0.62, 0.70, 0.78), roughness=1.0, emissive=(0.18, 0.22, 0.26), double_sided=True)
+    mats["court_shadow"] = scene.material_pbr("court_shadow", (0.18, 0.16, 0.14), roughness=0.92, double_sided=True)
+    # Opaque emissive volumes. Translucent yellow shells washed out to cream cards under the room lights.
+    mats["flame_outer"] = scene.material_pbr("flame_outer", (0.55, 0.08, 0.02), roughness=0.78, emissive=(0.22, 0.03, 0.006), double_sided=True)
+    mats["flame_mid"] = scene.material_pbr("flame_mid", (0.92, 0.28, 0.03), roughness=0.70, emissive=(0.32, 0.08, 0.01), double_sided=True)
+    mats["flame_inner"] = scene.material_pbr("flame_inner", (1.00, 0.52, 0.08), roughness=0.62, emissive=(0.36, 0.14, 0.02), double_sided=True)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
     mats["marker_exit"] = scene.material_pbr("marker_exit", (0.25, 0.55, 0.85))
@@ -1000,24 +1039,25 @@ def add_hearth_flames(scene: Scene, mats: dict, name: str, center, floor_y: floa
     front = cz + opening["front_z"] * scale
     mid_z = (back + front) / 2.0
     flames = (
-        (0.00, -0.04, 0.00, 0.105, 0.40, 4, -3),
-        (-0.09, -0.03, 0.02, 0.082, 0.34, -8, 6),
-        (0.10, -0.035, -0.01, 0.078, 0.33, 10, -6),
-        (-0.04, -0.02, -0.03, 0.070, 0.36, -3, 9),
-        (0.05, -0.025, 0.03, 0.066, 0.32, 7, -8),
-        (-0.14, -0.02, 0.01, 0.055, 0.28, -14, 5),
-        (0.15, -0.02, 0.00, 0.052, 0.26, 13, -7),
-        (0.00, -0.01, -0.02, 0.048, 0.30, 0, 4),
+        (0.00, -0.02, -0.01, 0.078, 0.34, 8, -6, "flame_inner", 1.6, 4, 0.2),
+        (-0.055, -0.012, 0.012, 0.062, 0.30, -14, 10, "flame_mid", 2.0, 5, 1.1),
+        (0.062, -0.014, -0.016, 0.058, 0.28, 16, -9, "flame_outer", 1.7, 4, 2.0),
+        (-0.018, -0.008, -0.028, 0.050, 0.32, -6, 12, "flame_inner", 2.2, 5, 0.7),
+        (0.028, -0.010, 0.024, 0.048, 0.27, 10, -11, "flame_mid", 1.9, 4, 1.6),
+        (-0.10, -0.006, 0.004, 0.042, 0.22, -18, 8, "flame_outer", 2.1, 5, 2.4),
+        (0.108, -0.006, -0.008, 0.040, 0.21, 18, -10, "flame_outer", 1.8, 4, -0.9),
+        (-0.034, -0.004, 0.030, 0.036, 0.24, -8, 14, "flame_mid", 2.4, 5, -1.4),
+        (0.046, -0.004, -0.032, 0.034, 0.23, 12, -13, "flame_inner", 2.0, 4, 1.9),
     )
     yaw_r = math.radians(yaw or 0)
     cy, sy = math.cos(yaw_r), math.sin(yaw_r)
-    for i, (dx, lift, dz, radius, height, flame_yaw, pitch) in enumerate(flames):
-        material = mats["flame_inner"] if i % 2 else mats["flame_outer"]
-        arrays = flame_arrays(radius * (width / 1.42), height * (width / 1.42), 16)
+    size = width / 1.42
+    for i, (dx, lift, dz, radius, height, flame_yaw, pitch, mat_name, twist, lobes, seed) in enumerate(flames):
+        arrays = flame_volume_arrays(radius * size, height * size, 18, twist, lobes, seed)
         px = cx + dx * cy + dz * sy
         pz = mid_z - dx * sy + dz * cy
-        positions, normals = transform(arrays[0], arrays[1], (px, y0 + 0.06 + lift, pz), yaw + flame_yaw, pitch)
-        scene.add_mesh(f"{name}_flame_{i}", positions, normals, arrays[2], arrays[3], material, extras)
+        positions, normals = transform(arrays[0], arrays[1], (px, y0 + 0.07 + lift, pz), yaw + flame_yaw, pitch)
+        scene.add_mesh(f"{name}_flame_{i}", positions, normals, arrays[2], arrays[3], mats[mat_name], extras)
 
 
 def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0, flames: bool = False) -> None:
@@ -1073,7 +1113,15 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             pitch,
         )
     if flames:
-        add_hearth_flames(scene, mats, name, center, floor_y, width, yaw)
+        # Quaternius Bonfire Lit fire volume, scaled into the grate. Logs and bars stay in front.
+        append_gltf(
+            scene,
+            QUATERNIUS_FIRE,
+            f"{name}_fire",
+            (cx, bed_y + 0.03, mid_z - 0.01),
+            yaw,
+            (2.55, 1.28, 2.15),
+        )
         return
     # Small ember lumps sit under the logs, behind the grate, not as a front bar.
     chunks = (
@@ -2350,35 +2398,45 @@ def close_visible_shell(scene: Scene, layout: dict, mats: dict) -> None:
 
 def add_whitechapel_windows(scene: Scene, layout: dict, mats: dict) -> None:
     extras = {"part": "window_frame", "dressed_trim": True}
+    view = {"part": "window_view", "dressed_trim": True}
     for module in layout["modules"]:
         if module.get("part") != "window":
             continue
         sx, sy, sz = module["size"]
         yaw = module.get("yaw", 0) or 0
+        px, py, pz = module["position"]
         if sx <= sz:
             bars = [
                 ("h", (min(sx, sz) + 0.03, 0.028, sz * 0.92), (0, 0, 0)),
                 ("v1", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, -sz * 0.25)),
                 ("v2", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, sz * 0.25)),
             ]
-            outward = (-0.42, 0, 0)
-            backdrop = (0.08, sy + 0.7, sz + 0.9)
+            # West shop window looks across a court. Sky sits behind the far wall,
+            # not as a slab just outside the pane.
+            add_box(scene, f"{module['id']}_court_floor", (6.4, 0.08, 5.2), (px - 3.35, 0.02, pz), 0, mats["stone"], view)
+            add_box(scene, f"{module['id']}_far_wall", (0.22, 1.28, 5.4), (px - 6.55, 0.64, pz), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_court_north", (6.2, 3.6, 0.18), (px - 3.35, 1.75, pz + 2.55), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_court_south", (6.2, 3.6, 0.18), (px - 3.35, 1.75, pz - 2.55), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_sky", (0.10, 7.5, 12.0), (px - 8.6, 3.4, pz), 0, mats["sky"], view)
+            add_box(scene, f"{module['id']}_far_roof", (0.48, 0.08, 5.5), (px - 6.68, 1.32, pz), 0, mats["wood"], view)
+            add_box(scene, f"{module['id']}_far_window_l", (0.06, 0.62, 0.55), (px - 6.42, 0.78, pz - 0.95), 0, mats["court_shadow"], view)
+            add_box(scene, f"{module['id']}_far_window_r", (0.06, 0.62, 0.55), (px - 6.42, 0.78, pz + 0.95), 0, mats["court_shadow"], view)
+            add_box(scene, f"{module['id']}_chimney", (0.38, 0.85, 0.38), (px - 6.48, 1.74, pz + 1.45), 0, mats["brick"], view)
         else:
             bars = [
                 ("h", (sx * 0.92, 0.028, min(sx, sz) + 0.03), (0, 0, 0)),
                 ("v1", (0.028, sy * 0.92, min(sx, sz) + 0.03), (-sx * 0.25, 0, 0)),
                 ("v2", (0.028, sy * 0.92, min(sx, sz) + 0.03), (sx * 0.25, 0, 0)),
             ]
-            outward = (0, 0, 0.42)
-            backdrop = (sx + 0.9, sy + 0.7, 0.08)
+            floor_y = py - 1.55
+            add_box(scene, f"{module['id']}_court_floor", (4.4, 0.08, 4.6), (px, floor_y, pz + 2.45), 0, mats["stone"], view)
+            add_box(scene, f"{module['id']}_far_wall", (4.6, 4.4, 0.22), (px, py + 0.55, pz + 4.95), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_court_west", (0.18, 4.0, 4.4), (px - 2.15, py + 0.40, pz + 2.45), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_court_east", (0.18, 4.0, 4.4), (px + 2.15, py + 0.40, pz + 2.45), 0, mats["brick"], view)
+            add_box(scene, f"{module['id']}_sky", (4.2, 0.12, 4.2), (px, py + 2.55, pz + 2.45), 0, mats["sky"], view)
+            add_box(scene, f"{module['id']}_far_window", (0.62, 0.85, 0.06), (px, py + 0.35, pz + 4.82), 0, mats["court_shadow"], view)
         for suffix, size, local in bars:
             add_box(scene, f"{module['id']}_muntin_{suffix}", size, module_point(module, local), yaw, mats["wood"], extras)
-        back_pos = (
-            module["position"][0] + outward[0],
-            module["position"][1],
-            module["position"][2] + outward[2],
-        )
-        add_box(scene, f"{module['id']}_outside", backdrop, back_pos, yaw, mats["brick"], {"part": "window_view", "dressed_trim": True})
 
 
 def add_whitechapel_light_anchors(scene: Scene, layout: dict) -> None:
