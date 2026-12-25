@@ -1339,6 +1339,927 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+OUTDOOR_FLOOR_IDS = ("street", "alley", "yard")
+SKIP_FLOOR_IDS = ("threshold", "landing")
+WALL_PLANE_TOL = 0.14
+OPENING_PLANE_TOL = 0.55
+MIN_SHELL = 0.04
+DOOR_HEAD = 2.15
+DOOR_GAP_MIN = 0.70
+DOOR_GAP_MAX = 2.60
+
+
+def _module_aabb(module: dict) -> tuple[float, float, float, float, float, float]:
+    kind = module.get("kind", "box")
+    px, py, pz = module["position"]
+    if kind == "cylinder":
+        radius = module.get("radius", module.get("size", [1, 1, 1])[0] / 2.0)
+        height = module.get("height", module.get("size", [1, 1, 1])[1])
+        return (px - radius, py - height / 2.0, pz - radius, px + radius, py + height / 2.0, pz + radius)
+    sx, sy, sz = module["size"]
+    yaw = math.radians(module.get("yaw", 0) or 0)
+    cy, syaw = abs(math.cos(yaw)), abs(math.sin(yaw))
+    hx = 0.5 * (sx * cy + sz * syaw)
+    hz = 0.5 * (sx * syaw + sz * cy)
+    return (px - hx, py - sy / 2.0, pz - hz, px + hx, py + sy / 2.0, pz + hz)
+
+
+def _is_wall_module(module: dict) -> bool:
+    if module.get("part") in ("floor", "ceiling", "door", "window", "light", "step"):
+        return False
+    if module.get("part") == "wall":
+        return True
+    module_id = str(module.get("id", ""))
+    return module_id.startswith(("wall_", "facade_", "passage_", "copy_shop_", "yard_facade"))
+
+
+def _wall_plane(module: dict) -> dict | None:
+    if module.get("kind", "box") != "box":
+        return None
+    if abs(module.get("yaw", 0) or 0) > 1.0:
+        return None
+    sx, sy, sz = module["size"]
+    px, py, pz = module["position"]
+    if sx <= sz:
+        return {
+            "axis": "z",
+            "plane": px,
+            "thick": sx,
+            "u0": pz - sz / 2.0,
+            "u1": pz + sz / 2.0,
+            "y0": py - sy / 2.0,
+            "y1": py + sy / 2.0,
+            "module": module,
+        }
+    return {
+        "axis": "x",
+        "plane": pz,
+        "thick": sz,
+        "u0": px - sx / 2.0,
+        "u1": px + sx / 2.0,
+        "y0": py - sy / 2.0,
+        "y1": py + sy / 2.0,
+        "module": module,
+    }
+
+
+def _rects_minus(rects: list[tuple[float, float, float, float]], cut: tuple[float, float, float, float]) -> list[tuple[float, float, float, float]]:
+    cu0, cu1, cy0, cy1 = cut
+    out = []
+    for u0, u1, y0, y1 in rects:
+        if cu1 <= u0 or cu0 >= u1 or cy1 <= y0 or cy0 >= y1:
+            out.append((u0, u1, y0, y1))
+            continue
+        if cu0 > u0:
+            out.append((u0, min(u1, cu0), y0, y1))
+        if cu1 < u1:
+            out.append((max(u0, cu1), u1, y0, y1))
+        mid0, mid1 = max(u0, cu0), min(u1, cu1)
+        if cy0 > y0:
+            out.append((mid0, mid1, y0, min(y1, cy0)))
+        if cy1 < y1:
+            out.append((mid0, mid1, max(y0, cy1), y1))
+    return [rect for rect in out if rect[1] - rect[0] >= MIN_SHELL and rect[3] - rect[2] >= MIN_SHELL]
+
+
+def _opening_on_plane(module: dict, plane: dict) -> tuple[float, float, float, float] | None:
+    x0, y0, z0, x1, y1, z1 = _module_aabb(module)
+    if plane["axis"] == "z":
+        if x1 < plane["plane"] - plane["thick"] / 2.0 - OPENING_PLANE_TOL or x0 > plane["plane"] + plane["thick"] / 2.0 + OPENING_PLANE_TOL:
+            return None
+        return (z0, z1, y0, y1)
+    if z1 < plane["plane"] - plane["thick"] / 2.0 - OPENING_PLANE_TOL or z0 > plane["plane"] + plane["thick"] / 2.0 + OPENING_PLANE_TOL:
+        return None
+    return (x0, x1, y0, y1)
+
+
+def _emit_wall_rect(scene: Scene, name: str, plane: dict, rect: tuple[float, float, float, float], material: int, extras: dict, tile: float) -> None:
+    u0, u1, y0, y1 = rect
+    size_u = u1 - u0
+    size_y = y1 - y0
+    center_u = (u0 + u1) / 2.0
+    center_y = (y0 + y1) / 2.0
+    thick = max(plane["thick"], 0.12)
+    if plane["axis"] == "z":
+        size = (thick, size_y, size_u)
+        position = (plane["plane"], center_y, center_u)
+    else:
+        size = (size_u, size_y, thick)
+        position = (center_u, center_y, plane["plane"])
+    arrays = box_arrays(*size, tile=tile)
+    positions, normals = transform(arrays[0], arrays[1], position, 0)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def _floor_is_outdoor(module: dict) -> bool:
+    module_id = str(module.get("id", ""))
+    return any(token in module_id for token in OUTDOOR_FLOOR_IDS)
+
+
+def _floor_is_room(module: dict) -> bool:
+    if module.get("part") != "floor" or _floor_is_outdoor(module):
+        return False
+    module_id = str(module.get("id", ""))
+    if any(token in module_id for token in SKIP_FLOOR_IDS):
+        return False
+    sx, _sy, sz = module["size"]
+    return sx * sz >= 4.0
+
+
+def _opening_axis(module: dict) -> str:
+    """Wall axis whose run matches the opening width."""
+    sx, _sy, sz = module["size"]
+    yaw = abs(module.get("yaw", 0) or 0) % 180.0
+    thin_x = sx <= sz
+    if 45.0 < yaw < 135.0:
+        thin_x = not thin_x
+    return "z" if thin_x else "x"
+
+
+def _opening_span(module: dict) -> tuple[float, float, float, float, float]:
+    """Return center x, center z, width, y0, y1. Width is the long horizontal side."""
+    sx, sy, sz = module["size"]
+    px, py, pz = module["position"]
+    return px, pz, max(sx, sz), py - sy / 2.0, py + sy / 2.0
+
+
+def _is_header(module: dict) -> bool:
+    module_id = str(module.get("id", ""))
+    if "lintel" in module_id or "header" in module_id:
+        return True
+    if module.get("part") != "door":
+        return False
+    _sx, sy, _sz = module["size"]
+    y0 = module["position"][1] - sy / 2.0
+    return sy < 0.40 or y0 > 2.0
+
+
+def _room_ceiling_y(floor_box, floor_y: float, walls: list[dict], ceilings: list[dict]) -> tuple[float, bool]:
+    for ceiling in ceilings:
+        ceiling_box = _module_aabb(ceiling)
+        if _overlaps_xz(floor_box, ceiling_box, 0.2) and ceiling_box[1] >= floor_y + 2.0:
+            return ceiling_box[1], True
+    tops = []
+    for wall in walls:
+        wall_box = _module_aabb(wall)
+        if wall_box[1] < floor_y - 0.25 or wall_box[1] > floor_y + 0.55:
+            continue
+        if wall_box[4] - wall_box[1] < 2.0:
+            continue
+        if _overlaps_xz(floor_box, wall_box, 0.45):
+            tops.append(wall_box[4])
+    if not tops:
+        return floor_y + 3.0, False
+    tops.sort()
+    median = tops[len(tops) // 2]
+    kept = [top for top in tops if top <= median + 1.0]
+    return max(kept), False
+
+
+def _local_enclosure_top(plane: dict, modules: list[dict]) -> float:
+    top = plane["y1"]
+    for module in modules:
+        if not (_is_wall_module(module) or module.get("part") == "mass"):
+            continue
+        box = _module_aabb(module)
+        if plane["axis"] == "z":
+            dist = 0.0 if box[0] - 4.0 <= plane["plane"] <= box[3] + 4.0 else min(abs(plane["plane"] - box[0]), abs(plane["plane"] - box[3]))
+            overlap = min(plane["u1"], box[5]) - max(plane["u0"], box[2])
+        else:
+            dist = 0.0 if box[2] - 4.0 <= plane["plane"] <= box[5] + 4.0 else min(abs(plane["plane"] - box[2]), abs(plane["plane"] - box[5]))
+            overlap = min(plane["u1"], box[3]) - max(plane["u0"], box[0])
+        if dist > 4.0 or overlap < -1.0:
+            continue
+        top = max(top, box[4])
+    return top
+
+
+def _overlaps_xz(a: tuple[float, float, float, float, float, float], b: tuple[float, float, float, float, float, float], pad: float = 0.05) -> bool:
+    return not (a[3] < b[0] - pad or a[0] > b[3] + pad or a[5] < b[2] - pad or a[2] > b[5] + pad)
+
+
+def _group_wall_planes(walls: list[dict]) -> list[dict]:
+    planes = []
+    for wall in walls:
+        plane = _wall_plane(wall)
+        if plane is None:
+            continue
+        placed = False
+        for group in planes:
+            if group["axis"] != plane["axis"]:
+                continue
+            if abs(group["plane"] - plane["plane"]) > WALL_PLANE_TOL:
+                continue
+            gap = 0.0
+            if plane["u1"] < group["u0"]:
+                gap = group["u0"] - plane["u1"]
+            elif plane["u0"] > group["u1"]:
+                gap = plane["u0"] - group["u1"]
+            if gap > 2.8:
+                continue
+            group["pieces"].append(plane)
+            group["u0"] = min(group["u0"], plane["u0"])
+            group["u1"] = max(group["u1"], plane["u1"])
+            group["y0"] = min(group["y0"], plane["y0"])
+            group["y1"] = max(group["y1"], plane["y1"])
+            group["thick"] = max(group["thick"], plane["thick"])
+            placed = True
+            break
+        if not placed:
+            planes.append(
+                {
+                    "axis": plane["axis"],
+                    "plane": plane["plane"],
+                    "thick": plane["thick"],
+                    "u0": plane["u0"],
+                    "u1": plane["u1"],
+                    "y0": plane["y0"],
+                    "y1": plane["y1"],
+                    "pieces": [plane],
+                }
+            )
+    return planes
+
+
+def _interior_regions(modules: list[dict]) -> list[dict]:
+    floors = [m for m in modules if _floor_is_room(m)]
+    ceilings = [m for m in modules if m.get("part") == "ceiling"]
+    walls = [m for m in modules if _is_wall_module(m)]
+    regions = []
+    for floor in floors:
+        box = _module_aabb(floor)
+        floor_y = box[4]
+        ceiling_y, has_ceiling = _room_ceiling_y(box, floor_y, walls, ceilings)
+        regions.append(
+            {
+                "id": floor["id"],
+                "box": box,
+                "floor_y": floor_y,
+                "ceiling_y": ceiling_y,
+                "has_ceiling": has_ceiling,
+            }
+        )
+    # A ring of walls can enclose a room that has no floor module of its own.
+    known = {region["id"] for region in regions}
+    wall_groups: dict[str, list[dict]] = {}
+    for wall in walls:
+        prefix = str(wall["id"]).split("_")[0]
+        if prefix in ("copy",):
+            prefix = "copy_shop"
+        wall_groups.setdefault(prefix, []).append(wall)
+    for prefix, group in wall_groups.items():
+        if prefix != "copy_shop" or prefix in known or len(group) < 3:
+            continue
+        boxes = [_module_aabb(wall) for wall in group]
+        region_box = (
+            min(b[0] for b in boxes),
+            min(b[1] for b in boxes),
+            min(b[2] for b in boxes),
+            max(b[3] for b in boxes),
+            max(b[4] for b in boxes),
+            max(b[5] for b in boxes),
+        )
+        regions.append(
+            {
+                "id": prefix,
+                "box": region_box,
+                "floor_y": region_box[1],
+                "ceiling_y": region_box[4],
+                "has_ceiling": False,
+            }
+        )
+    return regions
+
+
+def _region_for_plane(plane: dict, regions: list[dict]) -> dict | None:
+    best = None
+    best_overlap = 0.0
+    for region in regions:
+        box = region["box"]
+        if plane["axis"] == "z":
+            if abs(plane["plane"] - box[0]) > 0.7 and abs(plane["plane"] - box[3]) > 0.7 and not (box[0] - 0.4 <= plane["plane"] <= box[3] + 0.4):
+                continue
+            overlap = min(plane["u1"], box[5]) - max(plane["u0"], box[2])
+        else:
+            if abs(plane["plane"] - box[2]) > 0.7 and abs(plane["plane"] - box[5]) > 0.7 and not (box[2] - 0.4 <= plane["plane"] <= box[5] + 0.4):
+                continue
+            overlap = min(plane["u1"], box[3]) - max(plane["u0"], box[0])
+        if overlap > best_overlap:
+            best_overlap = overlap
+            best = region
+    return best if best_overlap > 0.3 else None
+
+
+def _opening_cut_on_plane(module: dict, plane: dict, floor_y: float) -> tuple[float, float, float, float] | None:
+    if _opening_axis(module) != plane["axis"]:
+        return None
+    px, pz, width, y0, y1 = _opening_span(module)
+    if plane["axis"] == "z":
+        if abs(px - plane["plane"]) > plane["thick"] / 2.0 + OPENING_PLANE_TOL:
+            return None
+        return (pz - width / 2.0, pz + width / 2.0, y0, y1)
+    if abs(pz - plane["plane"]) > plane["thick"] / 2.0 + OPENING_PLANE_TOL:
+        return None
+    return (px - width / 2.0, px + width / 2.0, max(y0, floor_y - 0.05), y1)
+
+
+def _door_cut_on_plane(module: dict, plane: dict, floor_y: float) -> tuple[float, float, float, float] | None:
+    """Cut a doorway even when the leaf is parked open and its yaw no longer matches the wall."""
+    if module.get("part") != "door" or _is_header(module):
+        return None
+    module_id = str(module.get("id", ""))
+    if "jamb" in module_id or "lintel" in module_id:
+        return None
+    sx, sy, sz = module["size"]
+    width = max(sx, sz)
+    if width < DOOR_GAP_MIN or sy < 1.6:
+        return None
+    box = _module_aabb(module)
+    y0 = module["position"][1] - sy / 2.0
+    y1 = y0 + sy
+    if y1 < floor_y + 0.4 or y0 > floor_y + 2.6:
+        return None
+    px, pz = module["position"][0], module["position"][2]
+    reach = plane["thick"] / 2.0 + OPENING_PLANE_TOL
+    if plane["axis"] == "x":
+        if box[5] < plane["plane"] - reach or box[2] > plane["plane"] + reach:
+            return None
+        if box[3] - box[0] >= width * 0.6:
+            u0, u1 = box[0], box[3]
+        else:
+            u0, u1 = px - width / 2.0, px + width / 2.0
+    else:
+        if box[3] < plane["plane"] - reach or box[0] > plane["plane"] + reach:
+            return None
+        if box[5] - box[2] >= width * 0.6:
+            u0, u1 = box[2], box[5]
+        else:
+            u0, u1 = pz - width / 2.0, pz + width / 2.0
+    return (u0, u1, max(y0, floor_y - 0.05), y1)
+
+
+def _window_on_story(cut: tuple[float, float, float, float], floor_y: float) -> bool:
+    """A window belongs to this storey only when its opening sits in the storey band."""
+    return cut[3] >= floor_y + 0.4 and cut[2] <= floor_y + 2.55
+
+
+def _covered_intervals(plane: dict, sample_y: float) -> list[tuple[float, float]]:
+    spans = []
+    for piece in plane["pieces"]:
+        if piece["y0"] - 0.05 <= sample_y <= piece["y1"] + 0.05:
+            spans.append((piece["u0"], piece["u1"]))
+    spans.sort()
+    merged = []
+    for start, end in spans:
+        if not merged or start > merged[-1][1] + 0.04:
+            merged.append([start, end])
+        else:
+            merged[-1][1] = max(merged[-1][1], end)
+    return [(start, end) for start, end in merged]
+
+
+def _stair_gap_head(plane: dict, gap0: float, gap1: float, openings: list[dict], floor_y: float) -> float | None:
+    """Stairs need the wall gap open above a door head, up to the lower room wall top."""
+    top = None
+    for module in openings:
+        if module.get("part") != "step":
+            continue
+        box = _module_aabb(module)
+        if plane["axis"] == "z":
+            if box[3] < plane["plane"] - 0.7 or box[0] > plane["plane"] + 0.7:
+                continue
+            if min(box[5], gap1) - max(box[2], gap0) < 0.1:
+                continue
+        else:
+            if box[5] < plane["plane"] - 0.7 or box[2] > plane["plane"] + 0.7:
+                continue
+            if min(box[3], gap1) - max(box[0], gap0) < 0.1:
+                continue
+        if box[4] < floor_y - 0.2 or box[1] > floor_y + 3.4:
+            continue
+        top = box[4] if top is None else max(top, box[4])
+    if top is None:
+        return None
+    return top + 0.55
+
+
+def _gap_cuts(plane: dict, openings: list[dict], floor_y: float, target_top: float) -> list[tuple[float, float, float, float]]:
+    cuts = []
+    headers = [module for module in openings if _is_header(module)]
+    windows = [module for module in openings if module.get("part") == "window"]
+    sample_y = min(floor_y + 1.0, target_top - 0.2)
+    covered = _covered_intervals(plane, sample_y)
+    # A bare edge has no wall pieces at door height. Its openings come from door modules.
+    if not covered:
+        return cuts
+    cursor = plane["u0"]
+    gaps = []
+    for start, end in covered:
+        if start - cursor >= DOOR_GAP_MIN:
+            gaps.append((cursor, start))
+        cursor = max(cursor, end)
+    if plane["u1"] - cursor >= DOOR_GAP_MIN:
+        gaps.append((cursor, plane["u1"]))
+    for gap0, gap1 in gaps:
+        if gap1 - gap0 > DOOR_GAP_MAX:
+            continue
+        window_hit = None
+        for window in windows:
+            cut = _opening_cut_on_plane(window, plane, floor_y)
+            if cut is None:
+                continue
+            if cut[3] < floor_y + 0.4 or cut[2] > target_top - 0.05:
+                continue
+            if min(cut[1], gap1) - max(cut[0], gap0) > 0.2:
+                window_hit = cut
+                break
+        if window_hit is not None and _window_on_story(window_hit, floor_y):
+            cuts.append(window_hit)
+            continue
+        head = floor_y + DOOR_HEAD
+        for header in headers:
+            cut = _opening_cut_on_plane(header, plane, floor_y)
+            if cut is None:
+                continue
+            if min(cut[1], gap1) - max(cut[0], gap0) > 0.15:
+                head = min(head, cut[2])
+        stair_head = _stair_gap_head(plane, gap0, gap1, openings, floor_y)
+        if stair_head is not None:
+            head = max(head, stair_head)
+        cuts.append((gap0, gap1, floor_y - 0.02, min(head, target_top)))
+    return cuts
+
+
+def _fill_plane(scene: Scene, plane: dict, floor_y: float, target_top: float, openings: list[dict], mats: dict, extras: dict, fill_index: int, prefix: str) -> int:
+    if target_top <= floor_y + MIN_SHELL:
+        return fill_index
+    base = min(floor_y, plane["y0"])
+    missing = [(plane["u0"], plane["u1"], base, target_top)]
+    for piece in plane["pieces"]:
+        missing = _rects_minus(missing, (piece["u0"], piece["u1"], piece["y0"], piece["y1"]))
+    # Headers stay as trim. The shell itself carries the wall above the opening,
+    # because a lintel is often thinner than the wall and leaves a dark slot.
+    for opening in openings:
+        if opening.get("part") == "window" or (opening.get("part") == "door" and not _is_header(opening)):
+            cut = _opening_cut_on_plane(opening, plane, floor_y)
+            if cut is None or cut[3] < floor_y + 0.2 or cut[2] > target_top:
+                continue
+            missing = _rects_minus(missing, cut)
+    for cut in _gap_cuts(plane, openings, floor_y, target_top):
+        missing = _rects_minus(missing, cut)
+    # A bare edge has no wall pieces, so the doorway comes from the door leaf itself.
+    if not _covered_intervals(plane, min(floor_y + 1.0, target_top - 0.2)):
+        for opening in openings:
+            cut = _door_cut_on_plane(opening, plane, floor_y)
+            if cut is None or cut[3] < floor_y + 0.2 or cut[2] > target_top:
+                continue
+            missing = _rects_minus(missing, cut)
+    sample = plane["pieces"][0]["module"]
+    key = material_key(sample)
+    tile = 0.7 if key == "plaster" else 1.05 if key == "ashlar" else 1.6
+    for rect in missing:
+        fill_index += 1
+        _emit_wall_rect(scene, f"{prefix}_{fill_index}", plane, rect, mats[key], extras, tile)
+    return fill_index
+
+
+def _add_opening_returns(scene: Scene, opening_id: str, plane: dict, cut: tuple[float, float, float, float], material: int) -> None:
+    u0, u1, y0, y1 = cut
+    depth = max(plane["thick"], 0.16) + 0.02
+    jamb = 0.06
+    oy = (y0 + y1) / 2.0
+    height = max(MIN_SHELL, y1 - y0)
+    width = u1 - u0
+    center_u = (u0 + u1) / 2.0
+    if plane["axis"] == "z":
+        returns = (
+            (f"{opening_id}_return_l", (depth, height, jamb), (plane["plane"], oy, u0 - jamb / 2.0)),
+            (f"{opening_id}_return_r", (depth, height, jamb), (plane["plane"], oy, u1 + jamb / 2.0)),
+            (f"{opening_id}_return_head", (depth, jamb, width + jamb * 2.0), (plane["plane"], y1 + jamb / 2.0, center_u)),
+        )
+        if y0 > 0.2:
+            returns += ((f"{opening_id}_return_sill", (depth, jamb, width + jamb * 2.0), (plane["plane"], y0 - jamb / 2.0, center_u)),)
+    else:
+        returns = (
+            (f"{opening_id}_return_l", (jamb, height, depth), (u0 - jamb / 2.0, oy, plane["plane"])),
+            (f"{opening_id}_return_r", (jamb, height, depth), (u1 + jamb / 2.0, oy, plane["plane"])),
+            (f"{opening_id}_return_head", (width + jamb * 2.0, jamb, depth), (center_u, y1 + jamb / 2.0, plane["plane"])),
+        )
+        if y0 > 0.2:
+            returns += ((f"{opening_id}_return_sill", (width + jamb * 2.0, jamb, depth), (center_u, y0 - jamb / 2.0, plane["plane"])),)
+    extras = {"part": "opening_return", "dressed_trim": True, "shell": True, "module_id": opening_id}
+    for name, size, position in returns:
+        add_box(scene, name, size, position, 0, material, extras)
+
+
+def _wall_region_overlap(region: dict, wall_box: tuple[float, float, float, float, float, float]) -> float:
+    box = region["box"]
+    if wall_box[3] < box[0] - 0.6 or wall_box[0] > box[3] + 0.6:
+        return 0.0
+    if wall_box[5] < box[2] - 0.6 or wall_box[2] > box[5] + 0.6:
+        return 0.0
+    thin_x = (wall_box[3] - wall_box[0]) <= (wall_box[5] - wall_box[2])
+    if thin_x:
+        overlap = min(box[5], wall_box[5]) - max(box[2], wall_box[2])
+        wall_len = max(wall_box[5] - wall_box[2], 0.01)
+    else:
+        overlap = min(box[3], wall_box[3]) - max(box[0], wall_box[0])
+        wall_len = max(wall_box[3] - wall_box[0], 0.01)
+    return max(overlap, 0.0) / wall_len
+
+
+def _edge_opens_to_floor(edge: dict, region: dict, floors: list[dict]) -> bool:
+    for floor in floors:
+        if floor.get("id") == region["id"]:
+            continue
+        box = _module_aabb(floor)
+        if abs(box[4] - region["floor_y"]) > 0.55:
+            continue
+        if edge["axis"] == "z":
+            if box[3] < edge["plane"] - 0.7 or box[0] > edge["plane"] + 0.7:
+                continue
+            if min(box[5], edge["u1"]) - max(box[2], edge["u0"]) > 0.4:
+                return True
+        else:
+            if box[5] < edge["plane"] - 0.7 or box[2] > edge["plane"] + 0.7:
+                continue
+            if min(box[3], edge["u1"]) - max(box[0], edge["u0"]) > 0.4:
+                return True
+    return False
+
+
+def _floor_is_connector(module: dict) -> bool:
+    """A short walkable deck between rooms, such as a stair landing."""
+    if module.get("part") != "floor" or _floor_is_outdoor(module) or _floor_is_room(module):
+        return False
+    if "threshold" in str(module.get("id", "")):
+        return False
+    sx, _sy, sz = module["size"]
+    return sx * sz >= 1.2
+
+
+def _near_box(box, other, reach: float) -> bool:
+    dx = max(0.0, max(box[0] - other[3], other[0] - box[3]))
+    dz = max(0.0, max(box[2] - other[5], other[2] - box[5]))
+    return dx <= reach and dz <= reach
+
+
+def _connector_regions(modules: list[dict], regions: list[dict]) -> list[dict]:
+    connectors = []
+    for floor in modules:
+        if not _floor_is_connector(floor):
+            continue
+        box = _module_aabb(floor)
+        floor_y = box[4]
+        ceiling_y = floor_y + 3.0
+        for region in regions:
+            if region["ceiling_y"] <= floor_y + 1.6:
+                continue
+            if _near_box(box, region["box"], 1.6):
+                ceiling_y = max(ceiling_y, region["ceiling_y"])
+        connectors.append(
+            {
+                "id": floor["id"],
+                "box": box,
+                "floor_y": floor_y,
+                "ceiling_y": ceiling_y,
+                "has_ceiling": False,
+            }
+        )
+    return connectors
+
+
+def _raised_wall_top(region: dict, plane: dict, connectors: list[dict], regions: list[dict]) -> float:
+    """Carry a lower wall up to a neighboring upper ceiling so the join does not show the outside."""
+    top = region["ceiling_y"]
+    probe = (
+        plane["plane"] - 0.2 if plane["axis"] == "z" else plane["u0"],
+        region["floor_y"],
+        plane["u0"] if plane["axis"] == "z" else plane["plane"] - 0.2,
+        plane["plane"] + 0.2 if plane["axis"] == "z" else plane["u1"],
+        region["ceiling_y"],
+        plane["u1"] if plane["axis"] == "z" else plane["plane"] + 0.2,
+    )
+    for other in connectors + regions:
+        if other["ceiling_y"] <= top + 0.05:
+            continue
+        if other.get("floor_y", 0.0) + 0.2 < region["floor_y"]:
+            continue
+        if _near_box(probe, other["box"], 1.2):
+            top = other["ceiling_y"]
+    return top
+
+
+def _edge_outside_spans(edge: dict, region: dict, floors: list[dict]) -> list[tuple[float, float]]:
+    """Keep only the parts of an edge that a same-height floor does not already cover."""
+    cuts = []
+    for floor in floors:
+        if floor.get("id") == region["id"]:
+            continue
+        box = _module_aabb(floor)
+        if abs(box[4] - region["floor_y"]) > 0.55:
+            continue
+        if edge["axis"] == "z":
+            if box[3] < edge["plane"] - 0.35 or box[0] > edge["plane"] + 0.35:
+                continue
+            cuts.append((max(edge["u0"], box[2]), min(edge["u1"], box[5])))
+        else:
+            if box[5] < edge["plane"] - 0.35 or box[2] > edge["plane"] + 0.35:
+                continue
+            cuts.append((max(edge["u0"], box[0]), min(edge["u1"], box[3])))
+    spans = [(edge["u0"], edge["u1"])]
+    for cut0, cut1 in cuts:
+        if cut1 - cut0 < 0.05:
+            continue
+        next_spans = []
+        for start, end in spans:
+            if cut1 <= start or cut0 >= end:
+                next_spans.append((start, end))
+                continue
+            if cut0 > start:
+                next_spans.append((start, cut0))
+            if cut1 < end:
+                next_spans.append((cut1, end))
+        spans = next_spans
+    return [(start, end) for start, end in spans if end - start >= 0.2]
+
+
+def _close_connectors(scene: Scene, modules: list[dict], connectors: list[dict], regions: list[dict], mats: dict, extras: dict, ceiling_extras: dict) -> None:
+    floors = [module for module in modules if module.get("part") == "floor"]
+    ceilings = [module for module in modules if module.get("part") == "ceiling"]
+    fill_index = 0
+    for connector in connectors:
+        box = connector["box"]
+        covered = False
+        for ceiling in ceilings:
+            ceiling_box = _module_aabb(ceiling)
+            if ceiling_box[1] < connector["floor_y"] + 1.6:
+                continue
+            overlap_x = min(box[3], ceiling_box[3]) - max(box[0], ceiling_box[0])
+            overlap_z = min(box[5], ceiling_box[5]) - max(box[2], ceiling_box[2])
+            area = max(0.01, (box[3] - box[0]) * (box[5] - box[2]))
+            if overlap_x > 0 and overlap_z > 0 and (overlap_x * overlap_z) / area > 0.85:
+                covered = True
+                break
+        if not covered:
+            ceil_box = list(box)
+            for region in regions:
+                if region["floor_y"] >= connector["floor_y"] - 0.55:
+                    continue
+                if _near_box(box, region["box"], 1.2):
+                    ceil_box[0] = min(ceil_box[0], region["box"][0])
+                    ceil_box[2] = min(ceil_box[2], box[2])
+                    ceil_box[3] = max(ceil_box[3], region["box"][3])
+                    ceil_box[5] = max(ceil_box[5], min(box[5], region["box"][5] + 0.2))
+            size = (max(0.4, ceil_box[3] - ceil_box[0] + 0.2), 0.10, max(0.4, ceil_box[5] - ceil_box[2] + 0.2))
+            position = ((ceil_box[0] + ceil_box[3]) / 2.0, connector["ceiling_y"] + 0.05, (ceil_box[2] + ceil_box[5]) / 2.0)
+            arrays = box_arrays(*size, tile=1.2)
+            positions, normals = transform(arrays[0], arrays[1], position, 0)
+            scene.add_mesh(f"ceiling_{connector['id']}", positions, normals, arrays[2], arrays[3], mats["plaster"], ceiling_extras)
+        edges = (
+            {"axis": "z", "plane": box[0], "u0": box[2], "u1": box[5], "thick": 0.16},
+            {"axis": "z", "plane": box[3], "u0": box[2], "u1": box[5], "thick": 0.16},
+            {"axis": "x", "plane": box[2], "u0": box[0], "u1": box[3], "thick": 0.16},
+            {"axis": "x", "plane": box[5], "u0": box[0], "u1": box[3], "thick": 0.16},
+        )
+        for edge in edges:
+            for start, end in _edge_outside_spans(edge, connector, floors):
+                # Leave the low side open where a stair arrives from the room below.
+                opens_below = False
+                lower = None
+                for region in regions:
+                    if region["floor_y"] >= connector["floor_y"] - 0.55:
+                        continue
+                    if _near_box(
+                        (
+                            edge["plane"] - 0.2 if edge["axis"] == "z" else start,
+                            region["floor_y"],
+                            start if edge["axis"] == "z" else edge["plane"] - 0.2,
+                            edge["plane"] + 0.2 if edge["axis"] == "z" else end,
+                            connector["floor_y"],
+                            end if edge["axis"] == "z" else edge["plane"] + 0.2,
+                        ),
+                        region["box"],
+                        0.8,
+                    ):
+                        opens_below = True
+                        lower = region
+                        break
+                faces_lower = False
+                if lower is not None:
+                    center_u = (box[2] + box[5]) / 2.0 if edge["axis"] == "x" else (box[0] + box[3]) / 2.0
+                    lower_u = (lower["box"][2] + lower["box"][5]) / 2.0 if edge["axis"] == "x" else (lower["box"][0] + lower["box"][3]) / 2.0
+                    faces_lower = (lower_u - edge["plane"]) * (edge["plane"] - center_u) > 0
+                if opens_below and faces_lower and lower is not None:
+                    # Close the whole stairwell mouth, not only the landing width.
+                    if edge["axis"] == "x":
+                        start = min(start, lower["box"][0])
+                        end = max(end, lower["box"][3])
+                    else:
+                        start = min(start, lower["box"][2])
+                        end = max(end, lower["box"][5])
+                wall_bottom = connector["floor_y"] if opens_below and faces_lower else min(
+                    (region["floor_y"] for region in regions if region["floor_y"] < connector["floor_y"] - 0.55),
+                    default=connector["floor_y"],
+                )
+                if not opens_below:
+                    wall_bottom = connector["floor_y"]
+                plane_at = edge["plane"]
+                if lower is not None and not faces_lower:
+                    # Side walls follow the room below, so the stairwell mouth stays closed.
+                    if edge["axis"] == "z":
+                        plane_at = lower["box"][0] if edge["plane"] < (box[0] + box[3]) / 2.0 else lower["box"][3]
+                    else:
+                        plane_at = lower["box"][2] if edge["plane"] < (box[2] + box[5]) / 2.0 else lower["box"][5]
+                plane = {
+                    "axis": edge["axis"],
+                    "plane": plane_at,
+                    "thick": 0.16,
+                    "u0": start,
+                    "u1": end,
+                    "y0": wall_bottom,
+                    "y1": wall_bottom,
+                    "pieces": [
+                        {
+                            "u0": start,
+                            "u1": start,
+                            "y0": wall_bottom,
+                            "y1": wall_bottom,
+                            "module": {"id": connector["id"], "color": "plaster", "part": "wall"},
+                        }
+                    ],
+                }
+                fill_index = _fill_plane(
+                    scene,
+                    plane,
+                    wall_bottom,
+                    connector["ceiling_y"],
+                    [],
+                    mats,
+                    extras,
+                    fill_index,
+                    "shell_connector",
+                )
+
+
+def close_visible_shell(scene: Scene, layout: dict, mats: dict) -> None:
+    """Close each finished room as a visible interior without changing layout collision."""
+    modules = layout["modules"]
+    walls = [module for module in modules if _is_wall_module(module)]
+    openings = [module for module in modules if module.get("part") in ("door", "window", "step") or _is_header(module)]
+    regions = _interior_regions(modules)
+    connectors = _connector_regions(modules, regions)
+    extras = {"part": "wall", "dressed_trim": True, "shell": True}
+    ceiling_extras = {"part": "ceiling", "dressed_trim": True, "shell": True}
+
+    for region in regions:
+        if region["has_ceiling"]:
+            continue
+        box = region["box"]
+        ceiling_y = region["ceiling_y"]
+        size = (max(0.4, box[3] - box[0]), 0.10, max(0.4, box[5] - box[2]))
+        position = ((box[0] + box[3]) / 2.0, ceiling_y + 0.05, (box[2] + box[5]) / 2.0)
+        material = mats["wood"] if "upstairs" in region["id"] or region["id"].endswith("hall") else mats["plaster"]
+        arrays = box_arrays(*size, tile=1.2)
+        positions, normals = transform(arrays[0], arrays[1], position, 0)
+        scene.add_mesh(f"ceiling_{region['id']}", positions, normals, arrays[2], arrays[3], material, ceiling_extras)
+
+    fill_index = 0
+    planes = []
+    for region in regions:
+        band_walls = []
+        for wall in walls:
+            wall_box = _module_aabb(wall)
+            if wall_box[4] < region["floor_y"] + 0.35 or wall_box[1] > region["ceiling_y"] - 0.05:
+                continue
+            if wall_box[4] < region["floor_y"] - 0.05 or wall_box[1] > region["floor_y"] + 2.6:
+                continue
+            if _wall_region_overlap(region, wall_box) < 0.35:
+                continue
+            band_walls.append(wall)
+        for plane in _group_wall_planes(band_walls):
+            planes.append(plane)
+            piece_top = max(piece["y1"] for piece in plane["pieces"])
+            fill_index = _fill_plane(
+                scene,
+                plane,
+                region["floor_y"],
+                max(_raised_wall_top(region, plane, connectors, regions), piece_top),
+                openings,
+                mats,
+                extras,
+                fill_index,
+                "shell_wall",
+            )
+
+    outdoor_walls = []
+    claimed = set()
+    for region in regions:
+        for wall in walls:
+            wall_box = _module_aabb(wall)
+            if wall_box[4] < region["floor_y"] + 0.35 or wall_box[1] > region["ceiling_y"] + 0.3:
+                continue
+            if _wall_region_overlap(region, wall_box) >= 0.35:
+                claimed.add(id(wall))
+    for wall in walls:
+        if id(wall) not in claimed:
+            outdoor_walls.append(wall)
+    for plane in _group_wall_planes(outdoor_walls):
+        planes.append(plane)
+        target_top = max(plane["y1"], _local_enclosure_top(plane, modules), 4.6)
+        fill_index = _fill_plane(scene, plane, plane["y0"], target_top, openings, mats, extras, fill_index, "shell_wall")
+
+    floors = [module for module in modules if module.get("part") == "floor"]
+    # Close any interior floor edge that has no wall, leaving passages and door gaps open.
+    for region in regions:
+        box = region["box"]
+        edges = (
+            {"axis": "z", "plane": box[0], "u0": box[2], "u1": box[5], "thick": 0.16, "y0": region["floor_y"], "y1": region["ceiling_y"], "pieces": []},
+            {"axis": "z", "plane": box[3], "u0": box[2], "u1": box[5], "thick": 0.16, "y0": region["floor_y"], "y1": region["ceiling_y"], "pieces": []},
+            {"axis": "x", "plane": box[2], "u0": box[0], "u1": box[3], "thick": 0.16, "y0": region["floor_y"], "y1": region["ceiling_y"], "pieces": []},
+            {"axis": "x", "plane": box[5], "u0": box[0], "u1": box[3], "thick": 0.16, "y0": region["floor_y"], "y1": region["ceiling_y"], "pieces": []},
+        )
+        for edge in edges:
+            covered = False
+            for plane in planes:
+                if plane["axis"] != edge["axis"]:
+                    continue
+                if abs(plane["plane"] - edge["plane"]) > 0.75:
+                    continue
+                if min(plane["u1"], edge["u1"]) - max(plane["u0"], edge["u0"]) > 0.4:
+                    covered = True
+                    break
+            if covered or _edge_opens_to_floor(edge, region, floors):
+                continue
+            edge["pieces"] = [{"u0": edge["u0"], "u1": edge["u0"], "y0": region["floor_y"], "y1": region["floor_y"], "module": {"id": region["id"], "color": "plaster", "part": "wall"}}]
+            planes.append(edge)
+            fill_index = _fill_plane(
+                scene,
+                edge,
+                region["floor_y"],
+                region["ceiling_y"],
+                openings,
+                mats,
+                extras,
+                fill_index,
+                "shell_edge",
+            )
+
+    # Returns give each door and window the wall thickness instead of a paper edge.
+    returned = set()
+    for opening in openings:
+        if _is_header(opening) or str(opening.get("id", "")).startswith("door_jamb"):
+            continue
+        if opening.get("part") not in ("door", "window"):
+            continue
+        # Door leaves are often parked beside the real gap. Gap returns cover that opening.
+        if opening.get("part") == "door":
+            continue
+        nearest = None
+        nearest_dist = 1e9
+        floor_y = opening["position"][1] - opening["size"][1] / 2.0
+        cut = None
+        for plane in planes:
+            candidate = _opening_cut_on_plane(opening, plane, floor_y)
+            if candidate is None:
+                continue
+            px, pz, _width, _y0, _y1 = _opening_span(opening)
+            dist = abs((px if plane["axis"] == "z" else pz) - plane["plane"])
+            overlap = min(candidate[1], plane["u1"]) - max(candidate[0], plane["u0"])
+            if overlap < 0.15 or dist >= nearest_dist:
+                continue
+            nearest_dist = dist
+            nearest = plane
+            cut = candidate
+        if nearest is None or cut is None or opening["id"] in returned:
+            continue
+        returned.add(opening["id"])
+        _add_opening_returns(scene, opening["id"], nearest, cut, mats["wood"])
+
+    for plane in planes:
+        if not plane["pieces"] or plane["pieces"][0]["y1"] == plane["pieces"][0]["y0"]:
+            floor_y = plane["y0"]
+            target_top = plane["y1"]
+        else:
+            floor_y = min(piece["y0"] for piece in plane["pieces"])
+            target_top = max(piece["y1"] for piece in plane["pieces"])
+        for index, cut in enumerate(_gap_cuts(plane, openings, floor_y, max(target_top, floor_y + DOOR_HEAD))):
+            gap_id = f"gap_{plane['axis']}_{plane['plane']:.2f}_{index}"
+            if gap_id in returned:
+                continue
+            returned.add(gap_id)
+            _add_opening_returns(scene, gap_id, plane, cut, mats["wood"])
+        if not plane["pieces"] or not _covered_intervals(plane, floor_y + 1.0):
+            for opening in openings:
+                cut = _door_cut_on_plane(opening, plane, floor_y)
+                if cut is None or opening["id"] in returned:
+                    continue
+                returned.add(opening["id"])
+                _add_opening_returns(scene, opening["id"], plane, cut, mats["wood"])
+
+    _close_connectors(scene, modules, connectors, regions, mats, extras, ceiling_extras)
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
@@ -1385,6 +2306,7 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
+    close_visible_shell(scene, layout, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
             place_books(scene, item)

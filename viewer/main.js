@@ -31,30 +31,7 @@ const fill = new THREE.DirectionalLight(0xd5deea, 0.0);
 fill.position.set(-5, 4, -3);
 scene.add(fill, fill.target);
 
-function applyRoomLights(mapScene, night, dressed) {
-  if (dressed) {
-    // One key and one fill. Point lamps stay in the mesh but do not add light.
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = night ? 1.05 : 1.18;
-    scene.fog.near = 40;
-    scene.fog.far = 80;
-    hemi.intensity = 0;
-    key.intensity = night ? 1.2 : 1.55;
-    key.color.set(night ? 0xb7c4d6 : 0xffe1c2);
-    key.position.set(4.5, 7.5, 3.2);
-    fill.intensity = night ? 0.7 : 1.05;
-    fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
-    return;
-  }
-  renderer.toneMapping = THREE.NoToneMapping;
-  renderer.toneMappingExposure = 1;
-  scene.fog.near = 18;
-  scene.fog.far = 42;
-  fill.intensity = 0;
-  hemi.intensity = night ? 0.14 : 0.42;
-  key.intensity = night ? 0.16 : 0.48;
-  key.color.set(night ? 0x8ea0b8 : 0xffe2b8);
-  key.position.set(6, 10, 4);
+function attachMapLights(mapScene, night, dressed) {
   mapScene.traverse((obj) => {
     const extras = obj.userData || {};
     if (extras.kind !== "light") return;
@@ -67,9 +44,41 @@ function applyRoomLights(mapScene, night, dressed) {
       distance,
       1.6
     );
-    lamp.position.set(0, -0.05, 0);
+    // Dressed meshes are baked in world space, so the fixture center is the lamp.
+    const local = new THREE.Vector3(0, -0.05, 0);
+    if (dressed && obj.isMesh && obj.geometry) {
+      obj.geometry.computeBoundingBox();
+      obj.geometry.boundingBox.getCenter(local);
+    }
+    lamp.position.copy(local);
     obj.add(lamp);
   });
+}
+
+function applyRoomLights(mapScene, night, dressed) {
+  hemi.intensity = night ? 0.14 : 0.42;
+  if (dressed) {
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = night ? 1.05 : 1.18;
+    scene.fog.near = 40;
+    scene.fog.far = 80;
+    key.intensity = night ? 1.2 : 1.55;
+    key.color.set(night ? 0xb7c4d6 : 0xffe1c2);
+    key.position.set(4.5, 7.5, 3.2);
+    fill.intensity = night ? 0.7 : 1.05;
+    fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    attachMapLights(mapScene, night, true);
+    return;
+  }
+  renderer.toneMapping = THREE.NoToneMapping;
+  renderer.toneMappingExposure = 1;
+  scene.fog.near = 18;
+  scene.fog.far = 42;
+  fill.intensity = 0;
+  key.intensity = night ? 0.16 : 0.48;
+  key.color.set(night ? 0x8ea0b8 : 0xffe2b8);
+  key.position.set(6, 10, 4);
+  attachMapLights(mapScene, night, false);
 }
 
 const loader = new GLTFLoader();
