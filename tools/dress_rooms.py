@@ -1710,6 +1710,34 @@ def add_whitechapel_hearth_back_wall(scene: Scene, mats: dict) -> None:
         brick,
         extras,
     )
+    # The hearth camera sits just above the mantel, so the breast reads as a thin
+    # red strip and the stone face under it fills the view down to the opening.
+    # Face that front only. Jambs, the slab, and the lip over the firebox stay stone.
+    # This face is closer to the camera than the breast strip, so the brick is
+    # tiled tighter until the courses match the strip and the side walls.
+    arrays = box_arrays(1.70, 0.28, 0.012, tile=0.95)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.25, -1.928), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick_face",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+    # The mantel shelf shows as a pale line between the breast strip and this face.
+    arrays = box_arrays(1.70, 0.016, 0.34, tile=0.95)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.388, -2.08), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick_shelf",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
 
 
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
