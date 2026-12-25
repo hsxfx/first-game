@@ -62,6 +62,7 @@ HIDE = {
         "hearth_ember",
         "door_back",
         "prop_ledger_open",
+        "gas_lamp_head",
     },
     "baker_street_221b": {
         "armchair",
@@ -1361,9 +1362,69 @@ def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     panel("wall_backroom_west_window_north", (0.18, 1.30, 2.50), (-3.20, 1.77, 1.35), mats["plaster"], 0.7)
     panel("wall_backroom_west_window_sill", (0.18, 0.12, 1.40), (-3.20, 1.175, -0.60), mats["plaster"], 0.7)
     panel("wall_backroom_west_window_header", (0.18, 0.08, 1.40), (-3.20, 2.38, -0.60), mats["plaster"], 0.7)
-    # The alley mouth looks through to the far side of the street. Without a wall there the
-    # opening reads as a black untextured panel. This sits past the street floor and the carriage.
-    panel("street_back_wall", (14.0, 6.5, 0.28), (0.0, 3.25, 24.86), mats["brick"], 1.6, street_extras)
+    # The alley mouth looks through to the far side of the street. The street fronts are closer
+    # and 6.5 m tall, so a matching far wall still leaves a black band of background above it.
+    # Raise that wall, and close the street sides, so the alley end reads as brick.
+    panel("street_back_wall", (14.0, 13.0, 0.28), (0.0, 6.5, 24.86), mats["brick"], 1.6, street_extras)
+    panel("street_side_west", (0.28, 13.0, 6.40), (-7.00, 6.5, 21.86), mats["brick"], 1.6, street_extras)
+    panel("street_side_east", (0.28, 13.0, 6.40), (7.00, 6.5, 21.86), mats["brick"], 1.6, street_extras)
+    # Alley walls stop at 2.6 m, so the upper corners of the alley view were still background.
+    panel("wall_alley_west_upper", (0.22, 9.40, 16.00), (-1.70, 7.30, 10.70), mats["brick"], 1.6)
+    panel("wall_alley_east_upper", (0.22, 9.40, 16.00), (1.70, 7.30, 10.70), mats["brick"], 1.6)
+
+
+# Layout lights stay as point sources. The pale boxes that marked them read as cubes on the alley end.
+WHITECHAPEL_PALE_LIGHTS = {
+    "light_floor_alley",
+    "light_floor_alley_far",
+    "light_floor_street",
+    "light_floor_street_far",
+}
+
+
+def add_whitechapel_lantern(scene: Scene, mats: dict, name: str, wall_point, outward) -> None:
+    """Wall lantern: iron plate, bracket, cap, and a glowing lamp body."""
+    extras = {"part": "prop", "dressed_trim": True, "whitechapel_lantern": True}
+    wx, wy, wz = wall_point
+    ox, oy, oz = outward
+    iron = mats["metal"]
+    lamp = mats["lamp"]
+    brass = mats["brass"]
+
+    def box(part, size, offset):
+        add_box(
+            scene,
+            f"{name}_{part}",
+            size,
+            (wx + ox * offset[0] + oz * offset[2], wy + offset[1], wz + oz * offset[0] - ox * offset[2]),
+            0.0 if abs(ox) > 0.5 else 90.0,
+            lamp if part == "glass" else brass if part == "finial" else iron,
+            extras,
+        )
+
+    # Local offsets: x along the outward normal, z along the wall.
+    box("plate", (0.05, 0.36, 0.20), (0.03, 0.12, 0.0))
+    box("arm", (0.28, 0.045, 0.045), (0.18, 0.24, 0.0))
+    box("hook", (0.035, 0.12, 0.035), (0.32, 0.16, 0.0))
+    box("cap", (0.22, 0.05, 0.22), (0.32, 0.06, 0.0))
+    box("glass", (0.16, 0.24, 0.16), (0.32, -0.10, 0.0))
+    box("base", (0.20, 0.045, 0.20), (0.32, -0.24, 0.0))
+    box("finial", (0.05, 0.06, 0.05), (0.32, 0.11, 0.0))
+    for i, (sx, sz) in enumerate(((-0.07, -0.07), (-0.07, 0.07), (0.07, -0.07), (0.07, 0.07))):
+        box(f"bar_{i}", (0.022, 0.24, 0.022), (0.32 + sx, -0.10, sz))
+
+
+def add_whitechapel_lanterns(scene: Scene, mats: dict) -> None:
+    # Inner faces of the alley walls, and the street end wall, so the fixtures sit on brick.
+    add_whitechapel_lantern(scene, mats, "alley_lantern_near", (-1.59, 2.28, 10.50), (1.0, 0.0, 0.0))
+    add_whitechapel_lantern(scene, mats, "alley_lantern_far", (1.59, 2.28, 15.09), (-1.0, 0.0, 0.0))
+    extras = {"part": "prop", "dressed_trim": True, "whitechapel_lantern": True}
+    add_box(scene, "alley_lamp_post_cap", (0.24, 0.05, 0.24), (-1.35, 2.46, 8.40), 0.0, mats["metal"], extras)
+    add_box(scene, "alley_lamp_post_glass", (0.16, 0.26, 0.16), (-1.35, 2.30, 8.40), 0.0, mats["lamp"], extras)
+    add_box(scene, "alley_lamp_post_base", (0.22, 0.04, 0.22), (-1.35, 2.15, 8.40), 0.0, mats["metal"], extras)
+    add_box(scene, "alley_lamp_post_finial", (0.05, 0.07, 0.05), (-1.35, 2.52, 8.40), 0.0, mats["brass"], extras)
+    add_whitechapel_lantern(scene, mats, "street_lantern_mid", (0.0, 2.42, 24.72), (0.0, 0.0, -1.0))
+    add_whitechapel_lantern(scene, mats, "street_lantern_east", (3.92, 2.42, 24.72), (0.0, 0.0, -1.0))
 
 
 def dress(slug: str) -> None:
@@ -1375,6 +1436,22 @@ def dress(slug: str) -> None:
         if module["id"] in hidden:
             continue
         if module.get("part") == "step" and str(module["id"]).startswith("stair"):
+            continue
+        if slug == "whitechapel_apothecary" and module["id"] in WHITECHAPEL_PALE_LIGHTS:
+            extras = {
+                "module_id": module["id"],
+                "editable": True,
+                "role": module.get("role", "blockout"),
+                "part": module.get("part"),
+            }
+            light = module.get("light")
+            if light:
+                extras["kind"] = "light"
+                extras["light_kind"] = light.get("kind", "ceiling")
+                extras["intensity"] = light.get("intensity", 1.6)
+                extras["distance"] = light.get("distance", 8.0)
+                extras["color"] = [1.0, 0.84, 0.48]
+            scene.add_empty(module["id"], module["position"], extras)
             continue
         kind = module.get("kind", "box")
         size = module.get("size", [1, 1, 1])
@@ -1408,6 +1485,7 @@ def dress(slug: str) -> None:
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
         add_whitechapel_wall_closures(scene, mats)
+        add_whitechapel_lanterns(scene, mats)
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)

@@ -42,6 +42,9 @@ scene.add(alleyWallFill, alleyWallFill.target);
 const alleySideFill = new THREE.DirectionalLight(0xf2e6d4, 0.0);
 alleySideFill.position.set(1.15, 3.6, 10.6);
 scene.add(alleySideFill, alleySideFill.target);
+const streetEndFill = new THREE.DirectionalLight(0xf0e4d4, 0.0);
+streetEndFill.position.set(0.0, 5.0, 19.4);
+scene.add(streetEndFill, streetEndFill.target);
 
 function applyRoomLights(mapScene, night, dressed) {
   if (dressed) {
@@ -89,6 +92,7 @@ function applyWhitechapelWallLight(mapScene, night, enabled) {
   shopWallFill.intensity = 0;
   alleyWallFill.intensity = 0;
   alleySideFill.intensity = 0;
+  streetEndFill.intensity = 0;
   if (!enabled) return;
   hemi.intensity = night ? 0.5 : 0.82;
   hemi.color.set(night ? 0xb7c4d6 : 0xe6dfd4);
@@ -104,6 +108,12 @@ function applyWhitechapelWallLight(mapScene, night, enabled) {
   alleySideFill.intensity = night ? 0.7 : 0.95;
   alleySideFill.color.set(night ? 0x9aacc0 : 0xf2e6d4);
   alleySideFill.position.set(1.15, 3.4, 10.8);
+  // The far street wall faces back down the alley, away from the shared key.
+  streetEndFill.intensity = night ? 0.85 : 1.15;
+  streetEndFill.color.set(night ? 0x9aacc0 : 0xf0e4d4);
+  streetEndFill.position.set(0.0, 5.0, 19.4);
+  streetEndFill.target.position.set(0.0, 4.2, 24.8);
+  streetEndFill.target.updateMatrixWorld();
   mapScene.traverse((obj) => {
     const extras = obj.userData || {};
     if (extras.kind !== "light") return;
@@ -356,6 +366,10 @@ async function boot() {
     if (alleySideFill.intensity > 0) {
       alleySideFill.target.position.set(-1.55, 1.4, orbit.target.z);
       alleySideFill.target.updateMatrixWorld();
+    }
+    if (streetEndFill.intensity > 0) {
+      streetEndFill.target.position.set(0.0, 4.2, 24.8);
+      streetEndFill.target.updateMatrixWorld();
     }
     renderer.render(scene, camera);
   });
