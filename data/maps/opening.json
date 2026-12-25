@@ -1,0 +1,1793 @@
+{
+  "id": "opening",
+  "units": "meters",
+  "up": "Y",
+  "scenes": [
+    {
+      "scene_id": "V01_S01",
+      "location_id": "LOC_whitechapel_apothecary",
+      "glb": "assets/maps/whitechapel_apothecary.glb",
+      "spawn": "spawn_v01_s01_player_hearth",
+      "stands": [
+        {
+          "id": "stand_v01_s01_player_hearth_pose",
+          "marker": "spawn_v01_s01_player_hearth",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v01_s01_harold_counter",
+          "marker": "stand_v01_s01_harold_counter",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v01_s01_player_back_door",
+          "marker": "stand_v01_s01_player_back_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s01_player_alley_corner",
+          "marker": "stand_v01_s01_player_alley_corner",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s01_harold_upstairs_window",
+          "marker": "stand_v01_s01_harold_upstairs_window",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        }
+      ],
+      "exits": [
+        "exit_whitechapel_alley_mouth"
+      ]
+    },
+    {
+      "scene_id": "V01_S02",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s02_player_carriage",
+      "stands": [
+        {
+          "id": "stand_v01_s02_player_front_steps",
+          "marker": "stand_v01_s02_player_front_steps",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s02_joan_door",
+          "marker": "stand_v01_s02_joan_door",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s02_charlotte_armchair",
+          "marker": "stand_v01_s02_charlotte_armchair",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        },
+        {
+          "id": "stand_v01_s02_player_tea_table",
+          "marker": "stand_v01_s02_player_tea_table",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s02_joan_stair",
+          "marker": "stand_v01_s02_joan_stair",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s02_player_lower_steps",
+          "marker": "stand_v01_s02_player_lower_steps",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s02_lestrade_carriage",
+          "marker": "stand_v01_s02_lestrade_carriage",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S03",
+      "location_id": "LOC_scotland_yard_lestrade_backyard",
+      "glb": "assets/maps/scotland_yard.glb",
+      "spawn": "spawn_v01_s03_player_yard_gate",
+      "stands": [
+        {
+          "id": "stand_v01_s03_player_duty_desk",
+          "marker": "stand_v01_s03_player_duty_desk",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "spawn_v01_s03_player_copy_shop",
+          "marker": "spawn_v01_s03_player_copy_shop",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s03_player_back_door",
+          "marker": "stand_v01_s03_player_back_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s03_clara_door",
+          "marker": "stand_v01_s03_clara_door",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v01_s03_lestrade_hall",
+          "marker": "stand_v01_s03_lestrade_hall",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        },
+        {
+          "id": "stand_v01_s03_player_exit_alley",
+          "marker": "stand_v01_s03_player_exit_alley",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_scotland_yard_gate"
+      ]
+    },
+    {
+      "scene_id": "V01_S04",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v01_s04_player_side_door",
+      "stands": [
+        {
+          "id": "stand_v01_s04_player_corridor",
+          "marker": "stand_v01_s04_player_corridor",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s04_vance_door",
+          "marker": "stand_v01_s04_vance_door",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v01_s04_irene_dressing",
+          "marker": "stand_v01_s04_irene_dressing",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v01_s04_player_dressing",
+          "marker": "stand_v01_s04_player_dressing",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S05",
+      "location_id": "LOC_clerkenwell_brick_arch_teashed",
+      "glb": "assets/maps/clerkenwell_teashed.glb",
+      "spawn": "spawn_v01_s05_player_cordon",
+      "stands": [
+        {
+          "id": "stand_v01_s05_player_shed",
+          "marker": "stand_v01_s05_player_shed",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s05_moran_table",
+          "marker": "stand_v01_s05_moran_table",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v01_s05_harold_lane",
+          "marker": "stand_v01_s05_harold_lane",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        }
+      ],
+      "exits": [
+        "exit_clerkenwell_arch"
+      ]
+    },
+    {
+      "scene_id": "V01_S06",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s06_player_parlor",
+      "stands": [
+        {
+          "id": "stand_v01_s06_player_parlor",
+          "marker": "spawn_v01_s06_player_parlor",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v01_s06_joan_parlor",
+          "marker": "stand_v01_s06_joan_parlor",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s06_charlotte_parlor",
+          "marker": "stand_v01_s06_charlotte_parlor",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S07",
+      "location_id": "LOC_kings_cross_bookstall",
+      "glb": "assets/maps/kings_cross_bookstall.glb",
+      "spawn": "spawn_v01_s07_player_stall",
+      "stands": [
+        {
+          "id": "stand_v01_s07_judith_shelf",
+          "marker": "stand_v01_s07_judith_shelf",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v01_s07_player_journal",
+          "marker": "stand_v01_s07_player_journal",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s07_vance_stove",
+          "marker": "stand_v01_s07_vance_stove",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v01_s07_judith_carriage",
+          "marker": "stand_v01_s07_judith_carriage",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v01_s07_vance_follow",
+          "marker": "stand_v01_s07_vance_follow",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        }
+      ],
+      "exits": [
+        "exit_kings_cross_arch"
+      ]
+    },
+    {
+      "scene_id": "V01_S08",
+      "location_id": "LOC_pall_mall_telegraph",
+      "glb": "assets/maps/pall_mall_telegraph.glb",
+      "spawn": "spawn_v01_s08_player_telegraph_door",
+      "stands": [
+        {
+          "id": "stand_v01_s08_mycroft_column",
+          "marker": "stand_v01_s08_mycroft_column",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        },
+        {
+          "id": "stand_v01_s08_charlotte_colonnade",
+          "marker": "stand_v01_s08_charlotte_colonnade",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        },
+        {
+          "id": "stand_v01_s08_player_canopy",
+          "marker": "stand_v01_s08_player_canopy",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s08_mycroft_canopy",
+          "marker": "stand_v01_s08_mycroft_canopy",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        },
+        {
+          "id": "stand_v01_s08_charlotte_canopy",
+          "marker": "stand_v01_s08_charlotte_canopy",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_pall_mall_telegraph_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S09",
+      "location_id": "LOC_whitechapel_apothecary",
+      "glb": "assets/maps/whitechapel_apothecary.glb",
+      "spawn": "spawn_v01_s09_player_door",
+      "stands": [
+        {
+          "id": "stand_v01_s09_harold_counter",
+          "marker": "stand_v01_s09_harold_counter",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v01_s09_player_scale",
+          "marker": "stand_v01_s09_player_scale",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_whitechapel_alley_mouth"
+      ]
+    },
+    {
+      "scene_id": "V01_S10",
+      "location_id": "LOC_lestrade_parlor",
+      "glb": "assets/maps/lestrade_parlor.glb",
+      "spawn": "spawn_v01_s10_player_chair",
+      "stands": [
+        {
+          "id": "stand_v01_s10_lestrade_hearth",
+          "marker": "stand_v01_s10_lestrade_hearth",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        },
+        {
+          "id": "stand_v01_s10_clara_tea",
+          "marker": "stand_v01_s10_clara_tea",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v01_s10_player_leave",
+          "marker": "stand_v01_s10_player_leave",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S11",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v01_s11_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v01_s11_irene_mirror",
+          "marker": "stand_v01_s11_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v01_s11_player_door",
+          "marker": "stand_v01_s11_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S12",
+      "location_id": "LOC_southbank_clinic",
+      "glb": "assets/maps/southbank_clinic.glb",
+      "spawn": "spawn_v01_s12_player_porch",
+      "stands": [
+        {
+          "id": "stand_v01_s12_joan_door",
+          "marker": "stand_v01_s12_joan_door",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s12_player_desk",
+          "marker": "stand_v01_s12_player_desk",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s12_joan_desk",
+          "marker": "stand_v01_s12_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_clinic_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S13",
+      "location_id": "LOC_thames_south_warehouse",
+      "glb": "assets/maps/thames_south_warehouse.glb",
+      "spawn": "spawn_v01_s13_player_crate",
+      "stands": [
+        {
+          "id": "stand_v01_s13_vance_table",
+          "marker": "stand_v01_s13_vance_table",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v01_s13_moran_gallery",
+          "marker": "stand_v01_s13_moran_gallery",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v01_s13_player_table",
+          "marker": "stand_v01_s13_player_table",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_thames_warehouse_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S14",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s14_charlotte_parlor",
+      "stands": [
+        {
+          "id": "stand_v01_s14_joan_table",
+          "marker": "stand_v01_s14_joan_table",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s14_lestrade_door",
+          "marker": "stand_v01_s14_lestrade_door",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        },
+        {
+          "id": "spawn_v01_s14_charlotte_parlor",
+          "marker": "spawn_v01_s14_charlotte_parlor",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S15",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s15_player_mat",
+      "stands": [
+        {
+          "id": "stand_v01_s15_joan_hearth",
+          "marker": "stand_v01_s15_joan_hearth",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s15_charlotte_chair",
+          "marker": "stand_v01_s15_charlotte_chair",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        },
+        {
+          "id": "stand_v01_s15_player_table",
+          "marker": "stand_v01_s15_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S16",
+      "location_id": "LOC_lestrade_study_corridor",
+      "glb": "assets/maps/lestrade_study_corridor.glb",
+      "spawn": "spawn_v01_s16_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v01_s16_clara_window",
+          "marker": "stand_v01_s16_clara_window",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v01_s16_player_aside",
+          "marker": "stand_v01_s16_player_aside",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s16_lestrade_hall",
+          "marker": "stand_v01_s16_lestrade_hall",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_corridor_study_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S17",
+      "location_id": "LOC_royal_opera_dressing_room",
+      "glb": "assets/maps/royal_opera_dressing_room.glb",
+      "spawn": "spawn_v01_s17_player_door",
+      "stands": [
+        {
+          "id": "stand_v01_s17_irene_mirror",
+          "marker": "stand_v01_s17_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v01_s17_player_table",
+          "marker": "stand_v01_s17_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_dressing_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S18",
+      "location_id": "LOC_moriarty_salon_anteroom",
+      "glb": "assets/maps/moriarty_salon_anteroom.glb",
+      "spawn": "spawn_v01_s18_player_mat",
+      "stands": [
+        {
+          "id": "stand_v01_s18_vance_tray",
+          "marker": "stand_v01_s18_vance_tray",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v01_s18_judith_door",
+          "marker": "stand_v01_s18_judith_door",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v01_s18_player_table",
+          "marker": "stand_v01_s18_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_anteroom_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S19",
+      "location_id": "LOC_southbank_clinic",
+      "glb": "assets/maps/southbank_clinic.glb",
+      "spawn": "spawn_v01_s19_player_alley",
+      "stands": [
+        {
+          "id": "stand_v01_s19_harold_alley",
+          "marker": "stand_v01_s19_harold_alley",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v01_s19_player_door",
+          "marker": "stand_v01_s19_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s19_joan_desk",
+          "marker": "stand_v01_s19_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s19_player_room",
+          "marker": "stand_v01_s19_player_room",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_clinic_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S20",
+      "location_id": "LOC_moriarty_salon_inner",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v01_s20_judith_desk",
+      "stands": [
+        {
+          "id": "stand_v01_s20_vance_desk",
+          "marker": "stand_v01_s20_vance_desk",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v01_s20_moran_side",
+          "marker": "stand_v01_s20_moran_side",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v01_s20_moran_leave",
+          "marker": "stand_v01_s20_moran_leave",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_inner_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S21",
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "glb": "assets/maps/royal_opera_seamstress_room.glb",
+      "spawn": "spawn_v01_s21_player_table",
+      "stands": [
+        {
+          "id": "stand_v01_s21_irene_side",
+          "marker": "stand_v01_s21_irene_side",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v01_s21_player_fitting",
+          "marker": "stand_v01_s21_player_fitting",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_seamstress_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S22",
+      "location_id": "LOC_lestrade_study",
+      "glb": "assets/maps/lestrade_study.glb",
+      "spawn": "spawn_v01_s22_player_stair",
+      "stands": [
+        {
+          "id": "stand_v01_s22_clara_door",
+          "marker": "stand_v01_s22_clara_door",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v01_s22_player_desk",
+          "marker": "stand_v01_s22_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v01_s22_clara_stair",
+          "marker": "stand_v01_s22_clara_stair",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_study_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S23",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v01_s23_player_door",
+      "stands": [
+        {
+          "id": "stand_v01_s23_mycroft_chair",
+          "marker": "stand_v01_s23_mycroft_chair",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        },
+        {
+          "id": "stand_v01_s23_player_rack",
+          "marker": "stand_v01_s23_player_rack",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v01_s23_player_leave",
+          "marker": "stand_v01_s23_player_leave",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        }
+      ],
+      "exits": [
+        "exit_diogenes_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S24",
+      "location_id": "LOC_thames_south_dock_alley",
+      "glb": "assets/maps/thames_south_dock_alley.glb",
+      "spawn": "spawn_v01_s24_player_shed",
+      "stands": [
+        {
+          "id": "stand_v01_s24_moran_bollard",
+          "marker": "stand_v01_s24_moran_bollard",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v01_s24_harold_shed",
+          "marker": "stand_v01_s24_harold_shed",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v01_s24_player_alley",
+          "marker": "stand_v01_s24_player_alley",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v01_s24_harold_steps",
+          "marker": "stand_v01_s24_harold_steps",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        }
+      ],
+      "exits": [
+        "exit_thames_dock_shed_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S25",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s25_player_mat",
+      "stands": [
+        {
+          "id": "stand_v01_s25_joan_desk",
+          "marker": "stand_v01_s25_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s25_lestrade_hearth",
+          "marker": "stand_v01_s25_lestrade_hearth",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        },
+        {
+          "id": "stand_v01_s25_charlotte_sofa",
+          "marker": "stand_v01_s25_charlotte_sofa",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        },
+        {
+          "id": "stand_v01_s25_player_table",
+          "marker": "stand_v01_s25_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V01_S26",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s26_joan_desk",
+      "stands": [
+        {
+          "id": "spawn_v01_s26_joan_desk",
+          "marker": "spawn_v01_s26_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v01_s26_charlotte_hearth",
+          "marker": "stand_v01_s26_charlotte_hearth",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S01",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s01_player_parlor",
+      "stands": [
+        {
+          "id": "stand_v02_s01_player_table",
+          "marker": "stand_v02_s01_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s01_joan_parlor",
+          "marker": "stand_v02_s01_joan_parlor",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s01_charlotte_parlor",
+          "marker": "stand_v02_s01_charlotte_parlor",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S02",
+      "location_id": "LOC_lestrade_parlor",
+      "glb": "assets/maps/lestrade_parlor.glb",
+      "spawn": "spawn_v02_s02_player_chair",
+      "stands": [
+        {
+          "id": "stand_v02_s02_player_leave",
+          "marker": "stand_v02_s02_player_leave",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s02_clara_tea",
+          "marker": "stand_v02_s02_clara_tea",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s02_lestrade_hearth",
+          "marker": "stand_v02_s02_lestrade_hearth",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S03",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v02_s03_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v02_s03_player_door",
+          "marker": "stand_v02_s03_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s03_irene_mirror",
+          "marker": "stand_v02_s03_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S04",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v02_s04_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s04_player_rack",
+          "marker": "stand_v02_s04_player_rack",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s04_mycroft_chair",
+          "marker": "stand_v02_s04_mycroft_chair",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        }
+      ],
+      "exits": [
+        "exit_diogenes_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S05",
+      "location_id": "LOC_moriarty_salon_annex",
+      "glb": "assets/maps/moriarty_salon_annex.glb",
+      "spawn": "spawn_v02_s05_player_threshold",
+      "stands": [
+        {
+          "id": "stand_v02_s05_vance_table",
+          "marker": "stand_v02_s05_vance_table",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v02_s05_judith_door",
+          "marker": "stand_v02_s05_judith_door",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v02_s05_player_table",
+          "marker": "stand_v02_s05_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S06",
+      "location_id": "LOC_briony_lodge_parlor",
+      "glb": "assets/maps/briony_lodge_parlor.glb",
+      "spawn": "spawn_v02_s06_irene_vanity",
+      "stands": [
+        {
+          "id": "spawn_v02_s06_irene_vanity",
+          "marker": "spawn_v02_s06_irene_vanity",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v02_s06_martha_door",
+          "marker": "stand_v02_s06_martha_door",
+          "character": "char_npc_martha",
+          "mesh": "assets/characters/char_npc_martha.glb"
+        },
+        {
+          "id": "stand_v02_s06_irene_table",
+          "marker": "stand_v02_s06_irene_table",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        }
+      ],
+      "exits": [
+        "exit_briony_porch_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S07",
+      "location_id": "LOC_briony_lodge_parlor",
+      "glb": "assets/maps/briony_lodge_parlor.glb",
+      "spawn": "spawn_v02_s07_player_steps",
+      "stands": [
+        {
+          "id": "stand_v02_s07_martha_door",
+          "marker": "stand_v02_s07_martha_door",
+          "character": "char_npc_martha",
+          "mesh": "assets/characters/char_npc_martha.glb"
+        },
+        {
+          "id": "stand_v02_s07_player_mat",
+          "marker": "stand_v02_s07_player_mat",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s07_irene_table",
+          "marker": "stand_v02_s07_irene_table",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v02_s07_charlotte_porch",
+          "marker": "stand_v02_s07_charlotte_porch",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_briony_porch_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S08",
+      "location_id": "LOC_whitechapel_apothecary_backroom",
+      "glb": "assets/maps/whitechapel_apothecary_backroom.glb",
+      "spawn": "spawn_v02_s08_player_counter",
+      "stands": [
+        {
+          "id": "stand_v02_s08_harold_hearth",
+          "marker": "stand_v02_s08_harold_hearth",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v02_s08_moran_door",
+          "marker": "stand_v02_s08_moran_door",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v02_s08_moran_counter",
+          "marker": "stand_v02_s08_moran_counter",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        }
+      ],
+      "exits": [
+        "exit_whitechapel_backroom_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S09",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s09_player_parlor",
+      "stands": [
+        {
+          "id": "stand_v02_s09_player_table",
+          "marker": "stand_v02_s09_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s09_joan_parlor",
+          "marker": "stand_v02_s09_joan_parlor",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s09_charlotte_parlor",
+          "marker": "stand_v02_s09_charlotte_parlor",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S10",
+      "location_id": "LOC_lestrade_study_night",
+      "glb": "assets/maps/lestrade_study_night.glb",
+      "spawn": "spawn_v02_s10_player_side",
+      "stands": [
+        {
+          "id": "stand_v02_s10_clara_corridor",
+          "marker": "stand_v02_s10_clara_corridor",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s10_lestrade_corridor",
+          "marker": "stand_v02_s10_lestrade_corridor",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        },
+        {
+          "id": "stand_v02_s10_player_basket",
+          "marker": "stand_v02_s10_player_basket",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_study_night_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S11",
+      "location_id": "LOC_southbank_dock_office",
+      "glb": "assets/maps/southbank_dock_office.glb",
+      "spawn": "spawn_v02_s11_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s11_judith_desk",
+          "marker": "stand_v02_s11_judith_desk",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v02_s11_moran_window",
+          "marker": "stand_v02_s11_moran_window",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v02_s11_player_desk",
+          "marker": "stand_v02_s11_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_dock_office_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S12",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v02_s12_mycroft_chair",
+      "stands": [
+        {
+          "id": "stand_v02_s12_mycroft_chair",
+          "marker": "stand_v02_s12_mycroft_chair",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        },
+        {
+          "id": "stand_v02_s12_charlotte_table",
+          "marker": "stand_v02_s12_charlotte_table",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_diogenes_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S13",
+      "location_id": "LOC_lestrade_parlor_night",
+      "glb": "assets/maps/lestrade_parlor_night.glb",
+      "spawn": "spawn_v02_s13_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s13_clara_table",
+          "marker": "stand_v02_s13_clara_table",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s13_player_study",
+          "marker": "stand_v02_s13_player_study",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s13_lestrade_porch",
+          "marker": "stand_v02_s13_lestrade_porch",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_night_door",
+        "exit_lestrade_bedroom_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S14",
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "glb": "assets/maps/royal_opera_seamstress_room.glb",
+      "spawn": "spawn_v02_s14_player_table",
+      "stands": [
+        {
+          "id": "stand_v02_s14_player_fitting",
+          "marker": "stand_v02_s14_player_fitting",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s14_irene_side",
+          "marker": "stand_v02_s14_irene_side",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_seamstress_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S15",
+      "location_id": "LOC_southbank_clinic",
+      "glb": "assets/maps/southbank_clinic.glb",
+      "spawn": "spawn_v02_s15_player_porch",
+      "stands": [
+        {
+          "id": "stand_v02_s15_joan_door",
+          "marker": "stand_v02_s15_joan_door",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s15_player_room",
+          "marker": "stand_v02_s15_player_room",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s15_joan_desk",
+          "marker": "stand_v02_s15_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_clinic_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S16",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s16_player_mat",
+      "stands": [
+        {
+          "id": "stand_v02_s16_player_table",
+          "marker": "stand_v02_s16_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s16_joan_hearth",
+          "marker": "stand_v02_s16_joan_hearth",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s16_charlotte_chair",
+          "marker": "stand_v02_s16_charlotte_chair",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S17",
+      "location_id": "LOC_moriarty_salon_inner",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v02_s17_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s17_player_desk",
+          "marker": "stand_v02_s17_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s17_judith_desk",
+          "marker": "stand_v02_s17_judith_desk",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v02_s17_vance_desk",
+          "marker": "stand_v02_s17_vance_desk",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_inner_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S18",
+      "location_id": "LOC_lestrade_parlor_night",
+      "glb": "assets/maps/lestrade_parlor_night.glb",
+      "spawn": "spawn_v02_s18_clara_bed",
+      "stands": [
+        {
+          "id": "spawn_v02_s18_clara_bed",
+          "marker": "spawn_v02_s18_clara_bed",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s18_lestrade_door",
+          "marker": "stand_v02_s18_lestrade_door",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_night_door",
+        "exit_lestrade_bedroom_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S19",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v02_s19_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s19_player_rack",
+          "marker": "stand_v02_s19_player_rack",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s19_mycroft_chair",
+          "marker": "stand_v02_s19_mycroft_chair",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        }
+      ],
+      "exits": [
+        "exit_diogenes_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S20",
+      "location_id": "LOC_thames_south_warehouse",
+      "glb": "assets/maps/thames_south_warehouse.glb",
+      "spawn": "spawn_v02_s20_player_crate",
+      "stands": [
+        {
+          "id": "stand_v02_s20_player_table",
+          "marker": "stand_v02_s20_player_table",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s20_harold_table",
+          "marker": "stand_v02_s20_harold_table",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v02_s20_moran_gallery",
+          "marker": "stand_v02_s20_moran_gallery",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        }
+      ],
+      "exits": [
+        "exit_thames_warehouse_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S21",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s21_player_mat",
+      "stands": [
+        {
+          "id": "stand_v02_s21_player_table",
+          "marker": "stand_v02_s21_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s21_joan_hearth",
+          "marker": "stand_v02_s21_joan_hearth",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s21_charlotte_chair",
+          "marker": "stand_v02_s21_charlotte_chair",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S22",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v02_s22_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v02_s22_player_door",
+          "marker": "stand_v02_s22_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s22_irene_mirror",
+          "marker": "stand_v02_s22_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S23",
+      "location_id": "LOC_lestrade_parlor_night",
+      "glb": "assets/maps/lestrade_parlor_night.glb",
+      "spawn": "spawn_v02_s23_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s23_clara_table",
+          "marker": "stand_v02_s23_clara_table",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s23_lestrade_table",
+          "marker": "stand_v02_s23_lestrade_table",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_night_door",
+        "exit_lestrade_bedroom_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S24",
+      "location_id": "LOC_moriarty_salon_inner",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v02_s24_judith_desk",
+      "stands": [
+        {
+          "id": "stand_v02_s24_vance_desk",
+          "marker": "stand_v02_s24_vance_desk",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        },
+        {
+          "id": "stand_v02_s24_moran_side",
+          "marker": "stand_v02_s24_moran_side",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_inner_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S25",
+      "location_id": "LOC_baker_street_221b",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s25_player_mat",
+      "stands": [
+        {
+          "id": "stand_v02_s25_player_table",
+          "marker": "stand_v02_s25_player_table",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s25_joan_hearth",
+          "marker": "stand_v02_s25_joan_hearth",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s25_charlotte_chair",
+          "marker": "stand_v02_s25_charlotte_chair",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S26",
+      "location_id": "LOC_southbank_clinic_night",
+      "glb": "assets/maps/southbank_clinic_night.glb",
+      "spawn": "spawn_v02_s26_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s26_joan_stool",
+          "marker": "stand_v02_s26_joan_stool",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        },
+        {
+          "id": "stand_v02_s26_harold_wall",
+          "marker": "stand_v02_s26_harold_wall",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_clinic_night_door",
+        "exit_southbank_dispense_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S27",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v02_s27_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v02_s27_player_door",
+          "marker": "stand_v02_s27_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s27_irene_mirror",
+          "marker": "stand_v02_s27_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S28",
+      "location_id": "LOC_moriarty_salon_inner",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v02_s28_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s28_player_desk",
+          "marker": "stand_v02_s28_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s28_judith_desk",
+          "marker": "stand_v02_s28_judith_desk",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v02_s28_vance_desk",
+          "marker": "stand_v02_s28_vance_desk",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_inner_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S29",
+      "location_id": "LOC_lestrade_study",
+      "glb": "assets/maps/lestrade_study.glb",
+      "spawn": "spawn_v02_s29_player_stair",
+      "stands": [
+        {
+          "id": "stand_v02_s29_player_desk",
+          "marker": "stand_v02_s29_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s29_clara_door",
+          "marker": "stand_v02_s29_clara_door",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s29_lestrade_desk",
+          "marker": "stand_v02_s29_lestrade_desk",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_study_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S30",
+      "location_id": "LOC_thames_south_dock_alley",
+      "glb": "assets/maps/thames_south_dock_alley.glb",
+      "spawn": "spawn_v02_s30_moran_bollard",
+      "stands": [
+        {
+          "id": "stand_v02_s30_moran_alley",
+          "marker": "stand_v02_s30_moran_alley",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        },
+        {
+          "id": "stand_v02_s30_vance_shed",
+          "marker": "stand_v02_s30_vance_shed",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        }
+      ],
+      "exits": [
+        "exit_thames_dock_shed_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S31",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v02_s31_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s31_player_rack",
+          "marker": "stand_v02_s31_player_rack",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s31_mycroft_chair",
+          "marker": "stand_v02_s31_mycroft_chair",
+          "character": "char_mycroft",
+          "mesh": "assets/characters/char_mycroft.glb"
+        }
+      ],
+      "exits": [
+        "exit_diogenes_annex_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S32",
+      "location_id": "LOC_southbank_clinic_night",
+      "glb": "assets/maps/southbank_clinic_night.glb",
+      "spawn": "spawn_v02_s32_player_bench",
+      "stands": [
+        {
+          "id": "stand_v02_s32_harold_stove",
+          "marker": "stand_v02_s32_harold_stove",
+          "character": "char_npc_harold",
+          "mesh": "assets/characters/char_npc_harold.glb"
+        },
+        {
+          "id": "stand_v02_s32_joan_bench",
+          "marker": "stand_v02_s32_joan_bench",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        }
+      ],
+      "exits": [
+        "exit_southbank_clinic_night_door",
+        "exit_southbank_dispense_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S33",
+      "location_id": "LOC_royal_opera_backstage",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v02_s33_player_corridor",
+      "stands": [
+        {
+          "id": "stand_v02_s33_player_door",
+          "marker": "stand_v02_s33_player_door",
+          "character": "char_mc",
+          "mesh": "assets/characters/char_mc.glb"
+        },
+        {
+          "id": "stand_v02_s33_irene_mirror",
+          "marker": "stand_v02_s33_irene_mirror",
+          "character": "char_irene",
+          "mesh": "assets/characters/char_irene.glb"
+        },
+        {
+          "id": "stand_v02_s33_vance_door",
+          "marker": "stand_v02_s33_vance_door",
+          "character": "char_npc_vance",
+          "mesh": "assets/characters/char_npc_vance.glb"
+        }
+      ],
+      "exits": [
+        "exit_opera_side_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S34",
+      "location_id": "LOC_moriarty_salon_inner",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v02_s34_player_door",
+      "stands": [
+        {
+          "id": "stand_v02_s34_player_desk",
+          "marker": "stand_v02_s34_player_desk",
+          "character": "char_mc_hatless",
+          "mesh": "assets/characters/char_mc_hatless.glb"
+        },
+        {
+          "id": "stand_v02_s34_judith_desk",
+          "marker": "stand_v02_s34_judith_desk",
+          "character": "char_judith",
+          "mesh": "assets/characters/char_judith.glb"
+        },
+        {
+          "id": "stand_v02_s34_moran_side",
+          "marker": "stand_v02_s34_moran_side",
+          "character": "char_moran",
+          "mesh": "assets/characters/char_moran.glb"
+        }
+      ],
+      "exits": [
+        "exit_salon_inner_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S35",
+      "location_id": "LOC_lestrade_parlor_night",
+      "glb": "assets/maps/lestrade_parlor_night.glb",
+      "spawn": "spawn_v02_s35_player_table",
+      "stands": [
+        {
+          "id": "stand_v02_s35_clara_hearth",
+          "marker": "stand_v02_s35_clara_hearth",
+          "character": "char_clara",
+          "mesh": "assets/characters/char_clara.glb"
+        },
+        {
+          "id": "stand_v02_s35_lestrade_door",
+          "marker": "stand_v02_s35_lestrade_door",
+          "character": "char_lestrade",
+          "mesh": "assets/characters/char_lestrade.glb"
+        }
+      ],
+      "exits": [
+        "exit_lestrade_parlor_night_door",
+        "exit_lestrade_bedroom_door"
+      ]
+    },
+    {
+      "scene_id": "V02_S36",
+      "location_id": "LOC_baker_street_221b_night",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v02_s36_charlotte_parlor",
+      "stands": [
+        {
+          "id": "stand_v02_s36_charlotte_hearth",
+          "marker": "stand_v02_s36_charlotte_hearth",
+          "character": "char_charlotte",
+          "mesh": "assets/characters/char_charlotte.glb"
+        },
+        {
+          "id": "stand_v02_s36_joan_desk",
+          "marker": "stand_v02_s36_joan_desk",
+          "character": "char_joan",
+          "mesh": "assets/characters/char_joan.glb"
+        }
+      ],
+      "exits": [
+        "exit_baker_street_parlor_door"
+      ]
+    }
+  ]
+}

@@ -35,11 +35,12 @@ This repository holds original blockout geometry only. It does not include majo-
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
+- `data/maps/opening.json` — V01 and V02 scene index: map glb, spawn, stands, exits, and character meshes
 - `assets/manifest.json` and `ASSETS.md` — source and license for every asset
 
 Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_night`.
 
-Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Spawn and stand marker ids stay unchanged. Each map also has an exit marker in a doorway, kept clear of stand talk positions.
+Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Spawn and stand marker ids stay unchanged. Each map also has an exit marker in a doorway, kept clear of stand talk positions. `data/maps/opening.json` lists the glb, spawn, stands, exits, and character mesh for every converted V01 and V02 scene.
 
 ## Rebuild
 
