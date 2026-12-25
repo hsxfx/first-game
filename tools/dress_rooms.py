@@ -473,6 +473,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     # The lintel soffit faces down and drops to near black. A little emissive keeps the same pale stone readable from the hearth camera.
     mats["lintel_soffit"] = scene.material_pbr("lintel_soffit", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, emissive=(0.46, 0.38, 0.26), emissive_texture=marble[0], double_sided=True)
     mats["lintel_soffit_joint"] = scene.material_pbr("lintel_soffit_joint", (0.28, 0.25, 0.21), roughness=0.98, emissive=(0.07, 0.06, 0.045), double_sided=True)
+    # Lintel face joints sit in a deep recess and drop near black. This mortar is tuned to the jamb joint tone.
+    mats["lintel_joint"] = scene.material_pbr("lintel_joint", (0.12, 0.095, 0.065), roughness=0.96, emissive=(0.022, 0.017, 0.011), double_sided=True)
+    mats["lintel_course_joint"] = scene.material_pbr("lintel_course_joint", (0.095, 0.078, 0.055), roughness=0.96, emissive=(0.020, 0.016, 0.010), double_sided=True)
     mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
     mats["log"] = scene.material_pbr("log", (1.20, 1.08, 0.92), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.92, emissive=(0.38, 0.24, 0.12), emissive_texture=bark[0], double_sided=True)
     mats["log_end"] = scene.material_pbr("log_end", (1.15, 1.02, 0.82), texture=wood[0], normal=wood[1], roughness=0.78, emissive=(0.22, 0.14, 0.07), emissive_texture=wood[0], double_sided=True)
@@ -1337,6 +1340,18 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
         (0.070, 0.038),
         gap=0.011,
         proud=0.018,
+        joint=mats["lintel_joint"],
+    )
+    # The horizontal joint between the two lintel courses drops near black. Bring that mortar forward to the block faces.
+    course_joint_y = floor_y + 1.828 * scale + 0.0395
+    add_box(
+        scene,
+        f"{name}_lintel_course_joint",
+        (jamb_out * 2.0, 0.011, 0.003),
+        (cx, course_joint_y, front[2] + 0.022),
+        yaw,
+        mats["lintel_course_joint"],
+        extras,
     )
     # Soffit under the accepted lintel face. Sit it on the underside of that face and bring the lower edge forward.
     soffit_y = floor_y + 1.828 * scale
