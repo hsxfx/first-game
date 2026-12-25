@@ -452,6 +452,8 @@ def build_materials(scene: Scene) -> dict[str, int]:
     # The hall's right wall faces away from the key light. A little emit lets the brick read.
     mats["hall_brick"] = scene.material_pbr("hall_brick", (1.05, 0.92, 0.82), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.28, 0.16, 0.10), emissive_texture=brick[0], double_sided=True)
     mats["hall_mortar"] = scene.material_pbr("hall_mortar", (0.42, 0.34, 0.28), roughness=0.96, emissive=(0.10, 0.07, 0.05), double_sided=True)
+    # Inner face of the back-door right jamb turns away from the key and the camera fill.
+    mats["hall_wood"] = scene.material_pbr("hall_wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.20, 0.12, 0.06), emissive_texture=wood[0], double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
     mats["wood"] = scene.material_pbr("wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, double_sided=True)
     mats["wood_floor"] = scene.material_pbr("wood_floor", (1, 1, 1), texture=floor[0], normal=floor[1], rough_tex=floor[2], roughness=1, double_sided=True)
@@ -1451,6 +1453,13 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
     _course_face(
         scene, "passage_east_door_reveal_brick", True, 0.815, -7.50, 0.22,
         0.04, 2.16, 0.16, 0.14, 0.03, (brick,), [], extras,
+    )
+    # The right jamb's inner face is the black strip beside the frame. Light only that return
+    # so the wood frame and the brick beside it read. The swung leaf stays where it is.
+    add_box(
+        scene, "back_door_jamb_r_reveal", (0.012, 2.24, 0.176),
+        (0.774, 1.08, -7.50), 0, mats["hall_wood"],
+        {"part": "door_frame", "dressed_trim": True, "module_id": "back_door"},
     )
     # Far corner behind the side door, so the hall wall meets the end wall.
     add_box(scene, "passage_east_hall_far_bed", (0.03, 2.72, 0.46), (1.195, 1.38, -10.74), 0, mortar, extras)
