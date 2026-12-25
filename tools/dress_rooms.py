@@ -1675,6 +1675,24 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
                 joint_face,
                 1.0,
             )
+    # The right firebox cheek top catches the key light and clips to a white strip
+    # where the pier meets the brick. A tan cap covers only that top face. The stone
+    # normal clips on this upward face, so the cap uses the grain without the normal.
+    pier_cap = scene.material_pbr(
+        "hearth_pier_cap",
+        (0.240, 0.208, 0.164),
+        texture=ashlar_maps[0],
+        roughness=1,
+        double_sided=True,
+    )
+    block(
+        "shop_hearth_jamb_r_top_cap",
+        (0.048, 0.014, 0.368),
+        (cx + 0.46, 1.018, mid_z),
+        pier_cap,
+        1.0,
+        cut_face(1),
+    )
     slab_front = back + 0.31 + 0.295
     slab_gap = 0.014
     slab_count = 6
