@@ -1,0 +1,606 @@
+{
+  "id": "LOC_clerkenwell_brick_arch_teashed",
+  "slug": "clerkenwell_teashed",
+  "title": "Clerkenwell brick-arch cordon and riverside tea shed",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S05. Meg watches the cordon from the street, then sits in the tea shed. Moran is at the corner table. Harold meets her at the lane mouth.",
+  "modules": [
+    {
+      "id": "floor_street",
+      "kind": "box",
+      "size": [
+        16.0,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        6.0
+      ],
+      "color": "stone",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "arch_left",
+      "kind": "box",
+      "size": [
+        1.2,
+        4.2,
+        1.2
+      ],
+      "position": [
+        -2.2,
+        2.1,
+        2.2
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "arch_right",
+      "kind": "box",
+      "size": [
+        1.2,
+        4.2,
+        1.2
+      ],
+      "position": [
+        2.2,
+        2.1,
+        2.2
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "arch_lintel",
+      "kind": "box",
+      "size": [
+        5.6,
+        0.8,
+        1.2
+      ],
+      "position": [
+        0,
+        4.2,
+        2.2
+      ],
+      "color": "brick_dark",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "chalk_mark",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.02,
+        0.5
+      ],
+      "position": [
+        -0.4,
+        0.02,
+        3.6
+      ],
+      "color": "paper",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "floor_lane",
+      "kind": "box",
+      "size": [
+        3.4,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        -2.4
+      ],
+      "color": "wet",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "lane_west",
+      "kind": "box",
+      "size": [
+        0.22,
+        3.6,
+        8.0
+      ],
+      "position": [
+        -1.8,
+        1.8,
+        -2.4
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "lane_east",
+      "kind": "box",
+      "size": [
+        0.22,
+        3.6,
+        8.0
+      ],
+      "position": [
+        1.8,
+        1.8,
+        -2.4
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "floor_river",
+      "kind": "box",
+      "size": [
+        10.0,
+        0.1,
+        6.0
+      ],
+      "position": [
+        6.5,
+        -0.08,
+        8.5
+      ],
+      "color": "wet",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "river_rail",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.0,
+        6.0
+      ],
+      "position": [
+        11.2,
+        0.5,
+        8.5
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "shed_floor",
+      "kind": "box",
+      "size": [
+        4.6,
+        0.1,
+        3.6
+      ],
+      "position": [
+        6.4,
+        -0.02,
+        7.6
+      ],
+      "color": "wood",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "shed_post_a",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.3,
+        0.12
+      ],
+      "position": [
+        4.3,
+        1.15,
+        6.0
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "shed_post_b",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.3,
+        0.12
+      ],
+      "position": [
+        8.5,
+        1.15,
+        6.0
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "shed_post_c",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.3,
+        0.12
+      ],
+      "position": [
+        4.3,
+        1.15,
+        9.2
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "shed_post_d",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.3,
+        0.12
+      ],
+      "position": [
+        8.5,
+        1.15,
+        9.2
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "ceiling_shed_roof",
+      "kind": "box",
+      "size": [
+        4.8,
+        0.08,
+        3.8
+      ],
+      "position": [
+        6.4,
+        2.35,
+        7.6
+      ],
+      "color": "cloth",
+      "role": "blocking",
+      "part": "ceiling"
+    },
+    {
+      "id": "shed_stove",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.8,
+        0.55
+      ],
+      "position": [
+        4.8,
+        0.4,
+        8.6
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "corner_table",
+      "kind": "box",
+      "size": [
+        0.9,
+        0.72,
+        0.7
+      ],
+      "position": [
+        7.8,
+        0.36,
+        8.5
+      ],
+      "color": "wood",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "side_table",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.72,
+        0.6
+      ],
+      "position": [
+        6.0,
+        0.36,
+        7.0
+      ],
+      "color": "wood",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_tea_urn",
+      "kind": "cylinder",
+      "radius": 0.16,
+      "height": 0.32,
+      "position": [
+        4.9,
+        0.96,
+        8.55
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_cup_a",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 0.06,
+      "position": [
+        7.6,
+        0.75,
+        8.4
+      ],
+      "color": "paper",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_cup_b",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 0.06,
+      "position": [
+        6.15,
+        0.75,
+        6.9
+      ],
+      "color": "paper",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_police_lamp",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.28,
+        0.16
+      ],
+      "position": [
+        -2.4,
+        1.3,
+        3.4
+      ],
+      "color": "lamp",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "cordon_rope_l",
+      "kind": "box",
+      "size": [
+        1.5,
+        0.06,
+        0.06
+      ],
+      "position": [
+        -1.35,
+        0.9,
+        3.3
+      ],
+      "color": "#8a7a4a",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "cordon_rope_r",
+      "kind": "box",
+      "size": [
+        1.5,
+        0.06,
+        0.06
+      ],
+      "position": [
+        1.35,
+        0.9,
+        3.3
+      ],
+      "color": "#8a7a4a",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "light_ceiling_shed_roof",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        6.4,
+        2.23,
+        7.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_floor_street",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_floor_street_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.48,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_floor_lane",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        -2.4
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_floor_river",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        8.8,
+        2.32,
+        10.4
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s05_player_cordon",
+      "kind": "spawn",
+      "scene_id": "V01_S05",
+      "character_id": "char_mc",
+      "label": "Meg watches the brick-arch cordon",
+      "position": [
+        -0.4,
+        0.0,
+        5.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s05_player_shed",
+      "kind": "stand",
+      "scene_id": "V01_S05",
+      "character_id": "char_mc",
+      "label": "Meg at the tea-shed side table",
+      "position": [
+        5.7,
+        0.0,
+        7.0
+      ],
+      "yaw": 70
+    },
+    {
+      "id": "stand_v01_s05_moran_table",
+      "kind": "stand",
+      "scene_id": "V01_S05",
+      "character_id": "char_moran",
+      "label": "Moran alone at the corner table",
+      "position": [
+        7.8,
+        0.0,
+        8.9
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s05_harold_lane",
+      "kind": "stand",
+      "scene_id": "V01_S05",
+      "character_id": "char_npc_harold",
+      "label": "Harold meets Meg at the lane mouth",
+      "position": [
+        0.2,
+        0.0,
+        4.4
+      ],
+      "yaw": 10
+    },
+    {
+      "id": "exit_clerkenwell_arch",
+      "kind": "exit",
+      "label": "Brick arch",
+      "position": [
+        0.0,
+        0.0,
+        2.2
+      ],
+      "yaw": 0
+    }
+  ]
+}

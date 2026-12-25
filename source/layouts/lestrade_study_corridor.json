@@ -1,0 +1,411 @@
+{
+  "id": "LOC_lestrade_study_corridor",
+  "slug": "lestrade_study_corridor",
+  "title": "Lestrade study corridor and side hall",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S16. Clara at the corridor window, Meg a step aside, Lestrade entering from the side hall.",
+  "modules": [
+    {
+      "id": "floor_corridor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "wall_corridor_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        8.0
+      ],
+      "position": [
+        -1.6,
+        0.57,
+        0
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "wall_corridor_east_l",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        2.425
+      ],
+      "position": [
+        1.6,
+        0.57,
+        -2.7875
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "wall_corridor_east_r",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        4.425
+      ],
+      "position": [
+        1.6,
+        0.57,
+        1.7875
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "wall_corridor_back_l",
+      "kind": "box",
+      "size": [
+        1.025,
+        1.05,
+        0.16
+      ],
+      "position": [
+        -1.0875,
+        0.52,
+        -4.0
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "wall_corridor_back_r",
+      "kind": "box",
+      "size": [
+        1.025,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.0875,
+        0.52,
+        -4.0
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "ceiling_corridor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        3.25,
+        0
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "ceiling"
+    },
+    {
+      "id": "wall_corridor_front",
+      "kind": "box",
+      "size": [
+        3.2,
+        1.05,
+        0.16
+      ],
+      "position": [
+        0,
+        0.52,
+        4.0
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "side_hall_floor",
+      "kind": "box",
+      "size": [
+        3.6,
+        0.1,
+        3.2
+      ],
+      "position": [
+        3.2,
+        -0.05,
+        -1.2
+      ],
+      "color": "wood",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "side_hall_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        3.2
+      ],
+      "position": [
+        5.0,
+        0.57,
+        -1.2
+      ],
+      "color": "plaster",
+      "role": "blocking",
+      "part": "wall"
+    },
+    {
+      "id": "long_window",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.6,
+        1.4
+      ],
+      "position": [
+        -1.5,
+        1.7,
+        1.4
+      ],
+      "color": "glass",
+      "role": "blocking",
+      "part": "window"
+    },
+    {
+      "id": "study_door",
+      "kind": "box",
+      "size": [
+        0.95,
+        2.1,
+        0.08
+      ],
+      "position": [
+        0.7,
+        1.05,
+        -3.9
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
+    },
+    {
+      "id": "clock_case",
+      "kind": "box",
+      "size": [
+        0.45,
+        1.9,
+        0.35
+      ],
+      "position": [
+        1.2,
+        0.95,
+        -2.6
+      ],
+      "color": "wood",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "window_sill_bottle",
+      "kind": "box",
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        -1.3,
+        1.05,
+        1.4
+      ],
+      "color": "glass",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_picture",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.04
+      ],
+      "position": [
+        1.45,
+        1.7,
+        -1.2
+      ],
+      "color": "wood_dark",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_runner",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.02,
+        3.2
+      ],
+      "position": [
+        0.0,
+        0.02,
+        0.2
+      ],
+      "color": "cloth",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_side_table",
+      "kind": "box",
+      "size": [
+        0.45,
+        0.6,
+        0.35
+      ],
+      "position": [
+        3.6,
+        0.3,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "light_ceiling_corridor",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        0,
+        3.12,
+        0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_side_hall_floor",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        3.2,
+        2.35,
+        -1.2
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s16_player_corridor",
+      "kind": "spawn",
+      "scene_id": "V01_S16",
+      "character_id": "char_mc",
+      "label": "Meg in the study corridor",
+      "position": [
+        0.1,
+        0.0,
+        2.4
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s16_clara_window",
+      "kind": "stand",
+      "scene_id": "V01_S16",
+      "character_id": "char_clara",
+      "label": "Clara at the corridor window",
+      "position": [
+        -0.8,
+        0.0,
+        1.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v01_s16_player_aside",
+      "kind": "stand",
+      "scene_id": "V01_S16",
+      "character_id": "char_mc",
+      "label": "Meg steps aside by the clock",
+      "position": [
+        0.7,
+        0.0,
+        -1.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s16_lestrade_hall",
+      "kind": "stand",
+      "scene_id": "V01_S16",
+      "character_id": "char_lestrade",
+      "label": "Lestrade comes in from the side hall",
+      "position": [
+        2.6,
+        0.0,
+        -1.0
+      ],
+      "yaw": -90
+    },
+    {
+      "id": "exit_lestrade_corridor_study_door",
+      "kind": "exit",
+      "label": "Study door",
+      "position": [
+        0.0,
+        0.0,
+        -3.85
+      ],
+      "yaw": 0
+    }
+  ]
+}

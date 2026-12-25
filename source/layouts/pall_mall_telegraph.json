@@ -1,0 +1,426 @@
+{
+  "id": "LOC_pall_mall_telegraph",
+  "slug": "pall_mall_telegraph",
+  "title": "Pall Mall telegraph colonnade and club-side rain canopy",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S08. Meg leaves the telegraph door, Mycroft under the umbrella, Charlotte in the colonnade, then the far canopy.",
+  "modules": [
+    {
+      "id": "floor_street",
+      "kind": "box",
+      "size": [
+        16.0,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        6.0
+      ],
+      "color": "wet",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "telegraph_front_l",
+      "kind": "box",
+      "size": [
+        2.55,
+        5.6,
+        0.35
+      ],
+      "position": [
+        -5.125,
+        2.8,
+        3.4
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "mass"
+    },
+    {
+      "id": "telegraph_front_r",
+      "kind": "box",
+      "size": [
+        2.55,
+        5.6,
+        0.35
+      ],
+      "position": [
+        -1.275,
+        2.8,
+        3.4
+      ],
+      "color": "brick",
+      "role": "blocking",
+      "part": "mass"
+    },
+    {
+      "id": "telegraph_door",
+      "kind": "box",
+      "size": [
+        1.2,
+        2.3,
+        0.08
+      ],
+      "position": [
+        -2.35,
+        1.15,
+        3.62
+      ],
+      "color": "wood",
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
+    },
+    {
+      "id": "colonnade_floor",
+      "kind": "box",
+      "size": [
+        6.4,
+        0.1,
+        2.2
+      ],
+      "position": [
+        -3.2,
+        -0.02,
+        4.6
+      ],
+      "color": "stone",
+      "role": "walkable",
+      "part": "floor"
+    },
+    {
+      "id": "column_a",
+      "kind": "box",
+      "size": [
+        0.35,
+        3.2,
+        0.35
+      ],
+      "position": [
+        -5.6,
+        1.6,
+        5.4
+      ],
+      "color": "stone",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "column_b",
+      "kind": "box",
+      "size": [
+        0.35,
+        3.2,
+        0.35
+      ],
+      "position": [
+        -0.8,
+        1.6,
+        5.4
+      ],
+      "color": "stone",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "club_front",
+      "kind": "box",
+      "size": [
+        6.0,
+        6.2,
+        0.35
+      ],
+      "position": [
+        4.4,
+        3.1,
+        3.2
+      ],
+      "color": "brick_dark",
+      "role": "blocking",
+      "part": "mass"
+    },
+    {
+      "id": "club_steps",
+      "kind": "box",
+      "size": [
+        2.2,
+        0.18,
+        0.8
+      ],
+      "position": [
+        4.4,
+        0.09,
+        3.7
+      ],
+      "color": "stone",
+      "role": "walkable",
+      "part": "step"
+    },
+    {
+      "id": "rain_canopy",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        2.4
+      ],
+      "position": [
+        4.2,
+        2.6,
+        6.2
+      ],
+      "color": "cloth",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "canopy_post_l",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        0.1
+      ],
+      "position": [
+        2.4,
+        1.25,
+        7.1
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "canopy_post_r",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        0.1
+      ],
+      "position": [
+        6.0,
+        1.25,
+        7.1
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_telegraph_sign",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.28,
+        0.06
+      ],
+      "position": [
+        -3.2,
+        2.7,
+        3.6
+      ],
+      "color": "lamp",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_umbrella_stand",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.55,
+        0.22
+      ],
+      "position": [
+        -4.6,
+        0.28,
+        4.3
+      ],
+      "color": "iron",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "prop_club_plaque",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.22,
+        0.05
+      ],
+      "position": [
+        4.4,
+        2.4,
+        3.4
+      ],
+      "color": "stone",
+      "role": "blocking",
+      "part": "prop"
+    },
+    {
+      "id": "light_floor_street",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_floor_street_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.48,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    },
+    {
+      "id": "light_colonnade_floor",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        -3.2,
+        2.38,
+        4.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "blocking",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      },
+      "part": "light"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s08_player_telegraph_door",
+      "kind": "spawn",
+      "scene_id": "V01_S08",
+      "character_id": "char_mc",
+      "label": "Meg leaves the telegraph door",
+      "position": [
+        -3.2,
+        0.0,
+        4.3
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v01_s08_mycroft_column",
+      "kind": "stand",
+      "scene_id": "V01_S08",
+      "character_id": "char_mycroft",
+      "label": "Mycroft stops by the colonnade column",
+      "position": [
+        -1.2,
+        0.0,
+        5.0
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s08_charlotte_colonnade",
+      "kind": "stand",
+      "scene_id": "V01_S08",
+      "character_id": "char_charlotte",
+      "label": "Charlotte steps into the colonnade",
+      "position": [
+        -4.4,
+        0.0,
+        4.8
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "stand_v01_s08_player_canopy",
+      "kind": "stand",
+      "scene_id": "V01_S08",
+      "character_id": "char_mc",
+      "label": "Meg under the rain canopy",
+      "position": [
+        3.6,
+        0.0,
+        6.4
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s08_mycroft_canopy",
+      "kind": "stand",
+      "scene_id": "V01_S08",
+      "character_id": "char_mycroft",
+      "label": "Mycroft under the canopy",
+      "position": [
+        4.6,
+        0.0,
+        6.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s08_charlotte_canopy",
+      "kind": "stand",
+      "scene_id": "V01_S08",
+      "character_id": "char_charlotte",
+      "label": "Charlotte at the canopy edge",
+      "position": [
+        2.8,
+        0.0,
+        6.8
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "exit_pall_mall_telegraph_door",
+      "kind": "exit",
+      "label": "Telegraph office door",
+      "position": [
+        -3.2,
+        0.0,
+        3.45
+      ],
+      "yaw": 0
+    }
+  ]
+}
