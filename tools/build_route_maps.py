@@ -22,6 +22,7 @@ from gltf_export import (  # noqa: E402
     transform_mesh,
     write_obj,
 )
+from route_lights import lights_for  # noqa: E402
 from route_props import props_for  # noqa: E402
 from route_places import (  # noqa: E402
     NEW_CHARACTERS,
@@ -103,6 +104,16 @@ def build_map(layout, out_glb, out_obj):
             {"module_id": module["id"], "editable": True, "role": module.get("role", "blockout")},
         )
         named.append((module["id"], mesh))
+    lights = layout.get("lights") or []
+    if lights:
+        scene.asset_extras["lighting"] = lights[0].get("mood", "day")
+    for light in lights:
+        scene.add_light(
+            light["id"],
+            light["position"],
+            light,
+            {"kind": "light", "lighting_mood": light.get("mood", "day"), "light_id": light["id"]},
+        )
     marker_ids = []
     for marker in layout["markers"]:
         scene.add_empty(
@@ -1149,6 +1160,7 @@ def main():
             "notes": f"Route blockout. Scenes: {', '.join(place['scenes'])}.",
             "modules": modules,
             "markers": markers,
+            "lights": lights_for(place["slug"], modules),
         }
         write_json(os.path.join(ROOT, "source", "layouts", f"{place['slug']}.json"), layout)
         layouts.append(layout)

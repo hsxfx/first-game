@@ -78,6 +78,33 @@ function loadGltf(url) {
   return new Promise((resolve, reject) => loader.load(url, resolve, undefined, reject));
 }
 
+function applyMapLighting(mapScene) {
+  let mood = null;
+  let hasLight = false;
+  mapScene.traverse((obj) => {
+    if (obj.isLight) hasLight = true;
+    if (obj.userData && obj.userData.lighting_mood) mood = obj.userData.lighting_mood;
+  });
+  if (!hasLight) {
+    hemi.intensity = 0.85;
+    key.intensity = 1.15;
+    scene.background.set(0x1a1816);
+    scene.fog.color.set(0x1a1816);
+    return;
+  }
+  if (mood === "night") {
+    hemi.intensity = 0.14;
+    key.intensity = 0.05;
+    scene.background.set(0x0b1016);
+    scene.fog.color.set(0x0b1016);
+    return;
+  }
+  hemi.intensity = 0.38;
+  key.intensity = 0.22;
+  scene.background.set(0x1a1816);
+  scene.fog.color.set(0x1a1816);
+}
+
 function clearRoot() {
   while (root.children.length) {
     const child = root.children.pop();
@@ -126,6 +153,7 @@ async function showScene(sceneId, beatId) {
   clearRoot();
   const mapGltf = await loadGltf("../" + currentScene.map);
   root.add(mapGltf.scene);
+  applyMapLighting(mapGltf.scene);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers

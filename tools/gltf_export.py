@@ -113,6 +113,8 @@ class GltfScene:
         self.buffers_bin = bytearray()
         self.buffer_views: list[dict] = []
         self.accessors: list[dict] = []
+        self.lights: list[dict] = []
+        self.asset_extras: dict = {"license": "MIT", "units": "meters", "up": "Y"}
 
     def material(self, color: Iterable[float], name: str = "") -> int:
         rgba = tuple(float(c) for c in color)
@@ -206,6 +208,27 @@ class GltfScene:
         self.nodes.append(node)
         return len(self.nodes) - 1
 
+    def add_light(self, name: str, translation, light: dict, extras: dict | None = None) -> int:
+        light_index = len(self.lights)
+        entry = {
+            "name": name,
+            "type": light["type"],
+            "color": [float(c) for c in light["color"]],
+            "intensity": float(light["intensity"]),
+        }
+        if light.get("range") is not None:
+            entry["range"] = float(light["range"])
+        self.lights.append(entry)
+        node = {
+            "name": name,
+            "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
+            "extensions": {"KHR_lights_punctual": {"light": light_index}},
+        }
+        if extras:
+            node["extras"] = extras
+        self.nodes.append(node)
+        return len(self.nodes) - 1
+
     def add_empty(self, name: str, translation, extras: dict | None = None, yaw_deg: float = 0.0) -> int:
         yaw = math.radians(yaw_deg)
         node = {
@@ -223,7 +246,7 @@ class GltfScene:
             "asset": {
                 "version": "2.0",
                 "generator": "first-game original blockout exporter",
-                "extras": {"license": "MIT", "units": "meters", "up": "Y"},
+                "extras": dict(self.asset_extras),
             },
             "scene": 0,
             "scenes": [{"name": self.name, "nodes": list(range(len(self.nodes)))}],
@@ -234,6 +257,9 @@ class GltfScene:
             "bufferViews": self.buffer_views,
             "buffers": [{"byteLength": len(self.buffers_bin)}],
         }
+        if self.lights:
+            gltf["extensionsUsed"] = ["KHR_lights_punctual"]
+            gltf["extensions"] = {"KHR_lights_punctual": {"lights": self.lights}}
         json_bytes = _pad4(json.dumps(gltf, separators=(",", ":")).encode("utf-8"), b" ")
         bin_bytes = _pad4(bytes(self.buffers_bin), b"\x00")
         total = 12 + 8 + len(json_bytes) + 8 + len(bin_bytes)
