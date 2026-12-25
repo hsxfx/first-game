@@ -584,8 +584,8 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     scene.nodes.append(holder)
 
 
-def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
-    """Cover a placed prop with the room oak so its top and legs read as wood."""
+def dress_prop_material(scene: Scene, holder_name: str, material: int) -> None:
+    """Cover a placed prop with a room material so the mesh reads as that finish."""
     holder = next(node for node in scene.nodes if node.get("name") == holder_name)
     stack = list(holder.get("children") or [])
     while stack:
@@ -594,9 +594,14 @@ def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
         if "mesh" not in node:
             continue
         for prim in scene.meshes[node["mesh"]]["primitives"]:
-            prim["material"] = wood_material
+            prim["material"] = material
             prim["attributes"].pop("COLOR_0", None)
             prim["attributes"].pop("COLOR_1", None)
+
+
+def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
+    """Cover a placed prop with the room oak so its top and legs read as wood."""
+    dress_prop_material(scene, holder_name, wood_material)
 
 
 def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
@@ -1645,6 +1650,8 @@ def dress(slug: str) -> None:
         dress_prop_wood(scene, "parlor_tea_table", mats["wood"])
         # The wall table by the bookcase is the school-desk mesh: wood top, dark metal legs.
         dress_prop_wood(scene, "parlor_desk", mats["wood"])
+        # Sofa_01 ships a pale gray cloth that reads as a flat panel in the parlor.
+        dress_prop_material(scene, "parlor_sofa", mats["leather"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],
