@@ -454,6 +454,8 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["hall_mortar"] = scene.material_pbr("hall_mortar", (0.42, 0.34, 0.28), roughness=0.96, emissive=(0.10, 0.07, 0.05), double_sided=True)
     # Inner face of the back-door right jamb turns away from the key and the camera fill.
     mats["hall_wood"] = scene.material_pbr("hall_wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.20, 0.12, 0.06), emissive_texture=wood[0], double_sided=True)
+    # The yard wall edge beside that jamb also turns away from the key. Light only that return.
+    mats["yard_edge_brick"] = scene.material_pbr("yard_edge_brick", (1.05, 0.94, 0.84), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(1.15, 0.68, 0.42), emissive_texture=brick[0], double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
     mats["wood"] = scene.material_pbr("wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, double_sided=True)
     mats["wood_floor"] = scene.material_pbr("wood_floor", (1, 1, 1), texture=floor[0], normal=floor[1], rough_tex=floor[2], roughness=1, double_sided=True)
@@ -1460,6 +1462,13 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
     add_box(
         scene, "back_door_jamb_r_seam", (0.046, 2.20, 0.078),
         (0.899, 1.10, -7.372), 0, mats["brick"],
+        {"part": "wall", "dressed_trim": True, "module_id": "wall_yard_back_r"},
+    )
+    # The wall edge at x=0.85 stands in front of the jamb and reads as a black line.
+    # Cover only that return so the wood frame meets the yard brick.
+    add_box(
+        scene, "back_door_jamb_r_edge", (0.012, 2.24, 0.016),
+        (0.851, 1.08, -7.404), 0, mats["yard_edge_brick"],
         {"part": "wall", "dressed_trim": True, "module_id": "wall_yard_back_r"},
     )
     # The right jamb's inner face is the black strip beside the frame. Light only that return
