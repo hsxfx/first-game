@@ -89,6 +89,7 @@ HIDE = {
         "yard_gate_lintel",
         "yard_name_block",
         "prop_yard_sign",
+        "notice_board",
         "light_floor_yard",
         "light_passage_floor",
         "light_floor_alley",
