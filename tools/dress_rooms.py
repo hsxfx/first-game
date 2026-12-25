@@ -1339,6 +1339,197 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+BAKER_LAMP_CUBES = {
+    "light_ceiling_parlor",
+    "light_floor_street",
+    "light_floor_street_far",
+    "light_floor_hall",
+    "prop_gas_lamp_parlor",
+}
+
+
+def add_baker_piece(scene: Scene, name: str, kind: str, size, pos, yaw: float, material: int, extras=None) -> None:
+    if kind == "cylinder":
+        arrays = cylinder_arrays(size[0], size[1], segments=16)
+    else:
+        arrays = box_arrays(*size, tile=0.35)
+    positions, normals = transform(arrays[0], arrays[1], pos, yaw)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def baker_light_extras(module_id: str, kind: str, intensity: float, distance: float) -> dict:
+    return {
+        "module_id": module_id,
+        "editable": True,
+        "role": "blocking",
+        "part": "light",
+        "kind": "light",
+        "light_kind": kind,
+        "intensity": intensity,
+        "distance": distance,
+        "color": [1.0, 0.82, 0.48],
+    }
+
+
+def add_wall_lantern(scene: Scene, name: str, pos, yaw: float, mats: dict, extras: dict) -> None:
+    """Brass wall lantern about 0.42 m tall. Local +Z faces out from the wall."""
+    x, y, z = pos
+    rad = math.radians(yaw)
+    ox, oz = math.sin(rad), math.cos(rad)
+
+    def along(dist):
+        return (x + ox * dist, z + oz * dist)
+
+    add_baker_piece(scene, f"{name}_plate", "box", (0.14, 0.34, 0.025), (x, y, z), yaw, mats["brass"])
+    ax, az = along(0.08)
+    add_baker_piece(scene, f"{name}_arm", "box", (0.035, 0.035, 0.14), (ax, y + 0.10, az), yaw, mats["brass"])
+    gx, gz = along(0.18)
+    add_baker_piece(scene, f"{name}_hood", "cylinder", (0.11, 0.035), (gx, y + 0.20, gz), yaw, mats["brass"])
+    add_baker_piece(scene, f"{name}_cup", "cylinder", (0.09, 0.03), (gx, y - 0.16, gz), yaw, mats["brass"])
+    add_baker_piece(
+        scene,
+        name,
+        "cylinder",
+        (0.075, 0.30),
+        (gx, y + 0.02, gz),
+        yaw,
+        mats["lamp_glass"],
+        extras,
+    )
+    for i, (sx, sz) in enumerate(((-0.07, -0.07), (0.07, -0.07), (-0.07, 0.07), (0.07, 0.07))):
+        # Corner posts in lantern space, then rotated by yaw.
+        px = gx + sx * math.cos(rad) + sz * math.sin(rad)
+        pz = gz - sx * math.sin(rad) + sz * math.cos(rad)
+        add_baker_piece(scene, f"{name}_post_{i}", "box", (0.012, 0.30, 0.012), (px, y + 0.02, pz), yaw, mats["brass"])
+
+
+def add_ceiling_lamp(scene: Scene, name: str, ceiling_y: float, x: float, z: float, mats: dict, extras: dict) -> None:
+    add_baker_piece(scene, f"{name}_rose", "cylinder", (0.11, 0.03), (x, ceiling_y - 0.02, z), 0, mats["brass"])
+    add_baker_piece(scene, f"{name}_stem", "cylinder", (0.016, 0.36), (x, ceiling_y - 0.21, z), 0, mats["brass"])
+    add_baker_piece(scene, f"{name}_cap", "cylinder", (0.20, 0.04), (x, ceiling_y - 0.41, z), 0, mats["brass"])
+    add_baker_piece(
+        scene,
+        name,
+        "cylinder",
+        (0.18, 0.16),
+        (x, ceiling_y - 0.51, z),
+        0,
+        mats["lamp_glass"],
+        extras,
+    )
+    add_baker_piece(scene, f"{name}_rim", "cylinder", (0.21, 0.03), (x, ceiling_y - 0.60, z), 0, mats["brass"])
+
+
+def add_baker_lamps(scene: Scene, mats: dict) -> None:
+    """Replace the 221B lamp cubes with fixtures that carry the room lights."""
+    mats["lamp_glass"] = scene.material_pbr(
+        "lamp_glass",
+        (0.96, 0.74, 0.38),
+        roughness=0.22,
+        emissive=(0.92, 0.58, 0.20),
+        double_sided=True,
+    )
+    # Doorway lanterns sit on the facade, clear of the open leaf and the steps.
+    add_wall_lantern(
+        scene,
+        "light_floor_street",
+        (-0.92, 2.12, 2.60),
+        0,
+        mats,
+        baker_light_extras("light_floor_street", "window", 5.5, 7.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_floor_street_far",
+        (0.92, 2.12, 2.60),
+        0,
+        mats,
+        baker_light_extras("light_floor_street_far", "window", 5.5, 7.0),
+    )
+    # Hall sconces light the passage walls at standing height.
+    add_wall_lantern(
+        scene,
+        "light_floor_hall",
+        (-1.90, 2.12, -0.35),
+        90,
+        mats,
+        baker_light_extras("light_floor_hall", "window", 5.2, 7.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_hall_east",
+        (1.90, 2.12, 0.55),
+        -90,
+        mats,
+        baker_light_extras("light_hall_east", "window", 4.6, 6.5),
+    )
+    # Landing lantern faces the stair head, below the parlor door lintel.
+    add_wall_lantern(
+        scene,
+        "light_landing",
+        (-1.15, 4.18, -4.28),
+        180,
+        mats,
+        baker_light_extras("light_landing", "window", 12.0, 7.0),
+    )
+    # Upper-wall sconces keep the parlor plaster from falling into a dark grid.
+    add_wall_lantern(
+        scene,
+        "light_parlor_west",
+        (-3.50, 5.22, -7.2),
+        90,
+        mats,
+        baker_light_extras("light_parlor_west", "window", 14.0, 8.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_east",
+        (3.50, 5.22, -7.0),
+        -90,
+        mats,
+        baker_light_extras("light_parlor_east", "window", 14.0, 8.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_east_back",
+        (3.50, 5.22, -9.3),
+        -90,
+        mats,
+        baker_light_extras("light_parlor_east_back", "window", 12.0, 7.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_west_hearth",
+        (-3.50, 5.18, -8.8),
+        90,
+        mats,
+        baker_light_extras("light_parlor_west_hearth", "window", 12.0, 7.0),
+    )
+    add_ceiling_lamp(
+        scene,
+        "light_ceiling_parlor",
+        6.10,
+        0.0,
+        -7.2,
+        mats,
+        baker_light_extras("light_ceiling_parlor", "ceiling", 26.0, 11.0),
+    )
+    # Bookcase lamp replaces the pale cube that sat above the shelf.
+    append_gltf(
+        scene,
+        MODELS / "vintage_oil_lamp",
+        "prop_gas_lamp_parlor",
+        (2.52, 4.18, -6.42),
+        0,
+        (0.42, 0.42, 0.42),
+    )
+    scene.add_empty(
+        "light_bookcase",
+        (2.52, 4.42, -6.42),
+        baker_light_extras("prop_gas_lamp_parlor", "window", 10.0, 6.0),
+    )
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
@@ -1346,6 +1537,8 @@ def dress(slug: str) -> None:
     hidden = HIDE[slug]
     for module in layout["modules"]:
         if module["id"] in hidden:
+            continue
+        if slug == "baker_street_221b" and module["id"] in BAKER_LAMP_CUBES:
             continue
         if module.get("part") == "step" and str(module["id"]).startswith("stair"):
             continue
@@ -1383,6 +1576,7 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
+        add_baker_lamps(scene, mats)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
     for item in PLACEMENTS[slug]:

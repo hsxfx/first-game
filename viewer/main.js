@@ -31,9 +31,10 @@ const fill = new THREE.DirectionalLight(0xd5deea, 0.0);
 fill.position.set(-5, 4, -3);
 scene.add(fill, fill.target);
 
-function applyRoomLights(mapScene, night, dressed) {
+function applyRoomLights(mapScene, night, dressed, mapPath) {
   if (dressed) {
-    // One key and one fill. Point lamps stay in the mesh but do not add light.
+    // Whitechapel and Scotland Yard keep one key and one fill.
+    // 221B fixtures carry their own point lights onto the nearby walls.
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = night ? 1.05 : 1.18;
     scene.fog.near = 40;
@@ -44,6 +45,38 @@ function applyRoomLights(mapScene, night, dressed) {
     key.position.set(4.5, 7.5, 3.2);
     fill.intensity = night ? 0.7 : 1.05;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    if (mapPath === "assets/maps/baker_street_221b.glb") {
+      renderer.toneMappingExposure = night ? 1.12 : 1.28;
+      key.intensity = night ? 0.55 : 0.72;
+      fill.intensity = night ? 0.28 : 0.40;
+      hemi.intensity = night ? 0.16 : 0.28;
+      mapScene.updateMatrixWorld(true);
+      mapScene.traverse((obj) => {
+        const extras = obj.userData || {};
+        if (extras.kind !== "light") return;
+        const color = extras.color || [1, 0.84, 0.48];
+        const intensity = (extras.intensity || 1.6) * (night ? 0.55 : 1);
+        const distance = extras.distance || 8;
+        const lamp = new THREE.PointLight(
+          new THREE.Color(color[0], color[1], color[2]),
+          intensity,
+          distance,
+          1.35
+        );
+        // Dressed fixture meshes are baked in world space, so the node origin is not the lamp.
+        const world = new THREE.Vector3();
+        if (obj.isMesh && obj.geometry) {
+          obj.geometry.computeBoundingBox();
+          obj.geometry.boundingBox.getCenter(world);
+          obj.localToWorld(world);
+        } else {
+          obj.getWorldPosition(world);
+        }
+        obj.worldToLocal(world);
+        lamp.position.copy(world);
+        obj.add(lamp);
+      });
+    }
     return;
   }
   renderer.toneMapping = THREE.NoToneMapping;
@@ -203,7 +236,7 @@ async function showScene(sceneId, beatId) {
   root.add(mapGltf.scene);
   const night = String(currentScene.location_id || "").includes("night");
   const dressed = DRESSED_MAPS.has(currentScene.map);
-  applyRoomLights(mapGltf.scene, night, dressed);
+  applyRoomLights(mapGltf.scene, night, dressed, currentScene.map);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers
