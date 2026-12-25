@@ -11,6 +11,7 @@ import json
 import math
 import os
 import struct
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -642,7 +643,99 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
     del brass
 
 
-def add_closed_stairs(scene: Scene, modules: list[dict], wood: int, stone: int) -> None:
+def add_stair_cheek(scene: Scene, name: str, x0: float, x1: float, profile: list[tuple[float, float]], material: int, extras=None) -> None:
+    """Extrude a YZ side profile across X so the stair flank is one board."""
+    if x1 < x0:
+        x0, x1 = x1, x0
+    positions, normals, uvs, indices = [], [], [], []
+
+    def add_face(corners, normal, uv_corners):
+        ax, ay, az = corners[0]
+        bx, by, bz = corners[1]
+        cx, cy, cz = corners[2]
+        ux, uy, uz = bx - ax, by - ay, bz - az
+        vx, vy, vz = cx - ax, cy - ay, cz - az
+        gx, gy, gz = uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx
+        if gx * normal[0] + gy * normal[1] + gz * normal[2] < 0:
+            corners = list(reversed(corners))
+            uv_corners = list(reversed(uv_corners))
+        base = len(positions) // 3
+        for corner, tex in zip(corners, uv_corners):
+            positions.extend(corner)
+            normals.extend(normal)
+            uvs.extend(tex)
+        for i in range(1, len(corners) - 1):
+            indices.extend((base, base + i, base + i + 1))
+
+    # Outer and inner faces. Profile runs around the board, (z, y).
+    outer = [(x1, y, z) for z, y in profile]
+    inner = [(x0, y, z) for z, y in reversed(profile)]
+    z_min = min(z for z, _ in profile)
+    y_min = min(y for _, y in profile)
+
+    def side_uv(points):
+        return [((z - z_min) / 1.2, (y - y_min) / 1.2) for _, y, z in points]
+
+    add_face(outer, (1, 0, 0), side_uv(outer))
+    add_face(inner, (-1, 0, 0), side_uv(inner))
+    count = len(profile)
+    for i in range(count):
+        z_a, y_a = profile[i]
+        z_b, y_b = profile[(i + 1) % count]
+        edge = math.hypot(z_b - z_a, y_b - y_a) or 1.0
+        # Outward normal in the YZ plane, then corrected if the profile is clockwise.
+        ny, nz = (z_b - z_a) / edge, -(y_b - y_a) / edge
+        corners = [(x0, y_a, z_a), (x1, y_a, z_a), (x1, y_b, z_b), (x0, y_b, z_b)]
+        uv = [(0, 0), ((x1 - x0) / 1.2, 0), ((x1 - x0) / 1.2, edge / 1.2), (0, edge / 1.2)]
+        add_face(corners, (0, ny, nz), uv)
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def dressed_tread_top(step: dict) -> float:
+    """Top of the dressed tread box placed in add_closed_stairs."""
+    layout_top = step["position"][1] + step["size"][1] / 2.0
+    return layout_top + 0.012 + 0.045 / 2.0
+
+
+def dressed_tread_span(step: dict, direction: float) -> tuple[float, float]:
+    depth = step["size"][2]
+    center = step["position"][2] + direction * 0.01
+    half = (depth + 0.04) / 2.0
+    return center - half, center + half
+
+
+def closed_stair_profile(steps: list[dict], direction: float) -> list[tuple[float, float]]:
+    """Side board from the hall floor up past every dressed tread end.
+
+    The top follows the nosing line, then stays level across the last tread.
+    A line drawn only to the back of the run lags below the upper nosings
+    and leaves the flank reading as stacked treads.
+    """
+    first, last = steps[0], steps[-1]
+    first_lo, first_hi = dressed_tread_span(first, direction)
+    last_lo, last_hi = dressed_tread_span(last, direction)
+    if direction > 0:
+        z_front = first_lo - 0.02
+        z_nose = last_lo
+        z_back = last_hi + 0.02
+    else:
+        z_front = first_hi + 0.02
+        z_nose = last_hi
+        z_back = last_lo - 0.02
+    lip = 0.03
+    y_front = dressed_tread_top(first) + lip
+    y_back = dressed_tread_top(last) + lip
+    floor_y = 0.0
+    return [
+        (z_front, floor_y),
+        (z_back, floor_y),
+        (z_back, y_back),
+        (z_nose, y_back),
+        (z_front, y_front),
+    ]
+
+
+def add_closed_stairs(scene: Scene, modules: list[dict], wood: int, stone: int, slug: str = "") -> None:
     extras = {"part": "stair_trim", "dressed_trim": True}
     for index, steps in enumerate(stair_runs(modules)):
         first, last = steps[0], steps[-1]
@@ -686,31 +779,55 @@ def add_closed_stairs(scene: Scene, modules: list[dict], wood: int, stone: int) 
         slope = math.degrees(math.atan2(rise, run))
         length = math.hypot(run, rise)
         pitch = -slope if direction > 0 else slope
-        # Outer cheeks sit outside the treads and cover every step end.
-        cheek_h = 0.78
-        cheek_t = 0.12
-        for side, dx in (("l", -width / 2.0 - cheek_t / 2.0), ("r", width / 2.0 + cheek_t / 2.0)):
-            add_box(
+        if slug == "baker_street_221b":
+            # Closed cheeks cover the tread ends. A low stringer leaves the side reading as stacked treads.
+            profile = closed_stair_profile(steps, direction)
+            tread_half = (width - 0.02) / 2.0
+            cheek_t = 0.11
+            add_stair_cheek(
                 scene,
-                f"stair_stringer_{index}_{side}",
-                (cheek_t, cheek_h, length + 0.08),
-                (x + dx, (y0 + y1) / 2.0 - 0.02, (z0 + z1) / 2.0),
-                0,
+                f"stair_stringer_{index}_l",
+                x - tread_half - cheek_t,
+                x - tread_half + 0.012,
+                profile,
                 wood,
                 extras,
-                pitch=pitch,
             )
-            # Lower skirt closes the triangle under the stair so the side is a board, not a sawtooth.
-            add_box(
+            add_stair_cheek(
                 scene,
-                f"stair_skirt_{index}_{side}",
-                (cheek_t * 0.85, 0.22, length + 0.02),
-                (x + dx, (y0 + y1) / 2.0 - 0.28, (z0 + z1) / 2.0),
-                0,
+                f"stair_stringer_{index}_r",
+                x + tread_half - 0.012,
+                x + tread_half + cheek_t,
+                profile,
                 wood,
                 extras,
-                pitch=pitch,
             )
+        else:
+            # Outer cheeks sit outside the treads and cover every step end.
+            cheek_h = 0.78
+            cheek_t = 0.12
+            for side, dx in (("l", -width / 2.0 - cheek_t / 2.0), ("r", width / 2.0 + cheek_t / 2.0)):
+                add_box(
+                    scene,
+                    f"stair_stringer_{index}_{side}",
+                    (cheek_t, cheek_h, length + 0.08),
+                    (x + dx, (y0 + y1) / 2.0 - 0.02, (z0 + z1) / 2.0),
+                    0,
+                    wood,
+                    extras,
+                    pitch=pitch,
+                )
+                # Lower skirt closes the triangle under the stair so the side is a board, not a sawtooth.
+                add_box(
+                    scene,
+                    f"stair_skirt_{index}_{side}",
+                    (cheek_t * 0.85, 0.22, length + 0.02),
+                    (x + dx, (y0 + y1) / 2.0 - 0.28, (z0 + z1) / 2.0),
+                    0,
+                    wood,
+                    extras,
+                    pitch=pitch,
+                )
         add_box(
             scene,
             f"stair_soffit_{index}",
@@ -1108,7 +1225,7 @@ def dress(slug: str) -> None:
     by_id = {module["id"]: module for module in layout["modules"]}
     for door_id in DOOR_LEAVES[slug]:
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
-    add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"])
+    add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
     elif slug == "baker_street_221b":
@@ -1167,7 +1284,10 @@ def dress(slug: str) -> None:
 
 
 def main() -> None:
-    for slug in FINISHED:
+    slugs = sys.argv[1:] or list(FINISHED)
+    for slug in slugs:
+        if slug not in FINISHED:
+            raise SystemExit(f"unknown finished room {slug}")
         dress(slug)
 
 
