@@ -671,6 +671,16 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
         frame["yaw"] = 0
         yaw = 0
         px, py, pz = frame["position"]
+    elif module["id"] == "study_door":
+        # The layout leaf stands edge-on, so its head reads as a cube on the near lintel
+        # and the hall opens past it into the void. Face the leaf across the far end.
+        frame = dict(module)
+        frame["position"] = [0.20, py, -10.92]
+        frame["yaw"] = 0
+        yaw = 0
+        px, py, pz = frame["position"]
+        leaf_pos = (px, py - sy / 2.0, pz)
+        leaf_yaw = 0
     append_gltf(
         scene,
         QUATERNIUS / "door_paneled",
@@ -1315,6 +1325,67 @@ def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
         add_box(scene, f"{wall_id}_coping", (sx + 0.06, 0.08, sz + 0.08), (px, top + 0.02, pz), 0, stone, extras)
 
 
+def add_back_door_closure(scene: Scene, mats: dict) -> None:
+    """Close the Lestrade back doorway so the hall beyond reads as a room.
+
+    The back-wall gap above the door head is filled with brick, the hall gets a
+    ceiling, and the far end is a plaster wall with the study door set into it.
+    The swung back-door leaf, lamps, and duty desk stay where they are.
+    """
+    extras = {"part": "masonry", "dressed_trim": True}
+    brick, mortar, stone, plaster = mats["brick"], mats["mortar"], mats["stone_brick"], mats["plaster"]
+    # Opening between wall_yard_back_l and wall_yard_back_r, above the door head.
+    gap_x0, gap_x1 = -0.37, 0.87
+    gap_len = gap_x1 - gap_x0
+    gap_cx = (gap_x0 + gap_x1) / 2.0
+    head_top, wall_top = 2.22, 3.18
+    add_box(
+        scene,
+        "back_door_lintel_mass",
+        (gap_len, wall_top - head_top, 0.20),
+        (gap_cx, (head_top + wall_top) / 2.0, -7.50),
+        0,
+        mortar,
+        extras,
+    )
+    for side, face in (("yard", -7.36), ("hall", -7.64)):
+        _course_face(
+            scene,
+            f"back_door_lintel_brick_{side}",
+            False,
+            face,
+            gap_cx,
+            gap_len,
+            head_top,
+            wall_top,
+            0.36,
+            0.15,
+            0.055,
+            (brick,),
+            [],
+            extras,
+        )
+    add_box(scene, "back_door_lintel_coping", (gap_len + 0.08, 0.08, 0.28), (gap_cx, 3.22, -7.50), 0, stone, extras)
+
+    hall = {"part": "wall", "dressed_trim": True}
+    # Far wall overlaps both passage walls so the hall corners do not open onto the void.
+    far_x0, far_x1 = -1.02, 1.42
+    far_len = far_x1 - far_x0
+    far_cx = (far_x0 + far_x1) / 2.0
+    add_box(scene, "passage_far_wall", (far_len, 2.80, 0.18), (far_cx, 1.40, -11.10), 0, mortar, hall)
+    _course_face(
+        scene, "passage_far_dado", False, -10.98, far_cx, far_len,
+        0.02, 1.46, 0.42, 0.22, 0.06, (stone,), [], hall,
+    )
+    add_box(scene, "passage_far_rail", (far_len - 0.04, 0.08, 0.08), (far_cx, 1.50, -10.97), 0, stone, hall)
+    _course_face(
+        scene, "passage_far_upper", False, -10.98, far_cx, far_len,
+        1.54, 2.76, 0.46, 0.24, 0.055, (plaster,), [], hall,
+    )
+    # Ceiling stays named ceiling_* so the dressed viewer keeps it visible.
+    add_box(scene, "ceiling_passage", (2.28, 0.08, 3.50), (0.20, 2.74, -9.30), 0, plaster, {"part": "ceiling", "dressed_trim": True})
+
+
 _BOOK_MESHES: dict[int, list[int]] = {}
 
 
@@ -1488,6 +1559,7 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
+        add_back_door_closure(scene, mats)
         add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
