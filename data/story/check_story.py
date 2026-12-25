@@ -11,7 +11,9 @@ an unlisted flag write, or an effects.json row with no scene or node is
 missing from flag_gaps.json. Also fails when play_stops.json does not match
 gaps.json and flag_gaps.json. Also fails when a scene condition is missing
 from conditions.json, or when a conditions.json row does not match the scene
-file.
+file. Also fails when a scene link is missing from links.json, when a
+links.json row does not match the scene file, or when a link target names a
+scene with no scene file and that scene is not in gaps.json or play_stops.json.
 """
 
 from __future__ import annotations
@@ -728,6 +730,118 @@ def scene_conditions() -> list[dict]:
     return rows
 
 
+def scene_links() -> list[dict]:
+    rows: list[dict] = []
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        for node in scene.get("nodes") or []:
+            if not isinstance(node, dict) or not node.get("node_id"):
+                continue
+            node_id = node.get("node_id")
+            rows.append({
+                "scene_id": scene_id,
+                "node_id": node_id,
+                "choice_id": None,
+                "link_kind": "node",
+                "next_node_id": node.get("next_node_id") if "next_node_id" in node else None,
+                "next_node_present": "next_node_id" in node,
+            })
+            for option in node.get("options") or []:
+                if not isinstance(option, dict):
+                    continue
+                rows.append({
+                    "scene_id": scene_id,
+                    "node_id": node_id,
+                    "choice_id": option.get("choice_id"),
+                    "link_kind": "choice",
+                    "next_node_id": option.get("next_node_id") if "next_node_id" in option else None,
+                    "next_node_present": "next_node_id" in option,
+                })
+        if scene.get("next_scene_id"):
+            rows.append({
+                "scene_id": scene_id,
+                "node_id": None,
+                "choice_id": None,
+                "link_kind": "scene",
+                "next_scene_id": scene.get("next_scene_id"),
+            })
+    return rows
+
+
+def link_key(row: dict) -> tuple:
+    return (
+        row.get("scene_id"),
+        row.get("node_id"),
+        row.get("choice_id"),
+        row.get("link_kind"),
+    )
+
+
+def documented_scene_ids(gaps_doc: dict, play_stops: dict) -> set[str]:
+    found: set[str] = set()
+
+    def walk(value) -> None:
+        if isinstance(value, str):
+            named = named_scene_id(value)
+            if named:
+                found.add(named)
+        elif isinstance(value, dict):
+            for item in value.values():
+                walk(item)
+        elif isinstance(value, list):
+            for item in value:
+                walk(item)
+
+    walk(gaps_doc)
+    walk(play_stops)
+    return found
+
+
+def check_links(gaps_doc: dict, failures: list[str]) -> None:
+    path = STORY / "links.json"
+    if not path.exists():
+        failures.append("links.json is missing")
+        return
+    recorded = load_json(path).get("links") or []
+    expected = scene_links()
+    recorded_map = {}
+    for row in recorded:
+        if not isinstance(row, dict):
+            failures.append("links.json has a row that is not an object")
+            continue
+        recorded_map[link_key(row)] = row
+    expected_map = {link_key(row): row for row in expected}
+    for key, row in expected_map.items():
+        stored = recorded_map.get(key)
+        if stored is None:
+            failures.append(
+                f"{row.get('scene_id')}: link {row.get('node_id')} {row.get('choice_id')} is missing from links.json"
+            )
+        elif stored != row:
+            failures.append(
+                f"{row.get('scene_id')}: links.json row {row.get('node_id')} {row.get('choice_id')} does not match the scene file"
+            )
+    for key, row in recorded_map.items():
+        if key not in expected_map:
+            failures.append(
+                f"{row.get('scene_id')}: links.json row {row.get('node_id')} {row.get('choice_id')} does not match the scene file"
+            )
+
+    play_path = STORY / "play_stops.json"
+    play_stops = load_json(play_path) if play_path.exists() else {}
+    documented = documented_scene_ids(gaps_doc, play_stops)
+    scene_ids = scene_file_ids()
+    for row in expected:
+        target = row.get("next_scene_id") if row.get("link_kind") == "scene" else row.get("next_node_id")
+        named = named_scene_id(target) if isinstance(target, str) else None
+        if row.get("link_kind") == "scene" and isinstance(target, str):
+            named = target
+        if named and named not in scene_ids and named not in documented:
+            failures.append(
+                f"{row.get('scene_id')}: link target {target} names a scene with no scene file and is missing from gaps.json and play_stops.json"
+            )
+
+
 def check_conditions(failures: list[str]) -> None:
     path = STORY / "conditions.json"
     if not path.exists():
@@ -883,6 +997,7 @@ def main() -> int:
     check_flag_gaps(effects, failures)
     check_play_stops(gaps_doc, failures)
     check_conditions(failures)
+    check_links(gaps_doc, failures)
 
     if failures:
         print(f"FAIL {len(failures)}")

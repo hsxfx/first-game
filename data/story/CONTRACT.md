@@ -22,8 +22,9 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `flag_gaps.json` — flag reads that no converted scene writes, scene flag writes that `effects.json` does not list, and `effects.json` rows whose scene or node does not exist
 - `play_stops.json` — stops the playable client should honor: a named scene with no scene file, a choice that reads a flag no source writes, and a volume or route end with no next pointer
 - `conditions.json` — every converted node or choice if-condition, copied exactly from the scene file
+- `links.json` — every converted node, its next node or choice target, and the next scene when the scene file names one
 - `scenes/<scene_id>.json` — one released scene
-- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, if a flag audit gap is missing from `flag_gaps.json`, if `play_stops.json` does not match `gaps.json` and `flag_gaps.json`, if a scene condition is missing from `conditions.json`, or if a `conditions.json` row does not match the scene file
+- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, if a flag audit gap is missing from `flag_gaps.json`, if `play_stops.json` does not match `gaps.json` and `flag_gaps.json`, if a scene condition is missing from `conditions.json`, if a `conditions.json` row does not match the scene file, if a scene link is missing from `links.json`, if a `links.json` row does not match the scene file, or if a link target names a scene with no scene file and that scene is not in `gaps.json` or `play_stops.json`
 
 ## Start
 
@@ -147,3 +148,7 @@ Each speaker with an id records whether a placeholder mesh already exists. If it
 ## Conditions
 
 `conditions.json` records every converted scene node or choice that stores an if-condition. An empty list or empty object is not an if-condition. Each row keeps the scene id, the node id, the choice id when the condition is on a choice, and the `conditions` value exactly as the scene file stores it. Dialogue text is not copied. `check_story.py` fails when a scene if-condition is missing from `conditions.json`, or when a `conditions.json` row does not match the scene file.
+
+## Links
+
+`links.json` lists every converted scene node, the next node that node names, and each choice id with the choice target the scene file stores. When a scene file names a next scene, that scene id is listed too. Dialogue text is not copied. `check_story.py` fails when a scene link is missing from `links.json`, when a `links.json` row does not match the scene file, or when a link target names a scene with no scene file and that scene is not already in `gaps.json` or `play_stops.json`.
