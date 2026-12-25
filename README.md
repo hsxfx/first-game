@@ -24,7 +24,14 @@ This repository holds original blockout geometry only. It does not include majo-
 - `assets/maps/lestrade_study.glb` — study and back stair
 - `assets/maps/diogenes_annex_parlor.glb` — Diogenes annex sitting room
 - `assets/maps/thames_south_dock_alley.glb` — pier, shed, and dock alley
-- `assets/characters/*.glb` — placeholder figures for the V01 cast
+- `assets/maps/moriarty_salon_annex.glb` — Moriarty salon annex
+- `assets/maps/briony_lodge_parlor.glb` — Briony Lodge porch and parlor
+- `assets/maps/whitechapel_apothecary_backroom.glb` — pharmacy back room and hidden door
+- `assets/maps/lestrade_study_night.glb` — Lestrade side room and rear study corridor
+- `assets/maps/southbank_dock_office.glb` — closed southbank dock office
+- `assets/maps/lestrade_parlor_night.glb` — night side parlor, porch, and upstairs bedroom
+- `assets/maps/southbank_clinic_night.glb` — night clinic back room and dispensary
+- `assets/characters/*.glb` — placeholder figures for the V01 and V02 cast
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
@@ -47,6 +54,6 @@ Edit a layout JSON, then rebuild. Marker ids are the contract with the runtime; 
 python3 -m http.server 8765
 ```
 
-Open `http://127.0.0.1:8765/viewer/`. Add `?scene=V01_S07` to open a later scene.
+Open `http://127.0.0.1:8765/viewer/`. Add `?scene=V02_S07` to open a later scene.
 
 Units are meters, Y-up. Maps export as glTF 2.0 binary.

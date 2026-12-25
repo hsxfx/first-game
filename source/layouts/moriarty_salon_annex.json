@@ -1,0 +1,272 @@
+{
+  "id": "LOC_moriarty_salon_annex",
+  "slug": "moriarty_salon_annex",
+  "title": "Moriarty salon annex",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V02_S05. Meg at the annex threshold, Vance at the walnut table, Judith at the inner door.",
+  "modules": [
+    {
+      "id": "floor_annex",
+      "kind": "box",
+      "size": [
+        6.2,
+        0.1,
+        5.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_annex_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        5.0
+      ],
+      "position": [
+        -3.1,
+        0.575,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        5.0
+      ],
+      "position": [
+        3.1,
+        0.575,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_back",
+      "kind": "box",
+      "size": [
+        6.2,
+        1.15,
+        0.16
+      ],
+      "position": [
+        0,
+        0.575,
+        -2.5
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_front",
+      "kind": "box",
+      "size": [
+        6.2,
+        1.15,
+        0.16
+      ],
+      "position": [
+        0,
+        0.575,
+        2.5
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_annex",
+      "kind": "box",
+      "size": [
+        6.2,
+        0.1,
+        5.0
+      ],
+      "position": [
+        0,
+        3.2,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "walnut_table",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.78,
+        0.9
+      ],
+      "position": [
+        0.0,
+        0.39,
+        -0.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "ledger",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.06,
+        0.36
+      ],
+      "position": [
+        0.2,
+        0.81,
+        -0.55
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "hearth",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.3,
+        0.45
+      ],
+      "position": [
+        -2.2,
+        0.65,
+        -2.2
+      ],
+      "color": "brick_dark",
+      "role": "prop"
+    },
+    {
+      "id": "high_chair",
+      "kind": "box",
+      "size": [
+        0.7,
+        1.1,
+        0.7
+      ],
+      "position": [
+        -1.5,
+        0.55,
+        -1.3
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "inner_door",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.15,
+        0.08
+      ],
+      "position": [
+        0.0,
+        1.08,
+        -2.4
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "hat_hook",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.1,
+        0.1
+      ],
+      "position": [
+        -2.4,
+        1.7,
+        1.8
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "carpet",
+      "kind": "box",
+      "size": [
+        2.2,
+        0.03,
+        1.4
+      ],
+      "position": [
+        0.0,
+        0.02,
+        1.4
+      ],
+      "color": "cloth",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v02_s05_player_threshold",
+      "kind": "spawn",
+      "scene_id": "V02_S05",
+      "character_id": "char_mc",
+      "label": "Meg at the annex threshold",
+      "position": [
+        0.0,
+        0.0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s05_vance_table",
+      "kind": "stand",
+      "scene_id": "V02_S05",
+      "character_id": "char_npc_vance",
+      "label": "Vance at the walnut table",
+      "position": [
+        0.8,
+        0.0,
+        -0.1
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v02_s05_judith_door",
+      "kind": "stand",
+      "scene_id": "V02_S05",
+      "character_id": "char_judith",
+      "label": "Judith at the inner door",
+      "position": [
+        0.0,
+        0.0,
+        -1.7
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v02_s05_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S05",
+      "character_id": "char_mc_hatless",
+      "label": "Meg beside the annex table",
+      "position": [
+        -0.7,
+        0.0,
+        0.1
+      ],
+      "yaw": 40
+    }
+  ]
+}

@@ -24,7 +24,14 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | Lestrade study map | Original geometry from `source/layouts/lestrade_study.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Diogenes annex parlor map | Original geometry from `source/layouts/diogenes_annex_parlor.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Thames south dock alley map | Original geometry from `source/layouts/thames_south_dock_alley.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
-| V01 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Moriarty salon annex map | Original geometry from `source/layouts/moriarty_salon_annex.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Briony Lodge parlor map | Original geometry from `source/layouts/briony_lodge_parlor.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Whitechapel apothecary back room map | Original geometry from `source/layouts/whitechapel_apothecary_backroom.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Lestrade study night map | Original geometry from `source/layouts/lestrade_study_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Southbank dock office map | Original geometry from `source/layouts/southbank_dock_office.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Lestrade parlor night map | Original geometry from `source/layouts/lestrade_parlor_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Southbank clinic night map | Original geometry from `source/layouts/southbank_clinic_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| V01 and V02 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 
@@ -42,5 +49,5 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 
 - No Kenney, KayKit, MakeHuman, or Quaternius meshes are vendored in this pass. The blockouts are original so they stay editable and license-clear.
 - No majo-no-tabitabi fan models.
-- No script 2D portraits converted into 3D models.
+- No script 2D portraits converted into 3D models. Martha's placeholder is original mannequin geometry, not the portrait file.
 - No copied script dialogue. Staging files record only location ids, cast ids, and stand markers.

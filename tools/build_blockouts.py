@@ -350,6 +350,20 @@ CHARACTERS = {
         "cape": True,
         "notes": "Tall broad silhouette, dark coat, grey top hat.",
     },
+    "char_npc_martha": {
+        "name": "Martha placeholder",
+        "height": 1.58,
+        "shoulder": 0.36,
+        "hip": 0.34,
+        "stoop": 0.12,
+        "skin": "#c4a890",
+        "cloth": "#3a342c",
+        "hair": "#8a8478",
+        "accent": "#d8d0c4",
+        "hair_height": 0.08,
+        "hat": {"brim": 0.12, "crown": 0.09, "height": 0.07, "color": "#d8d0c4"},
+        "notes": "Older household silhouette, slight stoop, pale cap. Original mannequin, not a portrait.",
+    },
 }
 
 
