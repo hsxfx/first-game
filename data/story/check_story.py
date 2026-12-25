@@ -15,7 +15,9 @@ file. Also fails when a scene link is missing from links.json, when a
 links.json row does not match the scene file, or when a link target names a
 scene with no scene file and that scene is not in gaps.json or play_stops.json.
 Also fails when a scene action is missing from actions.json, or when an
-actions.json row does not match the scene file.
+actions.json row does not match the scene file. Also fails when
+save_schema.json names a flag or item id that no converted scene or
+effects.json row uses.
 """
 
 from __future__ import annotations
@@ -913,6 +915,94 @@ def action_key(row: dict) -> tuple:
     )
 
 
+def used_flag_ids(effects: dict) -> set[str]:
+    ids: set[str] = set()
+    writes = scene_flag_writes()
+    for row in writes:
+        if isinstance(row.get("flag_id"), str) and row["flag_id"]:
+            ids.add(row["flag_id"])
+            ids.add(canon_flag_id(row["flag_id"]))
+    written = {row["flag_id"] for row in writes}
+    for row in scene_flag_reads(written):
+        if isinstance(row.get("flag_id"), str) and row["flag_id"]:
+            ids.add(row["flag_id"])
+            ids.add(canon_flag_id(row["flag_id"]))
+    for scene in effects.get("scenes") or []:
+        for row in scene.get("effects") or []:
+            flag_id = row.get("flag_id")
+            if isinstance(flag_id, str) and flag_id:
+                ids.add(flag_id)
+                ids.add(canon_flag_id(flag_id))
+    return ids
+
+
+def used_item_ids(effects: dict) -> set[str]:
+    ids: set[str] = set()
+
+    def walk(value) -> None:
+        if isinstance(value, dict):
+            for key in ("item_id", "has_item"):
+                item_id = value.get(key)
+                if isinstance(item_id, str) and item_id:
+                    ids.add(item_id)
+            for key, item in value.items():
+                if isinstance(key, str) and key.startswith("item:"):
+                    ids.add(key)
+                walk(item)
+        elif isinstance(value, list):
+            for item in value:
+                walk(item)
+        elif isinstance(value, str) and value.startswith("item:"):
+            ids.add(value)
+
+    for scene_id in scene_file_ids():
+        walk(load_json(STORY / "scenes" / f"{scene_id}.json"))
+    walk(effects)
+    return ids
+
+
+def named_schema_ids(value, key_name: str) -> list[str]:
+    found: list[str] = []
+
+    def walk(node) -> None:
+        if isinstance(node, dict):
+            for key, item in node.items():
+                if key == key_name:
+                    if isinstance(item, str) and item:
+                        found.append(item)
+                    elif isinstance(item, list):
+                        for entry in item:
+                            if isinstance(entry, str) and entry:
+                                found.append(entry)
+                walk(item)
+        elif isinstance(node, list):
+            for item in node:
+                walk(item)
+
+    walk(value)
+    return found
+
+
+def check_save_schema(effects: dict, failures: list[str]) -> None:
+    path = STORY / "save_schema.json"
+    if not path.exists():
+        failures.append("save_schema.json is missing")
+        return
+    schema = load_json(path)
+    used_flags = used_flag_ids(effects)
+    used_items = used_item_ids(effects)
+    for flag_id in named_schema_ids(schema, "flag_id"):
+        if flag_id not in used_flags and canon_flag_id(flag_id) not in used_flags:
+            failures.append(
+                f"save_schema.json names flag id {flag_id} that no converted scene or effects row uses"
+            )
+    for item_id in named_schema_ids(schema, "item_id"):
+        if item_id not in used_items:
+            failures.append(
+                f"save_schema.json names item id {item_id} that no converted scene or effects row uses"
+            )
+
+
 def check_actions(failures: list[str]) -> None:
     path = STORY / "actions.json"
     if not path.exists():
@@ -1101,6 +1191,7 @@ def main() -> int:
     check_conditions(failures)
     check_links(gaps_doc, failures)
     check_actions(failures)
+    check_save_schema(effects, failures)
 
     if failures:
         print(f"FAIL {len(failures)}")
