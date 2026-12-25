@@ -1,0 +1,48 @@
+{
+  "start_map": "whitechapel",
+  "maps": {
+    "whitechapel": {
+      "title_from_scene": "V01_S01",
+      "player_spawn": { "position": [0, 0, 3.4], "yaw": 0 },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scene_id": "V01_S01",
+          "position": [0, 0, -1.15],
+          "yaw": 3.1416,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_baker",
+          "position": [0, 0, 6.4],
+          "radius": 1.7,
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S01"
+        }
+      ]
+    },
+    "baker_221b": {
+      "title_from_scene": "V01_S02",
+      "player_spawn": { "position": [0, 0, 5.6], "yaw": 0 },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scene_id": "V01_S02",
+          "position": [-0.7, 0, 1.6],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scene_id": "V01_S02",
+          "position": [1.1, 0, -1.4],
+          "yaw": 3.4,
+          "radius": 2.3
+        }
+      ],
+      "exits": []
+    }
+  }
+}

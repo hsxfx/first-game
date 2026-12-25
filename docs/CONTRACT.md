@@ -1,0 +1,104 @@
+# 开场切片数据契约
+
+运行时按本契约读数据。剧本转换和场景白盒都往这些路径写。对白正文只许来自已放行剧本，不许另写情节句子。
+
+坐标：米。Y 向上。角色站在 `y = 0` 的地面上。`yaw` 为绕 Y 的弧度，`0` 朝向 `-Z`。
+
+## 目录
+
+| 路径 | 谁写 | 作用 |
+| --- | --- | --- |
+| `data/story/index.json` | 剧本 | 开场从哪一场开始，以及场次文件 |
+| `data/story/scenes/<scene_id>.json` | 剧本 | 已放行场次，保持 Drive 上的 schema 4.4，正文不改 |
+| `data/world/play.json` | 运行时先放一版，场景可改站位 | 地图、出生点、可交谈的人、出口 |
+| `assets/maps/<map_id>.glb` | 场景 | 可选。有文件就加载，没有就用程序白盒 |
+| `assets/chars/<char_id>.glb` | 场景 | 可选。有文件就加载，没有就用胶囊占位 |
+| `assets/manifest.json` | 场景 | 每个提交进仓库的模型：路径、许可、来源 |
+
+`<scene_id>` 用剧本里的 id，例如 `V01_S01`。`<map_id>` 目前是 `whitechapel`、`baker_221b`。`<char_id>` 用剧本人物 id：`char_mc`、`char_npc_harold`、`char_joan`、`char_charlotte`。
+
+## 场次 JSON
+
+直接放入已放行的 `V01_Sxx.json`。运行时读取：
+
+- `scene_id`、`entry_node_id`、`scenes[0].nodes`
+- 节点 `type`：`narration`、`action`、`inner_thought`、`dialogue`、`choice`
+- 普通节点：`node_id`、`speaker_name`、`text`、`next_node_id`，结束节点带 `end_type: "scene_end"`
+- 选择节点：`prompt`、`options[]`
+- 选项：`choice_id`、`text`、`conditions`、`effects`、`next_node_id`
+- 效果里 `type: "flag"` 的 `flag_id` 与 `value` 写入存档
+- 选项 `conditions` 为空，或每条都能在当前旗标上成立，才显示。条件对象认 `flag_id` 与可选的 `value`（缺省为 `true`）
+
+不要改 `text`、`prompt`、选项句子或旗标名。
+
+## `data/story/index.json`
+
+```json
+{
+  "entry_scene": "V01_S01",
+  "scenes": {
+    "V01_S01": "data/story/scenes/V01_S01.json",
+    "V01_S02": "data/story/scenes/V01_S02.json"
+  }
+}
+```
+
+后续已放行场次按同样方式追加。没有写进 `scenes` 的文件，运行时不会去读。
+
+## `data/world/play.json`
+
+```json
+{
+  "start_map": "whitechapel",
+  "maps": {
+    "whitechapel": {
+      "title_from_scene": "V01_S01",
+      "player_spawn": { "position": [0, 0, 3.4], "yaw": 0 },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scene_id": "V01_S01",
+          "position": [0, 0, -1.1],
+          "yaw": 3.1416,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_baker",
+          "position": [0, 0, 6.2],
+          "radius": 1.6,
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S01"
+        }
+      ]
+    }
+  }
+}
+```
+
+- `talk[].scene_id` 必须能在 `data/story/index.json` 里找到。
+- 靠近 `radius` 内按交谈键，播放该场。一场只在尚未完成时开新对白；完成后仍可再读，不再改已写下的旗标，除非玩家重新选了另一项。
+- `exits[].requires_scene` 表示该场已经走到 `scene_end` 才能过去。
+- 场景同事改坐标时，只改 `play.json` 里的数字，并保持 `char_id`、`scene_id`、`map` id 不变。若提交了 GLB，模型原点与这些坐标同一套米制。
+
+## 存档
+
+浏览器 `localStorage`，键名 `fog_scarlet_save_v1`。
+
+```json
+{
+  "version": 1,
+  "map": "whitechapel",
+  "player": { "x": 0, "y": 0, "z": 3.4, "yaw": 0 },
+  "flags": { "v01_s01_harold_soft_probe": true },
+  "completed_scenes": ["V01_S01"],
+  "dialogue": null
+}
+```
+
+对白进行中时，`dialogue` 为 `{ "scene_id": "V01_S01", "node_id": "V01_S01_C1" }`。读档回到该节点。未知字段忽略；缺字段用默认值。
+
+## 操作
+
+WASD 移动，鼠标转视角，E 交谈或推进对白，数字键选选项，F5 或界面按钮存档，F9 读档。
