@@ -22,7 +22,6 @@ QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
 FIREPLACE_NATIVE = (3.2498, 2.5612, 1.1578)
-PIER_NATIVE = (0.9073, 4.1586, 0.9073)
 # Fireplace opening in the native mesh, Y-up, origin on the floor.
 FIREPLACE_OPENING = {"y0": 0.74, "y1": 1.84, "half_w": 0.86, "back_z": -0.48, "front_z": 0.28}
 
@@ -120,6 +119,33 @@ DADO_WALLS = {
     "yard_facade_east",
     "wall_alley_west",
     "wall_alley_east",
+    "copy_shop_west",
+    "copy_shop_east",
+    "copy_shop_south",
+    "copy_shop_north_l",
+    "copy_shop_north_r",
+}
+
+BRICK_UPPER_WALLS = {
+    "wall_yard_west",
+    "wall_yard_east",
+    "wall_yard_back_l",
+    "wall_yard_back_r",
+    "yard_facade_west",
+    "yard_facade_east",
+    "wall_alley_west",
+    "wall_alley_east",
+    "copy_shop_west",
+    "copy_shop_east",
+    "copy_shop_south",
+    "copy_shop_north_l",
+    "copy_shop_north_r",
+}
+
+# Street-face window openings, center and size, on the Yard facade.
+FACADE_WINDOWS = {
+    "yard_facade_west": (-4.6, 2.4, 1.22, 1.52),
+    "yard_facade_east": (4.8, 2.4, 1.22, 1.52),
 }
 
 # Furniture sits on the walking surface. Scale is metres / native size, applied in model space.
@@ -982,19 +1008,131 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
         )
 
 
+def _clip_span(a0: float, a1: float, y0: float, y1: float, openings: list[tuple[float, float, float, float]]) -> list[tuple[float, float]]:
+    pieces = [(a0, a1)]
+    for oa0, oa1, oy0, oy1 in openings:
+        if y1 <= oy0 or y0 >= oy1:
+            continue
+        nxt = []
+        for p0, p1 in pieces:
+            if p1 <= oa0 or p0 >= oa1:
+                nxt.append((p0, p1))
+                continue
+            if p0 < oa0:
+                nxt.append((p0, oa0))
+            if p1 > oa1:
+                nxt.append((oa1, p1))
+        pieces = nxt
+    return [(p0, p1) for p0, p1 in pieces if p1 - p0 > 0.05]
+
+
+def _course_face(
+    scene: Scene,
+    name: str,
+    along_z: bool,
+    face: float,
+    origin: float,
+    length: float,
+    y0: float,
+    y1: float,
+    block_l: float,
+    block_h: float,
+    depth: float,
+    mats_cycle: tuple,
+    openings: list[tuple[float, float, float, float]],
+    extras: dict,
+) -> None:
+    row = 0
+    y = y0 + block_h / 2.0
+    while y + block_h / 2.0 <= y1 + 0.01:
+        shift = 0.0 if row % 2 == 0 else block_l * 0.5
+        cursor = -shift
+        index = 0
+        while cursor < length - 0.02:
+            a0 = max(0.0, cursor)
+            a1 = min(length, cursor + block_l)
+            cursor += block_l
+            for p0, p1 in _clip_span(a0, a1, y - block_h / 2.0, y + block_h / 2.0, openings):
+                span = p1 - p0 - 0.028
+                if span < 0.05:
+                    continue
+                along = origin - length / 2.0 + (p0 + p1) / 2.0
+                mat = mats_cycle[(index + row) % len(mats_cycle)]
+                if along_z:
+                    add_box(scene, f"{name}_{row}_{index}", (depth, block_h - 0.024, span), (face, y, along), 0, mat, extras)
+                else:
+                    add_box(scene, f"{name}_{row}_{index}", (span, block_h - 0.024, depth), (along, y, face), 0, mat, extras)
+                index += 1
+        y += block_h
+        row += 1
+
+
+def add_gate_pier(scene: Scene, pier_id: str, x: float, z: float, mats: dict) -> None:
+    extras = {"part": "masonry", "dressed_trim": True, "module_id": pier_id}
+    stone, mortar = mats["stone_brick"], mats["mortar"]
+    # Mortar core, then staggered stone courses. A single sandstone shaft reads as stacked tan boxes.
+    add_box(scene, pier_id, (0.70, 3.96, 0.70), (x, 2.02, z), 0, mortar, extras)
+    courses = []
+    y = 0.0
+    while y < 0.34:
+        courses.append((y, 0.17, 0.94))
+        y += 0.17
+    while y < 3.74:
+        courses.append((y, 0.22, 0.80))
+        y += 0.22
+    courses.append((3.74, 0.12, 0.86))
+    courses.append((3.86, 0.16, 0.98))
+    for course, (y0, height, width) in enumerate(courses):
+        cy = y0 + height / 2.0
+        half = width / 2.0
+        proud = 0.07
+        # Two stones on each face, joint shifted every other course, so the pier reads as bonded masonry.
+        split = 0.0 if course % 2 == 0 else 0.10
+        for face_i, (axis, sign) in enumerate((("x", 1), ("x", -1), ("z", 1), ("z", -1))):
+            for piece, (p0, p1) in enumerate(((-half, split), (split, half))):
+                span = p1 - p0 - 0.02
+                if span < 0.08:
+                    continue
+                mid = (p0 + p1) / 2.0
+                if axis == "x":
+                    add_box(
+                        scene,
+                        f"{pier_id}_c{course}_{face_i}_{piece}",
+                        (proud, height - 0.018, span),
+                        (x + sign * (half - proud / 2.0), cy, z + mid),
+                        0,
+                        stone,
+                        extras,
+                    )
+                else:
+                    add_box(
+                        scene,
+                        f"{pier_id}_c{course}_{face_i}_{piece}",
+                        (span, height - 0.018, proud),
+                        (x + mid, cy, z + sign * (half - proud / 2.0)),
+                        0,
+                        stone,
+                        extras,
+                    )
+        for qi, (qx, qz) in enumerate(((-1, -1), (-1, 1), (1, -1), (1, 1))):
+            add_box(
+                scene,
+                f"{pier_id}_q{course}_{qi}",
+                (0.18, height - 0.012, 0.18),
+                (x + qx * (half - 0.08), cy, z + qz * (half - 0.08)),
+                0,
+                stone,
+                extras,
+            )
+
+
 def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
     extras = {"part": "masonry", "dressed_trim": True}
-    ashlar, stone = mats["ashlar"], mats["stone_brick"]
+    ashlar, stone, brick, mortar = mats["ashlar"], mats["stone_brick"], mats["brick"], mats["mortar"]
     by_id = {m["id"]: m for m in modules}
     for pier_id in ("yard_gate_pier_l", "yard_gate_pier_r"):
         pier = by_id[pier_id]
-        x, _, z = pier["position"]
-        scale = (0.78 / PIER_NATIVE[0], 4.05 / PIER_NATIVE[1], 0.78 / PIER_NATIVE[2])
-        append_gltf(scene, QUATERNIUS / "gate_pier", pier_id, (x, 0.16, z), 0, scale)
-        # Leave the molded column visible. Only the plinth and cap are added around it.
-        add_box(scene, f"{pier_id}_plinth", (0.98, 0.18, 0.98), (x, 0.09, z), 0, ashlar, extras)
-        add_box(scene, f"{pier_id}_plinth_cap", (0.90, 0.06, 0.90), (x, 0.21, z), 0, stone, extras)
-        add_box(scene, f"{pier_id}_cap", (0.98, 0.12, 0.98), (x, 4.28, z), 0, ashlar, extras)
+        add_gate_pier(scene, pier_id, pier["position"][0], pier["position"][2], mats)
     lintel = by_id["yard_gate_lintel"]
     lx, ly, lz = lintel["position"]
     sx, sy, sz = lintel["size"]
@@ -1010,53 +1148,68 @@ def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
         wall = by_id[wall_id]
         sx, sy, sz = wall["size"]
         px, py, pz = wall["position"]
-        dado_h = min(1.28, sy)
-        mortar = mats["mortar"]
-        # Separate ashlar blocks with recessed joints, so the lower wall is masonry rather than one panel.
-        if sx < sz:
-            length = sz
-            along_z = True
-        else:
-            length = sx
-            along_z = False
+        base = py - sy / 2.0
+        top = py + sy / 2.0
+        along_z = sx < sz
+        length = sz if along_z else sx
+        thickness = sx if along_z else sz
+        origin = pz if along_z else px
+        dado_h = min(1.46, sy)
+        upper_mat = (brick,) if wall_id in BRICK_UPPER_WALLS else (stone,)
+        lower_mat = (stone,)
         for side, sign in (("a", 1), ("b", -1)):
             if along_z:
-                face = px + sign * (sx / 2.0 + 0.045)
+                face = px + sign * (thickness / 2.0 + 0.04)
             else:
-                face = pz + sign * (sz / 2.0 + 0.045)
-            block_l = 0.46
-            count = max(1, int(length / block_l))
-            block_l = length / count
-            start = (pz if along_z else px) - length / 2.0 + block_l / 2.0
-            # Mortar bed behind the blocks.
+                face = pz + sign * (thickness / 2.0 + 0.04)
+            openings = []
+            window = FACADE_WINDOWS.get(wall_id)
+            # Windows sit on the street face, the +Z side of each facade.
+            if window and not along_z and sign > 0:
+                wx, wy, ww, wh = window
+                openings.append((wx - ww / 2.0 - (origin - length / 2.0), wx + ww / 2.0 - (origin - length / 2.0), wy - wh / 2.0, wy + wh / 2.0))
+            bed_h = sy - 0.04
             if along_z:
-                add_box(scene, f"{wall_id}_bed_{side}", (0.03, dado_h + 0.16, length - 0.02), (face - sign * 0.02, (dado_h + 0.16) / 2.0, pz), 0, mortar, extras)
+                add_box(scene, f"{wall_id}_bed_{side}", (0.028, bed_h, length - 0.02), (face - sign * 0.018, base + bed_h / 2.0, pz), 0, mortar, extras)
             else:
-                add_box(scene, f"{wall_id}_bed_{side}", (length - 0.02, dado_h + 0.16, 0.03), (px, (dado_h + 0.16) / 2.0, face - sign * 0.02), 0, mortar, extras)
-            y = 0.12
-            row = 0
-            while y < dado_h:
-                shift = 0.0 if row % 2 == 0 else block_l * 0.5
-                for i in range(count + (1 if shift else 0)):
-                    along = start - shift + i * block_l
-                    edge0 = (pz if along_z else px) - length / 2.0
-                    edge1 = (pz if along_z else px) + length / 2.0
-                    half = block_l * 0.46
-                    if along - half < edge0 - 0.01 or along + half > edge1 + 0.01:
-                        continue
-                    mat = ashlar if (i + row) % 2 == 0 else stone
-                    if along_z:
-                        add_box(scene, f"{wall_id}_blk_{side}_{row}_{i}", (0.08, 0.18, block_l - 0.035), (face, y, along), 0, mat, extras)
-                    else:
-                        add_box(scene, f"{wall_id}_blk_{side}_{row}_{i}", (block_l - 0.035, 0.18, 0.08), (along, y, face), 0, mat, extras)
-                y += 0.21
-                row += 1
+                add_box(scene, f"{wall_id}_bed_{side}", (length - 0.02, bed_h, 0.028), (px, base + bed_h / 2.0, face - sign * 0.018), 0, mortar, extras)
+            _course_face(
+                scene, f"{wall_id}_stone_{side}", along_z, face, origin, length,
+                base + 0.02, base + dado_h, 0.48, 0.22, 0.07, lower_mat, openings, extras,
+            )
+            if sy > 1.55:
+                rail_y = base + dado_h + 0.03
+                if along_z:
+                    add_box(scene, f"{wall_id}_rail_{side}", (0.09, 0.08, length - 0.02), (face + sign * 0.01, rail_y, pz), 0, stone, extras)
+                else:
+                    add_box(scene, f"{wall_id}_rail_{side}", (length - 0.02, 0.08, 0.09), (px, rail_y, face + sign * 0.01), 0, stone, extras)
+                upper_bottom = base + dado_h + 0.07
+                upper_top = top - 0.02
+                if wall_id in BRICK_UPPER_WALLS:
+                    _course_face(
+                        scene, f"{wall_id}_brick_{side}", along_z, face, origin, length,
+                        upper_bottom, upper_top, 0.36, 0.15, 0.055, upper_mat, openings, extras,
+                    )
+                else:
+                    _course_face(
+                        scene, f"{wall_id}_upper_{side}", along_z, face, origin, length,
+                        upper_bottom, upper_top, 0.50, 0.24, 0.06, upper_mat, openings, extras,
+                    )
+        # Close the wall ends so the stone course does not stop short of the corner.
+        end_origin = px if along_z else pz
+        end_length = thickness
+        for end, sign in (("e0", -1), ("e1", 1)):
             if along_z:
-                add_box(scene, f"{wall_id}_rail_{side}", (0.10, 0.07, length - 0.02), (face + sign * 0.01, dado_h + 0.04, pz), 0, ashlar, extras)
+                face = pz + sign * (length / 2.0 + 0.03)
+                end_along_z = False
             else:
-                add_box(scene, f"{wall_id}_rail_{side}", (length - 0.02, 0.07, 0.10), (px, dado_h + 0.04, face + sign * 0.01), 0, ashlar, extras)
-        if sy < 1.4:
-            add_box(scene, f"{wall_id}_coping", (sx + 0.08, 0.09, sz + 0.12), (px, py + sy / 2 + 0.03, pz), 0, ashlar, extras)
+                face = px + sign * (length / 2.0 + 0.03)
+                end_along_z = True
+            _course_face(
+                scene, f"{wall_id}_endstone_{end}", end_along_z, face, end_origin, end_length,
+                base + 0.02, base + dado_h, 0.22, 0.22, 0.06, lower_mat, [], extras,
+            )
+        add_box(scene, f"{wall_id}_coping", (sx + 0.06, 0.08, sz + 0.08), (px, top + 0.02, pz), 0, stone, extras)
 
 
 _BOOK_MESHES: dict[int, list[int]] = {}
