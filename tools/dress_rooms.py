@@ -1594,6 +1594,53 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
         add_fire_card(scene, name, width, height, position, fire_mats[flame_name], extras, yaw)
 
 
+def add_whitechapel_hearth_floor(scene: Scene, mats: dict) -> None:
+    """Lay shop floorboards only on the patch in front of the Whitechapel hearth.
+
+    That patch is the same wood-floor mesh as the rest of the shop, but in the hearth
+    view the grain washes out and the boards read as one gray-brown slab.
+    """
+    extras = {"part": "floor", "dressed_trim": True, "whitechapel_hearth_floor": True}
+    wood = mats["wood_floor"]
+    gap = scene.material_pbr("hearth_floor_gap", (0.09, 0.07, 0.045), roughness=0.96, double_sided=True)
+    x0, x1 = -3.05, -0.92
+    z0, z1 = -1.875, -1.02
+    span_x = x1 - x0
+    span_z = z1 - z0
+    cx = (x0 + x1) / 2.0
+    cz = (z0 + z1) / 2.0
+
+    def board(name, size, position):
+        arrays = box_arrays(*size, tile=0.55)
+        positions, normals = transform(arrays[0], arrays[1], position, 0.0)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], wood, extras)
+
+    # Dark bed shows in the joints so each board reads on its own.
+    arrays = box_arrays(span_x, 0.006, span_z, tile=1.2)
+    positions, normals = transform(arrays[0], arrays[1], (cx, 0.003, cz), 0.0)
+    scene.add_mesh("shop_hearth_floor_bed", positions, normals, arrays[2], arrays[3], gap, extras)
+
+    courses = 6
+    gap_z = 0.010
+    board_z = (span_z - gap_z * (courses - 1)) / courses
+    gap_x = 0.008
+    for course in range(courses):
+        z = z0 + board_z / 2.0 + course * (board_z + gap_z)
+        # Stagger the end joints so the courses do not line up as one panel.
+        if course % 2 == 0:
+            cuts = (x0, x0 + span_x / 3.0, x0 + 2.0 * span_x / 3.0, x1)
+        else:
+            cuts = (x0, x0 + span_x / 3.0 - 0.16, x0 + 2.0 * span_x / 3.0 + 0.12, x1)
+        for i in range(3):
+            left = cuts[i] + (gap_x / 2.0 if i else 0.0)
+            right = cuts[i + 1] - (gap_x / 2.0 if i < 2 else 0.0)
+            board(
+                f"shop_hearth_floor_plank_{course}_{i}",
+                (right - left, 0.012, board_z),
+                ((left + right) / 2.0, 0.010, z),
+            )
+
+
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     """Close the shop faces the blockout leaves open above the dado and beside the window.
 
@@ -1743,6 +1790,7 @@ def dress(slug: str) -> None:
         add_whitechapel_wall_closures(scene, mats)
         add_whitechapel_lanterns(scene, mats)
         add_whitechapel_hearth(scene, mats)
+        add_whitechapel_hearth_floor(scene, mats)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
