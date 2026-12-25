@@ -232,6 +232,60 @@
       ],
       "color": "brick",
       "role": "wall"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "light"
+    },
+    {
+      "id": "light_fixture_2",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        -2.8,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "light"
+    },
+    {
+      "id": "light_fixture_3",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        2.8,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "light"
     }
   ],
   "markers": [
@@ -300,6 +354,60 @@
       ],
       "yaw": 0,
       "radius": 1.6
+    }
+  ],
+  "lighting": "day",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
+    },
+    {
+      "id": "light_2",
+      "kind": "point",
+      "position": [
+        -2.8,
+        2.15,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
+    },
+    {
+      "id": "light_3",
+      "kind": "point",
+      "position": [
+        2.8,
+        2.15,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
     }
   ]
 }

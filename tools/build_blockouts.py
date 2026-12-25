@@ -102,7 +102,10 @@ def build_map(layout: dict, out_glb: str, out_obj: str) -> dict:
     named = []
     for module in layout["modules"]:
         mesh = transform_mesh(mesh_for(module), module["position"], module.get("yaw", 0))
-        mat = scene.material(color_of(module.get("color", "plaster")), module["id"])
+        emissive = (0.55, 0.38, 0.12) if module.get("role") == "light" else None
+        if module.get("role") == "light" and layout.get("lighting") == "night":
+            emissive = (0.36, 0.20, 0.06)
+        mat = scene.material(color_of(module.get("color", "plaster")), module["id"], emissive)
         extras = {
             "module_id": module["id"],
             "editable": True,
@@ -124,6 +127,10 @@ def build_map(layout: dict, out_glb: str, out_obj: str) -> dict:
         scene.add_empty(marker["id"], marker["position"], extras, marker.get("yaw", 0))
         add_marker_gizmo(scene, marker)
         marker_ids.append(marker["id"])
+    if layout.get("lighting"):
+        scene.asset_extras["lighting"] = layout["lighting"]
+    for light in layout.get("lights") or []:
+        scene.add_light(light["id"], light["position"], light)
     os.makedirs(os.path.dirname(out_glb), exist_ok=True)
     with open(out_glb, "wb") as fh:
         fh.write(scene.to_glb())

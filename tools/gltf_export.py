@@ -113,12 +113,15 @@ class GltfScene:
         self.buffers_bin = bytearray()
         self.buffer_views: list[dict] = []
         self.accessors: list[dict] = []
+        self.lights: list[dict] = []
+        self.asset_extras: dict = {}
 
-    def material(self, color: Iterable[float], name: str = "") -> int:
+    def material(self, color: Iterable[float], name: str = "", emissive: Iterable[float] | None = None) -> int:
         rgba = tuple(float(c) for c in color)
         if len(rgba) == 3:
             rgba = rgba + (1.0,)
-        key = (rgba, name)
+        glow = tuple(float(c) for c in emissive) if emissive else ()
+        key = (rgba, name, glow)
         if key in self._mat_index:
             return self._mat_index[key]
         idx = len(self.materials)
@@ -130,6 +133,8 @@ class GltfScene:
                 "roughnessFactor": 0.86,
             },
         }
+        if glow:
+            material["emissiveFactor"] = list(glow)
         if rgba[3] < 0.999:
             material["alphaMode"] = "BLEND"
         self.materials.append(material)
@@ -219,12 +224,39 @@ class GltfScene:
         self.nodes.append(node)
         return len(self.nodes) - 1
 
+    def add_light(self, name: str, translation, light: dict) -> int:
+        """Add a KHR_lights_punctual point light. Original export path, MIT."""
+        index = len(self.lights)
+        self.lights.append(
+            {
+                "name": name,
+                "type": light.get("kind", "point"),
+                "color": [float(c) for c in light["color"]],
+                "intensity": float(light["intensity"]),
+                "range": float(light.get("range", 0)),
+            }
+        )
+        node = {
+            "name": name,
+            "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
+            "extensions": {"KHR_lights_punctual": {"light": index}},
+            "extras": {
+                "light_id": name,
+                "role": "light",
+                "lighting": light.get("lighting", "day"),
+            },
+        }
+        self.nodes.append(node)
+        return len(self.nodes) - 1
+
     def to_glb(self) -> bytes:
+        extras = {"license": "MIT", "units": "meters", "up": "Y"}
+        extras.update(self.asset_extras)
         gltf = {
             "asset": {
                 "version": "2.0",
                 "generator": "first-game original blockout exporter",
-                "extras": {"license": "MIT", "units": "meters", "up": "Y"},
+                "extras": extras,
             },
             "scene": 0,
             "scenes": [{"name": self.name, "nodes": list(range(len(self.nodes)))}],
@@ -235,6 +267,9 @@ class GltfScene:
             "bufferViews": self.buffer_views,
             "buffers": [{"byteLength": len(self.buffers_bin)}],
         }
+        if self.lights:
+            gltf["extensionsUsed"] = ["KHR_lights_punctual"]
+            gltf["extensions"] = {"KHR_lights_punctual": {"lights": self.lights}}
         json_bytes = _pad4(json.dumps(gltf, separators=(",", ":")).encode("utf-8"), b" ")
         bin_bytes = _pad4(bytes(self.buffers_bin), b"\x00")
         total = 12 + 8 + len(json_bytes) + 8 + len(bin_bytes)

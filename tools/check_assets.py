@@ -9,16 +9,26 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
 
-def glb_markers(path):
+def glb_json(path):
     data = open(path, "rb").read()
     json_len = struct.unpack_from("<I", data, 12)[0]
-    gltf = json.loads(data[20 : 20 + json_len])
+    return json.loads(data[20 : 20 + json_len])
+
+
+def glb_markers(path):
+    gltf = glb_json(path)
     markers = []
     for node in gltf.get("nodes", []):
         extras = node.get("extras") or {}
         if extras.get("marker_id") and extras.get("kind") in ("spawn", "stand", "exit"):
             markers.append((extras["marker_id"], extras["kind"]))
     return markers
+
+
+def glb_light_count(path):
+    gltf = glb_json(path)
+    lights = ((gltf.get("extensions") or {}).get("KHR_lights_punctual") or {}).get("lights") or []
+    return len(lights)
 
 
 def check_later_maps(missing):
@@ -48,6 +58,8 @@ def check_later_maps(missing):
         if not glb or not os.path.exists(os.path.join(ROOT, glb)):
             missing.append(f"{scene_id} missing glb {glb}")
             continue
+        if glb_light_count(os.path.join(ROOT, glb)) < 1:
+            missing.append(f"{scene_id} map {glb} has no lights")
         if glb != staging.get("map"):
             missing.append(f"{scene_id} glb {glb} does not match staging {staging.get('map')}")
         markers = {marker_id: kind for marker_id, kind in glb_markers(os.path.join(ROOT, glb))}

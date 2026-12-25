@@ -79,6 +79,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | Moriarty and Whitehall clerk placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Night confidential clerk placeholder | Original mannequin geometry in `tools/build_blockouts.py` (`char_npc_night_clerk`) | MIT (`LICENSE`) |
 | V03–V05 location props | Original boxes and cylinders added in `tools/add_later_blockouts.py` so each new room reads as its place | MIT (`LICENSE`) |
+| V03–V05 map lights | Original point lights and lamp fixtures from `tools/add_later_lights.py`, exported as `KHR_lights_punctual` by `tools/gltf_export.py`. Night maps use a darker, warmer light. | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 
@@ -98,5 +99,6 @@ V03–V05 ids that name the same place reuse an existing mesh: 221B living-room 
 
 - No Kenney, KayKit, MakeHuman, or Quaternius meshes are vendored in this pass. The blockouts are original so they stay editable and license-clear.
 - No majo-no-tabitabi fan models.
+- No Holmes film assets. Map lights are original geometry and glTF lights, not imported film or fan models.
 - No script 2D portraits converted into 3D models.
 - No copied script dialogue. Staging files record only location ids, cast ids, and stand markers.

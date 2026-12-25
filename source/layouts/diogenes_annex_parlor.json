@@ -214,6 +214,24 @@
       ],
       "color": "paper",
       "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "light"
     }
   ],
   "markers": [
@@ -458,5 +476,25 @@
     "LOC_DIOGENES_ANNEX",
     "LOC_diogenes_side_room",
     "loc_diogenes_outer_room"
+  ],
+  "lighting": "day",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 8.0,
+      "lighting": "day"
+    }
   ]
 }

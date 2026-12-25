@@ -230,6 +230,24 @@
       ],
       "color": "cloth",
       "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "light"
     }
   ],
   "markers": [
@@ -328,5 +346,25 @@
   ],
   "also_ids": [
     "loc_opera_wardrobe_basement"
+  ],
+  "lighting": "night",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 8.0,
+      "lighting": "night"
+    }
   ]
 }

@@ -126,6 +126,11 @@ async function showScene(sceneId, beatId) {
   clearRoot();
   const mapGltf = await loadGltf("../" + currentScene.map);
   root.add(mapGltf.scene);
+  const night = mapGltf.asset && mapGltf.asset.extras && mapGltf.asset.extras.lighting === "night";
+  hemi.intensity = night ? 0.28 : 0.85;
+  key.intensity = night ? 0.22 : 1.15;
+  scene.background = new THREE.Color(night ? 0x0c0b0a : 0x1a1816);
+  scene.fog = new THREE.Fog(night ? 0x0c0b0a : 0x1a1816, night ? 12 : 18, night ? 32 : 42);
 
   const markers = markerNodes(mapGltf.scene);
   const sceneKey = currentScene.scene_id.toLowerCase();

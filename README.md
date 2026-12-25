@@ -90,6 +90,8 @@ Each new map also carries a few original props for that place, such as a Padding
 
 Each V03–V05 map has one exit marker, `exit_<map>`, in a doorway the player can reach from spawn. The GLB node carries `kind: "exit"`, the marker id, and a radius of 1.6 m. Staging files name that exit. The marker sits outside the 2.4 m talk radius of every stand on the same storey.
 
+Each V03–V05 map also carries original point lights and small lamp fixtures so the room reads in the viewer. A map whose converted scenes all start at night uses a darker, warmer light. Maps used by both a day scene and a night scene keep the day light.
+
 The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless indoor figure distinct from the generic clerk.
 
 ## Rebuild
@@ -97,6 +99,7 @@ The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless i
 ```sh
 python3 tools/add_later_blockouts.py
 python3 tools/place_exits.py
+python3 tools/add_later_lights.py
 python3 tools/build_blockouts.py
 python3 tools/write_later_maps.py
 python3 tools/check_assets.py
