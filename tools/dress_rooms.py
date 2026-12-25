@@ -83,6 +83,7 @@ HIDE = {
         "copy_shop_door",
         "back_door",
         "study_door",
+        "hat_rack",
         "ledger_stack",
         "yard_gate_pier_l",
         "yard_gate_pier_r",
@@ -448,6 +449,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     bark = maps("bark_brown_01")
     marble = maps("marble_01")
     mats["brick"] = scene.material_pbr("brick", (1, 1, 1), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, double_sided=True)
+    # The hall's right wall faces away from the key light. A little emit lets the brick read.
+    mats["hall_brick"] = scene.material_pbr("hall_brick", (1.05, 0.92, 0.82), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.28, 0.16, 0.10), emissive_texture=brick[0], double_sided=True)
+    mats["hall_mortar"] = scene.material_pbr("hall_mortar", (0.42, 0.34, 0.28), roughness=0.96, emissive=(0.10, 0.07, 0.05), double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
     mats["wood"] = scene.material_pbr("wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, double_sided=True)
     mats["wood_floor"] = scene.material_pbr("wood_floor", (1, 1, 1), texture=floor[0], normal=floor[1], rough_tex=floor[2], roughness=1, double_sided=True)
@@ -697,10 +701,14 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
         # A deeper casing so the far door reads as a framed wood door from the hall.
         frame_z = 0.18
         jamb_w = 0.12
+    elif module["id"] == "hat_rack":
+        # The gap beside the far door is only about 0.36 m. A thin frame keeps the leaf visible.
+        frame_z = 0.16
+        jamb_w = 0.045
     for side, x in (("l", -sx / 2 - jamb_w / 2.0 - 0.005), ("r", sx / 2 + jamb_w / 2.0 + 0.005)):
         add_box(scene, f"{module['id']}_jamb_{side}", (jamb_w, sy + 0.14, frame_z), module_point(frame, (x, 0.03, 0)), yaw, wood, extras)
-    head_h = 0.12 if module["id"] == "study_door" else 0.11
-    head_y = sy / 2 + (0.06 if module["id"] == "study_door" else 0.055)
+    head_h = 0.12 if module["id"] in ("study_door", "hat_rack") else 0.11
+    head_y = sy / 2 + (0.06 if module["id"] in ("study_door", "hat_rack") else 0.055)
     add_box(scene, f"{module['id']}_head", (sx + jamb_w * 2.0 + 0.02, head_h, frame_z), module_point(frame, (0, head_y, 0)), yaw, wood, extras)
     add_box(scene, f"{module['id']}_threshold", (sx + 0.16, 0.04, frame_z * 0.7), module_point(frame, (0, -sy / 2 + 0.01, 0)), yaw, wood, extras)
     if module["id"] == "study_door":
@@ -1295,9 +1303,18 @@ def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
             if window and not along_z and sign > 0:
                 wx, wy, ww, wh = window
                 openings.append((wx - ww / 2.0 - (origin - length / 2.0), wx + ww / 2.0 - (origin - length / 2.0), wy - wh / 2.0, wy + wh / 2.0))
+            # Hall face of the right passage wall stops before the side door so those courses do not cover the leaf.
+            hall_cut = wall_id == "passage_east" and sign < 0
+            if hall_cut:
+                openings.append((0.0, 1.10, base, top))
             bed_h = sy - 0.04
             if along_z:
-                add_box(scene, f"{wall_id}_bed_{side}", (0.028, bed_h, length - 0.02), (face - sign * 0.018, base + bed_h / 2.0, pz), 0, mortar, extras)
+                bed_len = length - 0.02
+                bed_z = pz
+                if hall_cut:
+                    bed_len = length - 1.12
+                    bed_z = pz + 0.55
+                add_box(scene, f"{wall_id}_bed_{side}", (0.028, bed_h, bed_len), (face - sign * 0.018, base + bed_h / 2.0, bed_z), 0, mortar, extras)
             else:
                 add_box(scene, f"{wall_id}_bed_{side}", (length - 0.02, bed_h, 0.028), (px, base + bed_h / 2.0, face - sign * 0.018), 0, mortar, extras)
             _course_face(
@@ -1307,7 +1324,12 @@ def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
             if sy > 1.55:
                 rail_y = base + dado_h + 0.03
                 if along_z:
-                    add_box(scene, f"{wall_id}_rail_{side}", (0.09, 0.08, length - 0.02), (face + sign * 0.01, rail_y, pz), 0, stone, extras)
+                    rail_len = length - 0.02
+                    rail_z = pz
+                    if hall_cut:
+                        rail_len = length - 1.12
+                        rail_z = pz + 0.55
+                    add_box(scene, f"{wall_id}_rail_{side}", (0.09, 0.08, rail_len), (face + sign * 0.01, rail_y, rail_z), 0, stone, extras)
                 else:
                     add_box(scene, f"{wall_id}_rail_{side}", (length - 0.02, 0.08, 0.09), (px, rail_y, face + sign * 0.01), 0, stone, extras)
                 upper_bottom = base + dado_h + 0.07
@@ -1398,6 +1420,63 @@ def add_back_door_closure(scene: Scene, mats: dict) -> None:
     )
     # Ceiling stays named ceiling_* so the dressed viewer keeps it visible.
     add_box(scene, "ceiling_passage", (2.28, 0.08, 3.50), (0.20, 2.74, -9.30), 0, plaster, {"part": "ceiling", "dressed_trim": True})
+
+
+def add_hall_right_wall(scene: Scene, mats: dict) -> None:
+    """Light and dress the hall's right wall so the brick reads from the doorway.
+
+    The inner face of passage_east turns away from the key light and falls black.
+    A brick skin and a wall lamp sit only on that hall face.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "module_id": "passage_east"}
+    brick, mortar = mats["hall_brick"], mats["hall_mortar"]
+    # Hall face of passage_east is x=1.22. The skin sits just inside that face.
+    # Stop short of the side door so the brick does not cover that leaf.
+    skin_z0, skin_z1 = -10.52, -7.58
+    skin_len = skin_z1 - skin_z0
+    skin_cz = (skin_z0 + skin_z1) / 2.0
+    add_box(scene, "passage_east_hall_bed", (0.03, 2.72, skin_len), (1.195, 1.38, skin_cz), 0, mortar, extras)
+    _course_face(
+        scene, "passage_east_hall_brick", True, 1.16, skin_cz, skin_len,
+        0.04, 2.70, 0.36, 0.15, 0.05, (brick,), [], extras,
+    )
+    # Near corner of the right hall wall is seen through the doorway and otherwise falls black.
+    add_box(scene, "passage_east_hall_reveal", (0.36, 2.72, 0.05), (1.03, 1.38, -7.66), 0, mortar, extras)
+    _course_face(
+        scene, "passage_east_hall_end", False, -7.64, 1.03, 0.38,
+        0.04, 2.70, 0.16, 0.15, 0.045, (brick,), [], extras,
+    )
+    # Right reveal of the hall doorway faces away from the key and reads as a black band.
+    add_box(scene, "passage_east_door_reveal", (0.05, 2.20, 0.22), (0.845, 1.12, -7.50), 0, brick, extras)
+    _course_face(
+        scene, "passage_east_door_reveal_brick", True, 0.815, -7.50, 0.22,
+        0.04, 2.16, 0.16, 0.14, 0.03, (brick,), [], extras,
+    )
+    # Far corner behind the side door, so the hall wall meets the end wall.
+    add_box(scene, "passage_east_hall_far_bed", (0.03, 2.72, 0.46), (1.195, 1.38, -10.74), 0, mortar, extras)
+    _course_face(
+        scene, "passage_east_hall_far", True, 1.16, -10.74, 0.46,
+        0.04, 2.70, 0.36, 0.15, 0.05, (brick,), [], extras,
+    )
+    # Lamp on this wall only. The left hall lamp and the lamps outside stay put.
+    add_box(scene, "passage_east_lamp_bracket", (0.18, 0.04, 0.04), (1.08, 2.26, -8.55), 0, mats["metal"], extras)
+    add_box(scene, "passage_east_lamp_backplate", (0.03, 0.16, 0.12), (1.18, 2.24, -8.55), 0, mats["metal"], extras)
+    append_gltf(scene, MODELS / "vintage_oil_lamp", "passage_east_wall_lamp", (0.98, 1.72, -8.55), -90, (0.58, 0.58, 0.58))
+
+
+def add_hall_side_panel(scene: Scene, mats: dict) -> None:
+    """Finish the plain panel beside the far door as a framed paneled wood door.
+
+    The gap beside the study door is narrow, so the leaf stays in that opening
+    and uses the same molded door and casing as the other Yard doors.
+    """
+    panel = {
+        "id": "hat_rack",
+        "size": [0.28, 2.10, 0.08],
+        "position": [1.03, 1.05, -10.36],
+        "yaw": 0,
+    }
+    add_paneled_door(scene, panel, mats["wood"], mats["brass"])
 
 
 _BOOK_MESHES: dict[int, list[int]] = {}
@@ -1574,6 +1653,8 @@ def dress(slug: str) -> None:
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
         add_back_door_closure(scene, mats)
+        add_hall_right_wall(scene, mats)
+        add_hall_side_panel(scene, mats)
         add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
