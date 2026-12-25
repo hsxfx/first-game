@@ -454,6 +454,11 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["hall_mortar"] = scene.material_pbr("hall_mortar", (0.42, 0.34, 0.28), roughness=0.96, emissive=(0.10, 0.07, 0.05), double_sided=True)
     # Inner face of the back-door right jamb turns away from the key and the camera fill.
     mats["hall_wood"] = scene.material_pbr("hall_wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.20, 0.12, 0.06), emissive_texture=wood[0], double_sided=True)
+    # Swung-leaf relief only. The recess sits back, and the edge faces the hall camera.
+    mats["leaf_panel"] = scene.material_pbr("leaf_panel", (0.62, 0.50, 0.38), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.08, 0.045, 0.022), emissive_texture=wood[0], double_sided=True)
+    mats["leaf_groove"] = scene.material_pbr("leaf_groove", (0.22, 0.13, 0.07), texture=wood[0], roughness=1, emissive=(0.035, 0.02, 0.01), emissive_texture=wood[0], double_sided=True)
+    mats["leaf_edge"] = scene.material_pbr("leaf_edge", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.34, 0.20, 0.10), emissive_texture=wood[0], double_sided=True)
+    mats["leaf_brass"] = scene.material_pbr("leaf_brass", (0.80, 0.62, 0.28), metallic=0.55, roughness=0.32, emissive=(0.22, 0.14, 0.04), double_sided=True)
     # The yard wall edge beside that jamb also turns away from the key. Light only that return.
     mats["yard_edge_brick"] = scene.material_pbr("yard_edge_brick", (1.05, 0.94, 0.84), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(1.15, 0.68, 0.42), emissive_texture=brick[0], double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
@@ -1561,25 +1566,100 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
 
     The parked leaf already carries shallow Door_8 panels, but from the hall
     they read as a flat slab. Raised stiles, rails, and panels sit only on
-    that face, with a handle on the part of the leaf the doorway camera sees.
-    The leaf itself and the brick meet stay where they are.
+    that face, with a lever handle on the part of the leaf the doorway camera
+    sees. The leaf itself and the brick meet stay where they are.
     """
     extras = {"part": "door_leaf", "dressed_trim": True, "module_id": "back_door"}
-    # This face is seen edge-on from the hall, so unlit sides read black. Use the lit hall wood.
-    wood, brass = mats["hall_wood"], mats["brass"]
-    # Hall face of the leaf is about z=-7.273. Keep the trim in front of that face
-    # and inside the leaf, clear of the brick-to-frame meet at x=0.895.
-    face_z = -7.246
-    add_box(scene, "back_door_leaf_stile_l", (0.075, 2.00, 0.028), (0.952, 1.05, face_z), 0, wood, extras)
-    add_box(scene, "back_door_leaf_stile_r", (0.075, 2.00, 0.028), (1.888, 1.05, face_z), 0, wood, extras)
-    add_box(scene, "back_door_leaf_rail_top", (0.86, 0.08, 0.028), (1.42, 1.97, face_z), 0, wood, extras)
-    add_box(scene, "back_door_leaf_rail_lock", (0.86, 0.07, 0.028), (1.42, 1.08, face_z), 0, wood, extras)
-    add_box(scene, "back_door_leaf_rail_bot", (0.86, 0.10, 0.028), (1.42, 0.18, face_z), 0, wood, extras)
-    add_box(scene, "back_door_leaf_panel_upper", (0.68, 0.70, 0.016), (1.42, 1.52, -7.252), 0, wood, extras)
-    add_box(scene, "back_door_leaf_panel_lower", (0.68, 0.72, 0.016), (1.42, 0.60, -7.252), 0, wood, extras)
-    # The latch edge is off the doorway frame, so the handle sits on the visible face.
-    add_box(scene, "back_door_leaf_handle_plate", (0.028, 0.13, 0.010), (1.035, 1.22, -7.226), 0, brass, extras)
-    add_box(scene, "back_door_leaf_handle", (0.080, 0.016, 0.016), (1.078, 1.22, -7.210), 0, brass, extras)
+    wood = mats["hall_wood"]
+    recess, groove, edge, brass = mats["leaf_panel"], mats["leaf_groove"], mats["leaf_edge"], mats["leaf_brass"]
+
+    def face_quad(name, x0, y0, z0, x1, y1, z1, material):
+        # Hall-facing chamfer. Left edge sits back on the leaf, right edge meets the raised front.
+        scene.add_mesh(
+            name,
+            [x0, y0, z0, x1, y0, z1, x1, y1, z1, x0, y1, z0],
+            [0, 0, 1] * 4,
+            [0, 0, 1, 0, 1, 1, 0, 1],
+            [0, 1, 2, 0, 2, 3],
+            material,
+            extras,
+        )
+
+    def brass_bar(name, radius, length, position, yaw, pitch):
+        arrays = cylinder_arrays(radius, length, 16)
+        positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+        # Close the open ends so the rose and the lever read as solid metal.
+        hy = length / 2
+        for sign, ny in ((-1, -1), (1, 1)):
+            base = len(positions) // 3
+            positions.extend((position[0], position[1], position[2]))
+            # Cap normal follows the cylinder axis after the same rotation as the wall.
+            axis = transform([0, ny, 0], [0, ny, 0], (0, 0, 0), yaw, pitch)[1]
+            normals.extend(axis)
+            uvs_cap = [0.5, 0.5]
+            ring = []
+            for i in range(16):
+                ang = (i / 16) * math.tau
+                local = (math.cos(ang) * radius, sign * hy, math.sin(ang) * radius)
+                world_p, world_n = transform(list(local), [0, ny, 0], position, yaw, pitch)
+                ring.append(len(positions) // 3)
+                positions.extend(world_p)
+                normals.extend(world_n)
+                uvs_cap.extend((0.5 + 0.5 * math.cos(ang), 0.5 + 0.5 * math.sin(ang)))
+            arrays[2].extend(uvs_cap)
+            for i in range(16):
+                a = ring[i]
+                b = ring[(i + 1) % 16]
+                if sign > 0:
+                    arrays[3].extend((base, a, b))
+                else:
+                    arrays[3].extend((base, b, a))
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], brass, extras)
+
+    # Hall face of the leaf is about z=-7.273. The recess is a hall-facing sheet,
+    # so it has no side that can open a dark strip beside the brick.
+    leaf_x0, leaf_x1 = 0.8952, 1.942
+    recess_z = -7.266
+    face_quad("back_door_leaf_recess", leaf_x0, 0.02, recess_z, leaf_x1, 2.08, recess_z, recess)
+
+    stile_z = -7.228
+    stile_depth = 0.046
+    stile_front = stile_z + stile_depth / 2
+    # The left stile's side faces the camera and reads as a dark strip. A hall-facing
+    # chamfer carries the stile out to the leaf edge, and the stile itself starts inboard.
+    add_box(scene, "back_door_leaf_stile_l", (0.086, 2.02, stile_depth), (0.965, 1.05, stile_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_stile_r", (0.078, 2.02, stile_depth), (1.888, 1.05, stile_z), 0, wood, extras)
+    # The chamfer reaches the stile front before the stile side, then a flat lip
+    # covers that side so the camera sees wood instead of the dark edge.
+    face_quad("back_door_leaf_stile_l_edge", leaf_x0, 0.02, recess_z, 0.918, 2.08, stile_front + 0.003, edge)
+    face_quad("back_door_leaf_stile_l_lip", 0.916, 0.02, stile_front + 0.003, 0.938, 2.08, stile_front + 0.003, edge)
+
+    add_box(scene, "back_door_leaf_rail_top", (0.84, 0.09, stile_depth), (1.42, 1.985, stile_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_rail_lock", (0.84, 0.085, stile_depth), (1.42, 1.085, stile_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_rail_bot", (0.84, 0.11, stile_depth), (1.42, 0.145, stile_z), 0, wood, extras)
+
+    # Shadow gaps between the raised frame and the raised panel fields.
+    add_box(scene, "back_door_leaf_groove_l", (0.016, 1.78, 0.006), (1.016, 1.05, -7.262), 0, groove, extras)
+    add_box(scene, "back_door_leaf_groove_upper", (0.70, 0.014, 0.006), (1.39, 1.918, -7.262), 0, groove, extras)
+    add_box(scene, "back_door_leaf_groove_lock_u", (0.70, 0.014, 0.006), (1.39, 1.138, -7.262), 0, groove, extras)
+    add_box(scene, "back_door_leaf_groove_lock_d", (0.70, 0.014, 0.006), (1.39, 1.032, -7.262), 0, groove, extras)
+    add_box(scene, "back_door_leaf_groove_bot", (0.70, 0.014, 0.006), (1.39, 0.214, -7.262), 0, groove, extras)
+
+    panel_z = -7.246
+    panel_depth = 0.028
+    panel_front = panel_z + panel_depth / 2
+    add_box(scene, "back_door_leaf_panel_upper", (0.66, 0.74, panel_depth), (1.40, 1.528, panel_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_panel_lower", (0.66, 0.76, panel_depth), (1.40, 0.612, panel_z), 0, wood, extras)
+    # Panel sides also face the hall camera. Chamfer the left edge of each raised field.
+    face_quad("back_door_leaf_panel_upper_edge", 1.028, 1.158, -7.262, 1.072, 1.898, panel_front, edge)
+    face_quad("back_door_leaf_panel_lower_edge", 1.028, 0.232, -7.262, 1.072, 0.992, panel_front, edge)
+
+    # Lever handle on the visible stile. The rose faces the hall, and the lever stands off it.
+    brass_bar("back_door_leaf_handle_rose", 0.028, 0.016, (0.968, 1.205, -7.186), 0, 90)
+    brass_bar("back_door_leaf_handle_neck", 0.010, 0.030, (0.968, 1.205, -7.168), 0, 90)
+    brass_bar("back_door_leaf_handle_lever", 0.011, 0.108, (1.028, 1.188, -7.156), 90, 90)
+    brass_bar("back_door_leaf_handle_tip", 0.016, 0.018, (1.086, 1.188, -7.156), 0, 90)
+    add_box(scene, "back_door_leaf_handle_shadow", (0.10, 0.008, 0.010), (1.030, 1.172, -7.168), 0, groove, extras)
 
 
 def add_hall_side_panel(scene: Scene, mats: dict) -> None:
