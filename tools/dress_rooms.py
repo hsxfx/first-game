@@ -1266,7 +1266,7 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
     def world(nx, ny, nz):
         return (cx + nx * scale, floor_y + ny * scale, cz + nz * scale)
 
-    def panel(tag, origin, axis_u, axis_v, u0, u1, v0, v1, block, proud_dir=1.0):
+    def panel(tag, origin, axis_u, axis_v, u0, u1, v0, v1, block, proud_dir=1.0, gap=gap, proud=proud, stone=stone, joint=joint):
         # Joint bed, then running-bond blocks proud of the marble face.
         u_mid = (u0 + u1) / 2.0
         v_mid = (v0 + v1) / 2.0
@@ -1321,8 +1321,20 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
     lintel_y0 = 1.879 * scale
     panel("jamb_l", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
     panel("jamb_r", (cx + jamb_in, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
-    # Lintel face only. Courses above this band cover the plaster wall; a higher front edge leaves the lower lip bare.
-    panel("lintel", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out * 2.0, 1.828 * scale, 1.958 * scale, (0.13, 0.080))
+    # Lintel face only. Two short courses keep the plaster wall and the lower lip, and the deeper joint reads from the hearth camera.
+    panel(
+        "lintel",
+        (cx - jamb_out, floor_y, front[2]),
+        0,
+        1,
+        0.0,
+        jamb_out * 2.0,
+        1.828 * scale,
+        1.958 * scale,
+        (0.070, 0.038),
+        gap=0.011,
+        proud=0.018,
+    )
     # Hearth shelf face and top lip. The shelf nose sits in front of the marble face at z = 0.16.
     shelf_front = world(0.0, 0.0, 0.236)[2]
     panel("sill", (cx - jamb_out, floor_y, shelf_front), 0, 1, 0.0, jamb_out * 2.0, 0.590 * scale, 0.792 * scale, (0.13, 0.058))
