@@ -14,6 +14,8 @@ from conditions.json, or when a conditions.json row does not match the scene
 file. Also fails when a scene link is missing from links.json, when a
 links.json row does not match the scene file, or when a link target names a
 scene with no scene file and that scene is not in gaps.json or play_stops.json.
+Also fails when a scene action is missing from actions.json, or when an
+actions.json row does not match the scene file.
 """
 
 from __future__ import annotations
@@ -842,6 +844,106 @@ def check_links(gaps_doc: dict, failures: list[str]) -> None:
             )
 
 
+def is_action_key(key) -> bool:
+    return isinstance(key, str) and (key in ("action", "state") or key.endswith("_action"))
+
+
+def collect_action_fields(value, found: list[tuple]) -> None:
+    if isinstance(value, dict):
+        for key, item in value.items():
+            if is_action_key(key):
+                found.append((key, item))
+            elif key not in ("text", "source_text", "prompt", "label"):
+                collect_action_fields(item, found)
+    elif isinstance(value, list):
+        for item in value:
+            collect_action_fields(item, found)
+
+
+def scene_actions() -> list[dict]:
+    rows: list[dict] = []
+    seen: set[tuple] = set()
+
+    def add(scene_id, node_id, choice_id, key, value) -> None:
+        marker = (scene_id, node_id, choice_id, key, json.dumps(value, ensure_ascii=False, sort_keys=True))
+        if marker in seen:
+            return
+        seen.add(marker)
+        rows.append({
+            "scene_id": scene_id,
+            "node_id": node_id,
+            "choice_id": choice_id,
+            "action_key": key,
+            "action_value": value,
+        })
+
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        owners = []
+        for node in scene.get("nodes") or []:
+            if isinstance(node, dict):
+                owners.append(node)
+        for choice in scene.get("choices") or []:
+            if isinstance(choice, dict):
+                owners.append(choice)
+        for owner in owners:
+            node_id = owner.get("node_id")
+            node_fields: list[tuple] = []
+            node_body = {key: value for key, value in owner.items() if key != "options"}
+            collect_action_fields(node_body, node_fields)
+            for key, value in node_fields:
+                add(scene_id, node_id, None, key, value)
+            for option in owner.get("options") or []:
+                if not isinstance(option, dict):
+                    continue
+                option_fields: list[tuple] = []
+                collect_action_fields(option, option_fields)
+                for key, value in option_fields:
+                    add(scene_id, node_id, option.get("choice_id"), key, value)
+    return rows
+
+
+def action_key(row: dict) -> tuple:
+    return (
+        row.get("scene_id"),
+        row.get("node_id"),
+        row.get("choice_id"),
+        row.get("action_key"),
+        json.dumps(row.get("action_value"), ensure_ascii=False, sort_keys=True),
+    )
+
+
+def check_actions(failures: list[str]) -> None:
+    path = STORY / "actions.json"
+    if not path.exists():
+        failures.append("actions.json is missing")
+        return
+    recorded = load_json(path).get("actions") or []
+    expected = scene_actions()
+    recorded_map = {}
+    for row in recorded:
+        if not isinstance(row, dict):
+            failures.append("actions.json has a row that is not an object")
+            continue
+        recorded_map[action_key(row)] = row
+    expected_map = {action_key(row): row for row in expected}
+    for key, row in expected_map.items():
+        stored = recorded_map.get(key)
+        if stored is None:
+            failures.append(
+                f"{row.get('scene_id')}: action {row.get('node_id')} {row.get('choice_id')} {row.get('action_key')} is missing from actions.json"
+            )
+        elif stored != row:
+            failures.append(
+                f"{row.get('scene_id')}: actions.json row {row.get('node_id')} {row.get('choice_id')} does not match the scene file"
+            )
+    for key, row in recorded_map.items():
+        if key not in expected_map:
+            failures.append(
+                f"{row.get('scene_id')}: actions.json row {row.get('node_id')} {row.get('choice_id')} does not match the scene file"
+            )
+
+
 def check_conditions(failures: list[str]) -> None:
     path = STORY / "conditions.json"
     if not path.exists():
@@ -998,6 +1100,7 @@ def main() -> int:
     check_play_stops(gaps_doc, failures)
     check_conditions(failures)
     check_links(gaps_doc, failures)
+    check_actions(failures)
 
     if failures:
         print(f"FAIL {len(failures)}")
