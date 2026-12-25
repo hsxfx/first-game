@@ -15,6 +15,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `order.json` — play order of converted scenes inside each volume and each route
 - `effects.json` — every converted choice effect, stored as written, with schema variants
 - `cast.json` — every speaker id used by a converted scene, the scenes it appears in, and whether a placeholder mesh exists on the blockout branches
+- `cast_fallback.json` — generic placeholder roles for speaker ids that have no dedicated mesh
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
@@ -108,3 +109,5 @@ No converted node stores its own `effects` field. Effects are on choice options.
 A placeholder mesh counts when `cursor/opening-blockout-maps-5ebf`, `cursor/route-blockout-maps-f723`, or `cursor/v03-v05-blockout-maps-7476` has a `character_placeholder` whose id equals the speaker id. It also counts when the route branch `tools/route_places.py` `SPEAKERS` map explicitly assigns that speaker id to an existing placeholder. The route branch hint rules and clerk fallback are not a mesh for that speaker id.
 
 A speaker label with no id is listed under `speaker_labels_without_id`. It is not given a new speaker id.
+
+`cast_fallback.json` maps each speaker id that has no dedicated mesh to a generic role when the converted speaker label or the speaker id names that role. The roles are `clerk`, `dockhand`, `guard`, `driver`, `shopkeeper`, and `printer`. `driver` uses the existing `char_npc_coachman` placeholder. `narrator` and `NARRATOR` have no mesh. If the label and id do not name one of those roles, `role` is null and `placeholder_mesh` is false. No name or dialogue is added.

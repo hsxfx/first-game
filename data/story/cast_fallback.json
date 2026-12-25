@@ -1,0 +1,2665 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": "data/story/cast.json speakers_without_mesh",
+  "speaker_count": 141,
+  "role_counts": {
+    "clerk": 29,
+    "dockhand": 12,
+    "guard": 36,
+    "driver": 6,
+    "shopkeeper": 7,
+    "printer": 2,
+    "narrator_no_mesh": 2,
+    "unmatched_no_mesh": 47
+  },
+  "rules": {
+    "scope": "Only speaker ids that cast.json marks as having no dedicated placeholder mesh.",
+    "role": "The role is taken from the converted speaker label when that label names a job, otherwise from a role word in the speaker id. Personal names in labels are not roles.",
+    "roles": "Generic roles are clerk, dockhand, guard, driver, shopkeeper, and printer. Each role points at the existing generic placeholder on the route blockout branch. driver uses char_npc_coachman.",
+    "narrator": "narrator and NARRATOR are marked with no mesh and no role.",
+    "unmatched": "If the label and id do not name one of the generic roles, role is null and placeholder_mesh is false. No role was invented for those ids.",
+    "no_invention": "No character name or dialogue was added. Labels are copied from the converted scenes."
+  },
+  "generic_roles": [
+    {
+      "role": "clerk",
+      "generic_mesh_id": "char_npc_clerk",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ]
+    },
+    {
+      "role": "dockhand",
+      "generic_mesh_id": "char_npc_dockhand",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ]
+    },
+    {
+      "role": "guard",
+      "generic_mesh_id": "char_npc_guard",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ]
+    },
+    {
+      "role": "driver",
+      "generic_mesh_id": "char_npc_coachman",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ]
+    },
+    {
+      "role": "shopkeeper",
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ]
+    },
+    {
+      "role": "printer",
+      "generic_mesh_id": "char_npc_printer",
+      "branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_printer.glb"
+        }
+      ]
+    }
+  ],
+  "unmatched_speaker_ids": [
+    "BUYER_A",
+    "BUYER_B",
+    "ESCORT",
+    "FOREMAN",
+    "GATE_KEEPER",
+    "GREGSON",
+    "NPC_BLACKCAR_MAN",
+    "NPC_BROKER",
+    "NPC_CART_ESCORT",
+    "NPC_COUNCILOR",
+    "NPC_DEPUTY_OFFICIAL",
+    "NPC_ENVOY",
+    "NPC_FOREMAN",
+    "NPC_FRENCH_TAIL",
+    "NPC_MAIL_ESCORT",
+    "NPC_PAWN_LAWYER",
+    "NPC_STAGEHAND",
+    "NPC_STEWARD",
+    "NPC_TICKET_MASTER",
+    "NPC_UMBRELLA_GENT",
+    "NPC_WAREHOUSE_FOREMAN",
+    "NPC_WHARF_BUYER",
+    "PORTER",
+    "RUNNER",
+    "captain",
+    "char_agent_a",
+    "char_agent_b",
+    "char_billy",
+    "char_carriage_broker",
+    "char_debt_boss",
+    "char_depot_steward",
+    "char_milkboy",
+    "char_opera_steward",
+    "char_porter",
+    "char_rival_official",
+    "char_shadow",
+    "char_vance_agent",
+    "char_weighmaster",
+    "checker",
+    "first_mate",
+    "hans",
+    "keeper",
+    "mole",
+    "npc_envoy",
+    "porter",
+    "receiver",
+    "steward"
+  ],
+  "speakers": [
+    {
+      "speaker_id": "AUDIT_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S13"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "BARGE_HAND",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S10"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "hand"
+    },
+    {
+      "speaker_id": "BUYER_A",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "BUYER_B",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "ESCORT",
+      "speaker_labels": [
+        "煤车押运人"
+      ],
+      "scenes": [
+        "R1_S11"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "FOREMAN",
+      "speaker_labels": [
+        "货栈监工",
+        "转运棚监工"
+      ],
+      "scenes": [
+        "R1_S09",
+        "R1_S10"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "GATE_KEEPER",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S11"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "GREGSON",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "GUARD_1",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "GUARD_2",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "HOME_OFFICE_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "LAUNDRESS",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "laundress"
+    },
+    {
+      "speaker_id": "LOOKOUT",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S10"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "NARRATOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18",
+        "R2_S38",
+        "R3_S17",
+        "R4_S17",
+        "R4_S18",
+        "R4_S38",
+        "R5_S18"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "narrator",
+      "matched_token": "narrator id or label 旁白"
+    },
+    {
+      "speaker_id": "NPC_AUDITOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S14"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "auditor"
+    },
+    {
+      "speaker_id": "NPC_BARGEMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S18"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "bargeman"
+    },
+    {
+      "speaker_id": "NPC_BARGE_MASTER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S20"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "barge"
+    },
+    {
+      "speaker_id": "NPC_BARGE_SKIPPER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S33"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "skipper"
+    },
+    {
+      "speaker_id": "NPC_BLACKCAR_MAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_BOATMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S18"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "boatman"
+    },
+    {
+      "speaker_id": "NPC_BROKER",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S37"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_CABINET_CLERK",
+      "speaker_labels": [
+        "巴恩斯文书"
+      ],
+      "scenes": [
+        "R6_S37"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "文书"
+    },
+    {
+      "speaker_id": "NPC_CARTER",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S38"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "carter"
+    },
+    {
+      "speaker_id": "NPC_CART_ESCORT",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S33"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_CLERK",
+      "speaker_labels": [
+        "书记员"
+      ],
+      "scenes": [
+        "R1_S14",
+        "R1_S17",
+        "R5_S14"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "书记员"
+    },
+    {
+      "speaker_id": "NPC_CLERK_W",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S27"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "NPC_COACHMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S19"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "coachman"
+    },
+    {
+      "speaker_id": "NPC_CONDUCTOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "conductor"
+    },
+    {
+      "speaker_id": "NPC_CONSTABLE",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S17"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "constable"
+    },
+    {
+      "speaker_id": "NPC_COUNCILOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S18",
+        "R6_S19"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_COURIER",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S17",
+        "R5_S36",
+        "R6_S19"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "courier"
+    },
+    {
+      "speaker_id": "NPC_COURIER_MATE",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S38"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "courier"
+    },
+    {
+      "speaker_id": "NPC_DEPUTY_OFFICIAL",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S29"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_DOCK_FOREMAN",
+      "speaker_labels": [
+        "船坞外闸工头"
+      ],
+      "scenes": [
+        "R2_S38"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "船坞"
+    },
+    {
+      "speaker_id": "NPC_ENVOY",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S17"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_FOREMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S14"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_FRENCH_TAIL",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S21"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_GAS_INSPECTOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S37"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "NPC_GAS_WATCHMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S20"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watchman"
+    },
+    {
+      "speaker_id": "NPC_GENDARME",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S18"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "gendarme"
+    },
+    {
+      "speaker_id": "NPC_GREY_COAT",
+      "speaker_labels": [
+        "灰呢送信人"
+      ],
+      "scenes": [
+        "R6_S36",
+        "R6_S37"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "送信人"
+    },
+    {
+      "speaker_id": "NPC_HARBOR_GUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S18"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17",
+        "R6_S14"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR_GREY",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S38"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR_WH",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S17"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "NPC_LAUNCH_LOOKOUT",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S20"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "NPC_LOOKOUT",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S14"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "NPC_MAIL_ESCORT",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S22"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_MAIL_GUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S33"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "NPC_MESSENGER",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S37",
+        "R1_S38",
+        "R6_S17"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "messenger"
+    },
+    {
+      "speaker_id": "NPC_MORAN_SCOUT",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S22"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "scout"
+    },
+    {
+      "speaker_id": "NPC_NIGHT_FERRYMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S22"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "ferryman"
+    },
+    {
+      "speaker_id": "NPC_NIGHT_WATCH",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S38"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watch"
+    },
+    {
+      "speaker_id": "NPC_PAWNBROKER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S17"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "pawnbroker"
+    },
+    {
+      "speaker_id": "NPC_PAWN_LAWYER",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S21"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_PILOT",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17",
+        "R3_S18"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "pilot"
+    },
+    {
+      "speaker_id": "NPC_POST_GUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S36"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "NPC_PRINTER_BOSS",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S37"
+      ],
+      "role": "printer",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_printer",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_printer.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "printer"
+    },
+    {
+      "speaker_id": "NPC_RIVER_POLICE",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S18"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "police"
+    },
+    {
+      "speaker_id": "NPC_SEAL_COURIER",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S33"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "courier"
+    },
+    {
+      "speaker_id": "NPC_SECRETARY",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S17",
+        "R6_S18"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "secretary"
+    },
+    {
+      "speaker_id": "NPC_SEWER_GUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S37"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "NPC_SLUICE_KEEPER",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S33"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "sluice"
+    },
+    {
+      "speaker_id": "NPC_STAGEHAND",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S17"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_STATIONER_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S38"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "NPC_STEWARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S22"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_TELEGRAPH_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S33",
+        "R5_S19"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "NPC_TICKET_MASTER",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S21"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_TRACKER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S17"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "tracker"
+    },
+    {
+      "speaker_id": "NPC_TUG_CAPTAIN",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S37",
+        "R3_S38"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "tug"
+    },
+    {
+      "speaker_id": "NPC_TYPESETTER",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S37"
+      ],
+      "role": "printer",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_printer",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_printer.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "typesetter"
+    },
+    {
+      "speaker_id": "NPC_UMBRELLA_GENT",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S22"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_WAREHOUSE_FOREMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S33"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_WAREHOUSE_GUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S21"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "guard"
+    },
+    {
+      "speaker_id": "NPC_WATCHER",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S18"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watcher"
+    },
+    {
+      "speaker_id": "NPC_WATCHMAKER",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watchmaker"
+    },
+    {
+      "speaker_id": "NPC_WEST_WING_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S37"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "NPC_WHARF_BUYER",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S38"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "NPC_WHARF_CLERK",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S38"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "NPC_WHITEHALL_COURIER",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S22"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "courier"
+    },
+    {
+      "speaker_id": "PATROL_NPC",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S09"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "patrol"
+    },
+    {
+      "speaker_id": "PORTER",
+      "speaker_labels": [
+        "搬运工"
+      ],
+      "scenes": [
+        "R1_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "RED_GUARD",
+      "speaker_labels": [
+        "红灯追兵"
+      ],
+      "scenes": [
+        "R1_S11"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "追兵"
+    },
+    {
+      "speaker_id": "RUNNER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "SCRIBE_DEPUTY",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S11"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "scribe"
+    },
+    {
+      "speaker_id": "SHOPKEEPER",
+      "speaker_labels": [
+        "老霍金斯"
+      ],
+      "scenes": [
+        "R1_S13"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "shopkeeper"
+    },
+    {
+      "speaker_id": "STALLHOLDER",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "stallholder"
+    },
+    {
+      "speaker_id": "STATION_CLERK",
+      "speaker_labels": [
+        "货站分拣员"
+      ],
+      "scenes": [
+        "R1_S06"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "分拣员"
+    },
+    {
+      "speaker_id": "TRACKER_NPC",
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S10"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "tracker"
+    },
+    {
+      "speaker_id": "VANGUARD",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S11"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "vanguard"
+    },
+    {
+      "speaker_id": "WATCHMAN",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S11"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watchman"
+    },
+    {
+      "speaker_id": "bookkeeper",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S10"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "bookkeeper"
+    },
+    {
+      "speaker_id": "captain",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_agent_a",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S03",
+        "R1_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_agent_b",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S03"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_billy",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_bookseller",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S03"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "bookseller"
+    },
+    {
+      "speaker_id": "char_carriage_broker",
+      "speaker_labels": [
+        "马丁·霍尔斯"
+      ],
+      "scenes": [
+        "R6_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_city_clerk",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S04"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "char_clerk",
+      "speaker_labels": [
+        "老书吏"
+      ],
+      "scenes": [
+        "R3_S11"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "书吏"
+    },
+    {
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_labels": [
+        "白厅内务部文书官"
+      ],
+      "scenes": [
+        "R5_S03"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "文书官"
+    },
+    {
+      "speaker_id": "char_courier",
+      "speaker_labels": [
+        "白厅信差"
+      ],
+      "scenes": [
+        "R3_S11"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "信差"
+    },
+    {
+      "speaker_id": "char_debt_boss",
+      "speaker_labels": [
+        "科尔"
+      ],
+      "scenes": [
+        "R6_S03"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_depot_steward",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_dock_hand",
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "hand"
+    },
+    {
+      "speaker_id": "char_lookout_a",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S03"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "char_lookout_b",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S03"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "char_medical_clerk",
+      "speaker_labels": [
+        "军医局文书"
+      ],
+      "scenes": [
+        "R3_S09"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "文书"
+    },
+    {
+      "speaker_id": "char_milkboy",
+      "speaker_labels": [
+        "送奶童"
+      ],
+      "scenes": [
+        "R6_S03"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_moran_lookout",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "char_north_watchman",
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S04"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "watchman"
+    },
+    {
+      "speaker_id": "char_opera_steward",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_pier_clerk",
+      "speaker_labels": [
+        "登船书记员"
+      ],
+      "scenes": [
+        "R3_S13"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "书记员"
+    },
+    {
+      "speaker_id": "char_port_clerk",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "clerk"
+    },
+    {
+      "speaker_id": "char_porter",
+      "speaker_labels": [
+        "搬运领班"
+      ],
+      "scenes": [
+        "R3_S14"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_registrar",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S03"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "registrar"
+    },
+    {
+      "speaker_id": "char_rival_official",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S03"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_shadow",
+      "speaker_labels": [
+        "灰呢帽客"
+      ],
+      "scenes": [
+        "R3_S13",
+        "R3_S14"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_tea_sentry",
+      "speaker_labels": [
+        "茶棚暗哨"
+      ],
+      "scenes": [
+        "R3_S10"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "label",
+      "matched_token": "暗哨"
+    },
+    {
+      "speaker_id": "char_vance_agent",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "char_weighmaster",
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "checker",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S07"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "coachman",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09",
+        "R6_S10",
+        "R6_S11"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "coachman"
+    },
+    {
+      "speaker_id": "customs_inspector",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "customs_officer",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S10"
+      ],
+      "role": "clerk",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_clerk",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_clerk.glb"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "file": "assets/characters/char_npc_clerk.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "officer"
+    },
+    {
+      "speaker_id": "dock_lookout",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S11"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "lookout"
+    },
+    {
+      "speaker_id": "ferryman",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S10"
+      ],
+      "role": "dockhand",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_dockhand",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_dockhand.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "ferryman"
+    },
+    {
+      "speaker_id": "first_mate",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "french_inspector",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S11"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "inspector"
+    },
+    {
+      "speaker_id": "french_merchant",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "role": "shopkeeper",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_shopkeeper",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_shopkeeper.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "merchant"
+    },
+    {
+      "speaker_id": "hans",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S06"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "keeper",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "mole",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "narrator",
+      "speaker_labels": [],
+      "scenes": [
+        "V01_S09",
+        "V01_S15",
+        "V01_S16",
+        "V01_S17",
+        "V01_S18",
+        "V01_S19",
+        "V01_S21",
+        "V01_S22",
+        "V01_S24",
+        "V01_S25",
+        "V02_S06",
+        "V02_S13",
+        "V02_S14",
+        "V02_S15",
+        "V02_S16",
+        "V02_S17",
+        "V02_S19",
+        "V02_S20",
+        "V02_S21",
+        "V02_S22",
+        "V02_S23",
+        "V02_S24",
+        "V02_S25",
+        "V02_S26",
+        "V02_S27",
+        "V02_S28",
+        "V02_S29",
+        "V02_S30",
+        "V02_S31",
+        "V02_S32",
+        "V02_S35",
+        "V02_S36",
+        "V03_S01",
+        "V03_S02",
+        "V03_S03",
+        "V03_S04",
+        "V03_S05",
+        "V03_S07",
+        "V03_S09",
+        "V03_S10",
+        "V03_S21",
+        "R4_S06",
+        "R4_S07",
+        "R4_S08",
+        "R4_S09",
+        "R4_S10",
+        "R4_S11",
+        "R4_S13",
+        "R4_S14"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "narrator",
+      "matched_token": "narrator id or label 旁白"
+    },
+    {
+      "speaker_id": "npc_conductor",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S14"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "conductor"
+    },
+    {
+      "speaker_id": "npc_envoy",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S14"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "porter",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S08"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "receiver",
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "steward",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S10"
+      ],
+      "role": null,
+      "placeholder_mesh": false,
+      "generic_mesh_id": null,
+      "generic_mesh_branches": [],
+      "matched_from": "unmatched",
+      "matched_token": null
+    },
+    {
+      "speaker_id": "ticket_conductor",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "role": "driver",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_coachman",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_coachman.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "conductor"
+    },
+    {
+      "speaker_id": "ticket_sentry",
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "role": "guard",
+      "placeholder_mesh": true,
+      "generic_mesh_id": "char_npc_guard",
+      "generic_mesh_branches": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "file": "assets/characters/char_npc_guard.glb"
+        }
+      ],
+      "matched_from": "id",
+      "matched_token": "sentry"
+    }
+  ]
+}
