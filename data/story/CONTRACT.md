@@ -17,6 +17,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
+- `check_story.py` — fails if a converted scene is missing from the catalogs, or if dialogue or choice text differs from the stored scene file
 
 ## Start
 
@@ -29,6 +30,8 @@ The first player choice is node `V01_S01_C1` in `scenes/V01_S01.json`.
 ## Lines and choices
 
 `lines` holds every non-choice node. `choices` holds every choice node. `nodes` is the same graph in source order so a loader can follow links without joining the two arrays.
+
+Run `python3 data/story/check_story.py`. It fails if a converted scene is missing from `manifest.json`, `locations.json`, `order.json`, or `effects.json`, or if a dialogue line or choice text differs from the stored scene file. Pass `--source` with the original scene directory to also compare that text with the source files. Do not rewrite dialogue to make the checker pass.
 
 Line text, choice `prompt`, and option `text` are copied from the released script. Do not substitute other wording.
 
