@@ -5,7 +5,7 @@
   "format": "glTF 2.0 binary (.glb)",
   "policy": [
     "Original layout geometry generated in this repository.",
-    "Whitechapel apothecary, 221B Baker Street, and Scotland Yard are dressed with Poly Haven CC0 textures and models and Quaternius CC0 meshes.",
+    "Whitechapel apothecary, 221B Baker Street, and Scotland Yard are dressed with Poly Haven CC0 textures and models and Quaternius CC0 meshes. The 221B sitting room also uses Mint CC0 furniture, a Grab3D CC0 violin, and original generated finishes.",
     "Whitechapel shop fixtures, glass view, hearth fire volume, bookcase goods, and replacement furniture are recorded with source, author, and license. The hearth fire is an original translucent volume made in this repository.",
     "The player and the characters who stand in those three rooms are Microsoft Rocketbox avatars, MIT.",
     "No majo-no-tabitabi fan models.",
@@ -20,7 +20,7 @@
         "assets/maps/baker_street_221b.glb",
         "source/obj/baker_street_221b.obj"
       ],
-      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
+      "source": "original layout geometry dressed by tools/dress_rooms.py and tools/dress_baker_street.py with Poly Haven, Quaternius, Mint, and Grab3D CC0 assets",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -1566,6 +1566,196 @@
       "license": "CC0-1.0",
       "license_file": "assets/licenses/polyhaven-CC0.txt",
       "editable": false
+    },
+    {
+      "id": "polyhaven_model_sofa_02",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/sofa_02/info.json",
+        "assets/third_party/polyhaven/models/sofa_02/sofa_02.bin",
+        "assets/third_party/polyhaven/models/sofa_02/sofa_02_1k.gltf",
+        "assets/third_party/polyhaven/models/sofa_02/textures/sofa_02_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/sofa_02/textures/sofa_02_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/sofa_02/textures/sofa_02_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/sofa_02",
+      "author": "Kirill Sannikov",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_round_wooden_table_02",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/round_wooden_table_02/info.json",
+        "assets/third_party/polyhaven/models/round_wooden_table_02/round_wooden_table_02.bin",
+        "assets/third_party/polyhaven/models/round_wooden_table_02/round_wooden_table_02_1k.gltf",
+        "assets/third_party/polyhaven/models/round_wooden_table_02/textures/round_wooden_table_02_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/round_wooden_table_02/textures/round_wooden_table_02_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/round_wooden_table_02/textures/round_wooden_table_02_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/round_wooden_table_02",
+      "author": "Ulan Cabanilla",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_magnifying_glass_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/magnifying_glass_01/info.json",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/magnifying_glass_01.bin",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/magnifying_glass_01_1k.gltf",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/textures/magnifying_glass_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/textures/magnifying_glass_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/textures/magnifying_glass_01_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/magnifying_glass_01/textures/magnifying_glass_01_rough_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/magnifying_glass_01",
+      "author": "Nazar Borodavka",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_tea_set_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/tea_set_01/info.json",
+        "assets/third_party/polyhaven/models/tea_set_01/tea_set_01.bin",
+        "assets/third_party/polyhaven/models/tea_set_01/tea_set_01_1k.gltf",
+        "assets/third_party/polyhaven/models/tea_set_01/textures/tea_set_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/tea_set_01/textures/tea_set_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/tea_set_01/textures/tea_set_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/tea_set_01",
+      "author": "Rico Cilliers, James Ray Cock, Jurita Burger",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_floral_jacquard",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/floral_jacquard/diff.jpg",
+        "assets/third_party/polyhaven/textures/floral_jacquard/info.json",
+        "assets/third_party/polyhaven/textures/floral_jacquard/nor.jpg",
+        "assets/third_party/polyhaven/textures/floral_jacquard/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/floral_jacquard",
+      "author": "colormass, processing by Rico Cilliers",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_velour_velvet",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/velour_velvet/diff.jpg",
+        "assets/third_party/polyhaven/textures/velour_velvet/info.json",
+        "assets/third_party/polyhaven/textures/velour_velvet/nor.jpg",
+        "assets/third_party/polyhaven/textures/velour_velvet/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/velour_velvet",
+      "author": "colormass, processing by Rico Cilliers",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "mint_leather_armchair",
+      "kind": "model",
+      "files": [
+        "assets/third_party/mint/leather_armchair/info.json",
+        "assets/third_party/mint/leather_armchair/leather_armchair.bin",
+        "assets/third_party/mint/leather_armchair/leather_armchair_1k.gltf",
+        "assets/third_party/mint/leather_armchair/textures/image_0.jpg",
+        "assets/third_party/mint/leather_armchair/textures/image_1.jpg",
+        "assets/third_party/mint/leather_armchair/textures/image_2.jpg"
+      ],
+      "source": "https://mint.gg/free-3d-models/leather-armchair",
+      "author": "Mint",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/mint-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "mint_wingback_armchair",
+      "kind": "model",
+      "files": [
+        "assets/third_party/mint/wingback_armchair/info.json",
+        "assets/third_party/mint/wingback_armchair/textures/image_0.jpg",
+        "assets/third_party/mint/wingback_armchair/textures/image_1.jpg",
+        "assets/third_party/mint/wingback_armchair/textures/image_2.jpg",
+        "assets/third_party/mint/wingback_armchair/wingback_armchair.bin",
+        "assets/third_party/mint/wingback_armchair/wingback_armchair_1k.gltf"
+      ],
+      "source": "https://mint.gg/free-3d-models/wingback-armchair",
+      "author": "Mint",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/mint-CC0.txt",
+      "editable": false,
+      "notes": "Upholstery recolored from sage green to brown leather in this repository."
+    },
+    {
+      "id": "mint_writing_desk",
+      "kind": "model",
+      "files": [
+        "assets/third_party/mint/writing_desk/info.json",
+        "assets/third_party/mint/writing_desk/textures/image_0.jpg",
+        "assets/third_party/mint/writing_desk/textures/image_1.jpg",
+        "assets/third_party/mint/writing_desk/textures/image_2.jpg",
+        "assets/third_party/mint/writing_desk/writing_desk.bin",
+        "assets/third_party/mint/writing_desk/writing_desk_1k.gltf"
+      ],
+      "source": "https://mint.gg/free-3d-models/writing-desk-with-drawers",
+      "author": "Mint",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/mint-CC0.txt",
+      "editable": false,
+      "notes": "Base color darkened toward brown wood in this repository."
+    },
+    {
+      "id": "grab3d_violin",
+      "kind": "model",
+      "files": [
+        "assets/third_party/grab3d/violin/info.json",
+        "assets/third_party/grab3d/violin/textures/image_0.jpg",
+        "assets/third_party/grab3d/violin/textures/image_1.jpg",
+        "assets/third_party/grab3d/violin/textures/image_2.jpg",
+        "assets/third_party/grab3d/violin/textures/image_3.jpg",
+        "assets/third_party/grab3d/violin/textures/image_4.jpg",
+        "assets/third_party/grab3d/violin/textures/image_5.jpg",
+        "assets/third_party/grab3d/violin/violin.bin",
+        "assets/third_party/grab3d/violin/violin_1k.gltf"
+      ],
+      "source": "https://grab3d.com/models/music/violin/",
+      "author": "Grab3D",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/grab3d-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "baker_street_generated_finishes",
+      "kind": "texture",
+      "files": [
+        "assets/generated/baker_street/wallpaper_olive.jpg",
+        "assets/generated/baker_street/wallpaper_nor.jpg",
+        "assets/generated/baker_street/wallpaper_rough.jpg",
+        "assets/generated/baker_street/curtain.jpg",
+        "assets/generated/baker_street/plaid.jpg",
+        "assets/generated/baker_street/rug_pattern.jpg",
+        "assets/generated/baker_street/cold_tea.gltf"
+      ],
+      "source": "original rug, plaid, and cold-tea subset made in this repository; wallpaper recolored from Poly Haven floral_jacquard; curtain recolored from Poly Haven velour_velvet",
+      "author": "first-game; floral jacquard and velour velvet by colormass, processing by Rico Cilliers",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true
     }
   ]
 }

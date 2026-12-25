@@ -46,6 +46,9 @@ MATERIAL_FOR_COLOR = {
     "paper": "paper",
     "cloth": "leather",
     "ember": "ember",
+    "wallpaper": "wallpaper",
+    "ceiling_dark": "ceiling_dark",
+    "parlor_floor": "parlor_floor",
 }
 
 HIDE = {
@@ -80,6 +83,14 @@ HIDE = {
         "fire",
         "mantel",
         "door_leaf",
+        "sovereign_block",
+        "newspaper_pile",
+        "matches",
+        "prop_violin_case",
+        "prop_pipe_rack",
+        "prop_gas_lamp_parlor",
+        "light_ceiling_parlor",
+        "wall_parlor_east",
     },
     "scotland_yard": {
         "duty_desk",
@@ -192,19 +203,7 @@ PLACEMENTS = {
         {"model": "street_lamp_01", "name": "street_lamp_a", "pos": (-2.4, 0.0, 21.6), "yaw": 0, "scale": (0.78, 0.78, 0.78)},
         {"model": "street_lamp_01", "name": "street_lamp_b", "pos": (2.4, 0.0, 24.4), "yaw": 180, "scale": (0.78, 0.78, 0.78)},
     ],
-    "baker_street_221b": [
-        {"model": "ArmChair_01", "name": "parlor_armchair", "pos": (-1.30, 2.90, -9.35), "yaw": 200, "scale": (1, 1, 1)},
-        {"model": "Sofa_01", "name": "parlor_sofa", "pos": (1.75, 2.90, -8.85), "yaw": 180, "scale": (1.05, 1, 1)},
-        {"model": "CoffeeTable_01", "name": "parlor_tea_table", "pos": (-0.20, 2.90, -8.45), "yaw": 0, "scale": (0.72, 0.92, 0.72)},
-        {"model": "SchoolDesk_01", "name": "parlor_desk", "pos": (2.45, 2.90, -7.85), "yaw": 90, "scale": (1.15, 0.86, 1)},
-        {"model": "wooden_bookshelf_worn", "name": "parlor_shelf", "pos": (2.85, 2.90, -6.35), "yaw": -90, "scale": (1, 1, 1)},
-        {"books": (1, 4, 8, 13, 16), "name": "tea_books", "pos": (-0.34, 3.36, -8.42), "yaw": 198, "gap": 0.008, "lean": 6, "scale": 1.18},
-        {"books": (2, 7, 11, 15, 19), "name": "parlor_shelf_books", "pos": (2.58, 3.62, -6.52), "yaw": -90, "gap": 0.007, "lean": -5, "scale": 1.08},
-        {"books": (18,), "name": "tea_flat_book", "pos": (0.02, 3.36, -8.58), "yaw": 80, "gap": 0.0, "lean": 0, "scale": 1.0, "flat": True},
-        {"model": "mantel_clock_01", "name": "mantel_clock", "pos": (-2.30, 4.52, -9.85), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "vintage_oil_lamp", "name": "parlor_lamp", "pos": (2.55, 3.55, -6.5), "yaw": 0, "scale": (0.7, 0.7, 0.7)},
-        {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
-    ],
+    "baker_street_221b": [],
     "scotland_yard": [
         {"model": "painted_wooden_table", "name": "duty_desk_mesh", "pos": (1.32, 0.0, 6.15), "yaw": 0, "scale": (0.70, 0.82, 0.78)},
         {"model": "street_lamp_01", "name": "yard_street_lamp", "pos": (2.60, 0.0, 9.40), "yaw": 0, "scale": (0.72, 0.72, 0.72)},
@@ -560,6 +559,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
     mats["marker_exit"] = scene.material_pbr("marker_exit", (0.25, 0.55, 0.85))
+    from dress_baker_street import add_baker_materials
+
+    add_baker_materials(scene, mats)
     return mats
 
 
@@ -2480,10 +2482,18 @@ def dress(slug: str) -> None:
             arrays = cylinder_arrays(module.get("radius", size[0] / 2), module.get("height", size[1]))
         else:
             key_now = material_key(module)
-            tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
+            if slug == "baker_street_221b":
+                from dress_baker_street import baker_material_key
+
+                key_now = baker_material_key(module, key_now)
+            tile = 0.62 if key_now == "wallpaper" else 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
             arrays = box_arrays(*size, tile=tile)
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
+        if slug == "baker_street_221b":
+            from dress_baker_street import baker_material_key
+
+            key = baker_material_key(module, key)
         if slug == "whitechapel_apothecary" and key == "glass":
             key = "window_glass"
         extras = {
@@ -2510,11 +2520,17 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0, flames=True)
         add_whitechapel_windows(scene, layout, mats)
         add_whitechapel_light_anchors(scene, layout)
-    elif slug == "baker_street_221b":
-        add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
+    if slug == "baker_street_221b":
+        from dress_baker_street import prepare_baker_layout
+
+        prepare_baker_layout(layout)
     close_visible_shell(scene, layout, mats)
+    if slug == "baker_street_221b":
+        from dress_baker_street import add_baker_street_room
+
+        add_baker_street_room(scene, layout, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
             place_books(scene, item)
