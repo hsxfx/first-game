@@ -6,7 +6,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 
 | Asset | Source | License |
 | --- | --- | --- |
-| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
+| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` and `tools/dress_whitechapel.py` with the Poly Haven assets below. Beams, shop shelves, counter, cast-iron stove, hanging herbs, diamond window joinery, and the counter balance are original geometry | MIT layout (`LICENSE`); Poly Haven assets CC0 |
 | 221B Baker Street map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
 | Scotland Yard map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
 | Royal Opera backstage map | Original geometry from `source/layouts/royal_opera_backstage.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
@@ -61,6 +61,8 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls |
 | [Oak Wood Planks](https://polyhaven.com/a/oak_wood_planks) | Dimitrios Savva | Wood trim, doors, and frames |
 | [Dark Wooden Planks](https://polyhaven.com/a/dark_wooden_planks) | Amal Kumar | Wood floors |
+| [Grey Plaster 02](https://polyhaven.com/a/grey_plaster_02) | Rob Tuytel | Whitechapel stained plaster |
+| [Wood Table Worn](https://polyhaven.com/a/wood_table_worn) | Dimitrios Savva, Rico Cilliers | Whitechapel beams, shop wood, and counter |
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |
 | [Metal Plate](https://polyhaven.com/a/metal_plate) | Rob Tuytel | Iron and lamps |
 | [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props |
@@ -91,7 +93,7 @@ Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack au
 | Asset | Author | Used for |
 | --- | --- | --- |
 | [Door 8](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Paneled door leaves in the three rooms |
-| [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Whitechapel and 221B hearth surrounds |
+| [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | 221B hearth surround |
 | [Column Square Big](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Scotland Yard gate piers |
 
 Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), author Microsoft, license MIT.

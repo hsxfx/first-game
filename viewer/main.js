@@ -62,7 +62,7 @@ function attachMapLights(mapScene, night, dressed) {
   });
 }
 
-function applyRoomLights(mapScene, night, dressed) {
+function applyRoomLights(mapScene, night, dressed, mapUrl) {
   hemi.intensity = night ? 0.14 : 0.42;
   hemi.color.set(0xc9d2dc);
   hemi.groundColor.set(0x3a2a20);
@@ -82,6 +82,38 @@ function applyRoomLights(mapScene, night, dressed) {
     key.position.set(4.5, 7.5, 3.2);
     fill.intensity = night ? 0.55 : 0.88;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    if (mapUrl === "assets/maps/whitechapel_apothecary.glb") {
+      // The plate room is dim: warm lamp, cool fogged glass, small stove fire.
+      renderer.toneMappingExposure = night ? 0.96 : 1.08;
+      hemi.color.set(0xa4aca6);
+      hemi.groundColor.set(0x453c32);
+      hemi.intensity = night ? 0.28 : 0.48;
+      key.intensity = night ? 0.16 : 0.28;
+      key.color.set(0xd5d8d2);
+      key.position.set(-4.2, 3.4, -1.2);
+      fill.intensity = night ? 0.10 : 0.18;
+      fill.color.set(0xc5cdc8);
+      attachMapLights(mapScene, night, true);
+      const lamp = new THREE.PointLight(0xffb15a, night ? 1.05 : 1.70, 5.0, 2);
+      lamp.position.set(0.18, 1.28, 0.52);
+      mapScene.add(lamp);
+      const windowLight = new THREE.PointLight(0xb7c2c4, night ? 0.18 : 0.32, 3.8, 2);
+      windowLight.position.set(-2.55, 1.72, -0.60);
+      mapScene.add(windowLight);
+      const stoveLight = new THREE.PointLight(0xff6a28, night ? 0.12 : 0.20, 0.42, 2);
+      stoveLight.position.set(-2.22, 0.47, -2.04);
+      mapScene.add(stoveLight);
+      const leftShelf = new THREE.PointLight(0xf0d0a4, night ? 0.45 : 0.95, 3.1, 2);
+      leftShelf.position.set(-2.15, 1.78, 1.32);
+      mapScene.add(leftShelf);
+      const rightShelf = new THREE.PointLight(0xf0d0a4, night ? 0.45 : 0.95, 3.1, 2);
+      rightShelf.position.set(2.15, 1.78, 1.52);
+      mapScene.add(rightShelf);
+      const wallShelf = new THREE.PointLight(0xd8c8b0, night ? 0.18 : 0.36, 1.8, 2);
+      wallShelf.position.set(-2.55, 1.70, -1.50);
+      mapScene.add(wallShelf);
+      return;
+    }
     attachMapLights(mapScene, night, true);
     return;
   }
@@ -227,14 +259,16 @@ async function showScene(sceneId, beatId) {
   root.add(mapGltf.scene);
   const night = String(currentScene.location_id || "").includes("night");
   const dressed = DRESSED_MAPS.has(currentScene.map);
-  applyRoomLights(mapGltf.scene, night, dressed);
+  applyRoomLights(mapGltf.scene, night, dressed, currentScene.map);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers
     .map((m) => `<div>${m.userData.marker_id}</div>`)
     .join("");
 
+  const paramsNow = new URLSearchParams(location.search);
   const showGizmos = gizmoToggle.checked;
+  const showFigures = paramsNow.get("figures") !== "0";
   mapGltf.scene.traverse((obj) => {
     if (obj.userData && obj.userData.gizmo) obj.visible = showGizmos;
   });
@@ -268,7 +302,7 @@ async function showScene(sceneId, beatId) {
   });
 
   const cache = {};
-  for (const stand of beat.stands) {
+  for (const stand of showFigures ? beat.stands : []) {
     const marker = markers.find((m) => m.userData.marker_id === stand.marker);
     if (!marker) continue;
     if (!cache[stand.character]) {
@@ -295,6 +329,9 @@ async function boot() {
   resize();
   const params = new URLSearchParams(location.search);
   if (params.get("gizmos") === "0") gizmoToggle.checked = false;
+  if (params.get("figures") === "0") {
+    document.body.dataset.figures = "0";
+  }
   const startScene = params.get("scene") || catalog.scenes[0].scene_id;
   if ([...sceneSelect.options].some((o) => o.value === startScene)) {
     sceneSelect.value = startScene;
