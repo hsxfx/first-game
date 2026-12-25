@@ -183,15 +183,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_dispense_front",
+      "id": "wall_dispense_front_l",
       "kind": "box",
       "size": [
-        3.2,
+        1.025,
         1.15,
         0.16
       ],
       "position": [
-        2.6,
+        1.5125,
+        0.575,
+        2.0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_dispense_front_r",
+      "kind": "box",
+      "size": [
+        1.025,
+        1.15,
+        0.16
+      ],
+      "position": [
+        3.6875,
         0.575,
         2.0
       ],
@@ -355,6 +371,23 @@
       ],
       "color": "paper",
       "role": "prop"
+    },
+    {
+      "id": "dispense_door",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.05,
+        0.08
+      ],
+      "position": [
+        3.3,
+        1.02,
+        2.18
+      ],
+      "yaw": 90,
+      "color": "wood_dark",
+      "role": "door"
     }
   ],
   "markers": [
@@ -435,6 +468,28 @@
         -0.2
       ],
       "yaw": 200
+    },
+    {
+      "id": "exit_southbank_clinic_night_door",
+      "kind": "exit",
+      "label": "Night clinic door",
+      "position": [
+        -1.4,
+        0.0,
+        2.2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_southbank_dispense_door",
+      "kind": "exit",
+      "label": "Dispensary door",
+      "position": [
+        2.6,
+        0.0,
+        2.0
+      ],
+      "yaw": 0
     }
   ]
 }

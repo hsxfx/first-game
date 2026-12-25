@@ -33,6 +33,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | Southbank clinic night map | Original geometry from `source/layouts/southbank_clinic_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | V01 and V02 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Location props on every map | Original boxes and cylinders added in `source/layouts/*.json` | MIT (`LICENSE`) |
+| Exit markers on every V01 and V02 map | Original layout markers in `source/layouts/*.json` | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 

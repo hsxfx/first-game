@@ -16,6 +16,7 @@ MAX_STEP = 0.40
 PERSON_H = 1.60
 STAND_REACH = 0.78
 MIN_DOOR = 0.90
+TALK_RADIUS = 0.75
 
 
 def local_from_world(dx, dz, yaw_deg):
@@ -298,12 +299,59 @@ def main():
         for door_id, width, _crossed in door_gaps(layout):
             failures.append(f"{slug} door {door_id} clear width {width}m")
 
+    spawns_by_slug = {}
+    for name in sorted(os.listdir(staging_dir)):
+        if not name.endswith(".json"):
+            continue
+        scene = load_json(os.path.join(staging_dir, name))
+        slug = os.path.splitext(os.path.basename(scene["map"]))[0]
+        spawns_by_slug.setdefault(slug, []).append(scene["player_spawn"])
+
+    for slug, layout in sorted(layouts.items()):
+        exits = [marker for marker in layout["markers"] if marker["kind"] == "exit"]
+        if not exits:
+            failures.append(f"{slug} has no exit marker")
+            continue
+        stands = [marker for marker in layout["markers"] if marker["kind"] == "stand"]
+        markers = {marker["id"]: marker for marker in layout["markers"]}
+        walk = Walk(layout)
+        for exit_marker in exits:
+            pos = exit_marker["position"]
+            if walk.hit(pos[0], pos[2], pos[1], pad=0.12):
+                failures.append(f"{slug} {exit_marker['id']} blocked by {walk.hit(pos[0], pos[2], pos[1], pad=0.12)}")
+            for stand in stands:
+                dx = pos[0] - stand["position"][0]
+                dz = pos[2] - stand["position"][2]
+                dy = pos[1] - stand["position"][1]
+                if (dx * dx + dz * dz) ** 0.5 < TALK_RADIUS and abs(dy) < 1.2:
+                    failures.append(f"{slug} {exit_marker['id']} inside talk radius of {stand['id']}")
+            reached = False
+            for spawn_id in spawns_by_slug.get(slug, []):
+                spawn = markers[spawn_id]
+                seen, err = walk.flood(spawn["position"])
+                if err:
+                    continue
+                ok, _why = walk.can_reach(seen, pos)
+                if ok:
+                    reached = True
+                    break
+            if spawns_by_slug.get(slug) and not reached:
+                failures.append(f"{slug} {exit_marker['id']} is not reachable from a scene spawn")
+        for spawn_id in spawns_by_slug.get(slug, []):
+            spawn = markers[spawn_id]
+            seen, err = walk.flood(spawn["position"])
+            if err:
+                failures.append(f"{slug} {spawn_id}: {err}")
+                continue
+            if not any(walk.can_reach(seen, exit_marker["position"])[0] for exit_marker in exits):
+                failures.append(f"{slug} {spawn_id} cannot reach an exit")
+
     if failures:
         print(f"{len(failures)} path or door problems")
         for item in failures:
             print(" ", item)
         return 1
-    print("spawn paths and door gaps clear")
+    print("spawn paths, door gaps, and exits clear")
     return 0
 
 

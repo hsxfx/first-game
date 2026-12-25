@@ -16,7 +16,7 @@ def glb_marker_names(path):
     names = []
     for node in gltf.get("nodes", []):
         extras = node.get("extras") or {}
-        if extras.get("marker_id") and extras.get("kind") in ("spawn", "stand"):
+        if extras.get("marker_id") and extras.get("kind") in ("spawn", "stand", "exit"):
             names.append(extras["marker_id"])
     return names
 

@@ -42,6 +42,7 @@ PALETTE = {
     "cloth": (0.32, 0.28, 0.26),
     "marker_spawn": (0.20, 0.70, 0.35),
     "marker_stand": (0.85, 0.55, 0.15),
+    "marker_exit": (0.25, 0.55, 0.85),
     "fog": (0.55, 0.58, 0.60, 0.18),
 }
 
@@ -80,7 +81,12 @@ def mesh_for(module: dict):
 
 def add_marker_gizmo(scene: GltfScene, marker: dict) -> None:
     kind = marker.get("kind", "stand")
-    color = PALETTE["marker_spawn"] if kind == "spawn" else PALETTE["marker_stand"]
+    if kind == "spawn":
+        color = PALETTE["marker_spawn"]
+    elif kind == "exit":
+        color = PALETTE["marker_exit"]
+    else:
+        color = PALETTE["marker_stand"]
     mat = scene.material(color, f"gizmo_{kind}")
     pos = marker["position"]
     # Small post so spawn/stand ids are visible in a blockout pass.

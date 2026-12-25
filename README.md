@@ -39,7 +39,7 @@ This repository holds original blockout geometry only. It does not include majo-
 
 Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_night`.
 
-Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Spawn and stand marker ids stay unchanged.
+Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Spawn and stand marker ids stay unchanged. Each map also has an exit marker in a doorway, kept clear of stand talk positions.
 
 ## Rebuild
 

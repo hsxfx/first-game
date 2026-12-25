@@ -71,15 +71,31 @@
       "role": "prop"
     },
     {
-      "id": "shed_wall",
+      "id": "shed_wall_l",
       "kind": "box",
       "size": [
-        6.0,
+        1.425,
         3.2,
         0.3
       ],
       "position": [
-        2.4,
+        0.1125,
+        1.6,
+        1.2
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "shed_wall_r",
+      "kind": "box",
+      "size": [
+        3.425,
+        3.2,
+        0.3
+      ],
+      "position": [
+        3.6875,
         1.6,
         1.2
       ],
@@ -242,6 +258,23 @@
       ],
       "color": "lamp",
       "role": "prop"
+    },
+    {
+      "id": "shed_door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.1,
+        0.08
+      ],
+      "position": [
+        2.15,
+        1.05,
+        1.38
+      ],
+      "yaw": 90,
+      "color": "wood_dark",
+      "role": "door"
     }
   ],
   "markers": [
@@ -309,6 +342,17 @@
         -2.8
       ],
       "yaw": 180
+    },
+    {
+      "id": "exit_thames_dock_shed_door",
+      "kind": "exit",
+      "label": "Shed doorway",
+      "position": [
+        1.4,
+        0.0,
+        1.2
+      ],
+      "yaw": 0
     }
   ]
 }
