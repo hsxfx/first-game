@@ -584,12 +584,9 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     scene.nodes.append(holder)
 
 
-def dress_tea_table_wood(scene: Scene, wood_material: int) -> None:
-    """CoffeeTable_01 ships black vertex colors, which hide its texture in the viewer.
-
-    Keep the modeled top and legs, and cover them with the room oak so the table reads as wood.
-    """
-    holder = next(node for node in scene.nodes if node.get("name") == "parlor_tea_table")
+def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
+    """Cover a placed prop with the room oak so its top and legs read as wood."""
+    holder = next(node for node in scene.nodes if node.get("name") == holder_name)
     stack = list(holder.get("children") or [])
     while stack:
         node = scene.nodes[stack.pop()]
@@ -1644,7 +1641,10 @@ def dress(slug: str) -> None:
         else:
             append_gltf(scene, model_folder(item), item["name"], item["pos"], item["yaw"], item["scale"])
     if slug == "baker_street_221b":
-        dress_tea_table_wood(scene, mats["wood"])
+        # CoffeeTable_01 ships black vertex colors, which hide its texture in the viewer.
+        dress_prop_wood(scene, "parlor_tea_table", mats["wood"])
+        # The wall table by the bookcase is the school-desk mesh: wood top, dark metal legs.
+        dress_prop_wood(scene, "parlor_desk", mats["wood"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],
