@@ -1,0 +1,1314 @@
+{
+  "scene_id": "V03_S33",
+  "title": "七只空木桶与冷潮水：南华克海关码头的午夜并账",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S33_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S33_N38：1882年3月11日21:55，梅格扣稳黑丝绒面纱女帽与黑羊皮长手套，趁冷潮水拍岸溜出南华克海关码头；身后橡木门缝里漏出巡警报数声，七只空木桶的封号正被连夜抄录。",
+  "location_id": "LOC_SOUTHWARK_CUSTOMS_PIER",
+  "meta": {
+    "time": "1882-03-11 21:00–21:55",
+    "location": "伦敦·南华克海关码头货栈与侧廊",
+    "location_id": "LOC_SOUTHWARK_CUSTOMS_PIER",
+    "bg_asset_id": "BG_SOUTHWARK_CUSTOMS_PIER_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": "BGM_THAMES_MIDNIGHT_TIDE",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S33_01",
+      "term": "七桶大宗氯仿",
+      "category": "核心物证",
+      "unlock_node_id": "V03_S33_N09",
+      "short_def": "南华克海关总栈缺失的七桶工业氯仿，属于整桶报关大货，与白教堂后库那二十四瓶拆卖散货并非同一名管事签押。",
+      "protagonist_note": "两头批次对得上号，偏偏不在一个人手里签字，背后牵着一条更大的转运网。"
+    },
+    {
+      "tooltip_id": "TT_V03_S33_02",
+      "term": "旧铜别针",
+      "category": "人物细节",
+      "unlock_node_id": "V03_S33_N07",
+      "short_def": "克拉拉藏在衣领褶皱里的旧铜别针，在暗中放风或下定决心与梅格交易时会按住它稳住呼吸。",
+      "protagonist_note": "今晚她手还是抖，但眼神比在雷宅书房那天清醒多了。"
+    },
+    {
+      "tooltip_id": "TT_V03_S33_03",
+      "term": "帕尔迈尔大街来信",
+      "category": "势力线索",
+      "unlock_node_id": "V03_S33_N05",
+      "short_def": "来自城西第欧根尼俱乐部的核查指令，限令苏格兰场连夜对清南华克氯仿亏空。",
+      "protagonist_note": "迈克罗夫特隔着几条街就能让雷斯垂德连夜吹冷风，我得抢在他并账前把局布稳。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S33_N01",
+      "type": "narration",
+      "text": "一八八二年三月十一日，晚上九点整。夏洛蒂和琼还在德文郡荒原吹冷风，伦敦这边南华克海关码头刚涨过半潮，冷河水拍着青石驳岸，把货栈木门底下的铁环泡出了一层锈腥。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S33_N02"
+    },
+    {
+      "node_id": "V03_S33_N02",
+      "type": "action",
+      "text": "我把发网往耳后勒紧，又压低了黑丝绒面纱女帽，顺手扯严右腕黑羊皮长手套的腕口，叫赤铜长发和旧疤全藏进了阴影里。侧门里头响起两下极轻的铜扣叩击，门闩慢慢往里滑开了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N03"
+    },
+    {
+      "node_id": "V03_S33_N03",
+      "type": "dialogue",
+      "text": "「快进来，别站在灯笼底下。我父亲带了六名巡警从正门栈桥绕过来了，最多一刻钟空当。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N04"
+    },
+    {
+      "node_id": "V03_S33_N04",
+      "type": "dialogue",
+      "text": "「哟，连亲爹的查库线都敢开侧门？手里提的什么，热气差点熏潮我的帽纱。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N05"
+    },
+    {
+      "node_id": "V03_S33_N05",
+      "type": "dialogue",
+      "text": "「锡壶红茶，还有他那件厚呢大衣。晚饭时他接了城西来的急信，饭碗一推就要出门，我借口送热茶挡风，守门老头才放我进来的。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N06"
+    },
+    {
+      "node_id": "V03_S33_N06",
+      "type": "thought",
+      "text": "帕尔迈尔大街那边递句话，雷斯垂德连晚饭都顾不上咽。这位警长平时爱摆架子，遇上第欧根尼俱乐部的条子，照样得连夜吹冷风擦屁股。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S33_N07"
+    },
+    {
+      "node_id": "V03_S33_N07",
+      "type": "action",
+      "text": "克拉拉反手插上木闩，领我钻进靠墙的旧油桶堆后面。栈里只点了一盏昏黄的防风油灯，灯光挨着潮湿砖墙，照出七只并排搁着的橡木空桶。她左手拇指按着领口那枚旧铜别针，呼吸比平日急，肩头却挺得稳稳当当。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N08"
+    },
+    {
+      "node_id": "V03_S33_N08",
+      "type": "dialogue",
+      "text": "「整整七只空桶。上回在雷宅茶盘底下，你塞我那张附页记的是十四磅亏损，对吧？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N09"
+    },
+    {
+      "node_id": "V03_S33_N09",
+      "type": "dialogue",
+      "text": "「我方才借着挑灯蕊看了眼桶底封号，七只全空了，封泥边还不一样。下午我听父亲在书房发火，说总栈这批大桶报关的签押对不上号，压根不是咱们警署老书记的笔迹。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N10"
+    },
+    {
+      "node_id": "V03_S33_N10",
+      "type": "dialogue",
+      "text": "「大桶整货报关在这儿缺了七只，白教堂后库里那些拆瓶散卖的，前几天也漏了二十四瓶。两头路子不一样，却赶在同一个礼拜漏底，可真有意思。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N11"
+    },
+    {
+      "node_id": "V03_S33_N11",
+      "type": "dialogue",
+      "text": "「白厅那封红封还没销号，上头又催克勒肯维尔那二十分钟巡逻缺口。父亲说了，今晚这七只桶要是对不上报关单，格雷格森准得抢着参他一本。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N12"
+    },
+    {
+      "node_id": "V03_S33_N12",
+      "type": "thought",
+      "text": "总栈木桶的铁箍比外头薄，底下那道湿印也不像昨天才搬空的。有人比雷斯垂德更早来了一趟，偏偏没把空桶拖走，分明是留着等下一个人签字背锅呢。今晚谁先伸手擦平数字，明早谁就得替幕后的人挨第一刀。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S33_N13"
+    },
+    {
+      "node_id": "V03_S33_N13",
+      "type": "action",
+      "text": "我蹲下身掀开第三只木桶的松动盖板，里面飘出一股发潮的甜腥气，桶箍内侧粘着一小层灰绿色的旧封泥。木桌角摊着厚厚一叠关务清点副联，旁边压着半截红蜡棒和铜质铅封钳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N14"
+    },
+    {
+      "node_id": "V03_S33_N14",
+      "type": "dialogue",
+      "text": "「外头喊口令了！梅格，我父亲撞进来瞧见原封没动，我摔了茶壶也拦不住！」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N15"
+    },
+    {
+      "node_id": "V03_S33_N15",
+      "type": "dialogue",
+      "text": "「别慌，大衣抱稳。看这桌面，看这桶口——动哪儿，今晚的账就往谁头上算。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1"
+    },
+    {
+      "node_id": "V03_S33_C1_A_1",
+      "type": "dialogue",
+      "text": "「空白副联给我。按上礼拜南岸驳船翻漏的旧号抄，七桶全记报损，真页我折进袖口里带走。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_A_2"
+    },
+    {
+      "node_id": "V03_S33_C1_A_2",
+      "type": "dialogue",
+      "text": "「万一那边验出新墨……算了，拿灯烟熏一遍再吹干，总比空着强。真页收严实了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_A_3"
+    },
+    {
+      "node_id": "V03_S33_C1_A_3",
+      "type": "dialogue",
+      "text": "「行啊，连灯烟熏墨都想到了。抓稳笔。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N19"
+    },
+    {
+      "node_id": "V03_S33_C1_B_1",
+      "type": "dialogue",
+      "text": "「纸面改多了惹眼。我这件毛呢大衣内袋里还揣着点南岸旧货仓刮的残蜡，压进第三只桶箍缝里，边上再划一道撬痕。栽给外头抢暗货的退伍军汉或帮派，比栽给自家人强得多。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_B_2"
+    },
+    {
+      "node_id": "V03_S33_C1_B_2",
+      "type": "dialogue",
+      "text": "「只要不是往警署里头算……你快压吧，别蹭到我袖口。这下格雷格森总找不到父亲的错处了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_B_3"
+    },
+    {
+      "node_id": "V03_S33_C1_B_3",
+      "type": "dialogue",
+      "text": "「明白就好。让令尊去抓外头的鬼吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N19"
+    },
+    {
+      "node_id": "V03_S33_C1_C_1",
+      "type": "dialogue",
+      "text": "「不动。一只桶别挪，一张纸别涂。留个干干净净的空现场，我只抄总栈签押那几个名字。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_C_2"
+    },
+    {
+      "node_id": "V03_S33_C1_C_2",
+      "type": "dialogue",
+      "text": "「你不遮一遮？我父亲照实报上去，岂不是直接撞上格雷格森！」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C1_C_3"
+    },
+    {
+      "node_id": "V03_S33_C1_C_3",
+      "type": "dialogue",
+      "text": "「慌什么。涂改才是心虚。签字批货的是海关总署和上头的大人物，水搅浑了，格雷格森不敢往自己脚背上砸石头。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N19"
+    },
+    {
+      "node_id": "V03_S33_N19",
+      "type": "action",
+      "text": "刚收稳手脚，正门石阶上的铁钉皮靴声陡然停了。木板门被敲得咚咚响，冷河水拍着桩脚，一阵比一阵急。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N20"
+    },
+    {
+      "node_id": "V03_S33_N20",
+      "type": "dialogue",
+      "text": "「开门！苏格兰场办差，里面值守的都聋了吗？快把门闩拉开，耽误了上头限时的差事，明早谁也别想穿这身警服！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N21"
+    },
+    {
+      "node_id": "V03_S33_N21",
+      "type": "thought",
+      "text": "隔着厚木板都能听见雷斯垂德嗓音里那股硬撑的火气。白厅红封压在头顶，后头还有那双冷眼催着，他这会儿急得快冒烟了。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S33_N22"
+    },
+    {
+      "node_id": "V03_S33_N22",
+      "type": "action",
+      "text": "克拉拉抱紧怀里的呢子大衣，手指在锡茶壶把手上颤了两下。她没有往角落里躲，反而转过脸定定盯着我，油灯照着她眼底一点湿亮，嘴唇抿成了一条细线。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N23"
+    },
+    {
+      "node_id": "V03_S33_N23",
+      "type": "dialogue",
+      "text": "「侧门是我亲手拉开的。守门老头记住了我的裙摆，待会儿我父亲准得问我怎么先在这儿。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N24"
+    },
+    {
+      "node_id": "V03_S33_N24",
+      "type": "dialogue",
+      "text": "「现在怕啦？方才指桶号的时候，你手可比我稳。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N25"
+    },
+    {
+      "node_id": "V03_S33_N25",
+      "type": "dialogue",
+      "text": "「我怕父亲毁了前程，也怕你转头把我丢在这儿。外头再敲十下就要踹门了，你给句准话。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2"
+    },
+    {
+      "node_id": "V03_S33_C2_A_1",
+      "type": "dialogue",
+      "text": "「克拉拉，我说话算数。只要暗账还在我手里，这七桶的脏水就泼不到令尊身上。回头我把批条挪去别处，保他体面告老。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_A_2"
+    },
+    {
+      "node_id": "V03_S33_C2_A_2",
+      "type": "dialogue",
+      "text": "「只要不叫他进问责庭、不查家里房子……今晚我替你瞒下来。往后有事别瞒我。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_A_3"
+    },
+    {
+      "node_id": "V03_S33_C2_A_3",
+      "type": "dialogue",
+      "text": "「成交。擦干眼角，开门去吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N30"
+    },
+    {
+      "node_id": "V03_S33_C2_B_1",
+      "type": "dialogue",
+      "text": "「侧门你开的，灯你挑的，咱们早绑一条绳上了。今晚我保你们父女平安，往后局里只要有白厅催档的新风声，你得头一个告诉我。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_B_2"
+    },
+    {
+      "node_id": "V03_S33_C2_B_2",
+      "type": "dialogue",
+      "text": "「你是彻底拴住我了。也罢，猜着睡不着觉，不如握在自己手里。护好我父亲就行。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_B_3"
+    },
+    {
+      "node_id": "V03_S33_C2_B_3",
+      "type": "dialogue",
+      "text": "「真聪明。谁也不亏欠谁。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N30"
+    },
+    {
+      "node_id": "V03_S33_C2_C_1",
+      "type": "dialogue",
+      "text": "「抖抖裙摆的水渍，茶壶放门边木箱上。开门就说码头起潮、怕老爷受凉才进侧门避风。木桶半个字别提。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_C_2"
+    },
+    {
+      "node_id": "V03_S33_C2_C_2",
+      "type": "dialogue",
+      "text": "「行，守门老头能作证。后头帆布木板缝能溜出去，最西头有条小舢板，趁涨潮快走。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_C2_C_3"
+    },
+    {
+      "node_id": "V03_S33_C2_C_3",
+      "type": "dialogue",
+      "text": "「挺周到啊。别叫令尊等急了。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N30"
+    },
+    {
+      "node_id": "V03_S33_N30",
+      "type": "action",
+      "text": "我顺手抚平黑羊皮手套，悄无声息退进侧廊那堆浸透潮气的旧帆布与木箱夹缝。厚重橡木门咯吱一声被拉开，河风卷着煤烟灌进来，将防风油灯的火苗吹得斜向一边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N31"
+    },
+    {
+      "node_id": "V03_S33_N31",
+      "type": "dialogue",
+      "text": "「克拉拉？大晚上的跑码头来干什么！河边风跟刀子似的，叫手下弟兄瞧见了像什么话！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N32"
+    },
+    {
+      "node_id": "V03_S33_N32",
+      "type": "dialogue",
+      "text": "「父亲，天冷，我来送热茶和大衣。里头黑，木桶我没碰。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N33"
+    },
+    {
+      "node_id": "V03_S33_N33",
+      "type": "action",
+      "text": "雷斯垂德右手拇指揉了揉制服前襟那颗铜扣，接过大衣披上，提着巡警递来的强光马灯往栈里扫了一圈。灯光擦过木桌和那七只空桶，也扫过封泥边那道说不清深浅的新旧痕，在砖墙上拉出长长的黑影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S33_N34"
+    },
+    {
+      "node_id": "V03_S33_N34",
+      "type": "dialogue",
+      "text": "「一、二、三……整整七只全空了。上头那些坐暖屋的老爷还当苏格兰场都是摆设呢！把清点册拿来，今晚这笔账必须并个明白。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N35"
+    },
+    {
+      "node_id": "V03_S33_N35",
+      "type": "dialogue",
+      "text": "「先喝口热茶吧。格雷格森白日盯着呢，您仔细些核单子。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N36"
+    },
+    {
+      "node_id": "V03_S33_N36",
+      "type": "dialogue",
+      "text": "「还是你懂事。先跟马车回去，这儿又脏又冷，我抄完封号就回。明早我亲自去上头交代。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S33_N37"
+    },
+    {
+      "node_id": "V03_S33_N37",
+      "type": "thought",
+      "text": "他嘴上说着明早去交代，可那双眼睛到底盯的是哪一页，谁也说不准。克拉拉接过车夫手里的灯，临出门没回头，指尖极轻地按了一下领口那枚旧铜别针。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S33_N38"
+    },
+    {
+      "node_id": "V03_S33_N38",
+      "type": "narration",
+      "text": "九点五十五分，我扣稳黑丝绒面纱女帽，贴着湿滑的青石驳岸溜出了侧门。身后橡木门缝里漏出巡警低声报数的回响，混着冷潮水拍岸的声音，一层一层漫过黑夜里的码头石阶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S33_C1",
+      "prompt": "栈桥外的皮靴声越来越近，防风油灯的影子晃在七只空木桶上。我该怎么处置这批大宗氯仿的封条与关务单据：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S33_C1_A",
+          "text": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_swap_customs_tally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_A_1",
+          "label": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。",
+          "source_text": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。"
+        },
+        {
+          "choice_id": "V03_S33_C1_B",
+          "text": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_plant_moran_wax",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_B_1",
+          "label": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。",
+          "source_text": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。"
+        },
+        {
+          "choice_id": "V03_S33_C1_C",
+          "text": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_leave_clean_deficit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_C_1",
+          "label": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。",
+          "source_text": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。"
+        }
+      ],
+      "choice_group": "V03_S33_C1"
+    },
+    {
+      "node_id": "V03_S33_C2",
+      "prompt": "正门木栓被外头撞得咔咔作响，克拉拉站在灯影边缘等我表态。我该怎么安顿她与今夜这笔共犯账：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S33_C2_A",
+          "text": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_protect_lestrade_file",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_A_1",
+          "label": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。",
+          "source_text": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。"
+        },
+        {
+          "choice_id": "V03_S33_C2_B",
+          "text": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_bind_clara_deeper",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_B_1",
+          "label": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。",
+          "source_text": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。"
+        },
+        {
+          "choice_id": "V03_S33_C2_C",
+          "text": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_stage_clara_alibi",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_C_1",
+          "label": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。",
+          "source_text": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。"
+        }
+      ],
+      "choice_group": "V03_S33_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S33_N01",
+      "type": "narration",
+      "next_node_id": "V03_S33_N02",
+      "text": "一八八二年三月十一日，晚上九点整。夏洛蒂和琼还在德文郡荒原吹冷风，伦敦这边南华克海关码头刚涨过半潮，冷河水拍着青石驳岸，把货栈木门底下的铁环泡出了一层锈腥。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S33_N02",
+      "type": "action",
+      "next_node_id": "V03_S33_N03",
+      "text": "我把发网往耳后勒紧，又压低了黑丝绒面纱女帽，顺手扯严右腕黑羊皮长手套的腕口，叫赤铜长发和旧疤全藏进了阴影里。侧门里头响起两下极轻的铜扣叩击，门闩慢慢往里滑开了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N04",
+      "text": "「快进来，别站在灯笼底下。我父亲带了六名巡警从正门栈桥绕过来了，最多一刻钟空当。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N05",
+      "text": "「哟，连亲爹的查库线都敢开侧门？手里提的什么，热气差点熏潮我的帽纱。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N06",
+      "text": "「锡壶红茶，还有他那件厚呢大衣。晚饭时他接了城西来的急信，饭碗一推就要出门，我借口送热茶挡风，守门老头才放我进来的。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N06",
+      "type": "thought",
+      "next_node_id": "V03_S33_N07",
+      "text": "帕尔迈尔大街那边递句话，雷斯垂德连晚饭都顾不上咽。这位警长平时爱摆架子，遇上第欧根尼俱乐部的条子，照样得连夜吹冷风擦屁股。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S33_N07",
+      "type": "action",
+      "next_node_id": "V03_S33_N08",
+      "text": "克拉拉反手插上木闩，领我钻进靠墙的旧油桶堆后面。栈里只点了一盏昏黄的防风油灯，灯光挨着潮湿砖墙，照出七只并排搁着的橡木空桶。她左手拇指按着领口那枚旧铜别针，呼吸比平日急，肩头却挺得稳稳当当。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N09",
+      "text": "「整整七只空桶。上回在雷宅茶盘底下，你塞我那张附页记的是十四磅亏损，对吧？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N10",
+      "text": "「我方才借着挑灯蕊看了眼桶底封号，七只全空了，封泥边还不一样。下午我听父亲在书房发火，说总栈这批大桶报关的签押对不上号，压根不是咱们警署老书记的笔迹。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N11",
+      "text": "「大桶整货报关在这儿缺了七只，白教堂后库里那些拆瓶散卖的，前几天也漏了二十四瓶。两头路子不一样，却赶在同一个礼拜漏底，可真有意思。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N12",
+      "text": "「白厅那封红封还没销号，上头又催克勒肯维尔那二十分钟巡逻缺口。父亲说了，今晚这七只桶要是对不上报关单，格雷格森准得抢着参他一本。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N12",
+      "type": "thought",
+      "next_node_id": "V03_S33_N13",
+      "text": "总栈木桶的铁箍比外头薄，底下那道湿印也不像昨天才搬空的。有人比雷斯垂德更早来了一趟，偏偏没把空桶拖走，分明是留着等下一个人签字背锅呢。今晚谁先伸手擦平数字，明早谁就得替幕后的人挨第一刀。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S33_N13",
+      "type": "action",
+      "next_node_id": "V03_S33_N14",
+      "text": "我蹲下身掀开第三只木桶的松动盖板，里面飘出一股发潮的甜腥气，桶箍内侧粘着一小层灰绿色的旧封泥。木桌角摊着厚厚一叠关务清点副联，旁边压着半截红蜡棒和铜质铅封钳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N15",
+      "text": "「外头喊口令了！梅格，我父亲撞进来瞧见原封没动，我摔了茶壶也拦不住！」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N15",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1",
+      "text": "「别慌，大衣抱稳。看这桌面，看这桶口——动哪儿，今晚的账就往谁头上算。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1",
+      "type": "choice",
+      "prompt": "栈桥外的皮靴声越来越近，防风油灯的影子晃在七只空木桶上。我该怎么处置这批大宗氯仿的封条与关务单据：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S33_C1_A",
+          "text": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_swap_customs_tally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_A_1",
+          "label": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。",
+          "source_text": "偷换桌上那张关务清点副联，把七桶亏空改并进驳船受潮损耗旧档。"
+        },
+        {
+          "choice_id": "V03_S33_C1_B",
+          "text": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_plant_moran_wax",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_B_1",
+          "label": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。",
+          "source_text": "往第三只空木桶封口压上旧货仓刮来的残蜡，把查库视线引向外部暗线。"
+        },
+        {
+          "choice_id": "V03_S33_C1_C",
+          "text": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c1_leave_clean_deficit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C1_C_1",
+          "label": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。",
+          "source_text": "原样保留七只空木桶与干净亏空现场，反逼白厅顺着签押名册往上查。"
+        }
+      ],
+      "choice_group": "V03_S33_C1"
+    },
+    {
+      "node_id": "V03_S33_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_A_2",
+      "text": "「空白副联给我。按上礼拜南岸驳船翻漏的旧号抄，七桶全记报损，真页我折进袖口里带走。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_A_3",
+      "text": "「万一那边验出新墨……算了，拿灯烟熏一遍再吹干，总比空着强。真页收严实了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N19",
+      "text": "「行啊，连灯烟熏墨都想到了。抓稳笔。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_B_2",
+      "text": "「纸面改多了惹眼。我这件毛呢大衣内袋里还揣着点南岸旧货仓刮的残蜡，压进第三只桶箍缝里，边上再划一道撬痕。栽给外头抢暗货的退伍军汉或帮派，比栽给自家人强得多。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_B_3",
+      "text": "「只要不是往警署里头算……你快压吧，别蹭到我袖口。这下格雷格森总找不到父亲的错处了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N19",
+      "text": "「明白就好。让令尊去抓外头的鬼吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_C_2",
+      "text": "「不动。一只桶别挪，一张纸别涂。留个干干净净的空现场，我只抄总栈签押那几个名字。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C1_C_3",
+      "text": "「你不遮一遮？我父亲照实报上去，岂不是直接撞上格雷格森！」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N19",
+      "text": "「慌什么。涂改才是心虚。签字批货的是海关总署和上头的大人物，水搅浑了，格雷格森不敢往自己脚背上砸石头。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N19",
+      "type": "action",
+      "next_node_id": "V03_S33_N20",
+      "text": "刚收稳手脚，正门石阶上的铁钉皮靴声陡然停了。木板门被敲得咚咚响，冷河水拍着桩脚，一阵比一阵急。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N21",
+      "text": "「开门！苏格兰场办差，里面值守的都聋了吗？快把门闩拉开，耽误了上头限时的差事，明早谁也别想穿这身警服！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N21",
+      "type": "thought",
+      "next_node_id": "V03_S33_N22",
+      "text": "隔着厚木板都能听见雷斯垂德嗓音里那股硬撑的火气。白厅红封压在头顶，后头还有那双冷眼催着，他这会儿急得快冒烟了。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S33_N22",
+      "type": "action",
+      "next_node_id": "V03_S33_N23",
+      "text": "克拉拉抱紧怀里的呢子大衣，手指在锡茶壶把手上颤了两下。她没有往角落里躲，反而转过脸定定盯着我，油灯照着她眼底一点湿亮，嘴唇抿成了一条细线。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N23",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N24",
+      "text": "「侧门是我亲手拉开的。守门老头记住了我的裙摆，待会儿我父亲准得问我怎么先在这儿。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N25",
+      "text": "「现在怕啦？方才指桶号的时候，你手可比我稳。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2",
+      "text": "「我怕父亲毁了前程，也怕你转头把我丢在这儿。外头再敲十下就要踹门了，你给句准话。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2",
+      "type": "choice",
+      "prompt": "正门木栓被外头撞得咔咔作响，克拉拉站在灯影边缘等我表态。我该怎么安顿她与今夜这笔共犯账：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S33_C2_A",
+          "text": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_protect_lestrade_file",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_A_1",
+          "label": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。",
+          "source_text": "发誓把南华克这笔大宗亏空摘出雷斯垂德名下，替她父亲守住体面退路。"
+        },
+        {
+          "choice_id": "V03_S33_C2_B",
+          "text": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_bind_clara_deeper",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_B_1",
+          "label": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。",
+          "source_text": "挑明她亲手开了侧门已无退路，往后南华克与警署底档由她按月递消息。"
+        },
+        {
+          "choice_id": "V03_S33_C2_C",
+          "text": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s33_c2_stage_clara_alibi",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S33_C2_C_1",
+          "label": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。",
+          "source_text": "帮她演好送热茶大衣的脱身戏码，把她摘干净留作警宅里的长线暗桩。"
+        }
+      ],
+      "choice_group": "V03_S33_C2"
+    },
+    {
+      "node_id": "V03_S33_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_A_2",
+      "text": "「克拉拉，我说话算数。只要暗账还在我手里，这七桶的脏水就泼不到令尊身上。回头我把批条挪去别处，保他体面告老。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_A_3",
+      "text": "「只要不叫他进问责庭、不查家里房子……今晚我替你瞒下来。往后有事别瞒我。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N30",
+      "text": "「成交。擦干眼角，开门去吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_B_2",
+      "text": "「侧门你开的，灯你挑的，咱们早绑一条绳上了。今晚我保你们父女平安，往后局里只要有白厅催档的新风声，你得头一个告诉我。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_B_3",
+      "text": "「你是彻底拴住我了。也罢，猜着睡不着觉，不如握在自己手里。护好我父亲就行。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N30",
+      "text": "「真聪明。谁也不亏欠谁。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_C_2",
+      "text": "「抖抖裙摆的水渍，茶壶放门边木箱上。开门就说码头起潮、怕老爷受凉才进侧门避风。木桶半个字别提。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_C2_C_3",
+      "text": "「行，守门老头能作证。后头帆布木板缝能溜出去，最西头有条小舢板，趁涨潮快走。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N30",
+      "text": "「挺周到啊。别叫令尊等急了。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N30",
+      "type": "action",
+      "next_node_id": "V03_S33_N31",
+      "text": "我顺手抚平黑羊皮手套，悄无声息退进侧廊那堆浸透潮气的旧帆布与木箱夹缝。厚重橡木门咯吱一声被拉开，河风卷着煤烟灌进来，将防风油灯的火苗吹得斜向一边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N31",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N32",
+      "text": "「克拉拉？大晚上的跑码头来干什么！河边风跟刀子似的，叫手下弟兄瞧见了像什么话！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N33",
+      "text": "「父亲，天冷，我来送热茶和大衣。里头黑，木桶我没碰。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N33",
+      "type": "action",
+      "next_node_id": "V03_S33_N34",
+      "text": "雷斯垂德右手拇指揉了揉制服前襟那颗铜扣，接过大衣披上，提着巡警递来的强光马灯往栈里扫了一圈。灯光擦过木桌和那七只空桶，也扫过封泥边那道说不清深浅的新旧痕，在砖墙上拉出长长的黑影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S33_N34",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N35",
+      "text": "「一、二、三……整整七只全空了。上头那些坐暖屋的老爷还当苏格兰场都是摆设呢！把清点册拿来，今晚这笔账必须并个明白。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N35",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N36",
+      "text": "「先喝口热茶吧。格雷格森白日盯着呢，您仔细些核单子。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N36",
+      "type": "dialogue",
+      "next_node_id": "V03_S33_N37",
+      "text": "「还是你懂事。先跟马车回去，这儿又脏又冷，我抄完封号就回。明早我亲自去上头交代。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S33_N37",
+      "type": "thought",
+      "next_node_id": "V03_S33_N38",
+      "text": "他嘴上说着明早去交代，可那双眼睛到底盯的是哪一页，谁也说不准。克拉拉接过车夫手里的灯，临出门没回头，指尖极轻地按了一下领口那枚旧铜别针。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S33_N38",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "九点五十五分，我扣稳黑丝绒面纱女帽，贴着湿滑的青石驳岸溜出了侧门。身后橡木门缝里漏出巡警低声报数的回响，混着冷潮水拍岸的声音，一层一层漫过黑夜里的码头石阶。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

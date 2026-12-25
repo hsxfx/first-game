@@ -1,0 +1,1316 @@
+{
+  "scene_id": "V02_S14",
+  "title": "V02_S14｜平安夜钟声与无名邮包：歌剧院后巷与艾琳的圣诞撤离暗桩",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V02_S14_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月24日（星期六）21:35，皇家歌剧院东侧缝衣间外雪夜街口。平安夜落雪不断，波西米亚灰呢大衣盯梢人已逼近转角十步外。梅格·凯恩与艾琳·艾德勒就底片副本暗存、多佛港夜班渡轮掩护副票及互留后手完成正面拆招；梅格瞥见艾琳贴身牛皮纸邮包上蹭花的「萨里」邮戳，复戴黑丝绒面纱女帽压严暗赤铜长发、黑羊皮长手套扣严右腕旧疤，携剪角旧戏票、半截黄铜衣扣与一张多佛渡轮副票撤入雪雾。",
+  "location_id": "LOC_royal_opera_seamstress_room",
+  "meta": {
+    "time": "1881年12月24日（星期六）20:40–21:35",
+    "location": "皇家歌剧院东侧缝衣间与后巷门廊（室内外切换）",
+    "location_id": "LOC_royal_opera_seamstress_room",
+    "bg_asset_id": "BG_ROYAL_OPERA_BACKSTAGE_V1",
+    "cast": [
+      "char_mc",
+      "char_irene"
+    ],
+    "bgm_id": "BGM_opera_christmas_eve_shadow",
+    "hat_state_log": "梅格·凯恩在后巷门廊室外佩戴黑丝绒面纱女帽压严暗赤铜长发；进入东侧缝衣间室内后显式摘下黑丝绒面纱女帽露出暗赤铜长发，出门前在穿衣镜旁复戴黑丝绒面纱女帽并压严红发。右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤。艾琳·艾德勒在室内未戴礼帽（酒红黑羽礼帽搁木架上），临走前扣帽披大衣。",
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_14_01",
+      "term": "剪角旧戏票与半截黄铜衣扣",
+      "category": "item",
+      "definition": "艾琳·艾德勒于十一月定装夜亲手交付梅格的两件接头信物，用于启用帕尔迈尔拐角老汤姆暗线。",
+      "unlock_node_id": "V02_S14_N002",
+      "status": "unlocked",
+      "protagonist_note": "先递剪角旧戏票，再亮半截黄铜衣扣，老汤姆瞧见这两样东西，哪怕平安夜下大雪也肯替我留一扇后门。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_14_02",
+      "term": "萨里郡火漆无名邮包",
+      "category": "clue",
+      "definition": "以厚牛皮纸裹紧、封口压暗褐火漆的无名邮包，边角残存蹭花的「萨里」邮戳墨印。",
+      "unlock_node_id": "V02_S14_N009",
+      "status": "unlocked",
+      "protagonist_note": "艾琳急着收进大衣内襟，可没盖严的那半个邮戳还是落进我眼里了。萨里郡那头到底藏着谁，她一个字都不肯吐口。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_14_03",
+      "term": "多佛港夜班渡轮掩护票",
+      "category": "item",
+      "definition": "由多佛港经夜航驶往加莱的旧式船票副联，配合伪造货运仓单可掩护急行人员过关。",
+      "unlock_node_id": "V02_S14_M1",
+      "status": "unlocked",
+      "protagonist_note": "艾琳连新年后去加莱的船帮都备妥了，真到了要掀桌的那一天，她绝不会只留一条退路。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S14_N001",
+      "type": "narration",
+      "text": "一八八一年十二月二十四日，星期六，晚八点四十分。平安夜的细雪落上考文特花园的石砖，皇家歌剧院东侧的后巷门廊里亮着一盏昏黄的煤气灯。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S14_N002"
+    },
+    {
+      "node_id": "V02_S14_N002",
+      "type": "action",
+      "text": "我压低黑丝绒面纱女帽的帽檐，确认暗赤铜长发没露半缕，右腕的黑羊皮长手套扣得严实。巷口烤栗子摊旁立着两道穿灰呢大衣的影子，我把剪角旧戏票和半截黄铜衣扣递进门缝，老汤姆验过暗号便原物塞了回来，我这才侧身闪进门廊。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_N003"
+    },
+    {
+      "node_id": "V02_S14_N003",
+      "type": "action",
+      "text": "进了缝衣间，我反手插上门栓，摘下黑丝绒面纱女帽挂在木钉上，暗赤铜长发顺着肩头滑落。屋里的炭炉烧得正暖，脚边的熨板缝隙却渗出一缕带煤灰味的冷风，板角隐约露着半个旧铁环。艾琳没戴帽，她的酒红黑羽礼帽搁在木架上，左手的银戒贴着桌上的那只厚牛皮纸邮包。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_N004"
+    },
+    {
+      "node_id": "V02_S14_N004",
+      "type": "dialogue",
+      "text": "“插严门栓。风雪大，波西米亚客的耳朵却灵。阿什沃斯小姐倒守时，平安夜还肯来后台。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V02_S14_N005"
+    },
+    {
+      "node_id": "V02_S14_N005",
+      "type": "dialogue",
+      "text": "“哪敢怠慢，艾德勒小姐。老汤姆递来的话急得很，我连晚饭都没吃完就套着大衣赶过来了。巷口烤栗子摊边站着两位穿灰呢大衣的客人，大过节的不烤火，莫不是在等您的签名？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S14_N006"
+    },
+    {
+      "node_id": "V02_S14_N006",
+      "type": "dialogue",
+      "text": "“签名？他们敢凑近，我就拿银剪刀在领子上划两道。前些日子布里奥尼别墅那场假火警，阿什沃斯小姐跑得倒快，眼珠子没乱瞟吧？”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_N007"
+    },
+    {
+      "node_id": "V02_S14_N007",
+      "type": "dialogue",
+      "text": "“您这可冤枉我了。那天的浓烟呛得人睁不开眼，我只顾捂着帕子把蕾丝袖口送到手。壁炉右墙的那块木板动没动，我一个送货的哪懂这些？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S14_N008"
+    },
+    {
+      "node_id": "V02_S14_N008",
+      "type": "dialogue",
+      "text": "“嘴上说不懂，木板位置倒记得清。行了，今晚不翻旧账。别墅已经不稳妥，底片原件我另有安排，副本得趁今夜挪进后台。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_N009"
+    },
+    {
+      "node_id": "V02_S14_N009",
+      "type": "action",
+      "text": "艾琳抽出银柄小剪挑开新寄到的厚牛皮纸邮包的麻绳一角，暗褐火漆的边沿露出半个暗红邮戳，「萨里」二字被雪水蹭花大半。我屏住呼吸，隔着黑羊皮手套用左拇指轻抵右腕内侧的旧疤，稳住手势。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_N010"
+    },
+    {
+      "node_id": "V02_S14_N010",
+      "type": "dialogue",
+      "text": "“别发愣。波西米亚那边已经买通半条码头的线，新年一过就得收网。今晚明账暗账切清楚：这只夹袋里的底片副本怎么存，你开价。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S14_C1"
+    },
+    {
+      "node_id": "V02_S14_C1_A1",
+      "type": "dialogue",
+      "text": "“全锁在您缝衣间的夹层里，哪天走了水咱俩一道赔本。底片归您锁着，冲洗单和暗记铜片放我这儿，谁也别想先甩开谁。划算吗？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_C1_A2"
+    },
+    {
+      "node_id": "V02_S14_C1_A2",
+      "type": "dialogue",
+      "text": "“倒会打主意。这才合作几回，就想拿铜片攥住我的退路？”艾琳冷瞥我一眼，还是从暗格摸出暗记铜片和冲洗单推过桌面，“行，给你。别指望拿去帕尔迈尔换高价。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V02_S14_C1_A3"
+    },
+    {
+      "node_id": "V02_S14_C1_A3",
+      "type": "dialogue",
+      "text": "“哪能，谁都没您给得痛快。”我隔着黑羊皮手套把东西收进大衣的暗袋，“外头的那两位连边角都嗅不着。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S14_M1"
+    },
+    {
+      "node_id": "V02_S14_C1_B1",
+      "type": "dialogue",
+      "text": "“谈价前我多问一句。这只邮包的边角蹭花那两个字，看着像‘萨里’。艾德勒小姐急着新年后收拢行李，是要替乡下的哪位贵客扫尾巴？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S14_C1_B2"
+    },
+    {
+      "node_id": "V02_S14_C1_B2",
+      "type": "dialogue",
+      "text": "“凯恩。我早提醒过你，萨里郡没什么好逛的。我的邮路轮不到你查，更轮不到你猜。别逼我今夜就把你请出这扇门。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "angry",
+      "next_node_id": "V02_S14_C1_B3"
+    },
+    {
+      "node_id": "V02_S14_C1_B3",
+      "type": "dialogue",
+      "text": "“行，不问就是。收好剪子尖，那两个字就当我没瞧见。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_M1"
+    },
+    {
+      "node_id": "V02_S14_C1_C1",
+      "type": "dialogue",
+      "text": "“副本留您这儿最稳妥，我不讨要。南岸有两条跟我相熟的煤驳子，新年后替您挂一张假航期单作掩护，换我借您的西区车夫网跑两趟急活，顺带留条走海峡的暗路。公道吧？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_C1_C2"
+    },
+    {
+      "node_id": "V02_S14_C1_C2",
+      "type": "dialogue",
+      "text": "“倒识货，假航期比死捏着旧底片管用。煤驳子的底细明早我托人核实，真能岔开港务厅半天的视线，帕尔迈尔的车夫才归你调遣。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_C1_C3"
+    },
+    {
+      "node_id": "V02_S14_C1_C3",
+      "type": "thought",
+      "text": "她一听假航期，眼底立刻亮了一截，可见真急着在新年后清出一条干净水路。只要先攥住她的船票作定金，往后谁占上风还说不准。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_M1"
+    },
+    {
+      "node_id": "V02_S14_M1",
+      "type": "dialogue",
+      "text": "艾琳压下眉梢的冷意，从袖袋抽出两张旧船票，将其中一张推到我手边：“买卖按这规矩定，不落字据。多佛去加莱的夜班副票先押一张在你这儿作保；新年头一周的风声紧，剧场要是空了，凭仓单号去南岸找老鲍伯。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_M2"
+    },
+    {
+      "node_id": "V02_S14_M2",
+      "type": "dialogue",
+      "text": "我把副票折入大衣的暗袋，抬眼一笑：“连过海的副票都备齐两张，艾德勒小姐倒是周全。真到您抽身的那天，我替您兜着外头的那几位，岂不白忙一场？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V02_S14_M3"
+    },
+    {
+      "node_id": "V02_S14_M3",
+      "type": "dialogue",
+      "text": "“少算这笔亏本账，梅格。各留一手是常理，可缝衣间的女工和老汤姆的一家得安稳过年。出了事你在明处周旋，我负责收尾，别玩过火。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S14_M4"
+    },
+    {
+      "node_id": "V02_S14_M4",
+      "type": "action",
+      "text": "窗外的雪地里传来靴底碾冰的沉响，两道高大的影子贴着门廊的玻璃一晃而过。巷口的老汤姆重重咳了两声，分明是急警的暗号。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_M5"
+    },
+    {
+      "node_id": "V02_S14_M5",
+      "type": "dialogue",
+      "text": "“来得真快。换大衣只剩两分钟，阿什沃斯小姐，快挑条路。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_C2"
+    },
+    {
+      "node_id": "V02_S14_C2_A1",
+      "type": "dialogue",
+      "text": "“敲窗台，叫老汤姆赶空篷马车拉严帘子绕前街。外头的那两位准以为您上了车，咱们拎着布包混进换景工人的堆里出去。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_C2_A2"
+    },
+    {
+      "node_id": "V02_S14_C2_A2",
+      "type": "dialogue",
+      "text": "“干净。空车绕考文特花园一圈够耗他们二十分钟，出门别回头看车轮。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V02_S14_C2_A3"
+    },
+    {
+      "node_id": "V02_S14_C2_A3",
+      "type": "dialogue",
+      "text": "“放心，只看脚下石板。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S14_N011"
+    },
+    {
+      "node_id": "V02_S14_C2_B1",
+      "type": "dialogue",
+      "text": "“刚进来就觉着熨板底下透冷风，板角还露铁环——那下面是不是通着旧煤窖暗梯？没灯没脚印，刚好绕去东街口。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_C2_B2"
+    },
+    {
+      "node_id": "V02_S14_C2_B2",
+      "type": "dialogue",
+      "text": "“眼倒毒，连煤窖梯都瞧出来了。提灯别照太高，拱道右拐的那扇铁栅门虚掩着，出去贴着墙根往南走。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_C2_B3"
+    },
+    {
+      "node_id": "V02_S14_C2_B3",
+      "type": "dialogue",
+      "text": "“煤灰拍拍就掉，比在雪地里挨盘问强。分头撤吧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S14_N011"
+    },
+    {
+      "node_id": "V02_S14_C2_C1",
+      "type": "dialogue",
+      "text": "“简单。我戴上面纱端着‘阿什沃斯小姐’架子走门廊引开他们，您反锁门从二楼天桥撤。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_C2_C2"
+    },
+    {
+      "node_id": "V02_S14_C2_C2",
+      "type": "dialogue",
+      "text": "“胆子倒不小，敢拿自己引开那两条猎犬。路灯底下别停步，别碰帽檐和袖口。真叫人扣下，我未必回头捞你。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_C2_C3"
+    },
+    {
+      "node_id": "V02_S14_C2_C3",
+      "type": "dialogue",
+      "text": "“不用您费心。黑丝绒面纱严实着，他们追到拐角顶多吃一嘴雪雾。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S14_N011"
+    },
+    {
+      "node_id": "V02_S14_N011",
+      "type": "action",
+      "text": "艾琳取回酒红黑羽礼帽端正地扣上，披拢厚毛呢大衣，把带「萨里」邮戳的牛皮纸邮包贴身塞进内襟，银柄小剪滑回袖袋。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_coat_hatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S14_N012"
+    },
+    {
+      "node_id": "V02_S14_N012",
+      "type": "dialogue",
+      "text": "“节后东区或南岸有动静，照旧递那张旧票和半截铜扣。记住今夜的话，真到翻脸那天，提前递个响动。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_coat_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S14_N013"
+    },
+    {
+      "node_id": "V02_S14_N013",
+      "type": "action",
+      "text": "我站回穿衣镜前重新戴稳黑丝绒面纱女帽，把暗赤铜长发一缕不漏地卷入帽冠，细密的面纱垂至下巴尖，右腕的黑羊皮长手套依然紧扣未松。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S14_N014"
+    },
+    {
+      "node_id": "V02_S14_N014",
+      "type": "dialogue",
+      "text": "“圣诞快乐，艾琳。熄灯吧，桌上的账谁欠谁，我有数。真到翻脸那天，总不会先便宜外头的人。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S14_N015"
+    },
+    {
+      "node_id": "V02_S14_N015",
+      "type": "narration",
+      "text": "晚九点三十五分，圣保罗方向飘来沉闷的钟声。离开缝衣间步入雪夜的出口，雪片落上黑丝绒帽檐，十步外的街角阴影里已停着两串新鲜的靴印。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S14_N016"
+    },
+    {
+      "node_id": "V02_S14_N016",
+      "type": "thought",
+      "text": "内袋里的渡轮副票还带着纸边的硬棱，掌心的剪角旧票与半截铜扣硌得发凉，那半枚「萨里」邮戳倒真扎眼。新年后的夜班渡轮，且看她能不能独自登船。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S14_C1",
+      "prompt": "牛皮纸邮包上那半枚「萨里」邮戳就露在眼皮底下，艾琳正等着我先开条件。我该怎么接招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S14_C1_OPT1",
+          "text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_hold_duplicate_plate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_A1",
+          "source_text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。"
+        },
+        {
+          "choice_id": "V02_S14_C1_OPT2",
+          "text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_probe_surrey_parcel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_B1",
+          "source_text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。"
+        },
+        {
+          "choice_id": "V02_S14_C1_OPT3",
+          "text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_trade_dover_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_C1",
+          "source_text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S14_C2",
+      "prompt": "后巷窗外灰呢大衣盯梢人已经逼近，老汤姆刚刚咳出暗号。该走哪条路脱身：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S14_C2_OPT1",
+          "text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_decoy_carriage_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_A1",
+          "source_text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。"
+        },
+        {
+          "choice_id": "V02_S14_C2_OPT2",
+          "text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_seamstress_cellar_path",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_B1",
+          "source_text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。"
+        },
+        {
+          "choice_id": "V02_S14_C2_OPT3",
+          "text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_split_fog_alley",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_C1",
+          "source_text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S14_N001",
+      "type": "narration",
+      "next_node_id": "V02_S14_N002",
+      "text": "一八八一年十二月二十四日，星期六，晚八点四十分。平安夜的细雪落上考文特花园的石砖，皇家歌剧院东侧的后巷门廊里亮着一盏昏黄的煤气灯。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S14_N002",
+      "type": "action",
+      "next_node_id": "V02_S14_N003",
+      "text": "我压低黑丝绒面纱女帽的帽檐，确认暗赤铜长发没露半缕，右腕的黑羊皮长手套扣得严实。巷口烤栗子摊旁立着两道穿灰呢大衣的影子，我把剪角旧戏票和半截黄铜衣扣递进门缝，老汤姆验过暗号便原物塞了回来，我这才侧身闪进门廊。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_N003",
+      "type": "action",
+      "next_node_id": "V02_S14_N004",
+      "text": "进了缝衣间，我反手插上门栓，摘下黑丝绒面纱女帽挂在木钉上，暗赤铜长发顺着肩头滑落。屋里的炭炉烧得正暖，脚边的熨板缝隙却渗出一缕带煤灰味的冷风，板角隐约露着半个旧铁环。艾琳没戴帽，她的酒红黑羽礼帽搁在木架上，左手的银戒贴着桌上的那只厚牛皮纸邮包。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N005",
+      "text": "“插严门栓。风雪大，波西米亚客的耳朵却灵。阿什沃斯小姐倒守时，平安夜还肯来后台。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V02_S14_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N006",
+      "text": "“哪敢怠慢，艾德勒小姐。老汤姆递来的话急得很，我连晚饭都没吃完就套着大衣赶过来了。巷口烤栗子摊边站着两位穿灰呢大衣的客人，大过节的不烤火，莫不是在等您的签名？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S14_N006",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N007",
+      "text": "“签名？他们敢凑近，我就拿银剪刀在领子上划两道。前些日子布里奥尼别墅那场假火警，阿什沃斯小姐跑得倒快，眼珠子没乱瞟吧？”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N008",
+      "text": "“您这可冤枉我了。那天的浓烟呛得人睁不开眼，我只顾捂着帕子把蕾丝袖口送到手。壁炉右墙的那块木板动没动，我一个送货的哪懂这些？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S14_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N009",
+      "text": "“嘴上说不懂，木板位置倒记得清。行了，今晚不翻旧账。别墅已经不稳妥，底片原件我另有安排，副本得趁今夜挪进后台。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_N009",
+      "type": "action",
+      "next_node_id": "V02_S14_N010",
+      "text": "艾琳抽出银柄小剪挑开新寄到的厚牛皮纸邮包的麻绳一角，暗褐火漆的边沿露出半个暗红邮戳，「萨里」二字被雪水蹭花大半。我屏住呼吸，隔着黑羊皮手套用左拇指轻抵右腕内侧的旧疤，稳住手势。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1",
+      "text": "“别发愣。波西米亚那边已经买通半条码头的线，新年一过就得收网。今晚明账暗账切清楚：这只夹袋里的底片副本怎么存，你开价。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S14_C1",
+      "type": "choice",
+      "prompt": "牛皮纸邮包上那半枚「萨里」邮戳就露在眼皮底下，艾琳正等着我先开条件。我该怎么接招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S14_C1_OPT1",
+          "text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_hold_duplicate_plate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_A1",
+          "source_text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。"
+        },
+        {
+          "choice_id": "V02_S14_C1_OPT2",
+          "text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_probe_surrey_parcel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_B1",
+          "source_text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。"
+        },
+        {
+          "choice_id": "V02_S14_C1_OPT3",
+          "text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c1_trade_dover_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C1_C1",
+          "source_text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S14_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_A2",
+      "text": "“全锁在您缝衣间的夹层里，哪天走了水咱俩一道赔本。底片归您锁着，冲洗单和暗记铜片放我这儿，谁也别想先甩开谁。划算吗？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_A3",
+      "text": "“倒会打主意。这才合作几回，就想拿铜片攥住我的退路？”艾琳冷瞥我一眼，还是从暗格摸出暗记铜片和冲洗单推过桌面，“行，给你。别指望拿去帕尔迈尔换高价。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V02_S14_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_M1",
+      "text": "“哪能，谁都没您给得痛快。”我隔着黑羊皮手套把东西收进大衣的暗袋，“外头的那两位连边角都嗅不着。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S14_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_B2",
+      "text": "“谈价前我多问一句。这只邮包的边角蹭花那两个字，看着像‘萨里’。艾德勒小姐急着新年后收拢行李，是要替乡下的哪位贵客扫尾巴？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S14_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_B3",
+      "text": "“凯恩。我早提醒过你，萨里郡没什么好逛的。我的邮路轮不到你查，更轮不到你猜。别逼我今夜就把你请出这扇门。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V02_S14_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_M1",
+      "text": "“行，不问就是。收好剪子尖，那两个字就当我没瞧见。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_C2",
+      "text": "“副本留您这儿最稳妥，我不讨要。南岸有两条跟我相熟的煤驳子，新年后替您挂一张假航期单作掩护，换我借您的西区车夫网跑两趟急活，顺带留条走海峡的暗路。公道吧？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C1_C3",
+      "text": "“倒识货，假航期比死捏着旧底片管用。煤驳子的底细明早我托人核实，真能岔开港务厅半天的视线，帕尔迈尔的车夫才归你调遣。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_C1_C3",
+      "type": "thought",
+      "next_node_id": "V02_S14_M1",
+      "text": "她一听假航期，眼底立刻亮了一截，可见真急着在新年后清出一条干净水路。只要先攥住她的船票作定金，往后谁占上风还说不准。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_M1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_M2",
+      "text": "艾琳压下眉梢的冷意，从袖袋抽出两张旧船票，将其中一张推到我手边：“买卖按这规矩定，不落字据。多佛去加莱的夜班副票先押一张在你这儿作保；新年头一周的风声紧，剧场要是空了，凭仓单号去南岸找老鲍伯。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_M2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_M3",
+      "text": "我把副票折入大衣的暗袋，抬眼一笑：“连过海的副票都备齐两张，艾德勒小姐倒是周全。真到您抽身的那天，我替您兜着外头的那几位，岂不白忙一场？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S14_M3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_M4",
+      "text": "“少算这笔亏本账，梅格。各留一手是常理，可缝衣间的女工和老汤姆的一家得安稳过年。出了事你在明处周旋，我负责收尾，别玩过火。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S14_M4",
+      "type": "action",
+      "next_node_id": "V02_S14_M5",
+      "text": "窗外的雪地里传来靴底碾冰的沉响，两道高大的影子贴着门廊的玻璃一晃而过。巷口的老汤姆重重咳了两声，分明是急警的暗号。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_M5",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2",
+      "text": "“来得真快。换大衣只剩两分钟，阿什沃斯小姐，快挑条路。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_C2",
+      "type": "choice",
+      "prompt": "后巷窗外灰呢大衣盯梢人已经逼近，老汤姆刚刚咳出暗号。该走哪条路脱身：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S14_C2_OPT1",
+          "text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_decoy_carriage_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_A1",
+          "source_text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。"
+        },
+        {
+          "choice_id": "V02_S14_C2_OPT2",
+          "text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_seamstress_cellar_path",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_B1",
+          "source_text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。"
+        },
+        {
+          "choice_id": "V02_S14_C2_OPT3",
+          "text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s14_c2_split_fog_alley",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S14_C2_C1",
+          "source_text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S14_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_A2",
+      "text": "“敲窗台，叫老汤姆赶空篷马车拉严帘子绕前街。外头的那两位准以为您上了车，咱们拎着布包混进换景工人的堆里出去。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_A3",
+      "text": "“干净。空车绕考文特花园一圈够耗他们二十分钟，出门别回头看车轮。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V02_S14_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N011",
+      "text": "“放心，只看脚下石板。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S14_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_B2",
+      "text": "“刚进来就觉着熨板底下透冷风，板角还露铁环——那下面是不是通着旧煤窖暗梯？没灯没脚印，刚好绕去东街口。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_B3",
+      "text": "“眼倒毒，连煤窖梯都瞧出来了。提灯别照太高，拱道右拐的那扇铁栅门虚掩着，出去贴着墙根往南走。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N011",
+      "text": "“煤灰拍拍就掉，比在雪地里挨盘问强。分头撤吧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S14_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_C2",
+      "text": "“简单。我戴上面纱端着‘阿什沃斯小姐’架子走门廊引开他们，您反锁门从二楼天桥撤。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_C2_C3",
+      "text": "“胆子倒不小，敢拿自己引开那两条猎犬。路灯底下别停步，别碰帽檐和袖口。真叫人扣下，我未必回头捞你。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N011",
+      "text": "“不用您费心。黑丝绒面纱严实着，他们追到拐角顶多吃一嘴雪雾。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S14_N011",
+      "type": "action",
+      "next_node_id": "V02_S14_N012",
+      "text": "艾琳取回酒红黑羽礼帽端正地扣上，披拢厚毛呢大衣，把带「萨里」邮戳的牛皮纸邮包贴身塞进内襟，银柄小剪滑回袖袋。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_coat_hatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S14_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N013",
+      "text": "“节后东区或南岸有动静，照旧递那张旧票和半截铜扣。记住今夜的话，真到翻脸那天，提前递个响动。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_coat_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S14_N013",
+      "type": "action",
+      "next_node_id": "V02_S14_N014",
+      "text": "我站回穿衣镜前重新戴稳黑丝绒面纱女帽，把暗赤铜长发一缕不漏地卷入帽冠，细密的面纱垂至下巴尖，右腕的黑羊皮长手套依然紧扣未松。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S14_N014",
+      "type": "dialogue",
+      "next_node_id": "V02_S14_N015",
+      "text": "“圣诞快乐，艾琳。熄灯吧，桌上的账谁欠谁，我有数。真到翻脸那天，总不会先便宜外头的人。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S14_N015",
+      "type": "narration",
+      "next_node_id": "V02_S14_N016",
+      "text": "晚九点三十五分，圣保罗方向飘来沉闷的钟声。离开缝衣间步入雪夜的出口，雪片落上黑丝绒帽檐，十步外的街角阴影里已停着两串新鲜的靴印。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S14_N016",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "内袋里的渡轮副票还带着纸边的硬棱，掌心的剪角旧票与半截铜扣硌得发凉，那半枚「萨里」邮戳倒真扎眼。新年后的夜班渡轮，且看她能不能独自登船。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    }
+  ]
+}

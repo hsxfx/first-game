@@ -1,0 +1,1595 @@
+{
+  "scene_id": "V04_S08",
+  "title": "伯尔斯通残码与七分溶液：221B 的深夜对表",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S08_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S08_N042：1882年4月3日22:35，梅格全程压严深灰旧羊毛圆帽遮藏暗赤铜长发，戴着黑羊皮长手套退出贝克街221B起居室，已套出四月七日多佛潮汐夜班的关键日期。",
+  "location_id": "loc_221b_sitting_room_night",
+  "meta": {
+    "time": "1882-04-03 21:40-22:35",
+    "location": "贝克街 221B 起居室（室内）",
+    "location_id": "loc_221b_sitting_room_night",
+    "bg_asset_id": "BG_221B_SITTING_ROOM_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "bgm_221b_midnight_cipher",
+    "hat_state_log": {
+      "char_mc": "入室摘下深灰旧羊毛圆帽露暗赤铜长发，离室前复戴压严红发；全程戴黑羊皮长手套遮右腕旧疤",
+      "char_charlotte": "室内未戴帽",
+      "char_joan": "室内未戴帽"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S08_01",
+      "glossary_id": "GL_V04_SEVEN_PCT_CUSTOM_TUBE",
+      "term": "七分溶液与定制药管",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S08_N010",
+      "short_def": "梅格暗中按特殊配比调制的镇静溶液药管，由夏洛蒂托话催送至贝克街221B，长期受琼·华生严密戒备。",
+      "protagonist_note": "少半管叫人抓狂，多半管叫医生翻脸，分寸全在手里捏着。"
+    },
+    {
+      "tooltip_id": "TT_V04_S08_02",
+      "glossary_id": "GL_V04_BIRLSTONE_PADDING_CIPHER",
+      "term": "伯尔斯通残码与蓝图缺口",
+      "category": "核心暗线",
+      "unlock_node_id": "V04_S08_N007",
+      "short_def": "由三月二十五日伯尔斯通邮戳残页与三月三十一日白厅渠道带回的海军部《帕廷顿计划》潜艇蓝图缺口拼合而成的核心暗码，尚待对照潮汐年历破译具体日期与港口。",
+      "protagonist_note": "夏洛蒂把这两张纸拼在一块儿熬夜算，肯定卡在某个要命的日期上。"
+    },
+    {
+      "tooltip_id": "TT_V04_S08_03",
+      "glossary_id": "GL_V04_SOUTHWARK_CHLOROFORM_PRECIP",
+      "term": "南岸氯仿沉淀",
+      "category": "医疗疑云",
+      "unlock_node_id": "V04_S08_N020",
+      "short_def": "南岸慈善诊所自存药柜清点时发现缺失一磅半氯仿，残瓶底留有含盐酸盐杂质的发白沉淀（与白教堂分仓及驳船搬运工旧案同源），其暗红褐蜡封口与梅格药管蜡纸高度相似。",
+      "protagonist_note": "华生医生在德文郡吃过亏，这回盯蜡纸盯得跟鹰似的。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S08_N001",
+      "type": "narration",
+      "text": "一八八二年四月三日，星期一，晚九点四十分。贝克街夜雾贴着窗沿，221B煤气灯拧得偏暗，壁炉火苗映着一地草稿纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S08_N002"
+    },
+    {
+      "node_id": "V04_S08_N002",
+      "type": "action",
+      "text": "哈德森太太在门廊通报后，我轻轻叩门获允入室，随手带上木门。深灰旧羊毛圆帽依旧压得低低的，将暗赤铜长发严实藏在帽檐底下；黑羊皮长手套遮牢右腕旧疤，怀里揣着红褐蜡纸封口的定制药管。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N003"
+    },
+    {
+      "node_id": "V04_S08_N003",
+      "type": "dialogue",
+      "text": "「九点四十了，凯恩小姐。这个点送货，药铺早该落门板了。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N004"
+    },
+    {
+      "node_id": "V04_S08_N004",
+      "type": "action",
+      "text": "琼站在茶几东侧，手边摊着皮面随身手稿簿，钢笔还没扣帽。自德文郡回来后，她眼神冷了不少。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N005"
+    },
+    {
+      "node_id": "V04_S08_N005",
+      "type": "dialogue",
+      "text": "「华生医生晚上好呀。东区夜摊收得晚，福尔摩斯小姐催得紧，我哪敢耽搁。靴底在棕垫上蹭干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N006"
+    },
+    {
+      "node_id": "V04_S08_N006",
+      "type": "dialogue",
+      "text": "「别把人拦在门口了，琼。东西拿过来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N007"
+    },
+    {
+      "node_id": "V04_S08_N007",
+      "type": "action",
+      "text": "夏洛蒂缩在矮桌旁，桌上铺着三月二十五日留下的海军部《帕廷顿计划》潜艇蓝图残页与伯尔斯通邮戳暗码原纸，旁边压着上周三月三十一日从白厅带回的核对抄件。她捏着炭笔对齐，指尖抖得细碎。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N008"
+    },
+    {
+      "node_id": "V04_S08_N008",
+      "type": "dialogue",
+      "text": "「哎哟，福尔摩斯小姐，您这手抖得比泰晤士河渡船上的灯笼还欢实。熬几个钟头了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N009"
+    },
+    {
+      "node_id": "V04_S08_N009",
+      "type": "dialogue",
+      "text": "「少废话，没问你报时。上周从我哥那儿带回来的蓝图缺口，右边斜线差了三格。我算了两遍，全卡在伯尔斯通残码第四行。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N010"
+    },
+    {
+      "node_id": "V04_S08_N010",
+      "type": "dialogue",
+      "text": "「夏洛蒂，从晚饭到现在你连一口热茶没喝，炭灰都抹到袖口上了。凯恩小姐，七分溶液的定制药管先放我这儿，没核清剂量之前，她不能再碰。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N011"
+    },
+    {
+      "node_id": "V04_S08_N011",
+      "type": "thought",
+      "text": "（琼盯药管盯得这么死，手边那本手稿簿还专门留着页角。她压根没信我只是来跑腿送药的。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S08_N012"
+    },
+    {
+      "node_id": "V04_S08_N012",
+      "type": "dialogue",
+      "text": "「医生的规矩我懂，可这单子是福尔摩斯小姐亲自开的方子。我要是空手回去，明早221B门口怕是要多出一位发脾气的雇主呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N013"
+    },
+    {
+      "node_id": "V04_S08_N013",
+      "type": "dialogue",
+      "text": "「琼，让开半步。我脑子转得慢半拍不是因为缺觉，是缺那个稳手的分量。帕廷顿缺口要是不今晚补上，星期五之前白厅那边就该抢先封口了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N014"
+    },
+    {
+      "node_id": "V04_S08_N014",
+      "type": "dialogue",
+      "text": "「我在野战医院管过三年吗啡柜，夏洛蒂。你眼下是戒断期的焦躁，再加一针只会让你明天手抖得更厉害。凯恩小姐，药管拿出来，让我先验成色。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N015"
+    },
+    {
+      "node_id": "V04_S08_N015",
+      "type": "action",
+      "text": "我把红褐蜡纸包好的定制药管托在黑羊皮掌心，往炉火亮处递了些。瓶口封着一层微泛暗红的褐蜡，琥珀色玻璃管壁泛着冷光，里头药液澄净。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_C1"
+    },
+    {
+      "node_id": "V04_S08_C1_A1",
+      "type": "dialogue",
+      "text": "「行啊，医生讲规矩，我也乐得省事。我就照半管的分量抽出来，剩下半管连锡盒一块儿归华生医生锁着。这样福尔摩斯小姐能稳住笔，医生夜里也能睡个安生觉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_A2"
+    },
+    {
+      "node_id": "V04_S08_C1_A2",
+      "type": "dialogue",
+      "text": "「算你识趣。刻度卡死在半管，多一滴都不行。锁盒给我，钥匙我收着。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_A3"
+    },
+    {
+      "node_id": "V04_S08_C1_A3",
+      "type": "dialogue",
+      "text": "「半管就半管，省得你们俩跟看犯人似的守着我。赶紧递过来，我把左边那排数字划完。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N017"
+    },
+    {
+      "node_id": "V04_S08_C1_B1",
+      "type": "dialogue",
+      "text": "「华生医生也太紧张啦，我配的货哪能坏了名声。这支是按最轻的安神方子调的温料，压一压手抖刚好，睡不死人的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_B2"
+    },
+    {
+      "node_id": "V04_S08_C1_B2",
+      "type": "dialogue",
+      "text": "夏洛蒂接过药管拔开木塞，凑近鼻尖轻嗅了一瞬，随即冷冷掀眼看我。「苦味冲鼻，你往里头兑了奎宁粉。拿这玩意儿应付华生倒省事。搁边上吧，一会儿我再碰。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_B3"
+    },
+    {
+      "node_id": "V04_S08_C1_B3",
+      "type": "dialogue",
+      "text": "「兑了奎宁也算私配镇静剂。凯恩小姐，别仗着夏洛蒂纵着你，就敢在我眼皮底下耍花样。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N017"
+    },
+    {
+      "node_id": "V04_S08_C1_C1",
+      "type": "dialogue",
+      "text": "「急什么呀，大侦探。连炭笔都划出毛边儿了，这会儿给你也是糟蹋好货。先告诉我那三格斜线卡在哪儿，说顺了，药管自然归您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_C2"
+    },
+    {
+      "node_id": "V04_S08_C1_C2",
+      "type": "dialogue",
+      "text": "「……别碰我袖子，梅格，炭灰蹭手套上了。好，算你眼尖。那三格斜线对应的就是船坞闸口，我哥只肯给我留半张纸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C1_C3"
+    },
+    {
+      "node_id": "V04_S08_C1_C3",
+      "type": "dialogue",
+      "text": "「你们俩倒挺默契，拿药管当筹码使唤。把东西搁桌角吧，夏洛蒂，先喝口热茶润润嗓子。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N017"
+    },
+    {
+      "node_id": "V04_S08_N017",
+      "type": "action",
+      "text": "夏洛蒂擦去指尖炭粉，俯回矮桌比对残纸。琼从手稿簿里抽出折好的化验便条，搁在我面前。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N018"
+    },
+    {
+      "node_id": "V04_S08_N018",
+      "type": "dialogue",
+      "text": "「药管的事暂且按下。凯恩小姐，我这儿还有一笔账，想请教东区跑腿的熟手。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N019"
+    },
+    {
+      "node_id": "V04_S08_N019",
+      "type": "dialogue",
+      "text": "「哟，华生医生这么客气，我都听得发毛了。什么账呀，要是药铺差了两便士找零，我明早就补上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N020"
+    },
+    {
+      "node_id": "V04_S08_N020",
+      "type": "dialogue",
+      "text": "「少跟我打哈哈。上礼拜南岸慈善诊所清点自存药柜，氯仿少了一磅半，残瓶底还留着一层发白的浑浊沉淀——跟去年底驳船搬运工中毒那批劣质氯仿一路货色。我核过出诊记录，瓶口那层暗红褐蜡和蜡纸，跟你今天包药管的如出一辙。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N021"
+    },
+    {
+      "node_id": "V04_S08_N021",
+      "type": "thought",
+      "text": "（德文郡那一遭过后，她连南岸诊所的氯仿沉淀都盯上了。她要是顺着蜡纸摸回后巷药栈，麻烦就大了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S08_N022"
+    },
+    {
+      "node_id": "V04_S08_N022",
+      "type": "dialogue",
+      "text": "「南岸少了氯仿？琼，你刚才怎么没提这事。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N023"
+    },
+    {
+      "node_id": "V04_S08_N023",
+      "type": "dialogue",
+      "text": "「你这几天全扑在帕廷顿蓝图上，我没敢拿杂事扰你。今晚既然人自己送上门了，有些话总得问清楚。凯恩小姐，南岸氯仿缺口到底跟你有没有干系？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N024"
+    },
+    {
+      "node_id": "V04_S08_N024",
+      "type": "action",
+      "text": "灯苗一晃，伯尔斯通暗码原纸亮了起来。我瞥见夏洛蒂圈出一行缩写和数字，半截被黄铜镇纸压住。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N025"
+    },
+    {
+      "node_id": "V04_S08_N025",
+      "type": "dialogue",
+      "text": "「哎呀，医生您这罪名我可扛不住。我要真偷了一磅半氯仿，哪还敢大晚上往贝克街跑呀。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N026"
+    },
+    {
+      "node_id": "V04_S08_N026",
+      "type": "dialogue",
+      "text": "「别拿穷困当挡箭牌，凯恩小姐。那层氯仿沉淀里有盐酸盐杂质，绝不是正经药厂出来的货。我在德文郡已经看走过一回眼，不想在贝克街再装一回糊涂。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N027"
+    },
+    {
+      "node_id": "V04_S08_N027",
+      "type": "dialogue",
+      "text": "「等一下。伯尔斯通残码第四行跳了六位，对应的根本不是伦敦经度，是潮汐表上的高潮钟点！琼，把你手边那本潮汐年历递我，快！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N028"
+    },
+    {
+      "node_id": "V04_S08_N028",
+      "type": "action",
+      "text": "夏洛蒂拍了下矮桌，琼顺手把茶几边的潮汐年历递过去。夏洛蒂飞快翻页对照，炭笔在原纸角落急急圈出一个日期和两个港名缩写，纸页往前滑开；琼的视线偏了一瞬，手稿簿和化验便条还敞开在茶几上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_C2"
+    },
+    {
+      "node_id": "V04_S08_C2_A1",
+      "type": "dialogue",
+      "text": "「医生问错人了。那批封口蜡是老哈罗德从南华克捡的便宜货，他自己都嫌次。……哎呀，福尔摩斯小姐，纸边快卷炉火里了，我帮您压住。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C2_A2"
+    },
+    {
+      "node_id": "V04_S08_C2_A2",
+      "type": "action",
+      "text": "我俯身挪开黄铜镇纸，借黑羊皮手套遮挡迅速扫过炭笔刚圈出的那行字：四月七日，多佛潮汐夜班。字迹细瘦锋利，墨屑还沾在纸边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_C2_A3"
+    },
+    {
+      "node_id": "V04_S08_C2_A3",
+      "type": "dialogue",
+      "text": "「老哈罗德？他的名字我记下了，明早我自己去南岸对入库单。凯恩小姐，把原纸放回原处。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N030"
+    },
+    {
+      "node_id": "V04_S08_C2_B1",
+      "type": "dialogue",
+      "text": "「医生太较真啦。南岸河雾重，封口蜡沾潮再混进劣质酒精，放三天可不就发白么。您手稿簿上那个酸值，抄错一位小数点都不奇怪。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C2_B2"
+    },
+    {
+      "node_id": "V04_S08_C2_B2",
+      "type": "action",
+      "text": "琼皱眉低头翻手稿簿里的化验草稿。我趁这两秒往前探身，刚好将原纸角上炭笔刚标出的「四月七日，多佛潮汐夜班」收进眼里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_C2_B3"
+    },
+    {
+      "node_id": "V04_S08_C2_B3",
+      "type": "dialogue",
+      "text": "「……我的记录不会抄错小数点，但受潮确实可能。下回再让我撞见白沉淀，没这么容易糊弄。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N030"
+    },
+    {
+      "node_id": "V04_S08_C2_C1",
+      "type": "dialogue",
+      "text": "「行吧，在华生医生面前装傻没意思。白教堂分仓上周确实走过一批散装氯仿，运单抬头标着南华克三号货栈，夜里十点后提货。您要真想顺藤摸瓜，不如先拿这个去对单。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C2_C2"
+    },
+    {
+      "node_id": "V04_S08_C2_C2",
+      "type": "dialogue",
+      "text": "「南华克三号货栈、十点后提货——这话我记在手稿簿里，明早亲自去核。但别以为递半条线头就能糊弄过去。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_C2_C3"
+    },
+    {
+      "node_id": "V04_S08_C2_C3",
+      "type": "action",
+      "text": "琼把那行货栈号抄进手稿簿，仍抬手压着原纸边角不让我近身，只在偏头向夏洛蒂确认潮汐年历的半秒空当里，让我隔着灯影瞄清了纸角刚圈出的日期与港名。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N030"
+    },
+    {
+      "node_id": "V04_S08_N030",
+      "type": "dialogue",
+      "text": "「都别吵了，对上了！帕廷顿蓝图右边那条缺口，加上伯尔斯通邮戳的日期差，正好落在四月七日，星期五。多佛潮汐夜班，午夜涨潮前二十分钟！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N031"
+    },
+    {
+      "node_id": "V04_S08_N031",
+      "type": "action",
+      "text": "炭笔啪的一声折成两段，黑屑滚落在泛黄的暗码原纸上。夏洛蒂长长吐出一口气，靠回矮桌边的扶手椅里，脊背挺得笔直，眼神却比刚才亮了许多。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N032"
+    },
+    {
+      "node_id": "V04_S08_N032",
+      "type": "dialogue",
+      "text": "「帕廷顿计划失窃的是海军部潜艇图纸残页。右边缺口刚好卡在闸口潮汐参数上，伯尔斯通那封信的邮戳又比寄发日整整晚压了三天。按潮汐年历推算，对方大概率打算趁四月七日夜里多佛港换班空当，借海峡渡船把图纸送出境——至于他们是否借了我哥的档案渠道，还得再查。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N033"
+    },
+    {
+      "node_id": "V04_S08_N033",
+      "type": "dialogue",
+      "text": "「四月七日……算下来只剩四天了。夏洛蒂，你一个人去多佛太冒险，我明早就把手稿簿理一理，跟你一起去，或者先通气给雷斯垂德。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N034"
+    },
+    {
+      "node_id": "V04_S08_N034",
+      "type": "dialogue",
+      "text": "「别告诉雷斯垂德。格雷格森正四处找替罪羊呢，苏格兰场现在连自家门锁都漏风。梅格，你今晚听见多少？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N035"
+    },
+    {
+      "node_id": "V04_S08_N035",
+      "type": "dialogue",
+      "text": "「哎哟，我一个跑腿卖药的，哪听得懂什么海峡潮汐呀。我就记住星期五晚上南岸码头风大，船不好开，别的嘛——出了这扇门全忘光啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N036"
+    },
+    {
+      "node_id": "V04_S08_N036",
+      "type": "dialogue",
+      "text": "「少来这套。你嘴上说着忘光，眼睛早把多佛夜班的钟点背下来了。……行，这账记在四月七日之前。你别在背地里乱插手，省得我连你一块儿算进嫌疑人名单里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N037"
+    },
+    {
+      "node_id": "V04_S08_N037",
+      "type": "dialogue",
+      "text": "「这我可担不起。药管送到，账目两清，我还得赶在末班马车收工前回白教堂呢。福尔摩斯小姐早点歇着，别把炭笔全磨秃了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N038"
+    },
+    {
+      "node_id": "V04_S08_N038",
+      "type": "action",
+      "text": "座钟轻敲，指针划过十点半。琼合上手稿簿，起身替我拉开门栓。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S08_N039"
+    },
+    {
+      "node_id": "V04_S08_N039",
+      "type": "dialogue",
+      "text": "「南岸诊所那笔氯仿账，我明早还是会去核清。凯恩小姐，别再带多余的东西进贝克街。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N040"
+    },
+    {
+      "node_id": "V04_S08_N040",
+      "type": "dialogue",
+      "text": "「听医生的。夜里起雾路滑，华生医生关紧窗子，别让风吹熄了灯。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S08_N041"
+    },
+    {
+      "node_id": "V04_S08_N041",
+      "type": "thought",
+      "text": "（四月七日，星期五，多佛潮汐夜班。剩下的四天，够我去南岸和白厅之间再拨一遍算盘了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S08_N042"
+    },
+    {
+      "node_id": "V04_S08_N042",
+      "type": "action",
+      "text": "我抬手压紧深灰旧羊毛圆帽的帽檐，确认暗赤铜长发没露半丝，黑羊皮长手套依旧遮牢右腕旧疤。十点三十五分，我步入贝克街夜雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S08_C1",
+      "prompt": "琼正伸手拦着剂量，夏洛蒂的指尖又在炭笔上打滑。我得趁这工夫把两人一块儿稳住：",
+      "prompt_field": "text",
+      "options": [
+        {
+          "choice_id": "V04_S08_C1_A",
+          "text": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_dose_measured_drop",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_A1",
+          "label": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。",
+          "source_text": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。"
+        },
+        {
+          "choice_id": "V04_S08_C1_B",
+          "text": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_swap_bitter_quinine",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_B1",
+          "label": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。",
+          "source_text": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。"
+        },
+        {
+          "choice_id": "V04_S08_C1_C",
+          "text": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_tease_charlotte_hold",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_C1",
+          "label": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。",
+          "source_text": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S08_C2",
+      "prompt": "琼还在等我回应南岸氯仿沉淀，夏洛蒂又抖开了暗码原纸缺口。我该怎么一石二鸟：",
+      "prompt_field": "text",
+      "options": [
+        {
+          "choice_id": "V04_S08_C2_A",
+          "text": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_blame_harold_freight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_A1",
+          "label": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。",
+          "source_text": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。"
+        },
+        {
+          "choice_id": "V04_S08_C2_B",
+          "text": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_cite_army_chemistry",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_B1",
+          "label": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。",
+          "source_text": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。"
+        },
+        {
+          "choice_id": "V04_S08_C2_C",
+          "text": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_trade_hint_with_joan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_C1",
+          "label": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。",
+          "source_text": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S08_N001",
+      "type": "narration",
+      "next_node_id": "V04_S08_N002",
+      "text": "一八八二年四月三日，星期一，晚九点四十分。贝克街夜雾贴着窗沿，221B煤气灯拧得偏暗，壁炉火苗映着一地草稿纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S08_N002",
+      "type": "action",
+      "next_node_id": "V04_S08_N003",
+      "text": "哈德森太太在门廊通报后，我轻轻叩门获允入室，随手带上木门。深灰旧羊毛圆帽依旧压得低低的，将暗赤铜长发严实藏在帽檐底下；黑羊皮长手套遮牢右腕旧疤，怀里揣着红褐蜡纸封口的定制药管。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N003",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N004",
+      "text": "「九点四十了，凯恩小姐。这个点送货，药铺早该落门板了。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N004",
+      "type": "action",
+      "next_node_id": "V04_S08_N005",
+      "text": "琼站在茶几东侧，手边摊着皮面随身手稿簿，钢笔还没扣帽。自德文郡回来后，她眼神冷了不少。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N006",
+      "text": "「华生医生晚上好呀。东区夜摊收得晚，福尔摩斯小姐催得紧，我哪敢耽搁。靴底在棕垫上蹭干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N007",
+      "text": "「别把人拦在门口了，琼。东西拿过来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N007",
+      "type": "action",
+      "next_node_id": "V04_S08_N008",
+      "text": "夏洛蒂缩在矮桌旁，桌上铺着三月二十五日留下的海军部《帕廷顿计划》潜艇蓝图残页与伯尔斯通邮戳暗码原纸，旁边压着上周三月三十一日从白厅带回的核对抄件。她捏着炭笔对齐，指尖抖得细碎。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N009",
+      "text": "「哎哟，福尔摩斯小姐，您这手抖得比泰晤士河渡船上的灯笼还欢实。熬几个钟头了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N010",
+      "text": "「少废话，没问你报时。上周从我哥那儿带回来的蓝图缺口，右边斜线差了三格。我算了两遍，全卡在伯尔斯通残码第四行。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N011",
+      "text": "「夏洛蒂，从晚饭到现在你连一口热茶没喝，炭灰都抹到袖口上了。凯恩小姐，七分溶液的定制药管先放我这儿，没核清剂量之前，她不能再碰。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N011",
+      "type": "thought",
+      "next_node_id": "V04_S08_N012",
+      "text": "（琼盯药管盯得这么死，手边那本手稿簿还专门留着页角。她压根没信我只是来跑腿送药的。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S08_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N013",
+      "text": "「医生的规矩我懂，可这单子是福尔摩斯小姐亲自开的方子。我要是空手回去，明早221B门口怕是要多出一位发脾气的雇主呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N014",
+      "text": "「琼，让开半步。我脑子转得慢半拍不是因为缺觉，是缺那个稳手的分量。帕廷顿缺口要是不今晚补上，星期五之前白厅那边就该抢先封口了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N015",
+      "text": "「我在野战医院管过三年吗啡柜，夏洛蒂。你眼下是戒断期的焦躁，再加一针只会让你明天手抖得更厉害。凯恩小姐，药管拿出来，让我先验成色。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N015",
+      "type": "action",
+      "next_node_id": "V04_S08_C1",
+      "text": "我把红褐蜡纸包好的定制药管托在黑羊皮掌心，往炉火亮处递了些。瓶口封着一层微泛暗红的褐蜡，琥珀色玻璃管壁泛着冷光，里头药液澄净。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_C1",
+      "type": "choice",
+      "prompt": "琼正伸手拦着剂量，夏洛蒂的指尖又在炭笔上打滑。我得趁这工夫把两人一块儿稳住：",
+      "prompt_field": "text",
+      "options": [
+        {
+          "choice_id": "V04_S08_C1_A",
+          "text": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_dose_measured_drop",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_A1",
+          "label": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。",
+          "source_text": "当面只量出半管，余药锁进锡盒交给琼，顺势卖医生一个规矩面子。"
+        },
+        {
+          "choice_id": "V04_S08_C1_B",
+          "text": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_swap_bitter_quinine",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_B1",
+          "label": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。",
+          "source_text": "嘴上笑着顶回琼，悄悄把掺了苦味奎宁的稀释管推给夏洛蒂压瘾。"
+        },
+        {
+          "choice_id": "V04_S08_C1_C",
+          "text": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c1_tease_charlotte_hold",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C1_C1",
+          "label": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。",
+          "source_text": "先不给药，按住夏洛蒂发抖的手背打趣她画歪炭线，逼她先吐出蓝图缺口。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S08_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_A2",
+      "text": "「行啊，医生讲规矩，我也乐得省事。我就照半管的分量抽出来，剩下半管连锡盒一块儿归华生医生锁着。这样福尔摩斯小姐能稳住笔，医生夜里也能睡个安生觉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_A3",
+      "text": "「算你识趣。刻度卡死在半管，多一滴都不行。锁盒给我，钥匙我收着。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N017",
+      "text": "「半管就半管，省得你们俩跟看犯人似的守着我。赶紧递过来，我把左边那排数字划完。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_B2",
+      "text": "「华生医生也太紧张啦，我配的货哪能坏了名声。这支是按最轻的安神方子调的温料，压一压手抖刚好，睡不死人的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_B3",
+      "text": "夏洛蒂接过药管拔开木塞，凑近鼻尖轻嗅了一瞬，随即冷冷掀眼看我。「苦味冲鼻，你往里头兑了奎宁粉。拿这玩意儿应付华生倒省事。搁边上吧，一会儿我再碰。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N017",
+      "text": "「兑了奎宁也算私配镇静剂。凯恩小姐，别仗着夏洛蒂纵着你，就敢在我眼皮底下耍花样。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_C2",
+      "text": "「急什么呀，大侦探。连炭笔都划出毛边儿了，这会儿给你也是糟蹋好货。先告诉我那三格斜线卡在哪儿，说顺了，药管自然归您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C1_C3",
+      "text": "「……别碰我袖子，梅格，炭灰蹭手套上了。好，算你眼尖。那三格斜线对应的就是船坞闸口，我哥只肯给我留半张纸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N017",
+      "text": "「你们俩倒挺默契，拿药管当筹码使唤。把东西搁桌角吧，夏洛蒂，先喝口热茶润润嗓子。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N017",
+      "type": "action",
+      "next_node_id": "V04_S08_N018",
+      "text": "夏洛蒂擦去指尖炭粉，俯回矮桌比对残纸。琼从手稿簿里抽出折好的化验便条，搁在我面前。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N019",
+      "text": "「药管的事暂且按下。凯恩小姐，我这儿还有一笔账，想请教东区跑腿的熟手。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N020",
+      "text": "「哟，华生医生这么客气，我都听得发毛了。什么账呀，要是药铺差了两便士找零，我明早就补上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N021",
+      "text": "「少跟我打哈哈。上礼拜南岸慈善诊所清点自存药柜，氯仿少了一磅半，残瓶底还留着一层发白的浑浊沉淀——跟去年底驳船搬运工中毒那批劣质氯仿一路货色。我核过出诊记录，瓶口那层暗红褐蜡和蜡纸，跟你今天包药管的如出一辙。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N021",
+      "type": "thought",
+      "next_node_id": "V04_S08_N022",
+      "text": "（德文郡那一遭过后，她连南岸诊所的氯仿沉淀都盯上了。她要是顺着蜡纸摸回后巷药栈，麻烦就大了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S08_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N023",
+      "text": "「南岸少了氯仿？琼，你刚才怎么没提这事。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N024",
+      "text": "「你这几天全扑在帕廷顿蓝图上，我没敢拿杂事扰你。今晚既然人自己送上门了，有些话总得问清楚。凯恩小姐，南岸氯仿缺口到底跟你有没有干系？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N024",
+      "type": "action",
+      "next_node_id": "V04_S08_N025",
+      "text": "灯苗一晃，伯尔斯通暗码原纸亮了起来。我瞥见夏洛蒂圈出一行缩写和数字，半截被黄铜镇纸压住。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N026",
+      "text": "「哎呀，医生您这罪名我可扛不住。我要真偷了一磅半氯仿，哪还敢大晚上往贝克街跑呀。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N027",
+      "text": "「别拿穷困当挡箭牌，凯恩小姐。那层氯仿沉淀里有盐酸盐杂质，绝不是正经药厂出来的货。我在德文郡已经看走过一回眼，不想在贝克街再装一回糊涂。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N028",
+      "text": "「等一下。伯尔斯通残码第四行跳了六位，对应的根本不是伦敦经度，是潮汐表上的高潮钟点！琼，把你手边那本潮汐年历递我，快！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N028",
+      "type": "action",
+      "next_node_id": "V04_S08_C2",
+      "text": "夏洛蒂拍了下矮桌，琼顺手把茶几边的潮汐年历递过去。夏洛蒂飞快翻页对照，炭笔在原纸角落急急圈出一个日期和两个港名缩写，纸页往前滑开；琼的视线偏了一瞬，手稿簿和化验便条还敞开在茶几上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_C2",
+      "type": "choice",
+      "prompt": "琼还在等我回应南岸氯仿沉淀，夏洛蒂又抖开了暗码原纸缺口。我该怎么一石二鸟：",
+      "prompt_field": "text",
+      "options": [
+        {
+          "choice_id": "V04_S08_C2_A",
+          "text": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_blame_harold_freight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_A1",
+          "label": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。",
+          "source_text": "把浑浊氯仿推给老哈罗德换批的次货，顺手压住卷边原纸，偷瞄镇纸底下的日期。"
+        },
+        {
+          "choice_id": "V04_S08_C2_B",
+          "text": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_cite_army_chemistry",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_B1",
+          "label": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。",
+          "source_text": "拿潮湿封蜡的药理把琼堵回去，趁她低头核对手稿簿时看清纸角刚圈出的日期与港名。"
+        },
+        {
+          "choice_id": "V04_S08_C2_C",
+          "text": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s08_c2_trade_hint_with_joan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S08_C2_C1",
+          "label": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。",
+          "source_text": "半真半假交出白教堂分仓的提货时间与货号格式，换琼暂缓追责并趁隙偷瞄对表。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S08_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C2_A2",
+      "text": "「医生问错人了。那批封口蜡是老哈罗德从南华克捡的便宜货，他自己都嫌次。……哎呀，福尔摩斯小姐，纸边快卷炉火里了，我帮您压住。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_A2",
+      "type": "action",
+      "next_node_id": "V04_S08_C2_A3",
+      "text": "我俯身挪开黄铜镇纸，借黑羊皮手套遮挡迅速扫过炭笔刚圈出的那行字：四月七日，多佛潮汐夜班。字迹细瘦锋利，墨屑还沾在纸边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N030",
+      "text": "「老哈罗德？他的名字我记下了，明早我自己去南岸对入库单。凯恩小姐，把原纸放回原处。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C2_B2",
+      "text": "「医生太较真啦。南岸河雾重，封口蜡沾潮再混进劣质酒精，放三天可不就发白么。您手稿簿上那个酸值，抄错一位小数点都不奇怪。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_B2",
+      "type": "action",
+      "next_node_id": "V04_S08_C2_B3",
+      "text": "琼皱眉低头翻手稿簿里的化验草稿。我趁这两秒往前探身，刚好将原纸角上炭笔刚标出的「四月七日，多佛潮汐夜班」收进眼里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N030",
+      "text": "「……我的记录不会抄错小数点，但受潮确实可能。下回再让我撞见白沉淀，没这么容易糊弄。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C2_C2",
+      "text": "「行吧，在华生医生面前装傻没意思。白教堂分仓上周确实走过一批散装氯仿，运单抬头标着南华克三号货栈，夜里十点后提货。您要真想顺藤摸瓜，不如先拿这个去对单。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_C2_C3",
+      "text": "「南华克三号货栈、十点后提货——这话我记在手稿簿里，明早亲自去核。但别以为递半条线头就能糊弄过去。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_C2_C3",
+      "type": "action",
+      "next_node_id": "V04_S08_N030",
+      "text": "琼把那行货栈号抄进手稿簿，仍抬手压着原纸边角不让我近身，只在偏头向夏洛蒂确认潮汐年历的半秒空当里，让我隔着灯影瞄清了纸角刚圈出的日期与港名。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N031",
+      "text": "「都别吵了，对上了！帕廷顿蓝图右边那条缺口，加上伯尔斯通邮戳的日期差，正好落在四月七日，星期五。多佛潮汐夜班，午夜涨潮前二十分钟！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N031",
+      "type": "action",
+      "next_node_id": "V04_S08_N032",
+      "text": "炭笔啪的一声折成两段，黑屑滚落在泛黄的暗码原纸上。夏洛蒂长长吐出一口气，靠回矮桌边的扶手椅里，脊背挺得笔直，眼神却比刚才亮了许多。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N033",
+      "text": "「帕廷顿计划失窃的是海军部潜艇图纸残页。右边缺口刚好卡在闸口潮汐参数上，伯尔斯通那封信的邮戳又比寄发日整整晚压了三天。按潮汐年历推算，对方大概率打算趁四月七日夜里多佛港换班空当，借海峡渡船把图纸送出境——至于他们是否借了我哥的档案渠道，还得再查。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N034",
+      "text": "「四月七日……算下来只剩四天了。夏洛蒂，你一个人去多佛太冒险，我明早就把手稿簿理一理，跟你一起去，或者先通气给雷斯垂德。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N034",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N035",
+      "text": "「别告诉雷斯垂德。格雷格森正四处找替罪羊呢，苏格兰场现在连自家门锁都漏风。梅格，你今晚听见多少？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N035",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N036",
+      "text": "「哎哟，我一个跑腿卖药的，哪听得懂什么海峡潮汐呀。我就记住星期五晚上南岸码头风大，船不好开，别的嘛——出了这扇门全忘光啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N036",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N037",
+      "text": "「少来这套。你嘴上说着忘光，眼睛早把多佛夜班的钟点背下来了。……行，这账记在四月七日之前。你别在背地里乱插手，省得我连你一块儿算进嫌疑人名单里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N037",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N038",
+      "text": "「这我可担不起。药管送到，账目两清，我还得赶在末班马车收工前回白教堂呢。福尔摩斯小姐早点歇着，别把炭笔全磨秃了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N038",
+      "type": "action",
+      "next_node_id": "V04_S08_N039",
+      "text": "座钟轻敲，指针划过十点半。琼合上手稿簿，起身替我拉开门栓。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S08_N039",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N040",
+      "text": "「南岸诊所那笔氯仿账，我明早还是会去核清。凯恩小姐，别再带多余的东西进贝克街。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N040",
+      "type": "dialogue",
+      "next_node_id": "V04_S08_N041",
+      "text": "「听医生的。夜里起雾路滑，华生医生关紧窗子，别让风吹熄了灯。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S08_N041",
+      "type": "thought",
+      "next_node_id": "V04_S08_N042",
+      "text": "（四月七日，星期五，多佛潮汐夜班。剩下的四天，够我去南岸和白厅之间再拨一遍算盘了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S08_N042",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我抬手压紧深灰旧羊毛圆帽的帽檐，确认暗赤铜长发没露半丝，黑羊皮长手套依旧遮牢右腕旧疤。十点三十五分，我步入贝克街夜雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

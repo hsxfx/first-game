@@ -8,29 +8,61 @@ export function setKnownAssets(paths) {
   knownAssets = new Set(paths.filter(Boolean));
 }
 
+const MAP_FILES = {
+  whitechapel: ["assets/maps/whitechapel_apothecary.glb", "assets/maps/whitechapel.glb"],
+  baker_221b: ["assets/maps/baker_street_221b.glb", "assets/maps/baker_221b.glb", "assets/maps/221b.glb"],
+  baker_street_221b_night: ["assets/maps/baker_street_221b.glb"],
+  scotland_yard_lestrade_backyard: ["assets/maps/scotland_yard.glb", "assets/maps/scotland_yard_lestrade_backyard.glb"],
+  royal_opera_backstage: ["assets/maps/royal_opera_backstage.glb"],
+  clerkenwell_brick_arch_teashed: ["assets/maps/clerkenwell_teashed.glb", "assets/maps/clerkenwell_brick_arch_teashed.glb"],
+};
+
 export async function buildMap(mapId, scene) {
   const root = new THREE.Group();
   root.name = mapId;
   const colliders = [];
-  const glb = await tryLoad(`/assets/maps/${mapId}.glb`)
-    || (mapId === "baker_221b" ? await tryLoad("/assets/maps/221b.glb") : null)
-    || (mapId === "221b" ? await tryLoad("/assets/maps/baker_221b.glb") : null);
+  let floors = [];
+  const glb = await loadFirst(MAP_FILES[mapId] || [`assets/maps/${mapId}.glb`]);
   if (glb) {
+    hideGizmos(glb);
     root.add(glb);
-    colliders.push(...collidersFromObject(glb));
-  } else if (mapId === "baker_221b" || mapId === "221b") {
+    const surfaces = surfacesFromObject(glb);
+    colliders.push(...surfaces.walls);
+    floors = surfaces.floors;
+  } else if (mapId === "baker_221b" || mapId === "221b" || mapId === "baker_street_221b_night") {
     colliders.push(...blockBaker(root));
-  } else {
+  } else if (mapId === "whitechapel") {
     colliders.push(...blockWhitechapel(root));
+  } else {
+    colliders.push(...blockPlaceholder(root, mapId));
   }
   addLights(root, mapId);
   scene.add(root);
-  return { root, colliders };
+  return { root, colliders, floors, fromGlb: Boolean(glb) };
+}
+
+async function loadFirst(paths) {
+  for (const path of paths) {
+    const glb = await tryLoad(path.startsWith("/") ? path : `/${path}`);
+    if (glb) {
+      glb.userData.fromGlb = true;
+      return glb;
+    }
+  }
+  return null;
+}
+
+function hideGizmos(root) {
+  root.traverse((obj) => {
+    if (obj.name && obj.name.startsWith("gizmo_")) obj.visible = false;
+  });
 }
 
 export async function makeActor(charId, colors) {
-  const glb = await tryLoad(`/assets/chars/${charId}.glb`);
+  const glb = await tryLoad(`/assets/characters/${charId}.glb`)
+    || await tryLoad(`/assets/chars/${charId}.glb`);
   if (glb) {
+    glb.userData.fromGlb = true;
     glb.traverse((obj) => {
       if (obj.isMesh) {
         obj.castShadow = true;
@@ -79,13 +111,43 @@ async function tryLoad(url) {
 }
 
 function addLights(root, mapId) {
-  const hemi = new THREE.HemisphereLight(mapId === "baker_221b" ? 0xd5dde6 : 0xb7c4ce, 0x3a3228, 1.15);
-  const sun = new THREE.DirectionalLight(0xffe2c4, mapId === "baker_221b" ? 1.25 : 0.9);
+  const night = mapId.includes("night");
+  const baker = mapId === "baker_221b" || mapId === "221b" || mapId === "baker_street_221b_night";
+  const hemi = new THREE.HemisphereLight(night ? 0x8ea0b4 : baker ? 0xd5dde6 : 0xb7c4ce, 0x3a3228, night ? 0.7 : 1.15);
+  const sun = new THREE.DirectionalLight(night ? 0x9eb4d0 : 0xffe2c4, night ? 0.45 : baker ? 1.25 : 0.9);
   sun.position.set(4, 8, 3);
   sun.castShadow = true;
-  const lamp = new THREE.PointLight(0xffc27a, mapId === "baker_221b" ? 8 : 14, 16, 1.6);
-  lamp.position.set(0, 2.3, mapId === "baker_221b" ? -0.4 : -0.2);
+  const lamp = new THREE.PointLight(0xffc27a, baker ? 8 : 14, 16, 1.6);
+  lamp.position.set(0, 2.3, baker ? -0.4 : -0.2);
   root.add(hemi, sun, lamp);
+}
+
+function blockPlaceholder(root, mapId) {
+  const colliders = [];
+  const tone = toneFor(mapId);
+  root.add(box(0, -0.05, 1.2, 16, 0.1, 22, tone.floor));
+  wall(root, colliders, 0, 1.7, -8.2, 14.4, 3.4, 0.35, tone.wall);
+  wall(root, colliders, -7.1, 1.7, 1.0, 0.35, 3.4, 18.6, tone.wall);
+  wall(root, colliders, 7.1, 1.7, 1.0, 0.35, 3.4, 18.6, tone.wall);
+  wall(root, colliders, -4.3, 1.7, 10.2, 5.6, 3.4, 0.35, tone.wall);
+  wall(root, colliders, 4.3, 1.7, 10.2, 5.6, 3.4, 0.35, tone.wall);
+  wall(root, colliders, 0, 3.05, 10.2, 3.2, 0.7, 0.35, tone.wall);
+  wall(root, colliders, -3.4, 0.45, -5.4, 2.2, 0.9, 1.1, tone.prop);
+  wall(root, colliders, 3.6, 0.55, -4.8, 1.4, 1.1, 1.4, tone.prop);
+  const pad = box(0, 0.03, 8.3, 2.4, 0.06, 2.4, tone.pad);
+  root.add(pad);
+  return colliders;
+}
+
+function toneFor(mapId) {
+  let hash = 0;
+  for (let i = 0; i < mapId.length; i++) hash = (hash * 33 + mapId.charCodeAt(i)) >>> 0;
+  return {
+    floor: 0x2a2622 + (hash % 0x101008),
+    wall: 0x3e3832 + (hash % 0x141210),
+    prop: 0x4a3d32,
+    pad: 0x6a5844,
+  };
 }
 
 function blockWhitechapel(root) {
@@ -157,25 +219,65 @@ function box(x, y, z, sx, sy, sz, color) {
   return mesh;
 }
 
-function collidersFromObject(object) {
-  const colliders = [];
+function surfacesFromObject(object) {
+  const walls = [];
+  const floors = [];
   object.updateWorldMatrix(true, true);
   object.traverse((obj) => {
-    if (!obj.isMesh) return;
+    if (!obj.isMesh || !obj.visible) return;
+    if (obj.name && obj.name.startsWith("gizmo_")) return;
     const box3 = new THREE.Box3().setFromObject(obj);
-    if (box3.max.y < 0.4) return;
-    colliders.push({
-      minx: box3.min.x,
-      maxx: box3.max.x,
-      minz: box3.min.z,
-      maxz: box3.max.z,
-    });
+    const height = box3.max.y - box3.min.y;
+    const name = obj.name || "";
+    const walkable = /(^|_)(floor|stair|step|steps|doormat|landing)(_|$|\d)/.test(name) || name === "shed_floor" || name === "coffee_shed";
+    if (walkable && !/ceiling|roof/.test(name)) {
+      floors.push({
+        minx: box3.min.x,
+        maxx: box3.max.x,
+        minz: box3.min.z,
+        maxz: box3.max.z,
+        y: box3.max.y,
+      });
+      return;
+    }
+    // Blockout doors are ajar, and a few walls are solid boxes across the opening.
+    if (/door|knocker/.test(name)) return;
+    if (box3.max.y < 0.35) return;
+    walls.push(wallBox(box3.min.x, box3.max.x, box3));
   });
-  return colliders;
+  return { walls, floors };
 }
 
-export function blocked(x, z, radius, colliders) {
+function wallBox(minx, maxx, box3) {
+  return {
+    minx,
+    maxx,
+    minz: box3.min.z,
+    maxz: box3.max.z,
+    miny: box3.min.y,
+    maxy: box3.max.y,
+  };
+}
+
+export function onFloor(x, z, floors) {
+  if (!floors || !floors.length) return true;
+  return floors.some((floor) => x >= floor.minx - 0.05 && x <= floor.maxx + 0.05 && z >= floor.minz - 0.05 && z <= floor.maxz + 0.05);
+}
+
+export function groundY(x, z, currentY, floors) {
+  if (!floors || !floors.length) return 0;
+  let best = null;
+  for (const floor of floors) {
+    if (x < floor.minx - 0.05 || x > floor.maxx + 0.05 || z < floor.minz - 0.05 || z > floor.maxz + 0.05) continue;
+    if (floor.y > currentY + 0.55) continue;
+    if (best === null || floor.y > best) best = floor.y;
+  }
+  return best === null ? currentY : best;
+}
+
+export function blocked(x, z, radius, colliders, y = 0) {
   for (const c of colliders) {
+    if (c.miny !== undefined && (y + 1.45 < c.miny || y + 0.25 > c.maxy)) continue;
     const nx = Math.max(c.minx, Math.min(x, c.maxx));
     const nz = Math.max(c.minz, Math.min(z, c.maxz));
     const dx = x - nx;

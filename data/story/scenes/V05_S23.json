@@ -1,0 +1,1582 @@
+{
+  "scene_id": "V05_S23",
+  "title": "旧灰斗篷与假护照：多佛返英的夜间头等包厢",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S23_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S23_N033：1882年5月8日23:45，列车驶过南岸高架铁桥扎进伦敦深夜浓雾；夏洛蒂与梅格已在反锁的头等包厢内完成旧账试探与合作立约，带着帕廷顿第4、9、14号缺页与莫兰返英预警，各自重新扣好帽子，准备在查令十字分头部署。",
+  "location_id": "loc_dover_london_night_comp",
+  "meta": {
+    "time": "1882-05-08 21:30-23:45",
+    "location": "英格兰·多佛港至伦敦查令十字的夜间头等包厢列车",
+    "location_id": "loc_dover_london_night_comp",
+    "bg_asset_id": "BG_SWISS_NIGHT_TRAIN_COMPARTMENT_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte"
+    ],
+    "bgm_id": "bgm_night_train_rain_comp",
+    "hat_state_log": {
+      "char_mc": "多佛站台登车时戴深灰炭绿旧羊毛圆帽遮死暗赤铜红发、黑羊皮长手套遮右腕旧疤；列车驶离站台且包厢反锁后摘帽散落暗赤铜红发；临近查令十字进站前准备重新压回旧羊毛圆帽",
+      "char_charlotte": "伪装挪威女学者登车时戴宽檐旧帽与旧灰斗篷；反锁包厢后摘帽散落带海雾潮气的长黑发；临近查令十字进站前重新扣回宽檐旧帽并拢起高领"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S23_01",
+      "glossary_id": "GL_V05_SIGERSON_PASSPORT",
+      "term": "挪威女学者假护照",
+      "category": "核心道具",
+      "unlock_node_id": "V05_S23_N007",
+      "short_def": "夏洛蒂在莱辛巴赫断崖失联后用于经多佛港潜回英国的伪造身份证件，借奥斯陆旧印花改制，配合宽檐旧帽与旧灰斗篷掩饰真实面貌。",
+      "protagonist_note": "够骗过多佛海关的瞌睡书记官，可一关上包厢门她连挪威口音都懒得再装。"
+    },
+    {
+      "tooltip_id": "TT_V05_S23_02",
+      "glossary_id": "GL_V05_PADDINGTON_MISSING_PAGE",
+      "term": "帕廷顿缺页真本",
+      "category": "关键证物",
+      "unlock_node_id": "V05_S23_N020",
+      "short_def": "自苏黎世联合箱行夹层追回的《帕廷顿计划》第4、9、14号缺页原件，边缘留有迈克罗夫特白厅签章的暗戳残印。",
+      "protagonist_note": "裁口还带着装订机锯齿，夏洛蒂只看一眼就知道这几页能把兄长的手卡住。"
+    },
+    {
+      "tooltip_id": "TT_V05_S23_03",
+      "glossary_id": "GL_V05_BAKER_ST_EMPTY_HOUSE",
+      "term": "贝克街对面空屋",
+      "category": "危机伏笔",
+      "unlock_node_id": "V05_S23_N024",
+      "short_def": "位于贝克街221B正对面的废弃住宅，其二楼窗口正对起居室壁炉旁座位，莫兰上校潜回伦敦后拟于此处持特制气枪伏击。",
+      "protagonist_note": "谁先点亮起居室的灯，谁就会招来一颗旧左轮弹头，明天该换我们来点那盏灯了。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S23_N001",
+      "type": "narration",
+      "text": "一八八二年五月八日，星期一晚九点半。多佛港站台飘着咸湿煤烟，返往伦敦查令十字的夜间特快亮着昏黄车灯，跑完这一程得两个多钟头，离五月十日清晨的总期限只剩三十来个钟头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S23_N002"
+    },
+    {
+      "node_id": "V05_S23_N002",
+      "type": "action",
+      "text": "月台上巡警来回踱步，我压低深灰炭绿的旧羊毛圆帽遮住红发，黑羊皮手套紧扣袖口，跟着前面那位裹着旧灰斗篷、戴宽檐旧帽的挪威女学者踩上头等车厢踏板。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N003"
+    },
+    {
+      "node_id": "V05_S23_N003",
+      "type": "action",
+      "text": "车轮刚碾过站外铁轨，夏洛蒂反手拨死包厢黄铜门栓，拉拢绿呢窗帘。她摘下宽檐旧帽搁上行李架，带着海雾潮气的长黑发散落肩头，脸色白得发冷。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N004"
+    },
+    {
+      "node_id": "V05_S23_N004",
+      "type": "action",
+      "text": "我站着没动，慢吞吞摘下旧羊毛圆帽，暗赤铜色的长发顺着颈侧滑下来。包厢狭小，燃气壁灯在头顶轻晃，连彼此的呼吸声都隔不了两尺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N005"
+    },
+    {
+      "node_id": "V05_S23_N005",
+      "type": "dialogue",
+      "text": "「坐吧。门已经锁死了，这节车厢里没外人，也不用再替白厅省力气演那出乖巧学徒的戏码。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N006"
+    },
+    {
+      "node_id": "V05_S23_N006",
+      "type": "dialogue",
+      "text": "「挪威口音呢？怎么一关门就忘了装？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N007"
+    },
+    {
+      "node_id": "V05_S23_N007",
+      "type": "dialogue",
+      "text": "「别岔话，凯恩。护照是奥斯陆旧印花改的，够骗过多佛海关的瞌睡书记官就行。迈林根那一夜的事我不想多提，嗓子这两天干得发疼，没兴致陪你耍嘴皮子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N008"
+    },
+    {
+      "node_id": "V05_S23_N008",
+      "type": "thought",
+      "text": "（声线比在达特穆尔那会儿哑多了，右手食指又在皮箱铜扣上敲个不停。莱辛巴赫走一遭，再加一路断了烟膏硬扛，她这会儿脾气正压在刃口上。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S23_N009"
+    },
+    {
+      "node_id": "V05_S23_N009",
+      "type": "dialogue",
+      "text": "「把你那只左手从大衣内袋边挪开。既然同乘一趟夜车回伦敦，我就把去年十一月到现在积下的旧账，一桩桩摊在灯底下问个明白。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N010"
+    },
+    {
+      "node_id": "V05_S23_N010",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐还记着旧账呀？我以为您在瀑布那头早把伦敦忘干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N011"
+    },
+    {
+      "node_id": "V05_S23_N011",
+      "type": "dialogue",
+      "text": "「去年十一月砖拱巷死的那名巡警，第二天一早，你靴跟上沾着红砖灰来贝克街送药。第三支药管封口重按过，里头掺了缓释硫酸奎宁，压低了我那阵子的脉象。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N012"
+    },
+    {
+      "node_id": "V05_S23_N012",
+      "type": "dialogue",
+      "text": "「老哈罗德手抖封歪了，我顺手帮他压平而已。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N013"
+    },
+    {
+      "node_id": "V05_S23_N013",
+      "type": "dialogue",
+      "text": "「老哈罗德那双抖个不停的老手，配不出这么准的分量，也不会为了压我脉象费这份工夫。你算准了我断不了药，拿我当挡箭牌，好在白教堂和雷宅之间来回钻空子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N014"
+    },
+    {
+      "node_id": "V05_S23_N014",
+      "type": "dialogue",
+      "text": "「后来二月二十六日，雷斯垂德来信提过苏格兰场地下室一五七号暗册被人趁换岗调了包。他书房那张巡逻缺口班表，也是你借着给克拉拉送东西顺走的吧？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N015"
+    },
+    {
+      "node_id": "V05_S23_N015",
+      "type": "dialogue",
+      "text": "「警长自己粗心锁不住抽屉，这也要算我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N016"
+    },
+    {
+      "node_id": "V05_S23_N016",
+      "type": "dialogue",
+      "text": "「五月二日多佛西堤那只加铅黑金箱，我离英前留下的码头眼线也传来风声，说红火漆边缝留着新压的铅痕，伦敦的暗账副本被人提前抽了底。凯恩，你在两头押注，现在还打算装无辜？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1"
+    },
+    {
+      "node_id": "V05_S23_C1_A1",
+      "type": "dialogue",
+      "text": "「认了，全是我干的。奎宁是我掺的，档案是我换的，多佛那只箱子的边印我也拓了一份。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_A2"
+    },
+    {
+      "node_id": "V05_S23_C1_A2",
+      "type": "dialogue",
+      "text": "「你倒承认得痛快。怎么，就不怕明早火车一停，我把你交进苏格兰场？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_A3"
+    },
+    {
+      "node_id": "V05_S23_C1_A3",
+      "type": "dialogue",
+      "text": "「您若真舍得送我去绞刑架，刚才在站台上就该吹哨喊巡警了。再说了，没我往药管里压那点奎宁，您二月里就撑不住戒断，早被迈克罗夫特阁下塞进肯特郡疗养院关起来了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_A4"
+    },
+    {
+      "node_id": "V05_S23_C1_A4",
+      "type": "dialogue",
+      "text": "「胡说八道。少替你自己贴金，我什么时候轮到东区丫头替我操心脉象？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N017"
+    },
+    {
+      "node_id": "V05_S23_C1_B1",
+      "type": "dialogue",
+      "text": "「说我两头押注，您自己呢？莱辛巴赫那头传得满城风雨，连华生医生都蒙在鼓里，您倒揣着挪威假护照从多佛上岸了，这手段可不比我干净多少。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_B2"
+    },
+    {
+      "node_id": "V05_S23_C1_B2",
+      "type": "dialogue",
+      "text": "「别提琼。我不告诉她，是不想莫兰的枪口第二天就顶在她额头上。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_B3"
+    },
+    {
+      "node_id": "V05_S23_C1_B3",
+      "type": "dialogue",
+      "text": "「好吧，您瞒着是为救命，我瞒着也是为保命。这么一算，咱俩半斤八两。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_B4"
+    },
+    {
+      "node_id": "V05_S23_C1_B4",
+      "type": "dialogue",
+      "text": "「我没杀过巡警，也没倒卖过白教堂的黑市药。少拿那些脏账和我混为一谈。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N017"
+    },
+    {
+      "node_id": "V05_S23_C1_C1",
+      "type": "dialogue",
+      "text": "「我没打算装无辜呀。十一月那晚在砖拱巷，我不下手，死的就是我。往后送烟也好、换档案也好、碰多佛的箱子也好，全是为了把脖子从绞索里挪出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_C2"
+    },
+    {
+      "node_id": "V05_S23_C1_C2",
+      "type": "dialogue",
+      "text": "「所以你就顺理成章把所有人都拖下了水，连雷斯垂德那个糊涂警长都不放过？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_C3"
+    },
+    {
+      "node_id": "V05_S23_C1_C3",
+      "type": "dialogue",
+      "text": "「您在达特穆尔也越过规矩、动过不该动的档案。如今咱俩身上都沾着灰，何必装成法官来审我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C1_C4"
+    },
+    {
+      "node_id": "V05_S23_C1_C4",
+      "type": "dialogue",
+      "text": "「嘴皮子倒利索。可单凭认账，买不到你今晚坐在这节车厢里的活路。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N017"
+    },
+    {
+      "node_id": "V05_S23_N017",
+      "type": "action",
+      "text": "夏洛蒂说完，右手食指在膝上皮箱的黄铜锁扣上停住了。窗外闪过一盏铁路信号灯，红光掠过她发白的颊侧，映出几分戒断未退的疲惫与锐利。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N018"
+    },
+    {
+      "node_id": "V05_S23_N018",
+      "type": "dialogue",
+      "text": "「算完旧账，该轮到我摆新货了吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N019"
+    },
+    {
+      "node_id": "V05_S23_N019",
+      "type": "action",
+      "text": "我解开大衣内侧暗扣，摸出一个牛皮折封，里头压着三页薄羊皮蓝图缺页，连同一枚裹在油纸里的缺齿铜匙蜡拓残片，并排推到她手边的绒布扶手上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N020"
+    },
+    {
+      "node_id": "V05_S23_N020",
+      "type": "dialogue",
+      "text": "「苏黎世箱行夹层里抢出来的，帕廷顿计划缺的那第四、第九、第十四号原页。边角还留着您那位兄长签发的暗戳残印。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N021"
+    },
+    {
+      "node_id": "V05_S23_N021",
+      "type": "action",
+      "text": "夏洛蒂没立刻伸手，盯了两秒才捏起纸角凑到壁灯下。她的指尖还带着一丝压不住的轻颤，纸页哗啦作响，眉峰却很快收紧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N022"
+    },
+    {
+      "node_id": "V05_S23_N022",
+      "type": "dialogue",
+      "text": "「蓝黑双兑墨水，裁口留着装订机的锯齿。确实是真本。你在苏黎世截出来的？朱迪丝的人没拦你？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N023"
+    },
+    {
+      "node_id": "V05_S23_N023",
+      "type": "dialogue",
+      "text": "「差点没跑掉。我在加来码头还收到艾琳转来的电报，说莫兰比咱们早一步过了海，多半已经摸回伦敦，正盯死贝克街旧线。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N024"
+    },
+    {
+      "node_id": "V05_S23_N024",
+      "type": "dialogue",
+      "text": "「贝克街对面那栋空屋二楼窗框，正对着二二一B的起居室。只要里头点起灯，他那支特制气枪就会在窗后扣扳机。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N025"
+    },
+    {
+      "node_id": "V05_S23_N025",
+      "type": "thought",
+      "text": "（话说到这份上，她眼里那股冷得发木的审讯劲儿散了，换成了真家伙嗅到猎物时的狠亮。我往前凑了半步，能闻见她旧灰斗篷上混杂的海雾潮气与冷烟味。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S23_N026"
+    },
+    {
+      "node_id": "V05_S23_N026",
+      "type": "dialogue",
+      "text": "「明晚之前迈克罗夫特也会收网。你把缺页掏给我，现在倒是说说，进伦敦之后你想怎么跟莫兰和我那位好兄长算这笔总账？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2"
+    },
+    {
+      "node_id": "V05_S23_C2_A1",
+      "type": "dialogue",
+      "text": "「明晚贝克街对面那栋空屋，我去替您探门锁、盯哨位。莫兰只要动了枪，人赃并获归您。换来的条件也简单，砖拱巷那桩旧案，您得亲手替我抹干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_A2"
+    },
+    {
+      "node_id": "V05_S23_C2_A2",
+      "type": "dialogue",
+      "text": "「你替我引出气枪，让我替你抹掉旧案。算盘打得够响，不怕莫兰认出你的声音？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_A3"
+    },
+    {
+      "node_id": "V05_S23_C2_A3",
+      "type": "dialogue",
+      "text": "「有您这位大侦探蹲在门后头兜底，我有什么好怕的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_A4"
+    },
+    {
+      "node_id": "V05_S23_C2_A4",
+      "type": "dialogue",
+      "text": "「就这么定。你把空屋后巷那把旧铁钥弄到手，莫兰落网之前，苏格兰场不会动你一根头发。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N027"
+    },
+    {
+      "node_id": "V05_S23_C2_B1",
+      "type": "dialogue",
+      "text": "「先敲打白厅。帕廷顿缺页上沾着您兄长的印戳，咱们先把这半张抄件递进第欧根尼俱乐部，逼他撤走贝克街外围的眼线，再回头关门打莫兰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_B2"
+    },
+    {
+      "node_id": "V05_S23_C2_B2",
+      "type": "dialogue",
+      "text": "「拿我兄长的签章去换清场，你还真不客气。不过他向来厌恶账目沾泥，见了这几页确实会收手半天。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_B3"
+    },
+    {
+      "node_id": "V05_S23_C2_B3",
+      "type": "dialogue",
+      "text": "「十二个钟头，够咱们把莫兰连人带枪捆去喂河了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_B4"
+    },
+    {
+      "node_id": "V05_S23_C2_B4",
+      "type": "dialogue",
+      "text": "「留活口。莫兰得去苏格兰场咬出朱迪丝的汇兑线。抄件由你找人送进帕尔默街，原件先压在我这儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N027"
+    },
+    {
+      "node_id": "V05_S23_C2_C1",
+      "type": "dialogue",
+      "text": "「别扯什么赦免了，我信不过伦敦的法庭，也信不过您的保证。这几页帕廷顿缺页拆开留两份，签章归您，图纸数归我。明晚反杀莫兰与白厅之前，谁先缩手谁就一起沉河。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_C2"
+    },
+    {
+      "node_id": "V05_S23_C2_C2",
+      "type": "dialogue",
+      "text": "「拿原件当绳子拴住我？凯恩，你胆子真是越养越大了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_C3"
+    },
+    {
+      "node_id": "V05_S23_C2_C3",
+      "type": "dialogue",
+      "text": "「这叫公平买卖。您不怕，就接过去。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_C2_C4"
+    },
+    {
+      "node_id": "V05_S23_C2_C4",
+      "type": "dialogue",
+      "text": "「可以。图纸数留你那儿，戳记归我。明天要是少了一个人到场，我就亲自去白教堂翻你的铺子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N027"
+    },
+    {
+      "node_id": "V05_S23_N027",
+      "type": "action",
+      "text": "包厢里安静了一瞬，只剩铁轨接缝处沉闷的咔哒声。夏洛蒂倾身将那张羊皮纸仔细折好收进旧灰斗篷暗袋，黑发滑过她的腕骨，离我垂在膝边的指尖不过几寸远。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N028"
+    },
+    {
+      "node_id": "V05_S23_N028",
+      "type": "dialogue",
+      "text": "「快进站了。到查令十字后别跟着我出东口，我走邮差侧门去见雷斯垂德备好人手和手铐。你回白教堂换身旧呢外套，明天夜里先去贝克街对面的煤窖等着。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N029"
+    },
+    {
+      "node_id": "V05_S23_N029",
+      "type": "dialogue",
+      "text": "「听您的，夏洛蒂。不过您这双手还在抖，待会儿下站台可得稳住了，别叫兄长的眼线瞧出破绽。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N030"
+    },
+    {
+      "node_id": "V05_S23_N030",
+      "type": "dialogue",
+      "text": "「管好你自己的帽子，梅格。你那一头红发在煤气灯底下太扎眼，进站前压严实些。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S23_N031"
+    },
+    {
+      "node_id": "V05_S23_N031",
+      "type": "action",
+      "text": "她率先起身，取回行李架上的宽檐旧帽扣在头顶，把散落的长黑发拢回旧灰斗篷高领里。我也把深灰炭绿的旧羊毛圆帽重扣回头上，隔着黑羊皮手套按了按右腕内侧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S23_N032"
+    },
+    {
+      "node_id": "V05_S23_N032",
+      "type": "thought",
+      "text": "（这趟夜车总算把我和她拴在一起了。明天不管空屋那把气枪对着谁，总得先掀开看看。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S23_N033"
+    },
+    {
+      "node_id": "V05_S23_N033",
+      "type": "narration",
+      "text": "十一点四十五分，车头拉响一声长哨。湿冷的伦敦雾气裹着远处的煤气灯光从绿呢窗帘缝隙钻进来，列车轰隆隆碾过南岸高架铁桥，一头扎进了查令十字的深夜浓雾里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S23_C1",
+      "prompt": "夏洛蒂的声音低得发沉，包厢门闩已经反锁，躲是躲不过去了。这一轮我得怎么接下她的清算？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S23_C1_A",
+          "text": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_own_quinin_mercy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_A1",
+          "label": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。",
+          "source_text": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。"
+        },
+        {
+          "choice_id": "V05_S23_C1_B",
+          "text": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_mock_leichenbach_act",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_B1",
+          "label": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。",
+          "source_text": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。"
+        },
+        {
+          "choice_id": "V05_S23_C1_C",
+          "text": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_name_shared_dirt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_C1",
+          "label": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。",
+          "source_text": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。"
+        }
+      ],
+      "choice_group": "V05_S23_C1"
+    },
+    {
+      "node_id": "V05_S23_C2",
+      "prompt": "离五月十日只剩最后一昼夜。列车刚过阿什福德岔道，我得定下明晚跟夏洛蒂联手反杀的规矩：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S23_C2_A",
+          "text": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_bait_empty_house_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_A1",
+          "label": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。",
+          "source_text": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。"
+        },
+        {
+          "choice_id": "V05_S23_C2_B",
+          "text": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_split_mycroft_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_B1",
+          "label": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。",
+          "source_text": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。"
+        },
+        {
+          "choice_id": "V05_S23_C2_C",
+          "text": "立下互质死约：谁也别想空手占便宜，帕廷顿缺页拆成两份各攥一边，反杀之前谁退谁死。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_mutual_hostage_pact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_C1",
+          "label": "立下互质死约：谁也别想白嫖谁，帕廷顿缺页拆成两半各攥一边，反杀之前谁退谁死。",
+          "source_text": "立下互质死约：谁也别想空手占便宜，帕廷顿缺页拆成两份各攥一边，反杀之前谁退谁死。"
+        }
+      ],
+      "choice_group": "V05_S23_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S23_N001",
+      "type": "narration",
+      "next_node_id": "V05_S23_N002",
+      "text": "一八八二年五月八日，星期一晚九点半。多佛港站台飘着咸湿煤烟，返往伦敦查令十字的夜间特快亮着昏黄车灯，跑完这一程得两个多钟头，离五月十日清晨的总期限只剩三十来个钟头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S23_N002",
+      "type": "action",
+      "next_node_id": "V05_S23_N003",
+      "text": "月台上巡警来回踱步，我压低深灰炭绿的旧羊毛圆帽遮住红发，黑羊皮手套紧扣袖口，跟着前面那位裹着旧灰斗篷、戴宽檐旧帽的挪威女学者踩上头等车厢踏板。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N003",
+      "type": "action",
+      "next_node_id": "V05_S23_N004",
+      "text": "车轮刚碾过站外铁轨，夏洛蒂反手拨死包厢黄铜门栓，拉拢绿呢窗帘。她摘下宽檐旧帽搁上行李架，带着海雾潮气的长黑发散落肩头，脸色白得发冷。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N004",
+      "type": "action",
+      "next_node_id": "V05_S23_N005",
+      "text": "我站着没动，慢吞吞摘下旧羊毛圆帽，暗赤铜色的长发顺着颈侧滑下来。包厢狭小，燃气壁灯在头顶轻晃，连彼此的呼吸声都隔不了两尺。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N006",
+      "text": "「坐吧。门已经锁死了，这节车厢里没外人，也不用再替白厅省力气演那出乖巧学徒的戏码。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N007",
+      "text": "「挪威口音呢？怎么一关门就忘了装？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N008",
+      "text": "「别岔话，凯恩。护照是奥斯陆旧印花改的，够骗过多佛海关的瞌睡书记官就行。迈林根那一夜的事我不想多提，嗓子这两天干得发疼，没兴致陪你耍嘴皮子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N008",
+      "type": "thought",
+      "next_node_id": "V05_S23_N009",
+      "text": "（声线比在达特穆尔那会儿哑多了，右手食指又在皮箱铜扣上敲个不停。莱辛巴赫走一遭，再加一路断了烟膏硬扛，她这会儿脾气正压在刃口上。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S23_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N010",
+      "text": "「把你那只左手从大衣内袋边挪开。既然同乘一趟夜车回伦敦，我就把去年十一月到现在积下的旧账，一桩桩摊在灯底下问个明白。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N011",
+      "text": "「福尔摩斯小姐还记着旧账呀？我以为您在瀑布那头早把伦敦忘干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N011",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N012",
+      "text": "「去年十一月砖拱巷死的那名巡警，第二天一早，你靴跟上沾着红砖灰来贝克街送药。第三支药管封口重按过，里头掺了缓释硫酸奎宁，压低了我那阵子的脉象。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N013",
+      "text": "「老哈罗德手抖封歪了，我顺手帮他压平而已。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N014",
+      "text": "「老哈罗德那双抖个不停的老手，配不出这么准的分量，也不会为了压我脉象费这份工夫。你算准了我断不了药，拿我当挡箭牌，好在白教堂和雷宅之间来回钻空子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N015",
+      "text": "「后来二月二十六日，雷斯垂德来信提过苏格兰场地下室一五七号暗册被人趁换岗调了包。他书房那张巡逻缺口班表，也是你借着给克拉拉送东西顺走的吧？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N016",
+      "text": "「警长自己粗心锁不住抽屉，这也要算我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N016",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1",
+      "text": "「五月二日多佛西堤那只加铅黑金箱，我离英前留下的码头眼线也传来风声，说红火漆边缝留着新压的铅痕，伦敦的暗账副本被人提前抽了底。凯恩，你在两头押注，现在还打算装无辜？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂的声音低得发沉，包厢门闩已经反锁，躲是躲不过去了。这一轮我得怎么接下她的清算？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S23_C1_A",
+          "text": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_own_quinin_mercy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_A1",
+          "label": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。",
+          "source_text": "干脆认账反咬：承认掺奎宁和动档案，挑明若非自己压着脉象，她早被兄长送进肯特郡疗养院。"
+        },
+        {
+          "choice_id": "V05_S23_C1_B",
+          "text": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_mock_leichenbach_act",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_B1",
+          "label": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。",
+          "source_text": "反刺莱辛巴赫假死：笑她连华生医生都瞒在鼓里，拿假护照归英同样算不得光彩。"
+        },
+        {
+          "choice_id": "V05_S23_C1_C",
+          "text": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c1_name_shared_dirt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C1_C1",
+          "label": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。",
+          "source_text": "摊开共同赃水：直接承认双面算计，点出彼此都在烧证越线，谁也没资格摆高姿态审人。"
+        }
+      ],
+      "choice_group": "V05_S23_C1"
+    },
+    {
+      "node_id": "V05_S23_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_A2",
+      "text": "「认了，全是我干的。奎宁是我掺的，档案是我换的，多佛那只箱子的边印我也拓了一份。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_A3",
+      "text": "「你倒承认得痛快。怎么，就不怕明早火车一停，我把你交进苏格兰场？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_A4",
+      "text": "「您若真舍得送我去绞刑架，刚才在站台上就该吹哨喊巡警了。再说了，没我往药管里压那点奎宁，您二月里就撑不住戒断，早被迈克罗夫特阁下塞进肯特郡疗养院关起来了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N017",
+      "text": "「胡说八道。少替你自己贴金，我什么时候轮到东区丫头替我操心脉象？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_B2",
+      "text": "「说我两头押注，您自己呢？莱辛巴赫那头传得满城风雨，连华生医生都蒙在鼓里，您倒揣着挪威假护照从多佛上岸了，这手段可不比我干净多少。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_B3",
+      "text": "「别提琼。我不告诉她，是不想莫兰的枪口第二天就顶在她额头上。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_B4",
+      "text": "「好吧，您瞒着是为救命，我瞒着也是为保命。这么一算，咱俩半斤八两。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N017",
+      "text": "「我没杀过巡警，也没倒卖过白教堂的黑市药。少拿那些脏账和我混为一谈。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_C2",
+      "text": "「我没打算装无辜呀。十一月那晚在砖拱巷，我不下手，死的就是我。往后送烟也好、换档案也好、碰多佛的箱子也好，全是为了把脖子从绞索里挪出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_C3",
+      "text": "「所以你就顺理成章把所有人都拖下了水，连雷斯垂德那个糊涂警长都不放过？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C1_C4",
+      "text": "「您在达特穆尔也越过规矩、动过不该动的档案。如今咱俩身上都沾着灰，何必装成法官来审我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N017",
+      "text": "「嘴皮子倒利索。可单凭认账，买不到你今晚坐在这节车厢里的活路。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N017",
+      "type": "action",
+      "next_node_id": "V05_S23_N018",
+      "text": "夏洛蒂说完，右手食指在膝上皮箱的黄铜锁扣上停住了。窗外闪过一盏铁路信号灯，红光掠过她发白的颊侧，映出几分戒断未退的疲惫与锐利。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N019",
+      "text": "「算完旧账，该轮到我摆新货了吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N019",
+      "type": "action",
+      "next_node_id": "V05_S23_N020",
+      "text": "我解开大衣内侧暗扣，摸出一个牛皮折封，里头压着三页薄羊皮蓝图缺页，连同一枚裹在油纸里的缺齿铜匙蜡拓残片，并排推到她手边的绒布扶手上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N020",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N021",
+      "text": "「苏黎世箱行夹层里抢出来的，帕廷顿计划缺的那第四、第九、第十四号原页。边角还留着您那位兄长签发的暗戳残印。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N021",
+      "type": "action",
+      "next_node_id": "V05_S23_N022",
+      "text": "夏洛蒂没立刻伸手，盯了两秒才捏起纸角凑到壁灯下。她的指尖还带着一丝压不住的轻颤，纸页哗啦作响，眉峰却很快收紧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N023",
+      "text": "「蓝黑双兑墨水，裁口留着装订机的锯齿。确实是真本。你在苏黎世截出来的？朱迪丝的人没拦你？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N024",
+      "text": "「差点没跑掉。我在加来码头还收到艾琳转来的电报，说莫兰比咱们早一步过了海，多半已经摸回伦敦，正盯死贝克街旧线。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N024",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N025",
+      "text": "「贝克街对面那栋空屋二楼窗框，正对着二二一B的起居室。只要里头点起灯，他那支特制气枪就会在窗后扣扳机。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N025",
+      "type": "thought",
+      "next_node_id": "V05_S23_N026",
+      "text": "（话说到这份上，她眼里那股冷得发木的审讯劲儿散了，换成了真家伙嗅到猎物时的狠亮。我往前凑了半步，能闻见她旧灰斗篷上混杂的海雾潮气与冷烟味。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S23_N026",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2",
+      "text": "「明晚之前迈克罗夫特也会收网。你把缺页掏给我，现在倒是说说，进伦敦之后你想怎么跟莫兰和我那位好兄长算这笔总账？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2",
+      "type": "choice",
+      "prompt": "离五月十日只剩最后一昼夜。列车刚过阿什福德岔道，我得定下明晚跟夏洛蒂联手反杀的规矩：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S23_C2_A",
+          "text": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_bait_empty_house_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_A1",
+          "label": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。",
+          "source_text": "设局诱捕空屋莫兰：我负责把风并引莫兰露面开枪，换她事后亲手抹净砖拱巷旧账。"
+        },
+        {
+          "choice_id": "V05_S23_C2_B",
+          "text": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_split_mycroft_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_B1",
+          "label": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。",
+          "source_text": "先拿缺页卡死白厅：用帕廷顿缺页逼迈克罗夫特撤走第欧根尼眼线，再回头合围空屋狙击手。"
+        },
+        {
+          "choice_id": "V05_S23_C2_C",
+          "text": "立下互质死约：谁也别想空手占便宜，帕廷顿缺页拆成两份各攥一边，反杀之前谁退谁死。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s23_c2_mutual_hostage_pact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S23_C2_C1",
+          "label": "立下互质死约：谁也别想白嫖谁，帕廷顿缺页拆成两半各攥一边，反杀之前谁退谁死。",
+          "source_text": "立下互质死约：谁也别想空手占便宜，帕廷顿缺页拆成两份各攥一边，反杀之前谁退谁死。"
+        }
+      ],
+      "choice_group": "V05_S23_C2"
+    },
+    {
+      "node_id": "V05_S23_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_A2",
+      "text": "「明晚贝克街对面那栋空屋，我去替您探门锁、盯哨位。莫兰只要动了枪，人赃并获归您。换来的条件也简单，砖拱巷那桩旧案，您得亲手替我抹干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_A3",
+      "text": "「你替我引出气枪，让我替你抹掉旧案。算盘打得够响，不怕莫兰认出你的声音？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_A4",
+      "text": "「有您这位大侦探蹲在门后头兜底，我有什么好怕的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N027",
+      "text": "「就这么定。你把空屋后巷那把旧铁钥弄到手，莫兰落网之前，苏格兰场不会动你一根头发。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_B2",
+      "text": "「先敲打白厅。帕廷顿缺页上沾着您兄长的印戳，咱们先把这半张抄件递进第欧根尼俱乐部，逼他撤走贝克街外围的眼线，再回头关门打莫兰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_B3",
+      "text": "「拿我兄长的签章去换清场，你还真不客气。不过他向来厌恶账目沾泥，见了这几页确实会收手半天。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_B4",
+      "text": "「十二个钟头，够咱们把莫兰连人带枪捆去喂河了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N027",
+      "text": "「留活口。莫兰得去苏格兰场咬出朱迪丝的汇兑线。抄件由你找人送进帕尔默街，原件先压在我这儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_C2",
+      "text": "「别扯什么赦免了，我信不过伦敦的法庭，也信不过您的保证。这几页帕廷顿缺页拆开留两份，签章归您，图纸数归我。明晚反杀莫兰与白厅之前，谁先缩手谁就一起沉河。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_C3",
+      "text": "「拿原件当绳子拴住我？凯恩，你胆子真是越养越大了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_C2_C4",
+      "text": "「这叫公平买卖。您不怕，就接过去。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N027",
+      "text": "「可以。图纸数留你那儿，戳记归我。明天要是少了一个人到场，我就亲自去白教堂翻你的铺子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N027",
+      "type": "action",
+      "next_node_id": "V05_S23_N028",
+      "text": "包厢里安静了一瞬，只剩铁轨接缝处沉闷的咔哒声。夏洛蒂倾身将那张羊皮纸仔细折好收进旧灰斗篷暗袋，黑发滑过她的腕骨，离我垂在膝边的指尖不过几寸远。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N029",
+      "text": "「快进站了。到查令十字后别跟着我出东口，我走邮差侧门去见雷斯垂德备好人手和手铐。你回白教堂换身旧呢外套，明天夜里先去贝克街对面的煤窖等着。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N029",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N030",
+      "text": "「听您的，夏洛蒂。不过您这双手还在抖，待会儿下站台可得稳住了，别叫兄长的眼线瞧出破绽。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N030",
+      "type": "dialogue",
+      "next_node_id": "V05_S23_N031",
+      "text": "「管好你自己的帽子，梅格。你那一头红发在煤气灯底下太扎眼，进站前压严实些。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S23_N031",
+      "type": "action",
+      "next_node_id": "V05_S23_N032",
+      "text": "她率先起身，取回行李架上的宽檐旧帽扣在头顶，把散落的长黑发拢回旧灰斗篷高领里。我也把深灰炭绿的旧羊毛圆帽重扣回头上，隔着黑羊皮手套按了按右腕内侧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S23_N032",
+      "type": "thought",
+      "next_node_id": "V05_S23_N033",
+      "text": "（这趟夜车总算把我和她拴在一起了。明天不管空屋那把气枪对着谁，总得先掀开看看。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S23_N033",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十一点四十五分，车头拉响一声长哨。湿冷的伦敦雾气裹着远处的煤气灯光从绿呢窗帘缝隙钻进来，列车轰隆隆碾过南岸高架铁桥，一头扎进了查令十字的深夜浓雾里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

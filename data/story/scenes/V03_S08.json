@@ -1,0 +1,1435 @@
+{
+  "scene_id": "V03_S08",
+  "title": "黑石高地的冷炭火：夏洛蒂与逃犯的荒原夜审",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S08_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S08_END_03",
+  "location_id": "LOC_black_tor_hut",
+  "meta": {
+    "time": "1882年2月14日（星期二）22:10–23:05",
+    "location": "达特穆尔黑石高地废石屋（室外转半掩石棚）",
+    "location_id": "LOC_black_tor_hut",
+    "bg_asset_id": "BG_BLACK_TOR_HUT_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S08_01",
+      "term": "黑石高地废石屋",
+      "category": "location",
+      "unlock_node_id": "V03_S08_N01",
+      "short_def": "达特穆尔北坡石堆旁的废弃牧羊石棚，三面挡风，常被逃犯与走私者用作夜间临时接头点。",
+      "protagonist_note": "墙缝宽得刚好能塞布条，可风一换向，头顶山脊上什么动静都藏不住。"
+    },
+    {
+      "tooltip_id": "TT_V03_S08_02",
+      "term": "伦敦药房铅封奎宁干粮",
+      "category": "prop",
+      "unlock_node_id": "V03_S08_N04",
+      "short_def": "以伦敦南岸药房铅印封口的油纸压缩干粮包，内掺奎宁粉以防沼泽瘴气与寒热。",
+      "protagonist_note": "干粮本来不值几个钱，可封口上压着伦敦南岸药房的铅印批号，出现在荒原废石屋里就耐人寻味了。"
+    },
+    {
+      "tooltip_id": "TT_V03_S08_03",
+      "term": "泥炭灰素数草图",
+      "category": "clue",
+      "unlock_node_id": "V03_S08_N12",
+      "short_def": "夏洛蒂以冷炭泥炭灰在石板上临时勾画的编号连线，把伦敦素数暗码与达特穆尔货路并到一处。",
+      "protagonist_note": "一五七、一六三、一六七，听着像账房算盘，其实每跳一格都在往上头的大人物靠。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S08_N01",
+      "type": "narration",
+      "text": "二月十四日夜里十点十分，达特穆尔黑石高地的暴雨总算收住，只剩冷雾贴着石坡往废石屋里灌。我把深灰旧羊毛圆帽压紧，盖严耳后露出的半缕暗赤铜发梢，黑羊皮长手套攥住石门框侧身钻进半掩的石棚。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S08_N02"
+    },
+    {
+      "node_id": "V03_S08_N02",
+      "type": "action",
+      "text": "白天塞进石缝的那条焦布记号还在原处，边角早被雨水浸透，却被人重新折过一角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_N03"
+    },
+    {
+      "node_id": "V03_S08_N03",
+      "type": "thought",
+      "text": "折痕朝里，说明先到的那位没打算跟我躲猫猫，正等着关门问话呢。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S08_N04"
+    },
+    {
+      "node_id": "V03_S08_N04",
+      "type": "action",
+      "text": "石棚正中堆着一圈冷炭火，表层灰壳湿透，底下的细炭还留着干印子。炭圈旁搁着一包油纸裹紧的奎宁干粮，麻绳打口上压着一枚伦敦药房铅封。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_N05"
+    },
+    {
+      "node_id": "V03_S08_N05",
+      "type": "dialogue",
+      "text": "「煤烟混奎宁的味儿，压帽檐也遮不住。进来，别挡风口。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N06"
+    },
+    {
+      "node_id": "V03_S08_N06",
+      "type": "dialogue",
+      "text": "「哎哟，福尔摩斯小姐蹲这儿喝冷风呢。我还当废石屋里只剩几只野兔。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N07"
+    },
+    {
+      "node_id": "V03_S08_N07",
+      "type": "dialogue",
+      "text": "「少贫嘴。焦布条是你白天塞的，折角是我动的。你比约定晚了十七分钟，顺路去哪儿了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N08"
+    },
+    {
+      "node_id": "V03_S08_N08",
+      "type": "dialogue",
+      "text": "「哪儿也没去，泥地滑，靴子陷了两回。小姐要是嫌我慢，下回劳驾在坡底铺条红毯子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N09"
+    },
+    {
+      "node_id": "V03_S08_N09",
+      "type": "dialogue",
+      "text": "「石棚外头十码的草倒伏方向往北偏。你绕过东坡旧矿坑上来的，那边根本没泥塘，你在躲谁。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N10"
+    },
+    {
+      "node_id": "V03_S08_N10",
+      "type": "dialogue",
+      "text": "「大侦探连草叶怎么歪都管呀。荒原上夜里野狗多，我挑干地儿走，犯不着跟泥巴较劲。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N11"
+    },
+    {
+      "node_id": "V03_S08_N11",
+      "type": "action",
+      "text": "夏洛蒂没理我的俏皮话，压低湿漉漉的猎鹿帽檐，弯腰捻起一撮冷炭灰，在石板平整处划出几道横线和数字，又从袖袋摸出那枚一五七号火漆残片压在石板边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_N12"
+    },
+    {
+      "node_id": "V03_S08_N12",
+      "type": "dialogue",
+      "text": "「看这三组号。南岸船坞毒账上的批记、苏格兰场旧档抄本里的一五七号火漆，加上阿格拉货单尾数和这包干粮的铅封，连起来是一五七、一六三、一六七。伦敦那位管账的，早把手伸进德文郡了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N13"
+    },
+    {
+      "node_id": "V03_S08_N13",
+      "type": "dialogue",
+      "text": "「素数？我卖药的只认镑数和克数。荒原上闹得满城风雨的那些怪事，难不成也归伦敦账房管？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N14"
+    },
+    {
+      "node_id": "V03_S08_N14",
+      "type": "dialogue",
+      "text": "「猎犬传闻就是拿来吓唬乡下人和巡警的烟幕。他们借传闻清场，好让带铅封的药材、账页和替死鬼在雾夜里过沼泽。你瞧炭圈边这包奎宁干粮，封口印着伦敦南岸药房的批记，跟那本动过手脚的毒账本是同一家作坊。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N15"
+    },
+    {
+      "node_id": "V03_S08_N15",
+      "type": "action",
+      "text": "她话音刚落，黑石高地脚下的山谷雾缝里忽然亮起一点烛火，闪了两短一长，随即熄进浓雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_N16"
+    },
+    {
+      "node_id": "V03_S08_N16",
+      "type": "thought",
+      "text": "两短一长。头顶山脊那阵雾后头，似乎有颗碎石贴着崖边滚了下来，轻得像谁用指节敲了块板岩。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S08_N17"
+    },
+    {
+      "node_id": "V03_S08_N17",
+      "type": "dialogue",
+      "text": "「别装傻，你手都没放稳就先往山谷瞄。两短一长是什么号子，你认得吧？火光刚灭，高地风口就有人停了步子。梅格，把你知道的摊在炭灰上。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1"
+    },
+    {
+      "node_id": "V03_S08_C1A_01",
+      "type": "dialogue",
+      "text": "「哎，小姐这火气真大。您自己把琼医生甩在庄园里，一个人披着湿大衣来冷炭坑等我，倒先审起我戴没戴手套来了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1A_02"
+    },
+    {
+      "node_id": "V03_S08_C1A_02",
+      "type": "dialogue",
+      "text": "「别扯琼。她在客房里核对药房缺口，这儿用不着多一个人挨冷枪。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1A_03"
+    },
+    {
+      "node_id": "V03_S08_C1A_03",
+      "type": "dialogue",
+      "text": "「哦，原来大侦探还怕我冻着呀。可惜风这么大，炭圈早凉透了，您划的那几道灰也快叫雾水泡糊啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1A_04"
+    },
+    {
+      "node_id": "V03_S08_C1A_04",
+      "type": "dialogue",
+      "text": "「炭灰糊了，字号还在我脑子里。你少打岔，刚才那阵风里有人碰了石头，你听见了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N18"
+    },
+    {
+      "node_id": "V03_S08_C1B_01",
+      "type": "dialogue",
+      "text": "「德文郡夜里最不缺的就是私酒脚夫，两短一长催船靠岸，哪家酒馆后门没挂过这种灯。福尔摩斯小姐连乡下逃税的也想管？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1B_02"
+    },
+    {
+      "node_id": "V03_S08_C1B_02",
+      "type": "dialogue",
+      "text": "「脚夫不会在十点一刻往黑石高地废屋报数，更不会把伦敦药房的铅封丢在炭堆旁。这套说辞留着糊弄雷斯垂德吧。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1B_03"
+    },
+    {
+      "node_id": "V03_S08_C1B_03",
+      "type": "dialogue",
+      "text": "「行啊，既然小姐心里全有数，那山谷底下停了几辆车、接货的人姓什么，您不妨先透个底，我好跟着学学怎么辨雾。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1B_04"
+    },
+    {
+      "node_id": "V03_S08_C1B_04",
+      "type": "dialogue",
+      "text": "「车没进谷，停在格林彭岔口外头。我猜你在等他们换马，或者在等山脊上那位先开口。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N18"
+    },
+    {
+      "node_id": "V03_S08_C1C_01",
+      "type": "dialogue",
+      "text": "「我把话挑明成不成。这包奎宁干粮上的铅封是我的底牌，小姐真想对素数账，先把您藏在袖袋里的抄页借我瞄一眼。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1C_02"
+    },
+    {
+      "node_id": "V03_S08_C1C_02",
+      "type": "dialogue",
+      "text": "「你一个跑腿药贩子，也配跟我谈对换条件？铅封搁在我这儿，没经过你同意。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1C_03"
+    },
+    {
+      "node_id": "V03_S08_C1C_03",
+      "type": "dialogue",
+      "text": "「搁在您这儿不要紧，可您认得出封口底下掺的批记么。那是南岸药房自己都抹不平的脏账，缺了我认号，您画一宿炭灰也白搭。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C1C_04"
+    },
+    {
+      "node_id": "V03_S08_C1C_04",
+      "type": "dialogue",
+      "text": "「嘴硬倒是长进了。先把你袖子边沾的那层灰解释清楚，再提看抄页的事。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N18"
+    },
+    {
+      "node_id": "V03_S08_N18",
+      "type": "action",
+      "text": "棚外山脊的浓雾里清脆地响起三下叩石声。笃、笃、笃。不紧不慢，正好卡在两阵荒原风歇口的空档。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_N19"
+    },
+    {
+      "node_id": "V03_S08_N19",
+      "type": "dialogue",
+      "text": "「红毛丫头，话讲够了？石棚里风静，声儿传得倒远。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N20"
+    },
+    {
+      "node_id": "V03_S08_N20",
+      "type": "dialogue",
+      "text": "「高地北坡！莫兰，你总算肯出声了。藏在雾里敲石头算什么本事，下来聊。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N21"
+    },
+    {
+      "node_id": "V03_S08_N21",
+      "type": "dialogue",
+      "text": "「闭嘴，福尔摩斯。丫头，扔出干粮包。数到三，棚顶塌。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N22"
+    },
+    {
+      "node_id": "V03_S08_N22",
+      "type": "dialogue",
+      "text": "「上校好大的威风呀，躲在山脊后面连脸都不敢露，光拿几颗小石子吓唬人。这黑灯瞎火的，您打得准帽子边吗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N23"
+    },
+    {
+      "node_id": "V03_S08_N23",
+      "type": "dialogue",
+      "text": "「别装蒜。批号落在她手里，伦敦那边饶不了你。十秒，选边。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N24"
+    },
+    {
+      "node_id": "V03_S08_N24",
+      "type": "dialogue",
+      "text": "「十秒。梅格，你往哪边递话，今夜这笔账就算在哪边头上。盯着我。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_N25"
+    },
+    {
+      "node_id": "V03_S08_N25",
+      "type": "thought",
+      "text": "前头是眼尖得能数清草叶倒向的夏洛蒂，头顶雾里是随时扣扳机的莫兰。这一回不管怎么挪脚，都得把两边当成筹码甩出去。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S08_C2"
+    },
+    {
+      "node_id": "V03_S08_C2A_01",
+      "type": "dialogue",
+      "text": "「别信他的鬼话，北坡回音重着呢！刚才是南边坡道石缝响，他拿风声骗咱们往北瞧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2A_02"
+    },
+    {
+      "node_id": "V03_S08_C2A_02",
+      "type": "action",
+      "text": "我一边说一边顺手把一块冷炭踢向南侧矮墙，炭块撞出脆响，惊得棚外雾气晃了半拍。夏洛蒂目光立刻跟着偏往南坡。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_C2A_03"
+    },
+    {
+      "node_id": "V03_S08_C2A_03",
+      "type": "dialogue",
+      "text": "「梅格，你在替他引风向。南坡石缝压根没退路，你想让我背对北坡的枪口？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2A_04"
+    },
+    {
+      "node_id": "V03_S08_C2A_04",
+      "type": "dialogue",
+      "text": "「小姐说笑了，我哪敢坑您呀，就是听岔了风声嘛。您要是觉得南边没人，自个儿去北坡迎枪子儿也成。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2A_05"
+    },
+    {
+      "node_id": "V03_S08_C2A_05",
+      "type": "dialogue",
+      "text": "「识相。今晚这笔账，回伦敦再算。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_END_01"
+    },
+    {
+      "node_id": "V03_S08_END_01",
+      "type": "action",
+      "text": "山脊雾后传来碎石轻挪声，莫兰退进深雾。夏洛蒂收回盯向南坡的视线，冷着脸收起一五七号火漆残片和炭灰拓痕，只留我压紧深灰旧羊毛圆帽、拢紧黑羊皮长手套，独自站在冷风灌满的半掩石棚里。怀表已过十点四十五分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    },
+    {
+      "node_id": "V03_S08_C2B_01",
+      "type": "dialogue",
+      "text": "「北坡风口岩檐底下！他每敲完石子都隔两拍才顺风回话，离棚口顶多四十码！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2B_02"
+    },
+    {
+      "node_id": "V03_S08_C2B_02",
+      "type": "dialogue",
+      "text": "「敢指我的位子？下回见着，先废你的腿。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2B_03"
+    },
+    {
+      "node_id": "V03_S08_C2B_03",
+      "type": "dialogue",
+      "text": "「四十码足够巡警信号弹照亮整道山脊。莫兰，你现在退走还能留条活路。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2B_04"
+    },
+    {
+      "node_id": "V03_S08_C2B_04",
+      "type": "dialogue",
+      "text": "「哎哟，别光谢我呀，福尔摩斯小姐。北坡那位这回算是记恨上我了，明儿回伦敦您可得替我多留两扇门。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2B_05"
+    },
+    {
+      "node_id": "V03_S08_C2B_05",
+      "type": "dialogue",
+      "text": "「门不会白留。你今晚把位置卖给了我，那张素数草图和奎宁铅封就得归我查清。跟紧我，别在雾里乱跑。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_END_02"
+    },
+    {
+      "node_id": "V03_S08_END_02",
+      "type": "action",
+      "text": "雾后响起一声短促冷嗤，莫兰贴着脊背石道迅速撤离。夏洛蒂攥紧一五七号火漆残片迈出半掩石棚，我压严深灰旧羊毛圆帽，隔着黑羊皮长手套把沾灰的油纸塞进内袋，迎着湿雾跟在后头。雾夜将近十点五十分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    },
+    {
+      "node_id": "V03_S08_C2C_01",
+      "type": "action",
+      "text": "我起脚横扫石板，把夏洛蒂划好的泥炭灰素数草图抹成一团黑糊，顺手把那包奎宁干粮踢进湿灰堆，扬起一阵呛鼻灰雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S08_C2C_02"
+    },
+    {
+      "node_id": "V03_S08_C2C_02",
+      "type": "dialogue",
+      "text": "「谁也别想拿我当靶子！灰图没了，铅封糊了，山谷那两短一长也熄了——两位神仙慢慢在雾里猜吧！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2C_03"
+    },
+    {
+      "node_id": "V03_S08_C2C_03",
+      "type": "dialogue",
+      "text": "「梅格，你疯了？那是拿去比对批号唯一的实样！」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2C_04"
+    },
+    {
+      "node_id": "V03_S08_C2C_04",
+      "type": "dialogue",
+      "text": "「泼皮丫头，掀摊子倒快。伦敦见。」",
+      "speaker_label": "莫兰上校",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_C2C_05"
+    },
+    {
+      "node_id": "V03_S08_C2C_05",
+      "type": "dialogue",
+      "text": "「随时奉陪呀，上校。小姐也别瞪我啦，账本批号本来就在您脑子里，缺不了我这点炭灰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S08_END_03"
+    },
+    {
+      "node_id": "V03_S08_END_03",
+      "type": "action",
+      "text": "灰雾散开时，山脊上已没了莫兰的气息，山谷也漆黑一片。夏洛蒂冷冷盯着地面那团湿炭糊，没有拦我退向石棚外侧。我把深灰旧羊毛圆帽重新按牢，黑羊皮长手套攥紧衣领，踩着湿滑石坡融进达特穆尔夜色。风里隐约传来十一点前的远村钟声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S08_C1",
+      "prompt": "谷底闪过两短一长的烛火，山脊雾后藏着看不清来路的动静，夏洛蒂却紧盯着我的手和泥炭灰草图不放。这一记逼问我该怎么接？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S08_C1_A",
+          "text": "借冷炭灰岔开，反戳她甩开华生独自来蹲守",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_deflect_with_ash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1A_01",
+          "label": "借冷炭灰岔开，反戳她甩开华生独自来蹲守",
+          "source_text": "借冷炭灰岔开，反戳她甩开华生独自来蹲守"
+        },
+        {
+          "choice_id": "V03_S08_C1_B",
+          "text": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_bluff_smuggler_signal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1B_01",
+          "label": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌",
+          "source_text": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌"
+        },
+        {
+          "choice_id": "V03_S08_C1_C",
+          "text": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_bait_with_lead_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1C_01",
+          "label": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页",
+          "source_text": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S08_C2",
+      "prompt": "莫兰在山脊雾后冷冷数秒，夏洛蒂半转身防着棚口风向。我该在夏洛蒂眼皮底下做出哪一步抉择？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S08_C2_A",
+          "text": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_cover_moran_south",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2A_01",
+          "label": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影",
+          "source_text": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影"
+        },
+        {
+          "choice_id": "V03_S08_C2_B",
+          "text": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_betray_ridge_position",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2B_01",
+          "label": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口",
+          "source_text": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口"
+        },
+        {
+          "choice_id": "V03_S08_C2_C",
+          "text": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_wipe_diagram_deadlock",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2C_01",
+          "label": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局",
+          "source_text": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S08_N01",
+      "type": "narration",
+      "next_node_id": "V03_S08_N02",
+      "text": "二月十四日夜里十点十分，达特穆尔黑石高地的暴雨总算收住，只剩冷雾贴着石坡往废石屋里灌。我把深灰旧羊毛圆帽压紧，盖严耳后露出的半缕暗赤铜发梢，黑羊皮长手套攥住石门框侧身钻进半掩的石棚。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S08_N02",
+      "type": "action",
+      "next_node_id": "V03_S08_N03",
+      "text": "白天塞进石缝的那条焦布记号还在原处，边角早被雨水浸透，却被人重新折过一角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_N03",
+      "type": "thought",
+      "next_node_id": "V03_S08_N04",
+      "text": "折痕朝里，说明先到的那位没打算跟我躲猫猫，正等着关门问话呢。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S08_N04",
+      "type": "action",
+      "next_node_id": "V03_S08_N05",
+      "text": "石棚正中堆着一圈冷炭火，表层灰壳湿透，底下的细炭还留着干印子。炭圈旁搁着一包油纸裹紧的奎宁干粮，麻绳打口上压着一枚伦敦药房铅封。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N06",
+      "text": "「煤烟混奎宁的味儿，压帽檐也遮不住。进来，别挡风口。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N07",
+      "text": "「哎哟，福尔摩斯小姐蹲这儿喝冷风呢。我还当废石屋里只剩几只野兔。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N08",
+      "text": "「少贫嘴。焦布条是你白天塞的，折角是我动的。你比约定晚了十七分钟，顺路去哪儿了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N09",
+      "text": "「哪儿也没去，泥地滑，靴子陷了两回。小姐要是嫌我慢，下回劳驾在坡底铺条红毯子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N10",
+      "text": "「石棚外头十码的草倒伏方向往北偏。你绕过东坡旧矿坑上来的，那边根本没泥塘，你在躲谁。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N11",
+      "text": "「大侦探连草叶怎么歪都管呀。荒原上夜里野狗多，我挑干地儿走，犯不着跟泥巴较劲。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N11",
+      "type": "action",
+      "next_node_id": "V03_S08_N12",
+      "text": "夏洛蒂没理我的俏皮话，压低湿漉漉的猎鹿帽檐，弯腰捻起一撮冷炭灰，在石板平整处划出几道横线和数字，又从袖袋摸出那枚一五七号火漆残片压在石板边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N13",
+      "text": "「看这三组号。南岸船坞毒账上的批记、苏格兰场旧档抄本里的一五七号火漆，加上阿格拉货单尾数和这包干粮的铅封，连起来是一五七、一六三、一六七。伦敦那位管账的，早把手伸进德文郡了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N14",
+      "text": "「素数？我卖药的只认镑数和克数。荒原上闹得满城风雨的那些怪事，难不成也归伦敦账房管？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N15",
+      "text": "「猎犬传闻就是拿来吓唬乡下人和巡警的烟幕。他们借传闻清场，好让带铅封的药材、账页和替死鬼在雾夜里过沼泽。你瞧炭圈边这包奎宁干粮，封口印着伦敦南岸药房的批记，跟那本动过手脚的毒账本是同一家作坊。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N15",
+      "type": "action",
+      "next_node_id": "V03_S08_N16",
+      "text": "她话音刚落，黑石高地脚下的山谷雾缝里忽然亮起一点烛火，闪了两短一长，随即熄进浓雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_N16",
+      "type": "thought",
+      "next_node_id": "V03_S08_N17",
+      "text": "两短一长。头顶山脊那阵雾后头，似乎有颗碎石贴着崖边滚了下来，轻得像谁用指节敲了块板岩。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S08_N17",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1",
+      "text": "「别装傻，你手都没放稳就先往山谷瞄。两短一长是什么号子，你认得吧？火光刚灭，高地风口就有人停了步子。梅格，把你知道的摊在炭灰上。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1",
+      "type": "choice",
+      "prompt": "谷底闪过两短一长的烛火，山脊雾后藏着看不清来路的动静，夏洛蒂却紧盯着我的手和泥炭灰草图不放。这一记逼问我该怎么接？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S08_C1_A",
+          "text": "借冷炭灰岔开，反戳她甩开华生独自来蹲守",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_deflect_with_ash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1A_01",
+          "label": "借冷炭灰岔开，反戳她甩开华生独自来蹲守",
+          "source_text": "借冷炭灰岔开，反戳她甩开华生独自来蹲守"
+        },
+        {
+          "choice_id": "V03_S08_C1_B",
+          "text": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_bluff_smuggler_signal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1B_01",
+          "label": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌",
+          "source_text": "咬定烛火是走私脚夫的暗号，顺势套她山谷底牌"
+        },
+        {
+          "choice_id": "V03_S08_C1_C",
+          "text": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_bait_with_lead_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C1C_01",
+          "label": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页",
+          "source_text": "按住奎宁干粮铅封做筹码，逼她先交出素数抄页"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S08_C1A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1A_02",
+      "text": "「哎，小姐这火气真大。您自己把琼医生甩在庄园里，一个人披着湿大衣来冷炭坑等我，倒先审起我戴没戴手套来了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1A_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1A_03",
+      "text": "「别扯琼。她在客房里核对药房缺口，这儿用不着多一个人挨冷枪。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1A_04",
+      "text": "「哦，原来大侦探还怕我冻着呀。可惜风这么大，炭圈早凉透了，您划的那几道灰也快叫雾水泡糊啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N18",
+      "text": "「炭灰糊了，字号还在我脑子里。你少打岔，刚才那阵风里有人碰了石头，你听见了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1B_02",
+      "text": "「德文郡夜里最不缺的就是私酒脚夫，两短一长催船靠岸，哪家酒馆后门没挂过这种灯。福尔摩斯小姐连乡下逃税的也想管？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1B_03",
+      "text": "「脚夫不会在十点一刻往黑石高地废屋报数，更不会把伦敦药房的铅封丢在炭堆旁。这套说辞留着糊弄雷斯垂德吧。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1B_04",
+      "text": "「行啊，既然小姐心里全有数，那山谷底下停了几辆车、接货的人姓什么，您不妨先透个底，我好跟着学学怎么辨雾。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N18",
+      "text": "「车没进谷，停在格林彭岔口外头。我猜你在等他们换马，或者在等山脊上那位先开口。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1C_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1C_02",
+      "text": "「我把话挑明成不成。这包奎宁干粮上的铅封是我的底牌，小姐真想对素数账，先把您藏在袖袋里的抄页借我瞄一眼。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1C_03",
+      "text": "「你一个跑腿药贩子，也配跟我谈对换条件？铅封搁在我这儿，没经过你同意。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C1C_04",
+      "text": "「搁在您这儿不要紧，可您认得出封口底下掺的批记么。那是南岸药房自己都抹不平的脏账，缺了我认号，您画一宿炭灰也白搭。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C1C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N18",
+      "text": "「嘴硬倒是长进了。先把你袖子边沾的那层灰解释清楚，再提看抄页的事。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N18",
+      "type": "action",
+      "next_node_id": "V03_S08_N19",
+      "text": "棚外山脊的浓雾里清脆地响起三下叩石声。笃、笃、笃。不紧不慢，正好卡在两阵荒原风歇口的空档。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N20",
+      "text": "「红毛丫头，话讲够了？石棚里风静，声儿传得倒远。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N21",
+      "text": "「高地北坡！莫兰，你总算肯出声了。藏在雾里敲石头算什么本事，下来聊。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N22",
+      "text": "「闭嘴，福尔摩斯。丫头，扔出干粮包。数到三，棚顶塌。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N23",
+      "text": "「上校好大的威风呀，躲在山脊后面连脸都不敢露，光拿几颗小石子吓唬人。这黑灯瞎火的，您打得准帽子边吗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N23",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N24",
+      "text": "「别装蒜。批号落在她手里，伦敦那边饶不了你。十秒，选边。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_N25",
+      "text": "「十秒。梅格，你往哪边递话，今夜这笔账就算在哪边头上。盯着我。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_N25",
+      "type": "thought",
+      "next_node_id": "V03_S08_C2",
+      "text": "前头是眼尖得能数清草叶倒向的夏洛蒂，头顶雾里是随时扣扳机的莫兰。这一回不管怎么挪脚，都得把两边当成筹码甩出去。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S08_C2",
+      "type": "choice",
+      "prompt": "莫兰在山脊雾后冷冷数秒，夏洛蒂半转身防着棚口风向。我该在夏洛蒂眼皮底下做出哪一步抉择？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S08_C2_A",
+          "text": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_cover_moran_south",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2A_01",
+          "label": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影",
+          "source_text": "借风声替莫兰打掩护，引夏洛蒂盯向南坡虚影"
+        },
+        {
+          "choice_id": "V03_S08_C2_B",
+          "text": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_betray_ridge_position",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2B_01",
+          "label": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口",
+          "source_text": "当面卖掉山脊回音方位，借夏洛蒂逼退雾中枪口"
+        },
+        {
+          "choice_id": "V03_S08_C2_C",
+          "text": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s08_wipe_diagram_deadlock",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S08_C2C_01",
+          "label": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局",
+          "source_text": "抬脚抹乱泥炭灰草图，掀翻奎宁包拖两边进瞎局"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S08_C2A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2A_02",
+      "text": "「别信他的鬼话，北坡回音重着呢！刚才是南边坡道石缝响，他拿风声骗咱们往北瞧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2A_02",
+      "type": "action",
+      "next_node_id": "V03_S08_C2A_03",
+      "text": "我一边说一边顺手把一块冷炭踢向南侧矮墙，炭块撞出脆响，惊得棚外雾气晃了半拍。夏洛蒂目光立刻跟着偏往南坡。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_C2A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2A_04",
+      "text": "「梅格，你在替他引风向。南坡石缝压根没退路，你想让我背对北坡的枪口？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2A_05",
+      "text": "「小姐说笑了，我哪敢坑您呀，就是听岔了风声嘛。您要是觉得南边没人，自个儿去北坡迎枪子儿也成。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2A_05",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_END_01",
+      "text": "「识相。今晚这笔账，回伦敦再算。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_END_01",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "山脊雾后传来碎石轻挪声，莫兰退进深雾。夏洛蒂收回盯向南坡的视线，冷着脸收起一五七号火漆残片和炭灰拓痕，只留我压紧深灰旧羊毛圆帽、拢紧黑羊皮长手套，独自站在冷风灌满的半掩石棚里。怀表已过十点四十五分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_C2B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2B_02",
+      "text": "「北坡风口岩檐底下！他每敲完石子都隔两拍才顺风回话，离棚口顶多四十码！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2B_03",
+      "text": "「敢指我的位子？下回见着，先废你的腿。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2B_04",
+      "text": "「四十码足够巡警信号弹照亮整道山脊。莫兰，你现在退走还能留条活路。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2B_05",
+      "text": "「哎哟，别光谢我呀，福尔摩斯小姐。北坡那位这回算是记恨上我了，明儿回伦敦您可得替我多留两扇门。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2B_05",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_END_02",
+      "text": "「门不会白留。你今晚把位置卖给了我，那张素数草图和奎宁铅封就得归我查清。跟紧我，别在雾里乱跑。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_END_02",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "雾后响起一声短促冷嗤，莫兰贴着脊背石道迅速撤离。夏洛蒂攥紧一五七号火漆残片迈出半掩石棚，我压严深灰旧羊毛圆帽，隔着黑羊皮长手套把沾灰的油纸塞进内袋，迎着湿雾跟在后头。雾夜将近十点五十分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_C2C_01",
+      "type": "action",
+      "next_node_id": "V03_S08_C2C_02",
+      "text": "我起脚横扫石板，把夏洛蒂划好的泥炭灰素数草图抹成一团黑糊，顺手把那包奎宁干粮踢进湿灰堆，扬起一阵呛鼻灰雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S08_C2C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2C_03",
+      "text": "「谁也别想拿我当靶子！灰图没了，铅封糊了，山谷那两短一长也熄了——两位神仙慢慢在雾里猜吧！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2C_04",
+      "text": "「梅格，你疯了？那是拿去比对批号唯一的实样！」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_C2C_05",
+      "text": "「泼皮丫头，掀摊子倒快。伦敦见。」",
+      "speaker_label": "莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker": "莫兰上校",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_C2C_05",
+      "type": "dialogue",
+      "next_node_id": "V03_S08_END_03",
+      "text": "「随时奉陪呀，上校。小姐也别瞪我啦，账本批号本来就在您脑子里，缺不了我这点炭灰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S08_END_03",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "灰雾散开时，山脊上已没了莫兰的气息，山谷也漆黑一片。夏洛蒂冷冷盯着地面那团湿炭糊，没有拦我退向石棚外侧。我把深灰旧羊毛圆帽重新按牢，黑羊皮长手套攥紧衣领，踩着湿滑石坡融进达特穆尔夜色。风里隐约传来十一点前的远村钟声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

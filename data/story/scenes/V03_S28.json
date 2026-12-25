@@ -1,0 +1,1233 @@
+{
+  "scene_id": "V03_S28",
+  "title": "旧黄铜天平与编号一五七：白教堂后库的封口药单",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S28_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S28_N36：1882年3月5日22:55，梅格戴严旧羊毛帽与黑羊皮长手套，成功保住老哈罗德并将高可信度脏数据夹入伊芙琳的深蓝副册，迎来次日正午复核的十二小时倒计时。",
+  "location_id": "LOC_WHITECHAPEL_BACKROOM",
+  "meta": {
+    "time": "1882年3月5日（星期日）22:00–22:55",
+    "location": "伦敦·白教堂老哈罗德药房后库（室内）",
+    "location_id": "LOC_WHITECHAPEL_BACKROOM",
+    "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1",
+    "cast": [
+      "char_mc",
+      "char_npc_harold",
+      "char_npc_vance"
+    ],
+    "bgm_id": "BGM_WHITECHAPEL_TENSION",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S28_01",
+      "glossary_id": "HK_S13_WAX_SEAL_157",
+      "term": "编号一五七火漆暗箱",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S28_N05",
+      "short_def": "由南岸码头驳船转运至白教堂的密闭暗箱，其火漆蜡模右下角带有一道与旧印章吻合的小锯齿缺口，签收副联神秘失踪。",
+      "protagonist_note": "伊芙琳连蜡模拓片都带上门来了，说明南岸那边早就在暗地里对过账，想靠装傻糊弄过去没门。"
+    },
+    {
+      "tooltip_id": "TT_V03_S28_02",
+      "glossary_id": "HK_S13_CHLOROFORM_DEFICIT",
+      "term": "二十四瓶氯仿出库缺口",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S28_N05",
+      "short_def": "二月十六日至三月二日期间白教堂分库账面上凭空少掉的两箱氯仿，皆为玻璃塞封蜡并套铅桶护壳。",
+      "protagonist_note": "两箱整货哪能拿潮气蒸发送命，必须找个听着体面的去处把这笔窟窿堵上。"
+    },
+    {
+      "tooltip_id": "TT_V03_S28_03",
+      "glossary_id": "HK_C01_POISONED_LEDGER",
+      "term": "高可信度脏数据药单",
+      "category": "策略道具",
+      "unlock_node_id": "V03_S28_N26",
+      "short_def": "梅格提前藏于柜脚砖缝的伪造草纸底单，借平账之机夹入伊芙琳的深蓝副册，准备混进莫里亚蒂的伦敦总账本。",
+      "protagonist_note": "账面越规整，他们核查时绊脚越深；只要撑过今晚，明天中午自有一出好戏。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S28_N01",
+      "type": "narration",
+      "text": "一八八二年三月五日，星期日，夜里十点整。白教堂老哈罗德药房的后库关紧了双层木门，湿冷的雾气顺着门底缝往里钻，头顶那盏煤气灯正发出细碎的嘶嘶声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S28_N02"
+    },
+    {
+      "node_id": "V03_S28_N02",
+      "type": "action",
+      "text": "老哈罗德把油渍鸭舌帽压到眉毛上，颤着手将桌角风灯拧低了三成。他干咳了两声，拿起黄铜小棒叮当敲了敲旧黄铜天平的托盘，装出一副昏头昏脑听不清敲门声的模样。我站在药柜阴影里，确认旧羊毛帽连同发网严严实实兜住了暗赤铜长发，又把黑羊皮长手套的袖扣拉到最紧，彻底遮住右腕那道旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_N03"
+    },
+    {
+      "node_id": "V03_S28_N03",
+      "type": "dialogue",
+      "text": "「别拧了，哈罗德。灯火再暗，账册上的红墨水也还在。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N04"
+    },
+    {
+      "node_id": "V03_S28_N04",
+      "type": "action",
+      "text": "木门从外头被推开，伊芙琳·万斯迈过门槛，反手扣回铜栓。她戴着一顶深灰小礼帽，领口别着枚磨去徽纹的旧铜针。她没往角落多看一眼，径直走到柜台边，把一本深蓝布面副册平铺开，指尖轻轻一推，将书脊与桌沿对齐得严丝合缝。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_N05"
+    },
+    {
+      "node_id": "V03_S28_N05",
+      "type": "dialogue",
+      "text": "「晚安，凯恩小姐。我今晚只谈两笔账，谈完就走。第一笔，上月南岸移交过来的编号一五七火漆暗箱，签收副联缺了一页。第二笔，二月十六日到三月二日之间，白教堂分库少了两箱氯仿，合计二十四瓶。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N06"
+    },
+    {
+      "node_id": "V03_S28_N06",
+      "type": "dialogue",
+      "text": "「咳……万斯小姐，您说什么？氯水？外头雾太大，老头子这耳朵早进潮了。前阵子雨涝，货箱底板都泡软了，秤砣也生了绿锈，估摸着是称量时多压了几钱。」",
+      "speaker_label": "char_npc_harold",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N07"
+    },
+    {
+      "node_id": "V03_S28_N07",
+      "type": "dialogue",
+      "text": "「我说的是二十四瓶氯仿，玻璃塞封蜡，外加铅桶护壳。秤砣生锈不会吃掉一整箱药水，雾气也不会自己撕掉签收副联。哈罗德，别拿东区哄酒鬼的那套话来敷衍我。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N08"
+    },
+    {
+      "node_id": "V03_S28_N08",
+      "type": "dialogue",
+      "text": "「哎呀，万斯小姐大半夜亲自跑一趟，鞋底都沾了不少煤泥吧。老头子年纪大了，您冲他吼，他待会儿喘不过气来，反倒误了您抄账。不如坐下来喝口温水，有话跟我说呗。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N09"
+    },
+    {
+      "node_id": "V03_S28_N09",
+      "type": "dialogue",
+      "text": "「我不坐，也不喝水。凯恩小姐，莫里亚蒂小姐按月拨给白教堂的款子从没少过半便士。你若替这老头揽话，就先告诉我，这两笔缺口归谁平。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N10"
+    },
+    {
+      "node_id": "V03_S28_N10",
+      "type": "thought",
+      "text": "她只带了深蓝副册，没叫搬箱子的苦力，也没拎撬锁铁剪。今晚她是来对账追责的，顺便探老哈罗德有没有走漏风声。真要硬顶着不认，她转身就能叫外头的人把这间后库翻个底朝天。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S28_N11"
+    },
+    {
+      "node_id": "V03_S28_N11",
+      "type": "dialogue",
+      "text": "「另外提一句，莫兰上校的人今晚在东边两条街外的煤场歇脚。我不希望离开这里以后，还得劳烦上校亲自来帮你们翻地窖。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N12"
+    },
+    {
+      "node_id": "V03_S28_N12",
+      "type": "dialogue",
+      "text": "「咳咳……小姐，地窖里就几缸腌酸菜和发霉草根，实在经不起上校他老人家的大靴子踩呀。梅格，快给万斯小姐找把干账单出来……」",
+      "speaker_label": "char_npc_harold",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N13"
+    },
+    {
+      "node_id": "V03_S28_N13",
+      "type": "thought",
+      "text": "老头子手背上的青筋都鼓起来了，再让他这么胡乱打岔，伊芙琳准得起疑心。我得先把查问的节奏接回自己手里，保住老哈罗德今晚不被顺手清理掉。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S28_C1"
+    },
+    {
+      "node_id": "V03_S28_C1_A_1",
+      "type": "dialogue",
+      "text": "「万斯小姐息怒呀，这事哪能赖老头子一个人。上周潮气太重，库里这架旧黄铜天平横梁歪了，复称时连带着分装记录都写错了一栏。我明儿一早就把秤砣重校，再给您补张齐整单子，成不成。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_A_2"
+    },
+    {
+      "node_id": "V03_S28_C1_A_2",
+      "type": "dialogue",
+      "text": "「秤梁歪了会算错两箱整货，凯恩小姐，你是觉得我没读过算术，还是觉得教授看账本只看封皮？二十四瓶的毛重摆在那儿，称不准也漏不掉。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_A_3"
+    },
+    {
+      "node_id": "V03_S28_C1_A_3",
+      "type": "dialogue",
+      "text": "「瞧您说的，我哪敢糊弄您这位大账房呀。错写栏目的那几笔本来就没丢货，只是拆成零单没来得及往总册上并。您别催，容我翻出来给您逐行对嘛。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N18"
+    },
+    {
+      "node_id": "V03_S28_C1_B_1",
+      "type": "dialogue",
+      "text": "「行啦，万斯小姐别吓唬老人家了。他那双老花眼连铜针线都穿不进去，上月起这间后库的出库草稿全归我代笔。编号一五七缺了哪一联、氯仿少了几瓶，您直接冲我查就行，省得浪费彼此工夫。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_B_2"
+    },
+    {
+      "node_id": "V03_S28_C1_B_2",
+      "type": "dialogue",
+      "text": "「倒挺护短。既然全归你经手，责任就更好算了。把原稿摊在柜台上，我要核对经手人签字和出库日期，少一天都不行。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_B_3"
+    },
+    {
+      "node_id": "V03_S28_C1_B_3",
+      "type": "dialogue",
+      "text": "「对对，小姐，老头子只会守炉子烧水，字早认不全了。梅格记性好，账目都在她脑子里呢。」",
+      "speaker_label": "char_npc_harold",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N18"
+    },
+    {
+      "node_id": "V03_S28_C1_C_1",
+      "type": "dialogue",
+      "text": "「万斯小姐查账怎么专挑我们这间破屋子掐呀。编号一五七搬上岸那天雾厚得看不清手，码头工头催着卸完开船，副联压根没塞进箱里。您别总盯着这杆天平了，先去问问南岸那几个汉子才对嘛。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_C_2"
+    },
+    {
+      "node_id": "V03_S28_C1_C_2",
+      "type": "dialogue",
+      "text": "「南岸工头那边我下午已经问过了，他们手里留着白教堂的收条存根，时间是二月十九日夜里十一点。货确实进了这扇门。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C1_C_3"
+    },
+    {
+      "node_id": "V03_S28_C1_C_3",
+      "type": "dialogue",
+      "text": "「嚯，您办事可真利落。行吧，箱子确实落过这儿，可里面少掉的那页纸，咱们可得分开算账。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N18"
+    },
+    {
+      "node_id": "V03_S28_N18",
+      "type": "action",
+      "text": "伊芙琳没再多说废话。她从灰色呢大衣内袋里抽出一方折得方方正正的薄纸，摊在煤气灯光底下。那是一张炭笔印拓的火漆蜡模，边缘清楚印着一五七的字样，右下角缺了一块尖利的小锯齿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_N19"
+    },
+    {
+      "node_id": "V03_S28_N19",
+      "type": "dialogue",
+      "text": "「看清楚了。这是暗箱封口最后留下的蜡模拓片，右下角缺口和你们白教堂旧印章的磕痕对得上。二十四瓶氯仿既然进过这座后库，就必须有个去处。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N20"
+    },
+    {
+      "node_id": "V03_S28_N20",
+      "type": "dialogue",
+      "text": "「哎哟，连拓片都带齐啦。小姐这趟是有备而来啊。行，那我也不跟您绕弯子了。这批药水确实没留在这屋里，是我前阵子怕东区巡警夜里突击查柜，先借了条稳妥门路转出去避风头。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N21"
+    },
+    {
+      "node_id": "V03_S28_N21",
+      "type": "thought",
+      "text": "空口赖账的路已经堵死了。可她要的既然是一个说得通、能誊进莫里亚蒂伦敦总账的去处，我倒不如顺着她的尺子递一份假账进去。只要日期、编号和经手人看着全无破绽，这份脏数据就会替我们多喘几口气，顺便把朱迪丝那边的人马往歪路上引。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S28_N22"
+    },
+    {
+      "node_id": "V03_S28_N22",
+      "type": "dialogue",
+      "text": "「转去哪里了。别拿口头话搪塞我，没有收货名号、日期和编号，这笔缺口一样算在白教堂头上。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N23"
+    },
+    {
+      "node_id": "V03_S28_N23",
+      "type": "dialogue",
+      "text": "「急什么呀，底单就在我这柜子最底下锁着呢。不过拿出来之前，咱们得先说好两件事。第一，老哈罗德胆小，听不得这些算账打杀的话，您容他退到前铺灶边去熬姜汤。第二，这笔账一旦誊进您的蓝皮副册，您得在骑缝处给我画个核销记号，今晚之后别再叫莫兰上校的人往这条巷子凑。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N24"
+    },
+    {
+      "node_id": "V03_S28_N24",
+      "type": "dialogue",
+      "text": "「你没有跟我谈条件的本钱，凯恩小姐。我只答应一件事：只要账面合得上，我今晚不会动这间铺子，也不叫人进来。至于你给的去处是真是假，明早我会派人去核。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N25"
+    },
+    {
+      "node_id": "V03_S28_N25",
+      "type": "dialogue",
+      "text": "「足够啦，万斯小姐说话算话，我信您这一回。老头子，听见没，拎上你的茶壶去前铺看门，外头若有人打听，就说咱们早打烊了。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N26"
+    },
+    {
+      "node_id": "V03_S28_N26",
+      "type": "action",
+      "text": "老哈罗德如蒙大赦，抱着黄铜小棒点头哈腰退了出去，顺手带严了隔门。后库里只剩下煤气灯微弱的嗡鸣。我从柜脚松动的砖缝里抽出预先备好的三张旧草纸，隔着黑羊皮手套暗暗捻住其中一张，决定今晚究竟要把哪颗毒钉子塞进伊芙琳那本深蓝副册里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_C2"
+    },
+    {
+      "node_id": "V03_S28_C2_A_1",
+      "type": "dialogue",
+      "text": "「喏，您过目。二月二十二日，西翼私立诊所的急单，值班医生签的是简写。东区这阵子咳喘和外科缝针的人多，诊所怕被人嚼舌根，才托我按借调折损入账。单据上日期、瓶数、批次号一样不差，您抄进副册正好平掉这二十四瓶。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_A_2"
+    },
+    {
+      "node_id": "V03_S28_C2_A_2",
+      "type": "dialogue",
+      "text": "「私立诊所夜间加急调二十四瓶氯仿，连副院长的骑缝章都没有。凯恩小姐，这张草纸能暂记一笔待核，算不上铁证。我会照着这个批次号去诊所药房核对领用登记。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_A_3"
+    },
+    {
+      "node_id": "V03_S28_C2_A_3",
+      "type": "dialogue",
+      "text": "「您只管去查嘛，那个老药师耳背又爱喝酒，账本涂改得比我的围裙还花，到时候看您俩谁先气得头疼。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N32"
+    },
+    {
+      "node_id": "V03_S28_C2_B_1",
+      "type": "dialogue",
+      "text": "「瞧见这行蓝铅笔字没。二月二十五日夜里，南岸三号泊位遇上苏格兰场临时查船，搬运工慌了神，把两箱氯仿连同封条一并扔进暗仓，后来报成巡警扣检折损。我没敢大声张扬，怕招来更多麻烦。您要真想追回这批货，得往警场外围那条线摸。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_B_2"
+    },
+    {
+      "node_id": "V03_S28_C2_B_2",
+      "type": "dialogue",
+      "text": "「巡警扣检？二月二十五日的夜班名单里没有南岸泊位的搜船记录。如果真是有人私扣，教授那边自然会查下去。我把编号记在副册批注栏，先替你们压住今晚这一关。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_B_3"
+    },
+    {
+      "node_id": "V03_S28_C2_B_3",
+      "type": "dialogue",
+      "text": "「哎呀，那帮穿蓝制服的家伙什么时候把暗账写进明面班表了。您去撞撞南墙便知，我可没骗您。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N32"
+    },
+    {
+      "node_id": "V03_S28_C2_C_1",
+      "type": "dialogue",
+      "text": "「这缺角蜡模确实是我们的印，不过封的是转运空箱。二月二十一日，有个穿旧灰大衣的跑腿拿了布鲁姆斯伯里旧书店的提货牌来，说是奉上头指令把一五七号箱子连同氯仿转去那边暂存。编号我抄在背面了，您对齐看看。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_C_2"
+    },
+    {
+      "node_id": "V03_S28_C2_C_2",
+      "type": "dialogue",
+      "text": "「布鲁姆斯伯里的旧书店。那条线早已停用半年了，居然还有人拿旧编号提货。你没核对口令就把整箱放行，白教堂的规矩确实该整顿。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_C2_C_3"
+    },
+    {
+      "node_id": "V03_S28_C2_C_3",
+      "type": "dialogue",
+      "text": "「谁晓得你们上头换线换得这么勤呀。来人提得急，印鉴又对得上，我一个东区小跑腿哪敢拦着教授的差事。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N32"
+    },
+    {
+      "node_id": "V03_S28_N32",
+      "type": "action",
+      "text": "伊芙琳脸上一点没松懈。她拿钢笔在副册骑缝划了道工整的斜杠，签上日期缩写，把草纸折好夹进内页，又把四个边角理平。领口的旧铜针在灯下闪了闪。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_N33"
+    },
+    {
+      "node_id": "V03_S28_N33",
+      "type": "dialogue",
+      "text": "「账我先带回去交给莫里亚蒂小姐。明早九点前，我会顺着你写的这个编号去核第一道回执。中午十二点整，若回执对不上，或者我发现这页纸是临时拼凑的，莫兰上校就会亲自来白教堂接你。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N34"
+    },
+    {
+      "node_id": "V03_S28_N34",
+      "type": "dialogue",
+      "text": "「慢走呀，万斯小姐。门口石阶滑，您小心点鞋跟。明儿中午十二点前，我准保在铺子里扫干净门槛等您的好消息。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S28_N35"
+    },
+    {
+      "node_id": "V03_S28_N35",
+      "type": "action",
+      "text": "木门开合，伊芙琳的身影很快被白教堂的浓雾吞没。等门外皮靴声走远，老哈罗德才扶着门框溜回后库，反手落下双层铁栓。他瘫坐在矮凳上长长吐了口气，油渍鸭舌帽歪到了后脑勺，哆嗦着把旧黄铜天平归了零，小声嘟囔外头煤场飘过来的焦油味比昨夜更冲了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S28_N36"
+    },
+    {
+      "node_id": "V03_S28_N36",
+      "type": "narration",
+      "text": "十点五十五分。我扶稳头上的旧羊毛帽，隔着黑羊皮长手套按住柜面上那张留作备份的收条底根。那份假账已经顺着深蓝副册钻进了莫里亚蒂的伦敦账本，煤气灯火苗缩成豆大一点，留给白教堂的喘息时间，只剩明早之前的这十二个小时。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S28_C1",
+      "prompt": "伊芙琳搬出煤场外的莫兰施压，老哈罗德慌得敲响黄铜天平，我该怎么接下这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S28_C1_A",
+          "text": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_blame_scale_drift",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_A_1",
+          "label": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。",
+          "source_text": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。"
+        },
+        {
+          "choice_id": "V03_S28_C1_B",
+          "text": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_shield_harold_personally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_B_1",
+          "label": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。",
+          "source_text": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。"
+        },
+        {
+          "choice_id": "V03_S28_C1_C",
+          "text": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_deflect_to_dock_foreman",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_C_1",
+          "label": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。",
+          "source_text": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。"
+        }
+      ],
+      "choice_group": "V03_S28_C1"
+    },
+    {
+      "node_id": "V03_S28_C2",
+      "prompt": "伊芙琳握紧蘸水钢笔，副册边角已经对齐桌沿，我得决定递给她哪一份高可信度的脏数据：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S28_C2_A",
+          "text": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_clinic_voucher",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_A_1",
+          "label": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。",
+          "source_text": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。"
+        },
+        {
+          "choice_id": "V03_S28_C2_B",
+          "text": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_yard_seizure",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_B_1",
+          "label": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。",
+          "source_text": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。"
+        },
+        {
+          "choice_id": "V03_S28_C2_C",
+          "text": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_157_shell_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_C_1",
+          "label": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。",
+          "source_text": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。"
+        }
+      ],
+      "choice_group": "V03_S28_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S28_N01",
+      "type": "narration",
+      "next_node_id": "V03_S28_N02",
+      "text": "一八八二年三月五日，星期日，夜里十点整。白教堂老哈罗德药房的后库关紧了双层木门，湿冷的雾气顺着门底缝往里钻，头顶那盏煤气灯正发出细碎的嘶嘶声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S28_N02",
+      "type": "action",
+      "next_node_id": "V03_S28_N03",
+      "text": "老哈罗德把油渍鸭舌帽压到眉毛上，颤着手将桌角风灯拧低了三成。他干咳了两声，拿起黄铜小棒叮当敲了敲旧黄铜天平的托盘，装出一副昏头昏脑听不清敲门声的模样。我站在药柜阴影里，确认旧羊毛帽连同发网严严实实兜住了暗赤铜长发，又把黑羊皮长手套的袖扣拉到最紧，彻底遮住右腕那道旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N04",
+      "text": "「别拧了，哈罗德。灯火再暗，账册上的红墨水也还在。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N04",
+      "type": "action",
+      "next_node_id": "V03_S28_N05",
+      "text": "木门从外头被推开，伊芙琳·万斯迈过门槛，反手扣回铜栓。她戴着一顶深灰小礼帽，领口别着枚磨去徽纹的旧铜针。她没往角落多看一眼，径直走到柜台边，把一本深蓝布面副册平铺开，指尖轻轻一推，将书脊与桌沿对齐得严丝合缝。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N06",
+      "text": "「晚安，凯恩小姐。我今晚只谈两笔账，谈完就走。第一笔，上月南岸移交过来的编号一五七火漆暗箱，签收副联缺了一页。第二笔，二月十六日到三月二日之间，白教堂分库少了两箱氯仿，合计二十四瓶。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N07",
+      "text": "「咳……万斯小姐，您说什么？氯水？外头雾太大，老头子这耳朵早进潮了。前阵子雨涝，货箱底板都泡软了，秤砣也生了绿锈，估摸着是称量时多压了几钱。」",
+      "speaker_label": "char_npc_harold",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N08",
+      "text": "「我说的是二十四瓶氯仿，玻璃塞封蜡，外加铅桶护壳。秤砣生锈不会吃掉一整箱药水，雾气也不会自己撕掉签收副联。哈罗德，别拿东区哄酒鬼的那套话来敷衍我。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N09",
+      "text": "「哎呀，万斯小姐大半夜亲自跑一趟，鞋底都沾了不少煤泥吧。老头子年纪大了，您冲他吼，他待会儿喘不过气来，反倒误了您抄账。不如坐下来喝口温水，有话跟我说呗。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N10",
+      "text": "「我不坐，也不喝水。凯恩小姐，莫里亚蒂小姐按月拨给白教堂的款子从没少过半便士。你若替这老头揽话，就先告诉我，这两笔缺口归谁平。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N10",
+      "type": "thought",
+      "next_node_id": "V03_S28_N11",
+      "text": "她只带了深蓝副册，没叫搬箱子的苦力，也没拎撬锁铁剪。今晚她是来对账追责的，顺便探老哈罗德有没有走漏风声。真要硬顶着不认，她转身就能叫外头的人把这间后库翻个底朝天。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S28_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N12",
+      "text": "「另外提一句，莫兰上校的人今晚在东边两条街外的煤场歇脚。我不希望离开这里以后，还得劳烦上校亲自来帮你们翻地窖。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N13",
+      "text": "「咳咳……小姐，地窖里就几缸腌酸菜和发霉草根，实在经不起上校他老人家的大靴子踩呀。梅格，快给万斯小姐找把干账单出来……」",
+      "speaker_label": "char_npc_harold",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N13",
+      "type": "thought",
+      "next_node_id": "V03_S28_C1",
+      "text": "老头子手背上的青筋都鼓起来了，再让他这么胡乱打岔，伊芙琳准得起疑心。我得先把查问的节奏接回自己手里，保住老哈罗德今晚不被顺手清理掉。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S28_C1",
+      "type": "choice",
+      "prompt": "伊芙琳搬出煤场外的莫兰施压，老哈罗德慌得敲响黄铜天平，我该怎么接下这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S28_C1_A",
+          "text": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_blame_scale_drift",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_A_1",
+          "label": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。",
+          "source_text": "借口旧黄铜天平校准失准、驳船返潮损耗，先把复称杂务揽到自己头上。"
+        },
+        {
+          "choice_id": "V03_S28_C1_B",
+          "text": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_shield_harold_personally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_B_1",
+          "label": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。",
+          "source_text": "直接承认老哈罗德早不经手抄账，把所有缺口核对的矛头独自接过来。"
+        },
+        {
+          "choice_id": "V03_S28_C1_C",
+          "text": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c1_deflect_to_dock_foreman",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C1_C_1",
+          "label": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。",
+          "source_text": "反指是南岸码头工头漏了签收副联，把一五七暗箱缺页的账推回码头。"
+        }
+      ],
+      "choice_group": "V03_S28_C1"
+    },
+    {
+      "node_id": "V03_S28_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_A_2",
+      "text": "「万斯小姐息怒呀，这事哪能赖老头子一个人。上周潮气太重，库里这架旧黄铜天平横梁歪了，复称时连带着分装记录都写错了一栏。我明儿一早就把秤砣重校，再给您补张齐整单子，成不成。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_A_3",
+      "text": "「秤梁歪了会算错两箱整货，凯恩小姐，你是觉得我没读过算术，还是觉得教授看账本只看封皮？二十四瓶的毛重摆在那儿，称不准也漏不掉。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N18",
+      "text": "「瞧您说的，我哪敢糊弄您这位大账房呀。错写栏目的那几笔本来就没丢货，只是拆成零单没来得及往总册上并。您别催，容我翻出来给您逐行对嘛。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_B_2",
+      "text": "「行啦，万斯小姐别吓唬老人家了。他那双老花眼连铜针线都穿不进去，上月起这间后库的出库草稿全归我代笔。编号一五七缺了哪一联、氯仿少了几瓶，您直接冲我查就行，省得浪费彼此工夫。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_B_3",
+      "text": "「倒挺护短。既然全归你经手，责任就更好算了。把原稿摊在柜台上，我要核对经手人签字和出库日期，少一天都不行。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N18",
+      "text": "「对对，小姐，老头子只会守炉子烧水，字早认不全了。梅格记性好，账目都在她脑子里呢。」",
+      "speaker_label": "char_npc_harold",
+      "speaker_id": "char_npc_harold",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_C_2",
+      "text": "「万斯小姐查账怎么专挑我们这间破屋子掐呀。编号一五七搬上岸那天雾厚得看不清手，码头工头催着卸完开船，副联压根没塞进箱里。您别总盯着这杆天平了，先去问问南岸那几个汉子才对嘛。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C1_C_3",
+      "text": "「南岸工头那边我下午已经问过了，他们手里留着白教堂的收条存根，时间是二月十九日夜里十一点。货确实进了这扇门。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N18",
+      "text": "「嚯，您办事可真利落。行吧，箱子确实落过这儿，可里面少掉的那页纸，咱们可得分开算账。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N18",
+      "type": "action",
+      "next_node_id": "V03_S28_N19",
+      "text": "伊芙琳没再多说废话。她从灰色呢大衣内袋里抽出一方折得方方正正的薄纸，摊在煤气灯光底下。那是一张炭笔印拓的火漆蜡模，边缘清楚印着一五七的字样，右下角缺了一块尖利的小锯齿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N20",
+      "text": "「看清楚了。这是暗箱封口最后留下的蜡模拓片，右下角缺口和你们白教堂旧印章的磕痕对得上。二十四瓶氯仿既然进过这座后库，就必须有个去处。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N21",
+      "text": "「哎哟，连拓片都带齐啦。小姐这趟是有备而来啊。行，那我也不跟您绕弯子了。这批药水确实没留在这屋里，是我前阵子怕东区巡警夜里突击查柜，先借了条稳妥门路转出去避风头。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N21",
+      "type": "thought",
+      "next_node_id": "V03_S28_N22",
+      "text": "空口赖账的路已经堵死了。可她要的既然是一个说得通、能誊进莫里亚蒂伦敦总账的去处，我倒不如顺着她的尺子递一份假账进去。只要日期、编号和经手人看着全无破绽，这份脏数据就会替我们多喘几口气，顺便把朱迪丝那边的人马往歪路上引。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S28_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N23",
+      "text": "「转去哪里了。别拿口头话搪塞我，没有收货名号、日期和编号，这笔缺口一样算在白教堂头上。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N23",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N24",
+      "text": "「急什么呀，底单就在我这柜子最底下锁着呢。不过拿出来之前，咱们得先说好两件事。第一，老哈罗德胆小，听不得这些算账打杀的话，您容他退到前铺灶边去熬姜汤。第二，这笔账一旦誊进您的蓝皮副册，您得在骑缝处给我画个核销记号，今晚之后别再叫莫兰上校的人往这条巷子凑。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N25",
+      "text": "「你没有跟我谈条件的本钱，凯恩小姐。我只答应一件事：只要账面合得上，我今晚不会动这间铺子，也不叫人进来。至于你给的去处是真是假，明早我会派人去核。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N26",
+      "text": "「足够啦，万斯小姐说话算话，我信您这一回。老头子，听见没，拎上你的茶壶去前铺看门，外头若有人打听，就说咱们早打烊了。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N26",
+      "type": "action",
+      "next_node_id": "V03_S28_C2",
+      "text": "老哈罗德如蒙大赦，抱着黄铜小棒点头哈腰退了出去，顺手带严了隔门。后库里只剩下煤气灯微弱的嗡鸣。我从柜脚松动的砖缝里抽出预先备好的三张旧草纸，隔着黑羊皮手套暗暗捻住其中一张，决定今晚究竟要把哪颗毒钉子塞进伊芙琳那本深蓝副册里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_C2",
+      "type": "choice",
+      "prompt": "伊芙琳握紧蘸水钢笔，副册边角已经对齐桌沿，我得决定递给她哪一份高可信度的脏数据：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S28_C2_A",
+          "text": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_clinic_voucher",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_A_1",
+          "label": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。",
+          "source_text": "递出伪造的西翼私立诊所加急调拨单，把二十四瓶氯仿算作合规医疗损耗。"
+        },
+        {
+          "choice_id": "V03_S28_C2_B",
+          "text": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_yard_seizure",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_B_1",
+          "label": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。",
+          "source_text": "填报虚构的南岸泊位巡警扣检折损，引莫里亚蒂的人顺藤去撞苏格兰场外围线。"
+        },
+        {
+          "choice_id": "V03_S28_C2_C",
+          "text": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s28_c2_plant_157_shell_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S28_C2_C_1",
+          "label": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。",
+          "source_text": "借着一五七缺角蜡模做文章，写进布鲁姆斯伯里旧书店的空壳转运编号。"
+        }
+      ],
+      "choice_group": "V03_S28_C2"
+    },
+    {
+      "node_id": "V03_S28_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_A_2",
+      "text": "「喏，您过目。二月二十二日，西翼私立诊所的急单，值班医生签的是简写。东区这阵子咳喘和外科缝针的人多，诊所怕被人嚼舌根，才托我按借调折损入账。单据上日期、瓶数、批次号一样不差，您抄进副册正好平掉这二十四瓶。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_A_3",
+      "text": "「私立诊所夜间加急调二十四瓶氯仿，连副院长的骑缝章都没有。凯恩小姐，这张草纸能暂记一笔待核，算不上铁证。我会照着这个批次号去诊所药房核对领用登记。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N32",
+      "text": "「您只管去查嘛，那个老药师耳背又爱喝酒，账本涂改得比我的围裙还花，到时候看您俩谁先气得头疼。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_B_2",
+      "text": "「瞧见这行蓝铅笔字没。二月二十五日夜里，南岸三号泊位遇上苏格兰场临时查船，搬运工慌了神，把两箱氯仿连同封条一并扔进暗仓，后来报成巡警扣检折损。我没敢大声张扬，怕招来更多麻烦。您要真想追回这批货，得往警场外围那条线摸。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_B_3",
+      "text": "「巡警扣检？二月二十五日的夜班名单里没有南岸泊位的搜船记录。如果真是有人私扣，教授那边自然会查下去。我把编号记在副册批注栏，先替你们压住今晚这一关。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N32",
+      "text": "「哎呀，那帮穿蓝制服的家伙什么时候把暗账写进明面班表了。您去撞撞南墙便知，我可没骗您。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_C_2",
+      "text": "「这缺角蜡模确实是我们的印，不过封的是转运空箱。二月二十一日，有个穿旧灰大衣的跑腿拿了布鲁姆斯伯里旧书店的提货牌来，说是奉上头指令把一五七号箱子连同氯仿转去那边暂存。编号我抄在背面了，您对齐看看。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_C2_C_3",
+      "text": "「布鲁姆斯伯里的旧书店。那条线早已停用半年了，居然还有人拿旧编号提货。你没核对口令就把整箱放行，白教堂的规矩确实该整顿。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N32",
+      "text": "「谁晓得你们上头换线换得这么勤呀。来人提得急，印鉴又对得上，我一个东区小跑腿哪敢拦着教授的差事。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N32",
+      "type": "action",
+      "next_node_id": "V03_S28_N33",
+      "text": "伊芙琳脸上一点没松懈。她拿钢笔在副册骑缝划了道工整的斜杠，签上日期缩写，把草纸折好夹进内页，又把四个边角理平。领口的旧铜针在灯下闪了闪。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N34",
+      "text": "「账我先带回去交给莫里亚蒂小姐。明早九点前，我会顺着你写的这个编号去核第一道回执。中午十二点整，若回执对不上，或者我发现这页纸是临时拼凑的，莫兰上校就会亲自来白教堂接你。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N34",
+      "type": "dialogue",
+      "next_node_id": "V03_S28_N35",
+      "text": "「慢走呀，万斯小姐。门口石阶滑，您小心点鞋跟。明儿中午十二点前，我准保在铺子里扫干净门槛等您的好消息。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S28_N35",
+      "type": "action",
+      "next_node_id": "V03_S28_N36",
+      "text": "木门开合，伊芙琳的身影很快被白教堂的浓雾吞没。等门外皮靴声走远，老哈罗德才扶着门框溜回后库，反手落下双层铁栓。他瘫坐在矮凳上长长吐了口气，油渍鸭舌帽歪到了后脑勺，哆嗦着把旧黄铜天平归了零，小声嘟囔外头煤场飘过来的焦油味比昨夜更冲了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S28_N36",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十点五十五分。我扶稳头上的旧羊毛帽，隔着黑羊皮长手套按住柜面上那张留作备份的收条底根。那份假账已经顺着深蓝副册钻进了莫里亚蒂的伦敦账本，煤气灯火苗缩成豆大一点，留给白教堂的喘息时间，只剩明早之前的这十二个小时。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

@@ -1,0 +1,1524 @@
+{
+  "scene_id": "V03_S19",
+  "title": "暗窖微光与黑羊皮手套",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": null,
+  "entry_node_id": "V03_S19_N01",
+  "next_scene_id": null,
+  "ending_anchor": null,
+  "location_id": "LOC_BASKERVILLE_CELLAR",
+  "meta": {
+    "time": "1882-02-24 22:15",
+    "location": "德文郡·巴斯克维尔庄园仆人通道与温室地窖",
+    "location_id": "LOC_BASKERVILLE_CELLAR",
+    "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "BGM_DARTMOOR_FOG_TENSION",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "id": "TT_V03_S19_01",
+      "term": "黑羊皮手套",
+      "category": "道具与礼仪",
+      "description": "维多利亚时代体面阶级出门必戴手套，室内除就餐或极端私密场合外脱帽仍可保留手套。梅格在闷热地窖中紧戴黑羊皮手套，既借礼数与避毒阻隔试探，也死守右腕旧年酸蚀疤痕。",
+      "unlock_node_id": "V03_S19_N02"
+    },
+    {
+      "id": "TT_V03_S19_02",
+      "term": "磷光膏残渣",
+      "category": "物证",
+      "description": "以白磷粉、硫磺与动物油脂研磨而成的冷光涂料，遇潮不易熄灭，散发刺鼻酸辣气味。皮肤直接接触极易起泡溃烂，是达特穆尔荒原猎犬制造异象的关键材料。",
+      "unlock_node_id": "V03_S19_N18"
+    },
+    {
+      "id": "TT_V03_S19_03",
+      "term": "南岸货运编码 SB-163",
+      "category": "暗码线索",
+      "description": "泰晤士河南岸秘密货运码头使用的仓单编号前缀与素数序列。该批货件经由巴斯克维尔庄园地下渠道中转，指向次夜北坡废弃锡矿井口的秘密交接。",
+      "unlock_node_id": "V03_S19_N21"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S19_N01",
+      "type": "narration",
+      "text": "晚十点一刻，庄园后墙的雨雾顺着砖缝往仆人通道里钻。门廊外头没了铁门边的风声，只剩头顶石拱滴下来的冷水。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S19_N02"
+    },
+    {
+      "node_id": "V03_S19_N02",
+      "type": "action",
+      "text": "我反手合上通往侧院的橡木小门，摘下潮透的毡帽夹在臂弯里，又抬手按了按脑后紧贴着的深色发网，确认低髻没散出一根红丝，才把两只黑羊皮手套往腕口扯平。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N03"
+    },
+    {
+      "node_id": "V03_S19_N03",
+      "type": "dialogue",
+      "text": "「别蹭门框，过来。巴里莫尔刚从这条道上出去，蜡油还没凉透。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N04"
+    },
+    {
+      "node_id": "V03_S19_N04",
+      "type": "dialogue",
+      "text": "「灯罩我压低了。这通道通风差，你们谁也别大声喘气，前头拐角就挨着管家房的暗窗。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N05"
+    },
+    {
+      "node_id": "V03_S19_N05",
+      "type": "dialogue",
+      "text": "「华生医生放心，我走路一向轻，连老鼠都听不见我鞋底响。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N06"
+    },
+    {
+      "node_id": "V03_S19_N06",
+      "type": "action",
+      "text": "夏洛蒂蹲在墙角石台边，用镊子夹起半截刚掐灭的白蜡烛，旁边倒扣着一只扁平的空锡盒，盒沿还挂着一点发黄的油垢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N07"
+    },
+    {
+      "node_id": "V03_S19_N07",
+      "type": "dialogue",
+      "text": "「两指宽的粗芯信号烛，烧掉不到三刻钟，灯芯拧成了歪结。巴里莫尔在楼上朝荒原晃光，临走急着灭迹，就把这截和空锡盒塞进鞋刷架后头了。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N08"
+    },
+    {
+      "node_id": "V03_S19_N08",
+      "type": "dialogue",
+      "text": "「这锡盒里装的什么味儿？酸得发冲，闻着不像马油，也不像普通煤油。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N09"
+    },
+    {
+      "node_id": "V03_S19_N09",
+      "type": "thought",
+      "text": "混了松节油和白磷粉的老配方，东区黑市熬夜灯油的把戏。我要是一口叫破，夏洛蒂今晚就得把我扣在这儿慢慢盘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S19_N10"
+    },
+    {
+      "node_id": "V03_S19_N11A",
+      "type": "dialogue",
+      "text": "「你倒是警觉。这股酸味发冲，确实不该裸手碰。谢了，梅格。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N12A"
+    },
+    {
+      "node_id": "V03_S19_N12A",
+      "type": "dialogue",
+      "text": "「手帕给我，琼。凯恩，你怎么知道这玩意儿会咬皮肤？普通杂役可分辨不出锡盒里的油渣。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N13A"
+    },
+    {
+      "node_id": "V03_S19_N13A",
+      "type": "dialogue",
+      "text": "「修灯芯擦锅底的活儿我干过两年，黄澄澄又呛眼的油，碰完准起水泡。福尔摩斯小姐要不信，明早自个儿拿指头试试？」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N14"
+    },
+    {
+      "node_id": "V03_S19_N11B",
+      "type": "action",
+      "text": "我用戴着黑羊皮手套的食指轻点烛身侧缘，蜡泪凝成三道短杠，间隔匀称。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N12B"
+    },
+    {
+      "node_id": "V03_S19_N12B",
+      "type": "dialogue",
+      "text": "「不是巴里莫尔乱掐的，他用指甲在烛身刻了三道，头两道间隔短，末一道长，分明是报信的钟点。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N13B"
+    },
+    {
+      "node_id": "V03_S19_N13B",
+      "type": "dialogue",
+      "text": "「两短一长，对应窗框闪灯的频次。你眼力不差，比苏格兰场那帮瞎子强多了。拿好蜡烛，下石阶。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N14"
+    },
+    {
+      "node_id": "V03_S19_N11C",
+      "type": "dialogue",
+      "text": "「少在我这儿打哑谜。锡盒盖内圈压着双环细印，伦敦药材商常用的封口记号，绝不是乡下杂货铺的货。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N12C"
+    },
+    {
+      "node_id": "V03_S19_N12C",
+      "type": "dialogue",
+      "text": "「夏洛蒂，别在这儿耗着了。石阶那边飘上来的冷风里带着土腥，地窖门没锁紧。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N13C"
+    },
+    {
+      "node_id": "V03_S19_N13C",
+      "type": "dialogue",
+      "text": "「瞧见没，福尔摩斯小姐，华生医生都催了。咱们先下去把正主儿留的尾巴揪出来，成不成？」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N14"
+    },
+    {
+      "node_id": "V03_S19_N14",
+      "type": "narration",
+      "text": "通道尽头的铁栅门虚掩着，门轴新抹过油，推开时没发出一声响。往下十六级石阶都沾着湿滑青苔，越往里走，酸辣刺鼻的硫味越重。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S19_N15"
+    },
+    {
+      "node_id": "V03_S19_N15",
+      "type": "dialogue",
+      "text": "「这地方挨着温室花房的锅炉管，又潮又闷。奇怪，怎么没人把通风板拉开？」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N16"
+    },
+    {
+      "node_id": "V03_S19_N16",
+      "type": "dialogue",
+      "text": "「拉开板子，味儿就飘进主楼了。琼，把煤油灯拧亮一格，照着靠墙那张旧木台。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N17"
+    },
+    {
+      "node_id": "V03_S19_N17",
+      "type": "action",
+      "text": "晕黄的灯光扫过长条木台。台面铺着半张浸湿的油布，上头散着一摊灰黄结块的粉末，铜研钵里还留着没刮干净的暗绿膏泥，凑近了泛出一点极淡的冷青光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N18"
+    },
+    {
+      "node_id": "V03_S19_N18",
+      "type": "dialogue",
+      "text": "「磷渣混硫磺，再掺了点粘稠的动物油脂。难怪前天荒原上那头东西，连雨水都冲不灭嘴边那层光。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N19"
+    },
+    {
+      "node_id": "V03_S19_N19",
+      "type": "dialogue",
+      "text": "「斯台普顿。他在庄园外头的泥炭屋里摆弄蝴蝶标本，背地里却借了管家的渠道，把地窖当成调膏暗坊。凯恩，别光盯着研钵，看看桌子底下的砖缝。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N20"
+    },
+    {
+      "node_id": "V03_S19_N20",
+      "type": "action",
+      "text": "我弯腰掀开半卷破麻袋，指尖从砖缝里抠出两片撕碎的账页，纸边焦黑，像是慌忙往炭盆里塞时漏掉的。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N21"
+    },
+    {
+      "node_id": "V03_S19_N21",
+      "type": "dialogue",
+      "text": "「纸角沾着点红泥，倒没烧透。上头印着仓单栏，写的是南岸货运编码，头三位是SB，后头跟着一六三。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N22"
+    },
+    {
+      "node_id": "V03_S19_N22",
+      "type": "thought",
+      "text": "话出口我就暗道糟了。一六三压着南岸旧码头的印戳，我前个月替药房核对过批号，念得太顺口了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S19_N23"
+    },
+    {
+      "node_id": "V03_S19_N23",
+      "type": "action",
+      "text": "地窖里忽然静得只剩锅炉管里水珠砸地的轻响。夏洛蒂没有立刻接那两片碎纸，而是从琼手里接过煤油灯，往前逼近半步，将灯焰抬到我胸口与手腕之间。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N24"
+    },
+    {
+      "node_id": "V03_S19_N24",
+      "type": "dialogue",
+      "text": "「停一下，凯恩。刚才在冷壁炉边，我就想问你了。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N25"
+    },
+    {
+      "node_id": "V03_S19_N25",
+      "type": "dialogue",
+      "text": "「这地窖闷得人直冒汗，你进屋摘了帽子，发网也束得一丝不苟，怎么偏偏把这双黑羊皮手套戴得这么死？连翻砖缝都不肯褪下来？」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N26"
+    },
+    {
+      "node_id": "V03_S19_N26",
+      "type": "dialogue",
+      "text": "「夏洛蒂，先别急。她右手腕刚才递纸的时候，一直躲着灯影，像是怕蹭着什么旧伤。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N27"
+    },
+    {
+      "node_id": "V03_S19_N27",
+      "type": "dialogue",
+      "text": "「旧伤？怕不只是伤吧。一个白教堂药房跑腿的姑娘，怎么一眼就认出南岸码头的仓单编号？SB后头那串素数一六三，全伦敦知道它代表哪条船的人，两只手都数得过来。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N28"
+    },
+    {
+      "node_id": "V03_S19_N28",
+      "type": "dialogue",
+      "text": "「把碎纸放桌子上。现在，给我个像样的解释，凯恩。别再拿擦锅底的鬼话糊弄我。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N29"
+    },
+    {
+      "node_id": "V03_S19_N29",
+      "type": "thought",
+      "text": "煤油灯烤得我右腕发紧。这双羊皮手套绝对不能摘，底下那道酸蚀疤要是亮在夏洛蒂眼皮底下，她顺藤一查就能摸到东区药房。可要硬顶着不开口，今晚这关过不去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S19_N30"
+    },
+    {
+      "node_id": "V03_S19_N31A",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐，礼数上我该在屋里摘帽，可没听说哪个规矩逼人徒手摸硫磺渣。刚才我在门边蹭了一手油垢，脱了手套反倒容易蹭在袖口和碎纸上。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N32A"
+    },
+    {
+      "node_id": "V03_S19_N32A",
+      "type": "dialogue",
+      "text": "「至于那串编码，伦敦南岸码头天天卸货，我早先在药材行替掌柜核过两年运单，见多了SB打头的箱印，哪懂什么素数不素数的。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N33A"
+    },
+    {
+      "node_id": "V03_S19_N33A",
+      "type": "dialogue",
+      "text": "「药材行。你那套说辞滴水不漏，偏偏太整齐了。行，今晚我不扒你手套，省得你说我欺负一个怕沾灰的小姑娘。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N34"
+    },
+    {
+      "node_id": "V03_S19_N31B",
+      "type": "dialogue",
+      "text": "「大侦探今晚怎么倒盯上我的手套了？它又长不出脚跑掉，您要是实在好奇，等回伦敦再慢慢查我的底细也不迟。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N32B"
+    },
+    {
+      "node_id": "V03_S19_N32B",
+      "type": "dialogue",
+      "text": "「眼下碎纸背面还压着半行铅笔字呢，再耗下去，巴里莫尔换完蜡烛回来，咱们仨一块儿被堵在这儿吃酸味？」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N33B"
+    },
+    {
+      "node_id": "V03_S19_N33B",
+      "type": "dialogue",
+      "text": "「你倒是胆大，敢当面跟我讲条件。……算了，先把你手里那半张纸翻过来，别卖关子。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N34"
+    },
+    {
+      "node_id": "V03_S19_N31C",
+      "type": "dialogue",
+      "text": "「我没打算装圣人，也懒得跟二位兜圈子。南岸码头的仓单我确实经手过几张，所以认得那个印头；右手腕早年打翻过药瓶，留了难看的旧疤，见不得冷风，也见不得体面人的眼神。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N33C"
+    },
+    {
+      "node_id": "V03_S19_N33C",
+      "type": "dialogue",
+      "text": "「药水灼的旧疤？我在野战医院见惯了这类皮肉伤，入冬潮气重，确实捂着稳妥些。夏洛蒂，算了吧，人都有不愿掀开的旧账，眼下把北坡那条线查实更要紧。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N32C"
+    },
+    {
+      "node_id": "V03_S19_N32C",
+      "type": "dialogue",
+      "text": "「旧账可以暂且搁一边。梅格，别以为说半句实话就能算完，往后你的手套里藏着什么，又替哪间南岸药房跑过腿，我早晚会弄清楚。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N34"
+    },
+    {
+      "node_id": "V03_S19_N34",
+      "type": "action",
+      "text": "我把两片碎纸平摊在油布干净的一角，用镊子尖拨开折痕。纸背果然留着几道浅灰的铅笔小字，字迹急促。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N35"
+    },
+    {
+      "node_id": "V03_S19_N35",
+      "type": "dialogue",
+      "text": "「我来看看。写的是‘二十五日夜，雾起，北坡废井’。二十五日就是明晚。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N36"
+    },
+    {
+      "node_id": "V03_S19_N36",
+      "type": "dialogue",
+      "text": "「北坡废井？达特穆尔北面只有一个旧锡矿井口，荒了十几年，周围全是沼泽软泥。斯台普顿把南岸运来的白磷和见不得光的器具都藏在那边了。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N37"
+    },
+    {
+      "node_id": "V03_S19_N37",
+      "type": "dialogue",
+      "text": "「那可巧了。二位单靠一支左轮和一盏煤油灯，明晚去废井口怕是连路都摸不清。我在南岸药行跟货栈打过交道，认得锡矿井下封箱用的暗扣，也能替你们听清暗巷里的风声。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N38"
+    },
+    {
+      "node_id": "V03_S19_N38",
+      "type": "dialogue",
+      "text": "「你要跟我谈结盟？可以。丑话说在前头，出了这道地窖门，你归我调度，不准私下跑格林彭电报站，也不准瞒着我们销毁任何纸片。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N39"
+    },
+    {
+      "node_id": "V03_S19_N39",
+      "type": "dialogue",
+      "text": "「成啊，福尔摩斯小姐发话，我照办就是。……不过我也得讨个准话，明晚抓着正主儿以后，那份沾着SB编码的货运底单，得让我先过一遍目。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N40"
+    },
+    {
+      "node_id": "V03_S19_N40",
+      "type": "dialogue",
+      "text": "「你惦记那份底单，无非是怕里头牵连你在伦敦认识的旧主顾吧。只要别妨碍抓凶手，底单可以抄给你一份，原件必须留给警方和内务部。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N41"
+    },
+    {
+      "node_id": "V03_S19_N41",
+      "type": "dialogue",
+      "text": "「琼，把原件抄录的事先放下，别急着信苏格兰场。先按这个约定办。梅格，从现在起，咱们三条绳拴在一块儿，谁先松手谁先摔下沼泽。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N41B"
+    },
+    {
+      "node_id": "V03_S19_N41B",
+      "type": "dialogue",
+      "text": "「行啊，三条绳就三条绳。不过明晚北坡雾大，走大路容易叫庄园马夫撞见。我知道从马厩后头绕过去有条运泥炭的旧车辙，踩着干草甸子能少走一半烂泥地。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N41C"
+    },
+    {
+      "node_id": "V03_S19_N41C",
+      "type": "dialogue",
+      "text": "「看来你白天在铁门外头晃荡，也不全是装样子，连那条旧泥炭道都没漏掉。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N41D"
+    },
+    {
+      "node_id": "V03_S19_N41D",
+      "type": "dialogue",
+      "text": "「不管怎么绕，明天出门都得带足急救纱布和烈酒。白磷一旦溅到衣服上，拿冷水浇不灭，只能拿湿泥闷压，你们俩都给我记牢了。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N41E"
+    },
+    {
+      "node_id": "V03_S19_N41E",
+      "type": "dialogue",
+      "text": "「记下了，华生医生。您操心操得跟带新兵出操似的，不过这话我爱听——省得真出了岔子，连替我收尸的人都找不着。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N42"
+    },
+    {
+      "node_id": "V03_S19_N42",
+      "type": "dialogue",
+      "text": "「那就说定了。福尔摩斯小姐、华生医生请吧，我也好把这截冷蜡烛塞回原处，别叫巴里莫尔明天起疑，坏了咱们等他自投罗网的局。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N43"
+    },
+    {
+      "node_id": "V03_S19_N43",
+      "type": "action",
+      "text": "我顺手从油布边缘拾起一小块干透的锡矿泥，悄悄捻碎收进大衣口袋。那泥里夹着细小的银灰云母片，绝不是庄园花园里挖出来的土。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S19_N44"
+    },
+    {
+      "node_id": "V03_S19_N44",
+      "type": "dialogue",
+      "text": "「等一下。石阶顶上传来靴跟磕石板的声音，步子沉得紧，绝不是巴里莫尔一个人的脚步。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N45"
+    },
+    {
+      "node_id": "V03_S19_N45",
+      "type": "dialogue",
+      "text": "「熄灯！贴着锅炉管后头站。明天傍晚雾一落，咱们就去北坡锡矿井口等他。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N46"
+    },
+    {
+      "node_id": "V03_S19_N46",
+      "type": "dialogue",
+      "text": "「明白。明晚井口见，顺便看看斯台普顿藏在底下的货箱里，到底装的是哪路好货。」",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S19_N47"
+    },
+    {
+      "node_id": "V03_S19_N47",
+      "type": "narration",
+      "text": "煤油灯捻灭，地窖眨眼黑透，只剩铜研钵里那抹残余的冷青光还贴着油布发暗。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S19_N48"
+    },
+    {
+      "node_id": "V03_S19_N48",
+      "type": "thought",
+      "text": "靴声停在铁栅门外头，没再往下走。我隔着大衣兜摸了摸那块捻碎的云母矿泥，指尖发凉。明晚那座废锡矿井口，绝不止斯台普顿一个人等着交货，我得抢在所有人前头，先把南岸原单攥进自己手里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S19_N10",
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "c1_pass_box",
+          "text": "「别凑太近，医生。借手帕包着闻，怕沾上皮肉。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "warned_joan_tin_box": true
+          },
+          "next_node_id": "V03_S19_N11A",
+          "source_text": "「别凑太近，医生。借手帕包着闻，怕沾上皮肉。」"
+        },
+        {
+          "choice_id": "c1_check_wax",
+          "text": "「先看蜡烛底下的划痕，盒子里那点渣子跑不了。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "inspected_signal_candle": true
+          },
+          "next_node_id": "V03_S19_N11B",
+          "source_text": "「先看蜡烛底下的划痕，盒子里那点渣子跑不了。」"
+        },
+        {
+          "choice_id": "c1_tease_charlotte",
+          "text": "「福尔摩斯小姐鼻头灵，倒不如猜猜谁给管家塞的这盒货？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "deflected_at_passage": true
+          },
+          "next_node_id": "V03_S19_N11C",
+          "source_text": "「福尔摩斯小姐鼻头灵，倒不如猜猜谁给管家塞的这盒货？」"
+        }
+      ],
+      "source_options_field": "choices"
+    },
+    {
+      "node_id": "V03_S19_N30",
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "c2_practical_deflect",
+          "text": "「手套沾了磷粉，脱了才招祸；仓单是帮货栈抄过的死账。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "deflected_gloves_hazard": true
+          },
+          "next_node_id": "V03_S19_N31A",
+          "source_text": "「手套沾了磷粉，脱了才招祸；仓单是帮货栈抄过的死账。」"
+        },
+        {
+          "choice_id": "c2_counter_leverage",
+          "text": "「福尔摩斯小姐与其审我，不如算算这页纸上明晚要运哪批货。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "counter_leveraged_charlotte": true
+          },
+          "next_node_id": "V03_S19_N31B",
+          "source_text": "「福尔摩斯小姐与其审我，不如算算这页纸上明晚要运哪批货。」"
+        },
+        {
+          "choice_id": "c2_partial_truth",
+          "text": "「南岸仓单我确实见过，右腕也是替人试药烧坏的。就这么多。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "shared_partial_truth": true
+          },
+          "next_node_id": "V03_S19_N31C",
+          "source_text": "「南岸仓单我确实见过，右腕也是替人试药烧坏的。就这么多。」"
+        }
+      ],
+      "source_options_field": "choices"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S19_N01",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S19_N02",
+      "text": "晚十点一刻，庄园后墙的雨雾顺着砖缝往仆人通道里钻。门廊外头没了铁门边的风声，只剩头顶石拱滴下来的冷水。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S19_N02",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N03",
+      "text": "我反手合上通往侧院的橡木小门，摘下潮透的毡帽夹在臂弯里，又抬手按了按脑后紧贴着的深色发网，确认低髻没散出一根红丝，才把两只黑羊皮手套往腕口扯平。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N03",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N04",
+      "text": "「别蹭门框，过来。巴里莫尔刚从这条道上出去，蜡油还没凉透。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N04",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N05",
+      "text": "「灯罩我压低了。这通道通风差，你们谁也别大声喘气，前头拐角就挨着管家房的暗窗。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N05",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N06",
+      "text": "「华生医生放心，我走路一向轻，连老鼠都听不见我鞋底响。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N06",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N07",
+      "text": "夏洛蒂蹲在墙角石台边，用镊子夹起半截刚掐灭的白蜡烛，旁边倒扣着一只扁平的空锡盒，盒沿还挂着一点发黄的油垢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N07",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N08",
+      "text": "「两指宽的粗芯信号烛，烧掉不到三刻钟，灯芯拧成了歪结。巴里莫尔在楼上朝荒原晃光，临走急着灭迹，就把这截和空锡盒塞进鞋刷架后头了。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N08",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N09",
+      "text": "「这锡盒里装的什么味儿？酸得发冲，闻着不像马油，也不像普通煤油。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N09",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S19_N10",
+      "text": "混了松节油和白磷粉的老配方，东区黑市熬夜灯油的把戏。我要是一口叫破，夏洛蒂今晚就得把我扣在这儿慢慢盘。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S19_N10",
+      "type": "choice",
+      "source_type": null,
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "c1_pass_box",
+          "text": "「别凑太近，医生。借手帕包着闻，怕沾上皮肉。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "warned_joan_tin_box": true
+          },
+          "next_node_id": "V03_S19_N11A",
+          "source_text": "「别凑太近，医生。借手帕包着闻，怕沾上皮肉。」"
+        },
+        {
+          "choice_id": "c1_check_wax",
+          "text": "「先看蜡烛底下的划痕，盒子里那点渣子跑不了。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "inspected_signal_candle": true
+          },
+          "next_node_id": "V03_S19_N11B",
+          "source_text": "「先看蜡烛底下的划痕，盒子里那点渣子跑不了。」"
+        },
+        {
+          "choice_id": "c1_tease_charlotte",
+          "text": "「福尔摩斯小姐鼻头灵，倒不如猜猜谁给管家塞的这盒货？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "deflected_at_passage": true
+          },
+          "next_node_id": "V03_S19_N11C",
+          "source_text": "「福尔摩斯小姐鼻头灵，倒不如猜猜谁给管家塞的这盒货？」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S19_N11A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N12A",
+      "text": "「你倒是警觉。这股酸味发冲，确实不该裸手碰。谢了，梅格。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N12A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N13A",
+      "text": "「手帕给我，琼。凯恩，你怎么知道这玩意儿会咬皮肤？普通杂役可分辨不出锡盒里的油渣。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N13A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N14",
+      "text": "「修灯芯擦锅底的活儿我干过两年，黄澄澄又呛眼的油，碰完准起水泡。福尔摩斯小姐要不信，明早自个儿拿指头试试？」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N11B",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N12B",
+      "text": "我用戴着黑羊皮手套的食指轻点烛身侧缘，蜡泪凝成三道短杠，间隔匀称。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N12B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N13B",
+      "text": "「不是巴里莫尔乱掐的，他用指甲在烛身刻了三道，头两道间隔短，末一道长，分明是报信的钟点。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N13B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N14",
+      "text": "「两短一长，对应窗框闪灯的频次。你眼力不差，比苏格兰场那帮瞎子强多了。拿好蜡烛，下石阶。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N11C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N12C",
+      "text": "「少在我这儿打哑谜。锡盒盖内圈压着双环细印，伦敦药材商常用的封口记号，绝不是乡下杂货铺的货。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N12C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N13C",
+      "text": "「夏洛蒂，别在这儿耗着了。石阶那边飘上来的冷风里带着土腥，地窖门没锁紧。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N13C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N14",
+      "text": "「瞧见没，福尔摩斯小姐，华生医生都催了。咱们先下去把正主儿留的尾巴揪出来，成不成？」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N14",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S19_N15",
+      "text": "通道尽头的铁栅门虚掩着，门轴新抹过油，推开时没发出一声响。往下十六级石阶都沾着湿滑青苔，越往里走，酸辣刺鼻的硫味越重。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S19_N15",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N16",
+      "text": "「这地方挨着温室花房的锅炉管，又潮又闷。奇怪，怎么没人把通风板拉开？」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N16",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N17",
+      "text": "「拉开板子，味儿就飘进主楼了。琼，把煤油灯拧亮一格，照着靠墙那张旧木台。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N17",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N18",
+      "text": "晕黄的灯光扫过长条木台。台面铺着半张浸湿的油布，上头散着一摊灰黄结块的粉末，铜研钵里还留着没刮干净的暗绿膏泥，凑近了泛出一点极淡的冷青光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N18",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N19",
+      "text": "「磷渣混硫磺，再掺了点粘稠的动物油脂。难怪前天荒原上那头东西，连雨水都冲不灭嘴边那层光。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N19",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N20",
+      "text": "「斯台普顿。他在庄园外头的泥炭屋里摆弄蝴蝶标本，背地里却借了管家的渠道，把地窖当成调膏暗坊。凯恩，别光盯着研钵，看看桌子底下的砖缝。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N20",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N21",
+      "text": "我弯腰掀开半卷破麻袋，指尖从砖缝里抠出两片撕碎的账页，纸边焦黑，像是慌忙往炭盆里塞时漏掉的。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N21",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N22",
+      "text": "「纸角沾着点红泥，倒没烧透。上头印着仓单栏，写的是南岸货运编码，头三位是SB，后头跟着一六三。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N22",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S19_N23",
+      "text": "话出口我就暗道糟了。一六三压着南岸旧码头的印戳，我前个月替药房核对过批号，念得太顺口了。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S19_N23",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N24",
+      "text": "地窖里忽然静得只剩锅炉管里水珠砸地的轻响。夏洛蒂没有立刻接那两片碎纸，而是从琼手里接过煤油灯，往前逼近半步，将灯焰抬到我胸口与手腕之间。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N24",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N25",
+      "text": "「停一下，凯恩。刚才在冷壁炉边，我就想问你了。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N25",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N26",
+      "text": "「这地窖闷得人直冒汗，你进屋摘了帽子，发网也束得一丝不苟，怎么偏偏把这双黑羊皮手套戴得这么死？连翻砖缝都不肯褪下来？」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N26",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N27",
+      "text": "「夏洛蒂，先别急。她右手腕刚才递纸的时候，一直躲着灯影，像是怕蹭着什么旧伤。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N27",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N28",
+      "text": "「旧伤？怕不只是伤吧。一个白教堂药房跑腿的姑娘，怎么一眼就认出南岸码头的仓单编号？SB后头那串素数一六三，全伦敦知道它代表哪条船的人，两只手都数得过来。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N28",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N29",
+      "text": "「把碎纸放桌子上。现在，给我个像样的解释，凯恩。别再拿擦锅底的鬼话糊弄我。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N29",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S19_N30",
+      "text": "煤油灯烤得我右腕发紧。这双羊皮手套绝对不能摘，底下那道酸蚀疤要是亮在夏洛蒂眼皮底下，她顺藤一查就能摸到东区药房。可要硬顶着不开口，今晚这关过不去。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S19_N30",
+      "type": "choice",
+      "source_type": null,
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "c2_practical_deflect",
+          "text": "「手套沾了磷粉，脱了才招祸；仓单是帮货栈抄过的死账。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "deflected_gloves_hazard": true
+          },
+          "next_node_id": "V03_S19_N31A",
+          "source_text": "「手套沾了磷粉，脱了才招祸；仓单是帮货栈抄过的死账。」"
+        },
+        {
+          "choice_id": "c2_counter_leverage",
+          "text": "「福尔摩斯小姐与其审我，不如算算这页纸上明晚要运哪批货。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "counter_leveraged_charlotte": true
+          },
+          "next_node_id": "V03_S19_N31B",
+          "source_text": "「福尔摩斯小姐与其审我，不如算算这页纸上明晚要运哪批货。」"
+        },
+        {
+          "choice_id": "c2_partial_truth",
+          "text": "「南岸仓单我确实见过，右腕也是替人试药烧坏的。就这么多。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "shared_partial_truth": true
+          },
+          "next_node_id": "V03_S19_N31C",
+          "source_text": "「南岸仓单我确实见过，右腕也是替人试药烧坏的。就这么多。」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S19_N31A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N32A",
+      "text": "「福尔摩斯小姐，礼数上我该在屋里摘帽，可没听说哪个规矩逼人徒手摸硫磺渣。刚才我在门边蹭了一手油垢，脱了手套反倒容易蹭在袖口和碎纸上。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N32A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N33A",
+      "text": "「至于那串编码，伦敦南岸码头天天卸货，我早先在药材行替掌柜核过两年运单，见多了SB打头的箱印，哪懂什么素数不素数的。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N33A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N34",
+      "text": "「药材行。你那套说辞滴水不漏，偏偏太整齐了。行，今晚我不扒你手套，省得你说我欺负一个怕沾灰的小姑娘。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N31B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N32B",
+      "text": "「大侦探今晚怎么倒盯上我的手套了？它又长不出脚跑掉，您要是实在好奇，等回伦敦再慢慢查我的底细也不迟。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N32B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N33B",
+      "text": "「眼下碎纸背面还压着半行铅笔字呢，再耗下去，巴里莫尔换完蜡烛回来，咱们仨一块儿被堵在这儿吃酸味？」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N33B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N34",
+      "text": "「你倒是胆大，敢当面跟我讲条件。……算了，先把你手里那半张纸翻过来，别卖关子。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N31C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N33C",
+      "text": "「我没打算装圣人，也懒得跟二位兜圈子。南岸码头的仓单我确实经手过几张，所以认得那个印头；右手腕早年打翻过药瓶，留了难看的旧疤，见不得冷风，也见不得体面人的眼神。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N33C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N32C",
+      "text": "「药水灼的旧疤？我在野战医院见惯了这类皮肉伤，入冬潮气重，确实捂着稳妥些。夏洛蒂，算了吧，人都有不愿掀开的旧账，眼下把北坡那条线查实更要紧。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N32C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N34",
+      "text": "「旧账可以暂且搁一边。梅格，别以为说半句实话就能算完，往后你的手套里藏着什么，又替哪间南岸药房跑过腿，我早晚会弄清楚。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N34",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N35",
+      "text": "我把两片碎纸平摊在油布干净的一角，用镊子尖拨开折痕。纸背果然留着几道浅灰的铅笔小字，字迹急促。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N35",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N36",
+      "text": "「我来看看。写的是‘二十五日夜，雾起，北坡废井’。二十五日就是明晚。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N36",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N37",
+      "text": "「北坡废井？达特穆尔北面只有一个旧锡矿井口，荒了十几年，周围全是沼泽软泥。斯台普顿把南岸运来的白磷和见不得光的器具都藏在那边了。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N37",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N38",
+      "text": "「那可巧了。二位单靠一支左轮和一盏煤油灯，明晚去废井口怕是连路都摸不清。我在南岸药行跟货栈打过交道，认得锡矿井下封箱用的暗扣，也能替你们听清暗巷里的风声。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N38",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N39",
+      "text": "「你要跟我谈结盟？可以。丑话说在前头，出了这道地窖门，你归我调度，不准私下跑格林彭电报站，也不准瞒着我们销毁任何纸片。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N39",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N40",
+      "text": "「成啊，福尔摩斯小姐发话，我照办就是。……不过我也得讨个准话，明晚抓着正主儿以后，那份沾着SB编码的货运底单，得让我先过一遍目。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N40",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N41",
+      "text": "「你惦记那份底单，无非是怕里头牵连你在伦敦认识的旧主顾吧。只要别妨碍抓凶手，底单可以抄给你一份，原件必须留给警方和内务部。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N41",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N41B",
+      "text": "「琼，把原件抄录的事先放下，别急着信苏格兰场。先按这个约定办。梅格，从现在起，咱们三条绳拴在一块儿，谁先松手谁先摔下沼泽。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N41B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N41C",
+      "text": "「行啊，三条绳就三条绳。不过明晚北坡雾大，走大路容易叫庄园马夫撞见。我知道从马厩后头绕过去有条运泥炭的旧车辙，踩着干草甸子能少走一半烂泥地。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N41C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N41D",
+      "text": "「看来你白天在铁门外头晃荡，也不全是装样子，连那条旧泥炭道都没漏掉。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N41D",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N41E",
+      "text": "「不管怎么绕，明天出门都得带足急救纱布和烈酒。白磷一旦溅到衣服上，拿冷水浇不灭，只能拿湿泥闷压，你们俩都给我记牢了。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N41E",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N42",
+      "text": "「记下了，华生医生。您操心操得跟带新兵出操似的，不过这话我爱听——省得真出了岔子，连替我收尸的人都找不着。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N42",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N43",
+      "text": "「那就说定了。福尔摩斯小姐、华生医生请吧，我也好把这截冷蜡烛塞回原处，别叫巴里莫尔明天起疑，坏了咱们等他自投罗网的局。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N43",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S19_N44",
+      "text": "我顺手从油布边缘拾起一小块干透的锡矿泥，悄悄捻碎收进大衣口袋。那泥里夹着细小的银灰云母片，绝不是庄园花园里挖出来的土。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S19_N44",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N45",
+      "text": "「等一下。石阶顶上传来靴跟磕石板的声音，步子沉得紧，绝不是巴里莫尔一个人的脚步。」",
+      "speaker_label": null,
+      "speaker_id": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N45",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N46",
+      "text": "「熄灯！贴着锅炉管后头站。明天傍晚雾一落，咱们就去北坡锡矿井口等他。」",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N46",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S19_N47",
+      "text": "「明白。明晚井口见，顺便看看斯台普顿藏在底下的货箱里，到底装的是哪路好货。」",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S19_N47",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S19_N48",
+      "text": "煤油灯捻灭，地窖眨眼黑透，只剩铜研钵里那抹残余的冷青光还贴着油布发暗。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S19_N48",
+      "type": "thought",
+      "source_type": null,
+      "end_type": "scene_end",
+      "text": "靴声停在铁栅门外头，没再往下走。我隔着大衣兜摸了摸那块捻碎的云母矿泥，指尖发凉。明晚那座废锡矿井口，绝不止斯台普顿一个人等着交货，我得抢在所有人前头，先把南岸原单攥进自己手里。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    }
+  ]
+}

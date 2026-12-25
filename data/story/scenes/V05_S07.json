@@ -1,0 +1,1532 @@
+{
+  "scene_id": "V05_S07",
+  "title": "英国人旅馆的壁炉灰：迈林根山谷的暗手会师",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S07_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S07_N031：1882年5月4日15:10，迈林根英国人旅馆二楼临瀑客室阴雾渐厚，梅格理妥门架上的深灰旧羊毛圆帽与黑羊皮手套，夏洛蒂收起烧剩的登记页与瑞士石灰鞋粉，琼扣紧急救包，三人锚定当晚20:00山雾封桥前查探莱辛巴赫北岸石桥与东坡骡道的内生时限。",
+  "location_id": "loc_meiringen_englischer_hof_room",
+  "meta": {
+    "time": "1882-05-04 14:20-15:10",
+    "location": "瑞士·迈林根英国人旅馆二楼临瀑客室（室内）",
+    "location_id": "loc_meiringen_englischer_hof_room",
+    "bg_asset_id": "BG_MEIRINGEN_HOTEL_ROOM_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "bgm_meiringen_valley_mist",
+    "hat_state_log": {
+      "char_mc": "入室后摘下深灰旧羊毛圆帽挂于门边木架，以黑缎发网与素色发簪兜紧暗赤铜长发，全程黑羊皮长手套严遮右腕旧疤",
+      "char_charlotte": "室内免帽，猎鹿帽搁于墙边行囊上",
+      "char_joan": "室内免帽，栗发挽成利落低髻"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S07_01",
+      "glossary_id": "GL_V05_HEARTH_REGISTER_PAGE",
+      "term": "炉灰残页登记副联",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S07_N010",
+      "short_def": "英国人旅馆被烧去姓名栏的登记页副联，留有法文行李件数记录与带勾七字的习惯笔势，炭灰冷却已逾十二小时。",
+      "protagonist_note": "连烧纸都急着没扫干净炉沿，朱迪丝昨晚走得比想的还要匆忙。"
+    },
+    {
+      "tooltip_id": "TT_V05_S07_02",
+      "glossary_id": "GL_V05_SWISS_LIME_POWDER",
+      "term": "瑞士石灰鞋粉",
+      "category": "环境线索",
+      "unlock_node_id": "V05_S07_N012",
+      "short_def": "混有骡粪与潮苔的灰白色石灰碎粉，仅见于迈林根通往莱辛巴赫瀑顶的东坡骡道。",
+      "protagonist_note": "靴子踩过哪里，灰就跟到哪里，再体面的客也赖不掉。"
+    },
+    {
+      "tooltip_id": "TT_V05_S07_03",
+      "glossary_id": "GL_V05_WAX_RUBBING_157",
+      "term": "一五七号红火漆边印拓痕",
+      "category": "核心信物",
+      "unlock_node_id": "V05_S07_N014",
+      "short_def": "梅格于五月二日夜在多佛港西堤暗栈自加铅黑金箱箱耳拓下的半枚红火漆边印，边齿带两道细缺口。",
+      "protagonist_note": "这半张纸能跟巴塞尔的账咬上，不到最后关头不能全亮。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S07_N001",
+      "type": "narration",
+      "text": "一八八二年五月四日，星期四，午后两点二十分。瑞士迈林根，英国人旅馆二楼临瀑客室。阴云压在山谷半腰，莱辛巴赫瀑布闷沉的水声隔着木窗棂传进屋里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S07_N002"
+    },
+    {
+      "node_id": "V05_S07_N002",
+      "type": "action",
+      "text": "我反手合上门板，拨下黄铜插销，摘下头顶那顶深灰旧羊毛圆帽挂上门边木架。暗赤铜长发早就拿黑缎发网和素色发簪兜紧了，半缕也没散下来。黑羊皮长手套依然严严贴着手背，把右腕内侧的旧疤遮得结结实实。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N003"
+    },
+    {
+      "node_id": "V05_S07_N003",
+      "type": "action",
+      "text": "屋里没生火，冷壁炉里堆着一层发灰的木炭渣。夏洛蒂·福尔摩斯脱了帽子，猎鹿帽随意搁在墙边行囊上，她正半蹲在炉石前，用黄铜火钳一点点拨开凉透的灰。琼·华生也免了帽，栗发挽成利落的低髻，立在窗台旁收着绷带和棕色药瓶，右手时不时往左肩轻搭一下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N004"
+    },
+    {
+      "node_id": "V05_S07_N004",
+      "type": "dialogue",
+      "text": "「总算到了。从多佛渡海再转巴黎和巴塞尔，将近四十个钟头，一路上没碰上麻烦吧？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N005"
+    },
+    {
+      "node_id": "V05_S07_N005",
+      "type": "dialogue",
+      "text": "「多谢华生医生惦记。船晃得厉害，好在没把早饭全还给海峡。您左肩看着比站台那会儿还僵，山里潮气钻骨头？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N006"
+    },
+    {
+      "node_id": "V05_S07_N006",
+      "type": "dialogue",
+      "text": "「老毛病，敷过热布就强些。你那双黑手套别一直闷着，刚才提箱子的时候，我瞧你右腕避着劲儿呢。屋里有温水，等会儿洗一把再擦点药膏。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N007"
+    },
+    {
+      "node_id": "V05_S07_N007",
+      "type": "dialogue",
+      "text": "「捂着暖和。福尔摩斯小姐，扒拉半天炉灰，能翻出英镑吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N008"
+    },
+    {
+      "node_id": "V05_S07_N008",
+      "type": "dialogue",
+      "text": "「少贫嘴，过来。窗关紧。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N009"
+    },
+    {
+      "node_id": "V05_S07_N009",
+      "type": "action",
+      "text": "我放轻脚步凑到炉边蹲下。火钳夹着半张焦黄卷边的硬纸，右上角烧掉了大半，剩下来的横格纹路和铅笔字迹还算清楚。旁边一张折平的油纸上，拢着一撮发潮发白的细粉。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N010"
+    },
+    {
+      "node_id": "V05_S07_N010",
+      "type": "dialogue",
+      "text": "「旅馆登记副联。姓名栏撕了，可这行法文行李件数带勾的七字，跟先前截获的梅费尔账页抄单如出一辙，是朱迪丝的笔势。炭灰冷了四五个钟头，天刚亮那会儿烧的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N011"
+    },
+    {
+      "node_id": "V05_S07_N011",
+      "type": "dialogue",
+      "text": "「今早才到？旁边那撮白粉又是什么，墙灰？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N012"
+    },
+    {
+      "node_id": "V05_S07_N012",
+      "type": "dialogue",
+      "text": "「瑞士石灰粉，混着骡粪和潮苔。迈林根只有通往瀑顶的东坡骡道铺这种碎石。沾在炉沿铁挡板内侧，是靴跟蹭的。今早有人从骡道下来，进屋烧了登记副联。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N013"
+    },
+    {
+      "node_id": "V05_S07_N013",
+      "type": "dialogue",
+      "text": "「我午饭前去后院打热水，正好听见马房伙计嘀咕。今早七点刚过，来了位法语口音的女客，直接付了一周的价钱，把通往瀑顶的三匹骡子全包了，谁来问都不借。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N014"
+    },
+    {
+      "node_id": "V05_S07_N014",
+      "type": "thought",
+      "text": "（今早天刚亮朱迪丝就进了迈林根，还提前锁死了东坡骡道。我内袋同时压着多佛西堤的通行笺和一五七号红火漆边印拓痕，两位体面人正盯着炉灰等我摊牌，绝不能一口气全交出去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S07_N015"
+    },
+    {
+      "node_id": "V05_S07_N015",
+      "type": "dialogue",
+      "text": "「巴塞尔转车时，我收到伦敦外线发来的加急短电，说你五月二号在多佛西堤停了一夜。别躲，掏出来吧——你兜里带了什么过海的筹码？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1"
+    },
+    {
+      "node_id": "V05_S07_C1_A1",
+      "type": "action",
+      "text": "我只从内袋里抽出那张压过海水潮气的硬纸通行笺，轻轻推到油纸旁边，手指头把折起的一五七号火漆拓痕按死在夹层里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_C1_A2"
+    },
+    {
+      "node_id": "V05_S07_C1_A2",
+      "type": "dialogue",
+      "text": "「给您，多佛西堤出来的通行笺。背面盖着加来煤仓的暗印，凭这张纸，在山谷里找船雇骡都好说话。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_A3"
+    },
+    {
+      "node_id": "V05_S07_C1_A3",
+      "type": "dialogue",
+      "text": "「防潮桐油印泥，白厅走加来的暗线手笔。你按着夹层太熟了，里头还藏着别的？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_A4"
+    },
+    {
+      "node_id": "V05_S07_C1_A4",
+      "type": "dialogue",
+      "text": "「总得留张当票防身吧？全掏空了，明天我拿什么吃饭？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N016"
+    },
+    {
+      "node_id": "V05_S07_C1_B1",
+      "type": "action",
+      "text": "我把折成方块的薄棉纸拈出来摊平在木板上，边角压着半枚发暗的一五七号红火漆边印拓痕，那张通行笺则稳稳留在贴胸暗袋里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_C1_B2"
+    },
+    {
+      "node_id": "V05_S07_C1_B2",
+      "type": "dialogue",
+      "text": "「通行笺让海风洇糊了，早扔进海峡。倒是从多佛旧灯房那只加铅黑金箱的硬蜡封耳上压了半枚红火漆拓痕，您跟炉灰残页对一对？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_B3"
+    },
+    {
+      "node_id": "V05_S07_C1_B3",
+      "type": "dialogue",
+      "text": "「一五七号。边齿两道细缺口，跟伦敦南岸那批加铅箱的旧拓样严丝合缝。能从箱耳上压下这道印子，你冒的险不小。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_B4"
+    },
+    {
+      "node_id": "V05_S07_C1_B4",
+      "type": "dialogue",
+      "text": "「真扔了通行笺，巴塞尔海关那道关口怎么过得这么利索？行了，你不肯提伦敦那头暗线，我也不逼你，先把眼前顾好。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N016"
+    },
+    {
+      "node_id": "V05_S07_C1_C1",
+      "type": "action",
+      "text": "我把通行笺和薄棉纸各抽出一指宽的边角，在两人眼皮子底下晃了一下，随即收拢进掌心，压在膝盖上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_C1_C2"
+    },
+    {
+      "node_id": "V05_S07_C1_C2",
+      "type": "dialogue",
+      "text": "「急什么？通行笺和红火漆拓痕都在这儿，可买卖讲究两头见货。福尔摩斯小姐，先把残页和白粉的底数亮出来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_C3"
+    },
+    {
+      "node_id": "V05_S07_C1_C3",
+      "type": "dialogue",
+      "text": "「还跟我讨价还价。看吧，背面还有擦花的房号二字。先说好，进山谷前谁也别先掀桌，朱迪丝就在附近。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C1_C4"
+    },
+    {
+      "node_id": "V05_S07_C1_C4",
+      "type": "dialogue",
+      "text": "「爽快。我惜命，紧要关头不会拆您的台。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N016"
+    },
+    {
+      "node_id": "V05_S07_N016",
+      "type": "narration",
+      "text": "走廊外头木地板忽然吱呀响了一声，跟着是瓷壶盖轻碰铜盘的细碎声响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S07_N017"
+    },
+    {
+      "node_id": "V05_S07_N017",
+      "type": "action",
+      "text": "夏洛蒂抬手朝门板一指，迅速把火钳与焦纸塞进炉石底下的阴影里。我顺手把摊开的纸片抄回袖袋，起身将门边木架上的圆帽往里推了推，蹲下透过门底窄缝瞧向外头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N018"
+    },
+    {
+      "node_id": "V05_S07_N018",
+      "type": "thought",
+      "text": "（一双擦得锃亮的硬皮男鞋停在门槛外头，站了足有三秒才往楼梯口退。刚才办入住时，我瞅见前台管事操着法语口音，手边铜压尺下压着份电报草稿。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S07_N019"
+    },
+    {
+      "node_id": "V05_S07_N019",
+      "type": "dialogue",
+      "text": "「是前台那个管事。刚才他上二楼巡了两回，借口问我们要不要加毯子，眼睛一直往床底下和行囊上溜。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N020"
+    },
+    {
+      "node_id": "V05_S07_N020",
+      "type": "dialogue",
+      "text": "「难怪。朱迪丝今早连东坡骡道都能一口气包下，塞几张法郎买通前台管事再顺手不过。屋里刚凑齐三个人，楼下八成已经在猜我的来头了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N021"
+    },
+    {
+      "node_id": "V05_S07_N021",
+      "type": "dialogue",
+      "text": "「留他在走廊听墙根，今晚谁也别想安生上山。天黑前必须按住这双眼线，再把北岸石桥和东坡骡道摸清。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N022"
+    },
+    {
+      "node_id": "V05_S07_N022",
+      "type": "dialogue",
+      "text": "「我带了医药包和旅行证件，必要时能出面应付。不过瀑布那边的石路湿滑得很，天一擦黑风就大，咱们不能三个人挤成一团往里撞。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N023"
+    },
+    {
+      "node_id": "V05_S07_N023",
+      "type": "dialogue",
+      "text": "「正合我意。福尔摩斯小姐，怎么分派，您挑个顺手的活给我。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2"
+    },
+    {
+      "node_id": "V05_S07_C2_A1",
+      "type": "dialogue",
+      "text": "「我去会会那位管事。扮个从巴黎来找表姐的小药贩，跟他磨一磨房费和账单，把他按死在柜台后头。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_A2"
+    },
+    {
+      "node_id": "V05_S07_C2_A2",
+      "type": "dialogue",
+      "text": "「一个人去前台太冒失了。他要真往电报房跑，你别硬拦，记住他发报的钟点就赶紧退回后院来。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_A3"
+    },
+    {
+      "node_id": "V05_S07_C2_A3",
+      "type": "dialogue",
+      "text": "「准了。你拖半个钟头，我拿外套和台灯搭个影子，天擦黑我带琼从后窗木梯下楼，直奔北岸石桥。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_A4"
+    },
+    {
+      "node_id": "V05_S07_C2_A4",
+      "type": "dialogue",
+      "text": "「成交。影子戏您演着，我这就下楼缠住他。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N024"
+    },
+    {
+      "node_id": "V05_S07_C2_B1",
+      "type": "dialogue",
+      "text": "「华生医生，您这身正经军医的架势最管用。拿药瓶去柜台报备，说水土硬要煮沸的山泉，顺带问问后厨和马房的规矩，他不敢慢待您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_B2"
+    },
+    {
+      "node_id": "V05_S07_C2_B2",
+      "type": "dialogue",
+      "text": "「倒是个实在法子。我把前台的人叫去厨房看锅，能拖出二十分钟。不过山路险，夏洛蒂，你千万盯紧梅格的脚下，别让她乱跑。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_B3"
+    },
+    {
+      "node_id": "V05_S07_C2_B3",
+      "type": "dialogue",
+      "text": "「有分寸。走我前头三步，别乱碰东西。她眼神尖，踩石灰印比带壮汉强，八点前撤回。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_B4"
+    },
+    {
+      "node_id": "V05_S07_C2_B4",
+      "type": "dialogue",
+      "text": "「谢医生替我们出头。放心，绝不给大侦探拖后腿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N024"
+    },
+    {
+      "node_id": "V05_S07_C2_C1",
+      "type": "dialogue",
+      "text": "「他爱翻客室，咱们就成全他。撕半张草纸写个假钟点扔在灰盆里，说今晚九点在西边旧教堂碰头，他一准急着报信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_C2"
+    },
+    {
+      "node_id": "V05_S07_C2_C2",
+      "type": "dialogue",
+      "text": "「老把戏，眼下够用。等他离柜去递信，我守北岸桥头，琼盯旅馆后门马房，你卡住东坡骡道岔口。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_C3"
+    },
+    {
+      "node_id": "V05_S07_C2_C3",
+      "type": "dialogue",
+      "text": "「分头行动就得定好退路。要是听到瀑布那头有马蹄声不对，立刻按三短一长吹口哨，谁也不许单独追进林子。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_C2_C4"
+    },
+    {
+      "node_id": "V05_S07_C2_C4",
+      "type": "dialogue",
+      "text": "「三短一长，记牢了。东区巷子里练出来的脚程，误不了事。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N024"
+    },
+    {
+      "node_id": "V05_S07_N024",
+      "type": "narration",
+      "text": "楼下大堂的摆钟敲过三点，浑浊的山风撞上窗玻璃，把檐角的雨珠吹得四下乱溅。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S07_N025"
+    },
+    {
+      "node_id": "V05_S07_N025",
+      "type": "action",
+      "text": "夏洛蒂把烧剩的登记页和那撮瑞士石灰粉仔细包进两层防潮油纸，塞进灰呢外套的内袋。琼则扣紧医药包的铜扣，顺手递给我一支干布卷。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N026"
+    },
+    {
+      "node_id": "V05_S07_N026",
+      "type": "dialogue",
+      "text": "「拿好。晚上瀑布边水雾大，青苔滑得很，别只顾着抬头看人。右腕子要是不舒坦，随时喊我一声，别硬扛。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N027"
+    },
+    {
+      "node_id": "V05_S07_N027",
+      "type": "dialogue",
+      "text": "「知道了，您下楼梯慢点，别叫左肩受凉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N028"
+    },
+    {
+      "node_id": "V05_S07_N028",
+      "type": "dialogue",
+      "text": "「听好，天黑前最后半班骡队会从东坡下来。八点山雾彻底封住北岸石桥前，必须摸清朱迪丝的暗哨。迟一刻，明早主动权就在她手里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S07_N029"
+    },
+    {
+      "node_id": "V05_S07_N029",
+      "type": "action",
+      "text": "我走到门边木架旁，指尖理了理那顶深灰旧羊毛圆帽的帽檐，确认黑缎发网把暗赤铜长发兜得紧实稳妥，又将黑羊皮长手套的腕口往下拉了拉。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S07_N030"
+    },
+    {
+      "node_id": "V05_S07_N030",
+      "type": "thought",
+      "text": "（离八点只剩不到五个钟头。楼下管事的皮鞋刚退下楼梯，东坡骡道还封在雾里，今晚谁先迈出旅馆大门，谁就先撞上朱迪丝布的眼线。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S07_N031"
+    },
+    {
+      "node_id": "V05_S07_N031",
+      "type": "narration",
+      "text": "一八八二年五月四日，午后三点十分。莱辛巴赫山谷的雨雾沉沉压上窗棂，客室灯芯未点，我按紧门架上的旧羊毛圆帽准备动身，夏洛蒂与琼各自扣紧随身物件，走廊外隐约又响起楼下铜铃。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S07_C1",
+      "prompt": "夏洛蒂的目光落在我大衣暗袋上，琼也停住了手里的药瓶。我决定先亮出哪一份筹码，又压下哪一条暗线：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S07_C1_A",
+          "text": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_SHOW_DVR_PASS_HIDE_WAX",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_A1",
+          "label": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。",
+          "source_text": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。"
+        },
+        {
+          "choice_id": "V05_S07_C1_B",
+          "text": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_SHOW_WAX_HIDE_IRENE",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_B1",
+          "label": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。",
+          "source_text": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。"
+        },
+        {
+          "choice_id": "V05_S07_C1_C",
+          "text": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_HALF_SHOW_DEMAND_ASH",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_C1",
+          "label": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。",
+          "source_text": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。"
+        }
+      ],
+      "choice_group": "V05_S07_C1"
+    },
+    {
+      "node_id": "V05_S07_C2",
+      "prompt": "楼下隐约传来管事走远后的铜铃响。我得立刻决定怎么反制前台眼线，并分派今晚去北岸石桥和骡道的差事：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S07_C2_A",
+          "text": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_MC_DECOY_FRONT_DESK",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_A1",
+          "label": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。",
+          "source_text": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。"
+        },
+        {
+          "choice_id": "V05_S07_C2_B",
+          "text": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_JOAN_COVER_PAIR_SCOUT",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_B1",
+          "label": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。",
+          "source_text": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。"
+        },
+        {
+          "choice_id": "V05_S07_C2_C",
+          "text": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_FAKE_NOTE_BAIT_DESK",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_C1",
+          "label": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。",
+          "source_text": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。"
+        }
+      ],
+      "choice_group": "V05_S07_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S07_N001",
+      "type": "narration",
+      "next_node_id": "V05_S07_N002",
+      "text": "一八八二年五月四日，星期四，午后两点二十分。瑞士迈林根，英国人旅馆二楼临瀑客室。阴云压在山谷半腰，莱辛巴赫瀑布闷沉的水声隔着木窗棂传进屋里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S07_N002",
+      "type": "action",
+      "next_node_id": "V05_S07_N003",
+      "text": "我反手合上门板，拨下黄铜插销，摘下头顶那顶深灰旧羊毛圆帽挂上门边木架。暗赤铜长发早就拿黑缎发网和素色发簪兜紧了，半缕也没散下来。黑羊皮长手套依然严严贴着手背，把右腕内侧的旧疤遮得结结实实。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N003",
+      "type": "action",
+      "next_node_id": "V05_S07_N004",
+      "text": "屋里没生火，冷壁炉里堆着一层发灰的木炭渣。夏洛蒂·福尔摩斯脱了帽子，猎鹿帽随意搁在墙边行囊上，她正半蹲在炉石前，用黄铜火钳一点点拨开凉透的灰。琼·华生也免了帽，栗发挽成利落的低髻，立在窗台旁收着绷带和棕色药瓶，右手时不时往左肩轻搭一下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N004",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N005",
+      "text": "「总算到了。从多佛渡海再转巴黎和巴塞尔，将近四十个钟头，一路上没碰上麻烦吧？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N006",
+      "text": "「多谢华生医生惦记。船晃得厉害，好在没把早饭全还给海峡。您左肩看着比站台那会儿还僵，山里潮气钻骨头？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N007",
+      "text": "「老毛病，敷过热布就强些。你那双黑手套别一直闷着，刚才提箱子的时候，我瞧你右腕避着劲儿呢。屋里有温水，等会儿洗一把再擦点药膏。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N008",
+      "text": "「捂着暖和。福尔摩斯小姐，扒拉半天炉灰，能翻出英镑吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N008",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N009",
+      "text": "「少贫嘴，过来。窗关紧。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N009",
+      "type": "action",
+      "next_node_id": "V05_S07_N010",
+      "text": "我放轻脚步凑到炉边蹲下。火钳夹着半张焦黄卷边的硬纸，右上角烧掉了大半，剩下来的横格纹路和铅笔字迹还算清楚。旁边一张折平的油纸上，拢着一撮发潮发白的细粉。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N011",
+      "text": "「旅馆登记副联。姓名栏撕了，可这行法文行李件数带勾的七字，跟先前截获的梅费尔账页抄单如出一辙，是朱迪丝的笔势。炭灰冷了四五个钟头，天刚亮那会儿烧的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N011",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N012",
+      "text": "「今早才到？旁边那撮白粉又是什么，墙灰？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N013",
+      "text": "「瑞士石灰粉，混着骡粪和潮苔。迈林根只有通往瀑顶的东坡骡道铺这种碎石。沾在炉沿铁挡板内侧，是靴跟蹭的。今早有人从骡道下来，进屋烧了登记副联。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N014",
+      "text": "「我午饭前去后院打热水，正好听见马房伙计嘀咕。今早七点刚过，来了位法语口音的女客，直接付了一周的价钱，把通往瀑顶的三匹骡子全包了，谁来问都不借。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N014",
+      "type": "thought",
+      "next_node_id": "V05_S07_N015",
+      "text": "（今早天刚亮朱迪丝就进了迈林根，还提前锁死了东坡骡道。我内袋同时压着多佛西堤的通行笺和一五七号红火漆边印拓痕，两位体面人正盯着炉灰等我摊牌，绝不能一口气全交出去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S07_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1",
+      "text": "「巴塞尔转车时，我收到伦敦外线发来的加急短电，说你五月二号在多佛西堤停了一夜。别躲，掏出来吧——你兜里带了什么过海的筹码？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂的目光落在我大衣暗袋上，琼也停住了手里的药瓶。我决定先亮出哪一份筹码，又压下哪一条暗线：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S07_C1_A",
+          "text": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_SHOW_DVR_PASS_HIDE_WAX",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_A1",
+          "label": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。",
+          "source_text": "亮出多佛西堤通行笺，把一五七号红火漆边印拓痕留着不动。"
+        },
+        {
+          "choice_id": "V05_S07_C1_B",
+          "text": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_SHOW_WAX_HIDE_IRENE",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_B1",
+          "label": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。",
+          "source_text": "摊开一五七号红火漆边印拓痕，隐下通行笺背后的接应暗记。"
+        },
+        {
+          "choice_id": "V05_S07_C1_C",
+          "text": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_HALF_SHOW_DEMAND_ASH",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C1_C1",
+          "label": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。",
+          "source_text": "两样都只露半角，逼夏洛蒂先把壁炉残页和石灰粉的底稿交出来对账。"
+        }
+      ],
+      "choice_group": "V05_S07_C1"
+    },
+    {
+      "node_id": "V05_S07_C1_A1",
+      "type": "action",
+      "next_node_id": "V05_S07_C1_A2",
+      "text": "我只从内袋里抽出那张压过海水潮气的硬纸通行笺，轻轻推到油纸旁边，手指头把折起的一五七号火漆拓痕按死在夹层里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_A3",
+      "text": "「给您，多佛西堤出来的通行笺。背面盖着加来煤仓的暗印，凭这张纸，在山谷里找船雇骡都好说话。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_A4",
+      "text": "「防潮桐油印泥，白厅走加来的暗线手笔。你按着夹层太熟了，里头还藏着别的？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N016",
+      "text": "「总得留张当票防身吧？全掏空了，明天我拿什么吃饭？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_B1",
+      "type": "action",
+      "next_node_id": "V05_S07_C1_B2",
+      "text": "我把折成方块的薄棉纸拈出来摊平在木板上，边角压着半枚发暗的一五七号红火漆边印拓痕，那张通行笺则稳稳留在贴胸暗袋里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_B3",
+      "text": "「通行笺让海风洇糊了，早扔进海峡。倒是从多佛旧灯房那只加铅黑金箱的硬蜡封耳上压了半枚红火漆拓痕，您跟炉灰残页对一对？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_B4",
+      "text": "「一五七号。边齿两道细缺口，跟伦敦南岸那批加铅箱的旧拓样严丝合缝。能从箱耳上压下这道印子，你冒的险不小。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N016",
+      "text": "「真扔了通行笺，巴塞尔海关那道关口怎么过得这么利索？行了，你不肯提伦敦那头暗线，我也不逼你，先把眼前顾好。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_C1",
+      "type": "action",
+      "next_node_id": "V05_S07_C1_C2",
+      "text": "我把通行笺和薄棉纸各抽出一指宽的边角，在两人眼皮子底下晃了一下，随即收拢进掌心，压在膝盖上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_C3",
+      "text": "「急什么？通行笺和红火漆拓痕都在这儿，可买卖讲究两头见货。福尔摩斯小姐，先把残页和白粉的底数亮出来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C1_C4",
+      "text": "「还跟我讨价还价。看吧，背面还有擦花的房号二字。先说好，进山谷前谁也别先掀桌，朱迪丝就在附近。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N016",
+      "text": "「爽快。我惜命，紧要关头不会拆您的台。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N016",
+      "type": "narration",
+      "next_node_id": "V05_S07_N017",
+      "text": "走廊外头木地板忽然吱呀响了一声，跟着是瓷壶盖轻碰铜盘的细碎声响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S07_N017",
+      "type": "action",
+      "next_node_id": "V05_S07_N018",
+      "text": "夏洛蒂抬手朝门板一指，迅速把火钳与焦纸塞进炉石底下的阴影里。我顺手把摊开的纸片抄回袖袋，起身将门边木架上的圆帽往里推了推，蹲下透过门底窄缝瞧向外头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N018",
+      "type": "thought",
+      "next_node_id": "V05_S07_N019",
+      "text": "（一双擦得锃亮的硬皮男鞋停在门槛外头，站了足有三秒才往楼梯口退。刚才办入住时，我瞅见前台管事操着法语口音，手边铜压尺下压着份电报草稿。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S07_N019",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N020",
+      "text": "「是前台那个管事。刚才他上二楼巡了两回，借口问我们要不要加毯子，眼睛一直往床底下和行囊上溜。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N020",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N021",
+      "text": "「难怪。朱迪丝今早连东坡骡道都能一口气包下，塞几张法郎买通前台管事再顺手不过。屋里刚凑齐三个人，楼下八成已经在猜我的来头了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N022",
+      "text": "「留他在走廊听墙根，今晚谁也别想安生上山。天黑前必须按住这双眼线，再把北岸石桥和东坡骡道摸清。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N023",
+      "text": "「我带了医药包和旅行证件，必要时能出面应付。不过瀑布那边的石路湿滑得很，天一擦黑风就大，咱们不能三个人挤成一团往里撞。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2",
+      "text": "「正合我意。福尔摩斯小姐，怎么分派，您挑个顺手的活给我。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2",
+      "type": "choice",
+      "prompt": "楼下隐约传来管事走远后的铜铃响。我得立刻决定怎么反制前台眼线，并分派今晚去北岸石桥和骡道的差事：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S07_C2_A",
+          "text": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_MC_DECOY_FRONT_DESK",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_A1",
+          "label": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。",
+          "source_text": "我下楼套话稳住前台，夏洛蒂与琼留室布假灯影、傍晚绕后坡探北岸石桥。"
+        },
+        {
+          "choice_id": "V05_S07_C2_B",
+          "text": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_JOAN_COVER_PAIR_SCOUT",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_B1",
+          "label": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。",
+          "source_text": "请琼以军医名义借口查验饮水和药材支开眼线，我陪夏洛蒂趁晚雾摸上骡道。"
+        },
+        {
+          "choice_id": "V05_S07_C2_C",
+          "text": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "key": "FL_V05_S07_FAKE_NOTE_BAIT_DESK",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S07_C2_C1",
+          "label": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。",
+          "source_text": "在冷炉边留一张假便条钓前台报信，三人分头卡死旅馆后门、桥头和骡道岔口。"
+        }
+      ],
+      "choice_group": "V05_S07_C2"
+    },
+    {
+      "node_id": "V05_S07_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_A2",
+      "text": "「我去会会那位管事。扮个从巴黎来找表姐的小药贩，跟他磨一磨房费和账单，把他按死在柜台后头。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_A3",
+      "text": "「一个人去前台太冒失了。他要真往电报房跑，你别硬拦，记住他发报的钟点就赶紧退回后院来。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_A4",
+      "text": "「准了。你拖半个钟头，我拿外套和台灯搭个影子，天擦黑我带琼从后窗木梯下楼，直奔北岸石桥。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N024",
+      "text": "「成交。影子戏您演着，我这就下楼缠住他。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_B2",
+      "text": "「华生医生，您这身正经军医的架势最管用。拿药瓶去柜台报备，说水土硬要煮沸的山泉，顺带问问后厨和马房的规矩，他不敢慢待您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_B3",
+      "text": "「倒是个实在法子。我把前台的人叫去厨房看锅，能拖出二十分钟。不过山路险，夏洛蒂，你千万盯紧梅格的脚下，别让她乱跑。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_B4",
+      "text": "「有分寸。走我前头三步，别乱碰东西。她眼神尖，踩石灰印比带壮汉强，八点前撤回。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N024",
+      "text": "「谢医生替我们出头。放心，绝不给大侦探拖后腿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_C2",
+      "text": "「他爱翻客室，咱们就成全他。撕半张草纸写个假钟点扔在灰盆里，说今晚九点在西边旧教堂碰头，他一准急着报信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_C3",
+      "text": "「老把戏，眼下够用。等他离柜去递信，我守北岸桥头，琼盯旅馆后门马房，你卡住东坡骡道岔口。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_C2_C4",
+      "text": "「分头行动就得定好退路。要是听到瀑布那头有马蹄声不对，立刻按三短一长吹口哨，谁也不许单独追进林子。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N024",
+      "text": "「三短一长，记牢了。东区巷子里练出来的脚程，误不了事。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N024",
+      "type": "narration",
+      "next_node_id": "V05_S07_N025",
+      "text": "楼下大堂的摆钟敲过三点，浑浊的山风撞上窗玻璃，把檐角的雨珠吹得四下乱溅。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S07_N025",
+      "type": "action",
+      "next_node_id": "V05_S07_N026",
+      "text": "夏洛蒂把烧剩的登记页和那撮瑞士石灰粉仔细包进两层防潮油纸，塞进灰呢外套的内袋。琼则扣紧医药包的铜扣，顺手递给我一支干布卷。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N026",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N027",
+      "text": "「拿好。晚上瀑布边水雾大，青苔滑得很，别只顾着抬头看人。右腕子要是不舒坦，随时喊我一声，别硬扛。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N028",
+      "text": "「知道了，您下楼梯慢点，别叫左肩受凉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S07_N029",
+      "text": "「听好，天黑前最后半班骡队会从东坡下来。八点山雾彻底封住北岸石桥前，必须摸清朱迪丝的暗哨。迟一刻，明早主动权就在她手里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S07_N029",
+      "type": "action",
+      "next_node_id": "V05_S07_N030",
+      "text": "我走到门边木架旁，指尖理了理那顶深灰旧羊毛圆帽的帽檐，确认黑缎发网把暗赤铜长发兜得紧实稳妥，又将黑羊皮长手套的腕口往下拉了拉。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S07_N030",
+      "type": "thought",
+      "next_node_id": "V05_S07_N031",
+      "text": "（离八点只剩不到五个钟头。楼下管事的皮鞋刚退下楼梯，东坡骡道还封在雾里，今晚谁先迈出旅馆大门，谁就先撞上朱迪丝布的眼线。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S07_N031",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "一八八二年五月四日，午后三点十分。莱辛巴赫山谷的雨雾沉沉压上窗棂，客室灯芯未点，我按紧门架上的旧羊毛圆帽准备动身，夏洛蒂与琼各自扣紧随身物件，走廊外隐约又响起楼下铜铃。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

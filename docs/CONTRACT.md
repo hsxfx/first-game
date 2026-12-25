@@ -12,17 +12,19 @@
 | `data/story/scenes/<scene_id>.json` | 剧本 | 已放行场次。可以是转换后的运行时 JSON，也可以是 Drive 上的 schema 4.4。正文不改 |
 | `data/story/index.json` | 运行时 | 没有 `manifest.json` 时的后备清单 |
 | `data/world/play.json` | 运行时先放一版，场景可改站位 | 地图、出生点、可交谈的人、出口 |
-| `assets/maps/<map_id>.glb` | 场景 | 可选。有文件就加载，没有就用程序白盒 |
-| `assets/chars/<char_id>.glb` | 场景 | 可选。有文件就加载，没有就用胶囊占位 |
-| `assets/manifest.json` | 场景 | 每个提交进仓库的模型：`path`、许可、来源。运行时只加载这里列出的 GLB |
+| `assets/maps/<file>.glb` | 场景 | 可选。清单列出且运行时地图 id 对得上就加载，没有就用程序白盒 |
+| `assets/characters/<char_id>.glb` | 场景 | 可选。有文件就加载，没有就用胶囊占位。旧路径 `assets/chars/` 仍可作后备 |
+| `assets/manifest.json` | 场景 | 每个提交进仓库的模型：`path` 或 `files`、许可、来源。运行时只加载这里列出的 GLB |
 
-`<scene_id>` 用剧本里的 id，例如 `V01_S01`。`<map_id>` 目前是 `whitechapel`、`baker_221b`。`<char_id>` 用剧本人物 id：`char_mc`、`char_npc_harold`、`char_joan`、`char_charlotte`。
+`<scene_id>` 用剧本里的 id，例如 `V01_S01`。`<map_id>`：白教堂是 `whitechapel`，日间 221B 是 `baker_221b`，其余地图用该场 `location_id` 去掉 `LOC_` 后的小写。不同的 `location_id` 不合并。`<char_id>` 用剧本人物 id。
 
 `assets/manifest.json` 的每一项至少包含：
 
 ```json
-{ "id": "map_whitechapel", "path": "assets/maps/whitechapel.glb", "license": "CC0-1.0", "source": "作者或来源页" }
+{ "id": "LOC_whitechapel_apothecary", "files": ["assets/maps/whitechapel_apothecary.glb"], "license": "MIT", "source": "作者或来源页" }
 ```
+
+白教堂对应 `whitechapel`，日间和夜间 221B 都读 `baker_street_221b.glb`，苏格兰场外围读 `scotland_yard.glb`，克勒肯维尔茶棚读 `clerkenwell_teashed.glb`。其余已提交的 V01 地图按文件名加载。苏格兰场档案室、证物廊等没有对应 GLB 的地点继续用程序白盒。
 
 ## 场次 JSON
 
@@ -90,7 +92,8 @@
 
 - `talk[].scene_id` 或 `talk[].scenes[].id` 必须能在已放入的场次文件里找到。同一个人可以按顺序列出多场：先播尚未完成、且 `requires_scene` 已完成的那一场。
 - 靠近 `radius` 内按交谈键，播放该场。一场只在尚未完成时开新对白；完成后仍可再读，不再改已写下的旗标，除非玩家重新选了另一项。
-- `exits[].requires_scene` 表示该场已经走到 `scene_end` 才能过去。
+- `exit_pad` 是离开这块地图的位置。站在垫上按交谈键离开：只有一个已解锁去处时直接过去，有多个时列出目的地。按钮文字用目的地第一场的 `location`。
+- `exits[].requires_scene` 表示该场已经走到 `scene_end` 才能去这个 `to_map`。
 - 场景同事改坐标时，只改 `play.json` 里的数字，并保持 `char_id`、`scene_id`、`map` id 不变。若提交了 GLB，模型原点与这些坐标同一套米制。
 
 ## 存档

@@ -1,0 +1,1356 @@
+{
+  "scene_id": "V03_S13",
+  "title": "旧铁门与湿泥脚印：巴斯克维尔庄园后院的邮袋截留",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S13_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S13_N42：1882年2月18日17:05，梅格戴严深灰旧羊毛圆帽与黑羊皮长手套，与夏洛蒂、琼达成邮袋残页交易分工，旧铁门外宽跟靴印被浑水逐渐抹平。",
+  "location_id": "LOC_baskerville_backyard_gate",
+  "meta": {
+    "time": "1882年2月18日（星期六）16:10–17:05",
+    "location": "巴斯克维尔庄园后院排水沟与旧铁门（室外）",
+    "location_id": "LOC_baskerville_backyard_gate",
+    "bg_asset_id": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S13_01",
+      "term": "埃克塞特邮袋油布残页",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S13_N04",
+      "short_def": "在巴斯克维尔庄园后院排水沟松动石板下截获的防水油布残片，带有齐整刃口割痕及二月十六日埃克塞特旧邮戳。",
+      "protagonist_note": "邮差绝不会拿刀自己划开邮袋，这东西分明是有人截留后仓促塞进沟底的。"
+    },
+    {
+      "tooltip_id": "TT_V03_S13_02",
+      "term": "宽跟男靴湿泥印",
+      "category": "环境线索",
+      "unlock_node_id": "V03_S13_N10",
+      "short_def": "旧铁门外排水沟沿新鲜深陷的硬底男靴印，右脚后跟明显磨斜，方向直指仆役侧廊。",
+      "protagonist_note": "比我的短靴足足宽出两号，雨水再冲一会儿就会模糊，得赶在抹平前借它把水搅浑。"
+    },
+    {
+      "tooltip_id": "TT_V03_S13_03",
+      "term": "南岸货栈铅笔货号",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S13_N21",
+      "short_def": "油布残页背面手写的铅笔编号，采用三位数前缀加横杠的记账格式，常见于伦敦南岸码头加急货栈。",
+      "protagonist_note": "德文郡的旧邮袋里夹着南岸货栈的编号，说明截邮背后牵着的绝不止是荒原逃犯。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S13_N01",
+      "type": "narration",
+      "text": "一八八二年二月十八日，星期六，下午四点十分。冬末的冷雨斜打在巴斯克维尔庄园后院的花岗岩矮墙上，天色正一点点发暗。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S13_N02"
+    },
+    {
+      "node_id": "V03_S13_N02",
+      "type": "action",
+      "text": "我压低帽檐，把那顶深灰旧羊毛圆帽稳稳压在额角，暗赤铜长发一根没漏出来。黑羊皮长手套扣到袖口最紧一格，右手拎着盛满煤渣的旧铁桶，左手端着沾了药渍的陶钵，贴着墙根往旧铁门那边摸过去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N03"
+    },
+    {
+      "node_id": "V03_S13_N03",
+      "type": "thought",
+      "text": "埃克塞特的邮车已经连续误了两班。九天前偏厅查出磷粉瓶那晚，夏洛蒂提过要查排水沟，谁知连日阴雨一直没消停。今天午后我瞧见管家巴里摩尔拎着灯笼往后院拐，这会儿倒要看看，他往沟里藏了什么好东西。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S13_N04"
+    },
+    {
+      "node_id": "V03_S13_N04",
+      "type": "action",
+      "text": "旧铁门虚掩着，门轴上新刮掉一块暗红锈渣。门侧的排水沟里正淌着浑浊的雨水，一块松动的扁石板底下卡着个黑乎乎的硬角。我蹲下身，隔着黑羊皮手套一把拽了出来，是半截泡得发沉的油布邮袋残页。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N05"
+    },
+    {
+      "node_id": "V03_S13_N05",
+      "type": "thought",
+      "text": "切口齐整，是被利刃割开的。背面糊着湿泥，擦掉两把还能认出褪色的埃克塞特旧邮戳，边角用铅笔歪斜写了串货号。这编号路数熟得很，伦敦南岸码头那几间货栈专爱这么记账。南岸那批货要是真漏了风声，我这回可算撞到枪口上了。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S13_N06"
+    },
+    {
+      "node_id": "V03_S13_N06",
+      "type": "action",
+      "text": "我刚把油布残页折成小块往围裙暗袋里塞，巷道转角就亮起一团昏黄灯影。两双皮靴踩碎碎石路面的积水，步子不紧不慢，直朝旧铁门逼过来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N07"
+    },
+    {
+      "node_id": "V03_S13_N07",
+      "type": "dialogue",
+      "text": "「手别往围裙里藏了，梅格。风把油布味吹出十步远，煤渣桶里可不会长出防水帆布来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N08"
+    },
+    {
+      "node_id": "V03_S13_N08",
+      "type": "dialogue",
+      "text": "「站住吧。雨下这么大，你端个药钵跑来旧铁门边干什么？这儿离厨房水池可绕了大半个院子。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N09"
+    },
+    {
+      "node_id": "V03_S13_N09",
+      "type": "dialogue",
+      "text": "「哎哟，福尔摩斯小姐脚步真轻，吓我一跳。厨房沟口堵了煤灰，管事娘子叫我顺道拎出来倒，我也没打算在这儿吹冷风呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N10"
+    },
+    {
+      "node_id": "V03_S13_N10",
+      "type": "action",
+      "text": "夏洛蒂没接我的岔，提灯压低到离地一尺。昏黄灯火照亮了排水沟沿那排新鲜深陷的湿泥脚印——鞋掌宽厚，后跟缺了个角，明显是成年男人的硬底靴，跟我的窄尖短靴差着两号。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N11"
+    },
+    {
+      "node_id": "V03_S13_N11",
+      "type": "dialogue",
+      "text": "「倒煤渣不需要把铁门插销拨开。看看泥里的靴印，宽跟，右脚后跟磨斜，一路通向仆役侧廊。再加上你左手手套指缝里那点黑油泥，梅格，刚才你趴在沟边掏什么呢？」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N12"
+    },
+    {
+      "node_id": "V03_S13_N12",
+      "type": "dialogue",
+      "text": "「你右手一直捂着围裙边，手套全沾透冷泥了。别硬撑着藏东西，拿出来看清楚总比在这儿挨淋强。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N13"
+    },
+    {
+      "node_id": "V03_S13_N13",
+      "type": "thought",
+      "text": "装糊涂这招到头了。夏洛蒂盯住的根本就是那块油布残页，琼又拿灯挡住了回厨房的窄路。要是继续嘴硬捂在兜里，等她们叫人来翻煤渣桶，反倒把我连同南岸货号一起按死。得赶在她伸手前，挑个体面法子亮出半张牌。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S13_C1"
+    },
+    {
+      "node_id": "V03_S13_C1_A_1",
+      "type": "dialogue",
+      "text": "「好吧好吧，我就知道瞒不住您。刚才冲药钵的时候，这破油布卡在石板缝里，我嫌沉才顺手捞出来。您瞧，全湿透了，留我兜里还嫌腥呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_A_2"
+    },
+    {
+      "node_id": "V03_S13_C1_A_2",
+      "type": "action",
+      "text": "我慢吞吞掏出那半截油布，捏着干净的一角往前一送。夏洛蒂没有立刻接，先拿帕子垫着手腕，仔细扫了一遍我黑羊皮手套的指背。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_C1_A_3"
+    },
+    {
+      "node_id": "V03_S13_C1_A_3",
+      "type": "dialogue",
+      "text": "「算你识趣。要是你再早一步塞回灶膛，我今晚可没耐心陪你算这笔账。退后一步，琼，把灯举高些。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_A_4"
+    },
+    {
+      "node_id": "V03_S13_C1_A_4",
+      "type": "dialogue",
+      "text": "「东西交出来就好。下次碰到这种来路不明的脏布，先叫我们来看，别自己往围裙里揣。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N18"
+    },
+    {
+      "node_id": "V03_S13_C1_B_1",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐眼睛光盯着我这双小鞋，可真冤枉好人。下午三点多那会儿，我瞧见巴里摩尔拎着油灯打这儿绕进去，脚底板踩得噼啪响。您瞧这宽跟印子，总不能是我长出来的吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_2"
+    },
+    {
+      "node_id": "V03_S13_C1_B_2",
+      "type": "dialogue",
+      "text": "「少拿管家当挡箭牌。他踩过泥是真的，你手里捏着东西也是真的。把围裙里的残页拿出来，两条账分开算。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_3"
+    },
+    {
+      "node_id": "V03_S13_C1_B_3",
+      "type": "dialogue",
+      "text": "「行啦，我哪敢赖账。喏，就这么半截，连缝线都是让人一刀剃开的，我也是替您先捡着。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_4"
+    },
+    {
+      "node_id": "V03_S13_C1_B_4",
+      "type": "dialogue",
+      "text": "「你既然看见管家下午来过，刚才怎么不先去前厅通报？光顾着自己捞东西，难免让人起疑。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N18"
+    },
+    {
+      "node_id": "V03_S13_C1_C_1",
+      "type": "dialogue",
+      "text": "「哎，这两天埃克塞特邮车连误两班，我托伦敦带回来的药材回执都没影儿，心里正急呢。方才倒煤渣瞧见沟边漂着块油布，我怕是邮差丢下的，捞起来正想擦干认字儿。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_2"
+    },
+    {
+      "node_id": "V03_S13_C1_C_2",
+      "type": "dialogue",
+      "text": "「邮车延误确实怪事，庄园昨天也没收到伦敦信件。不过药材回执怎么会漂在庄园后院的排水沟里？拿出来瞧瞧吧。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_3"
+    },
+    {
+      "node_id": "V03_S13_C1_C_3",
+      "type": "dialogue",
+      "text": "「邮差可不会把整只邮袋割成碎条塞进石板底下。梅格，少绕弯子，搁灯影里来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_4"
+    },
+    {
+      "node_id": "V03_S13_C1_C_4",
+      "type": "dialogue",
+      "text": "「是是是，大侦探说了算。您可别嫌泥多，边角那点红邮戳还没全花呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N18"
+    },
+    {
+      "node_id": "V03_S13_N18",
+      "type": "action",
+      "text": "夏洛蒂从外套内袋摸出黄铜小镊子，把那半截油布残页摊在门墩干燥的石面上，凑近灯罩逐寸扫过去。雨水打在铁门横栏上，发出闷闷的滴答声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N19"
+    },
+    {
+      "node_id": "V03_S13_N19",
+      "type": "dialogue",
+      "text": "「二月十六日埃克塞特分拣戳，只缺了右下角。麻线不是磨断的，是被薄刃斜着割开的，刀口很利。再看夹层，一点淡黄磷粉拌着潮烟丝，跟九天前偏厅旧药柜里那只矮瓶是一个路数。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N20"
+    },
+    {
+      "node_id": "V03_S13_N20",
+      "type": "dialogue",
+      "text": "「这么说，延误两班根本不是天气耽搁？有人在驿路或者庄园后门提前动了邮袋。我得记下来，这事得留个准时间。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N21"
+    },
+    {
+      "node_id": "V03_S13_N21",
+      "type": "action",
+      "text": "琼摸出随身的牛皮面小本子，背过雨风唰唰记了两行。夏洛蒂的镊子尖却忽然停在了油布背面那串铅笔货号上，冷冷抬眼盯住我。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N22"
+    },
+    {
+      "node_id": "V03_S13_N22",
+      "type": "dialogue",
+      "text": "「这串铅笔编号倒有意思。三位数前缀带个横杠，不是邮政局的流水号。梅格，你刚才看它的时候，手指停了三息——你认得这写法？」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N23"
+    },
+    {
+      "node_id": "V03_S13_N23",
+      "type": "thought",
+      "text": "刚才要是还装傻充愣，她准会顺藤摸瓜翻到我带来的私货账。真要被动挨查，还不如趁现在把话摊开一半，拿南岸这条线换我今晚的安全。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S13_N24"
+    },
+    {
+      "node_id": "V03_S13_N24",
+      "type": "dialogue",
+      "text": "「小姐别拿那种眼神审犯人呀。我在伦敦南岸替药铺跑过腿，那种前缀带横杠的写法，是码头货栈记加急箱子的老规矩。谁会把伦敦南岸的货号抄在德文郡的邮袋残片上，您心里没数，我可更说不清了。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N25"
+    },
+    {
+      "node_id": "V03_S13_N25",
+      "type": "dialogue",
+      "text": "「不过丑话说前头。巴里摩尔那双靴子我敢替您去探个底，他待会儿准得去草棚或者仆役房收湿衣裳。只是我帮您跑这一趟，总得图点实在的：今晚别叫人翻我的药钵，也别总拿放大镜盯着我这双破手套看。而且草棚那边要真撞上邮差，您得容我先问两句，别急着扣人，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N26"
+    },
+    {
+      "node_id": "V03_S13_N26",
+      "type": "dialogue",
+      "text": "「你这是跟夏洛蒂讨价还价？梅格，这儿是命案相关的庄园，不是南岸菜市场。你的手套沾着油泥，我们当然得问清楚。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N27"
+    },
+    {
+      "node_id": "V03_S13_N27",
+      "type": "dialogue",
+      "text": "「由她说完，琼。她肯开口算账，总比躲在墙根里烧证据强。梅格，你拿什么保证你去了草棚，不会先一步把管家那头通风报信？」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N28"
+    },
+    {
+      "node_id": "V03_S13_N28",
+      "type": "dialogue",
+      "text": "「报信能给我几个子儿呀。邮袋要是真被巴里摩尔截了，我托伦敦带的信和药单也压在他手里呢。我帮您摸清货号到底指向哪批箱子，您给我留点喘气的地方，这买卖怎么算都亏不了您。再说了，您这会儿除了信我一回，总不能自己淋成落汤鸡去敲管家的门吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N29"
+    },
+    {
+      "node_id": "V03_S13_N29",
+      "type": "thought",
+      "text": "话说到这儿，我已经从闷头藏东西的小贼，挪成了能坐上桌讲条件的一方。夏洛蒂最讨厌别人糊弄，却向来肯跟有用的人做交易。现在就看最后这一步，我把筹码捏在哪只手里。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S13_C2"
+    },
+    {
+      "node_id": "V03_S13_C2_A_1",
+      "type": "dialogue",
+      "text": "「残页全归您收着，我一角不留。不过咱们得击掌算话，今晚我房里的药钵和包袱，谁也别替我乱翻。明早头班邮车之前，我准把草棚那头的话带回来。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_A_2"
+    },
+    {
+      "node_id": "V03_S13_C2_A_2",
+      "type": "dialogue",
+      "text": "「可以。油布我装进物证袋，今晚不动你的东西。要是明早八点我看不到消息，你就自己去向雷斯垂德解释南岸货号吧。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_A_3"
+    },
+    {
+      "node_id": "V03_S13_C2_A_3",
+      "type": "dialogue",
+      "text": "「行了，既然夏洛蒂应下了，我也记着这笔账。走吧，别在雨里站出病来。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N39"
+    },
+    {
+      "node_id": "V03_S13_C2_B_1",
+      "type": "action",
+      "text": "我探过手去，没动邮戳也没碰货号，只利落撕下一指宽的无字油布边，塞进左手袖扣缝里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_C2_B_2"
+    },
+    {
+      "node_id": "V03_S13_C2_B_2",
+      "type": "dialogue",
+      "text": "「邮戳和编号全留给您核对。我只借这点边角料，待会儿去草棚跟巴里摩尔打照面，好叫他以为我也摸着门道了，不露点饵鱼可不上钩。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_B_3"
+    },
+    {
+      "node_id": "V03_S13_C2_B_3",
+      "type": "dialogue",
+      "text": "「手挺快。行，留你这点饵，别玩过头把人吓跑就行。出了岔子我可不替你收场。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_B_4"
+    },
+    {
+      "node_id": "V03_S13_C2_B_4",
+      "type": "dialogue",
+      "text": "「你一个人去草棚别太冒险，天黑后那边离泥潭太近。有什么不对劲立刻回庄园喊人。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N39"
+    },
+    {
+      "node_id": "V03_S13_C2_C_1",
+      "type": "dialogue",
+      "text": "「光口头约定我不放心。华生医生不是正记连载草稿本嘛，不如劳您把四点十分、旧铁门插销刮痕、还有残页是我亲手交给二位的都落上笔。往后真出了什么差池，总有个公道人在中间作证。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_C_2"
+    },
+    {
+      "node_id": "V03_S13_C2_C_2",
+      "type": "dialogue",
+      "text": "「那是我的查案笔记，可不是帮你遮羞的字据。不过时间地点如实记下来，确实稳妥。我写上了，你别再耍花样。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_C2_C_3"
+    },
+    {
+      "node_id": "V03_S13_C2_C_3",
+      "type": "dialogue",
+      "text": "「倒会借琼的手给我上套。随你吧，账本归账本，草棚那边的消息明早必须落到我桌上。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N39"
+    },
+    {
+      "node_id": "V03_S13_N39",
+      "type": "action",
+      "text": "夏洛蒂折好油布放进油纸信封，贴身收进大衣暗袋。远方达特穆尔高地上隐约滚过两声沉闷的吠叫，风裹着湿冷的泥炭味刮过院墙。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S13_N40"
+    },
+    {
+      "node_id": "V03_S13_N40",
+      "type": "dialogue",
+      "text": "「天彻底黑了。煤渣桶放墙角就行，先进屋烤火，别把湿手套一直捂在手里。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N41"
+    },
+    {
+      "node_id": "V03_S13_N41",
+      "type": "dialogue",
+      "text": "「成，这就跟上。二位先请，我扣好铁门插销就来。明早草棚那边要真叫我摸出点新东西，小姐可得请我喝碗热姜汤啊。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S13_N42"
+    },
+    {
+      "node_id": "V03_S13_N42",
+      "type": "narration",
+      "text": "五点零五分，我扶稳深灰旧羊毛圆帽，隔着黑羊皮长手套拎起陶钵。铁门外排水沟的浑水正漫过宽跟靴印，把巴里摩尔留下的最后那道印慢慢抹平。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S13_C1",
+      "prompt": "提灯堵在铁门前，靴印与黑油泥全摆在眼前，我必须立刻决定怎么接夏洛蒂的话：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S13_C1_A",
+          "text": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_hand_torn_slip",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_A_1",
+          "label": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。",
+          "source_text": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。"
+        },
+        {
+          "choice_id": "V03_S13_C1_B",
+          "text": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_blame_barrymore_mud",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_B_1",
+          "label": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。",
+          "source_text": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。"
+        },
+        {
+          "choice_id": "V03_S13_C1_C",
+          "text": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_cite_post_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_C_1",
+          "label": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。",
+          "source_text": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。"
+        }
+      ],
+      "choice_group": "V03_S13_C1"
+    },
+    {
+      "node_id": "V03_S13_C2",
+      "prompt": "夏洛蒂收起镊子等着我落定条件，雨势渐紧，我该怎么扣住这笔筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S13_C2_A",
+          "text": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_trade_for_trust",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_A_1",
+          "label": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。",
+          "source_text": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。"
+        },
+        {
+          "choice_id": "V03_S13_C2_B",
+          "text": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_keep_half_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_B_1",
+          "label": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。",
+          "source_text": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。"
+        },
+        {
+          "choice_id": "V03_S13_C2_C",
+          "text": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_bargain_with_joan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_C_1",
+          "label": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。",
+          "source_text": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。"
+        }
+      ],
+      "choice_group": "V03_S13_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S13_N01",
+      "type": "narration",
+      "next_node_id": "V03_S13_N02",
+      "text": "一八八二年二月十八日，星期六，下午四点十分。冬末的冷雨斜打在巴斯克维尔庄园后院的花岗岩矮墙上，天色正一点点发暗。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S13_N02",
+      "type": "action",
+      "next_node_id": "V03_S13_N03",
+      "text": "我压低帽檐，把那顶深灰旧羊毛圆帽稳稳压在额角，暗赤铜长发一根没漏出来。黑羊皮长手套扣到袖口最紧一格，右手拎着盛满煤渣的旧铁桶，左手端着沾了药渍的陶钵，贴着墙根往旧铁门那边摸过去。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N03",
+      "type": "thought",
+      "next_node_id": "V03_S13_N04",
+      "text": "埃克塞特的邮车已经连续误了两班。九天前偏厅查出磷粉瓶那晚，夏洛蒂提过要查排水沟，谁知连日阴雨一直没消停。今天午后我瞧见管家巴里摩尔拎着灯笼往后院拐，这会儿倒要看看，他往沟里藏了什么好东西。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S13_N04",
+      "type": "action",
+      "next_node_id": "V03_S13_N05",
+      "text": "旧铁门虚掩着，门轴上新刮掉一块暗红锈渣。门侧的排水沟里正淌着浑浊的雨水，一块松动的扁石板底下卡着个黑乎乎的硬角。我蹲下身，隔着黑羊皮手套一把拽了出来，是半截泡得发沉的油布邮袋残页。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N05",
+      "type": "thought",
+      "next_node_id": "V03_S13_N06",
+      "text": "切口齐整，是被利刃割开的。背面糊着湿泥，擦掉两把还能认出褪色的埃克塞特旧邮戳，边角用铅笔歪斜写了串货号。这编号路数熟得很，伦敦南岸码头那几间货栈专爱这么记账。南岸那批货要是真漏了风声，我这回可算撞到枪口上了。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S13_N06",
+      "type": "action",
+      "next_node_id": "V03_S13_N07",
+      "text": "我刚把油布残页折成小块往围裙暗袋里塞，巷道转角就亮起一团昏黄灯影。两双皮靴踩碎碎石路面的积水，步子不紧不慢，直朝旧铁门逼过来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N08",
+      "text": "「手别往围裙里藏了，梅格。风把油布味吹出十步远，煤渣桶里可不会长出防水帆布来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N09",
+      "text": "「站住吧。雨下这么大，你端个药钵跑来旧铁门边干什么？这儿离厨房水池可绕了大半个院子。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N10",
+      "text": "「哎哟，福尔摩斯小姐脚步真轻，吓我一跳。厨房沟口堵了煤灰，管事娘子叫我顺道拎出来倒，我也没打算在这儿吹冷风呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N10",
+      "type": "action",
+      "next_node_id": "V03_S13_N11",
+      "text": "夏洛蒂没接我的岔，提灯压低到离地一尺。昏黄灯火照亮了排水沟沿那排新鲜深陷的湿泥脚印——鞋掌宽厚，后跟缺了个角，明显是成年男人的硬底靴，跟我的窄尖短靴差着两号。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N12",
+      "text": "「倒煤渣不需要把铁门插销拨开。看看泥里的靴印，宽跟，右脚后跟磨斜，一路通向仆役侧廊。再加上你左手手套指缝里那点黑油泥，梅格，刚才你趴在沟边掏什么呢？」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N13",
+      "text": "「你右手一直捂着围裙边，手套全沾透冷泥了。别硬撑着藏东西，拿出来看清楚总比在这儿挨淋强。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N13",
+      "type": "thought",
+      "next_node_id": "V03_S13_C1",
+      "text": "装糊涂这招到头了。夏洛蒂盯住的根本就是那块油布残页，琼又拿灯挡住了回厨房的窄路。要是继续嘴硬捂在兜里，等她们叫人来翻煤渣桶，反倒把我连同南岸货号一起按死。得赶在她伸手前，挑个体面法子亮出半张牌。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S13_C1",
+      "type": "choice",
+      "prompt": "提灯堵在铁门前，靴印与黑油泥全摆在眼前，我必须立刻决定怎么接夏洛蒂的话：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S13_C1_A",
+          "text": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_hand_torn_slip",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_A_1",
+          "label": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。",
+          "source_text": "顺势递出半截油布残页，装作刚从石板下冲出来的杂物，先换松口。"
+        },
+        {
+          "choice_id": "V03_S13_C1_B",
+          "text": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_blame_barrymore_mud",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_B_1",
+          "label": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。",
+          "source_text": "先指认宽跟男靴印往仆役侧廊拐去，把巴里摩尔推到台前搅浑水。"
+        },
+        {
+          "choice_id": "V03_S13_C1_C",
+          "text": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c1_cite_post_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C1_C_1",
+          "label": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。",
+          "source_text": "借埃克塞特邮路连误两班打圆场，先抱怨没收到伦敦回执再露一角油布。"
+        }
+      ],
+      "choice_group": "V03_S13_C1"
+    },
+    {
+      "node_id": "V03_S13_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_A_2",
+      "text": "「好吧好吧，我就知道瞒不住您。刚才冲药钵的时候，这破油布卡在石板缝里，我嫌沉才顺手捞出来。您瞧，全湿透了，留我兜里还嫌腥呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_A_2",
+      "type": "action",
+      "next_node_id": "V03_S13_C1_A_3",
+      "text": "我慢吞吞掏出那半截油布，捏着干净的一角往前一送。夏洛蒂没有立刻接，先拿帕子垫着手腕，仔细扫了一遍我黑羊皮手套的指背。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_A_4",
+      "text": "「算你识趣。要是你再早一步塞回灶膛，我今晚可没耐心陪你算这笔账。退后一步，琼，把灯举高些。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_A_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N18",
+      "text": "「东西交出来就好。下次碰到这种来路不明的脏布，先叫我们来看，别自己往围裙里揣。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_2",
+      "text": "「福尔摩斯小姐眼睛光盯着我这双小鞋，可真冤枉好人。下午三点多那会儿，我瞧见巴里摩尔拎着油灯打这儿绕进去，脚底板踩得噼啪响。您瞧这宽跟印子，总不能是我长出来的吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_3",
+      "text": "「少拿管家当挡箭牌。他踩过泥是真的，你手里捏着东西也是真的。把围裙里的残页拿出来，两条账分开算。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_B_4",
+      "text": "「行啦，我哪敢赖账。喏，就这么半截，连缝线都是让人一刀剃开的，我也是替您先捡着。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_B_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N18",
+      "text": "「你既然看见管家下午来过，刚才怎么不先去前厅通报？光顾着自己捞东西，难免让人起疑。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_2",
+      "text": "「哎，这两天埃克塞特邮车连误两班，我托伦敦带回来的药材回执都没影儿，心里正急呢。方才倒煤渣瞧见沟边漂着块油布，我怕是邮差丢下的，捞起来正想擦干认字儿。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_3",
+      "text": "「邮车延误确实怪事，庄园昨天也没收到伦敦信件。不过药材回执怎么会漂在庄园后院的排水沟里？拿出来瞧瞧吧。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C1_C_4",
+      "text": "「邮差可不会把整只邮袋割成碎条塞进石板底下。梅格，少绕弯子，搁灯影里来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C1_C_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N18",
+      "text": "「是是是，大侦探说了算。您可别嫌泥多，边角那点红邮戳还没全花呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N18",
+      "type": "action",
+      "next_node_id": "V03_S13_N19",
+      "text": "夏洛蒂从外套内袋摸出黄铜小镊子，把那半截油布残页摊在门墩干燥的石面上，凑近灯罩逐寸扫过去。雨水打在铁门横栏上，发出闷闷的滴答声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N20",
+      "text": "「二月十六日埃克塞特分拣戳，只缺了右下角。麻线不是磨断的，是被薄刃斜着割开的，刀口很利。再看夹层，一点淡黄磷粉拌着潮烟丝，跟九天前偏厅旧药柜里那只矮瓶是一个路数。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N21",
+      "text": "「这么说，延误两班根本不是天气耽搁？有人在驿路或者庄园后门提前动了邮袋。我得记下来，这事得留个准时间。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N21",
+      "type": "action",
+      "next_node_id": "V03_S13_N22",
+      "text": "琼摸出随身的牛皮面小本子，背过雨风唰唰记了两行。夏洛蒂的镊子尖却忽然停在了油布背面那串铅笔货号上，冷冷抬眼盯住我。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N23",
+      "text": "「这串铅笔编号倒有意思。三位数前缀带个横杠，不是邮政局的流水号。梅格，你刚才看它的时候，手指停了三息——你认得这写法？」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N23",
+      "type": "thought",
+      "next_node_id": "V03_S13_N24",
+      "text": "刚才要是还装傻充愣，她准会顺藤摸瓜翻到我带来的私货账。真要被动挨查，还不如趁现在把话摊开一半，拿南岸这条线换我今晚的安全。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S13_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N25",
+      "text": "「小姐别拿那种眼神审犯人呀。我在伦敦南岸替药铺跑过腿，那种前缀带横杠的写法，是码头货栈记加急箱子的老规矩。谁会把伦敦南岸的货号抄在德文郡的邮袋残片上，您心里没数，我可更说不清了。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N26",
+      "text": "「不过丑话说前头。巴里摩尔那双靴子我敢替您去探个底，他待会儿准得去草棚或者仆役房收湿衣裳。只是我帮您跑这一趟，总得图点实在的：今晚别叫人翻我的药钵，也别总拿放大镜盯着我这双破手套看。而且草棚那边要真撞上邮差，您得容我先问两句，别急着扣人，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N26",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N27",
+      "text": "「你这是跟夏洛蒂讨价还价？梅格，这儿是命案相关的庄园，不是南岸菜市场。你的手套沾着油泥，我们当然得问清楚。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N27",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N28",
+      "text": "「由她说完，琼。她肯开口算账，总比躲在墙根里烧证据强。梅格，你拿什么保证你去了草棚，不会先一步把管家那头通风报信？」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N28",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N29",
+      "text": "「报信能给我几个子儿呀。邮袋要是真被巴里摩尔截了，我托伦敦带的信和药单也压在他手里呢。我帮您摸清货号到底指向哪批箱子，您给我留点喘气的地方，这买卖怎么算都亏不了您。再说了，您这会儿除了信我一回，总不能自己淋成落汤鸡去敲管家的门吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N29",
+      "type": "thought",
+      "next_node_id": "V03_S13_C2",
+      "text": "话说到这儿，我已经从闷头藏东西的小贼，挪成了能坐上桌讲条件的一方。夏洛蒂最讨厌别人糊弄，却向来肯跟有用的人做交易。现在就看最后这一步，我把筹码捏在哪只手里。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S13_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂收起镊子等着我落定条件，雨势渐紧，我该怎么扣住这笔筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S13_C2_A",
+          "text": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_trade_for_trust",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_A_1",
+          "label": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。",
+          "source_text": "整块残页全交夏洛蒂保管，换她亲口承诺今晚绝不搜查药钵与房门。"
+        },
+        {
+          "choice_id": "V03_S13_C2_B",
+          "text": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_keep_half_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_B_1",
+          "label": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。",
+          "source_text": "撕留一小条无字油布边作记号，声称要拿去草棚套管家的话，逼她放行。"
+        },
+        {
+          "choice_id": "V03_S13_C2_C",
+          "text": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s13_c2_bargain_with_joan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S13_C2_C_1",
+          "label": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。",
+          "source_text": "请琼把铁门插销与残页发现时间写进草稿本，拉军医作见证稳住局面。"
+        }
+      ],
+      "choice_group": "V03_S13_C2"
+    },
+    {
+      "node_id": "V03_S13_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_A_2",
+      "text": "「残页全归您收着，我一角不留。不过咱们得击掌算话，今晚我房里的药钵和包袱，谁也别替我乱翻。明早头班邮车之前，我准把草棚那头的话带回来。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_A_3",
+      "text": "「可以。油布我装进物证袋，今晚不动你的东西。要是明早八点我看不到消息，你就自己去向雷斯垂德解释南岸货号吧。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N39",
+      "text": "「行了，既然夏洛蒂应下了，我也记着这笔账。走吧，别在雨里站出病来。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_B_1",
+      "type": "action",
+      "next_node_id": "V03_S13_C2_B_2",
+      "text": "我探过手去，没动邮戳也没碰货号，只利落撕下一指宽的无字油布边，塞进左手袖扣缝里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_B_3",
+      "text": "「邮戳和编号全留给您核对。我只借这点边角料，待会儿去草棚跟巴里摩尔打照面，好叫他以为我也摸着门道了，不露点饵鱼可不上钩。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_B_4",
+      "text": "「手挺快。行，留你这点饵，别玩过头把人吓跑就行。出了岔子我可不替你收场。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_B_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N39",
+      "text": "「你一个人去草棚别太冒险，天黑后那边离泥潭太近。有什么不对劲立刻回庄园喊人。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_C_2",
+      "text": "「光口头约定我不放心。华生医生不是正记连载草稿本嘛，不如劳您把四点十分、旧铁门插销刮痕、还有残页是我亲手交给二位的都落上笔。往后真出了什么差池，总有个公道人在中间作证。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_C2_C_3",
+      "text": "「那是我的查案笔记，可不是帮你遮羞的字据。不过时间地点如实记下来，确实稳妥。我写上了，你别再耍花样。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N39",
+      "text": "「倒会借琼的手给我上套。随你吧，账本归账本，草棚那边的消息明早必须落到我桌上。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N39",
+      "type": "action",
+      "next_node_id": "V03_S13_N40",
+      "text": "夏洛蒂折好油布放进油纸信封，贴身收进大衣暗袋。远方达特穆尔高地上隐约滚过两声沉闷的吠叫，风裹着湿冷的泥炭味刮过院墙。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S13_N40",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N41",
+      "text": "「天彻底黑了。煤渣桶放墙角就行，先进屋烤火，别把湿手套一直捂在手里。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N41",
+      "type": "dialogue",
+      "next_node_id": "V03_S13_N42",
+      "text": "「成，这就跟上。二位先请，我扣好铁门插销就来。明早草棚那边要真叫我摸出点新东西，小姐可得请我喝碗热姜汤啊。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S13_N42",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "五点零五分，我扶稳深灰旧羊毛圆帽，隔着黑羊皮长手套拎起陶钵。铁门外排水沟的浑水正漫过宽跟靴印，把巴里摩尔留下的最后那道印慢慢抹平。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

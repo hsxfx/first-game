@@ -1,0 +1,1708 @@
+{
+  "scene_id": "V04_S02",
+  "title": "黑檀算盘与伯尔斯通密码：梅费尔沙龙的投毒试探",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S02_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S02_N039：1882年3月26日20:52，梅格收起火漆小盒与无名纸条，戴稳遮发帽与黑羊皮手套离开梅费尔沙龙内室；万斯停步于门槛内半步，朱迪丝端坐黑檀算盘后，暗紫黑纱贵妇礼帽全程未摘，室内静得落针可闻。",
+  "location_id": "loc_mayfair_salon_inner",
+  "meta": {
+    "time": "1882-03-26 20:00-20:55",
+    "location": "Z6_莫里亚蒂数学沙龙（内室）",
+    "location_id": "loc_mayfair_salon_inner",
+    "bg_asset_id": "BG_MORIARTY_SALON_INNER_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_npc_vance"
+    ],
+    "bgm_id": "bgm_moriarty_salon_cold",
+    "hat_state_log": {
+      "char_judith": "全程佩戴暗紫黑纱贵妇礼帽（梅费尔沙龙主场议事空间，严禁脱帽放衣帽架）",
+      "char_mc": "全程佩戴压低帽檐的深色女帽遮藏暗红长发，全程戴黑羊皮手套遮盖右腕酸蚀旧疤",
+      "char_npc_vance": "内室核账未戴帽，黑发盘成利落低髻，领口别磨去徽记的旧铜针"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S02_01",
+      "glossary_id": "GLOSS_V04_S02_01",
+      "term": "黑檀算盘与伯尔斯通密账",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S02_N016",
+      "status": "unlocked",
+      "short_def": "朱迪丝·莫里亚蒂用来核算伦敦暗线与萨塞克斯往来账目的硬木算盘与密码底册，按素数行距错位拆解。",
+      "protagonist_note": "这本账里多出来的借贷尾数太齐整了，多半从根子上就是留给外人踩的毒饵。"
+    },
+    {
+      "tooltip_id": "TT_V04_S02_02",
+      "glossary_id": "GLOSS_V04_S02_02",
+      "term": "瑞士箱铜匙样本",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S02_N025",
+      "status": "unlocked",
+      "short_def": "刻有残缺细码的暗黄铜样匙，齿纹少了一道暗牙，无法开启真实金库，却带有瑞士箱行的专属印记。",
+      "protagonist_note": "教授拿样匙来诱帕尔迈尔上钩，真钥匙多半还藏在另一条退路上，迟早得摸清它的去向。"
+    },
+    {
+      "tooltip_id": "TT_V04_S02_03",
+      "glossary_id": "GLOSS_V04_S02_03",
+      "term": "沙龙「教授」称谓",
+      "category": "人物礼仪",
+      "unlock_node_id": "V04_S02_N006",
+      "status": "unlocked",
+      "short_def": "伊芙琳·万斯等梅费尔沙龙心腹对朱迪丝·莫里亚蒂本人的固定敬称，源于她早年在大学执教高等数学的履历。",
+      "protagonist_note": "屋里连杯冷茶都不敢晃出一丝声响，难怪万斯叫起教授两个字的时候，背脊绷得比尺子还直。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S02_N001",
+      "type": "narration",
+      "text": "一八八二年三月二十六日，晚八点整。梅费尔沙龙内室的煤气壁灯拧到低火，墙角挂钟的铜摆声稳得发冷。红木长案上摊着一册深青封皮的伯尔斯通密账，旁边横着一架磨得发亮的黑檀算盘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S02_N002"
+    },
+    {
+      "node_id": "V04_S02_N002",
+      "type": "action",
+      "text": "我停在绒毯边缘，没有多往前迈一步。帽檐压得极低，暗红长发全收在帽里，双手戴着黑羊皮手套，右腕内侧那道酸蚀旧疤被皮料裹得严严实实。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N003"
+    },
+    {
+      "node_id": "V04_S02_N003",
+      "type": "action",
+      "text": "朱迪丝·莫里亚蒂坐在长案正后方，头上的暗紫黑纱贵妇礼帽端端正正戴着，纱帘垂落，遮住半截眉眼，整个人纹丝未动。伊芙琳·万斯立在她右后侧，未戴帽，黑发盘成利落低髻，领口别着一枚磨去徽记的旧铜针。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N004"
+    },
+    {
+      "node_id": "V04_S02_N004",
+      "type": "dialogue",
+      "text": "「教授，人带进来了。雨伞和拎袋都留在门房，身上没搜出纸片，只坚持戴着这双黑手套。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N005"
+    },
+    {
+      "node_id": "V04_S02_N005",
+      "type": "dialogue",
+      "text": "「知道了，伊芙琳。茶不必急着倒，先把门插好。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N006"
+    },
+    {
+      "node_id": "V04_S02_N006",
+      "type": "thought",
+      "text": "万斯唤出「教授」两个字的时候，脊背绷得笔直。屋里壁炉的火烧得规规矩矩，连茶盏都不敢响一下，比警局的传票还压人。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S02_N007"
+    },
+    {
+      "node_id": "V04_S02_N007",
+      "type": "dialogue",
+      "text": "「教授，晚上好。外头雾重，我绕着干石板路过来的，鞋底蹭得干净，不敢弄脏您的屋子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N008"
+    },
+    {
+      "node_id": "V04_S02_N008",
+      "type": "dialogue",
+      "text": "「脚底干净了，手未必干净。凯恩小姐，您这双黑羊皮手套缝得倒厚实，进了屋也不肯摘下来透透气？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N009"
+    },
+    {
+      "node_id": "V04_S02_N009",
+      "type": "action",
+      "text": "万斯说完，目光冷冷扫过我的袖口，左手顺势将密账的书脊推齐了桌面木纹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N010"
+    },
+    {
+      "node_id": "V04_S02_N010",
+      "type": "dialogue",
+      "text": "「早年在药房捣料，手腕落下点怕冷的老毛病。万斯小姐若是不放心，我可以把两只掌心翻出来给您瞧瞧，里头连根药签都没藏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N011"
+    },
+    {
+      "node_id": "V04_S02_N011",
+      "type": "dialogue",
+      "text": "「手套随她戴着。白教堂出来的姑娘护着自己的体面，总比伸出一双满是旧疮的手扫了算盘的兴致强。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N012"
+    },
+    {
+      "node_id": "V04_S02_N012",
+      "type": "action",
+      "text": "朱迪丝没有抬头，指尖轻捻胸前暗银色怀表链的搭扣。她的另一只手握着细尖蓝黑铁胆墨水笔，在纸页右上角划了一道极细的斜线，随手把笔尖搁回瓷架。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N013"
+    },
+    {
+      "node_id": "V04_S02_N013",
+      "type": "dialogue",
+      "text": "「三月已经走到尾巴上了，凯恩小姐。去年十一月在门廊递的那张南岸船期帖，虽然掺了八成假数，好歹说明你认得潮汐差。今晚叫你进内室，我要看你能不能碰一点更沉的东西。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N014"
+    },
+    {
+      "node_id": "V04_S02_N014",
+      "type": "dialogue",
+      "text": "「教授开价，我听差。只是我一个送药跑腿的，要是太沉，怕拿不稳摔碎了您的瓷。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N015"
+    },
+    {
+      "node_id": "V04_S02_N015",
+      "type": "action",
+      "text": "朱迪丝伸手拨了一下黑檀算盘最左栏的两颗算珠，木珠撞出两声冷脆的轻响。她将那册深青封皮的伯尔斯通密账往前推了些。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N016"
+    },
+    {
+      "node_id": "V04_S02_N016",
+      "type": "dialogue",
+      "text": "「萨塞克斯寄来的旧账，翻到第三栏。字面记着谷仓和运费，怎么拆，不用你懂。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N017"
+    },
+    {
+      "node_id": "V04_S02_N017",
+      "type": "dialogue",
+      "text": "「教授，这本账的底稿只过过您和我的手。外头刚有人在打听萨塞克斯的邮路，这时候摆到凯恩小姐面前，不妥。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N018"
+    },
+    {
+      "node_id": "V04_S02_N018",
+      "type": "dialogue",
+      "text": "「你紧张得太早了，伊芙琳。摊在她面前的，本来就打算往里掺沙子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N019"
+    },
+    {
+      "node_id": "V04_S02_N019",
+      "type": "dialogue",
+      "text": "「你在药房配过缓释粉，该懂这个理。整罐掺假一眼就穿帮，可要是只动底数三厘，查账的人只会自己往错处算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N020"
+    },
+    {
+      "node_id": "V04_S02_N020",
+      "type": "thought",
+      "text": "昨晚在221B的茶几上，我刚见过伯尔斯通的字条。如今坐进梅费尔，她偏挑这册账来试探我的嘴——先前我暗地里留过手脚，眼下反倒轮到她拿假抄本试我深浅了。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S02_N021"
+    },
+    {
+      "node_id": "V04_S02_N021",
+      "type": "dialogue",
+      "text": "「教授说得这么深奥，我可听不太懂。不过药铺里掺坏了糖浆，砸的可是自己的招牌。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N022"
+    },
+    {
+      "node_id": "V04_S02_N022",
+      "type": "dialogue",
+      "text": "「不错。那你现在低头看一眼第三栏，说说看，这一列数字哪里沾了脏东西？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1"
+    },
+    {
+      "node_id": "V04_S02_C1_A1",
+      "type": "dialogue",
+      "text": "「教授您抬举我了。我只在白教堂认得药秤和账本末尾的红印，这满页的歪歪数字看得我眼花，哪敢乱指哪行脏了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_A2"
+    },
+    {
+      "node_id": "V04_S02_C1_A2",
+      "type": "dialogue",
+      "text": "「装糊涂倒是快。上回在南岸货栈，凯恩小姐连驳船交接的错号都一眼挑出来了，怎么进了梅费尔反倒不认字了？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_A3"
+    },
+    {
+      "node_id": "V04_S02_C1_A3",
+      "type": "dialogue",
+      "text": "「无妨。肯装傻的人，至少知道闭嘴。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_A4"
+    },
+    {
+      "node_id": "V04_S02_C1_A4",
+      "type": "action",
+      "text": "我顺从地垂下眼，左手拇指隔着黑羊皮轻轻抵住右腕内侧的旧疤，没去接万斯那句旧账。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N023"
+    },
+    {
+      "node_id": "V04_S02_C1_B1",
+      "type": "dialogue",
+      "text": "「我看不懂您的密码怎么拆，可第三栏底下那两个尾数，按月结运费算总差着一截。要是真要抄出去骗人，这截尾巴收得太齐整了，倒像特意留给别人踩的坑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_B2"
+    },
+    {
+      "node_id": "V04_S02_C1_B2",
+      "type": "dialogue",
+      "text": "「眼力及格。这处错位，档案室的人未必看得出来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_B3"
+    },
+    {
+      "node_id": "V04_S02_C1_B3",
+      "type": "dialogue",
+      "text": "「眼太尖的人，往往活不到领尾款那天。教授，她连借贷余数都敢当面拆解，这趟活更不能让她经手。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_B4"
+    },
+    {
+      "node_id": "V04_S02_C1_B4",
+      "type": "action",
+      "text": "朱迪丝抬起一根手指轻轻按住吸墨纸，制止了万斯的逼问，帽檐下的黑纱跟着晃了一道冷影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N023"
+    },
+    {
+      "node_id": "V04_S02_C1_C1",
+      "type": "dialogue",
+      "text": "「哪行沾了脏东西，我说了不算。我只关心一件事，要是带着这本假账走出这扇门，半道上叫警局或是白厅的人拦住了，教授打算怎么打发我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_C2"
+    },
+    {
+      "node_id": "V04_S02_C1_C2",
+      "type": "dialogue",
+      "text": "「还没领差事，倒先讲起退路来了。梅费尔的规矩，向来只给办事的人算工钱。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_C3"
+    },
+    {
+      "node_id": "V04_S02_C1_C3",
+      "type": "dialogue",
+      "text": "「让她问。街头混出来的孩子先算亏本再算进项，说明她脑子清醒。真要被截住了，我不会认账，可我也不会让死人开口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C1_C4"
+    },
+    {
+      "node_id": "V04_S02_C1_C4",
+      "type": "action",
+      "text": "我轻轻笑了半声，把两只戴着黑手套的手交叠在身前，权当收下了她这句不带温度的实话。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N023"
+    },
+    {
+      "node_id": "V04_S02_N023",
+      "type": "narration",
+      "text": "挂钟走到八点二十五分。煤气火苗稳稳吐着青白边缘，把桌面上蓝黑墨迹照得发亮。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S02_N024"
+    },
+    {
+      "node_id": "V04_S02_N024",
+      "type": "action",
+      "text": "朱迪丝合上伯尔斯通密账，从长案右侧的抽屉里滑出一只铺着暗灰绒布的小木盘。盘心静静躺着一枚暗黄色的瑞士箱铜匙样本，匙柄刻着一组磨损了一半的细码。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N025"
+    },
+    {
+      "node_id": "V04_S02_N025",
+      "type": "dialogue",
+      "text": "「别误会，这枚铜匙打不开任何金库。它只是瑞士箱行寄来的样匙，齿纹差着最后一道暗牙。我要你四月之前替沙龙跑一趟过河的脏活，顺带把这枚样匙带去验个分量。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N026"
+    },
+    {
+      "node_id": "V04_S02_N026",
+      "type": "thought",
+      "text": "瑞士箱铜匙样本，缺了最后一道暗牙。八成挂靠着欧陆那头的暗户，她先拿样匙来过我的手，算盘打得真细。我得把分量和齿纹记进心里，眼神却不能往盘子上多粘半秒。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S02_N027"
+    },
+    {
+      "node_id": "V04_S02_N027",
+      "type": "dialogue",
+      "text": "「带账册过河，又要顺手带一枚打不开箱子的样匙？教授，这趟活听着可不像送一帖安神药那么轻巧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N028"
+    },
+    {
+      "node_id": "V04_S02_N028",
+      "type": "dialogue",
+      "text": "「三月二十八日晚八点前，趁涨潮头一拨雾起来，南岸旧码头会有替帕尔迈尔收风的信使等着。动过手脚的伯尔斯通抄本明天下午由报童送到你药房后门，你连带样匙一并交给他。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N029"
+    },
+    {
+      "node_id": "V04_S02_N029",
+      "type": "dialogue",
+      "text": "「让帕尔迈尔那位先生吞一口假账？教授，他可不是好糊弄的胃口，万一尝出不对味吐出来了呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N030"
+    },
+    {
+      "node_id": "V04_S02_N030",
+      "type": "dialogue",
+      "text": "「所以才要你把样匙放进封蜡里一起递过去。对方看见瑞士箱行的记号，自然会先忙着核查欧陆的暗户，没空细究伦敦这边的运费差额。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N031"
+    },
+    {
+      "node_id": "V04_S02_N031",
+      "type": "dialogue",
+      "text": "「教授，我还是得再劝您一句。这姑娘两头跑的习惯改不了，万一她在渡口提前泄了底，或者把假账底数卖给贝克街呢？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N032"
+    },
+    {
+      "node_id": "V04_S02_N032",
+      "type": "action",
+      "text": "万斯的右手指尖搭上领口那枚旧铜针，站姿纹丝未变，可她盯着我双手的眼神冷得像冬夜的铁尺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N033"
+    },
+    {
+      "node_id": "V04_S02_N033",
+      "type": "dialogue",
+      "text": "「卖给贝克街？福尔摩斯小姐正被达特穆尔回来的残局绊着脚，她若真肯替我验这枚样匙，倒省了我一笔邮费。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N034"
+    },
+    {
+      "node_id": "V04_S02_N034",
+      "type": "dialogue",
+      "text": "「凯恩小姐，样匙和账册都摆在这儿了。四月前你是接这趟活，还是回白教堂的老药房？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2"
+    },
+    {
+      "node_id": "V04_S02_C2_A1",
+      "type": "dialogue",
+      "text": "「这差事我接了。规矩说在明处，不留字据，给我一枚无号马车铜牌，再定个撤身暗号。货一脱手，我和信使各走各路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_A2"
+    },
+    {
+      "node_id": "V04_S02_C2_A2",
+      "type": "dialogue",
+      "text": "「算得利落。伊芙琳，把无号牌子和三枚金币搁在门廊托盘里，暗号就用收工前的两声渡船汽笛。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_A3"
+    },
+    {
+      "node_id": "V04_S02_C2_A3",
+      "type": "dialogue",
+      "text": "「是，教授。提醒凯恩小姐一句，汽笛响过两声之后，别往回张望。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_A4"
+    },
+    {
+      "node_id": "V04_S02_C2_A4",
+      "type": "action",
+      "text": "我欠身应了声好，记下账册封皮上蓝黑墨水的封口位置。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N035"
+    },
+    {
+      "node_id": "V04_S02_C2_B1",
+      "type": "dialogue",
+      "text": "「万斯小姐既然信不过我这双手，干脆您亲自去南岸渡口外头压阵吧。账册封口您亲手查，样匙交出去那一刻您亲眼看，省得回头说我两头卖乖。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_B2"
+    },
+    {
+      "node_id": "V04_S02_C2_B2",
+      "type": "dialogue",
+      "text": "「我巴不得去盯着。教授，让我去雾里站半个钟头，至少能保住这本抄本不偏不倚落进帕尔迈尔的口袋。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_B3"
+    },
+    {
+      "node_id": "V04_S02_C2_B3",
+      "type": "dialogue",
+      "text": "「会借势。行，伊芙琳守外围，别惊动眼线。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_B4"
+    },
+    {
+      "node_id": "V04_S02_C2_B4",
+      "type": "action",
+      "text": "万斯冷冷扫了我一眼，左手又把案角的吸墨纸抚平了一次，算是把这笔同行账记在了心上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N035"
+    },
+    {
+      "node_id": "V04_S02_C2_C1",
+      "type": "dialogue",
+      "text": "「让我先掂掂分量总行吧？万一递出去的样匙轻得像张薄铁片，对方一眼识破了，我连转身跑的机会都没有。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_C2"
+    },
+    {
+      "node_id": "V04_S02_C2_C2",
+      "type": "action",
+      "text": "得到朱迪丝极浅的颔首后，我伸出戴着黑羊皮手套的右手，小心捻起那枚瑞士箱铜匙样本。黄铜沉实，匙齿末端的凹口却比寻常暗锁多留了一道斜边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_C2_C3"
+    },
+    {
+      "node_id": "V04_S02_C2_C3",
+      "type": "dialogue",
+      "text": "「放回绒盘。真钥匙不在伦敦，别多心。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_C2_C4"
+    },
+    {
+      "node_id": "V04_S02_C2_C4",
+      "type": "dialogue",
+      "text": "「放稳了。你这双手若是再多摩挲一会儿，倒像是想把齿纹印在羊皮手套里头。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N035"
+    },
+    {
+      "node_id": "V04_S02_N035",
+      "type": "narration",
+      "text": "挂钟走到八点五十二分。室内静得能听见红木桌面受潮后极轻微的收缩声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S02_N036"
+    },
+    {
+      "node_id": "V04_S02_N036",
+      "type": "action",
+      "text": "朱迪丝停下捻动表链的指尖，合上暗银色怀表盖，发出一声清脆的咔哒。她从案下抽出一张没有落款的窄纸条，上面记着取货暗语与八点前的潮汛时刻，连同封好火漆的样匙小盒推到长案边缘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S02_N037"
+    },
+    {
+      "node_id": "V04_S02_N037",
+      "type": "dialogue",
+      "text": "「二十八日晚八点前，南岸渡口交割。走出梅费尔前记住，那本假抄本要是提前漏进不该看的人手里，你的名字就别想留在算盘边角上了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N038"
+    },
+    {
+      "node_id": "V04_S02_N038",
+      "type": "dialogue",
+      "text": "「教授把心放回肚子里。收了您的金币，我连鞋底的泥都替您蹭得干干净净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S02_N039"
+    },
+    {
+      "node_id": "V04_S02_N039",
+      "type": "action",
+      "text": "我收起火漆小盒与无名纸条塞进内袋，压了压遮住暗红长发的帽檐，黑羊皮手套牢牢裹住双手。转身退到门廊前时，万斯的皮鞋停在门槛内半步，没有多送。壁灯低低燃着，朱迪丝端坐在黑檀算盘后头，暗紫黑纱贵妇礼帽纹丝未动，室内静得落针可闻。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S02_C1",
+      "prompt": "伯尔斯通密账的第三栏敞在灯影里，黑檀算盘静静横在案边，万斯的目光牢牢卡在我戴着手套的双手上。我该怎么接朱迪丝这记试探：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S02_C1_A",
+          "text": "装傻示弱：推说不懂高等算学，只认秤星真假。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_play_dumb_apothecary",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_A1",
+          "label": "装傻示弱：推说不懂高等算学，只认秤星真假。",
+          "source_text": "装傻示弱：推说不懂高等算学，只认秤星真假。"
+        },
+        {
+          "choice_id": "V04_S02_C1_B",
+          "text": "顺势点破：指出第三栏借贷余数与账期对不上口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_point_out_blank_column",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_B1",
+          "label": "顺势点破：指出第三栏借贷余数与账期对不上口。",
+          "source_text": "顺势点破：指出第三栏借贷余数与账期对不上口。"
+        },
+        {
+          "choice_id": "V04_S02_C1_C",
+          "text": "反问价码：不评算式真假，先问漏风后谁来兜底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_ask_price_and_blame",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_C1",
+          "label": "反问价码：不评算式真假，先问漏风后谁来兜底。",
+          "source_text": "反问价码：不评算式真假，先问漏风后谁来兜底。"
+        }
+      ],
+      "choice_group": "V04_S02_C1"
+    },
+    {
+      "node_id": "V04_S02_C2",
+      "prompt": "暗灰绒盘里的瑞士箱铜匙泛着哑光，万斯的眼睛死扣着我的双手。我该如何接下这趟四月前的脏活：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S02_C2_A",
+          "text": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_accept_with_clean_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_A1",
+          "label": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。",
+          "source_text": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。"
+        },
+        {
+          "choice_id": "V04_S02_C2_B",
+          "text": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_demand_vance_escort",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_B1",
+          "label": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。",
+          "source_text": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。"
+        },
+        {
+          "choice_id": "V04_S02_C2_C",
+          "text": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_test_swiss_key_weight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_C1",
+          "label": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。",
+          "source_text": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。"
+        }
+      ],
+      "choice_group": "V04_S02_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S02_N001",
+      "type": "narration",
+      "next_node_id": "V04_S02_N002",
+      "text": "一八八二年三月二十六日，晚八点整。梅费尔沙龙内室的煤气壁灯拧到低火，墙角挂钟的铜摆声稳得发冷。红木长案上摊着一册深青封皮的伯尔斯通密账，旁边横着一架磨得发亮的黑檀算盘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S02_N002",
+      "type": "action",
+      "next_node_id": "V04_S02_N003",
+      "text": "我停在绒毯边缘，没有多往前迈一步。帽檐压得极低，暗红长发全收在帽里，双手戴着黑羊皮手套，右腕内侧那道酸蚀旧疤被皮料裹得严严实实。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N003",
+      "type": "action",
+      "next_node_id": "V04_S02_N004",
+      "text": "朱迪丝·莫里亚蒂坐在长案正后方，头上的暗紫黑纱贵妇礼帽端端正正戴着，纱帘垂落，遮住半截眉眼，整个人纹丝未动。伊芙琳·万斯立在她右后侧，未戴帽，黑发盘成利落低髻，领口别着一枚磨去徽记的旧铜针。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N005",
+      "text": "「教授，人带进来了。雨伞和拎袋都留在门房，身上没搜出纸片，只坚持戴着这双黑手套。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N006",
+      "text": "「知道了，伊芙琳。茶不必急着倒，先把门插好。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N006",
+      "type": "thought",
+      "next_node_id": "V04_S02_N007",
+      "text": "万斯唤出「教授」两个字的时候，脊背绷得笔直。屋里壁炉的火烧得规规矩矩，连茶盏都不敢响一下，比警局的传票还压人。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S02_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N008",
+      "text": "「教授，晚上好。外头雾重，我绕着干石板路过来的，鞋底蹭得干净，不敢弄脏您的屋子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N009",
+      "text": "「脚底干净了，手未必干净。凯恩小姐，您这双黑羊皮手套缝得倒厚实，进了屋也不肯摘下来透透气？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N009",
+      "type": "action",
+      "next_node_id": "V04_S02_N010",
+      "text": "万斯说完，目光冷冷扫过我的袖口，左手顺势将密账的书脊推齐了桌面木纹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N011",
+      "text": "「早年在药房捣料，手腕落下点怕冷的老毛病。万斯小姐若是不放心，我可以把两只掌心翻出来给您瞧瞧，里头连根药签都没藏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N012",
+      "text": "「手套随她戴着。白教堂出来的姑娘护着自己的体面，总比伸出一双满是旧疮的手扫了算盘的兴致强。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N012",
+      "type": "action",
+      "next_node_id": "V04_S02_N013",
+      "text": "朱迪丝没有抬头，指尖轻捻胸前暗银色怀表链的搭扣。她的另一只手握着细尖蓝黑铁胆墨水笔，在纸页右上角划了一道极细的斜线，随手把笔尖搁回瓷架。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N014",
+      "text": "「三月已经走到尾巴上了，凯恩小姐。去年十一月在门廊递的那张南岸船期帖，虽然掺了八成假数，好歹说明你认得潮汐差。今晚叫你进内室，我要看你能不能碰一点更沉的东西。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N015",
+      "text": "「教授开价，我听差。只是我一个送药跑腿的，要是太沉，怕拿不稳摔碎了您的瓷。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N015",
+      "type": "action",
+      "next_node_id": "V04_S02_N016",
+      "text": "朱迪丝伸手拨了一下黑檀算盘最左栏的两颗算珠，木珠撞出两声冷脆的轻响。她将那册深青封皮的伯尔斯通密账往前推了些。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N016",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N017",
+      "text": "「萨塞克斯寄来的旧账，翻到第三栏。字面记着谷仓和运费，怎么拆，不用你懂。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N018",
+      "text": "「教授，这本账的底稿只过过您和我的手。外头刚有人在打听萨塞克斯的邮路，这时候摆到凯恩小姐面前，不妥。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N019",
+      "text": "「你紧张得太早了，伊芙琳。摊在她面前的，本来就打算往里掺沙子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N020",
+      "text": "「你在药房配过缓释粉，该懂这个理。整罐掺假一眼就穿帮，可要是只动底数三厘，查账的人只会自己往错处算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N020",
+      "type": "thought",
+      "next_node_id": "V04_S02_N021",
+      "text": "昨晚在221B的茶几上，我刚见过伯尔斯通的字条。如今坐进梅费尔，她偏挑这册账来试探我的嘴——先前我暗地里留过手脚，眼下反倒轮到她拿假抄本试我深浅了。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S02_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N022",
+      "text": "「教授说得这么深奥，我可听不太懂。不过药铺里掺坏了糖浆，砸的可是自己的招牌。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1",
+      "text": "「不错。那你现在低头看一眼第三栏，说说看，这一列数字哪里沾了脏东西？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1",
+      "type": "choice",
+      "prompt": "伯尔斯通密账的第三栏敞在灯影里，黑檀算盘静静横在案边，万斯的目光牢牢卡在我戴着手套的双手上。我该怎么接朱迪丝这记试探：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S02_C1_A",
+          "text": "装傻示弱：推说不懂高等算学，只认秤星真假。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_play_dumb_apothecary",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_A1",
+          "label": "装傻示弱：推说不懂高等算学，只认秤星真假。",
+          "source_text": "装傻示弱：推说不懂高等算学，只认秤星真假。"
+        },
+        {
+          "choice_id": "V04_S02_C1_B",
+          "text": "顺势点破：指出第三栏借贷余数与账期对不上口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_point_out_blank_column",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_B1",
+          "label": "顺势点破：指出第三栏借贷余数与账期对不上口。",
+          "source_text": "顺势点破：指出第三栏借贷余数与账期对不上口。"
+        },
+        {
+          "choice_id": "V04_S02_C1_C",
+          "text": "反问价码：不评算式真假，先问漏风后谁来兜底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c1_ask_price_and_blame",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C1_C1",
+          "label": "反问价码：不评算式真假，先问漏风后谁来兜底。",
+          "source_text": "反问价码：不评算式真假，先问漏风后谁来兜底。"
+        }
+      ],
+      "choice_group": "V04_S02_C1"
+    },
+    {
+      "node_id": "V04_S02_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_A2",
+      "text": "「教授您抬举我了。我只在白教堂认得药秤和账本末尾的红印，这满页的歪歪数字看得我眼花，哪敢乱指哪行脏了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_A3",
+      "text": "「装糊涂倒是快。上回在南岸货栈，凯恩小姐连驳船交接的错号都一眼挑出来了，怎么进了梅费尔反倒不认字了？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_A4",
+      "text": "「无妨。肯装傻的人，至少知道闭嘴。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_A4",
+      "type": "action",
+      "next_node_id": "V04_S02_N023",
+      "text": "我顺从地垂下眼，左手拇指隔着黑羊皮轻轻抵住右腕内侧的旧疤，没去接万斯那句旧账。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_B2",
+      "text": "「我看不懂您的密码怎么拆，可第三栏底下那两个尾数，按月结运费算总差着一截。要是真要抄出去骗人，这截尾巴收得太齐整了，倒像特意留给别人踩的坑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_B3",
+      "text": "「眼力及格。这处错位，档案室的人未必看得出来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_B4",
+      "text": "「眼太尖的人，往往活不到领尾款那天。教授，她连借贷余数都敢当面拆解，这趟活更不能让她经手。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_B4",
+      "type": "action",
+      "next_node_id": "V04_S02_N023",
+      "text": "朱迪丝抬起一根手指轻轻按住吸墨纸，制止了万斯的逼问，帽檐下的黑纱跟着晃了一道冷影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_C2",
+      "text": "「哪行沾了脏东西，我说了不算。我只关心一件事，要是带着这本假账走出这扇门，半道上叫警局或是白厅的人拦住了，教授打算怎么打发我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_C3",
+      "text": "「还没领差事，倒先讲起退路来了。梅费尔的规矩，向来只给办事的人算工钱。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C1_C4",
+      "text": "「让她问。街头混出来的孩子先算亏本再算进项，说明她脑子清醒。真要被截住了，我不会认账，可我也不会让死人开口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C1_C4",
+      "type": "action",
+      "next_node_id": "V04_S02_N023",
+      "text": "我轻轻笑了半声，把两只戴着黑手套的手交叠在身前，权当收下了她这句不带温度的实话。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N023",
+      "type": "narration",
+      "next_node_id": "V04_S02_N024",
+      "text": "挂钟走到八点二十五分。煤气火苗稳稳吐着青白边缘，把桌面上蓝黑墨迹照得发亮。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S02_N024",
+      "type": "action",
+      "next_node_id": "V04_S02_N025",
+      "text": "朱迪丝合上伯尔斯通密账，从长案右侧的抽屉里滑出一只铺着暗灰绒布的小木盘。盘心静静躺着一枚暗黄色的瑞士箱铜匙样本，匙柄刻着一组磨损了一半的细码。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N026",
+      "text": "「别误会，这枚铜匙打不开任何金库。它只是瑞士箱行寄来的样匙，齿纹差着最后一道暗牙。我要你四月之前替沙龙跑一趟过河的脏活，顺带把这枚样匙带去验个分量。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N026",
+      "type": "thought",
+      "next_node_id": "V04_S02_N027",
+      "text": "瑞士箱铜匙样本，缺了最后一道暗牙。八成挂靠着欧陆那头的暗户，她先拿样匙来过我的手，算盘打得真细。我得把分量和齿纹记进心里，眼神却不能往盘子上多粘半秒。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S02_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N028",
+      "text": "「带账册过河，又要顺手带一枚打不开箱子的样匙？教授，这趟活听着可不像送一帖安神药那么轻巧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N029",
+      "text": "「三月二十八日晚八点前，趁涨潮头一拨雾起来，南岸旧码头会有替帕尔迈尔收风的信使等着。动过手脚的伯尔斯通抄本明天下午由报童送到你药房后门，你连带样匙一并交给他。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N030",
+      "text": "「让帕尔迈尔那位先生吞一口假账？教授，他可不是好糊弄的胃口，万一尝出不对味吐出来了呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N031",
+      "text": "「所以才要你把样匙放进封蜡里一起递过去。对方看见瑞士箱行的记号，自然会先忙着核查欧陆的暗户，没空细究伦敦这边的运费差额。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N032",
+      "text": "「教授，我还是得再劝您一句。这姑娘两头跑的习惯改不了，万一她在渡口提前泄了底，或者把假账底数卖给贝克街呢？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N032",
+      "type": "action",
+      "next_node_id": "V04_S02_N033",
+      "text": "万斯的右手指尖搭上领口那枚旧铜针，站姿纹丝未变，可她盯着我双手的眼神冷得像冬夜的铁尺。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N034",
+      "text": "「卖给贝克街？福尔摩斯小姐正被达特穆尔回来的残局绊着脚，她若真肯替我验这枚样匙，倒省了我一笔邮费。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N034",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2",
+      "text": "「凯恩小姐，样匙和账册都摆在这儿了。四月前你是接这趟活，还是回白教堂的老药房？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2",
+      "type": "choice",
+      "prompt": "暗灰绒盘里的瑞士箱铜匙泛着哑光，万斯的眼睛死扣着我的双手。我该如何接下这趟四月前的脏活：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S02_C2_A",
+          "text": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_accept_with_clean_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_A1",
+          "label": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。",
+          "source_text": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。"
+        },
+        {
+          "choice_id": "V04_S02_C2_B",
+          "text": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_demand_vance_escort",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_B1",
+          "label": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。",
+          "source_text": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。"
+        },
+        {
+          "choice_id": "V04_S02_C2_C",
+          "text": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s02_c2_test_swiss_key_weight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S02_C2_C1",
+          "label": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。",
+          "source_text": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。"
+        }
+      ],
+      "choice_group": "V04_S02_C2"
+    },
+    {
+      "node_id": "V04_S02_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_A2",
+      "text": "「这差事我接了。规矩说在明处，不留字据，给我一枚无号马车铜牌，再定个撤身暗号。货一脱手，我和信使各走各路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_A3",
+      "text": "「算得利落。伊芙琳，把无号牌子和三枚金币搁在门廊托盘里，暗号就用收工前的两声渡船汽笛。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_A4",
+      "text": "「是，教授。提醒凯恩小姐一句，汽笛响过两声之后，别往回张望。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_A4",
+      "type": "action",
+      "next_node_id": "V04_S02_N035",
+      "text": "我欠身应了声好，记下账册封皮上蓝黑墨水的封口位置。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_B2",
+      "text": "「万斯小姐既然信不过我这双手，干脆您亲自去南岸渡口外头压阵吧。账册封口您亲手查，样匙交出去那一刻您亲眼看，省得回头说我两头卖乖。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_B3",
+      "text": "「我巴不得去盯着。教授，让我去雾里站半个钟头，至少能保住这本抄本不偏不倚落进帕尔迈尔的口袋。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_B4",
+      "text": "「会借势。行，伊芙琳守外围，别惊动眼线。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S02_N035",
+      "text": "万斯冷冷扫了我一眼，左手又把案角的吸墨纸抚平了一次，算是把这笔同行账记在了心上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_C2",
+      "text": "「让我先掂掂分量总行吧？万一递出去的样匙轻得像张薄铁片，对方一眼识破了，我连转身跑的机会都没有。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_C2",
+      "type": "action",
+      "next_node_id": "V04_S02_C2_C3",
+      "text": "得到朱迪丝极浅的颔首后，我伸出戴着黑羊皮手套的右手，小心捻起那枚瑞士箱铜匙样本。黄铜沉实，匙齿末端的凹口却比寻常暗锁多留了一道斜边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_C2_C4",
+      "text": "「放回绒盘。真钥匙不在伦敦，别多心。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N035",
+      "text": "「放稳了。你这双手若是再多摩挲一会儿，倒像是想把齿纹印在羊皮手套里头。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N035",
+      "type": "narration",
+      "next_node_id": "V04_S02_N036",
+      "text": "挂钟走到八点五十二分。室内静得能听见红木桌面受潮后极轻微的收缩声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S02_N036",
+      "type": "action",
+      "next_node_id": "V04_S02_N037",
+      "text": "朱迪丝停下捻动表链的指尖，合上暗银色怀表盖，发出一声清脆的咔哒。她从案下抽出一张没有落款的窄纸条，上面记着取货暗语与八点前的潮汛时刻，连同封好火漆的样匙小盒推到长案边缘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S02_N037",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N038",
+      "text": "「二十八日晚八点前，南岸渡口交割。走出梅费尔前记住，那本假抄本要是提前漏进不该看的人手里，你的名字就别想留在算盘边角上了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N038",
+      "type": "dialogue",
+      "next_node_id": "V04_S02_N039",
+      "text": "「教授把心放回肚子里。收了您的金币，我连鞋底的泥都替您蹭得干干净净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S02_N039",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我收起火漆小盒与无名纸条塞进内袋，压了压遮住暗红长发的帽檐，黑羊皮手套牢牢裹住双手。转身退到门廊前时，万斯的皮鞋停在门槛内半步，没有多送。壁灯低低燃着，朱迪丝端坐在黑檀算盘后头，暗紫黑纱贵妇礼帽纹丝未动，室内静得落针可闻。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

@@ -1,0 +1,1297 @@
+{
+  "scene_id": "V03_S25",
+  "title": "冷雾石桥与空药匣：普林斯顿邮局的截电之夜",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S25_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S25_N34：1882年3月2日17:35，梅格戴严深色羊毛兜帽、厚绒帽与黑羊皮长手套，与夏洛蒂、琼携缺角火漆回执残纸折返巴斯克维尔庄园，普林斯顿石桥没入冷雾。",
+  "location_id": "LOC_PRINCETOWN_POST",
+  "meta": {
+    "time": "1882-03-02 16:40–17:35",
+    "location": "德文郡·普林斯顿荒原石桥与小镇邮电所",
+    "location_id": "LOC_PRINCETOWN_POST",
+    "bg_asset_id": "BG_PRINCETOWN_POST_FOG_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "BGM_DARTMOOR_FOG_TENSION",
+    "hat_state_log": {
+      "char_mc": "全程佩戴深色羊毛兜帽与厚绒帽严遮暗赤铜长发，全程佩戴黑羊皮长手套严遮右腕酸蚀旧疤",
+      "char_charlotte": "全程佩戴深灰猎鹿帽",
+      "char_joan": "全程佩戴深绿圆帽"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S25_01",
+      "term": "埃克塞特延误电报底单",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S25_N08",
+      "short_def": "普林斯顿邮电所留存的电报抄件，发报时间被刮改二十分钟，正文少了六个字，缺副联且右下角补有带横杠的三位数编号。",
+      "protagonist_note": "这帮人连电报底单都敢动刀子，写编号的习惯跟后院排水沟那张油布残页一模一样。"
+    },
+    {
+      "tooltip_id": "TT_V03_S25_02",
+      "term": "空扁锡药匣（7%定制大烟）",
+      "category": "人物状态",
+      "unlock_node_id": "V03_S25_N06",
+      "short_def": "夏洛蒂随身携带的扁锡药匣，原装7%定制生物碱大烟，此时已空至见底，只留褐色碎渣。",
+      "protagonist_note": "大侦探的嗓子和手都在发抖，可惜她宁可硬扛着挨冻，也绝不会先向军医低头。"
+    },
+    {
+      "tooltip_id": "TT_V03_S25_03",
+      "term": "缺角火漆回执残纸",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S25_N30",
+      "short_def": "邮电所黄铜信箱缝里刚落下的埃克塞特补发回执，标注转交巴斯克维尔庄园，火漆缺角且缺少收件人画押。",
+      "protagonist_note": "截电的人压根没走远，今晚回了庄园正门，怕是有一场硬仗等着呢。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S25_N01",
+      "type": "narration",
+      "text": "一八八二年三月二日，星期四，下午四点四十分。普林斯顿小镇的冷雾漫过花岗岩拱桥，邮电所门檐下的油灯只照得亮半块湿石阶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S25_N02"
+    },
+    {
+      "node_id": "V03_S25_N02",
+      "type": "action",
+      "text": "我压低深色羊毛兜帽，里头的厚绒帽把暗赤铜长发裹严实，黑羊皮长手套扣紧腕口。夏洛蒂顶着深灰猎鹿帽掀帘出来，捏着两张发黄的电报底单；琼戴深绿圆帽跟在后头，手拎着铜扣发亮的黑皮药箱。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_N03"
+    },
+    {
+      "node_id": "V03_S25_N03",
+      "type": "dialogue",
+      "text": "「少抄了六个字。伦敦发往庄园那封密电，经埃克塞特转进来时，压根没按原稿送。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N04"
+    },
+    {
+      "node_id": "V03_S25_N04",
+      "type": "dialogue",
+      "text": "「柜台伙计说，前天傍晚有个穿油布雨披的差役替庄园领走了副本。梅格，这么大雾，你怎么站在桥头上？」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N05"
+    },
+    {
+      "node_id": "V03_S25_N05",
+      "type": "dialogue",
+      "text": "「华生医生别误会，灶房差我来称粗盐，顺道问问伦敦回信。谁料雾厚得看不见驴车，只好在桥栏边喘口气呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N06"
+    },
+    {
+      "node_id": "V03_S25_N06",
+      "type": "action",
+      "text": "夏洛蒂把底单折进外袋，掏出一只扁锡药匣。盖子咔哒弹开，里头只剩几粒褐渣。她拇指在匣沿顿了一下，指尖发颤，又啪地合上塞回兜里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_N07"
+    },
+    {
+      "node_id": "V03_S25_N07",
+      "type": "thought",
+      "text": "七成定制大烟的扁锡匣空了。冷雾里硬扛烟瘾可不好受。我夹层里还缝着半支掺了缓释奎宁的旧货，讲价的时候，这东西比十句好话都管用。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S25_N08"
+    },
+    {
+      "node_id": "V03_S25_N08",
+      "type": "dialogue",
+      "text": "「收起杂货铺闲话，梅格。这张底单发报戳被刮淡过，原该钉着副联，如今只剩半个铁钉眼。右下角还有铅笔补的三位数带横杠。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N09"
+    },
+    {
+      "node_id": "V03_S25_N09",
+      "type": "dialogue",
+      "text": "「夏洛蒂，风口太凉，你嘴唇发青了。底单收进防水袋，回庄园再对笔迹吧。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N10"
+    },
+    {
+      "node_id": "V03_S25_N10",
+      "type": "dialogue",
+      "text": "「别管我，琼。你倒不如先替我看好凯恩小姐，别让她一转眼溜回雾里去。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N11"
+    },
+    {
+      "node_id": "V03_S25_N11",
+      "type": "dialogue",
+      "text": "「哎哟，福尔摩斯小姐冤枉我呀。上回后院那块油布残页我一点没留全交您了。小伙计写个数字带横杠，总不能算我头上吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N12"
+    },
+    {
+      "node_id": "V03_S25_N12",
+      "type": "action",
+      "text": "夏洛蒂向前迈了半步，靴底碾过湿青苔。她压低帽檐和声音，呼出的白气扑到我领口边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_N13"
+    },
+    {
+      "node_id": "V03_S25_N13",
+      "type": "dialogue",
+      "text": "「十二天前你在后院亲口认过，这是伦敦南岸货栈的加急写法。邮局小伙计学不来那套撇捺。梅格，别绕圈子，我今天耐心不多。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N14"
+    },
+    {
+      "node_id": "V03_S25_N14",
+      "type": "thought",
+      "text": "她手在抖、嗓子发涩，眼睛还是毒得很。南岸字迹要是记进公账，我退路就全堵死了。琼右手又按上左肩旧伤处，眼神没离过我袖口。得赶在她喝止前亮出那半支缓释剂。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S25_C1"
+    },
+    {
+      "node_id": "V03_S25_C1_A_1",
+      "type": "action",
+      "text": "我往桥栏内侧挪一步，拿宽袖口遮住琼那边的视线，隔着黑羊皮手套摸出夹层里的深琥珀小药管，贴着底单角递到夏洛蒂指边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_C1_A_2"
+    },
+    {
+      "node_id": "V03_S25_C1_A_2",
+      "type": "dialogue",
+      "text": "「小姐嗓子都紧了，还较什么真呢。夹层里就剩这半支旧货，将就压压冷气吧。待会儿填邮电所登记簿，右下角那串南岸字迹帮我盖过去，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_A_3"
+    },
+    {
+      "node_id": "V03_S25_C1_A_3",
+      "type": "dialogue",
+      "text": "「倒会挑时候做买卖。奎宁味压不住，掺得挺熟手。行，编号我另页收着，暂不报给埃克塞特分局。这半支账回头再跟你算。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_A_4"
+    },
+    {
+      "node_id": "V03_S25_C1_A_4",
+      "type": "dialogue",
+      "text": "「记着就记着呗，总比冻得握不住笔强呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N18"
+    },
+    {
+      "node_id": "V03_S25_C1_B_1",
+      "type": "dialogue",
+      "text": "「您急着记我名字也成，可匣子空得叮当响，明早荒原再起雾，谁替您把南岸货栈的转递暗号对出来呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_2"
+    },
+    {
+      "node_id": "V03_S25_C1_B_2",
+      "type": "dialogue",
+      "text": "「刚摸着点门道，就敢拿空匣子跟我算账了。衣袋里捂着什么，又想抠哪句话？」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_3"
+    },
+    {
+      "node_id": "V03_S25_C1_B_3",
+      "type": "dialogue",
+      "text": "「半支压寒气的旧货，掺了点苦味，能顶到明午后。您把交公抄件上的南岸铅笔字抹开，我就连药带话一并交给您。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_4"
+    },
+    {
+      "node_id": "V03_S25_C1_B_4",
+      "type": "dialogue",
+      "text": "「拿出来。抄件只留缺联和时间差，南岸字迹归我私账。别耍花招。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N18"
+    },
+    {
+      "node_id": "V03_S25_C1_C_1",
+      "type": "action",
+      "text": "我咳了两声，当着琼的面抖开揉皱的油纸包，冲出股丁香薄荷味。趁她蹙眉低头闻纸包，我把那半支深琥珀小药管压进了夏洛蒂袖袋里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_C1_C_2"
+    },
+    {
+      "node_id": "V03_S25_C1_C_2",
+      "type": "dialogue",
+      "text": "「雾重胸闷，备了点丁香薄荷含片。小姐闻闻？底单那行铅笔号留您自己看，别往驿站簿子上抄就行。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_C_3"
+    },
+    {
+      "node_id": "V03_S25_C1_C_3",
+      "type": "dialogue",
+      "text": "「当着军医的面还敢偷塞东西。行，字迹我不填进公账，你最好真能顺着它摸到剪邮袋的手。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C1_C_4"
+    },
+    {
+      "node_id": "V03_S25_C1_C_4",
+      "type": "dialogue",
+      "text": "「那可当然，我比小姐还怕账烂在脚底下呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N18"
+    },
+    {
+      "node_id": "V03_S25_N18",
+      "type": "action",
+      "text": "邮电所的木头百叶窗里头哐当响了一声，值班员大概正把电报机收好锁进柜子，漏出的昏黄光柱恰好斜切过石桥边。风卷起地上的湿枯草，打着旋擦过三个人的鞋尖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_N19"
+    },
+    {
+      "node_id": "V03_S25_N19",
+      "type": "dialogue",
+      "text": "「先理清头绪。发报时间被往前刮改了二十分钟，刚好卡在庄园马车回程前头。那个领走副本的雨披差役没有留下签收画押，说明埃克塞特那边多半也有人跟着漏风。琼，把这几个时间点记进本子。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N20"
+    },
+    {
+      "node_id": "V03_S25_N20",
+      "type": "dialogue",
+      "text": "「先别急着让我记。梅格，你刚才往夏洛蒂袖口边凑的时候，我闻见了一股苦涩味。那可不光是什么丁香薄荷，是奎宁混着劣质生物碱的底味。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N21"
+    },
+    {
+      "node_id": "V03_S25_N21",
+      "type": "dialogue",
+      "text": "「我在贝克街就跟你说得很清楚，夏洛蒂的脉搏好不容易才缓过来一点。你大老远跟着来到达特穆尔，手里还偷偷摸摸往她袖兜里塞这种掺假药？把你刚碰过药管的那只手给我拿出来看看。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N22"
+    },
+    {
+      "node_id": "V03_S25_N22",
+      "type": "dialogue",
+      "text": "「华生医生这鼻子真是军医里头拔尖的。可您别光冲着我发火呀，小姐这几天晚上没睡安生，随身的扁锡匣子空得能听见回响。我要是不帮着垫一口，等明天真在沼泽里犯起晕来，谁替您扛着查完这桩案子。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N23"
+    },
+    {
+      "node_id": "V03_S25_N23",
+      "type": "dialogue",
+      "text": "「琼，行了。我自己有分寸，这东西我还没碰，心里清楚里头掺了几成料。她认得南岸货号，今晚把她按在这儿搜身，明天截电的线索照样得断。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N24"
+    },
+    {
+      "node_id": "V03_S25_N24",
+      "type": "dialogue",
+      "text": "「夏洛蒂，你每回护着她的时候都说心里有数。可人在戒断发冷的时候最听不进去劝。梅格，我不管你跟她私底下做什么买卖，今天在这座桥上，你不给我一个能落在实处的说法，今晚回了庄园我就请管家锁了客房门。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N25"
+    },
+    {
+      "node_id": "V03_S25_N25",
+      "type": "thought",
+      "text": "军医一旦动了真火，光靠耍嘴皮子敷衍不过去的。她左肩旧伤遇着阴冷天肯定又发酸了，站这儿跟我死磕，全是为了拉住夏洛蒂不滑下去。我不能摘手套露右腕旧疤，也不能让她真把我锁进客房里断了外头耳目。挑个她肯认的规矩，先把今晚这一关稳稳垫过去。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S25_C2"
+    },
+    {
+      "node_id": "V03_S25_C2_A_1",
+      "type": "dialogue",
+      "text": "「好呀，既然医生信不过我这张嘴，咱们就落笔算账。把今天下午四点四十、埃克塞特底单缺了副联、还有我站在这座石桥边亲口应承不私下往庄园送药的事，全写进您那本小册子里。真出了岔子，您拿字据找我，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_A_2"
+    },
+    {
+      "node_id": "V03_S25_C2_A_2",
+      "type": "dialogue",
+      "text": "「字据我写下来，可不是为了替你遮账。既写了你的名字，往后回庄园药房熬什么、拿什么，都得先经过我眼里。行，算你没撒泼赖掉。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_A_3"
+    },
+    {
+      "node_id": "V03_S25_C2_A_3",
+      "type": "dialogue",
+      "text": "「记快点吧，琼。铅笔头都要让湿气泡软了，咱们还得趁天黑透前赶回矮墙那边。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N30"
+    },
+    {
+      "node_id": "V03_S25_C2_B_1",
+      "type": "dialogue",
+      "text": "「您要是怀疑我藏了什么见不得光的猛料，我这儿正好还有张药包垫底的油纸，您凑近闻闻看。纯奎宁压得太苦，我才拌了点丁香末防受潮。手套我可不能摘，阴天手腕子见了冷风就发僵，您一个当医生的总不能逼着我吹病吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_B_2"
+    },
+    {
+      "node_id": "V03_S25_C2_B_2",
+      "type": "dialogue",
+      "text": "「的确有一股丁香和奎宁的杂味。算我今天没抓实你的现行，不过手套里捂着的伤，回屋烤暖了记得涂点药膏。别以为拿这点苦药就能糊弄过去，夏洛蒂那边我盯着呢。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_B_3"
+    },
+    {
+      "node_id": "V03_S25_C2_B_3",
+      "type": "dialogue",
+      "text": "「行了，闻够就收起来。真要再吹一刻钟风，受寒的就不只她一个了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N30"
+    },
+    {
+      "node_id": "V03_S25_C2_C_1",
+      "type": "dialogue",
+      "text": "「华生医生，您要锁我的客房门，我一个丫头片子也拦不住。可咱们现在站在这儿吵半个钟头，明早伦敦要是再发急电过来，穿雨披的差役照样会提前把副本摸走。庄园里真出了人命，您这本医案记着锁了我，能顶什么用呀？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_C_2"
+    },
+    {
+      "node_id": "V03_S25_C2_C_2",
+      "type": "dialogue",
+      "text": "「少拿人命来压我，梅格。我知道轻重缓急，今晚先不锁你。但回庄园之后，你离夏洛蒂的烟斗和药匣远着点，一旦叫我撞见你再乱掺东西，可就不只是写笔记这么简单了。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_C2_C_3"
+    },
+    {
+      "node_id": "V03_S25_C2_C_3",
+      "type": "dialogue",
+      "text": "「她说得没错，琼。真正盯着明早头班电报的人可不会等咱们吵完。走吧，别把脚下这点时间耗光了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N30"
+    },
+    {
+      "node_id": "V03_S25_N30",
+      "type": "action",
+      "text": "话音刚落，邮电所门檐下的黄铜信箱缝里啪嗒落出一张纸片。值班员拉下了里头的木闩，灯影暗了一半。夏洛蒂弯腰拈起那张副联残纸，翻过来一看，火漆印缺了个脆角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S25_N31"
+    },
+    {
+      "node_id": "V03_S25_N31",
+      "type": "dialogue",
+      "text": "「埃克塞特今晚刚补发过来的一张回执。上面只写着‘转交巴斯克维尔庄园’，却连收件人的画押都没盖。对方根本没打算走远，今晚就会在庄园里碰面。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N32"
+    },
+    {
+      "node_id": "V03_S25_N32",
+      "type": "dialogue",
+      "text": "「我把时间记好了。走吧，趁雾还没彻底压死石板路，早点赶回去守着正门。梅格，跟在我们三步之内，别掉队。」",
+      "speaker_label": "char_joan",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N33"
+    },
+    {
+      "node_id": "V03_S25_N33",
+      "type": "dialogue",
+      "text": "「得令，华生医生放心，这么大的雾我可不敢乱跑。二位前头打灯，我拎着这袋粗盐紧紧跟着就是了。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S25_N34"
+    },
+    {
+      "node_id": "V03_S25_N34",
+      "type": "narration",
+      "text": "五点三十五分，我把深色羊毛兜帽的系带又勒紧了一格，确认厚绒帽檐遮严了鬓角，黑羊皮手套稳稳贴着腕口。前方那盏提灯的昏光一晃一晃，普林斯顿的石桥很快就被冷雾吞没了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S25_C1",
+      "prompt": "冷雾压住石桥，空药匣与南岸字迹撞在一处，我该怎么接这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S25_C1_A",
+          "text": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_offer_half_vial",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_A_1",
+          "label": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。",
+          "source_text": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。"
+        },
+        {
+          "choice_id": "V03_S25_C1_B",
+          "text": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_keep_vial_bargain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_B_1",
+          "label": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。",
+          "source_text": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。"
+        },
+        {
+          "choice_id": "V03_S25_C1_C",
+          "text": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_pass_bitter_tea_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_C_1",
+          "label": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。",
+          "source_text": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。"
+        }
+      ],
+      "choice_group": "V03_S25_C1"
+    },
+    {
+      "node_id": "V03_S25_C2",
+      "prompt": "琼压低帽檐盯紧了我的黑羊皮手套，不打算轻飘飘揭过这笔账，我必须决定怎么安抚她：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S25_C2_A",
+          "text": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_admit_delay_note",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_A_1",
+          "label": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。",
+          "source_text": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。"
+        },
+        {
+          "choice_id": "V03_S25_C2_B",
+          "text": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_feign_cold_remedy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_B_1",
+          "label": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。",
+          "source_text": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。"
+        },
+        {
+          "choice_id": "V03_S25_C2_C",
+          "text": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_pivot_to_exeter_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_C_1",
+          "label": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。",
+          "source_text": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。"
+        }
+      ],
+      "choice_group": "V03_S25_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S25_N01",
+      "type": "narration",
+      "next_node_id": "V03_S25_N02",
+      "text": "一八八二年三月二日，星期四，下午四点四十分。普林斯顿小镇的冷雾漫过花岗岩拱桥，邮电所门檐下的油灯只照得亮半块湿石阶。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S25_N02",
+      "type": "action",
+      "next_node_id": "V03_S25_N03",
+      "text": "我压低深色羊毛兜帽，里头的厚绒帽把暗赤铜长发裹严实，黑羊皮长手套扣紧腕口。夏洛蒂顶着深灰猎鹿帽掀帘出来，捏着两张发黄的电报底单；琼戴深绿圆帽跟在后头，手拎着铜扣发亮的黑皮药箱。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N04",
+      "text": "「少抄了六个字。伦敦发往庄园那封密电，经埃克塞特转进来时，压根没按原稿送。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N05",
+      "text": "「柜台伙计说，前天傍晚有个穿油布雨披的差役替庄园领走了副本。梅格，这么大雾，你怎么站在桥头上？」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N06",
+      "text": "「华生医生别误会，灶房差我来称粗盐，顺道问问伦敦回信。谁料雾厚得看不见驴车，只好在桥栏边喘口气呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N06",
+      "type": "action",
+      "next_node_id": "V03_S25_N07",
+      "text": "夏洛蒂把底单折进外袋，掏出一只扁锡药匣。盖子咔哒弹开，里头只剩几粒褐渣。她拇指在匣沿顿了一下，指尖发颤，又啪地合上塞回兜里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_N07",
+      "type": "thought",
+      "next_node_id": "V03_S25_N08",
+      "text": "七成定制大烟的扁锡匣空了。冷雾里硬扛烟瘾可不好受。我夹层里还缝着半支掺了缓释奎宁的旧货，讲价的时候，这东西比十句好话都管用。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S25_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N09",
+      "text": "「收起杂货铺闲话，梅格。这张底单发报戳被刮淡过，原该钉着副联，如今只剩半个铁钉眼。右下角还有铅笔补的三位数带横杠。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N10",
+      "text": "「夏洛蒂，风口太凉，你嘴唇发青了。底单收进防水袋，回庄园再对笔迹吧。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N11",
+      "text": "「别管我，琼。你倒不如先替我看好凯恩小姐，别让她一转眼溜回雾里去。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N12",
+      "text": "「哎哟，福尔摩斯小姐冤枉我呀。上回后院那块油布残页我一点没留全交您了。小伙计写个数字带横杠，总不能算我头上吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N12",
+      "type": "action",
+      "next_node_id": "V03_S25_N13",
+      "text": "夏洛蒂向前迈了半步，靴底碾过湿青苔。她压低帽檐和声音，呼出的白气扑到我领口边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N14",
+      "text": "「十二天前你在后院亲口认过，这是伦敦南岸货栈的加急写法。邮局小伙计学不来那套撇捺。梅格，别绕圈子，我今天耐心不多。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N14",
+      "type": "thought",
+      "next_node_id": "V03_S25_C1",
+      "text": "她手在抖、嗓子发涩，眼睛还是毒得很。南岸字迹要是记进公账，我退路就全堵死了。琼右手又按上左肩旧伤处，眼神没离过我袖口。得赶在她喝止前亮出那半支缓释剂。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S25_C1",
+      "type": "choice",
+      "prompt": "冷雾压住石桥，空药匣与南岸字迹撞在一处，我该怎么接这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S25_C1_A",
+          "text": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_offer_half_vial",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_A_1",
+          "label": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。",
+          "source_text": "借挡风掏出夹层里半支掺假缓释剂，换她在归档底单时遮掩南岸字迹。"
+        },
+        {
+          "choice_id": "V03_S25_C1_B",
+          "text": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_keep_vial_bargain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_B_1",
+          "label": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。",
+          "source_text": "按住内袋不肯掏药，拿南岸货号与换手规律做筹码，逼夏洛蒂先开口。"
+        },
+        {
+          "choice_id": "V03_S25_C1_C",
+          "text": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c1_pass_bitter_tea_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C1_C_1",
+          "label": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。",
+          "source_text": "先递苦薄荷丁香纸包引开琼的视线，再隔石栏把半支药塞进夏洛蒂掌心。"
+        }
+      ],
+      "choice_group": "V03_S25_C1"
+    },
+    {
+      "node_id": "V03_S25_C1_A_1",
+      "type": "action",
+      "next_node_id": "V03_S25_C1_A_2",
+      "text": "我往桥栏内侧挪一步，拿宽袖口遮住琼那边的视线，隔着黑羊皮手套摸出夹层里的深琥珀小药管，贴着底单角递到夏洛蒂指边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_A_3",
+      "text": "「小姐嗓子都紧了，还较什么真呢。夹层里就剩这半支旧货，将就压压冷气吧。待会儿填邮电所登记簿，右下角那串南岸字迹帮我盖过去，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_A_4",
+      "text": "「倒会挑时候做买卖。奎宁味压不住，掺得挺熟手。行，编号我另页收着，暂不报给埃克塞特分局。这半支账回头再跟你算。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_A_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N18",
+      "text": "「记着就记着呗，总比冻得握不住笔强呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_2",
+      "text": "「您急着记我名字也成，可匣子空得叮当响，明早荒原再起雾，谁替您把南岸货栈的转递暗号对出来呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_3",
+      "text": "「刚摸着点门道，就敢拿空匣子跟我算账了。衣袋里捂着什么，又想抠哪句话？」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_B_4",
+      "text": "「半支压寒气的旧货，掺了点苦味，能顶到明午后。您把交公抄件上的南岸铅笔字抹开，我就连药带话一并交给您。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_B_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N18",
+      "text": "「拿出来。抄件只留缺联和时间差，南岸字迹归我私账。别耍花招。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_C_1",
+      "type": "action",
+      "next_node_id": "V03_S25_C1_C_2",
+      "text": "我咳了两声，当着琼的面抖开揉皱的油纸包，冲出股丁香薄荷味。趁她蹙眉低头闻纸包，我把那半支深琥珀小药管压进了夏洛蒂袖袋里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_C_3",
+      "text": "「雾重胸闷，备了点丁香薄荷含片。小姐闻闻？底单那行铅笔号留您自己看，别往驿站簿子上抄就行。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C1_C_4",
+      "text": "「当着军医的面还敢偷塞东西。行，字迹我不填进公账，你最好真能顺着它摸到剪邮袋的手。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C1_C_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N18",
+      "text": "「那可当然，我比小姐还怕账烂在脚底下呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N18",
+      "type": "action",
+      "next_node_id": "V03_S25_N19",
+      "text": "邮电所的木头百叶窗里头哐当响了一声，值班员大概正把电报机收好锁进柜子，漏出的昏黄光柱恰好斜切过石桥边。风卷起地上的湿枯草，打着旋擦过三个人的鞋尖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N20",
+      "text": "「先理清头绪。发报时间被往前刮改了二十分钟，刚好卡在庄园马车回程前头。那个领走副本的雨披差役没有留下签收画押，说明埃克塞特那边多半也有人跟着漏风。琼，把这几个时间点记进本子。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N21",
+      "text": "「先别急着让我记。梅格，你刚才往夏洛蒂袖口边凑的时候，我闻见了一股苦涩味。那可不光是什么丁香薄荷，是奎宁混着劣质生物碱的底味。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N22",
+      "text": "「我在贝克街就跟你说得很清楚，夏洛蒂的脉搏好不容易才缓过来一点。你大老远跟着来到达特穆尔，手里还偷偷摸摸往她袖兜里塞这种掺假药？把你刚碰过药管的那只手给我拿出来看看。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N23",
+      "text": "「华生医生这鼻子真是军医里头拔尖的。可您别光冲着我发火呀，小姐这几天晚上没睡安生，随身的扁锡匣子空得能听见回响。我要是不帮着垫一口，等明天真在沼泽里犯起晕来，谁替您扛着查完这桩案子。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N23",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N24",
+      "text": "「琼，行了。我自己有分寸，这东西我还没碰，心里清楚里头掺了几成料。她认得南岸货号，今晚把她按在这儿搜身，明天截电的线索照样得断。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N25",
+      "text": "「夏洛蒂，你每回护着她的时候都说心里有数。可人在戒断发冷的时候最听不进去劝。梅格，我不管你跟她私底下做什么买卖，今天在这座桥上，你不给我一个能落在实处的说法，今晚回了庄园我就请管家锁了客房门。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N25",
+      "type": "thought",
+      "next_node_id": "V03_S25_C2",
+      "text": "军医一旦动了真火，光靠耍嘴皮子敷衍不过去的。她左肩旧伤遇着阴冷天肯定又发酸了，站这儿跟我死磕，全是为了拉住夏洛蒂不滑下去。我不能摘手套露右腕旧疤，也不能让她真把我锁进客房里断了外头耳目。挑个她肯认的规矩，先把今晚这一关稳稳垫过去。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S25_C2",
+      "type": "choice",
+      "prompt": "琼压低帽檐盯紧了我的黑羊皮手套，不打算轻飘飘揭过这笔账，我必须决定怎么安抚她：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S25_C2_A",
+          "text": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_admit_delay_note",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_A_1",
+          "label": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。",
+          "source_text": "顺着琼的规矩，请她把截电时间、缺联和我的在场经过全部记进随身草稿本留作凭证。"
+        },
+        {
+          "choice_id": "V03_S25_C2_B",
+          "text": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_feign_cold_remedy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_B_1",
+          "label": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。",
+          "source_text": "坦白手里只带了压寒气的苦奎宁与丁香丸，隔着纸包让琼亲眼闻个底，却死守着手套不摘。"
+        },
+        {
+          "choice_id": "V03_S25_C2_C",
+          "text": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s25_c2_pivot_to_exeter_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S25_C2_C_1",
+          "label": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。",
+          "source_text": "把话头拽回庄园明早的头班急电，提醒她真要误了截电时辰，谁也担不起人命责任。"
+        }
+      ],
+      "choice_group": "V03_S25_C2"
+    },
+    {
+      "node_id": "V03_S25_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_A_2",
+      "text": "「好呀，既然医生信不过我这张嘴，咱们就落笔算账。把今天下午四点四十、埃克塞特底单缺了副联、还有我站在这座石桥边亲口应承不私下往庄园送药的事，全写进您那本小册子里。真出了岔子，您拿字据找我，成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_A_3",
+      "text": "「字据我写下来，可不是为了替你遮账。既写了你的名字，往后回庄园药房熬什么、拿什么，都得先经过我眼里。行，算你没撒泼赖掉。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N30",
+      "text": "「记快点吧，琼。铅笔头都要让湿气泡软了，咱们还得趁天黑透前赶回矮墙那边。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_B_2",
+      "text": "「您要是怀疑我藏了什么见不得光的猛料，我这儿正好还有张药包垫底的油纸，您凑近闻闻看。纯奎宁压得太苦，我才拌了点丁香末防受潮。手套我可不能摘，阴天手腕子见了冷风就发僵，您一个当医生的总不能逼着我吹病吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_B_3",
+      "text": "「的确有一股丁香和奎宁的杂味。算我今天没抓实你的现行，不过手套里捂着的伤，回屋烤暖了记得涂点药膏。别以为拿这点苦药就能糊弄过去，夏洛蒂那边我盯着呢。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N30",
+      "text": "「行了，闻够就收起来。真要再吹一刻钟风，受寒的就不只她一个了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_C_2",
+      "text": "「华生医生，您要锁我的客房门，我一个丫头片子也拦不住。可咱们现在站在这儿吵半个钟头，明早伦敦要是再发急电过来，穿雨披的差役照样会提前把副本摸走。庄园里真出了人命，您这本医案记着锁了我，能顶什么用呀？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_C2_C_3",
+      "text": "「少拿人命来压我，梅格。我知道轻重缓急，今晚先不锁你。但回庄园之后，你离夏洛蒂的烟斗和药匣远着点，一旦叫我撞见你再乱掺东西，可就不只是写笔记这么简单了。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N30",
+      "text": "「她说得没错，琼。真正盯着明早头班电报的人可不会等咱们吵完。走吧，别把脚下这点时间耗光了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N30",
+      "type": "action",
+      "next_node_id": "V03_S25_N31",
+      "text": "话音刚落，邮电所门檐下的黄铜信箱缝里啪嗒落出一张纸片。值班员拉下了里头的木闩，灯影暗了一半。夏洛蒂弯腰拈起那张副联残纸，翻过来一看，火漆印缺了个脆角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S25_N31",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N32",
+      "text": "「埃克塞特今晚刚补发过来的一张回执。上面只写着‘转交巴斯克维尔庄园’，却连收件人的画押都没盖。对方根本没打算走远，今晚就会在庄园里碰面。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N33",
+      "text": "「我把时间记好了。走吧，趁雾还没彻底压死石板路，早点赶回去守着正门。梅格，跟在我们三步之内，别掉队。」",
+      "speaker_label": "char_joan",
+      "speaker_id": "char_joan",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S25_N34",
+      "text": "「得令，华生医生放心，这么大的雾我可不敢乱跑。二位前头打灯，我拎着这袋粗盐紧紧跟着就是了。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S25_N34",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "五点三十五分，我把深色羊毛兜帽的系带又勒紧了一格，确认厚绒帽檐遮严了鬓角，黑羊皮手套稳稳贴着腕口。前方那盏提灯的昏光一晃一晃，普林斯顿的石桥很快就被冷雾吞没了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

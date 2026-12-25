@@ -1,0 +1,1508 @@
+{
+  "scene_id": "V05_S14",
+  "title": "松针湿石与气压铜阀：北崖狙击台上的双刃交易",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S14_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S14_N031：1882年5月5日15:10，梅格压低宽檐煤灰呢帽与黑羊皮手套，在瀑布轰鸣与水雾中离开北崖狙击石台，沿湿松针石径疾步绕向莱辛巴赫瀑布下方栈道，赶在正主对峙前夕抵达现场。",
+  "location_id": "loc_reichenbach_north_cliff_ledge",
+  "meta": {
+    "time": "1882-05-05 星期五 14:25-15:10",
+    "location": "瑞士·莱辛巴赫瀑布北侧松林峭壁狙击石台（室外）",
+    "location_id": "loc_reichenbach_north_cliff_ledge",
+    "bg_asset_id": "BG_REICHENBACH_NORTH_LEDGE_V1",
+    "cast": [
+      "char_mc",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_reichenbach_mist_tension",
+    "hat_state_log": {
+      "char_mc": "出木屋后换戴防雨宽檐煤灰呢帽压紧暗赤铜长发，绝不露发；全程戴黑羊皮长手套遮稳右腕旧疤",
+      "char_moran": "室外全程佩戴粗花呢猎装帽，帽檐压低抵挡瀑布水雾"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S14_01",
+      "glossary_id": "GL_V05_VON_HERDER_AIRGUN",
+      "term": "冯·赫尔德无声气枪",
+      "category": "关键器械",
+      "unlock_node_id": "V05_S14_N003",
+      "short_def": "由德国盲人枪匠冯·赫尔德特制的高压无声气枪，靠黄铜储气阀加压发射铅弹，几乎无火光与巨响，适合雾天远距狙杀。",
+      "protagonist_note": "这玩意儿哑得像猫爪，可挨上一颗照样没命，好在铜阀就在枪侧。"
+    },
+    {
+      "tooltip_id": "TT_V05_S14_02",
+      "glossary_id": "GL_V05_REICHENBACH_NORTH_LEDGE",
+      "term": "北崖狙击石台",
+      "category": "关键地点",
+      "unlock_node_id": "V05_S14_N001",
+      "short_def": "位于莱辛巴赫瀑布北侧松林陡坡上的凸出青岩平台，地势高险、瀑雾浓重，可俯瞰通往瀑崖的窄栈道。",
+      "protagonist_note": "松针滑得像抹了油，真摔下去连尸首都得让白水冲没。"
+    },
+    {
+      "tooltip_id": "TT_V05_S14_03",
+      "glossary_id": "GL_V05_BRASS_PRESSURE_VALVE",
+      "term": "储气黄铜旋阀",
+      "category": "核心机关",
+      "unlock_node_id": "V05_S14_N011",
+      "short_def": "无声气枪右侧用来锁闭高压空气的滚花铜阀，一旦拧松泄压，枪管便失去远程杀伤力。",
+      "protagonist_note": "比抢枪省事多了，拧半圈就能让老兵的宝贝变废铁。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S14_N001",
+      "type": "narration",
+      "text": "一八八二年五月五日，星期五，午后两点二十五分。莱辛巴赫瀑布北侧松林笼着白雾，轰鸣灌进耳膜，湿松针踩着发滑。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S14_N002"
+    },
+    {
+      "node_id": "V05_S14_N002",
+      "type": "action",
+      "text": "我把出木屋前换上的宽檐煤灰呢帽压低，藏严了暗赤铜发梢，戴着黑羊皮手套抠住岩缝挪上了最后一步。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N003"
+    },
+    {
+      "node_id": "V05_S14_N003",
+      "type": "action",
+      "text": "矮松岔开窄口，凸出一块三步宽的青石台。莫兰戴着粗花呢猎装帽，半伏在湿石后校装着那支冯·赫尔德无声气枪。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N004"
+    },
+    {
+      "node_id": "V05_S14_N004",
+      "type": "thought",
+      "text": "（比昨晚的岩棚又挪近了一截，枪口正咬住下方窄栈道。雾这么重，火药枪早受了潮，唯有这支储气铜阀发力的无声货能响。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S14_N005"
+    },
+    {
+      "node_id": "V05_S14_N005",
+      "type": "action",
+      "text": "一阵印度雪茄焦味飘散。莫兰没回头，冷嗤一声，右手离开了气枪护圈，摸向了腰侧革套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N006"
+    },
+    {
+      "node_id": "V05_S14_N006",
+      "type": "dialogue",
+      "text": "「左脚踩滑了，松枝擦着衣摆，动静可不算小。出来吧，小丫头，躲在湿雾里装什么哑巴？真当我在山里蹲了半辈子，耳朵老得连这点脚步声都听不出来了？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N007"
+    },
+    {
+      "node_id": "V05_S14_N007",
+      "type": "dialogue",
+      "text": "「上校耳朵真灵，瀑布这么响还听得见松针。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N008"
+    },
+    {
+      "node_id": "V05_S14_N008",
+      "type": "action",
+      "text": "我撑住岩角站上了石台，摊开双手。莫兰翻身半跪，短管手枪指住了我胸口两步外。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N009"
+    },
+    {
+      "node_id": "V05_S14_N009",
+      "type": "dialogue",
+      "text": "「红毛狐狸，你的胆子倒真够肥的。昨晚在北岸岩棚刚晃过一遭，今天倒顺着山脊摸到我的新枪位来了——多佛没把你埋进海底，反倒让你自己爬上了北崖？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N010"
+    },
+    {
+      "node_id": "V05_S14_N010",
+      "type": "dialogue",
+      "text": "「昨晚您留的那半截印度雪茄，顺风飘了半座山坡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N011"
+    },
+    {
+      "node_id": "V05_S14_N011",
+      "type": "action",
+      "text": "瀑雾扑上石台，打亮了气枪侧腹的黄铜旋阀。莫兰食指厚茧贴紧了扳机护圈。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N012"
+    },
+    {
+      "node_id": "V05_S14_N012",
+      "type": "dialogue",
+      "text": "「嘴还是这么碎。达特穆尔泥沼、多佛码头，再到昨晚的北脊岩棚，回回都算你跑得快。怎么，千里迢迢追到瑞士送死？那位福尔摩斯小姐就这么舍得把你一个人往我的枪口上推？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N013"
+    },
+    {
+      "node_id": "V05_S14_N013",
+      "type": "dialogue",
+      "text": "「上校这话太客气了。真想送死，我直接走下头的栈道岂不省事，何必沾一身湿松针爬上来？您大老远扛着这支重铜疙瘩换到北崖，枪口直指着瀑角，总不会是替我打山鹿吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N014"
+    },
+    {
+      "node_id": "V05_S14_N014",
+      "type": "thought",
+      "text": "（短枪真开了火，山谷回声撞三遍，下方正往瀑崖走的人立刻就会警觉。逼他分神，我就够得着那枚储气铜阀。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S14_N015"
+    },
+    {
+      "node_id": "V05_S14_N015",
+      "type": "action",
+      "text": "我瞥了眼脚下：鞋尖抵着松动碎板岩，怀里贴着温热白兰地药瓶，另侧包着多佛一百五十七号与南岸毒账抄件。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N016"
+    },
+    {
+      "node_id": "V05_S14_N016",
+      "type": "dialogue",
+      "text": "「少跟我绕弯子。两分钟内把你的来意说清楚，说不对，我就把你扔下石壁喂冷风。你那位福尔摩斯小姐眼下自顾不暇，连自己能不能活着走出莱辛巴赫都难说，哪还有工夫替你收尸。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1"
+    },
+    {
+      "node_id": "V05_S14_C1_A1",
+      "type": "dialogue",
+      "text": "「来意简单，替您省一条命。您替莫里亚蒂教授办了这么多脏活，可她昨晚从迈林根山腰木屋发去巴塞尔电报房的退路单子上，压根没写您的名字，也没留您的船票。真到了收网的时候，谁先被推出去顶罪，您心里比我清楚。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_A2"
+    },
+    {
+      "node_id": "V05_S14_C1_A2",
+      "type": "action",
+      "text": "我捏出南岸毒账与多佛一百五十七号抄件抖开一角，末行赫然划掉了一串退伍军官的化名。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C1_A3"
+    },
+    {
+      "node_id": "V05_S14_C1_A3",
+      "type": "dialogue",
+      "text": "「拿张破纸就想挑拨我？我在阿富汗山口蹲雪地的时候，靠的从来是自己的眼睛，不听东区丫头胡扯。朱迪丝要留什么退路、在巴塞尔订几张船票，轮不到你一个外人替我操心。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_A4"
+    },
+    {
+      "node_id": "V05_S14_C1_A4",
+      "type": "dialogue",
+      "text": "「那您刚才枪口一沉，又算怎么回事？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N017"
+    },
+    {
+      "node_id": "V05_S14_C1_B1",
+      "type": "dialogue",
+      "text": "「别这么凶嘛，上校。您趴在这块湿石头上吹了一中午冷风，手背都冻得发青了。我怀里有半瓶加过生姜的温热白兰地，迈林根老旅馆厨房里刚温好的，借您暖暖手、润润嗓子，顺便讨几句实话。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_B2"
+    },
+    {
+      "node_id": "V05_S14_C1_B2",
+      "type": "action",
+      "text": "我放慢步子靠前半臂，托起了扁玻璃药瓶。拔开木塞，辛辣酒香散在松风里，余光锁定了滚花铜阀。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C1_B3"
+    },
+    {
+      "node_id": "V05_S14_C1_B3",
+      "type": "dialogue",
+      "text": "「站住，瓶子放石头上。东区卖药丫头递过来的酒，里面没掺曼陀罗或者颠茄碱就算我走运了。你再敢往前凑半步，我先打断你的膝盖，再把你推下山涧。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_B4"
+    },
+    {
+      "node_id": "V05_S14_C1_B4",
+      "type": "dialogue",
+      "text": "「放枪托边上总行吧？真要毒您，我哪用爬这陡坡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N017"
+    },
+    {
+      "node_id": "V05_S14_C1_C1",
+      "type": "dialogue",
+      "text": "「说来意可以，您先低头看看自己的脚边。石台的边缘早被雪水泡松透了，我这一脚踢下去，碎石滚进下方瀑崖，整条山谷可都藏不住您这位神枪手和这支无声气枪了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_C2"
+    },
+    {
+      "node_id": "V05_S14_C1_C2",
+      "type": "action",
+      "text": "我靴跟往斜后一磕，两块湿板岩哗啦滚过台沿，砸断了松枝坠向下方窄道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C1_C3"
+    },
+    {
+      "node_id": "V05_S14_C1_C3",
+      "type": "dialogue",
+      "text": "「你敢惊动下头——真当老子不敢在这儿崩了你！再动一下脚，我立刻让你跟着那些碎板岩一起滚下瀑崖，看下面谁敢抬头替你喊冤！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C1_C4"
+    },
+    {
+      "node_id": "V05_S14_C1_C4",
+      "type": "action",
+      "text": "莫兰脸色一沉，枪口咬着我，眼神却忍不住往陡壁下飘了一眼，腾出左肘把气枪往矮松后收了半尺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N017"
+    },
+    {
+      "node_id": "V05_S14_N017",
+      "type": "narration",
+      "text": "两点四十二分，谷风拧了个弯，水雾拔高十来英尺沉沉压过了石台。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S14_N018"
+    },
+    {
+      "node_id": "V05_S14_N018",
+      "type": "action",
+      "text": "莫兰把旧银币从左拇指翻到小指背攥紧，短枪准星没偏毫厘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N019"
+    },
+    {
+      "node_id": "V05_S14_N019",
+      "type": "dialogue",
+      "text": "「不管你耍什么花样，今天你只有一条道。老实交代，是福尔摩斯小姐派你上来断我的枪线，还是她自己心虚了，不敢孤身去见教授，只好让你先来北崖探路？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N020"
+    },
+    {
+      "node_id": "V05_S14_N020",
+      "type": "dialogue",
+      "text": "「我可没领贝克街一份长工钱，只做划得来的买卖。您真要在这儿开了响枪，瑞士山警和白厅密探闻声封了关，教授顺手把伦敦和瑞士的账全推到您头上，这笔买卖您觉得合算吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N021"
+    },
+    {
+      "node_id": "V05_S14_N021",
+      "type": "action",
+      "text": "下方陡坡传来了极轻的碎石滚响，很快被瀑声吞没。莫兰眉心跟着一紧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N022"
+    },
+    {
+      "node_id": "V05_S14_N022",
+      "type": "thought",
+      "text": "（快到三点瀑顶之约了，下方栈道已有人靠拢。这支气枪压在头顶，留着它谁也走不下瀑布。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S14_N023"
+    },
+    {
+      "node_id": "V05_S14_N023",
+      "type": "dialogue",
+      "text": "「靠住石台边站稳了，两只手摊开别乱动。敢再碰你腰里那些瓶瓶罐罐，或是敢往我的气枪瞄一眼，我就连人带包一块推下崖去。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N024"
+    },
+    {
+      "node_id": "V05_S14_N024",
+      "type": "action",
+      "text": "我缩肩低了头，帽檐阴影遮住眼神，右手借衣袖掩护，指尖悄悄贴近了石台边的气枪铜阀与药囊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C2"
+    },
+    {
+      "node_id": "V05_S14_C2_A1",
+      "type": "action",
+      "text": "我佯装松针打滑往右侧一栽，左手按住枪架，隔着黑羊皮狠狠拧转了黄铜旋阀半圈。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C2_A2"
+    },
+    {
+      "node_id": "V05_S14_C2_A2",
+      "type": "narration",
+      "text": "细尖的嘶鸣钻出了铜阀缝隙，白气激在湿石上被瀑声吞没，储气膛转眼泄掉了大半力道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S14_C2_A3"
+    },
+    {
+      "node_id": "V05_S14_C2_A3",
+      "type": "dialogue",
+      "text": "「该死！你拧了气阀！小丫头，我低估了你这双手——冯·赫尔德的铜阀都被你放了气，好得很，没了气枪，我手里这把短枪照样送你下崖！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C2_A4"
+    },
+    {
+      "node_id": "V05_S14_C2_A4",
+      "type": "dialogue",
+      "text": "「没气的铁管子连松鼠都打不跑，您还是省省铅弹，留着回伦敦防身吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N025"
+    },
+    {
+      "node_id": "V05_S14_C2_B1",
+      "type": "dialogue",
+      "text": "「做笔实在买卖吧。我手里攥着多佛一百五十七号的蜡拓，伦敦那头的电报线也被白厅盯死了，您真开了枪也脱不了身。今天下午您把这支枪扣死在湿石上，我绝不把北崖和您的真名捅给白厅，怎么样？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C2_B2"
+    },
+    {
+      "node_id": "V05_S14_C2_B2",
+      "type": "action",
+      "text": "莫兰盯着我沉默了几秒，慢吞吞拨下了气枪保险扣，把旧银币按回了背心口袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C2_B3"
+    },
+    {
+      "node_id": "V05_S14_C2_B3",
+      "type": "dialogue",
+      "text": "「成交。我今天不动扳机，就当给教授和福尔摩斯留块干净地方自己清账。但你记住，敢把北崖的风声泄给白厅半句，回到伦敦我第一个找你清算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C2_B4"
+    },
+    {
+      "node_id": "V05_S14_C2_B4",
+      "type": "dialogue",
+      "text": "「一言为定，多佛的蜡拓和北崖的事，我都替您锁严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N025"
+    },
+    {
+      "node_id": "V05_S14_C2_C1",
+      "type": "action",
+      "text": "浓雾扑上石台的刹那，我扯开油纸包，顺风把一把辣椒干粉迎面甩向莫兰眼睛，贴地滚向台沿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C2_C2"
+    },
+    {
+      "node_id": "V05_S14_C2_C2",
+      "type": "dialogue",
+      "text": "「咳——下作手段！竟敢往老兵眼睛里扬辣椒灰！小丫头，你别想跑，这山坡上你逃不出十步去！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_C2_C3"
+    },
+    {
+      "node_id": "V05_S14_C2_C3",
+      "type": "action",
+      "text": "辛辣红粉糊住了莫兰视线，他凭直觉扣动短管手枪盲射一发，枪声被瀑布轰鸣吞没，子弹凿进了身侧湿松。我抓着藤蔓滑出几步，落回了下行石梯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_C2_C4"
+    },
+    {
+      "node_id": "V05_S14_C2_C4",
+      "type": "dialogue",
+      "text": "「这点辣椒粉算替您暖身子！山崖底下风大，正主都快到了，我就不在北崖陪您吹冷风啦！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N025"
+    },
+    {
+      "node_id": "V05_S14_N025",
+      "type": "narration",
+      "text": "午后三点零二分，瀑布吼声震耳，松脂水雾把北崖涂得一片银白。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S14_N026"
+    },
+    {
+      "node_id": "V05_S14_N026",
+      "type": "action",
+      "text": "我退到下行石径拐口，压低了煤灰呢帽。上方松影里，莫兰也收起枪身，拉低帽檐冷冷盯下来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N027"
+    },
+    {
+      "node_id": "V05_S14_N027",
+      "type": "dialogue",
+      "text": "「滚下去吧，红毛丫头。下坡的时候看紧了脚底青苔，别踩空了摔死在湿石头上。留着你这条命，回了伦敦咱们还有旧账要一笔一笔慢慢算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N028"
+    },
+    {
+      "node_id": "V05_S14_N028",
+      "type": "dialogue",
+      "text": "「您慢慢收枪，小心松针滑脚。回了伦敦就算见不着我，您也别惦记。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S14_N029"
+    },
+    {
+      "node_id": "V05_S14_N029",
+      "type": "action",
+      "text": "我侧身往下望去，白雾缺口里，两道深色大衣轮廓正一前一后踏上了瀑布边的窄陡石道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S14_N030"
+    },
+    {
+      "node_id": "V05_S14_N030",
+      "type": "thought",
+      "text": "（三点十分了，瀑崖底下正要照面。北崖这支冷枪总算按住，我得立刻赶下去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S14_N031"
+    },
+    {
+      "node_id": "V05_S14_N031",
+      "type": "narration",
+      "text": "午后三点十分，湿风卷着白沫拍在帽檐上。我扣紧了怀里折正的纸角，沿着湿松针石径疾步绕向莱辛巴赫瀑布下方栈道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S14_C1",
+      "prompt": "短管手枪的枪口离胸口不到两步，莫兰的耐心已经快磨尽了。趁他还没扣动扳机，我该先用哪一招破局：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S14_C1_A",
+          "text": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_ledger_mindgame",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_A1",
+          "label": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。",
+          "source_text": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。"
+        },
+        {
+          "choice_id": "V05_S14_C1_B",
+          "text": "借递温热白兰地药瓶贴近气压铜阀。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_brandy_flask_approach",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_B1",
+          "label": "借递温热白兰地药瓶贴近气压铜阀。",
+          "source_text": "借递温热白兰地药瓶贴近气压铜阀。"
+        },
+        {
+          "choice_id": "V05_S14_C1_C",
+          "text": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_kick_pebble_distract",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_C1",
+          "label": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。",
+          "source_text": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。"
+        }
+      ],
+      "choice_group": "V05_S14_C1"
+    },
+    {
+      "node_id": "V05_S14_C2",
+      "prompt": "下方白雾里已有人影顺着窄栈道逼近，午后三点的照面就在眼前。压在头顶的这支无声气枪，我该立刻怎么处置：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S14_C2_A",
+          "text": "暗中拧松气枪储气铜阀泄压。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_bleed_pressure_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_A1",
+          "label": "暗中拧松气枪储气铜阀泄压。",
+          "source_text": "暗中拧松气枪储气铜阀泄压。"
+        },
+        {
+          "choice_id": "V05_S14_C2_B",
+          "text": "与莫兰达成互不泄密的冷酷停火约。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_cold_truce_pact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_B1",
+          "label": "与莫兰达成互不泄密的冷酷停火约。",
+          "source_text": "与莫兰达成互不泄密的冷酷停火约。"
+        },
+        {
+          "choice_id": "V05_S14_C2_C",
+          "text": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_pepper_powder_breakout",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_C1",
+          "label": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。",
+          "source_text": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。"
+        }
+      ],
+      "choice_group": "V05_S14_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S14_N001",
+      "type": "narration",
+      "next_node_id": "V05_S14_N002",
+      "text": "一八八二年五月五日，星期五，午后两点二十五分。莱辛巴赫瀑布北侧松林笼着白雾，轰鸣灌进耳膜，湿松针踩着发滑。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S14_N002",
+      "type": "action",
+      "next_node_id": "V05_S14_N003",
+      "text": "我把出木屋前换上的宽檐煤灰呢帽压低，藏严了暗赤铜发梢，戴着黑羊皮手套抠住岩缝挪上了最后一步。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N003",
+      "type": "action",
+      "next_node_id": "V05_S14_N004",
+      "text": "矮松岔开窄口，凸出一块三步宽的青石台。莫兰戴着粗花呢猎装帽，半伏在湿石后校装着那支冯·赫尔德无声气枪。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N004",
+      "type": "thought",
+      "next_node_id": "V05_S14_N005",
+      "text": "（比昨晚的岩棚又挪近了一截，枪口正咬住下方窄栈道。雾这么重，火药枪早受了潮，唯有这支储气铜阀发力的无声货能响。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S14_N005",
+      "type": "action",
+      "next_node_id": "V05_S14_N006",
+      "text": "一阵印度雪茄焦味飘散。莫兰没回头，冷嗤一声，右手离开了气枪护圈，摸向了腰侧革套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N007",
+      "text": "「左脚踩滑了，松枝擦着衣摆，动静可不算小。出来吧，小丫头，躲在湿雾里装什么哑巴？真当我在山里蹲了半辈子，耳朵老得连这点脚步声都听不出来了？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N008",
+      "text": "「上校耳朵真灵，瀑布这么响还听得见松针。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N008",
+      "type": "action",
+      "next_node_id": "V05_S14_N009",
+      "text": "我撑住岩角站上了石台，摊开双手。莫兰翻身半跪，短管手枪指住了我胸口两步外。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N010",
+      "text": "「红毛狐狸，你的胆子倒真够肥的。昨晚在北岸岩棚刚晃过一遭，今天倒顺着山脊摸到我的新枪位来了——多佛没把你埋进海底，反倒让你自己爬上了北崖？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N011",
+      "text": "「昨晚您留的那半截印度雪茄，顺风飘了半座山坡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N011",
+      "type": "action",
+      "next_node_id": "V05_S14_N012",
+      "text": "瀑雾扑上石台，打亮了气枪侧腹的黄铜旋阀。莫兰食指厚茧贴紧了扳机护圈。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N013",
+      "text": "「嘴还是这么碎。达特穆尔泥沼、多佛码头，再到昨晚的北脊岩棚，回回都算你跑得快。怎么，千里迢迢追到瑞士送死？那位福尔摩斯小姐就这么舍得把你一个人往我的枪口上推？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N014",
+      "text": "「上校这话太客气了。真想送死，我直接走下头的栈道岂不省事，何必沾一身湿松针爬上来？您大老远扛着这支重铜疙瘩换到北崖，枪口直指着瀑角，总不会是替我打山鹿吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N014",
+      "type": "thought",
+      "next_node_id": "V05_S14_N015",
+      "text": "（短枪真开了火，山谷回声撞三遍，下方正往瀑崖走的人立刻就会警觉。逼他分神，我就够得着那枚储气铜阀。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S14_N015",
+      "type": "action",
+      "next_node_id": "V05_S14_N016",
+      "text": "我瞥了眼脚下：鞋尖抵着松动碎板岩，怀里贴着温热白兰地药瓶，另侧包着多佛一百五十七号与南岸毒账抄件。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N016",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1",
+      "text": "「少跟我绕弯子。两分钟内把你的来意说清楚，说不对，我就把你扔下石壁喂冷风。你那位福尔摩斯小姐眼下自顾不暇，连自己能不能活着走出莱辛巴赫都难说，哪还有工夫替你收尸。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1",
+      "type": "choice",
+      "prompt": "短管手枪的枪口离胸口不到两步，莫兰的耐心已经快磨尽了。趁他还没扣动扳机，我该先用哪一招破局：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S14_C1_A",
+          "text": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_ledger_mindgame",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_A1",
+          "label": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。",
+          "source_text": "抛出南岸药单与朱迪丝留后手弃卒的账目攻心。"
+        },
+        {
+          "choice_id": "V05_S14_C1_B",
+          "text": "借递温热白兰地药瓶贴近气压铜阀。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_brandy_flask_approach",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_B1",
+          "label": "借递温热白兰地药瓶贴近气压铜阀。",
+          "source_text": "借递温热白兰地药瓶贴近气压铜阀。"
+        },
+        {
+          "choice_id": "V05_S14_C1_C",
+          "text": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c1_kick_pebble_distract",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C1_C1",
+          "label": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。",
+          "source_text": "故意踢落碎石惊动下方瀑崖逼莫兰收镜。"
+        }
+      ],
+      "choice_group": "V05_S14_C1"
+    },
+    {
+      "node_id": "V05_S14_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_A2",
+      "text": "「来意简单，替您省一条命。您替莫里亚蒂教授办了这么多脏活，可她昨晚从迈林根山腰木屋发去巴塞尔电报房的退路单子上，压根没写您的名字，也没留您的船票。真到了收网的时候，谁先被推出去顶罪，您心里比我清楚。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_A2",
+      "type": "action",
+      "next_node_id": "V05_S14_C1_A3",
+      "text": "我捏出南岸毒账与多佛一百五十七号抄件抖开一角，末行赫然划掉了一串退伍军官的化名。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_A4",
+      "text": "「拿张破纸就想挑拨我？我在阿富汗山口蹲雪地的时候，靠的从来是自己的眼睛，不听东区丫头胡扯。朱迪丝要留什么退路、在巴塞尔订几张船票，轮不到你一个外人替我操心。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N017",
+      "text": "「那您刚才枪口一沉，又算怎么回事？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_B2",
+      "text": "「别这么凶嘛，上校。您趴在这块湿石头上吹了一中午冷风，手背都冻得发青了。我怀里有半瓶加过生姜的温热白兰地，迈林根老旅馆厨房里刚温好的，借您暖暖手、润润嗓子，顺便讨几句实话。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_B2",
+      "type": "action",
+      "next_node_id": "V05_S14_C1_B3",
+      "text": "我放慢步子靠前半臂，托起了扁玻璃药瓶。拔开木塞，辛辣酒香散在松风里，余光锁定了滚花铜阀。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_B4",
+      "text": "「站住，瓶子放石头上。东区卖药丫头递过来的酒，里面没掺曼陀罗或者颠茄碱就算我走运了。你再敢往前凑半步，我先打断你的膝盖，再把你推下山涧。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N017",
+      "text": "「放枪托边上总行吧？真要毒您，我哪用爬这陡坡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_C2",
+      "text": "「说来意可以，您先低头看看自己的脚边。石台的边缘早被雪水泡松透了，我这一脚踢下去，碎石滚进下方瀑崖，整条山谷可都藏不住您这位神枪手和这支无声气枪了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_C2",
+      "type": "action",
+      "next_node_id": "V05_S14_C1_C3",
+      "text": "我靴跟往斜后一磕，两块湿板岩哗啦滚过台沿，砸断了松枝坠向下方窄道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C1_C4",
+      "text": "「你敢惊动下头——真当老子不敢在这儿崩了你！再动一下脚，我立刻让你跟着那些碎板岩一起滚下瀑崖，看下面谁敢抬头替你喊冤！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C1_C4",
+      "type": "action",
+      "next_node_id": "V05_S14_N017",
+      "text": "莫兰脸色一沉，枪口咬着我，眼神却忍不住往陡壁下飘了一眼，腾出左肘把气枪往矮松后收了半尺。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N017",
+      "type": "narration",
+      "next_node_id": "V05_S14_N018",
+      "text": "两点四十二分，谷风拧了个弯，水雾拔高十来英尺沉沉压过了石台。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S14_N018",
+      "type": "action",
+      "next_node_id": "V05_S14_N019",
+      "text": "莫兰把旧银币从左拇指翻到小指背攥紧，短枪准星没偏毫厘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N019",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N020",
+      "text": "「不管你耍什么花样，今天你只有一条道。老实交代，是福尔摩斯小姐派你上来断我的枪线，还是她自己心虚了，不敢孤身去见教授，只好让你先来北崖探路？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N020",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N021",
+      "text": "「我可没领贝克街一份长工钱，只做划得来的买卖。您真要在这儿开了响枪，瑞士山警和白厅密探闻声封了关，教授顺手把伦敦和瑞士的账全推到您头上，这笔买卖您觉得合算吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N021",
+      "type": "action",
+      "next_node_id": "V05_S14_N022",
+      "text": "下方陡坡传来了极轻的碎石滚响，很快被瀑声吞没。莫兰眉心跟着一紧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N022",
+      "type": "thought",
+      "next_node_id": "V05_S14_N023",
+      "text": "（快到三点瀑顶之约了，下方栈道已有人靠拢。这支气枪压在头顶，留着它谁也走不下瀑布。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S14_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N024",
+      "text": "「靠住石台边站稳了，两只手摊开别乱动。敢再碰你腰里那些瓶瓶罐罐，或是敢往我的气枪瞄一眼，我就连人带包一块推下崖去。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N024",
+      "type": "action",
+      "next_node_id": "V05_S14_C2",
+      "text": "我缩肩低了头，帽檐阴影遮住眼神，右手借衣袖掩护，指尖悄悄贴近了石台边的气枪铜阀与药囊。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C2",
+      "type": "choice",
+      "prompt": "下方白雾里已有人影顺着窄栈道逼近，午后三点的照面就在眼前。压在头顶的这支无声气枪，我该立刻怎么处置：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S14_C2_A",
+          "text": "暗中拧松气枪储气铜阀泄压。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_bleed_pressure_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_A1",
+          "label": "暗中拧松气枪储气铜阀泄压。",
+          "source_text": "暗中拧松气枪储气铜阀泄压。"
+        },
+        {
+          "choice_id": "V05_S14_C2_B",
+          "text": "与莫兰达成互不泄密的冷酷停火约。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_cold_truce_pact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_B1",
+          "label": "与莫兰达成互不泄密的冷酷停火约。",
+          "source_text": "与莫兰达成互不泄密的冷酷停火约。"
+        },
+        {
+          "choice_id": "V05_S14_C2_C",
+          "text": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s14_c2_pepper_powder_breakout",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S14_C2_C1",
+          "label": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。",
+          "source_text": "借水雾扑面撒出一把辣椒干粉夺路冲向下方瀑崖。"
+        }
+      ],
+      "choice_group": "V05_S14_C2"
+    },
+    {
+      "node_id": "V05_S14_C2_A1",
+      "type": "action",
+      "next_node_id": "V05_S14_C2_A2",
+      "text": "我佯装松针打滑往右侧一栽，左手按住枪架，隔着黑羊皮狠狠拧转了黄铜旋阀半圈。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C2_A2",
+      "type": "narration",
+      "next_node_id": "V05_S14_C2_A3",
+      "text": "细尖的嘶鸣钻出了铜阀缝隙，白气激在湿石上被瀑声吞没，储气膛转眼泄掉了大半力道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S14_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C2_A4",
+      "text": "「该死！你拧了气阀！小丫头，我低估了你这双手——冯·赫尔德的铜阀都被你放了气，好得很，没了气枪，我手里这把短枪照样送你下崖！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N025",
+      "text": "「没气的铁管子连松鼠都打不跑，您还是省省铅弹，留着回伦敦防身吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C2_B2",
+      "text": "「做笔实在买卖吧。我手里攥着多佛一百五十七号的蜡拓，伦敦那头的电报线也被白厅盯死了，您真开了枪也脱不了身。今天下午您把这支枪扣死在湿石上，我绝不把北崖和您的真名捅给白厅，怎么样？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_B2",
+      "type": "action",
+      "next_node_id": "V05_S14_C2_B3",
+      "text": "莫兰盯着我沉默了几秒，慢吞吞拨下了气枪保险扣，把旧银币按回了背心口袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C2_B4",
+      "text": "「成交。我今天不动扳机，就当给教授和福尔摩斯留块干净地方自己清账。但你记住，敢把北崖的风声泄给白厅半句，回到伦敦我第一个找你清算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N025",
+      "text": "「一言为定，多佛的蜡拓和北崖的事，我都替您锁严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_C1",
+      "type": "action",
+      "next_node_id": "V05_S14_C2_C2",
+      "text": "浓雾扑上石台的刹那，我扯开油纸包，顺风把一把辣椒干粉迎面甩向莫兰眼睛，贴地滚向台沿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_C2_C3",
+      "text": "「咳——下作手段！竟敢往老兵眼睛里扬辣椒灰！小丫头，你别想跑，这山坡上你逃不出十步去！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_C2_C3",
+      "type": "action",
+      "next_node_id": "V05_S14_C2_C4",
+      "text": "辛辣红粉糊住了莫兰视线，他凭直觉扣动短管手枪盲射一发，枪声被瀑布轰鸣吞没，子弹凿进了身侧湿松。我抓着藤蔓滑出几步，落回了下行石梯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N025",
+      "text": "「这点辣椒粉算替您暖身子！山崖底下风大，正主都快到了，我就不在北崖陪您吹冷风啦！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N025",
+      "type": "narration",
+      "next_node_id": "V05_S14_N026",
+      "text": "午后三点零二分，瀑布吼声震耳，松脂水雾把北崖涂得一片银白。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S14_N026",
+      "type": "action",
+      "next_node_id": "V05_S14_N027",
+      "text": "我退到下行石径拐口，压低了煤灰呢帽。上方松影里，莫兰也收起枪身，拉低帽檐冷冷盯下来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N028",
+      "text": "「滚下去吧，红毛丫头。下坡的时候看紧了脚底青苔，别踩空了摔死在湿石头上。留着你这条命，回了伦敦咱们还有旧账要一笔一笔慢慢算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S14_N029",
+      "text": "「您慢慢收枪，小心松针滑脚。回了伦敦就算见不着我，您也别惦记。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S14_N029",
+      "type": "action",
+      "next_node_id": "V05_S14_N030",
+      "text": "我侧身往下望去，白雾缺口里，两道深色大衣轮廓正一前一后踏上了瀑布边的窄陡石道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S14_N030",
+      "type": "thought",
+      "next_node_id": "V05_S14_N031",
+      "text": "（三点十分了，瀑崖底下正要照面。北崖这支冷枪总算按住，我得立刻赶下去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S14_N031",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "午后三点十分，湿风卷着白沫拍在帽檐上。我扣紧了怀里折正的纸角，沿着湿松针石径疾步绕向莱辛巴赫瀑布下方栈道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

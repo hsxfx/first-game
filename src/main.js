@@ -1,7 +1,7 @@
 import * as THREE from "three";
 import { applyEffects, choicePrompt, conditionsPass, lineSpeaker, loadGameData, optionText, speakerName } from "./data.js";
 import { readSave, writeSave } from "./save.js";
-import { blocked, buildMap, makeActor, setKnownAssets } from "./world.js";
+import { blocked, buildMap, groundY, makeActor, onFloor, setKnownAssets } from "./world.js";
 
 const canvas = document.querySelector("#view");
 const els = {
@@ -14,6 +14,7 @@ const els = {
   text: document.querySelector("#talk-text"),
   choices: document.querySelector("#talk-choices"),
   hint: document.querySelector("#talk-hint"),
+  travel: document.querySelector("#travel"),
   toast: document.querySelector("#toast"),
   btnNew: document.querySelector("#btn-new"),
   btnContinue: document.querySelector("#btn-continue"),
@@ -22,6 +23,7 @@ const els = {
 };
 
 const keys = new Set();
+const heldUntilUp = new Set();
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
 renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
 renderer.shadowMap.enabled = true;
@@ -62,12 +64,22 @@ boot().catch((err) => {
 
 async function boot() {
   game.data = await loadGameData();
-  setKnownAssets((game.data.manifest.assets || []).map((item) => item.path || item.file).filter(Boolean).map((path) => path.startsWith("/") ? path : `/${path}`));
+  setKnownAssets(assetPaths(game.data.manifest));
   if (readSave()) els.btnContinue.hidden = false;
   resize();
   bindUi();
   renderer.setAnimationLoop(frame);
   exposeDebug();
+}
+
+function assetPaths(manifest) {
+  const paths = [];
+  for (const item of manifest.assets || []) {
+    if (item.path) paths.push(item.path);
+    if (item.file) paths.push(item.file);
+    for (const file of item.files || []) paths.push(file);
+  }
+  return paths.filter(Boolean).map((path) => (path.startsWith("/") ? path : `/${path}`));
 }
 
 function bindUi() {
@@ -77,7 +89,7 @@ function bindUi() {
   els.btnLoad.addEventListener("click", () => loadGame());
   window.addEventListener("resize", resize);
   window.addEventListener("keydown", (event) => {
-    if (event.repeat) return;
+    if (event.repeat || heldUntilUp.has(event.code)) return;
     keys.add(event.code);
     if (event.code === "F5") {
       event.preventDefault();
@@ -90,11 +102,16 @@ function bindUi() {
       if (event.code === "Digit1") choose(0);
       if (event.code === "Digit2") choose(1);
       if (event.code === "Digit3") choose(2);
+    } else if (game.mode === "travel" && event.code === "Escape") {
+      closeTravel();
     } else if (game.mode === "play" && event.code === "KeyE") {
       tryInteract();
     }
   });
-  window.addEventListener("keyup", (event) => keys.delete(event.code));
+  window.addEventListener("keyup", (event) => {
+    heldUntilUp.delete(event.code);
+    keys.delete(event.code);
+  });
 
   let dragging = false;
   let lastX = 0;
@@ -107,7 +124,7 @@ function bindUi() {
     canvas.setPointerCapture(event.pointerId);
   });
   canvas.addEventListener("pointermove", (event) => {
-    if (!dragging || game.mode === "talk") return;
+    if (!dragging || game.mode === "talk" || game.mode === "travel") return;
     const dx = event.clientX - lastX;
     const dy = event.clientY - lastY;
     lastX = event.clientX;
@@ -129,6 +146,7 @@ async function startNew() {
   game.items = {};
   game.completed = new Set();
   game.dialogue = null;
+  closeTravel();
   const start = game.data.play.start_map;
   const spawn = game.data.play.maps[start].player_spawn;
   await enterMap(start, spawn.position, spawn.yaw || 0);
@@ -143,6 +161,7 @@ async function loadGame() {
     toast("没有存档");
     return;
   }
+  closeTravel();
   game.flags = { ...save.flags };
   game.items = { ...(save.items || {}) };
   game.completed = new Set(save.completed_scenes);
@@ -168,7 +187,7 @@ function snapshot() {
     map: game.mapId,
     player: {
       x: game.player.position.x,
-      y: 0,
+      y: game.player.position.y,
       z: game.player.position.z,
       yaw: game.yaw,
     },
@@ -198,12 +217,15 @@ async function enterMap(mapId, position, yaw) {
 
   const mapDef = game.data.play.maps[mapId];
   if (!mapDef) throw new Error(`没有地图 ${mapId}`);
-  game.mapId = mapId;
+  for (const code of keys) heldUntilUp.add(code);
+  keys.clear();
   game.map = await buildMap(mapId, threeScene);
-  game.player = await makeActor("char_mc", { coat: 0x3d4a3a, accent: 0x2a2420, height: 1.52 });
-  game.player.position.set(position[0], 0, position[2]);
+  game.player = await makeActor(playerCharId(mapId), { coat: 0x3d4a3a, accent: 0x2a2420, height: 1.52 });
+  game.player.position.set(position[0], position[1] || 0, position[2]);
+  game.player.position.y = groundY(position[0], position[2], position[1] || 0, game.map.floors);
   game.yaw = yaw;
   game.camYaw = yaw;
+  game.mapId = mapId;
   threeScene.add(game.player);
 
   refreshPlace();
@@ -212,7 +234,7 @@ async function enterMap(mapId, position, yaw) {
     const sceneId = talkSceneId(talk) || talk.scene_id;
     const scene = sceneId ? game.data.scenes[sceneId] : null;
     const mesh = await makeActor(talk.char_id, colorsFor(talk.char_id));
-    mesh.position.set(talk.position[0], 0, talk.position[2]);
+    mesh.position.set(talk.position[0], talk.position[1] || 0, talk.position[2]);
     mesh.rotation.y = talk.yaw || 0;
     threeScene.add(mesh);
     game.actors.push({
@@ -237,9 +259,7 @@ function talkSceneId(talk) {
     if (game.completed.has(step.id)) return false;
     return !step.requires_scene || game.completed.has(step.requires_scene);
   });
-  if (open) return open.id;
-  const done = [...steps].reverse().find((step) => game.completed.has(step.id));
-  return done?.id || steps[0]?.id || null;
+  return open?.id || null;
 }
 
 function refreshPlace() {
@@ -250,10 +270,28 @@ function refreshPlace() {
   els.place.textContent = story?.location || mapDef?.title_from_scene || game.mapId;
 }
 
+function playerCharId(mapId) {
+  const hatless = new Set([
+    "whitechapel",
+    "baker_street_221b_night",
+    "royal_opera_dressing_room",
+    "moriarty_salon_anteroom",
+    "royal_opera_seamstress_room",
+  ]);
+  return hatless.has(mapId) ? "char_mc_hatless" : "char_mc";
+}
+
 function colorsFor(charId) {
   if (charId === "char_npc_harold") return { coat: 0x4a3b32, accent: 0x2c2824, height: 1.7 };
   if (charId === "char_joan") return { coat: 0x3a4554, accent: 0x1e242c, height: 1.68 };
   if (charId === "char_charlotte") return { coat: 0x2f3540, accent: 0x1a1c20, height: 1.74 };
+  if (charId === "char_clara") return { coat: 0x5a4638, accent: 0x2a2420, height: 1.64 };
+  if (charId === "char_lestrade") return { coat: 0x343840, accent: 0x1c1e22, height: 1.76 };
+  if (charId === "char_irene") return { coat: 0x5a3040, accent: 0x2a1820, height: 1.7 };
+  if (charId === "char_npc_vance") return { coat: 0x3e4038, accent: 0x24261f, height: 1.66 };
+  if (charId === "char_moran") return { coat: 0x3a4034, accent: 0x1e221c, height: 1.8 };
+  if (charId === "char_judith") return { coat: 0x3a3048, accent: 0x1c1824, height: 1.68 };
+  if (charId === "char_mycroft") return { coat: 0x3a3834, accent: 0x1c1a18, height: 1.82 };
   return { coat: 0x555048, accent: 0x2a2824, height: 1.64 };
 }
 
@@ -292,15 +330,15 @@ function updatePlay(dt) {
   }
   game.player.rotation.y = game.yaw;
   updateFocus();
-  maybeExit();
 }
 
 function movePlayer(dx, dz) {
   const p = game.player.position;
   const nx = p.x + dx;
   const nz = p.z + dz;
-  if (!blocked(nx, p.z, PLAYER_RADIUS, game.map.colliders)) p.x = nx;
-  if (!blocked(p.x, nz, PLAYER_RADIUS, game.map.colliders)) p.z = nz;
+  if (!blocked(nx, p.z, PLAYER_RADIUS, game.map.colliders, p.y) && onFloor(nx, p.z, game.map.floors)) p.x = nx;
+  if (!blocked(p.x, nz, PLAYER_RADIUS, game.map.colliders, p.y) && onFloor(p.x, nz, game.map.floors)) p.z = nz;
+  p.y = groundY(p.x, p.z, p.y, game.map.floors);
 }
 
 function updateFocus() {
@@ -308,6 +346,7 @@ function updateFocus() {
   let best = null;
   let bestDist = Infinity;
   for (const actor of game.actors) {
+    if (!talkSceneId(actor)) continue;
     const dist = Math.hypot(actor.mesh.position.x - p.x, actor.mesh.position.z - p.z);
     if (dist <= actor.radius && dist < bestDist) {
       best = actor;
@@ -315,32 +354,37 @@ function updateFocus() {
     }
   }
   game.focus = best;
-  if (best) {
+  if (onPad()) {
+    const ready = readyExits();
+    els.prompt.hidden = ready.length === 0;
+    els.prompt.textContent = ready.length === 1 ? `E ${exitLabel(ready[0])}` : ready.length ? "E 选择去处" : "";
+  } else if (best && talkSceneId(best)) {
     els.prompt.hidden = false;
     els.prompt.textContent = `E 与${best.name}交谈`;
   } else {
-    const exit = currentExit();
-    if (exit && exitReady(exit)) {
-      els.prompt.hidden = false;
-      els.prompt.textContent = exitLabel(exit);
-    } else {
-      els.prompt.hidden = true;
-    }
+    els.prompt.hidden = true;
   }
 }
 
-function currentExit() {
+function onPad() {
   const mapDef = game.data.play.maps[game.mapId];
+  const pad = mapDef?.exit_pad;
+  if (!pad || !game.player) return false;
   const p = game.player.position;
-  for (const exit of mapDef.exits || []) {
-    const dist = Math.hypot(exit.position[0] - p.x, exit.position[2] - p.z);
-    if (dist <= exit.radius) return exit;
-  }
-  return null;
+  return Math.hypot(pad.position[0] - p.x, pad.position[2] - p.z) <= pad.radius;
 }
 
-function exitReady(exit) {
-  return !exit.requires_scene || game.completed.has(exit.requires_scene);
+function readyExits() {
+  const mapDef = game.data.play.maps[game.mapId];
+  const seen = new Set();
+  const ready = [];
+  for (const exit of mapDef.exits || []) {
+    if (exit.requires_scene && !game.completed.has(exit.requires_scene)) continue;
+    if (seen.has(exit.to_map)) continue;
+    seen.add(exit.to_map);
+    ready.push(exit);
+  }
+  return ready;
 }
 
 function exitLabel(exit) {
@@ -350,11 +394,10 @@ function exitLabel(exit) {
 }
 
 let exitLock = false;
-async function maybeExit() {
-  if (exitLock || game.mode !== "play") return;
-  const exit = currentExit();
-  if (!exit || !exitReady(exit)) return;
+
+async function travel(exit) {
   exitLock = true;
+  closeTravel();
   const dest = game.data.play.maps[exit.to_map];
   await enterMap(exit.to_map, dest.player_spawn.position, dest.player_spawn.yaw || 0);
   writeSave(snapshot());
@@ -362,11 +405,36 @@ async function maybeExit() {
   exitLock = false;
 }
 
+function openTravel(exits) {
+  game.mode = "travel";
+  els.prompt.hidden = true;
+  els.travel.hidden = false;
+  els.travel.innerHTML = "";
+  for (const exit of exits) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = exitLabel(exit);
+    button.addEventListener("click", () => travel(exit));
+    els.travel.append(button);
+  }
+}
+
+function closeTravel() {
+  if (game.mode === "travel") game.mode = "play";
+  els.travel.hidden = true;
+  els.travel.innerHTML = "";
+}
+
 function tryInteract() {
-  if (!game.focus) return;
-  const sceneId = talkSceneId(game.focus);
-  if (!sceneId) return;
-  openTalk(sceneId, null, game.focus);
+  if (onPad()) {
+    const ready = readyExits();
+    if (ready.length === 1) travel(ready[0]);
+    else if (ready.length > 1) openTravel(ready);
+    return;
+  }
+  if (game.focus && talkSceneId(game.focus)) {
+    openTalk(talkSceneId(game.focus), null, game.focus);
+  }
 }
 
 function openTalk(sceneId, nodeId, actor) {
@@ -462,22 +530,23 @@ function updateCamera() {
     return;
   }
   const target = game.player.position.clone();
-  target.y = 1.35;
+  target.y = game.player.position.y + 1.35;
   if (game.mode === "talk" && game.dialogue?.actor) {
     const other = game.dialogue.actor.mesh.position;
-    const mid = target.clone().lerp(new THREE.Vector3(other.x, 1.35, other.z), 0.5);
+    const mid = target.clone().lerp(new THREE.Vector3(other.x, other.y + 1.35, other.z), 0.5);
     const side = new THREE.Vector3(Math.cos(game.camYaw), 0, Math.sin(game.camYaw));
     camera.position.copy(mid).add(side.multiplyScalar(2.6)).add(new THREE.Vector3(0, 1.3, 0));
     camera.lookAt(mid);
     return;
   }
   const cp = Math.cos(game.camPitch);
-  let dist = 4.4;
-  while (dist > 1.4) {
-    const x = target.x + Math.sin(game.camYaw) * dist * cp;
-    const z = target.z + Math.cos(game.camYaw) * dist * cp;
-    if (!game.map || !blocked(x, z, 0.25, game.map.colliders)) break;
-    dist -= 0.3;
+  let dist = 0.85;
+  for (let probe = 0.85; probe <= 4.4; probe += 0.2) {
+    const x = target.x + Math.sin(game.camYaw) * probe * cp;
+    const y = target.y + Math.sin(game.camPitch) * probe + 0.4;
+    const z = target.z + Math.cos(game.camYaw) * probe * cp;
+    if (game.map && (blocked(x, z, 0.28, game.map.colliders, game.player.position.y) || y > game.player.position.y + 2.55)) break;
+    dist = probe;
   }
   camera.position.set(
     target.x + Math.sin(game.camYaw) * dist * cp,
@@ -536,9 +605,12 @@ function exposeDebug() {
       return {
         mode: game.mode,
         map: game.mapId,
+        mapGlb: Boolean(game.map?.fromGlb),
+        playerGlb: Boolean(game.player?.userData?.fromGlb),
         player: game.player
-          ? { x: game.player.position.x, z: game.player.position.z, yaw: game.yaw }
+          ? { x: game.player.position.x, y: game.player.position.y, z: game.player.position.z, yaw: game.yaw }
           : null,
+        camYaw: game.camYaw,
         flags: { ...game.flags },
         completed: [...game.completed],
         dialogue: game.dialogue

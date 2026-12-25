@@ -5,8 +5,6452 @@
   },
   "notes": {
     "whitechapel": "Alias for the opening Whitechapel pharmacy location id used by V01_S01.",
-    "221b": "Alias for the opening Baker Street visit location id used by V01_S02. LOC_baker_street_221b_night and LOC_BAKER_ST_221B are separate script ids and are not this alias."
+    "221b": "Alias for the opening Baker Street visit location id used by V01_S02. LOC_baker_street_221b_night and LOC_BAKER_ST_221B are separate script ids and are not this alias.",
+    "scenes": "One row per converted scene. next_scene_id is set only when the source ending names one following scene with 衔接 or 指向. A scene id mentioned only as an earlier reference is not a next scene."
   },
+  "scenes": [
+    {
+      "scene_id": "V01_S01",
+      "location_id": "LOC_whitechapel_apothecary",
+      "location": "白教堂后巷老哈罗德黑市药房后间 → 药房后门湿雾砖巷",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_harold"
+        }
+      ],
+      "next_scene_id": "V01_S02"
+    },
+    {
+      "scene_id": "V01_S02",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街 221B 一楼门廊 → 二楼起居室 → 贝克街门口",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": "V01_S03"
+    },
+    {
+      "scene_id": "V01_S03",
+      "location_id": "LOC_scotland_yard_lestrade_backyard",
+      "location": "苏格兰场外围旧誊写铺门口 → 雷斯垂德家后院廊下",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S04",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台杂物廊 → 艾琳·艾德勒化妆间外间",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S05",
+      "location_id": "LOC_clerkenwell_brick_arch_teashed",
+      "location": "克勒肯维尔旧砖拱巷外围 → 雾中河岸茶棚",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "中年绅士",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_harold"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S06",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街 221B 二楼起居室壁炉边",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S07",
+      "location_id": "LOC_kings_cross_bookstall",
+      "location": "国王十字车站外旧书摊 → 街角雾中咖啡棚",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "暗帽女士",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "灰衣女郎",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "莫里亚蒂小姐",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S08",
+      "location_id": "LOC_pall_mall_telegraph",
+      "location": "帕尔默街电报局外廊 → 第欧根尼俱乐部对街雨棚下",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "迈克罗夫特",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S09",
+      "location_id": "LOC_whitechapel_apothecary",
+      "location": "白教堂老哈罗德后巷药房（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S10",
+      "location_id": "LOC_lestrade_parlor",
+      "location": "雷宅体面客厅茶室",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S11",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台化妆间",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S12",
+      "location_id": "LOC_southbank_clinic",
+      "location": "泰晤士南岸慈善诊所门廊 → 诊所后间",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S13",
+      "location_id": "LOC_thames_south_warehouse",
+      "location": "泰晤士南岸三号驳船货仓外廊",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S14",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街 221B 二楼起居室",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S15",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S16",
+      "location_id": "LOC_lestrade_study_corridor",
+      "location": "雷斯垂德府邸书房外廊与侧厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S17",
+      "location_id": "LOC_royal_opera_dressing_room",
+      "location": "皇家歌剧院后台主化妆间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S18",
+      "location_id": "LOC_moriarty_salon_anteroom",
+      "location": "莫里亚蒂数学沙龙外间门廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S19",
+      "location_id": "LOC_southbank_clinic",
+      "location": "泰晤士南岸平价诊所后室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S20",
+      "location_id": "LOC_moriarty_salon_inner",
+      "location": "莫里亚蒂数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S21",
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "location": "皇家歌剧院东侧缝衣间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S22",
+      "location_id": "LOC_lestrade_study",
+      "location": "雷斯垂德府邸书房与后门阶梯（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S23",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "location": "帕尔迈尔街第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "迈克罗夫特",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S24",
+      "location_id": "LOC_thames_south_dock_alley",
+      "location": "泰晤士南岸驳船栈桥与货棚暗巷（室外）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S25",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V01_S26",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S01",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S02",
+      "location_id": "LOC_lestrade_parlor",
+      "location": "雷斯垂德府邸偏厅与门廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S03",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台化妆廊与侧幕（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S04",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "location": "帕尔迈尔街第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S05",
+      "location_id": "LOC_moriarty_salon_annex",
+      "location": "梅费尔区莫里亚蒂数学沙龙偏厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S06",
+      "location_id": "LOC_briony_lodge_parlor",
+      "location": "圣约翰伍德布里奥尼别墅起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "玛莎",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_martha"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S07",
+      "location_id": "LOC_briony_lodge_parlor",
+      "location": "圣约翰伍德布里奥尼别墅门廊与客厅（室内外切换）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S08",
+      "location_id": "LOC_whitechapel_apothecary_backroom",
+      "location": "白教堂旧药房后屋与暗门（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_harold"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S09",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S10",
+      "location_id": "LOC_lestrade_study_night",
+      "location": "雷斯垂德府邸偏厅与书房后走廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S11",
+      "location_id": "LOC_southbank_dock_office",
+      "location": "泰晤士河南岸废船坞封闭旧账房（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S12",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "location": "帕尔迈尔街第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S13",
+      "location_id": "LOC_lestrade_parlor_night",
+      "location": "雷斯垂德府邸偏厅与门廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S14",
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "location": "皇家歌剧院东侧缝衣间与后巷门廊（室内外切换）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S15",
+      "location_id": "LOC_southbank_clinic",
+      "location": "泰晤士南岸华生夜间诊所（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S16",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S17",
+      "location_id": "LOC_moriarty_salon_inner",
+      "location": "梅费尔区莫里亚蒂数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S18",
+      "location_id": "LOC_lestrade_parlor_night",
+      "location": "雷斯垂德府邸二楼闺房与走廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S19",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "location": "帕尔迈尔街第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S20",
+      "location_id": "LOC_thames_south_warehouse",
+      "location": "泰晤士河南岸驳船货仓与雾栈（室内外切换）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S21",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S22",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台化妆廊与二楼侧包厢走廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S23",
+      "location_id": "LOC_lestrade_parlor_night",
+      "location": "雷斯垂德府邸偏厅与书房（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S24",
+      "location_id": "LOC_moriarty_salon_inner",
+      "location": "梅费尔区莫里亚蒂数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S25",
+      "location_id": "LOC_baker_street_221b",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S26",
+      "location_id": "LOC_southbank_clinic_night",
+      "location": "泰晤士南岸贫民夜诊所后间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S27",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台化妆间与侧廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S28",
+      "location_id": "LOC_moriarty_salon_inner",
+      "location": "梅费尔区莫里亚蒂数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S29",
+      "location_id": "LOC_lestrade_study",
+      "location": "雷斯垂德府邸偏厅与书房（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S30",
+      "location_id": "LOC_thames_south_dock_alley",
+      "location": "泰晤士南岸「锚与铃」酒馆二楼暗间与外廊（室内外切换）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S31",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "location": "第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S32",
+      "location_id": "LOC_southbank_clinic_night",
+      "location": "泰晤士南岸夜诊所配药间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S33",
+      "location_id": "LOC_royal_opera_backstage",
+      "location": "皇家歌剧院后台化妆间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S34",
+      "location_id": "LOC_moriarty_salon_inner",
+      "location": "梅费尔莫里亚蒂数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S35",
+      "location_id": "LOC_lestrade_parlor_night",
+      "location": "雷斯垂德府邸冬夜偏厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V02_S36",
+      "location_id": "LOC_baker_street_221b_night",
+      "location": "贝克街221B二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S01",
+      "location_id": "LOC_paddington_station_platform",
+      "location": "帕丁顿车站头等月台与南下包厢门廊（室外/半露天月台）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S02",
+      "location_id": "LOC_baskerville_hall_parlor",
+      "location": "巴斯克维尔庄园石壁炉偏厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S03",
+      "location_id": "LOC_grimpen_mire_wall",
+      "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S04",
+      "location_id": "LOC_moriarty_salon",
+      "location": "莫里亚蒂梅费尔数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S05",
+      "location_id": "LOC_lestrade_study",
+      "location": "雷斯垂德府邸书房与偏厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S06",
+      "location_id": "LOC_baskerville_guest_room",
+      "location": "巴斯克维尔庄园二楼客房油灯书案前（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S07",
+      "location_id": "LOC_merripit_conservatory",
+      "location": "梅里皮特之家玻璃暖房与荒原沼泽小径（半公开室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S08",
+      "location_id": "LOC_black_tor_hut",
+      "location": "达特穆尔黑石高地废石屋（室外转半掩石棚）",
+      "speakers": [
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "莫兰上校",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S09",
+      "location_id": "LOC_diogenes_annex",
+      "location": "第欧根尼俱乐部后巷门房与外侧静室（室外转室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S10",
+      "location_id": "LOC_anchor_bell_backroom",
+      "location": "泰晤士南岸旧锚铃酒馆二楼暗室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S11",
+      "location_id": "LOC_whitechapel_apothecary",
+      "location": "白教堂老哈罗德药房后院配药室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S12",
+      "location_id": "LOC_lestrade_study",
+      "location": "雷斯垂德府邸二楼书房与走廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "char_lestrade",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S13",
+      "location_id": "LOC_baskerville_backyard_gate",
+      "location": "巴斯克维尔庄园后院排水沟与旧铁门（室外）",
+      "speakers": [
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_charlotte",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_joan",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S14",
+      "location_id": "LOC_grimpen_mire_trail",
+      "location": "格林彭泥潭荒原石径岔口（室外）",
+      "speakers": [
+        {
+          "speaker_label": "narrator",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "char_charlotte",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_moran",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S15",
+      "location_id": "LOC_diogenes_side_room",
+      "location": "第欧根尼俱乐部外侧静室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "我",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "迈克罗夫特",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S16",
+      "location_id": "LOC_mayfair_underground_salon",
+      "location": "梅费尔地下密室拍卖厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S17",
+      "location_id": "LOC_southbank_barge_wharf",
+      "location": "泰晤士南岸驳船码头 157 号泊位（室外）",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "雷斯垂德",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "艾琳",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S18",
+      "location_id": "LOC_baskerville_hall_parlor",
+      "location": "巴斯克维尔庄园客厅壁炉旁（室内）",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S19",
+      "location_id": "LOC_BASKERVILLE_CELLAR",
+      "location": "德文郡·巴斯克维尔庄园仆人通道与温室地窖",
+      "speakers": [
+        {
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S20",
+      "location_id": "LOC_DARTMOOR_TIN_MINE",
+      "location": "德文郡·格林彭泥沼废弃锡矿井口",
+      "speakers": [
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S21",
+      "location_id": "LOC_SCOTLAND_YARD_ARCHIVE",
+      "location": "伦敦·苏格兰场地下证物档案室",
+      "speakers": [
+        {
+          "speaker_label": "旁白",
+          "speaker_label_field": "speaker",
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S24",
+      "location_id": "LOC_MAYFAIR_SALON_STUDY",
+      "location": "伦敦·梅菲尔沙龙午夜密室",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moriarty"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_id": "char_moriarty"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S25",
+      "location_id": "LOC_PRINCETOWN_POST",
+      "location": "德文郡·普林斯顿荒原石桥与小镇邮电所",
+      "speakers": [
+        {
+          "speaker_label": "char_charlotte",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_joan",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S26",
+      "location_id": "LOC_GRIMPEN_CAUSEWAY",
+      "location": "格林彭泥潭外缘废石堤与猎人暗哨（室外）",
+      "speakers": [
+        {
+          "speaker_label": "char_moran",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_charlotte",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S27",
+      "location_id": "LOC_LESTRADE_STUDY",
+      "location": "伦敦·雷斯垂德府邸书房与侧廊",
+      "speakers": [
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_lestrade",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S28",
+      "location_id": "LOC_WHITECHAPEL_BACKROOM",
+      "location": "伦敦·白教堂老哈罗德药房后库（室内）",
+      "speakers": [
+        {
+          "speaker_label": "char_npc_vance",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "char_npc_harold",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S29",
+      "location_id": "LOC_DIOGENES_BACK_CORRIDOR",
+      "location": "伦敦·第欧根尼俱乐部后廊暖阁",
+      "speakers": [
+        {
+          "speaker_label": "char_mycroft",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_irene",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S30",
+      "location_id": "LOC_DIOGENES_ANNEX",
+      "location": "伦敦·第欧根尼俱乐部外侧静室",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "char_mycroft",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S33",
+      "location_id": "LOC_SOUTHWARK_CUSTOMS_PIER",
+      "location": "伦敦·南华克海关码头货栈与侧廊",
+      "speakers": [
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_lestrade",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S34",
+      "location_id": "LOC_MAYFAIR_SALON_STUDY",
+      "location": "伦敦·梅费尔沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "char_judith",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "char_npc_vance",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S35",
+      "location_id": "LOC_COVENT_GARDEN_BOX",
+      "location": "伦敦·皇家歌剧院二楼暗包厢",
+      "speakers": [
+        {
+          "speaker_label": "char_irene",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mycroft",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V03_S36",
+      "location_id": "LOC_BAKER_ST_221B",
+      "location": "伦敦·贝克街221B起居室",
+      "speakers": [
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_charlotte",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S01",
+      "location_id": "loc_221b_living_room",
+      "location": "伦敦·贝克街221B起居室",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S02",
+      "location_id": "loc_mayfair_salon_inner",
+      "location": "Z6_莫里亚蒂数学沙龙（内室）",
+      "speakers": [
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S03",
+      "location_id": "loc_diogenes_outer_room",
+      "location": "伦敦·帕尔默街第欧根尼俱乐部外间待客室",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S04",
+      "location_id": "loc_thames_culvert_gate",
+      "location": "伦敦·Z4_泰晤士地下暗渠铁闸口",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S05",
+      "location_id": "loc_lestrade_study_night",
+      "location": "伦敦·雷宅偏厅",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S06",
+      "location_id": "loc_diogenes_inner_room",
+      "location": "Z6_第欧根尼俱乐部内室",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S07",
+      "location_id": "loc_harold_apothecary_backroom",
+      "location": "白教堂老哈罗德药房后库（室内）",
+      "speakers": [
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S08",
+      "location_id": "loc_221b_sitting_room_night",
+      "location": "贝克街 221B 起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S09",
+      "location_id": "loc_opera_cloakroom_night",
+      "location": "皇家歌剧院地下衣帽间与道具走廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S10",
+      "location_id": "loc_scotland_yard_evidence_corridor",
+      "location": "苏格兰场二楼侧廊与证物登记间外间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S11",
+      "location_id": "loc_mayfair_salon_inner",
+      "location": "莫里亚蒂梅费尔数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S12",
+      "location_id": "loc_briony_lodge_upstairs",
+      "location": "布里奥尼别墅二楼梳妆台与书案前（室内）",
+      "speakers": [
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S13",
+      "location_id": "loc_southbank_clinic_night",
+      "location": "泰晤士南岸夜诊所后间与配药台（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S14",
+      "location_id": "loc_paddington_freight_shed",
+      "location": "帕廷顿火车站西侧货运货棚与煤烟月台（室外转半开放货棚）",
+      "speakers": [
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S15",
+      "location_id": "loc_diogenes_corridor_night",
+      "location": "第欧根尼俱乐部后廊暖阁与侧室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S16",
+      "location_id": "loc_lestrade_study_night",
+      "location": "雷斯垂德府邸深夜偏厅与暗门书房（室内）",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S17",
+      "location_id": "loc_baker_street_221b_interior",
+      "location": "贝克街 221B 起居室壁炉旁（室内）",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S18",
+      "location_id": "loc_mayfair_salon_inner",
+      "location": "莫里亚蒂梅费尔数学沙龙内室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S19",
+      "location_id": "loc_whitechapel_apothecary_backroom",
+      "location": "白教堂老哈罗德药房后院配药室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_harold"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S20",
+      "location_id": "loc_opera_wardrobe_basement",
+      "location": "科文特花园皇家歌剧院二楼化妆间与道具暗廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S21",
+      "location_id": "loc_southbank_salt_warehouse",
+      "location": "泰晤士河南岸三号泊位废旧盐仓与雾岸木栈（半室外雾夜）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S22",
+      "location_id": "loc_scotland_yard_evidence_corridor",
+      "location": "苏格兰场二楼东翼证物廊与档案偏室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S23",
+      "location_id": "loc_mayfair_conservatory_tea",
+      "location": "梅费尔莫里亚蒂宅邸玻璃花房与茶室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S24",
+      "location_id": "loc_whitehall_cabinet_night",
+      "location": "白厅内务部二楼冷厅与档案密室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "夜班机要书吏",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_clerk"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S25",
+      "location_id": "loc_dover_old_customs_shed",
+      "location": "肯特郡多佛港西堤旧海关砖仓（室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S26",
+      "location_id": "loc_baker_street_221b_living_room",
+      "location": "伦敦·贝克街 221B 二楼起居室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S27",
+      "location_id": "loc_mayfair_cellar_ledger",
+      "location": "伦敦·梅费尔莫里亚蒂宅邸地下账房与冷壁炉室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V04_S28",
+      "location_id": "loc_scotland_yard_clocktower_vault",
+      "location": "伦敦·苏格兰场旧钟楼底层拘留核验室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S03",
+      "location_id": "loc_whitehall_teahouse_secret",
+      "location": "伦敦·帕尔默街白厅外务暗廊尽头小茶室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S04",
+      "location_id": "loc_scotland_yard_east_wing",
+      "location": "伦敦·苏格兰场东翼雷斯垂德外间与走廊档案窗（半公开室内）",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S05",
+      "location_id": "loc_dover_west_breakwater_shed",
+      "location": "肯特郡·多佛港西堤礁石暗栈与海雾煤油灯房（室外/海港货棚）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S06",
+      "location_id": "loc_basel_meiringen_night_train",
+      "location": "瑞士·巴塞尔南下卢塞恩转迈林根的夜间一等包厢车厢（密闭私密室内）",
+      "speakers": [
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S07",
+      "location_id": "loc_meiringen_englischer_hof_room",
+      "location": "瑞士·迈林根英国人旅馆二楼临瀑客室（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S08",
+      "location_id": "loc_reichenbach_north_ridge_shed",
+      "location": "瑞士·莱辛巴赫瀑布北侧岩脊松林与废弃木棚（室外山道）",
+      "speakers": [
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S09",
+      "location_id": "loc_meiringen_post_office_loft",
+      "location": "瑞士·迈林根老邮局后院马厩阁楼与木廊（半私密室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S10",
+      "location_id": "loc_meiringen_chalet_study",
+      "location": "瑞士·迈林根山腰包租木屋书房（密闭私密室内）",
+      "speakers": [
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S11",
+      "location_id": "loc_meiringen_englischer_hof_suite",
+      "location": "瑞士·迈林根英国人旅馆二楼套间（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S12",
+      "location_id": "loc_scotland_yard_evidence_corridor",
+      "location": "伦敦·苏格兰场东翼证物库门外走廊与白厅外务传令窗（室内）",
+      "speakers": [
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S13",
+      "location_id": "loc_reichenbach_mule_path_bend",
+      "location": "瑞士·迈林根通往莱辛巴赫瀑布的湿石骡道与木栈拐角（室外）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S14",
+      "location_id": "loc_reichenbach_north_cliff_ledge",
+      "location": "瑞士·莱辛巴赫瀑布北侧松林峭壁狙击石台（室外）",
+      "speakers": [
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S15",
+      "location_id": "loc_reichenbach_falls_cliff_gap",
+      "location": "瑞士·莱辛巴赫瀑布窄石崖与铁栏断口（室外）",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S16",
+      "location_id": "loc_scotland_yard_record_annex",
+      "location": "伦敦·苏格兰场旧楼二层卷宗侧厅（室内）",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S17",
+      "location_id": "loc_meiringen_telegraph_office",
+      "location": "瑞士·迈林根镇电报邮局木柜台与侧廊（室内）",
+      "speakers": [
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "艾琳·阿德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S18",
+      "location_id": "loc_meiringen_abbey_inn_attic",
+      "location": "瑞士·迈林根山腰旧修道院驿站二楼阁楼（室内）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        },
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰上校",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "char_judith",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_judith"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S19",
+      "location_id": "loc_zurich_vault_chamber",
+      "location": "瑞士·苏黎世联合箱行地下金库侧室（半私密室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S20",
+      "location_id": "loc_diogenes_tea_gallery",
+      "location": "伦敦·白厅第欧根尼俱乐部二楼沉默厅外茶廊（半公开室内）",
+      "speakers": [
+        {
+          "speaker_label": "雷斯垂德警长",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_lestrade"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        },
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "char_clara",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S21",
+      "location_id": "loc_paris_gare_du_nord_lounge",
+      "location": "法国·巴黎北站二楼私密候车隔间（反锁私密室内）",
+      "speakers": [
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼·H·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S22",
+      "location_id": "loc_southbank_print_warehouse",
+      "location": "伦敦·南岸旧印务仓暗室（密闭室内）",
+      "speakers": [
+        {
+          "speaker_label": "塞巴斯蒂安·莫兰",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_moran"
+        },
+        {
+          "speaker_label": "伊芙琳·万斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_npc_vance"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S23",
+      "location_id": "loc_dover_london_night_comp",
+      "location": "英格兰·多佛港至伦敦查令十字的夜间头等包厢列车",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S24",
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（密闭私密暗室）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S01",
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S03",
+      "location_id": null,
+      "location": "伦敦东区白教堂老哈罗德药铺前堂、柜台与地下暗室（双栓铁门）",
+      "speakers": [
+        {
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_agent_a"
+        },
+        {
+          "speaker_id": "char_agent_b"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S04",
+      "location_id": null,
+      "location": "伦敦东区沙德韦尔码头茶棚外围 → 西区转运栈侧巷货场",
+      "speakers": [
+        {
+          "speaker_id": "char_billy"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_depot_steward"
+        },
+        {
+          "speaker_id": "char_agent_a"
+        },
+        {
+          "speaker_id": "char_dock_hand"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S06",
+      "location_id": null,
+      "location": "白教堂旧药房暗室 → 圣潘克拉斯货站外巷",
+      "speakers": [
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "OLD_HAROLD"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "货站分拣员",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "STATION_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S07",
+      "location_id": null,
+      "location": "圣潘克拉斯货站东侧煤栈 → 回贝克街途中的暗巷茶棚",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S08",
+      "location_id": null,
+      "location": "回贝克街途中的暗巷茶棚 → 雨雾街角旧电报代办所外廊",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S09",
+      "location_id": null,
+      "location": "泰晤士南岸·黑锚修船厂外围泥道 → 旧货栈东侧木廊与清仓货场",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_label": "货栈监工",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "FOREMAN"
+        },
+        {
+          "speaker_label": "搬运工",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "PORTER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S10",
+      "location_id": null,
+      "location": "泰晤士南岸·黑锚修船厂南闸外泥巷 → 废砖窑煤灰转运棚",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_label": "转运棚监工",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "FOREMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S11",
+      "location_id": null,
+      "location": "泰晤士南岸·废砖窑东侧泥巷 → 黑锚修船厂外墙煤槽与运煤岔道",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_label": "煤车押运人",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "ESCORT"
+        },
+        {
+          "speaker_label": "红灯追兵",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "RED_GUARD"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S13",
+      "location_id": null,
+      "location": "泰晤士南岸·船具杂货巷 → 老船铺后堂与潮湿旧艇棚",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_label": "老霍金斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "SHOPKEEPER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S14",
+      "location_id": null,
+      "location": "泰晤士南岸·砖墙侧巷 → 南华克桥双轮马车 → 金融城·钟楼街十二号（总柜：格雷与桑德斯经手行一楼柜台与二楼账房外廊）→ 钟楼街对面侧巷",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "夏洛蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_label": "书记员",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "NPC_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S17",
+      "location_id": null,
+      "location": null,
+      "speakers": [
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_CLERK"
+        },
+        {
+          "speaker_id": "NPC_COURIER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S18",
+      "location_id": null,
+      "location": "帕尔迈尔西侧湿雾骑楼 → 旧钟表行前铺柜台 → 地下室钟摆暗廊",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_WATCHMAKER"
+        },
+        {
+          "speaker_id": "NPC_BLACKCAR_MAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S20",
+      "location_id": null,
+      "location": "贝克街221B后巷煤气表井 → 二楼起居室后窗 → 书房壁炉前",
+      "speakers": [
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_GAS_WATCHMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S22",
+      "location_id": null,
+      "location": "维多利亚南线东侧编组场铁道碎石路 → 夜间邮包车末节分拣厢 → 停靠水塔暗影",
+      "speakers": [
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_MAIL_ESCORT"
+        },
+        {
+          "speaker_id": "NPC_WHITEHALL_COURIER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S24",
+      "location_id": null,
+      "location": "白教堂区·旧圣马丁贫民诊所地下药窖",
+      "speakers": [
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "PORTER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S27",
+      "location_id": null,
+      "location": "伦敦东区·东船坞水闸外煤道 → 水闸值班石亭与闸门铁桥",
+      "speakers": [
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_LOCK_KEEPER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S28",
+      "location_id": null,
+      "location": "伦敦东区·东船坞水闸铁桥 → 闸下石阶与旧煤驳船舱口",
+      "speakers": [
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_LOCK_BOATMAN",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S29",
+      "location_id": null,
+      "location": "伦敦东区·北岸木栈矮石洞 → 七号煤棚后门与过秤铁台",
+      "speakers": [
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_SCALE_CLERK",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S30",
+      "location_id": null,
+      "location": "伦敦东区·北岸退潮泥阶 → 旧邮政驳船码头木栈与蒸汽驳船甲板",
+      "speakers": [
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BARGE_MASTER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S32",
+      "location_id": null,
+      "location": "伦敦东区·北侧小巷近道 → 圣巴多罗买老钟楼底层旋梯与灰绿扶手暗厢",
+      "speakers": [
+        {
+          "speaker_label": "NARRATOR",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BELL_RINGER",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_COURIER_RUNNER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S33",
+      "location_id": null,
+      "location": "伦敦东区·圣巴多罗买老钟楼二层横梁平台 → 北侧暗锁梯口与三层钟厢外廊",
+      "speakers": [
+        {
+          "speaker_label": "NARRATOR",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BELL_RINGER",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "CHARLOTTE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_AUDITOR_CLERK",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S37",
+      "location_id": null,
+      "location": "泰晤士河北岸渡口 → 老煤气表房铁门与压力表暗室",
+      "speakers": [
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_GAS_INSPECTOR"
+        },
+        {
+          "speaker_id": "NPC_MESSENGER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R1_S38",
+      "location_id": null,
+      "location": "泰晤士河北岸石巷 → 莱姆豪斯干船坞货栈旧账房后窗与铁锁门廊",
+      "speakers": [
+        {
+          "speaker_id": "CHARLOTTE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_MESSENGER"
+        },
+        {
+          "speaker_id": "NPC_WHARF_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S01",
+      "location_id": "loc_four_wheeler_to_south_bank",
+      "location": "伦敦·白厅后门至泰晤士南岸驳船码头的四轮马车车厢（密闭移动空间）",
+      "speakers": [
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S03",
+      "location_id": null,
+      "location": "泰晤士河南岸伦敦桥南侧旧修船厂外围雾道与三号冷仓",
+      "speakers": [
+        {
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_lookout_a"
+        },
+        {
+          "speaker_id": "char_lookout_b"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S04",
+      "location_id": null,
+      "location": "伦敦桥北端石阶、金融城转运栈外街与侧巷货场",
+      "speakers": [
+        {
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_city_clerk"
+        },
+        {
+          "speaker_id": "char_north_watchman"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S06",
+      "location_id": null,
+      "location": "泰晤士南岸旧盐仓夹层书房",
+      "speakers": [
+        {
+          "speaker_id": "EVELYN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S07",
+      "location_id": null,
+      "location": "泰晤士南岸旧盐仓夹层书房",
+      "speakers": [
+        {
+          "speaker_id": "EVELYN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S08",
+      "location_id": null,
+      "location": "南岸雾堤旧石阶 → 博罗市场边旧印刷作坊后间",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "EVELYN"
+        },
+        {
+          "speaker_id": "JUDITH"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S09",
+      "location_id": null,
+      "location": "滑铁卢桥北侧旧洗衣铺后院 → 查令十字旧货棚西侧篷廊",
+      "speakers": [
+        {
+          "speaker_id": "LAUNDRESS"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "STALLHOLDER"
+        },
+        {
+          "speaker_id": "RUNNER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S10",
+      "location_id": null,
+      "location": "查令十字旧货棚西侧暗巷 → 废弃铁路书报亭与地下暗道铁栅",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "LOOKOUT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S11",
+      "location_id": null,
+      "location": "查令十字废弃铁路地下暗道 → 潮湿砖拱分岔口与煤气表暗室",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "VANGUARD"
+        },
+        {
+          "speaker_id": "WATCHMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S13",
+      "location_id": null,
+      "location": "三号桥墩底旧货栈装卸高台 → 临河大铁闸与潮沟暗渠",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "BUYER_A"
+        },
+        {
+          "speaker_id": "BUYER_B"
+        },
+        {
+          "speaker_id": "GUARD_1"
+        },
+        {
+          "speaker_id": "GUARD_2"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S14",
+      "location_id": null,
+      "location": "泰晤士南岸货栈暗道 → 旧糖厂地下暗室",
+      "speakers": [
+        {
+          "speaker_id": "NPC_LOOKOUT"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S17",
+      "location_id": null,
+      "location": null,
+      "speakers": [
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_PAWNBROKER"
+        },
+        {
+          "speaker_id": "NPC_TRACKER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S18",
+      "location_id": null,
+      "location": null,
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "NPC_BOATMAN"
+        },
+        {
+          "speaker_id": "NPC_RIVER_POLICE"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S20",
+      "location_id": null,
+      "location": "生铁驳船后舷甲板 → 泰晤士北岸废木桩浅水区 → 煤场暗涵石阶",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "NPC_BARGE_MASTER"
+        },
+        {
+          "speaker_id": "NPC_LAUNCH_LOOKOUT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S22",
+      "location_id": null,
+      "location": "南岸老煤栈后窗窄巷 → 废弃干船坞木栈道 → 渡工歇脚砖亭",
+      "speakers": [
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_MORAN_SCOUT"
+        },
+        {
+          "speaker_id": "NPC_NIGHT_FERRYMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S24",
+      "location_id": null,
+      "location": "北岸算学公会偏厅及夹柜暗廊",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "BARTON",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S27",
+      "location_id": null,
+      "location": "泰晤士南岸·煤棚后巷泥滩 → 红灯浮标栈桥与黑鹭号接驳小艇",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BOATMAN",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S28",
+      "location_id": null,
+      "location": "泰晤士南岸·堤坝石墙东口 → 废弃缆绳库与夜泊平底船栈道",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "VANCE",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S29",
+      "location_id": null,
+      "location": "泰晤士河·格林威治主航道平底船 → 格林威治旧船坞修船坡道",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "VANCE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_DOCK_WATCHMAN",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S30",
+      "location_id": null,
+      "location": "伦敦南岸·格林威治旧船坞修船坡道顶 → 绞盘棚木屋与暗账桌",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "VANCE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_WINCH_BROKER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S32",
+      "location_id": null,
+      "location": "伦敦南岸·四号闸井半淹排水涵洞 → 潮泥暗渠口与格林威治旧煤栈后堤",
+      "speakers": [
+        {
+          "speaker_label": "JUDITH",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_RIVER_CONSTABLE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BOAT_WATCH",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S33",
+      "location_id": null,
+      "location": "伦敦南岸·格林威治旧煤栈废煤堆暗影 → 药材重车篷布旁与北堤外栈头班驳船舷",
+      "speakers": [
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_CART_ESCORT"
+        },
+        {
+          "speaker_id": "NPC_BARGE_SKIPPER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S37",
+      "location_id": null,
+      "location": "圣救主旧巷暗渠铁梯 → 砖拱暗渠与S-14铁水栅暗格",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "EVELYN"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "NPC_SEWER_GUARD"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R2_S38",
+      "location_id": null,
+      "location": "东印度船坞南雾巷 → 外闸跳板与蓝粉笔货驳甲板",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "EVELYN"
+        },
+        {
+          "speaker_id": "JUDITH"
+        },
+        {
+          "speaker_id": "NPC_DOCK_FOREMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S01",
+      "location_id": "loc_home_office_vault_3_anteroom",
+      "location": "伦敦·白厅侧门地下通道至内务部三号暗档库外室（受控密闭公署外室）",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S03",
+      "location_id": null,
+      "location": "伦敦桥北岸电报局侧廊与泰晤士北岸航运报关行旧档室",
+      "speakers": [
+        {
+          "speaker_id": "char_registrar"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_rival_official"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S04",
+      "location_id": null,
+      "location": "东印度码头外街货棚区、外泊位石堤与海关旧磅房",
+      "speakers": [
+        {
+          "speaker_id": "char_weighmaster"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_moran_lookout"
+        },
+        {
+          "speaker_id": "char_port_clerk"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S06",
+      "location_id": null,
+      "location": "贝克街 221B 二楼起居室与楼梯转角",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_label": "琼·华生",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "joan"
+        },
+        {
+          "speaker_label": "哈德森太太",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "hudson"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S07",
+      "location_id": null,
+      "location": "帕尔迈尔大街·第欧根尼俱乐部来客室",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S08",
+      "location_id": null,
+      "location": "伦敦偏街诊所药柜后间",
+      "speakers": [
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S09",
+      "location_id": null,
+      "location": "帕尔迈尔大街西端雾巷 → 军医局黑色双马车旁与街角报亭",
+      "speakers": [
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "军医局文书",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_medical_clerk"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S10",
+      "location_id": null,
+      "location": "第欧根尼俱乐部后巷茶棚外围 → 俱乐部偏门与冷厅",
+      "speakers": [
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "茶棚暗哨",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_tea_sentry"
+        },
+        {
+          "speaker_label": "迈克罗夫特",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S11",
+      "location_id": null,
+      "location": "帕尔迈尔大街冷雨偏巷 → 白厅外围邮政转档房后梯与邮袋分拣廊",
+      "speakers": [
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "老书吏",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clerk"
+        },
+        {
+          "speaker_label": "白厅信差",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_courier"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S13",
+      "location_id": null,
+      "location": "东南快车隧道段二等包厢与过道 → 多佛港月台与三号码头登船柜台",
+      "speakers": [
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "灰呢帽客",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_shadow"
+        },
+        {
+          "speaker_label": "登船书记员",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_pier_clerk"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S14",
+      "location_id": null,
+      "location": "多佛港三号码头雨棚外围 → 三号货栈渔具二层木廊 → 海关行李暂存棚 → 三号货栈冷暗水阶旁",
+      "speakers": [
+        {
+          "speaker_label": "琼",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_joan"
+        },
+        {
+          "speaker_label": "梅格",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "灰呢帽客",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_shadow"
+        },
+        {
+          "speaker_label": "搬运领班",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_porter"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S17",
+      "location_id": null,
+      "location": "多佛—福克斯通末班沿海快车二等包厢 → 福克斯通海港站湿雾月台 → 栈桥灯塔下候船木棚",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_CONDUCTOR"
+        },
+        {
+          "speaker_id": "NPC_INSPECTOR"
+        },
+        {
+          "speaker_id": "NPC_PILOT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S18",
+      "location_id": null,
+      "location": null,
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_PILOT"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_HARBOR_GUARD"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S21",
+      "location_id": null,
+      "location": "福克斯通海港夜间售票亭外廊 → 栈桥候船暗棚 → 凌晨邮轮三等舱跳板",
+      "speakers": [
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_TICKET_MASTER"
+        },
+        {
+          "speaker_id": "NPC_FRENCH_TAIL"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S22",
+      "location_id": null,
+      "location": "凌晨邮轮三等舱木梯过道 → 甲板救生艇暗影 → 蒸汽锅炉房外铁廊",
+      "speakers": [
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_STEWARD"
+        },
+        {
+          "speaker_id": "NPC_UMBRELLA_GENT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S24",
+      "location_id": null,
+      "location": "法国加莱港北栈桥·旧检疫仓",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JOAN",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "LECLERC",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S27",
+      "location_id": null,
+      "location": "法国敦刻尔克东港·三号码头雾堤 → 三号驳船跳板与船尾舱棚",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JOAN",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_PORT_MATE",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S29",
+      "location_id": null,
+      "location": "法国敦刻尔克东港·海关侧院磅棚木垛 → 门房验货台与邮车厢",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "JOAN",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_MAIL_COURIER",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_DUNKIRK_GUARD",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S33",
+      "location_id": null,
+      "location": "英国多佛港·大雾登岸栈桥侧道 → 邮政车厢铁栅旁与港务电报房偏窗",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_MAIL_GUARD"
+        },
+        {
+          "speaker_id": "NPC_TELEGRAPH_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S37",
+      "location_id": null,
+      "location": "泰晤士河南岸快桨小艇 → 南码头旧红砖水塔底层蓄水廊",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_TUG_CAPTAIN"
+        },
+        {
+          "speaker_id": "NPC_BROKER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R3_S38",
+      "location_id": null,
+      "location": "南码头霍克拖船甲板 → 格林威治旧煤栈三号泊位",
+      "speakers": [
+        {
+          "speaker_id": "JOAN"
+        },
+        {
+          "speaker_id": "NPC_TUG_CAPTAIN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_WHARF_BUYER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S01",
+      "location_id": "loc_royal_opera_dressing_room",
+      "location": "伦敦·南岸皇家歌剧院后台二楼私密化妆间（反锁室内）",
+      "speakers": [
+        {
+          "speaker_label": "艾琳·艾德勒",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S03",
+      "location_id": null,
+      "location": "伦敦金融城旧书铺对面街角茶棚、旧书铺前堂与里间古籍室",
+      "speakers": [
+        {
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_bookseller"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S04",
+      "location_id": null,
+      "location": "考文特花园皇家歌剧院西侧演员通道、后台道具廊与三号匿名包厢外走廊",
+      "speakers": [
+        {
+          "speaker_id": "char_irene"
+        },
+        {
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_id": "char_opera_steward"
+        },
+        {
+          "speaker_id": "char_vance_agent"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S06",
+      "location_id": null,
+      "location": "皇家歌剧院侧巷马车棚与后台道具库",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "hans"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S07",
+      "location_id": null,
+      "location": "东栈桥雾中候船棚与客轮舷梯口",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "checker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S08",
+      "location_id": null,
+      "location": "英吉利海峡渡轮二层私密客舱",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S09",
+      "location_id": null,
+      "location": "英吉利海峡渡轮二层甲板廊道 → 船长室",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "first_mate"
+        },
+        {
+          "speaker_id": "captain"
+        },
+        {
+          "speaker_id": "mole"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S10",
+      "location_id": null,
+      "location": "英吉利海峡渡轮二层客舱 → 底舱行李库与防波堤雾甲板",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "steward"
+        },
+        {
+          "speaker_id": "customs_officer"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S11",
+      "location_id": null,
+      "location": "加来港防波堤栈桥 → 海关验货棚外廊与法语区暗巷马车点",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "dock_lookout"
+        },
+        {
+          "speaker_id": "french_inspector"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S13",
+      "location_id": null,
+      "location": "加来火车站货运侧道与行李秤台 → 巴黎快车检票闸口与出发车厢",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "ticket_sentry"
+        },
+        {
+          "speaker_id": "customs_inspector"
+        },
+        {
+          "speaker_id": "french_merchant"
+        },
+        {
+          "speaker_id": "ticket_conductor"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S14",
+      "location_id": null,
+      "location": "十点快车头等包厢 → 摇晃柚木走廊 → 餐车衔接处",
+      "speakers": [
+        {
+          "speaker_id": "narrator"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "irene"
+        },
+        {
+          "speaker_id": "npc_conductor"
+        },
+        {
+          "speaker_id": "npc_envoy"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S17",
+      "location_id": null,
+      "location": "巴黎歌剧院后巷马车停靠点 → 地下通道瓦斯灯拱廊 → 地窖七号旧包厢",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "IRENE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_STAGEHAND"
+        },
+        {
+          "speaker_id": "NPC_ENVOY"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S18",
+      "location_id": null,
+      "location": "歌剧院地下排水暗渠 → 塞纳河右岸三号货栈石阶 → 熄灯运煤驳船前甲板",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "IRENE"
+        },
+        {
+          "speaker_id": "NPC_GENDARME"
+        },
+        {
+          "speaker_id": "NPC_BARGEMAN"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S24",
+      "location_id": null,
+      "location": "伦敦白厅外廊·十七号副箱与西侧门厅",
+      "speakers": [
+        {
+          "speaker_label": "IRENE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "PORTER",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S27",
+      "location_id": null,
+      "location": "伦敦舰队街南侧雾巷 → 黑衣修士桥洞潮湿石阶与桥墩暗影",
+      "speakers": [
+        {
+          "speaker_label": "IRENE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_BRIDGE_AGENT",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S29",
+      "location_id": null,
+      "location": "伦敦泰晤士北岸·黑衣修士旧煤栈暗影 → 绿玻灯平底渡船暗舱",
+      "speakers": [
+        {
+          "speaker_label": "IRENE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_SCARRED_AGENT",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S33",
+      "location_id": null,
+      "location": "伦敦舰队街·地窖印房压毡台 → 气窗外黑砖窄巷与报馆后门煤窖",
+      "speakers": [
+        {
+          "speaker_label": "NARRATOR",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "IRENE",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_CELLAR_PRINTER",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_TYPESET_SPY",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S37",
+      "location_id": null,
+      "location": "桥东湿滑石街马车 → 东区地下铅字印刷作坊与滚筒机台",
+      "speakers": [
+        {
+          "speaker_id": "MORAN"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_PRINTER_BOSS"
+        },
+        {
+          "speaker_id": "NPC_TYPESETTER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R4_S38",
+      "location_id": null,
+      "location": "东区湿冷后巷 → 河门煤码头副纸型交接棚",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "MORAN"
+        },
+        {
+          "speaker_id": "NPC_NIGHT_WATCH"
+        },
+        {
+          "speaker_id": "NPC_COURIER_MATE"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S03",
+      "location_id": "loc_yard_side_alley_herb_stall",
+      "location": "苏格兰场侧巷石阶口至街角药草摊遮雨棚下",
+      "speakers": [
+        {
+          "speaker_label": "白厅内务部文书官",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clerk_whitehall"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "克拉拉·雷斯垂德",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_clara"
+        }
+      ],
+      "next_scene_id": "R5_S04"
+    },
+    {
+      "scene_id": "R5_S06",
+      "location_id": null,
+      "location": "苏格兰场二楼复核室外廊与档案室茶水间",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "GREGSON"
+        },
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "HOME_OFFICE_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S07",
+      "location_id": null,
+      "location": "苏格兰场侧楼复核室外廊与证物封存室",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "LESTRADE"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S08",
+      "location_id": null,
+      "location": "泰晤士南岸旧关栈暗仓外廊与内仓",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S09",
+      "location_id": null,
+      "location": "泰晤士南岸旧关栈西侧排水暗道 → 废弃煤巷与旧渡口货棚",
+      "speakers": [
+        {
+          "speaker_id": "PATROL_NPC"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S10",
+      "location_id": null,
+      "location": "泰晤士南岸旧渡口三号码头湿木跳板 → 熄灯平底驳船船头与雾河岸",
+      "speakers": [
+        {
+          "speaker_id": "TRACKER_NPC"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "BARGE_HAND"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S11",
+      "location_id": null,
+      "location": "罗瑟希德旧船坞外闸暗巷 → 铁闸石阶与「黑铅司书」过磅木棚",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "GATE_KEEPER"
+        },
+        {
+          "speaker_id": "SCRIBE_DEPUTY"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S13",
+      "location_id": null,
+      "location": "白厅废档司烟道竖井 → 北楼二层审计走廊与封柜档室",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "AUDIT_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S14",
+      "location_id": null,
+      "location": "白厅北楼二层审计封柜室 → 西头运煤窄门与地下运煤坡道 → 白厅后街窄巷与煤棚外",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_CLERK"
+        },
+        {
+          "speaker_id": "NPC_AUDITOR"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S17",
+      "location_id": null,
+      "location": "雨夜大苏格兰场后院铁门 → 二楼长廊与第四档案室 → 窗外排水铁梯",
+      "speakers": [
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_CONSTABLE"
+        },
+        {
+          "speaker_id": "NPC_INSPECTOR_WH"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S18",
+      "location_id": null,
+      "location": "克拉拉住处一楼门廊 → 二楼拉帘起居室 → 后街煤气灯拐角",
+      "speakers": [
+        {
+          "speaker_id": "NARRATOR"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_WATCHER"
+        },
+        {
+          "speaker_id": "LESTRADE"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S19",
+      "location_id": null,
+      "location": "克拉拉公寓后街马车 → 白厅南侧电报局侧门 → 夜间发报室与底单柜",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_TELEGRAPH_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S21",
+      "location_id": null,
+      "location": "泰晤士南岸律所外街马车 → 契约典当行二楼账房 → 侧巷铁栅门",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_PAWN_LAWYER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S24",
+      "location_id": null,
+      "location": "苏格兰场北楼三层档案室",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S27",
+      "location_id": null,
+      "location": "苏格兰场西厢·旧档抄录间内室 → 甲三档案铁柜与碎纸炭炉旁",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "NPC_CLERK_W"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "CLARA"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S29",
+      "location_id": null,
+      "location": "伦敦南岸·旧税关二楼楼梯口 → 验封厅长桌与副署炭炉",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "NPC_DEPUTY_OFFICIAL"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S33",
+      "location_id": null,
+      "location": "伦敦南岸·罗瑟希德雾巷近道 → 东口下闸湿滑石阶与三号沉箱铁梯",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "NPC_SLUICE_KEEPER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S36",
+      "location_id": null,
+      "location": "伦敦南岸·黑鹅驳口北墩木桩与低潮系缆台",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_COURIER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S37",
+      "location_id": null,
+      "location": "伦敦南岸雾巷近道 → 圣托马斯后街废弃红砖药库与熏药地窖",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_WEST_WING_CLERK"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R5_S38",
+      "location_id": null,
+      "location": "圣托马斯医院南门雾道 → 西翼锅炉房卸货铁棚",
+      "speakers": [
+        {
+          "speaker_id": "LESTRADE"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "CLARA"
+        },
+        {
+          "speaker_id": "NPC_CARTER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S03",
+      "location_id": null,
+      "location": "帕丁顿东区马车站捷径巷道、白教堂老哈罗德药铺前门与柜台后屋",
+      "speakers": [
+        {
+          "speaker_label": "科尔",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_debt_boss"
+        },
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_harold"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "送奶童",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_milkboy"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S04",
+      "location_id": null,
+      "location": "白教堂老哈罗德药铺前堂（灭灯暗光）、后巷煤棚与侧门夹道",
+      "speakers": [
+        {
+          "speaker_label": "老哈罗德",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_harold"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "马丁·霍尔斯",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_carriage_broker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S06",
+      "location_id": null,
+      "location": "帕尔默街雾巷与南岸旧煤气灯栈桥",
+      "speakers": [
+        {
+          "speaker_id": "moran"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S07",
+      "location_id": null,
+      "location": "帕尔默街老哈罗德杂货铺后巷与泰晤士北岸暗渠口",
+      "speakers": [
+        {
+          "speaker_id": "harold"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "moran"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S08",
+      "location_id": null,
+      "location": "帕尔迈尔大街·第欧根尼俱乐部门房与来客静室",
+      "speakers": [
+        {
+          "speaker_id": "porter"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S09",
+      "location_id": null,
+      "location": "泰晤士上游三号旧煤栈雾堤 → 煤棚暗闸与木桩泊位",
+      "speakers": [
+        {
+          "speaker_id": "coachman"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "keeper"
+        },
+        {
+          "speaker_id": "receiver"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S10",
+      "location_id": null,
+      "location": "泰晤士南岸·黑雀泊位雾堤 → 熄火煤炉木棚与河畔引船栈桥",
+      "speakers": [
+        {
+          "speaker_id": "coachman"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "ferryman"
+        },
+        {
+          "speaker_id": "bookkeeper"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S11",
+      "location_id": null,
+      "location": "泰晤士南岸归途马车 → 帕尔迈尔大街偏门冷厅（迈克罗夫特私密会客室）",
+      "speakers": [
+        {
+          "speaker_id": "coachman"
+        },
+        {
+          "speaker_id": "meg"
+        },
+        {
+          "speaker_id": "mycroft"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S13",
+      "location_id": null,
+      "location": "帕尔迈尔街第欧根尼俱乐部侧巷偏门 → 凌晨无声冷厅",
+      "speakers": [
+        {
+          "speaker_id": "mycroft"
+        },
+        {
+          "speaker_id": "meg"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S14",
+      "location_id": null,
+      "location": "帕尔迈尔偏门外 → 双轮马车 → 罗瑟希德盐仓巷七号外岸边炼炉与木栈",
+      "speakers": [
+        {
+          "speaker_id": "NPC_FOREMAN"
+        },
+        {
+          "speaker_id": "NPC_INSPECTOR"
+        },
+        {
+          "speaker_id": "MEG"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S17",
+      "location_id": null,
+      "location": null,
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_MESSENGER"
+        },
+        {
+          "speaker_id": "NPC_SECRETARY"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S18",
+      "location_id": null,
+      "location": "皇家医学会木梯转角 → 二楼阅览室外廊 → 窗边书案与伯爵茶席",
+      "speakers": [
+        {
+          "speaker_id": "NPC_SECRETARY"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_COUNCILOR"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S19",
+      "location_id": null,
+      "location": "皇家医学会正门石阶 → 街对面深灰无徽马车车厢 → 白厅北侧铁门外晨雾街道",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_COUNCILOR"
+        },
+        {
+          "speaker_id": "NPC_COACHMAN"
+        },
+        {
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_id": "NPC_COURIER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S21",
+      "location_id": null,
+      "location": "泰晤士东段冷雾河堤 → 未登记旧砖仓铁皮侧门 → 砖仓地窖账架",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_id": "NPC_WAREHOUSE_GUARD"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S22",
+      "location_id": null,
+      "location": "未登记旧砖仓地窖账架后 → 潮湿砖砌排水暗口 → 泰晤士退潮石阶",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "MYCROFT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S24",
+      "location_id": null,
+      "location": "伦敦帕尔迈尔俱乐部二层东翼茶室",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "WAITER",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MYCROFT",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S27",
+      "location_id": null,
+      "location": "泰晤士南岸·废弃煤厂旧泊位石阶 → 煤厂记账木屋与暗灯铁廊",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MYCROFT",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_COAL_WATCH",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S29",
+      "location_id": null,
+      "location": "泰晤士南岸·煤厂外河石阶末级 → 灰旗双桨接应艇与河心浮桩",
+      "speakers": [
+        {
+          "speaker_label": "MEG",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "MYCROFT",
+          "speaker_label_field": "speaker"
+        },
+        {
+          "speaker_label": "NPC_CLUB_BOATMAN",
+          "speaker_label_field": "speaker"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S33",
+      "location_id": null,
+      "location": "伦敦白厅偏街马车 → 泰晤士北岸财政总仓十三号铁门与熔铅炉外廊",
+      "speakers": [
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_id": "NPC_WAREHOUSE_FOREMAN"
+        },
+        {
+          "speaker_id": "NPC_SEAL_COURIER"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S36",
+      "location_id": null,
+      "location": "伦敦泰晤士北岸·财政总仓北侧湿石板巷至白厅后墙邮务门",
+      "speakers": [
+        {
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_POST_GUARD"
+        },
+        {
+          "speaker_id": "NPC_GREY_COAT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S37",
+      "location_id": null,
+      "location": "白厅后墙邮务门 → 白厅灰石内庭侧廊与值班档案偏厅",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_label": "巴恩斯文书",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "NPC_CABINET_CLERK"
+        },
+        {
+          "speaker_label": "灰呢送信人",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "NPC_GREY_COAT"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "R6_S38",
+      "location_id": null,
+      "location": "白厅左柱砖梯 → 地下室文具柜暗库与旧账铁架",
+      "speakers": [
+        {
+          "speaker_id": "MYCROFT"
+        },
+        {
+          "speaker_id": "MEG"
+        },
+        {
+          "speaker_id": "NPC_STATIONER_CLERK"
+        },
+        {
+          "speaker_id": "NPC_INSPECTOR_GREY"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S29",
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+      "speakers": [
+        {
+          "speaker_label": "朱迪丝·莫里亚蒂",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_judith"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    },
+    {
+      "scene_id": "V05_S30",
+      "location_id": "loc_diogenes_cold_hall",
+      "location": "伦敦·白厅第欧根尼俱乐部二楼沉默厅外冷厅（半公开私密厅）",
+      "speakers": [
+        {
+          "speaker_label": "迈克罗夫特·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mycroft"
+        },
+        {
+          "speaker_label": "梅格·凯恩",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_mc"
+        },
+        {
+          "speaker_label": "夏洛蒂·福尔摩斯",
+          "speaker_label_field": "speaker_name",
+          "speaker_id": "char_charlotte"
+        },
+        {
+          "speaker_label": "char_mc",
+          "speaker_label_field": "speaker",
+          "speaker_id": "char_mc"
+        }
+      ],
+      "next_scene_id": null
+    }
+  ],
   "locations": {
     "LOC_whitechapel_apothecary": {
       "location_id": "LOC_whitechapel_apothecary",
@@ -1359,6 +7803,73 @@
           "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（密闭私密暗室）",
           "time": "1882-05-09 15:00-15:55",
           "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1"
+        },
+        {
+          "scene_id": "R1_S01",
+          "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+          "time": "1882-05-10 06:35-07:30",
+          "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1"
+        },
+        {
+          "scene_id": "V05_S29",
+          "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+          "time": "1882-05-10 00:30-01:25",
+          "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1"
+        }
+      ]
+    },
+    "loc_four_wheeler_to_south_bank": {
+      "location_id": "loc_four_wheeler_to_south_bank",
+      "appearances": [
+        {
+          "scene_id": "R2_S01",
+          "location": "伦敦·白厅后门至泰晤士南岸驳船码头的四轮马车车厢（密闭移动空间）",
+          "time": "1882-05-10 06:15-07:10",
+          "bg_asset_id": "BG_VICTORIAN_CAB_DAWN_FOG_V1"
+        }
+      ]
+    },
+    "loc_home_office_vault_3_anteroom": {
+      "location_id": "loc_home_office_vault_3_anteroom",
+      "appearances": [
+        {
+          "scene_id": "R3_S01",
+          "location": "伦敦·白厅侧门地下通道至内务部三号暗档库外室（受控密闭公署外室）",
+          "time": "1882-05-10 06:20-07:15",
+          "bg_asset_id": "BG_HOME_OFFICE_VAULT3_DAWN_V1"
+        }
+      ]
+    },
+    "loc_royal_opera_dressing_room": {
+      "location_id": "loc_royal_opera_dressing_room",
+      "appearances": [
+        {
+          "scene_id": "R4_S01",
+          "location": "伦敦·南岸皇家歌剧院后台二楼私密化妆间（反锁室内）",
+          "time": "1882-05-10 06:40-07:35",
+          "bg_asset_id": "BG_OPERA_DRESSING_ROOM_DAWN_V1"
+        }
+      ]
+    },
+    "loc_yard_side_alley_herb_stall": {
+      "location_id": "loc_yard_side_alley_herb_stall",
+      "appearances": [
+        {
+          "scene_id": "R5_S03",
+          "location": "苏格兰场侧巷石阶口至街角药草摊遮雨棚下",
+          "time": "1882-05-10 09:15-10:15",
+          "bg_asset_id": "BG_YARD_SIDE_ALLEY_HERB_STALL_MORNING_V1"
+        }
+      ]
+    },
+    "loc_diogenes_cold_hall": {
+      "location_id": "loc_diogenes_cold_hall",
+      "appearances": [
+        {
+          "scene_id": "V05_S30",
+          "location": "伦敦·白厅第欧根尼俱乐部二楼沉默厅外冷厅（半公开私密厅）",
+          "time": "1882-05-10 05:15-06:10",
+          "bg_asset_id": "BG_DIOGENES_COLD_HALL_DAWN_V1"
         }
       ]
     }

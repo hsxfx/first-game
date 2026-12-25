@@ -1,0 +1,1620 @@
+{
+  "scene_id": "V05_S10",
+  "title": "三把编号铜匙与冷壁炉：朱迪丝的瀑前终局邀约",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S10_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S10_N035：1882年5月5日09:20，梅格退出迈林根山腰冷壁炉木屋，在门廊由伊芙琳·万斯交回旧羊毛圆帽戴稳，黑缎发网兜妥暗赤铜长发、黑羊皮长手套遮腕，步入下山松林小道；谷底莱辛巴赫瀑布轰鸣渐响，距午后三点瀑顶终局只剩五个多钟头。",
+  "location_id": "loc_meiringen_chalet_study",
+  "meta": {
+    "time": "1882-05-05 08:30-09:20",
+    "location": "瑞士·迈林根山腰包租木屋书房（密闭私密室内）",
+    "location_id": "loc_meiringen_chalet_study",
+    "bg_asset_id": "BG_MEIRINGEN_CHALET_STUDY_MORNING_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_npc_vance"
+    ],
+    "bgm_id": "bgm_alpine_cold_hearth",
+    "hat_state_log": {
+      "char_mc": "入室门廊脱旧羊毛圆帽交伊芙琳·万斯保管，室内全程黑缎发网严兜暗赤铜长发、黑羊皮长手套不摘严遮右腕旧疤；离室退至门廊复戴圆帽压严发网",
+      "char_judith": "室内免帽，深炭灰旅行大衣配冷硬低髻",
+      "char_npc_vance": "室内免帽，领口别磨平徽记旧铜针"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S10_01",
+      "glossary_id": "GL_V05_SWISS_NUMBERED_KEYS",
+      "term": "三把瑞士箱行编号铜匙",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S10_N008",
+      "short_def": "朱迪丝在冷壁炉前胡桃木桌上排开的三把不记名保险格铜匙，分别对应苏黎世、伯尔尼与日内瓦老牌箱行，内藏离欧汇票与新身份凭证。",
+      "protagonist_note": "三把钥匙摆得像买命钱，拿了就别想干干净净脱身。"
+    },
+    {
+      "tooltip_id": "TT_V05_S10_02",
+      "glossary_id": "GL_V05_COLD_HEARTH_CHALET",
+      "term": "冷壁炉山腰木屋",
+      "category": "场景隐喻",
+      "unlock_node_id": "V05_S10_N007",
+      "short_def": "朱迪丝在迈林根山腰包租的私密木屋书房，壁炉灰烬冷透未曾生火，既隔绝闲杂耳目，也暗示这场会面毫无温情可言。",
+      "protagonist_note": "连炉火都懒得生一星，摆明了是来清账不是留客。"
+    },
+    {
+      "tooltip_id": "TT_V05_S10_03",
+      "glossary_id": "GL_V05_EMPTY_ABACUS_FINAL",
+      "term": "梅费尔旧空算盘",
+      "category": "道具伏笔",
+      "unlock_node_id": "V05_S10_N008",
+      "short_def": "朱迪丝自伦敦梅费尔沙龙一路携至瑞士的木制算盘，算珠尽数归底归零，呼应她在莱辛巴赫瀑前重启死活账目的终局意图。",
+      "protagonist_note": "珠子归零得越整齐，被抹掉的人就越没声息。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S10_N001",
+      "type": "narration",
+      "text": "一八八二年五月五日，星期五，清晨八点三十分。瑞士迈林根山腰的松林浸在潮湿冷雾里，那栋包租木屋的百叶窗紧闭着，屋脊烟囱不见半缕柴烟。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S10_N002"
+    },
+    {
+      "node_id": "V05_S10_N002",
+      "type": "action",
+      "text": "我在门廊下停步，把清晨万斯差人送来的那张便笺又按进大衣内袋，指腹能摸到封口处缺齿铜匙的冷蜡印。木门从里头拉开一道窄缝，万斯立在阴影里，领口仍旧别着那枚磨平徽记的旧铜针，室内免帽，黑发收得一丝不乱。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N003"
+    },
+    {
+      "node_id": "V05_S10_N003",
+      "type": "dialogue",
+      "text": "「准时。我今早七点半刚从伦敦赶进山谷，少耽搁功夫，帽子挂门廊木钩，里头没生火。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N004"
+    },
+    {
+      "node_id": "V05_S10_N004",
+      "type": "action",
+      "text": "我摘下旧羊毛圆帽递给万斯，理平领口，确认黑缎发网把暗赤铜长发兜得妥帖，没漏出半根红丝。黑羊皮长手套紧裹双腕，牢牢护住右腕内侧那道酸蚀旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N005"
+    },
+    {
+      "node_id": "V05_S10_N005",
+      "type": "dialogue",
+      "text": "「万斯小姐的手比山里的晨风还冷。您放心，靴底的泥全蹭干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N006"
+    },
+    {
+      "node_id": "V05_S10_N006",
+      "type": "dialogue",
+      "text": "「少贫嘴。随我进书房，门关上以后只谈五十分钟。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N007"
+    },
+    {
+      "node_id": "V05_S10_N007",
+      "type": "action",
+      "text": "木屋书房的四壁钉着厚实的松木护板，正中砌着一座冷壁炉，炉膛里的灰烬早就冻成硬块。朱迪丝·莫里亚蒂坐在冷壁炉前的胡桃木桌后，室内免帽，身上穿着深炭灰旅行大衣，乌发挽成冷硬低髻。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N008"
+    },
+    {
+      "node_id": "V05_S10_N008",
+      "type": "action",
+      "text": "胡桃木桌正中排开三把瑞士箱行编号铜匙，匙柄钢印在冷光下发暗，朱迪丝指腹刻意压过第三把铜匙背面那道陌生干蜡印痕；旁边搁着随她行李箱一路运过海峡的梅费尔旧空算盘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N009"
+    },
+    {
+      "node_id": "V05_S10_N009",
+      "type": "dialogue",
+      "text": "「坐吧，凯恩。没生炉子，大衣不必脱。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N010"
+    },
+    {
+      "node_id": "V05_S10_N010",
+      "type": "dialogue",
+      "text": "「教授客气了。搭了近四十个钟头的船车进谷，冷点正好醒脑。真没想到您连梅费尔的那架旧算盘也装箱运来了，三把铜匙倒擦得够亮的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N011"
+    },
+    {
+      "node_id": "V05_S10_N011",
+      "type": "thought",
+      "text": "（冷壁炉，没沏茶，只摆了三把瑞士箱行编号铜匙和那架空算盘。朱迪丝今天连客套都省了，显然是想在午后三点以前把账目和人头一并算清。）",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought",
+      "next_node_id": "V05_S10_N012"
+    },
+    {
+      "node_id": "V05_S10_N012",
+      "type": "dialogue",
+      "text": "「算盘珠子既然归了零，到了瑞士就得重新记头一笔。五月一日在梅费尔，你答应替我盯住伦敦的尾巴。可昨夜收到的两封加急电报，账面缺了一大块。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N013"
+    },
+    {
+      "node_id": "V05_S10_N013",
+      "type": "dialogue",
+      "text": "「五月二日夜里多佛旧仓临时换手，三号铁柜里的两箱氯仿和备用印鉴没按原单装船。我五月三日清早核账查出亏空，当晚就把伦敦的断尾开关交给副手、乘欧陆夜船加急赶来。回执上没有你的签押，凯恩小姐。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N014"
+    },
+    {
+      "node_id": "V05_S10_N014",
+      "type": "dialogue",
+      "text": "「海峡那头风那么大，电报线断了半截也不稀奇，急着把这笔账算到我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N015"
+    },
+    {
+      "node_id": "V05_S10_N015",
+      "type": "dialogue",
+      "text": "「别拿海风糊弄我。除了多佛换手，还有第二笔账。维多利亚站抄来的早班登车名录只写着她们买了跨海票，可前天夜里有人在伯尔尼驿站瞧见两张陌生面孔换乘了南线马车。夏洛蒂·福尔摩斯现在人在哪儿，凯恩？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N016"
+    },
+    {
+      "node_id": "V05_S10_N016",
+      "type": "action",
+      "text": "朱迪丝说完，指尖搭上胸前暗银色怀表链的搭扣，没有合盖，只静静望着我。门边的万斯也往前挪了一小步，左手习惯性地把怀里簿册的边角与门框木纹对齐。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N017"
+    },
+    {
+      "node_id": "V05_S10_N017",
+      "type": "thought",
+      "text": "（她既问多佛换手，又问夏洛蒂动向。昨日傍晚莫兰在北坡岩脊才漏出午后三点的窗口，艾琳昨晚在老邮局摸出的苏黎世电报还压在袖底，夏洛蒂多半也盯紧了东坡。这句答歪了，我怕是走不出木屋。）",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought",
+      "next_node_id": "V05_S10_N018"
+    },
+    {
+      "node_id": "V05_S10_N018",
+      "type": "dialogue",
+      "text": "「想清楚再开口。今天我只听真账，不听东区顺口溜。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1"
+    },
+    {
+      "node_id": "V05_S10_C1_A1",
+      "type": "dialogue",
+      "text": "「查多佛，不如先问第欧根尼俱乐部里那位先生。五月二日夜里白厅海关突然多调了三班巡夜关员，封条快贴到铁柜门缝上。我要不临时拆散换手，这会儿您连空箱子都收不到。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_A2"
+    },
+    {
+      "node_id": "V05_S10_C1_A2",
+      "type": "dialogue",
+      "text": "「海关加查通常提前半天贴告示，多佛站那晚却没发公函。你凭什么笃定是迈克罗夫特的人？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_A3"
+    },
+    {
+      "node_id": "V05_S10_C1_A3",
+      "type": "dialogue",
+      "text": "「就凭领头那个查验员脚上的皮靴连一点煤灰都没沾呀，万斯小姐。码头关员可穿不起那种软牛皮。我替您把尾巴摁在海峡那头，您反倒嫌我手脚不够规矩？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_A4"
+    },
+    {
+      "node_id": "V05_S10_C1_A4",
+      "type": "dialogue",
+      "text": "「白厅确实会挑最难堪的时候插手。多佛这笔账我暂且记在迈克罗夫特名下，但夏洛蒂进山的消息，你还是绕过去了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N019"
+    },
+    {
+      "node_id": "V05_S10_C1_B1",
+      "type": "dialogue",
+      "text": "「大侦探要是真想藏，别说伯尔尼驿站，就是把迈林根的旅馆全翻一遍，她也能换身旧衣裳从您眼皮底下走过去。万斯小姐光盯着站台电报房抄票根，却没查过驿站后头拉干草的私人马车，这漏子可补不到我身上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_B2"
+    },
+    {
+      "node_id": "V05_S10_C1_B2",
+      "type": "dialogue",
+      "text": "「沿线七个驿站的马车夫都核过口供，并无登记异常。少挑拨我和教授的账目。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_B3"
+    },
+    {
+      "node_id": "V05_S10_C1_B3",
+      "type": "dialogue",
+      "text": "「行了，伊芙琳。福尔摩斯要是按驿站登记簿走路，她早在贝克街就输给我了。凯恩，你刚才话里藏了半截，说明你至少知道她们没住进正街旅馆。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_B4"
+    },
+    {
+      "node_id": "V05_S10_C1_B4",
+      "type": "dialogue",
+      "text": "「教授看得透。在东区混饭吃的，不靠耳朵快，早活不到今天了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N019"
+    },
+    {
+      "node_id": "V05_S10_C1_C1",
+      "type": "dialogue",
+      "text": "「好吧，教授既然不爱听绕弯子，那我直说了。夏洛蒂和那位华生医生确实进谷了，多半已经摸清山道上的暗哨。至于她们挑哪个钟点现身，还有多佛那份毒账副纸的尾数，得看教授愿不愿意拿这三把铜匙里的底数来换。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_C2"
+    },
+    {
+      "node_id": "V05_S10_C1_C2",
+      "type": "dialogue",
+      "text": "「小姐，她这是趁火打劫。我们根本不必信她手里的毒账尾数，多佛旧仓早该封死了。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_C3"
+    },
+    {
+      "node_id": "V05_S10_C1_C3",
+      "type": "dialogue",
+      "text": "「她敢坐在这儿开价，说明她手里确实还压着没烧掉的底单。凯恩，你在伦敦学会的讨价还价，带到阿尔卑斯山倒是一点没生疏。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C1_C4"
+    },
+    {
+      "node_id": "V05_S10_C1_C4",
+      "type": "dialogue",
+      "text": "「生意归生意嘛，山高水冷的，总得留点热乎筹码压箱底，您说是吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N019"
+    },
+    {
+      "node_id": "V05_S10_N019",
+      "type": "narration",
+      "text": "窗外的松涛压过木屋廊檐，远处莱辛巴赫瀑布的水声隔着山雾沉沉传进来，在冷清的书房里显得格外闷重。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S10_N020"
+    },
+    {
+      "node_id": "V05_S10_N020",
+      "type": "action",
+      "text": "朱迪丝把胡桃木桌上的三把瑞士箱行编号铜匙依次往前推开，彼此隔着整齐的距离，像在纸面上排好三枚待消去的项。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N021"
+    },
+    {
+      "node_id": "V05_S10_N021",
+      "type": "dialogue",
+      "text": "「苏黎世、伯尔尼、日内瓦，三家老牌箱行的不记名保险格。里头没有伦敦毒账，只有干净汇票和新名字，够两个人在维也纳或米兰下半辈子高枕无忧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N022"
+    },
+    {
+      "node_id": "V05_S10_N022",
+      "type": "dialogue",
+      "text": "「排得这么齐整，教授连退路都替我挑好了？真稀奇，往常您可不爱跟东区的药贩平分这么大一笔体面的账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N023"
+    },
+    {
+      "node_id": "V05_S10_N023",
+      "type": "dialogue",
+      "text": "「我只认效率。能在多佛和北坡逼得莫兰绕道，你早不只是跑腿的书记员。伦敦那张网烂了一角，我只要个手里同样沾着脏底单、绝不替旧秩序卖命的共犯。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N024"
+    },
+    {
+      "node_id": "V05_S10_N024",
+      "type": "dialogue",
+      "text": "「小姐，三把铜匙一并亮出来，等于把最后的退路交她一半。万一她转头去向福尔摩斯换豁免……」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N025"
+    },
+    {
+      "node_id": "V05_S10_N025",
+      "type": "dialogue",
+      "text": "「她换不起，伊芙琳。她的双手早沾了克勒肯维尔和南岸的灰，白厅的绞架不会替一个东区药房出身的女人留情面。今天这屋里，只开两条路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N026"
+    },
+    {
+      "node_id": "V05_S10_N026",
+      "type": "dialogue",
+      "text": "「要么午后两点半前把伦敦最后的毒账底单毁净，拿伯尔尼铜匙随我走山南小道离欧；要么午后三点，莱辛巴赫瀑顶，你站到夏洛蒂那边，咱们在栈道上彻底了断。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N027"
+    },
+    {
+      "node_id": "V05_S10_N027",
+      "type": "thought",
+      "text": "（昨日傍晚莫兰在北坡说的正是午后三点。两条路哪条都是悬崖：跟她走，一辈子拴在暗账里；上瀑顶死磕，稍有差池就粉身碎骨。此刻撕破脸，万斯的手正贴在门框边。）",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought",
+      "next_node_id": "V05_S10_N028"
+    },
+    {
+      "node_id": "V05_S10_N028",
+      "type": "dialogue",
+      "text": "「算盘珠子已经清零了，凯恩。现在告诉我，你究竟站在哪一边？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2"
+    },
+    {
+      "node_id": "V05_S10_C2_A1",
+      "type": "dialogue",
+      "text": "「本钱这么厚道，我怕冷，哪有道理去瀑顶吹风？伯尔尼那把铜匙听着衬我。动身前，山南小道的车夫和船票编号总得先对清吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_A2"
+    },
+    {
+      "node_id": "V05_S10_C2_A2",
+      "type": "dialogue",
+      "text": "「聪明的选择。铜匙此刻还不能交给你，等你两点半带着烧灰的毒账副纸回来，我亲手把伯尔尼那一把和船票一并放进你手里。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_A3"
+    },
+    {
+      "node_id": "V05_S10_C2_A3",
+      "type": "dialogue",
+      "text": "「南线驿车的马匹两点整在山腰松林后等候，口令只认半枚旧法郎。凯恩小姐，别耍花招。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_A4"
+    },
+    {
+      "node_id": "V05_S10_C2_A4",
+      "type": "dialogue",
+      "text": "「不敢。两点半前准保办利索，不误教授赶路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N029"
+    },
+    {
+      "node_id": "V05_S10_C2_B1",
+      "type": "dialogue",
+      "text": "「维也纳和米兰的日光太暖了，我命薄消受不起。那三把铜匙您自己留着吧。午后三点莱辛巴赫瀑顶，我倒想看看最后是谁掉了下去。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_B2"
+    },
+    {
+      "node_id": "V05_S10_C2_B2",
+      "type": "dialogue",
+      "text": "「小姐，她既然当面拒约，我立刻把她扣在屋里，免得午后多生变数。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_B3"
+    },
+    {
+      "node_id": "V05_S10_C2_B3",
+      "type": "dialogue",
+      "text": "「退下，伊芙琳。你此刻失踪，福尔摩斯三点前就会掀翻整座东坡。留你活着上栈道，才省得我再换地方。午后三点，希望你靴底别在湿石上打滑。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_B4"
+    },
+    {
+      "node_id": "V05_S10_C2_B4",
+      "type": "dialogue",
+      "text": "「教授先顾好自己的高跟短靴吧。瀑顶再算总账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N029"
+    },
+    {
+      "node_id": "V05_S10_C2_C1",
+      "type": "dialogue",
+      "text": "「并肩离欧听着诱人，瀑顶对决又太险了。教授，我这人向来做事稳妥，不核清最后一道信使口令，我可不敢瞎押注。您宽限我几个钟头，等我回镇上摸清外围虚实，午后三点前自然给您准信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_C2"
+    },
+    {
+      "node_id": "V05_S10_C2_C2",
+      "type": "dialogue",
+      "text": "「你倒是一如既往地滑溜，梅费尔那回是这样，迈林根还是这样。想两头留门可以，前提是三点钟敲响以前，你的门缝还能撑得住。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_C3"
+    },
+    {
+      "node_id": "V05_S10_C2_C3",
+      "type": "dialogue",
+      "text": "「镇上电报局和驿站都有我们的人盯着，凯恩小姐。你走错一步，三点前就会先收到别的账单。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_C2_C4"
+    },
+    {
+      "node_id": "V05_S10_C2_C4",
+      "type": "dialogue",
+      "text": "「万斯小姐提醒得是。我走路素来挑稳当的石头踩，绝不叫两位白等。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N029"
+    },
+    {
+      "node_id": "V05_S10_N029",
+      "type": "action",
+      "text": "朱迪丝合上暗银色怀表盖，发出一声轻响。她伸出戴着冷色指套的右手，把三把铜匙逐一收回大衣内袋，最后将空算盘推到桌角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N030"
+    },
+    {
+      "node_id": "V05_S10_N030",
+      "type": "dialogue",
+      "text": "「九点二十分了。伊芙琳，送凯恩小姐出门。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N031"
+    },
+    {
+      "node_id": "V05_S10_N031",
+      "type": "dialogue",
+      "text": "「请吧，凯恩小姐。你的帽子在门廊木钩上，山路湿滑，别走错了岔道。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N032"
+    },
+    {
+      "node_id": "V05_S10_N032",
+      "type": "dialogue",
+      "text": "「劳驾万斯小姐了。教授，屋里冷得很，您也早点收拾箱子吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S10_N033"
+    },
+    {
+      "node_id": "V05_S10_N033",
+      "type": "action",
+      "text": "我跟着万斯退出书房。在门廊下接回旧羊毛圆帽戴稳，两指按过帽沿确认黑缎发网压紧所有暗赤铜发丝，又拉紧黑羊皮长手套。木门在身后合拢，门闩落位发出一声沉响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S10_N034"
+    },
+    {
+      "node_id": "V05_S10_N034",
+      "type": "thought",
+      "text": "（三把编号铜匙，一座冷壁炉，还有午后三点的死约。退路和断头台都摆上了桌，离三点只剩五个多钟头。我得趁钟响前摸回镇上，把最后一道暗线接牢。）",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought",
+      "next_node_id": "V05_S10_N035"
+    },
+    {
+      "node_id": "V05_S10_N035",
+      "type": "narration",
+      "text": "九点二十分，我踏下潮湿的木阶，拐进松林掩映的下山小道。山谷深处，莱辛巴赫瀑布轰鸣渐响，距午后三点的瀑顶终局只剩五个多钟头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S10_C1",
+      "prompt": "朱迪丝同时盘问多佛换手与夏洛蒂动向，冷壁炉前的空气沉得发紧。我怎么接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S10_C1_A",
+          "text": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_blame_dover_customs",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_A1",
+          "label": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。",
+          "source_text": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。"
+        },
+        {
+          "choice_id": "V05_S10_C1_B",
+          "text": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_shield_charlotte_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_B1",
+          "label": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。",
+          "source_text": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。"
+        },
+        {
+          "choice_id": "V05_S10_C1_C",
+          "text": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_trade_cipher_fragment",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_C1",
+          "label": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。",
+          "source_text": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。"
+        }
+      ],
+      "choice_group": "V05_S10_C1"
+    },
+    {
+      "node_id": "V05_S10_C2",
+      "prompt": "三把瑞士箱行编号铜匙静卧在胡桃木桌上，朱迪丝限我在午后三点前表态。我给出哪一种回应：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S10_C2_A",
+          "text": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_feign_align_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_A1",
+          "label": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。",
+          "source_text": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。"
+        },
+        {
+          "choice_id": "V05_S10_C2_B",
+          "text": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_defy_falls_showdown",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_B1",
+          "label": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。",
+          "source_text": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。"
+        },
+        {
+          "choice_id": "V05_S10_C2_C",
+          "text": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_stall_neutral_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_C1",
+          "label": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。",
+          "source_text": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。"
+        }
+      ],
+      "choice_group": "V05_S10_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S10_N001",
+      "type": "narration",
+      "next_node_id": "V05_S10_N002",
+      "text": "一八八二年五月五日，星期五，清晨八点三十分。瑞士迈林根山腰的松林浸在潮湿冷雾里，那栋包租木屋的百叶窗紧闭着，屋脊烟囱不见半缕柴烟。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S10_N002",
+      "type": "action",
+      "next_node_id": "V05_S10_N003",
+      "text": "我在门廊下停步，把清晨万斯差人送来的那张便笺又按进大衣内袋，指腹能摸到封口处缺齿铜匙的冷蜡印。木门从里头拉开一道窄缝，万斯立在阴影里，领口仍旧别着那枚磨平徽记的旧铜针，室内免帽，黑发收得一丝不乱。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N003",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N004",
+      "text": "「准时。我今早七点半刚从伦敦赶进山谷，少耽搁功夫，帽子挂门廊木钩，里头没生火。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N004",
+      "type": "action",
+      "next_node_id": "V05_S10_N005",
+      "text": "我摘下旧羊毛圆帽递给万斯，理平领口，确认黑缎发网把暗赤铜长发兜得妥帖，没漏出半根红丝。黑羊皮长手套紧裹双腕，牢牢护住右腕内侧那道酸蚀旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N006",
+      "text": "「万斯小姐的手比山里的晨风还冷。您放心，靴底的泥全蹭干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N007",
+      "text": "「少贫嘴。随我进书房，门关上以后只谈五十分钟。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N007",
+      "type": "action",
+      "next_node_id": "V05_S10_N008",
+      "text": "木屋书房的四壁钉着厚实的松木护板，正中砌着一座冷壁炉，炉膛里的灰烬早就冻成硬块。朱迪丝·莫里亚蒂坐在冷壁炉前的胡桃木桌后，室内免帽，身上穿着深炭灰旅行大衣，乌发挽成冷硬低髻。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N008",
+      "type": "action",
+      "next_node_id": "V05_S10_N009",
+      "text": "胡桃木桌正中排开三把瑞士箱行编号铜匙，匙柄钢印在冷光下发暗，朱迪丝指腹刻意压过第三把铜匙背面那道陌生干蜡印痕；旁边搁着随她行李箱一路运过海峡的梅费尔旧空算盘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N010",
+      "text": "「坐吧，凯恩。没生炉子，大衣不必脱。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N011",
+      "text": "「教授客气了。搭了近四十个钟头的船车进谷，冷点正好醒脑。真没想到您连梅费尔的那架旧算盘也装箱运来了，三把铜匙倒擦得够亮的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N011",
+      "type": "thought",
+      "next_node_id": "V05_S10_N012",
+      "text": "（冷壁炉，没沏茶，只摆了三把瑞士箱行编号铜匙和那架空算盘。朱迪丝今天连客套都省了，显然是想在午后三点以前把账目和人头一并算清。）",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S10_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N013",
+      "text": "「算盘珠子既然归了零，到了瑞士就得重新记头一笔。五月一日在梅费尔，你答应替我盯住伦敦的尾巴。可昨夜收到的两封加急电报，账面缺了一大块。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N014",
+      "text": "「五月二日夜里多佛旧仓临时换手，三号铁柜里的两箱氯仿和备用印鉴没按原单装船。我五月三日清早核账查出亏空，当晚就把伦敦的断尾开关交给副手、乘欧陆夜船加急赶来。回执上没有你的签押，凯恩小姐。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N015",
+      "text": "「海峡那头风那么大，电报线断了半截也不稀奇，急着把这笔账算到我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N016",
+      "text": "「别拿海风糊弄我。除了多佛换手，还有第二笔账。维多利亚站抄来的早班登车名录只写着她们买了跨海票，可前天夜里有人在伯尔尼驿站瞧见两张陌生面孔换乘了南线马车。夏洛蒂·福尔摩斯现在人在哪儿，凯恩？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N016",
+      "type": "action",
+      "next_node_id": "V05_S10_N017",
+      "text": "朱迪丝说完，指尖搭上胸前暗银色怀表链的搭扣，没有合盖，只静静望着我。门边的万斯也往前挪了一小步，左手习惯性地把怀里簿册的边角与门框木纹对齐。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N017",
+      "type": "thought",
+      "next_node_id": "V05_S10_N018",
+      "text": "（她既问多佛换手，又问夏洛蒂动向。昨日傍晚莫兰在北坡岩脊才漏出午后三点的窗口，艾琳昨晚在老邮局摸出的苏黎世电报还压在袖底，夏洛蒂多半也盯紧了东坡。这句答歪了，我怕是走不出木屋。）",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S10_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1",
+      "text": "「想清楚再开口。今天我只听真账，不听东区顺口溜。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1",
+      "type": "choice",
+      "prompt": "朱迪丝同时盘问多佛换手与夏洛蒂动向，冷壁炉前的空气沉得发紧。我怎么接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S10_C1_A",
+          "text": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_blame_dover_customs",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_A1",
+          "label": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。",
+          "source_text": "推给白厅海关加查：称多佛换手是迈克罗夫特的人临时封仓，我只能保住账面不露底。"
+        },
+        {
+          "choice_id": "V05_S10_C1_B",
+          "text": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_shield_charlotte_route",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_B1",
+          "label": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。",
+          "source_text": "避实就虚反咬万斯：隐去夏洛蒂真落脚点，直指外围暗桩漏掉了驿站换乘的马车夫。"
+        },
+        {
+          "choice_id": "V05_S10_C1_C",
+          "text": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c1_trade_cipher_fragment",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C1_C1",
+          "label": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。",
+          "source_text": "半真半假谈筹码：承认夏洛蒂已入山谷，但拿毒账尾数和残码作价换取朱迪丝松口。"
+        }
+      ],
+      "choice_group": "V05_S10_C1"
+    },
+    {
+      "node_id": "V05_S10_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_A2",
+      "text": "「查多佛，不如先问第欧根尼俱乐部里那位先生。五月二日夜里白厅海关突然多调了三班巡夜关员，封条快贴到铁柜门缝上。我要不临时拆散换手，这会儿您连空箱子都收不到。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_A3",
+      "text": "「海关加查通常提前半天贴告示，多佛站那晚却没发公函。你凭什么笃定是迈克罗夫特的人？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_A4",
+      "text": "「就凭领头那个查验员脚上的皮靴连一点煤灰都没沾呀，万斯小姐。码头关员可穿不起那种软牛皮。我替您把尾巴摁在海峡那头，您反倒嫌我手脚不够规矩？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N019",
+      "text": "「白厅确实会挑最难堪的时候插手。多佛这笔账我暂且记在迈克罗夫特名下，但夏洛蒂进山的消息，你还是绕过去了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_B2",
+      "text": "「大侦探要是真想藏，别说伯尔尼驿站，就是把迈林根的旅馆全翻一遍，她也能换身旧衣裳从您眼皮底下走过去。万斯小姐光盯着站台电报房抄票根，却没查过驿站后头拉干草的私人马车，这漏子可补不到我身上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_B3",
+      "text": "「沿线七个驿站的马车夫都核过口供，并无登记异常。少挑拨我和教授的账目。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_B4",
+      "text": "「行了，伊芙琳。福尔摩斯要是按驿站登记簿走路，她早在贝克街就输给我了。凯恩，你刚才话里藏了半截，说明你至少知道她们没住进正街旅馆。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N019",
+      "text": "「教授看得透。在东区混饭吃的，不靠耳朵快，早活不到今天了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_C2",
+      "text": "「好吧，教授既然不爱听绕弯子，那我直说了。夏洛蒂和那位华生医生确实进谷了，多半已经摸清山道上的暗哨。至于她们挑哪个钟点现身，还有多佛那份毒账副纸的尾数，得看教授愿不愿意拿这三把铜匙里的底数来换。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_C3",
+      "text": "「小姐，她这是趁火打劫。我们根本不必信她手里的毒账尾数，多佛旧仓早该封死了。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C1_C4",
+      "text": "「她敢坐在这儿开价，说明她手里确实还压着没烧掉的底单。凯恩，你在伦敦学会的讨价还价，带到阿尔卑斯山倒是一点没生疏。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N019",
+      "text": "「生意归生意嘛，山高水冷的，总得留点热乎筹码压箱底，您说是吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N019",
+      "type": "narration",
+      "next_node_id": "V05_S10_N020",
+      "text": "窗外的松涛压过木屋廊檐，远处莱辛巴赫瀑布的水声隔着山雾沉沉传进来，在冷清的书房里显得格外闷重。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S10_N020",
+      "type": "action",
+      "next_node_id": "V05_S10_N021",
+      "text": "朱迪丝把胡桃木桌上的三把瑞士箱行编号铜匙依次往前推开，彼此隔着整齐的距离，像在纸面上排好三枚待消去的项。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N022",
+      "text": "「苏黎世、伯尔尼、日内瓦，三家老牌箱行的不记名保险格。里头没有伦敦毒账，只有干净汇票和新名字，够两个人在维也纳或米兰下半辈子高枕无忧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N023",
+      "text": "「排得这么齐整，教授连退路都替我挑好了？真稀奇，往常您可不爱跟东区的药贩平分这么大一笔体面的账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N024",
+      "text": "「我只认效率。能在多佛和北坡逼得莫兰绕道，你早不只是跑腿的书记员。伦敦那张网烂了一角，我只要个手里同样沾着脏底单、绝不替旧秩序卖命的共犯。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N024",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N025",
+      "text": "「小姐，三把铜匙一并亮出来，等于把最后的退路交她一半。万一她转头去向福尔摩斯换豁免……」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N026",
+      "text": "「她换不起，伊芙琳。她的双手早沾了克勒肯维尔和南岸的灰，白厅的绞架不会替一个东区药房出身的女人留情面。今天这屋里，只开两条路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N026",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N027",
+      "text": "「要么午后两点半前把伦敦最后的毒账底单毁净，拿伯尔尼铜匙随我走山南小道离欧；要么午后三点，莱辛巴赫瀑顶，你站到夏洛蒂那边，咱们在栈道上彻底了断。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N027",
+      "type": "thought",
+      "next_node_id": "V05_S10_N028",
+      "text": "（昨日傍晚莫兰在北坡说的正是午后三点。两条路哪条都是悬崖：跟她走，一辈子拴在暗账里；上瀑顶死磕，稍有差池就粉身碎骨。此刻撕破脸，万斯的手正贴在门框边。）",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S10_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2",
+      "text": "「算盘珠子已经清零了，凯恩。现在告诉我，你究竟站在哪一边？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2",
+      "type": "choice",
+      "prompt": "三把瑞士箱行编号铜匙静卧在胡桃木桌上，朱迪丝限我在午后三点前表态。我给出哪一种回应：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S10_C2_A",
+          "text": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_feign_align_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_A1",
+          "label": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。",
+          "source_text": "佯装并肩清盘：满口答应拿伯尔尼铜匙离欧，先套问清盘顺序和山南小道的离境船票。"
+        },
+        {
+          "choice_id": "V05_S10_C2_B",
+          "text": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_defy_falls_showdown",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_B1",
+          "label": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。",
+          "source_text": "当面硬顶死磕：拒绝上她的离欧船，直言午后三点莱辛巴赫瀑顶见真章。"
+        },
+        {
+          "choice_id": "V05_S10_C2_C",
+          "text": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s10_c2_stall_neutral_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S10_C2_C1",
+          "label": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。",
+          "source_text": "虚与委蛇拖延：既不签死也不翻脸，借口先核最后一道信使口令，保住三点前的自由身。"
+        }
+      ],
+      "choice_group": "V05_S10_C2"
+    },
+    {
+      "node_id": "V05_S10_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_A2",
+      "text": "「本钱这么厚道，我怕冷，哪有道理去瀑顶吹风？伯尔尼那把铜匙听着衬我。动身前，山南小道的车夫和船票编号总得先对清吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_A3",
+      "text": "「聪明的选择。铜匙此刻还不能交给你，等你两点半带着烧灰的毒账副纸回来，我亲手把伯尔尼那一把和船票一并放进你手里。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_A4",
+      "text": "「南线驿车的马匹两点整在山腰松林后等候，口令只认半枚旧法郎。凯恩小姐，别耍花招。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N029",
+      "text": "「不敢。两点半前准保办利索，不误教授赶路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_B2",
+      "text": "「维也纳和米兰的日光太暖了，我命薄消受不起。那三把铜匙您自己留着吧。午后三点莱辛巴赫瀑顶，我倒想看看最后是谁掉了下去。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_B3",
+      "text": "「小姐，她既然当面拒约，我立刻把她扣在屋里，免得午后多生变数。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_B4",
+      "text": "「退下，伊芙琳。你此刻失踪，福尔摩斯三点前就会掀翻整座东坡。留你活着上栈道，才省得我再换地方。午后三点，希望你靴底别在湿石上打滑。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N029",
+      "text": "「教授先顾好自己的高跟短靴吧。瀑顶再算总账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_C2",
+      "text": "「并肩离欧听着诱人，瀑顶对决又太险了。教授，我这人向来做事稳妥，不核清最后一道信使口令，我可不敢瞎押注。您宽限我几个钟头，等我回镇上摸清外围虚实，午后三点前自然给您准信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_C3",
+      "text": "「你倒是一如既往地滑溜，梅费尔那回是这样，迈林根还是这样。想两头留门可以，前提是三点钟敲响以前，你的门缝还能撑得住。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_C2_C4",
+      "text": "「镇上电报局和驿站都有我们的人盯着，凯恩小姐。你走错一步，三点前就会先收到别的账单。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N029",
+      "text": "「万斯小姐提醒得是。我走路素来挑稳当的石头踩，绝不叫两位白等。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N029",
+      "type": "action",
+      "next_node_id": "V05_S10_N030",
+      "text": "朱迪丝合上暗银色怀表盖，发出一声轻响。她伸出戴着冷色指套的右手，把三把铜匙逐一收回大衣内袋，最后将空算盘推到桌角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N030",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N031",
+      "text": "「九点二十分了。伊芙琳，送凯恩小姐出门。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N032",
+      "text": "「请吧，凯恩小姐。你的帽子在门廊木钩上，山路湿滑，别走错了岔道。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N032",
+      "type": "dialogue",
+      "next_node_id": "V05_S10_N033",
+      "text": "「劳驾万斯小姐了。教授，屋里冷得很，您也早点收拾箱子吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S10_N033",
+      "type": "action",
+      "next_node_id": "V05_S10_N034",
+      "text": "我跟着万斯退出书房。在门廊下接回旧羊毛圆帽戴稳，两指按过帽沿确认黑缎发网压紧所有暗赤铜发丝，又拉紧黑羊皮长手套。木门在身后合拢，门闩落位发出一声沉响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S10_N034",
+      "type": "thought",
+      "next_node_id": "V05_S10_N035",
+      "text": "（三把编号铜匙，一座冷壁炉，还有午后三点的死约。退路和断头台都摆上了桌，离三点只剩五个多钟头。我得趁钟响前摸回镇上，把最后一道暗线接牢。）",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S10_N035",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "九点二十分，我踏下潮湿的木阶，拐进松林掩映的下山小道。山谷深处，莱辛巴赫瀑布轰鸣渐响，距午后三点的瀑顶终局只剩五个多钟头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

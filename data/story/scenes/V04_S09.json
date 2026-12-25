@@ -1,0 +1,1568 @@
+{
+  "scene_id": "V04_S09",
+  "title": "银柄小剪与假通行证：歌剧院地下衣帽间的撤离暗约",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S09_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S09_N033：1882年4月4日21:05，梅格复戴深灰旧羊毛圆帽压严暗赤铜长发，戴黑羊皮长手套遮住右腕旧疤，携空白船客通行证与多佛港编号从东侧铁梯离开皇家歌剧院地下。",
+  "location_id": "loc_opera_cloakroom_night",
+  "meta": {
+    "time": "1882-04-04 20:15-21:05",
+    "location": "皇家歌剧院地下衣帽间与道具走廊（室内）",
+    "location_id": "loc_opera_cloakroom_night",
+    "bg_asset_id": "BG_OPERA_CLOAKROOM_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_npc_vance"
+    ],
+    "bgm_id": "bgm_opera_backstage_gaslight",
+    "hat_state_log": {
+      "char_mc": "入室摘深灰旧羊毛圆帽露暗赤铜长发，离室复戴压严红发，全程戴黑羊皮长手套遮右腕旧疤",
+      "char_irene": "第二幕换装空档，鬓角别深红丝绒戏饰，未戴外出帽",
+      "char_npc_vance": "着素净灰黑套裙，领口别磨去徽记的旧铜针，室内未戴帽"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S09_01",
+      "glossary_id": "GL_V04_DOVER_NIGHT_MOORING",
+      "term": "多佛港夜间停泊令编号",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S09_N008",
+      "short_def": "藏在泰晤士暗渠加铅账盒夹层里的私人夜航序列号D-407-N，签发日期压在一八八二年四月七日涨潮前夜，副联正面带法国蓝黑墨水改痕。",
+      "protagonist_note": "这编号跟南岸排班的空当撞到一块儿了，船里的货怕是烫手得很。"
+    },
+    {
+      "tooltip_id": "TT_V04_S09_02",
+      "glossary_id": "GL_V04_BOHEMIA_ALLEY_TAIL",
+      "term": "波西米亚客后巷封锁",
+      "category": "敌情线索",
+      "unlock_node_id": "V04_S09_N011",
+      "short_def": "四名着灰呢大衣、左袖扣带火漆纹的波西米亚王室眼线带两辆黑篷马车封锁了皇家歌剧院后巷，并已买通剧务拿到侧门钥匙牌。",
+      "protagonist_note": "他们只盯着后巷的马车，却漏掉了通往花街的东侧铁梯。"
+    },
+    {
+      "tooltip_id": "TT_V04_S09_03",
+      "glossary_id": "GL_V04_AURORA_BLANK_PASS",
+      "term": "银柄小剪与空白船客通行证",
+      "category": "撤离道具",
+      "unlock_node_id": "V04_S09_N017",
+      "short_def": "艾琳藏在衣帽间矮柜绒布匣里的雕花银柄小剪及两张带极光号港务暗纹的空白船客通行证，补盖假清关戳记后可深夜过闸。",
+      "protagonist_note": "万斯没肯教印泥配比，只冷冷划了道线，别把差错沾到教授账上。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S09_N001",
+      "type": "narration",
+      "text": "一八八二年四月四日，星期二，晚八点一刻。皇家歌剧院的第二幕合唱隔着砖墙闷闷地渗下来，地下衣帽间煤气灯泛着黄光，照着满墙丝绒披风与假发。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S09_N002"
+    },
+    {
+      "node_id": "V04_S09_N002",
+      "type": "action",
+      "text": "我推门反手插好铜销，摘下深灰旧羊毛圆帽挂上铁钩，暗赤铜长发散落肩头。黑羊皮长手套稳稳遮住了右腕旧疤，我从内袋里取出拆自加铅账盒的内层夹片，搁上长条木桌。沉重的铅壳前几日已经按戏服筐运去别处拆锁，今晚桌面上只有裹着干泥的暗胆薄匣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N003"
+    },
+    {
+      "node_id": "V04_S09_N003",
+      "type": "dialogue",
+      "text": "「插销落到底了吗？楼梯转角刚有人踩响木板。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N004"
+    },
+    {
+      "node_id": "V04_S09_N004",
+      "type": "action",
+      "text": "艾琳刚从侧台退下换装，鬓角别着深红丝绒戏饰，指间转着一把黄铜起子。伊芙琳·万斯立在桌对面，素净灰黑套裙笔挺，领口别着一枚磨去徽记的旧铜针，左手把纸页边角对齐。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N005"
+    },
+    {
+      "node_id": "V04_S09_N005",
+      "type": "dialogue",
+      "text": "「空档五十分钟。内封没动，夹边有二焊毛刺。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N006"
+    },
+    {
+      "node_id": "V04_S09_N006",
+      "type": "dialogue",
+      "text": "「万斯小姐连毛刺都数清了？艾琳，起子给我还是你来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N007"
+    },
+    {
+      "node_id": "V04_S09_N007",
+      "type": "action",
+      "text": "艾琳挽起袖口，起子尖顺着毛边一挑。薄铁片咔嗒弹开，里头裹着两张油浸卡纸和折成方块的港务副联。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N008"
+    },
+    {
+      "node_id": "V04_S09_N008",
+      "type": "dialogue",
+      "text": "「瞧见没，是多佛港夜间停泊令的编号。墨迹还新着呢，签发日压在四月七日涨潮前夜。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N009"
+    },
+    {
+      "node_id": "V04_S09_N009",
+      "type": "dialogue",
+      "text": "「D-407-N。正面蓝黑墨水改过泊位。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N010"
+    },
+    {
+      "node_id": "V04_S09_N010",
+      "type": "thought",
+      "text": "（D-407-N，四月七日。前两晚摊开克拉拉抄出的南岸排班一核，夜巡的空当刚好压在那几晚。有人想趁夜把整船货挪出河口。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S09_N011"
+    },
+    {
+      "node_id": "V04_S09_N011",
+      "type": "dialogue",
+      "text": "「编号先放着。波西米亚那边今晚堵了后巷，两辆黑篷车停在那儿，连送戏服的学徒都被拦下来问了一通。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N012"
+    },
+    {
+      "node_id": "V04_S09_N012",
+      "type": "action",
+      "text": "万斯走到气窗下，拨开百叶细缝瞄了眼青石板路，随即收手，展开门房刚塞进门缝的折纸便条，压住桌面副联。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N013"
+    },
+    {
+      "node_id": "V04_S09_N013",
+      "type": "dialogue",
+      "text": "「门房报的：后巷四人穿灰呢，袖扣刻火漆，七点半买了侧门牌。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N014"
+    },
+    {
+      "node_id": "V04_S09_N014",
+      "type": "dialogue",
+      "text": "「王室特使听场戏，排场倒不小。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N015"
+    },
+    {
+      "node_id": "V04_S09_N015",
+      "type": "dialogue",
+      "text": "「都赶在同一趟潮水前清账罢了。小滑头，四双眼睛堵在门外，头一步怎么走？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1"
+    },
+    {
+      "node_id": "V04_S09_C1_A1",
+      "type": "dialogue",
+      "text": "「叫送戏服的女工拎个空礼帽盒往西侧马棚跑，封口滴上两滴松脂火漆。那四个灰呢见了影子，准得跟着扑空。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_A2"
+    },
+    {
+      "node_id": "V04_S09_C1_A2",
+      "type": "dialogue",
+      "text": "「拿我戏盒打窝？行，别碰着女工。扔完叫她绕花街回去，双倍工钱。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_A3"
+    },
+    {
+      "node_id": "V04_S09_C1_A3",
+      "type": "dialogue",
+      "text": "「马棚离东街一百四十步。后巷能空出八分钟。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_A4"
+    },
+    {
+      "node_id": "V04_S09_C1_A4",
+      "type": "action",
+      "text": "艾琳抽过一只空绸缎帽盒，往封口滴了两滴红蜡，搁到门边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N016"
+    },
+    {
+      "node_id": "V04_S09_C1_B1",
+      "type": "dialogue",
+      "text": "「鸡蛋别搁一个篮子里。前半段交给万斯锁起，后半段尾码我抄进手套。谁被拦下了，外头也拼不齐。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_B2"
+    },
+    {
+      "node_id": "V04_S09_C1_B2",
+      "type": "dialogue",
+      "text": "「原件我锁暗格，尾码你抄走。稳妥。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_B3"
+    },
+    {
+      "node_id": "V04_S09_C1_B3",
+      "type": "dialogue",
+      "text": "「算盘打得比苏格兰场细。抄完把边角烧干净。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_B4"
+    },
+    {
+      "node_id": "V04_S09_C1_B4",
+      "type": "action",
+      "text": "我拈起炭笔把改过的尾码飞快地抄在薄烟纸上，折小塞进黑羊皮手套里侧，纸边凑上灯罩烤成轻灰。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N016"
+    },
+    {
+      "node_id": "V04_S09_C1_C1",
+      "type": "dialogue",
+      "text": "「万斯小姐，既然认出了副联改过，干脆说句实话。泊位替哪位雇主挪的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_C2"
+    },
+    {
+      "node_id": "V04_S09_C1_C2",
+      "type": "dialogue",
+      "text": "「改字用的是法国蓝黑。不是教授的钢笔。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_C3"
+    },
+    {
+      "node_id": "V04_S09_C1_C3",
+      "type": "dialogue",
+      "text": "「省点力气吧，她嘴比银行金库还严实。不过这话够用了，船期确实被人动过手脚。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C1_C4"
+    },
+    {
+      "node_id": "V04_S09_C1_C4",
+      "type": "action",
+      "text": "万斯垂眼收起黄铜钥匙，左手顺势把副联边角抚平，没再多说半个字。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N016"
+    },
+    {
+      "node_id": "V04_S09_N016",
+      "type": "action",
+      "text": "楼上铜管乐大作，头顶木梁轻轻颤动着。艾琳转身拉开角落深漆矮柜，从暗格里捧出扁平的墨绿绒布匣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N017"
+    },
+    {
+      "node_id": "V04_S09_N017",
+      "type": "dialogue",
+      "text": "「波西米亚客盯死了后巷，却不知我备了退潮路子。银柄小剪，两张空白的通行证。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N018"
+    },
+    {
+      "node_id": "V04_S09_N018",
+      "type": "action",
+      "text": "绒布匣掀开，里头躺着发亮的雕花银柄小剪，旁边压着两张未填名的空白船客通行证。证角印着极光号暗纹，补齐清关戳记便可深夜过闸；匣底还压着半角发皱的信封，边上蹭着半个萨里郡邮戳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N019"
+    },
+    {
+      "node_id": "V04_S09_N019",
+      "type": "dialogue",
+      "text": "「暗纹真体面。掏出这么贵重的东西，想拉我干票大的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N020"
+    },
+    {
+      "node_id": "V04_S09_N020",
+      "type": "dialogue",
+      "text": "「跟聪明人说话省力。四月七日夜里，波西米亚外围有条挂着旧令的走私分船要借潮过闸。联手半路截下，货各拿一半，接不接？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N021"
+    },
+    {
+      "node_id": "V04_S09_N021",
+      "type": "dialogue",
+      "text": "「外围分船随你们。碰教授的驳船，过不了闸。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N022"
+    },
+    {
+      "node_id": "V04_S09_N022",
+      "type": "thought",
+      "text": "（划得真干净。万斯压根是替教授来看底线的，只要不动核心账面，外围脏水她懒得管。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S09_N023"
+    },
+    {
+      "node_id": "V04_S09_N023",
+      "type": "dialogue",
+      "text": "「听着挺划算。不过匣底那半个萨里郡邮戳，你乡下那头准备动身了？别把我留河边背黑锅。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N024"
+    },
+    {
+      "node_id": "V04_S09_N024",
+      "type": "dialogue",
+      "text": "「那封信不归你看。萨里郡那边确实快收拢了，我才更要把四月七日这笔账算净。剪子接不接？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N025"
+    },
+    {
+      "node_id": "V04_S09_N025",
+      "type": "action",
+      "text": "艾琳收住笑意，银柄小剪轻轻磕在木桌沿上，发出一声脆响。万斯翻开黄铜怀表扫了一眼，咔嗒合盖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N026"
+    },
+    {
+      "node_id": "V04_S09_N026",
+      "type": "dialogue",
+      "text": "「剩十二分钟。定章程。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2"
+    },
+    {
+      "node_id": "V04_S09_C2_A1",
+      "type": "dialogue",
+      "text": "「接了。清关戳记归我补，账册挑一半，值钱的货全归你。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_A2"
+    },
+    {
+      "node_id": "V04_S09_C2_A2",
+      "type": "dialogue",
+      "text": "「痛快。七日夜十点半，南岸三号旧船台见，迟到的让份额。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_A3"
+    },
+    {
+      "node_id": "V04_S09_C2_A3",
+      "type": "dialogue",
+      "text": "「戳记出错，别把名字挂到教授账下。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_A4"
+    },
+    {
+      "node_id": "V04_S09_C2_A4",
+      "type": "action",
+      "text": "艾琳把两张通行证推过来，我收进了内襟夹袋里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N027"
+    },
+    {
+      "node_id": "V04_S09_C2_B1",
+      "type": "dialogue",
+      "text": "「能去，可我惜命。匀张萨里郡接应便条压箱底，真出了岔子好搭车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_B2"
+    },
+    {
+      "node_id": "V04_S09_C2_B2",
+      "type": "dialogue",
+      "text": "「精得很。只写车站钟点，不写住址。要走就一块儿走。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_B3"
+    },
+    {
+      "node_id": "V04_S09_C2_B3",
+      "type": "dialogue",
+      "text": "「吉尔福德支线不留真名。别牵连教授的人。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_B4"
+    },
+    {
+      "node_id": "V04_S09_C2_B4",
+      "type": "action",
+      "text": "艾琳拿银柄小剪裁下半角副联，连同通行证塞进我掌心。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N027"
+    },
+    {
+      "node_id": "V04_S09_C2_C1",
+      "type": "dialogue",
+      "text": "「发誓靠不住。通行证一人一张，万斯小姐报巡艇钟点，防着谁临时变卦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_C2"
+    },
+    {
+      "node_id": "V04_S09_C2_C2",
+      "type": "dialogue",
+      "text": "「我只报换班钟点。驳船的事，教授没准我碰。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_C3"
+    },
+    {
+      "node_id": "V04_S09_C2_C3",
+      "type": "dialogue",
+      "text": "「行，有万斯卡表反倒省心。谁坏了规矩，另一张就留给对方逃命。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_C2_C4"
+    },
+    {
+      "node_id": "V04_S09_C2_C4",
+      "type": "action",
+      "text": "通行证各收一张，万斯合表记下了钟点，没多添一句。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N027"
+    },
+    {
+      "node_id": "V04_S09_N027",
+      "type": "narration",
+      "text": "走廊外响起了三声摇铃，楼上合唱拔高，换景木轮滚过地板。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S09_N028"
+    },
+    {
+      "node_id": "V04_S09_N028",
+      "type": "action",
+      "text": "艾琳把银柄小剪滑进腰带夹层，对着镜子扶正深红戏饰，神色沉静下来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N029"
+    },
+    {
+      "node_id": "V04_S09_N029",
+      "type": "dialogue",
+      "text": "「待会儿走东侧铁梯，直通花街报亭，后巷盯不到。七日夜见，别叫我唱独角戏。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N030"
+    },
+    {
+      "node_id": "V04_S09_N030",
+      "type": "dialogue",
+      "text": "「铁皮夹胆我带回给教授销账。潮水不等人。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N031"
+    },
+    {
+      "node_id": "V04_S09_N031",
+      "type": "dialogue",
+      "text": "「放心，有便宜占我哪回迟到过？先走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S09_N032"
+    },
+    {
+      "node_id": "V04_S09_N032",
+      "type": "action",
+      "text": "我从铁钩取回深灰旧羊毛圆帽，重新戴稳压严暗赤铜长发，拉齐黑羊皮长手套遮住右腕旧疤，轻轻拉开走廊窄门。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S09_N033"
+    },
+    {
+      "node_id": "V04_S09_N033",
+      "type": "action",
+      "text": "墙上挂钟走过九点零五分。第三幕序曲从尽头涌来，我压低帽檐踏进昏黄走廊，靴底敲响东侧铁梯的冷铁阶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S09_C1",
+      "prompt": "波西米亚客堵了后巷，多佛港夜间停泊令编号摊在桌上。我先走哪一步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S09_C1_A",
+          "text": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_bait_bohemia_alley",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_A1",
+          "label": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。",
+          "source_text": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。"
+        },
+        {
+          "choice_id": "V04_S09_C1_B",
+          "text": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_split_dover_code",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_B1",
+          "label": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。",
+          "source_text": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。"
+        },
+        {
+          "choice_id": "V04_S09_C1_C",
+          "text": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_pressure_vance_audit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_C1",
+          "label": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。",
+          "source_text": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。"
+        }
+      ],
+      "choice_group": "V04_S09_C1"
+    },
+    {
+      "node_id": "V04_S09_C2",
+      "prompt": "银柄小剪和空白船客通行证推在桌沿，只剩十二分钟。我怎么定下四月七日夜的章程：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S09_C2_A",
+          "text": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_joint_barge_raid",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_A1",
+          "label": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。",
+          "source_text": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。"
+        },
+        {
+          "choice_id": "V04_S09_C2_B",
+          "text": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_lock_surrey_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_B1",
+          "label": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。",
+          "source_text": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。"
+        },
+        {
+          "choice_id": "V04_S09_C2_C",
+          "text": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_keep_vance_watchdog",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_C1",
+          "label": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。",
+          "source_text": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。"
+        }
+      ],
+      "choice_group": "V04_S09_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S09_N001",
+      "type": "narration",
+      "next_node_id": "V04_S09_N002",
+      "text": "一八八二年四月四日，星期二，晚八点一刻。皇家歌剧院的第二幕合唱隔着砖墙闷闷地渗下来，地下衣帽间煤气灯泛着黄光，照着满墙丝绒披风与假发。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S09_N002",
+      "type": "action",
+      "next_node_id": "V04_S09_N003",
+      "text": "我推门反手插好铜销，摘下深灰旧羊毛圆帽挂上铁钩，暗赤铜长发散落肩头。黑羊皮长手套稳稳遮住了右腕旧疤，我从内袋里取出拆自加铅账盒的内层夹片，搁上长条木桌。沉重的铅壳前几日已经按戏服筐运去别处拆锁，今晚桌面上只有裹着干泥的暗胆薄匣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N003",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N004",
+      "text": "「插销落到底了吗？楼梯转角刚有人踩响木板。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N004",
+      "type": "action",
+      "next_node_id": "V04_S09_N005",
+      "text": "艾琳刚从侧台退下换装，鬓角别着深红丝绒戏饰，指间转着一把黄铜起子。伊芙琳·万斯立在桌对面，素净灰黑套裙笔挺，领口别着一枚磨去徽记的旧铜针，左手把纸页边角对齐。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N006",
+      "text": "「空档五十分钟。内封没动，夹边有二焊毛刺。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N007",
+      "text": "「万斯小姐连毛刺都数清了？艾琳，起子给我还是你来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N007",
+      "type": "action",
+      "next_node_id": "V04_S09_N008",
+      "text": "艾琳挽起袖口，起子尖顺着毛边一挑。薄铁片咔嗒弹开，里头裹着两张油浸卡纸和折成方块的港务副联。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N009",
+      "text": "「瞧见没，是多佛港夜间停泊令的编号。墨迹还新着呢，签发日压在四月七日涨潮前夜。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N010",
+      "text": "「D-407-N。正面蓝黑墨水改过泊位。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N010",
+      "type": "thought",
+      "next_node_id": "V04_S09_N011",
+      "text": "（D-407-N，四月七日。前两晚摊开克拉拉抄出的南岸排班一核，夜巡的空当刚好压在那几晚。有人想趁夜把整船货挪出河口。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S09_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N012",
+      "text": "「编号先放着。波西米亚那边今晚堵了后巷，两辆黑篷车停在那儿，连送戏服的学徒都被拦下来问了一通。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N012",
+      "type": "action",
+      "next_node_id": "V04_S09_N013",
+      "text": "万斯走到气窗下，拨开百叶细缝瞄了眼青石板路，随即收手，展开门房刚塞进门缝的折纸便条，压住桌面副联。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N014",
+      "text": "「门房报的：后巷四人穿灰呢，袖扣刻火漆，七点半买了侧门牌。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N015",
+      "text": "「王室特使听场戏，排场倒不小。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1",
+      "text": "「都赶在同一趟潮水前清账罢了。小滑头，四双眼睛堵在门外，头一步怎么走？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1",
+      "type": "choice",
+      "prompt": "波西米亚客堵了后巷，多佛港夜间停泊令编号摊在桌上。我先走哪一步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S09_C1_A",
+          "text": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_bait_bohemia_alley",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_A1",
+          "label": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。",
+          "source_text": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。"
+        },
+        {
+          "choice_id": "V04_S09_C1_B",
+          "text": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_split_dover_code",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_B1",
+          "label": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。",
+          "source_text": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。"
+        },
+        {
+          "choice_id": "V04_S09_C1_C",
+          "text": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c1_pressure_vance_audit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C1_C1",
+          "label": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。",
+          "source_text": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。"
+        }
+      ],
+      "choice_group": "V04_S09_C1"
+    },
+    {
+      "node_id": "V04_S09_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_A2",
+      "text": "「叫送戏服的女工拎个空礼帽盒往西侧马棚跑，封口滴上两滴松脂火漆。那四个灰呢见了影子，准得跟着扑空。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_A3",
+      "text": "「拿我戏盒打窝？行，别碰着女工。扔完叫她绕花街回去，双倍工钱。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_A4",
+      "text": "「马棚离东街一百四十步。后巷能空出八分钟。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_A4",
+      "type": "action",
+      "next_node_id": "V04_S09_N016",
+      "text": "艾琳抽过一只空绸缎帽盒，往封口滴了两滴红蜡，搁到门边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_B2",
+      "text": "「鸡蛋别搁一个篮子里。前半段交给万斯锁起，后半段尾码我抄进手套。谁被拦下了，外头也拼不齐。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_B3",
+      "text": "「原件我锁暗格，尾码你抄走。稳妥。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_B4",
+      "text": "「算盘打得比苏格兰场细。抄完把边角烧干净。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_B4",
+      "type": "action",
+      "next_node_id": "V04_S09_N016",
+      "text": "我拈起炭笔把改过的尾码飞快地抄在薄烟纸上，折小塞进黑羊皮手套里侧，纸边凑上灯罩烤成轻灰。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_C2",
+      "text": "「万斯小姐，既然认出了副联改过，干脆说句实话。泊位替哪位雇主挪的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_C3",
+      "text": "「改字用的是法国蓝黑。不是教授的钢笔。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C1_C4",
+      "text": "「省点力气吧，她嘴比银行金库还严实。不过这话够用了，船期确实被人动过手脚。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C1_C4",
+      "type": "action",
+      "next_node_id": "V04_S09_N016",
+      "text": "万斯垂眼收起黄铜钥匙，左手顺势把副联边角抚平，没再多说半个字。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N016",
+      "type": "action",
+      "next_node_id": "V04_S09_N017",
+      "text": "楼上铜管乐大作，头顶木梁轻轻颤动着。艾琳转身拉开角落深漆矮柜，从暗格里捧出扁平的墨绿绒布匣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N018",
+      "text": "「波西米亚客盯死了后巷，却不知我备了退潮路子。银柄小剪，两张空白的通行证。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N018",
+      "type": "action",
+      "next_node_id": "V04_S09_N019",
+      "text": "绒布匣掀开，里头躺着发亮的雕花银柄小剪，旁边压着两张未填名的空白船客通行证。证角印着极光号暗纹，补齐清关戳记便可深夜过闸；匣底还压着半角发皱的信封，边上蹭着半个萨里郡邮戳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N020",
+      "text": "「暗纹真体面。掏出这么贵重的东西，想拉我干票大的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N021",
+      "text": "「跟聪明人说话省力。四月七日夜里，波西米亚外围有条挂着旧令的走私分船要借潮过闸。联手半路截下，货各拿一半，接不接？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N022",
+      "text": "「外围分船随你们。碰教授的驳船，过不了闸。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N022",
+      "type": "thought",
+      "next_node_id": "V04_S09_N023",
+      "text": "（划得真干净。万斯压根是替教授来看底线的，只要不动核心账面，外围脏水她懒得管。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S09_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N024",
+      "text": "「听着挺划算。不过匣底那半个萨里郡邮戳，你乡下那头准备动身了？别把我留河边背黑锅。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N024",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N025",
+      "text": "「那封信不归你看。萨里郡那边确实快收拢了，我才更要把四月七日这笔账算净。剪子接不接？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N025",
+      "type": "action",
+      "next_node_id": "V04_S09_N026",
+      "text": "艾琳收住笑意，银柄小剪轻轻磕在木桌沿上，发出一声脆响。万斯翻开黄铜怀表扫了一眼，咔嗒合盖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2",
+      "text": "「剩十二分钟。定章程。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2",
+      "type": "choice",
+      "prompt": "银柄小剪和空白船客通行证推在桌沿，只剩十二分钟。我怎么定下四月七日夜的章程：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S09_C2_A",
+          "text": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_joint_barge_raid",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_A1",
+          "label": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。",
+          "source_text": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。"
+        },
+        {
+          "choice_id": "V04_S09_C2_B",
+          "text": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_lock_surrey_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_B1",
+          "label": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。",
+          "source_text": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。"
+        },
+        {
+          "choice_id": "V04_S09_C2_C",
+          "text": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s09_c2_keep_vance_watchdog",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S09_C2_C1",
+          "label": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。",
+          "source_text": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。"
+        }
+      ],
+      "choice_group": "V04_S09_C2"
+    },
+    {
+      "node_id": "V04_S09_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_A2",
+      "text": "「接了。清关戳记归我补，账册挑一半，值钱的货全归你。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_A3",
+      "text": "「痛快。七日夜十点半，南岸三号旧船台见，迟到的让份额。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_A4",
+      "text": "「戳记出错，别把名字挂到教授账下。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_A4",
+      "type": "action",
+      "next_node_id": "V04_S09_N027",
+      "text": "艾琳把两张通行证推过来，我收进了内襟夹袋里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_B2",
+      "text": "「能去，可我惜命。匀张萨里郡接应便条压箱底，真出了岔子好搭车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_B3",
+      "text": "「精得很。只写车站钟点，不写住址。要走就一块儿走。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_B4",
+      "text": "「吉尔福德支线不留真名。别牵连教授的人。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S09_N027",
+      "text": "艾琳拿银柄小剪裁下半角副联，连同通行证塞进我掌心。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_C2",
+      "text": "「发誓靠不住。通行证一人一张，万斯小姐报巡艇钟点，防着谁临时变卦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_C3",
+      "text": "「我只报换班钟点。驳船的事，教授没准我碰。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_C2_C4",
+      "text": "「行，有万斯卡表反倒省心。谁坏了规矩，另一张就留给对方逃命。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_C2_C4",
+      "type": "action",
+      "next_node_id": "V04_S09_N027",
+      "text": "通行证各收一张，万斯合表记下了钟点，没多添一句。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N027",
+      "type": "narration",
+      "next_node_id": "V04_S09_N028",
+      "text": "走廊外响起了三声摇铃，楼上合唱拔高，换景木轮滚过地板。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S09_N028",
+      "type": "action",
+      "next_node_id": "V04_S09_N029",
+      "text": "艾琳把银柄小剪滑进腰带夹层，对着镜子扶正深红戏饰，神色沉静下来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N030",
+      "text": "「待会儿走东侧铁梯，直通花街报亭，后巷盯不到。七日夜见，别叫我唱独角戏。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N031",
+      "text": "「铁皮夹胆我带回给教授销账。潮水不等人。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S09_N032",
+      "text": "「放心，有便宜占我哪回迟到过？先走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S09_N032",
+      "type": "action",
+      "next_node_id": "V04_S09_N033",
+      "text": "我从铁钩取回深灰旧羊毛圆帽，重新戴稳压严暗赤铜长发，拉齐黑羊皮长手套遮住右腕旧疤，轻轻拉开走廊窄门。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S09_N033",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "墙上挂钟走过九点零五分。第三幕序曲从尽头涌来，我压低帽檐踏进昏黄走廊，靴底敲响东侧铁梯的冷铁阶。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}
