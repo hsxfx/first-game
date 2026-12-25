@@ -675,7 +675,8 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
         # The layout leaf stands edge-on, so its head reads as a cube on the near lintel
         # and the hall opens past it into the void. Face the leaf across the far end.
         frame = dict(module)
-        frame["position"] = [0.20, py, -10.92]
+        # Sit the leaf and casing in front of the far-wall courses so the frame reads.
+        frame["position"] = [0.20, py, -10.78]
         frame["yaw"] = 0
         yaw = 0
         px, py, pz = frame["position"]
@@ -691,10 +692,23 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
     )
     extras = {"module_id": module["id"], "part": "door_frame", "dressed_trim": True}
     frame_z = max(0.14, sz * 2.2)
-    for side, x in (("l", -sx / 2 - 0.055), ("r", sx / 2 + 0.055)):
-        add_box(scene, f"{module['id']}_jamb_{side}", (0.10, sy + 0.14, frame_z), module_point(frame, (x, 0.03, 0)), yaw, wood, extras)
-    add_box(scene, f"{module['id']}_head", (sx + 0.22, 0.11, frame_z), module_point(frame, (0, sy / 2 + 0.055, 0)), yaw, wood, extras)
+    jamb_w = 0.10
+    if module["id"] == "study_door":
+        # A deeper casing so the far door reads as a framed wood door from the hall.
+        frame_z = 0.18
+        jamb_w = 0.12
+    for side, x in (("l", -sx / 2 - jamb_w / 2.0 - 0.005), ("r", sx / 2 + jamb_w / 2.0 + 0.005)):
+        add_box(scene, f"{module['id']}_jamb_{side}", (jamb_w, sy + 0.14, frame_z), module_point(frame, (x, 0.03, 0)), yaw, wood, extras)
+    head_h = 0.12 if module["id"] == "study_door" else 0.11
+    head_y = sy / 2 + (0.06 if module["id"] == "study_door" else 0.055)
+    add_box(scene, f"{module['id']}_head", (sx + jamb_w * 2.0 + 0.02, head_h, frame_z), module_point(frame, (0, head_y, 0)), yaw, wood, extras)
     add_box(scene, f"{module['id']}_threshold", (sx + 0.16, 0.04, frame_z * 0.7), module_point(frame, (0, -sy / 2 + 0.01, 0)), yaw, wood, extras)
+    if module["id"] == "study_door":
+        # Outer casing stands proud of the jambs and catches the hall light.
+        case_z = frame_z + 0.04
+        for side, x in (("l", -sx / 2 - jamb_w - 0.04), ("r", sx / 2 + jamb_w + 0.04)):
+            add_box(scene, f"study_door_case_{side}", (0.06, sy + 0.28, case_z), module_point(frame, (x, 0.06, 0.02)), yaw, wood, extras)
+        add_box(scene, "study_door_case_head", (sx + jamb_w * 2.0 + 0.16, 0.07, case_z), module_point(frame, (0, sy / 2 + 0.16, 0.02)), yaw, wood, extras)
     del brass
 
 
