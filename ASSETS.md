@@ -64,7 +64,8 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |
 | [Metal Plate](https://polyhaven.com/a/metal_plate) | Rob Tuytel | Iron and lamps |
 | [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props |
-| [Painted Wooden Table](https://polyhaven.com/a/painted_wooden_table) | Kirill Sannikov | Shop counter and Yard duty desk |
+| [Painted Wooden Table](https://polyhaven.com/a/painted_wooden_table) | Kirill Sannikov | Shop counter |
+| [Wooden Table 02](https://polyhaven.com/a/wooden_table_02) | Serhii Khromov | Yard duty desk |
 | [Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | James Ray Cock | Hearth chair and duty chair |
 | [Wooden Stool 01](https://polyhaven.com/a/wooden_stool_01) | Kuutti Siitonen | Whitechapel stool |
 | [Wooden Bookshelf Worn](https://polyhaven.com/a/wooden_bookshelf_worn) | Ulan Cabanilla | Shop and parlor shelves |

@@ -186,7 +186,7 @@ PLACEMENTS = {
         {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
     ],
     "scotland_yard": [
-        {"model": "painted_wooden_table", "name": "duty_desk_mesh", "pos": (1.32, 0.0, 6.15), "yaw": 0, "scale": (0.70, 0.82, 0.78)},
+        {"model": "wooden_table_02", "name": "duty_desk_mesh", "pos": (1.32, 0.0, 6.15), "yaw": 0, "scale": (1.40, 0.975, 0.96)},
         {"model": "street_lamp_01", "name": "yard_street_lamp", "pos": (2.60, 0.0, 9.40), "yaw": 0, "scale": (0.72, 0.72, 0.72)},
         {"books": (2, 5, 10, 15, 19), "name": "duty_books", "pos": (1.08, 0.79, 6.08), "yaw": 12, "gap": 0.008, "lean": -4, "scale": 1.16},
         {"model": "binder_notebook", "name": "duty_binder", "pos": (1.52, 0.79, 6.22), "yaw": 18, "scale": (1, 1, 1)},
@@ -1134,6 +1134,23 @@ def add_gate_pier(scene: Scene, pier_id: str, x: float, z: float, mats: dict) ->
             )
 
 
+def add_duty_desk_drawers(scene: Scene, mats: dict) -> None:
+    """Drawer pedestal and modesty panel under the Yard duty desk.
+
+    The table mesh supplies the wood top and legs. These pieces sit inside
+    that footprint and face the gate, so the desk reads as a writing desk.
+    """
+    extras = {"part": "prop", "dressed_prop": True, "module_id": "duty_desk"}
+    wood, brass = mats["wood"], mats["brass"]
+    cx, cz = 1.32, 6.15
+    front = cz + 0.30
+    add_box(scene, "duty_desk_pedestal", (0.46, 0.62, 0.50), (cx + 0.42, 0.33, cz + 0.01), 0, wood, extras)
+    for i, y in enumerate((0.17, 0.35, 0.53)):
+        add_box(scene, f"duty_desk_drawer_{i}", (0.40, 0.145, 0.028), (cx + 0.42, y, front), 0, wood, extras)
+        add_box(scene, f"duty_desk_pull_{i}", (0.09, 0.016, 0.018), (cx + 0.42, y, front + 0.02), 0, brass, extras)
+    add_box(scene, "duty_desk_modesty", (0.70, 0.46, 0.028), (cx - 0.30, 0.40, front - 0.01), 0, wood, extras)
+
+
 def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
     extras = {"part": "masonry", "dressed_trim": True}
     ashlar, stone, brick, mortar = mats["ashlar"], mats["stone_brick"], mats["brick"], mats["mortar"]
@@ -1460,6 +1477,7 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
+        add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
             place_books(scene, item)
