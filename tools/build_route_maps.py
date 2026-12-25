@@ -880,35 +880,19 @@ EXTRA_SPEAKER_STANDS = {
         "position": [0.0, 0.0, -3.4],
         "yaw": 180,
     },
-    "R4_S09": {
-        "character": "char_npc_mole",
-        "position": [-0.8, 0.0, 1.8],
-        "yaw": 180,
-    },
+    "R4_S09": [
+        {
+            "character": "char_npc_mole",
+            "position": [-0.8, 0.0, 1.8],
+            "yaw": 180,
+        },
+        {
+            "character": "char_npc_captain",
+            "position": [0.1, 0.0, 0.4],
+            "yaw": 180,
+        },
+    ],
 }
-
-REUSED_MAP_FAILURES = [
-    {
-        "scene_id": "R1_S03",
-        "map": "assets/maps/whitechapel_apothecary.glb",
-        "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
-    },
-    {
-        "scene_id": "R6_S03",
-        "map": "assets/maps/whitechapel_apothecary.glb",
-        "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
-    },
-    {
-        "scene_id": "R6_S04",
-        "map": "assets/maps/whitechapel_apothecary.glb",
-        "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
-    },
-    {
-        "scene_id": "R5_S17",
-        "map": "assets/maps/scotland_yard.glb",
-        "reason": "stand_v01_s03_clara_door is blocked and stand_v01_s03_lestrade_hall is unreachable on the reused Scotland Yard map",
-    },
-]
 
 
 def stand_position_clear(modules, markers, position):
@@ -931,47 +915,58 @@ def add_extra_speaker_stands(markers, scene_ids, modules):
     the mesh stays in the cast only.
     """
     for scene_id in scene_ids:
-        spec = EXTRA_SPEAKER_STANDS.get(scene_id)
-        if not spec:
+        specs = EXTRA_SPEAKER_STANDS.get(scene_id)
+        if not specs:
             continue
-        stands = [m for m in markers if m.get("scene_id") == scene_id and m.get("kind") == "stand"]
-        if any(stand.get("character_id") == spec["character"] for stand in stands):
-            continue
-        if not stand_position_clear(modules, [m for m in markers if m.get("scene_id") in (scene_id, None)], spec["position"]):
-            continue
-        sid = slug_scene(scene_id)
-        markers.append({
-            "id": f"stand_{sid}_{spec['character']}",
-            "kind": "stand",
-            "scene_id": scene_id,
-            "character_id": spec["character"],
-            "label": f"{spec['character']} stand for {scene_id}",
-            "position": list(spec["position"]),
-            "yaw": spec["yaw"],
-        })
+        if isinstance(specs, dict):
+            specs = [specs]
+        for spec in specs:
+            stands = [m for m in markers if m.get("scene_id") == scene_id and m.get("kind") == "stand"]
+            if any(stand.get("character_id") == spec["character"] for stand in stands):
+                continue
+            if not stand_position_clear(modules, [m for m in markers if m.get("scene_id") in (scene_id, None)], spec["position"]):
+                continue
+            sid = slug_scene(scene_id)
+            markers.append({
+                "id": f"stand_{sid}_{spec['character']}",
+                "kind": "stand",
+                "scene_id": scene_id,
+                "character_id": spec["character"],
+                "label": f"{spec['character']} stand for {scene_id}",
+                "position": list(spec["position"]),
+                "yaw": spec["yaw"],
+            })
 
 
-def reused_stands_reachable(layout, staging):
+def reused_stand_failures(layout, staging):
     markers = {marker["id"]: marker for marker in layout["markers"]}
     spawn = markers.get(staging["player_spawn"])
     if not spawn:
-        return False
+        return ["missing spawn"]
     bounds = walk_bounds(layout["modules"])
     blocked, nx, nz = blocked_cells(layout["modules"], bounds, PATH_STEP, PERSON_RADIUS)
     start = cell_of(spawn["position"][0], spawn["position"][2], bounds)
     seen = reachable_from(start, blocked, nx, nz)
+    failures = []
     if start in blocked or not seen:
-        return False
+        failures.append("spawn blocked")
     for stand in staging["stands"]:
         if stand["marker"] == staging["player_spawn"]:
             continue
         marker = markers.get(stand["marker"])
         if not marker:
-            return False
+            failures.append(f"missing {stand['marker']}")
+            continue
         goal = cell_of(marker["position"][0], marker["position"][2], bounds)
-        if goal in blocked or goal not in seen:
-            return False
-    return True
+        if goal in blocked:
+            failures.append(f"{stand['marker']} is blocked")
+        elif goal not in seen:
+            failures.append(f"{stand['marker']} is unreachable")
+    return failures
+
+
+def reused_stands_reachable(layout, staging):
+    return not reused_stand_failures(layout, staging)
 
 
 def route_row_from_staging(staging, layout):
@@ -1335,16 +1330,20 @@ def main():
         "editable": False,
     })
     route_scenes = {}
-    failure_ids = {item["scene_id"] for item in REUSED_MAP_FAILURES}
+    reused_failures = []
     for staging in scenes_out:
         slug = staging["map"].split("/")[-1][:-4]
         if staging.get("reused_opening_map"):
-            if staging["scene_id"] in failure_ids:
-                continue
             layout_path = os.path.join(ROOT, "source", "layouts", f"{slug}.json")
             with open(layout_path, encoding="utf-8") as fh:
                 layout = json.load(fh)
-            if not reused_stands_reachable(layout, staging):
+            failures = reused_stand_failures(layout, staging)
+            if failures:
+                reused_failures.append({
+                    "scene_id": staging["scene_id"],
+                    "map": staging["map"],
+                    "reason": "; ".join(failures),
+                })
                 continue
         else:
             layout = next(item for item in layouts if item["slug"] == slug)
@@ -1353,7 +1352,7 @@ def main():
         "stand_talk_radius": TALK_RADIUS,
         "person_radius": PERSON_RADIUS,
         "scenes": route_scenes,
-        "reused_map_failures": REUSED_MAP_FAILURES,
+        "reused_map_failures": reused_failures,
     })
     write_json(os.path.join(ROOT, "assets", "manifest.json"), {
         "project": "FOG_SCARLET_V22 route blockouts",

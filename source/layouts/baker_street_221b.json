@@ -23,15 +23,15 @@
       "role": "floor"
     },
     {
-      "id": "facade",
+      "id": "facade_l",
       "kind": "box",
       "size": [
-        8.2,
+        3.45,
         8.4,
         0.35
       ],
       "position": [
-        0,
+        -2.375,
         4.2,
         2.4
       ],
@@ -39,20 +39,20 @@
       "role": "wall"
     },
     {
-      "id": "door_surround",
+      "id": "facade_r",
       "kind": "box",
       "size": [
-        1.5,
-        2.6,
-        0.12
+        3.45,
+        8.4,
+        0.35
       ],
       "position": [
-        0,
-        1.4,
-        2.58
+        2.375,
+        4.2,
+        2.4
       ],
-      "color": "wood_dark",
-      "role": "door"
+      "color": "brick",
+      "role": "wall"
     },
     {
       "id": "door_leaf",
@@ -63,11 +63,11 @@
         0.08
       ],
       "position": [
-        0.45,
+        1.3,
         1.15,
         2.78
       ],
-      "yaw": 28,
+      "yaw": 90,
       "color": "wood",
       "role": "door"
     },
@@ -248,15 +248,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_hall_back",
+      "id": "wall_hall_back_l",
       "kind": "box",
       "size": [
-        4.2,
+        2.65,
         3.2,
         0.16
       ],
       "position": [
-        0,
+        -0.775,
+        1.6,
+        -3.1
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_hall_back_r",
+      "kind": "box",
+      "size": [
+        0.25,
+        3.2,
+        0.16
+      ],
+      "position": [
+        1.975,
         1.6,
         -3.1
       ],
@@ -269,7 +285,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -285,7 +301,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -301,7 +317,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -317,7 +333,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -333,7 +349,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -349,7 +365,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -365,7 +381,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -381,7 +397,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -397,7 +413,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -413,7 +429,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -429,7 +445,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -445,7 +461,7 @@
       "size": [
         1.15,
         0.18,
-        0.32
+        0.4
       ],
       "position": [
         1.2,
@@ -461,12 +477,12 @@
       "size": [
         2.2,
         0.12,
-        1.4
+        1.8
       ],
       "position": [
         0.6,
         2.84,
-        -4.3
+        -4.4
       ],
       "color": "wood",
       "role": "floor"
@@ -831,6 +847,147 @@
       ],
       "color": "brick_dark",
       "role": "mass"
+    },
+    {
+      "id": "prop_house_number",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.18,
+        0.04
+      ],
+      "position": [
+        0.85,
+        1.85,
+        2.6
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "prop_violin_case",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.16,
+        0.28
+      ],
+      "position": [
+        1.7,
+        2.98,
+        -8.3
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "prop_pipe_rack",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.08,
+        0.1
+      ],
+      "position": [
+        -1.9,
+        4.52,
+        -9.75
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "prop_teapot",
+      "kind": "cylinder",
+      "radius": 0.08,
+      "height": 0.12,
+      "position": [
+        -0.35,
+        3.4,
+        -8.45
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "prop_gas_lamp_parlor",
+      "kind": "box",
+      "size": [
+        0.1,
+        0.22,
+        0.1
+      ],
+      "position": [
+        2.8,
+        4.6,
+        -6.4
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "door_jamb_l",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.4,
+        0.18
+      ],
+      "position": [
+        -0.72,
+        1.2,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "door_jamb_r",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.4,
+        0.18
+      ],
+      "position": [
+        0.72,
+        1.2,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "door_lintel",
+      "kind": "box",
+      "size": [
+        1.56,
+        0.16,
+        0.18
+      ],
+      "position": [
+        0.0,
+        2.48,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "floor_threshold",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.08,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.24,
+        2.4
+      ],
+      "color": "stone",
+      "role": "floor"
     }
   ],
   "markers": [
@@ -1176,6 +1333,316 @@
       "id": "stand_v01_s26_charlotte_hearth",
       "kind": "stand",
       "scene_id": "V01_S26",
+      "character_id": "char_charlotte",
+      "label": "Charlotte opposite the hearth",
+      "position": [
+        -0.6,
+        2.9,
+        -8.4
+      ],
+      "yaw": 10
+    },
+    {
+      "id": "exit_baker_street_parlor_door",
+      "kind": "exit",
+      "label": "Parlor doorway from the stair landing",
+      "position": [
+        -0.45,
+        2.9,
+        -4.15
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v02_s01_player_parlor",
+      "kind": "spawn",
+      "scene_id": "V02_S01",
+      "character_id": "char_mc_hatless",
+      "label": "Meg in the night sitting room",
+      "position": [
+        0.2,
+        2.9,
+        -5.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s01_joan_parlor",
+      "kind": "stand",
+      "scene_id": "V02_S01",
+      "character_id": "char_joan",
+      "label": "Joan in the night sitting room",
+      "position": [
+        1.5,
+        2.9,
+        -8.2
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v02_s01_charlotte_parlor",
+      "kind": "stand",
+      "scene_id": "V02_S01",
+      "character_id": "char_charlotte",
+      "label": "Charlotte in the night sitting room",
+      "position": [
+        -1.3,
+        2.9,
+        -9.15
+      ],
+      "yaw": 30
+    },
+    {
+      "id": "stand_v02_s01_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S01",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the tea table",
+      "position": [
+        -0.2,
+        2.9,
+        -7.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_v02_s09_player_parlor",
+      "kind": "spawn",
+      "scene_id": "V02_S09",
+      "character_id": "char_mc_hatless",
+      "label": "Meg in the night sitting room",
+      "position": [
+        0.2,
+        2.9,
+        -5.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s09_joan_parlor",
+      "kind": "stand",
+      "scene_id": "V02_S09",
+      "character_id": "char_joan",
+      "label": "Joan in the night sitting room",
+      "position": [
+        1.5,
+        2.9,
+        -8.2
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v02_s09_charlotte_parlor",
+      "kind": "stand",
+      "scene_id": "V02_S09",
+      "character_id": "char_charlotte",
+      "label": "Charlotte in the night sitting room",
+      "position": [
+        -1.3,
+        2.9,
+        -9.15
+      ],
+      "yaw": 30
+    },
+    {
+      "id": "stand_v02_s09_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S09",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the tea table",
+      "position": [
+        -0.2,
+        2.9,
+        -7.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_v02_s16_player_mat",
+      "kind": "spawn",
+      "scene_id": "V02_S16",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the sitting-room mat",
+      "position": [
+        0.2,
+        2.9,
+        -5.3
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s16_joan_hearth",
+      "kind": "stand",
+      "scene_id": "V02_S16",
+      "character_id": "char_joan",
+      "label": "Joan by the hearth",
+      "position": [
+        -1.8,
+        2.9,
+        -8.8
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s16_charlotte_chair",
+      "kind": "stand",
+      "scene_id": "V02_S16",
+      "character_id": "char_charlotte",
+      "label": "Charlotte by the fire",
+      "position": [
+        -1.2,
+        2.9,
+        -9.1
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s16_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S16",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the tea table",
+      "position": [
+        -0.2,
+        2.9,
+        -7.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_v02_s21_player_mat",
+      "kind": "spawn",
+      "scene_id": "V02_S21",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the sitting-room mat",
+      "position": [
+        0.2,
+        2.9,
+        -5.3
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s21_joan_hearth",
+      "kind": "stand",
+      "scene_id": "V02_S21",
+      "character_id": "char_joan",
+      "label": "Joan by the hearth",
+      "position": [
+        -1.8,
+        2.9,
+        -8.8
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s21_charlotte_chair",
+      "kind": "stand",
+      "scene_id": "V02_S21",
+      "character_id": "char_charlotte",
+      "label": "Charlotte by the fire",
+      "position": [
+        -1.2,
+        2.9,
+        -9.1
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s21_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S21",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the tea table",
+      "position": [
+        -0.2,
+        2.9,
+        -7.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_v02_s25_player_mat",
+      "kind": "spawn",
+      "scene_id": "V02_S25",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the sitting-room mat",
+      "position": [
+        0.2,
+        2.9,
+        -5.3
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v02_s25_joan_hearth",
+      "kind": "stand",
+      "scene_id": "V02_S25",
+      "character_id": "char_joan",
+      "label": "Joan by the hearth",
+      "position": [
+        -1.8,
+        2.9,
+        -8.8
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s25_charlotte_chair",
+      "kind": "stand",
+      "scene_id": "V02_S25",
+      "character_id": "char_charlotte",
+      "label": "Charlotte by the fire",
+      "position": [
+        -1.2,
+        2.9,
+        -9.1
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s25_player_table",
+      "kind": "stand",
+      "scene_id": "V02_S25",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the tea table",
+      "position": [
+        -0.2,
+        2.9,
+        -7.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_v02_s36_charlotte_parlor",
+      "kind": "spawn",
+      "scene_id": "V02_S36",
+      "character_id": "char_charlotte",
+      "label": "Charlotte in the night sitting room",
+      "position": [
+        -1.2,
+        2.9,
+        -8.6
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v02_s36_joan_desk",
+      "kind": "stand",
+      "scene_id": "V02_S36",
+      "character_id": "char_joan",
+      "label": "Joan at the writing desk",
+      "position": [
+        1.4,
+        2.9,
+        -7.2
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v02_s36_charlotte_hearth",
+      "kind": "stand",
+      "scene_id": "V02_S36",
       "character_id": "char_charlotte",
       "label": "Charlotte opposite the hearth",
       "position": [
