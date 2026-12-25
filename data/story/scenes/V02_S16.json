@@ -1,0 +1,1258 @@
+{
+  "scene_id": "V02_S16",
+  "title": "V02_S16｜节礼日的蓝灰烟雾与断弦：221B 的阿格拉货单拼图",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V02_S16_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月26日（星期一）16:25，贝克街221B二楼起居室门外。节礼日暮雾笼罩街口，梅格·凯恩复戴深灰旧羊毛圆帽压严暗赤铜长发，右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤。夏洛蒂·福尔摩斯在室内凭袖口石炭酸与湿煤灰味展开冷冽盘问，并将带四个怪签名的阿格拉药粉货单抄件、雷斯垂德送复核的克勒肯维尔巡逻空窗抄件与两片南岸六号码头外围摸回的157号暗红火漆拼合于壁炉台；梅格按约交付掺奎宁的7%定制药管并释放诱饵，稳住221B战区。琼·华生送客至门廊掩门后私下替梅格守住昨夜南岸诊所氯仿急诊的秘密。",
+  "location_id": "LOC_baker_street_221b",
+  "meta": {
+    "time": "1881年12月26日（星期一）15:30–16:25",
+    "location": "贝克街221B二楼起居室（室内）",
+    "location_id": "LOC_baker_street_221b",
+    "bg_asset_id": "BG_BAKER_STREET_221B_INTERIOR_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "BGM_221b_violin_smoke",
+    "hat_state_log": "梅格·凯恩进屋摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；夏洛蒂·福尔摩斯与琼·华生在室内均未戴帽（夏洛蒂深灰猎鹿帽挂门边衣帽架）。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_16_01",
+      "term": "7%定制玻璃药管",
+      "category": "item",
+      "unlock_node_id": "V02_S16_N005",
+      "status": "unlocked",
+      "protagonist_note": "照着前次的法子掺了极少量奎宁粉，劲儿散得慢、后味略苦，压耳鸣够用，也不至于让大侦探一夜手抖停不下来。这可是拴住221B的闸门，分量全由我捏着。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_16_02",
+      "term": "157号暗红火漆",
+      "category": "evidence",
+      "unlock_node_id": "V02_S16_N003",
+      "status": "unlocked",
+      "protagonist_note": "壁炉台上那两片暗红碎火漆边缘印着清楚的“157”。前阵子南岸货仓见过同号暗红戳子，昨夜诊所搬运工掉出的却是157号黑蜡封——同号异色，夏洛蒂竟已摸到这一层。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_16_03",
+      "term": "克勒肯维尔巡逻空窗抄件",
+      "category": "document",
+      "unlock_node_id": "V02_S16_M1",
+      "status": "unlocked",
+      "protagonist_note": "雷斯垂德送来求复核的警署巡夜抄件，偏偏缺了十一月三日夜间砖拱巷那二十来分钟。要是被她顺着这条线摸进老底，我真得连夜找驳船跑路。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S16_N001",
+      "type": "narration",
+      "text": "一八八一年十二月二十六日，星期一，下午三点半。节礼日暮雾贴着窗棂，221B壁炉燃着潮煤，蓝灰烟雾裹着松香飘在半空，上次走音的那把小提琴断了一根G弦。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S16_N002"
+    },
+    {
+      "node_id": "V02_S16_N002",
+      "type": "action",
+      "text": "赫德森太太引我到门口便下了楼。我推门摘下深灰旧羊毛圆帽攥在左手，暗赤铜长发顺颈滑落，黑羊皮长手套依然稳稳扣紧右腕。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S16_N003"
+    },
+    {
+      "node_id": "V02_S16_N003",
+      "type": "action",
+      "text": "夏洛蒂未戴帽，猎鹿帽挂在衣帽架上。她伏在壁炉台前，面前摆着三样证物：南岸阿格拉货单抄件上留着四个怪签名，旁边压着一叠盖警署红章的克勒肯维尔巡逻抄件，外加两片印着“157”的暗红碎火漆。琼坐在扶手椅边，手里端着微凉的瓷杯。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused",
+      "next_node_id": "V02_S16_N004"
+    },
+    {
+      "node_id": "V02_S16_N004",
+      "type": "dialogue",
+      "text": "“梅格，把门带紧。外头风冷，往炉火边挪半步吧。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned",
+      "next_node_id": "V02_S16_N005"
+    },
+    {
+      "node_id": "V02_S16_N005",
+      "type": "dialogue",
+      "text": "“劳华生医生惦记，我就站地毯边，免得靴泥弄脏地板。福尔摩斯小姐，您要的百分之七的定制玻璃药管按约送来了，蜡封油纸裹严着，没碰潮。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S16_N006"
+    },
+    {
+      "node_id": "V02_S16_N006",
+      "type": "dialogue",
+      "text": "“放炉台上。过来，别站门边装怯。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S16_N007"
+    },
+    {
+      "node_id": "V02_S16_N007",
+      "type": "action",
+      "text": "我把油纸包放在炉台边缘，她却没先拆绳子，反而往我身前倾了一点，目光落在我大衣左袖口，轻嗅了两下，眉梢抬了起来。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S16_N008"
+    },
+    {
+      "node_id": "V02_S16_N008",
+      "type": "dialogue",
+      "text": "“白教堂的药铺里只晒干草和樟脑，可你袖口沾着一缕极淡的石炭酸，底子上还混着南岸驳船码头特有的湿煤灰味。昨晚圣诞夜，你没老老实实待在老哈罗德后巷吧？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing",
+      "next_node_id": "V02_S16_N009"
+    },
+    {
+      "node_id": "V02_S16_N009",
+      "type": "dialogue",
+      "text": "“夏洛蒂，节礼日南岸渡口哪天不飘煤烟？她或许只是替人跑了趟夜差，何必把人当犯人盘问。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous",
+      "next_node_id": "V02_S16_N010"
+    },
+    {
+      "node_id": "V02_S16_N010",
+      "type": "dialogue",
+      "text": "“福尔摩斯小姐这鼻子比泰晤士河边的猎犬还准。大衣就这一件厚呢子的，熏了什么味儿我自己都没留神，您倒数清了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S16_C1"
+    },
+    {
+      "node_id": "V02_S16_C1_A1",
+      "type": "dialogue",
+      "text": "“瞒不过您。昨夜南岸有个熟客闹高烧，老头子懒得动，打发我送了趟奎宁水。诊所泼了石炭酸，渡口风大，煤灰全吹袖子上了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S16_C1_A2"
+    },
+    {
+      "node_id": "V02_S16_C1_A2",
+      "type": "dialogue",
+      "text": "“南岸慈善诊所圣诞夜确实忙得团团转，发烧喘不过气的人多，石炭酸洒得多不稀奇。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S16_C1_A3"
+    },
+    {
+      "node_id": "V02_S16_C1_A3",
+      "type": "dialogue",
+      "text": "“送退烧药送到半夜？老哈罗德什么时候这么慈善了？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S16_M1"
+    },
+    {
+      "node_id": "V02_S16_C1_B1",
+      "type": "dialogue",
+      "text": "“没那么多新鲜去处。前儿嫌药罐长霉，兑了半盆石炭酸涮桶，袖口蹭着了。过街口驳船棚风一吹，谁身上能干干净净？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S16_C1_B2"
+    },
+    {
+      "node_id": "V02_S16_C1_B2",
+      "type": "dialogue",
+      "text": "“涮药罐用粗碱水就够，谁奢侈到拿石炭酸泡玻璃瓶？编借口前先对对药房账本。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S16_C1_B3"
+    },
+    {
+      "node_id": "V02_S16_C1_B3",
+      "type": "dialogue",
+      "text": "“好了，夏洛蒂。人家冒雾把药管送来，你先喝口热茶。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned",
+      "next_node_id": "V02_S16_M1"
+    },
+    {
+      "node_id": "V02_S16_C1_C1",
+      "type": "dialogue",
+      "text": "“福尔摩斯小姐过节闲着，怎么光盯着送药人的袖口闻？您要是真好奇，今晚自己去南岸吹吹风嘛。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S16_C1_C2"
+    },
+    {
+      "node_id": "V02_S16_C1_C2",
+      "type": "dialogue",
+      "text": "“口齿倒利索。可惜石炭酸不替你撒谎。过来，看炉台。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V02_S16_C1_C3"
+    },
+    {
+      "node_id": "V02_S16_C1_C3",
+      "type": "dialogue",
+      "text": "“梅格，别再拌嘴了。夏洛蒂这两日没睡好，听她说完吧。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired",
+      "next_node_id": "V02_S16_M1"
+    },
+    {
+      "node_id": "V02_S16_M1",
+      "type": "dialogue",
+      "text": "“派人从南岸驳船棚收来的阿格拉货单抄件，背角带四个怪签名；雷斯垂德送来复核的克勒肯维尔巡逻表，十一月三日夜里空出二十分钟；还有我前两日在六号码头外围摸回的两片‘157’号暗红火漆。墨水底子和松香全都对得上，同一批货仓。凯恩，你常跑码头，真没听说过？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused",
+      "next_node_id": "V02_S16_M2"
+    },
+    {
+      "node_id": "V02_S16_M2",
+      "type": "dialogue",
+      "text": "“十一月三日的巡逻空窗跟阿格拉货单卡在同一晚？如果货仓里囤着不明麻醉药剂流进南岸，诊所根本兜不住。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S16_M3"
+    },
+    {
+      "node_id": "V02_S16_M3",
+      "type": "dialogue",
+      "text": "“雷斯垂德那帮人还只顾着在巷子里数碎砖头。倒是你，凯恩——上次让你留意码头风声，你倒先拎着油纸包回来了。拆开，这次的百分之七药管又动了什么手脚？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing",
+      "next_node_id": "V02_S16_M4"
+    },
+    {
+      "node_id": "V02_S16_M4",
+      "type": "dialogue",
+      "text": "“纯料被码头新东家卡死了，库房早就见底。这几管我掺了点奎宁，劲儿散得慢，后味苦，好歹压得住您的耳鸣。要是嫌弃，今晚您就对着断弦琴干坐着吧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S16_C2"
+    },
+    {
+      "node_id": "V02_S16_C2_A1",
+      "type": "dialogue",
+      "text": "“风声倒真捡了一条。阿格拉商船‘极光号’靠六号码头那阵，总有艘熄灯小蒸汽艇贴着芦苇荡替它暗中驳货，吃水深得很。顺着一五七号火漆查，说不定能碰上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S16_C2_A2"
+    },
+    {
+      "node_id": "V02_S16_C2_A2",
+      "type": "dialogue",
+      "text": "“极光号……熄灯小艇驳货，绝不是正经清关的走法。琼，记下来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused",
+      "next_node_id": "V02_S16_C2_A3"
+    },
+    {
+      "node_id": "V02_S16_C2_A3",
+      "type": "dialogue",
+      "text": "“记下了。真要往河下游跑，至少等天亮雾散。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned",
+      "next_node_id": "V02_S16_M5"
+    },
+    {
+      "node_id": "V02_S16_C2_B1",
+      "type": "dialogue",
+      "text": "“话先说在前头，我只留三管，剩下两管带回去周转。外头卡得紧，全给了您，下周我就没货可交。下次想要纯料，小姐总得拿点苏格兰场的新抄件来换。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S16_C2_B2"
+    },
+    {
+      "node_id": "V02_S16_C2_B2",
+      "type": "dialogue",
+      "text": "“敢跟221B谈条件了？行，三管就三管。奎宁掺得这么匀，多留两管我也嫌涩。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S16_C2_B3"
+    },
+    {
+      "node_id": "V02_S16_C2_B3",
+      "type": "dialogue",
+      "text": "“少留两管倒好，总比一夜用空强。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict",
+      "next_node_id": "V02_S16_M5"
+    },
+    {
+      "node_id": "V02_S16_C2_C1",
+      "type": "dialogue",
+      "text": "“火柴盒掉了。华生医生，劳驾递一下。外头潮气重，诊所里那些旧单子可得收严，别长了霉。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S16_C2_C2"
+    },
+    {
+      "node_id": "V02_S16_C2_C2",
+      "type": "dialogue",
+      "text": "“知道，我药箱铜扣一向扣得严实。火柴拿好，早点回去歇着。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous",
+      "next_node_id": "V02_S16_C2_C3"
+    },
+    {
+      "node_id": "V02_S16_C2_C3",
+      "type": "dialogue",
+      "text": "“递个火柴盒还要交换眼神？省省吧，琼，我没兴趣查你诊所的杂账。凯恩，下回少耍花样。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S16_M5"
+    },
+    {
+      "node_id": "V02_S16_M5",
+      "type": "dialogue",
+      "text": "“这点份量我先收进药匣。那两片一五七号暗红火漆我留着对账，元旦前后泰晤士河还得起大雾。白教堂要是有动静，早点送来，别等我自己上门。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S16_M6"
+    },
+    {
+      "node_id": "V02_S16_M6",
+      "type": "dialogue",
+      "text": "琼示意我随她走出起居室，反手轻轻掩严木门，确认屋里没有脚步声跟出来，才压低声音：“至于昨夜的事，我锁在柜子里了。别再往外惹麻烦，手套闷久了夜里记得换透气里衬。”",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired",
+      "next_node_id": "V02_S16_M7"
+    },
+    {
+      "node_id": "V02_S16_M7",
+      "type": "dialogue",
+      "text": "“知道了，华生医生，我可不会拿自己开玩笑。福尔摩斯小姐，琴弦断了趁早换，搁着可惜。告辞了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S16_N011"
+    },
+    {
+      "node_id": "V02_S16_N011",
+      "type": "action",
+      "text": "我在门廊重新戴稳深灰旧羊毛圆帽，压严暗赤铜长发，右手隔着黑羊皮手套按了按大衣内袋里的玻璃药管，转身走下木梯。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S16_N012"
+    },
+    {
+      "node_id": "V02_S16_N012",
+      "type": "narration",
+      "text": "下午四点二十五分，门外天色沉了下来，雾气沿着贝克街的路灯铺开。楼上起居室的炭火噼啪作响，断弦的小提琴静静躺在桌角。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S16_N013"
+    },
+    {
+      "node_id": "V02_S16_N013",
+      "type": "thought",
+      "text": "袖口那点石炭酸差点被她咬住尾巴，好在琼替我拦了一道。炉台上偏偏摆着157号暗红火漆，昨夜诊所掉出的却是同号黑蜡封；同号异色，莫兰和南岸货仓怕是分了明暗两套账。元旦起雾前，我得先把袖口烧了，再去摸清驳船口的风声。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S16_C1",
+      "prompt": "夏洛蒂嗅出了昨夜南岸诊所残留在袖口的石炭酸和湿煤灰味，琼在旁边替我打掩护却神色紧绷。我该怎么回她的话：",
+      "options": [
+        {
+          "choice_id": "V02_S16_C1_OPT1",
+          "text": "半真半假承认圣诞夜替药房往南岸送了趟退烧药，沾了石炭酸味。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_admit_clinic_errand",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_A1"
+        },
+        {
+          "choice_id": "V02_S16_C1_OPT2",
+          "text": "推说老哈罗德后巷新刷了石炭酸洗药罐，煤灰是街口驳船棚沾的。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_blame_apothecary_wash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_B1"
+        },
+        {
+          "choice_id": "V02_S16_C1_OPT3",
+          "text": "轻飘飘打趣她节礼日闲得发慌，专盯着送药人的袖口闻。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_tease_hound_nose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S16_C2",
+      "prompt": "夏洛蒂正盯着我拆开油纸包，炉台上摆着那三件证物。我手里还捏着几张没亮出来的牌，该放哪一点饵给她：",
+      "options": [
+        {
+          "choice_id": "V02_S16_C2_OPT1",
+          "text": "顺口提一句河面最近有艘熄灯小蒸汽艇替“极光号”暗中驳货。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_drop_aurora_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_A1"
+        },
+        {
+          "choice_id": "V02_S16_C2_OPT2",
+          "text": "当面抽回两管定制药管，明言下次要纯料就得拿苏格兰场抄件来换。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_tighten_opium_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_B1"
+        },
+        {
+          "choice_id": "V02_S16_C2_OPT3",
+          "text": "借递火柴的空档朝琼轻轻摇头，让她把昨夜急诊单烂在肚子里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_signal_joan_silence",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S16_N001",
+      "type": "narration",
+      "next_node_id": "V02_S16_N002",
+      "text": "一八八一年十二月二十六日，星期一，下午三点半。节礼日暮雾贴着窗棂，221B壁炉燃着潮煤，蓝灰烟雾裹着松香飘在半空，上次走音的那把小提琴断了一根G弦。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S16_N002",
+      "type": "action",
+      "next_node_id": "V02_S16_N003",
+      "text": "赫德森太太引我到门口便下了楼。我推门摘下深灰旧羊毛圆帽攥在左手，暗赤铜长发顺颈滑落，黑羊皮长手套依然稳稳扣紧右腕。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S16_N003",
+      "type": "action",
+      "next_node_id": "V02_S16_N004",
+      "text": "夏洛蒂未戴帽，猎鹿帽挂在衣帽架上。她伏在壁炉台前，面前摆着三样证物：南岸阿格拉货单抄件上留着四个怪签名，旁边压着一叠盖警署红章的克勒肯维尔巡逻抄件，外加两片印着“157”的暗红碎火漆。琼坐在扶手椅边，手里端着微凉的瓷杯。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S16_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N005",
+      "text": "“梅格，把门带紧。外头风冷，往炉火边挪半步吧。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned"
+    },
+    {
+      "node_id": "V02_S16_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N006",
+      "text": "“劳华生医生惦记，我就站地毯边，免得靴泥弄脏地板。福尔摩斯小姐，您要的百分之七的定制玻璃药管按约送来了，蜡封油纸裹严着，没碰潮。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S16_N006",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N007",
+      "text": "“放炉台上。过来，别站门边装怯。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S16_N007",
+      "type": "action",
+      "next_node_id": "V02_S16_N008",
+      "text": "我把油纸包放在炉台边缘，她却没先拆绳子，反而往我身前倾了一点，目光落在我大衣左袖口，轻嗅了两下，眉梢抬了起来。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S16_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N009",
+      "text": "“白教堂的药铺里只晒干草和樟脑，可你袖口沾着一缕极淡的石炭酸，底子上还混着南岸驳船码头特有的湿煤灰味。昨晚圣诞夜，你没老老实实待在老哈罗德后巷吧？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing"
+    },
+    {
+      "node_id": "V02_S16_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N010",
+      "text": "“夏洛蒂，节礼日南岸渡口哪天不飘煤烟？她或许只是替人跑了趟夜差，何必把人当犯人盘问。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V02_S16_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1",
+      "text": "“福尔摩斯小姐这鼻子比泰晤士河边的猎犬还准。大衣就这一件厚呢子的，熏了什么味儿我自己都没留神，您倒数清了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S16_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂嗅出了昨夜南岸诊所残留在袖口的石炭酸和湿煤灰味，琼在旁边替我打掩护却神色紧绷。我该怎么回她的话：",
+      "options": [
+        {
+          "choice_id": "V02_S16_C1_OPT1",
+          "text": "半真半假承认圣诞夜替药房往南岸送了趟退烧药，沾了石炭酸味。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_admit_clinic_errand",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_A1"
+        },
+        {
+          "choice_id": "V02_S16_C1_OPT2",
+          "text": "推说老哈罗德后巷新刷了石炭酸洗药罐，煤灰是街口驳船棚沾的。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_blame_apothecary_wash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_B1"
+        },
+        {
+          "choice_id": "V02_S16_C1_OPT3",
+          "text": "轻飘飘打趣她节礼日闲得发慌，专盯着送药人的袖口闻。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c1_tease_hound_nose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S16_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_A2",
+      "text": "“瞒不过您。昨夜南岸有个熟客闹高烧，老头子懒得动，打发我送了趟奎宁水。诊所泼了石炭酸，渡口风大，煤灰全吹袖子上了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S16_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_A3",
+      "text": "“南岸慈善诊所圣诞夜确实忙得团团转，发烧喘不过气的人多，石炭酸洒得多不稀奇。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S16_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M1",
+      "text": "“送退烧药送到半夜？老哈罗德什么时候这么慈善了？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S16_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_B2",
+      "text": "“没那么多新鲜去处。前儿嫌药罐长霉，兑了半盆石炭酸涮桶，袖口蹭着了。过街口驳船棚风一吹，谁身上能干干净净？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S16_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_B3",
+      "text": "“涮药罐用粗碱水就够，谁奢侈到拿石炭酸泡玻璃瓶？编借口前先对对药房账本。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S16_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M1",
+      "text": "“好了，夏洛蒂。人家冒雾把药管送来，你先喝口热茶。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned"
+    },
+    {
+      "node_id": "V02_S16_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_C2",
+      "text": "“福尔摩斯小姐过节闲着，怎么光盯着送药人的袖口闻？您要是真好奇，今晚自己去南岸吹吹风嘛。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S16_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C1_C3",
+      "text": "“口齿倒利索。可惜石炭酸不替你撒谎。过来，看炉台。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S16_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M1",
+      "text": "“梅格，别再拌嘴了。夏洛蒂这两日没睡好，听她说完吧。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S16_M1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M2",
+      "text": "“派人从南岸驳船棚收来的阿格拉货单抄件，背角带四个怪签名；雷斯垂德送来复核的克勒肯维尔巡逻表，十一月三日夜里空出二十分钟；还有我前两日在六号码头外围摸回的两片‘157’号暗红火漆。墨水底子和松香全都对得上，同一批货仓。凯恩，你常跑码头，真没听说过？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S16_M2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M3",
+      "text": "“十一月三日的巡逻空窗跟阿格拉货单卡在同一晚？如果货仓里囤着不明麻醉药剂流进南岸，诊所根本兜不住。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S16_M3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M4",
+      "text": "“雷斯垂德那帮人还只顾着在巷子里数碎砖头。倒是你，凯恩——上次让你留意码头风声，你倒先拎着油纸包回来了。拆开，这次的百分之七药管又动了什么手脚？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing"
+    },
+    {
+      "node_id": "V02_S16_M4",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2",
+      "text": "“纯料被码头新东家卡死了，库房早就见底。这几管我掺了点奎宁，劲儿散得慢，后味苦，好歹压得住您的耳鸣。要是嫌弃，今晚您就对着断弦琴干坐着吧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S16_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂正盯着我拆开油纸包，炉台上摆着那三件证物。我手里还捏着几张没亮出来的牌，该放哪一点饵给她：",
+      "options": [
+        {
+          "choice_id": "V02_S16_C2_OPT1",
+          "text": "顺口提一句河面最近有艘熄灯小蒸汽艇替“极光号”暗中驳货。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_drop_aurora_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_A1"
+        },
+        {
+          "choice_id": "V02_S16_C2_OPT2",
+          "text": "当面抽回两管定制药管，明言下次要纯料就得拿苏格兰场抄件来换。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_tighten_opium_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_B1"
+        },
+        {
+          "choice_id": "V02_S16_C2_OPT3",
+          "text": "借递火柴的空档朝琼轻轻摇头，让她把昨夜急诊单烂在肚子里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s16_c2_signal_joan_silence",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S16_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S16_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_A2",
+      "text": "“风声倒真捡了一条。阿格拉商船‘极光号’靠六号码头那阵，总有艘熄灯小蒸汽艇贴着芦苇荡替它暗中驳货，吃水深得很。顺着一五七号火漆查，说不定能碰上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S16_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_A3",
+      "text": "“极光号……熄灯小艇驳货，绝不是正经清关的走法。琼，记下来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S16_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M5",
+      "text": "“记下了。真要往河下游跑，至少等天亮雾散。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned"
+    },
+    {
+      "node_id": "V02_S16_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_B2",
+      "text": "“话先说在前头，我只留三管，剩下两管带回去周转。外头卡得紧，全给了您，下周我就没货可交。下次想要纯料，小姐总得拿点苏格兰场的新抄件来换。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S16_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_B3",
+      "text": "“敢跟221B谈条件了？行，三管就三管。奎宁掺得这么匀，多留两管我也嫌涩。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S16_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M5",
+      "text": "“少留两管倒好，总比一夜用空强。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S16_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_C2",
+      "text": "“火柴盒掉了。华生医生，劳驾递一下。外头潮气重，诊所里那些旧单子可得收严，别长了霉。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S16_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_C2_C3",
+      "text": "“知道，我药箱铜扣一向扣得严实。火柴拿好，早点回去歇着。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V02_S16_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M5",
+      "text": "“递个火柴盒还要交换眼神？省省吧，琼，我没兴趣查你诊所的杂账。凯恩，下回少耍花样。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S16_M5",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M6",
+      "text": "“这点份量我先收进药匣。那两片一五七号暗红火漆我留着对账，元旦前后泰晤士河还得起大雾。白教堂要是有动静，早点送来，别等我自己上门。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S16_M6",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_M7",
+      "text": "琼示意我随她走出起居室，反手轻轻掩严木门，确认屋里没有脚步声跟出来，才压低声音：“至于昨夜的事，我锁在柜子里了。别再往外惹麻烦，手套闷久了夜里记得换透气里衬。”",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S16_M7",
+      "type": "dialogue",
+      "next_node_id": "V02_S16_N011",
+      "text": "“知道了，华生医生，我可不会拿自己开玩笑。福尔摩斯小姐，琴弦断了趁早换，搁着可惜。告辞了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S16_N011",
+      "type": "action",
+      "next_node_id": "V02_S16_N012",
+      "text": "我在门廊重新戴稳深灰旧羊毛圆帽，压严暗赤铜长发，右手隔着黑羊皮手套按了按大衣内袋里的玻璃药管，转身走下木梯。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S16_N012",
+      "type": "narration",
+      "next_node_id": "V02_S16_N013",
+      "text": "下午四点二十五分，门外天色沉了下来，雾气沿着贝克街的路灯铺开。楼上起居室的炭火噼啪作响，断弦的小提琴静静躺在桌角。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S16_N013",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "袖口那点石炭酸差点被她咬住尾巴，好在琼替我拦了一道。炉台上偏偏摆着157号暗红火漆，昨夜诊所掉出的却是同号黑蜡封；同号异色，莫兰和南岸货仓怕是分了明暗两套账。元旦起雾前，我得先把袖口烧了，再去摸清驳船口的风声。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm"
+    }
+  ]
+}

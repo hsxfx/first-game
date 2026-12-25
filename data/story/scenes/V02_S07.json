@@ -1,0 +1,1284 @@
+{
+  "scene_id": "V02_S07",
+  "title": "烟雾弹与丝绒暗格：布里奥尼别墅的午后三方试探",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V02_S07_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月15日（星期四）17:05，圣约翰伍德布里奥尼别墅门廊外。假火警烟雾散去，梅格·凯恩收妥送交蕾丝袖口的差钱，复戴深灰旧羊毛圆帽严实压住暗赤铜发髻，黑羊皮长手套全程遮掩右腕酸蚀旧疤。她已识破巷口微跛老教士乃夏洛蒂·福尔摩斯伪装，并在客厅三方暗流与浓烟骚动中摸清艾琳·艾德勒壁炉右侧暗格护墙板的端倪，后续将携这份双边把柄继续在西区博弈。",
+  "location_id": "LOC_briony_lodge_parlor",
+  "meta": {
+    "time": "1881年12月15日（星期四）16:10–17:05",
+    "location": "圣约翰伍德布里奥尼别墅门廊与客厅（室内外切换）",
+    "location_id": "LOC_briony_lodge_parlor",
+    "bg_asset_id": "BG_briony_lodge_parlor_v1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_charlotte"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格·凯恩在别墅门廊外佩戴深灰旧羊毛圆帽压严暗赤铜发髻；经老女仆玛莎引见入客厅后显式摘下深灰旧羊毛圆帽露出暗赤铜发髻，离室前在玄关显式复戴圆帽并压严红发。双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂·福尔摩斯伪装为微跛老教士在巷口与门廊外试探，全程压低旧黑软呢宽檐教士帽遮面。艾琳·艾德勒在室内客厅未戴外出帽（酒红黑羽宽檐帽搁于玄关帽架）。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_07_01",
+      "term": "贝克街干烟丝灰",
+      "category": "clue",
+      "definition": "由浓烈弗吉尼亚粗切烟草与少量陈年安息香脂燃后留下的灰白细末，常沾在旧袖口或领口褶皱间。",
+      "unlock_node_id": "V02_S07_N003",
+      "status": "unlocked",
+      "protagonist_note": "这股干烟丝味儿熟得很，全伦敦也就贝克街那位不爱睡醒的大侦探能把袖口蹭成这样。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_07_02",
+      "term": "假火警烟雾弹",
+      "category": "item",
+      "definition": "混入湿木屑与微量硫磺的简易发烟管，遇热冒出呛鼻浓烟却不易引燃明火，常用来制造惊慌试探藏匿处。",
+      "unlock_node_id": "V02_S07_N017",
+      "status": "unlocked",
+      "protagonist_note": "烟雾滚得吓人，却一点火星也没有，摆明了是冲着屋里藏的旧照片来的把戏。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_07_03",
+      "term": "壁炉右侧护墙板暗格",
+      "category": "location",
+      "definition": "布里奥尼别墅客厅壁炉右侧第三块胡桃木浮雕板后的暗红丝绒夹层，按动边缘暗铜按扣即可开启。",
+      "unlock_node_id": "V02_S07_N017",
+      "status": "unlocked",
+      "protagonist_note": "艾琳再怎么稳得住，真听见外头喊着火那一下，眼角还是先往右墙第三块板子上漂了过去。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S07_N001",
+      "type": "narration",
+      "text": "1881年12月15日下午四点十分，圣约翰伍德雾气渐浓。布里奥尼别墅斜对面巷口，一名穿波西米亚灰呢大衣的生面孔马夫正勒着缰绳往院里瞟。我压低深灰旧羊毛圆帽，抱紧装有歌剧院定装蕾丝袖口的硬纸盒走上石阶。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S07_N002"
+    },
+    {
+      "node_id": "V02_S07_N002",
+      "type": "action",
+      "text": "巷口斜影里，一个微跛的老教士扶住马车踏板，帮车夫稳住身形。他把旧黑宽檐教士帽压得极低，宽大黑袍袖口擦过石阶栏杆时，扬起几点灰白细末。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "actor_id": "char_charlotte",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "calm",
+      "next_node_id": "V02_S07_N003"
+    },
+    {
+      "node_id": "V02_S07_N003",
+      "type": "inner_thought",
+      "text": "我放慢脚步，屏息辨认风里飘过的味儿。那袖口沾着干烟丝灰，混着一丝陈年安息香脂，分明是贝克街221B常抽的货色。再看他搭在踏板上的手，左手指节修长白皙，绝不是老教士该有的粗手。夏洛蒂·福尔摩斯居然亲自披着黑袍蹲这儿了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert",
+      "next_node_id": "V02_S07_N004"
+    },
+    {
+      "node_id": "V02_S07_N004",
+      "type": "dialogue",
+      "text": "姑娘，雾天石阶滑，抱紧盒角留神摔着。歌剧院的裁缝铺倒是勤快，这钟点还差人往圣约翰伍德跑腿。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S07_N005"
+    },
+    {
+      "node_id": "V02_S07_N005",
+      "type": "dialogue",
+      "text": "劳神父挂心了。主家明晚还要登台，定装的蕾丝袖口不敢耽搁。外头寒气重，您老也早些回堂口歇着吧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S07_N006"
+    },
+    {
+      "node_id": "V02_S07_N006",
+      "type": "dialogue",
+      "text": "我这双腿脚走不快，正好在附近等等熟人。你手里那双黑羊皮手套缝得倒是齐整，就是腕子那儿绷得挺紧，怕冷？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "focused",
+      "next_node_id": "V02_S07_N007"
+    },
+    {
+      "node_id": "V02_S07_N007",
+      "type": "dialogue",
+      "text": "东区买来的便宜旧货，尺码偏小，勉强凑合着挡风罢了。门房开锁了，我先失陪。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N008"
+    },
+    {
+      "node_id": "V02_S07_N008",
+      "type": "action",
+      "text": "老女仆玛莎应着门廊铜铃拉开门，引我踏入客厅。我规矩停在门垫边缘，伸出戴着黑羊皮长手套的双手，摘下深灰旧羊毛圆帽，暗赤铜发髻随之露在煤气灯光下。玄关帽架上搁着一顶酒红黑羽宽檐帽，艾琳在自家屋里没戴帽，正靠在茶几旁微笑打量我。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S07_N009"
+    },
+    {
+      "node_id": "V02_S07_N009",
+      "type": "dialogue",
+      "text": "哟，真巧。缝衣间三个现成女工不用，劳动小红雀亲自跑一趟？玛莎，把礼盒接过去解开缎带验验针脚，顺便倒茶。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N010"
+    },
+    {
+      "node_id": "V02_S07_N010",
+      "type": "dialogue",
+      "text": "艾德勒小姐客气，赶工赚点炭火钱。茶就不必了，验完我就走。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N011"
+    },
+    {
+      "node_id": "V02_S07_N011",
+      "type": "dialogue",
+      "text": "别急嘛，坐下歇口气。说起来，你这双黑羊皮手套倒挺讲究，进屋都不肯脱，连歌剧院头排的贵妇都没你这么护手。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "playful",
+      "next_node_id": "V02_S07_N012"
+    },
+    {
+      "node_id": "V02_S07_N012",
+      "type": "dialogue",
+      "text": "小姐说笑了，粗活干多了，手背皲裂难看，怕污了您的蕾丝料子。再说了，您屋里暖炉烧得旺，可这窗缝里渗进来的风，还是凉飕飕的呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S07_N013"
+    },
+    {
+      "node_id": "V02_S07_N013",
+      "type": "dialogue",
+      "text": "哦？那你刚才上石阶的时候，在门外头停了好几秒，是瞧见哪阵风吹得不对劲了？玛莎昨晚还跟我叨咕，说巷口老有人东张西望呢。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S07_C1"
+    },
+    {
+      "node_id": "V02_S07_C1_A1",
+      "type": "dialogue",
+      "text": "既然小姐问起来，我就多嘴一句。门口扶马车那位老教士，袖口沾着贝克街特有的干烟丝灰，手也白得不像翻旧经书的人。您屋里要是有紧要物件，趁早收妥当些。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S07_C1_A2"
+    },
+    {
+      "node_id": "V02_S07_C1_A2",
+      "type": "dialogue",
+      "text": "干烟丝灰？哼，贝克街那位果然亲自摸到门廊下了。小红雀，这份人情我记下，只是你连贝克街的味道都能一闻就认出来，可别说是瞎猫碰上死耗子。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "interested",
+      "next_node_id": "V02_S07_C1_A3"
+    },
+    {
+      "node_id": "V02_S07_C1_A3",
+      "type": "dialogue",
+      "text": "白教堂出来的人，闻得出哪条街的煤烟味最呛人，原也不算稀奇。小姐不必谢我，往后有跑腿肥差还惦记着我就成。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N015"
+    },
+    {
+      "node_id": "V02_S07_C1_B1",
+      "type": "dialogue",
+      "text": "这雾厚得连街对面栅栏都瞧不清楚，我就见着个好心老人扶了把车夫踏板，连人家脸都没顾上看。小姐您先验验这对蕾丝袖口吧，针脚要是不合意，我好趁早拿回铺子改。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S07_C1_B2"
+    },
+    {
+      "node_id": "V02_S07_C1_B2",
+      "type": "dialogue",
+      "text": "行吧，你这小丫头嘴缝得比我那只波斯漆箱还紧。既然没瞧见什么，那就不问了。工钱我一会儿叫玛莎照足数给你，绝不短你半便士。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "mocking",
+      "next_node_id": "V02_S07_C1_B3"
+    },
+    {
+      "node_id": "V02_S07_C1_B3",
+      "type": "dialogue",
+      "text": "小姐敞亮，做小本买卖图的就是钱货两讫，别的事儿我可不敢乱打听。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N015"
+    },
+    {
+      "node_id": "V02_S07_C1_C1",
+      "type": "dialogue",
+      "text": "艾德勒小姐这么留神院外生面孔，难不成屋里藏着比王室花篮还金贵的物件，还是又收着什么萨里寄来的退信邮戳了？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S07_C1_C2"
+    },
+    {
+      "node_id": "V02_S07_C1_C2",
+      "type": "dialogue",
+      "text": "小红雀，笑归笑，爪子别伸太长。上回在后台我就说过，管好自己的嘴和手，对谁都体面。我屋里放什么东西，还轮不到歌剧院送货的丫头来操心。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "cold",
+      "next_node_id": "V02_S07_C1_C3"
+    },
+    {
+      "node_id": "V02_S07_C1_C3",
+      "type": "dialogue",
+      "text": "哎呀，是我嘴欠。您茶温正好，我哪敢瞎瞅。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N015"
+    },
+    {
+      "node_id": "V02_S07_N015",
+      "type": "narration",
+      "text": "话音未落，窗外猛然爆出一阵杂乱呼喊：“着火了！前廊着火了！”一股呛鼻的黄白浓烟顺着窗缝与门厅底下直涌进来，我鼻尖立刻辨出湿木屑混硫磺的刺味，烟滚得吓人，却一点热气火星也没有。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S07_N016"
+    },
+    {
+      "node_id": "V02_S07_N016",
+      "type": "dialogue",
+      "text": "玛莎！别慌，先别打开正厅大窗——该死，怎么会有这么大的烟味？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "alert",
+      "next_node_id": "V02_S07_N017"
+    },
+    {
+      "node_id": "V02_S07_N017",
+      "type": "action",
+      "text": "浓烟骤起的一瞬，艾琳嘴上喊玛莎出去查探，眼角仍本能地往壁炉右侧第三块胡桃木护墙板微顿半拍，那板缝极窄，隐约露出一线暗红丝绒衬里。门厅缝隙外，老教士正顶着浓烟匆忙靠近门槛，借着救火的名头往客厅里头急探视线。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "alert",
+      "next_node_id": "V02_S07_C2"
+    },
+    {
+      "node_id": "V02_S07_C2_A1",
+      "type": "action",
+      "text": "我掩着嘴轻咳两声，借着弯腰去拾刚从玛莎手里滑落地毯的礼盒缎带稳住身形，余光牢牢钉在壁炉右侧第三块护墙板上。木纹接缝比旁边宽了一丝，右下角嵌着枚不起眼的暗铜按扣。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "focused",
+      "next_node_id": "V02_S07_C2_A2"
+    },
+    {
+      "node_id": "V02_S07_C2_A2",
+      "type": "dialogue",
+      "text": "夫人受惊了！外头不过是谁扔了个冒烟的旧柴筒，幸好没引着窗帘。您没呛着吧？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S07_C2_A3"
+    },
+    {
+      "node_id": "V02_S07_C2_A3",
+      "type": "dialogue",
+      "text": "咳……多谢神父手脚快，帮着喊了人。屋里没事就好，我也该收拾东西回铺子交差了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N018"
+    },
+    {
+      "node_id": "V02_S07_C2_B1",
+      "type": "action",
+      "text": "我顺手抓起茶几边折好的亚麻茶巾，假装慌里慌张往门厅扑过去挥烟，恰巧侧身卡在门框正中央，严实遮住了老教士投向壁炉右墙的那道视线。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S07_C2_B2"
+    },
+    {
+      "node_id": "V02_S07_C2_B2",
+      "type": "dialogue",
+      "text": "姑娘动作挺利落，就是挡着门槛，教老夫不太好帮着瞧屋里还有没有暗烟呢。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "cold",
+      "next_node_id": "V02_S07_C2_B3"
+    },
+    {
+      "node_id": "V02_S07_C2_B3",
+      "type": "dialogue",
+      "text": "哎哟，对不住神父，我一慌就只顾着往外扇烟了。壁炉那边稳稳当当连火星都没有，您快请在外头歇着吧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S07_N018"
+    },
+    {
+      "node_id": "V02_S07_C2_C1",
+      "type": "dialogue",
+      "text": "小姐别慌，这烟呛鼻却没一点热气火星，多半是门外有人想看您先往哪面墙瞧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S07_C2_C2"
+    },
+    {
+      "node_id": "V02_S07_C2_C2",
+      "type": "dialogue",
+      "text": "好一招虚晃一枪，倒让我绷紧了半拍。小红雀，这笔账我记着，回头关起门慢慢算。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S07_C2_C3"
+    },
+    {
+      "node_id": "V02_S07_C2_C3",
+      "type": "dialogue",
+      "text": "夫人请放心，门廊外已经清净了。看来只是场虚惊，老夫这就不多打扰。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "priest_disguise",
+      "expression_id": "focused",
+      "next_node_id": "V02_S07_N018"
+    },
+    {
+      "node_id": "V02_S07_N018",
+      "type": "dialogue",
+      "text": "多谢神父一番好意。玛莎既已浇灭湿柴、开了边窗散气，外头雾大路滑，就不留神父喝茶了。小红雀，这是蕾丝袖口的工钱，拿好走吧。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N019"
+    },
+    {
+      "node_id": "V02_S07_N019",
+      "type": "dialogue",
+      "text": "后会有期，夫人。至于这位送货姑娘，今日倒是机灵得很。回程留神脚下，别把好不容易护住的袖口弄脏了。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S07_N020"
+    },
+    {
+      "node_id": "V02_S07_N020",
+      "type": "dialogue",
+      "text": "承神父吉言，也祝艾德勒小姐明晚演出顺遂。我这就告辞了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S07_N021"
+    },
+    {
+      "node_id": "V02_S07_N021",
+      "type": "action",
+      "text": "我接过艾琳递来的银币塞进大衣内袋，避开暗缝里的三只深琥珀色玻璃药管。走到玄关木门边，我稳稳将深灰旧羊毛圆帽重新戴回头顶，用力压低帽檐，把每一缕暗赤铜发丝遮牢，黑羊皮长手套依然紧裹右腕酸蚀旧疤，随后礼貌欠身退出门廊。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S07_N022"
+    },
+    {
+      "node_id": "V02_S07_N022",
+      "type": "inner_thought",
+      "text": "暮色把圣约翰伍德吞进冷雾，衣角还沾着假火警的硫磺烟味。巷口那辆双轮马车刚拐过街角，斜对面那名波西米亚灰呢马夫也悄悄跟了上去。我隔着手套按了按口袋里叮当作响的现银，心里默记住壁炉右墙第三块胡桃木板的位置，转身隐进回白教堂的雾里。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S07_C1",
+      "prompt": "艾琳指间晃着茶匙，笑着把目光钉在我脸上，摆明了在试探我的来意与眼力。外头那个微跛老教士多半还没走远，我该怎么答？",
+      "options": [
+        {
+          "choice_id": "V02_S07_C1_OPT1",
+          "text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_warn_irene_priest_clue",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_A1"
+        },
+        {
+          "choice_id": "V02_S07_C1_OPT2",
+          "text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_play_innocent_deflect",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_B1"
+        },
+        {
+          "choice_id": "V02_S07_C1_OPT3",
+          "text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_probe_irene_surrey_nerve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S07_C2",
+      "prompt": "浓烟迅速铺满地毯边缘，门外的呼喊声越发急促。艾琳的注意力刚被壁炉右墙牵走一秒，门廊里的夏洛蒂也正朝这边盯来。我只有这一瞬的机会：",
+      "options": [
+        {
+          "choice_id": "V02_S07_C2_OPT1",
+          "text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_memorize_fireplace_panel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_A1"
+        },
+        {
+          "choice_id": "V02_S07_C2_OPT2",
+          "text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_block_priest_line_of_sight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_B1"
+        },
+        {
+          "choice_id": "V02_S07_C2_OPT3",
+          "text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_hint_smoke_trick_to_irene",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S07_N001",
+      "type": "narration",
+      "next_node_id": "V02_S07_N002",
+      "text": "1881年12月15日下午四点十分，圣约翰伍德雾气渐浓。布里奥尼别墅斜对面巷口，一名穿波西米亚灰呢大衣的生面孔马夫正勒着缰绳往院里瞟。我压低深灰旧羊毛圆帽，抱紧装有歌剧院定装蕾丝袖口的硬纸盒走上石阶。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S07_N002",
+      "type": "action",
+      "next_node_id": "V02_S07_N003",
+      "text": "巷口斜影里，一个微跛的老教士扶住马车踏板，帮车夫稳住身形。他把旧黑宽檐教士帽压得极低，宽大黑袍袖口擦过石阶栏杆时，扬起几点灰白细末。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "actor_id": "char_charlotte",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S07_N003",
+      "type": "inner_thought",
+      "next_node_id": "V02_S07_N004",
+      "text": "我放慢脚步，屏息辨认风里飘过的味儿。那袖口沾着干烟丝灰，混着一丝陈年安息香脂，分明是贝克街221B常抽的货色。再看他搭在踏板上的手，左手指节修长白皙，绝不是老教士该有的粗手。夏洛蒂·福尔摩斯居然亲自披着黑袍蹲这儿了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S07_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N005",
+      "text": "姑娘，雾天石阶滑，抱紧盒角留神摔着。歌剧院的裁缝铺倒是勤快，这钟点还差人往圣约翰伍德跑腿。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S07_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N006",
+      "text": "劳神父挂心了。主家明晚还要登台，定装的蕾丝袖口不敢耽搁。外头寒气重，您老也早些回堂口歇着吧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S07_N006",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N007",
+      "text": "我这双腿脚走不快，正好在附近等等熟人。你手里那双黑羊皮手套缝得倒是齐整，就是腕子那儿绷得挺紧，怕冷？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S07_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N008",
+      "text": "东区买来的便宜旧货，尺码偏小，勉强凑合着挡风罢了。门房开锁了，我先失陪。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N008",
+      "type": "action",
+      "next_node_id": "V02_S07_N009",
+      "text": "老女仆玛莎应着门廊铜铃拉开门，引我踏入客厅。我规矩停在门垫边缘，伸出戴着黑羊皮长手套的双手，摘下深灰旧羊毛圆帽，暗赤铜发髻随之露在煤气灯光下。玄关帽架上搁着一顶酒红黑羽宽檐帽，艾琳在自家屋里没戴帽，正靠在茶几旁微笑打量我。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S07_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N010",
+      "text": "哟，真巧。缝衣间三个现成女工不用，劳动小红雀亲自跑一趟？玛莎，把礼盒接过去解开缎带验验针脚，顺便倒茶。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N011",
+      "text": "艾德勒小姐客气，赶工赚点炭火钱。茶就不必了，验完我就走。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N011",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N012",
+      "text": "别急嘛，坐下歇口气。说起来，你这双黑羊皮手套倒挺讲究，进屋都不肯脱，连歌剧院头排的贵妇都没你这么护手。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V02_S07_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N013",
+      "text": "小姐说笑了，粗活干多了，手背皲裂难看，怕污了您的蕾丝料子。再说了，您屋里暖炉烧得旺，可这窗缝里渗进来的风，还是凉飕飕的呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S07_N013",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1",
+      "text": "哦？那你刚才上石阶的时候，在门外头停了好几秒，是瞧见哪阵风吹得不对劲了？玛莎昨晚还跟我叨咕，说巷口老有人东张西望呢。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S07_C1",
+      "type": "choice",
+      "prompt": "艾琳指间晃着茶匙，笑着把目光钉在我脸上，摆明了在试探我的来意与眼力。外头那个微跛老教士多半还没走远，我该怎么答？",
+      "options": [
+        {
+          "choice_id": "V02_S07_C1_OPT1",
+          "text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_warn_irene_priest_clue",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_A1"
+        },
+        {
+          "choice_id": "V02_S07_C1_OPT2",
+          "text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_play_innocent_deflect",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_B1"
+        },
+        {
+          "choice_id": "V02_S07_C1_OPT3",
+          "text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_probe_irene_surrey_nerve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S07_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_A2",
+      "text": "既然小姐问起来，我就多嘴一句。门口扶马车那位老教士，袖口沾着贝克街特有的干烟丝灰，手也白得不像翻旧经书的人。您屋里要是有紧要物件，趁早收妥当些。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S07_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_A3",
+      "text": "干烟丝灰？哼，贝克街那位果然亲自摸到门廊下了。小红雀，这份人情我记下，只是你连贝克街的味道都能一闻就认出来，可别说是瞎猫碰上死耗子。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "interested"
+    },
+    {
+      "node_id": "V02_S07_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N015",
+      "text": "白教堂出来的人，闻得出哪条街的煤烟味最呛人，原也不算稀奇。小姐不必谢我，往后有跑腿肥差还惦记着我就成。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_B2",
+      "text": "这雾厚得连街对面栅栏都瞧不清楚，我就见着个好心老人扶了把车夫踏板，连人家脸都没顾上看。小姐您先验验这对蕾丝袖口吧，针脚要是不合意，我好趁早拿回铺子改。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S07_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_B3",
+      "text": "行吧，你这小丫头嘴缝得比我那只波斯漆箱还紧。既然没瞧见什么，那就不问了。工钱我一会儿叫玛莎照足数给你，绝不短你半便士。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "mocking"
+    },
+    {
+      "node_id": "V02_S07_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N015",
+      "text": "小姐敞亮，做小本买卖图的就是钱货两讫，别的事儿我可不敢乱打听。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_C2",
+      "text": "艾德勒小姐这么留神院外生面孔，难不成屋里藏着比王室花篮还金贵的物件，还是又收着什么萨里寄来的退信邮戳了？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S07_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C1_C3",
+      "text": "小红雀，笑归笑，爪子别伸太长。上回在后台我就说过，管好自己的嘴和手，对谁都体面。我屋里放什么东西，还轮不到歌剧院送货的丫头来操心。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S07_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N015",
+      "text": "哎呀，是我嘴欠。您茶温正好，我哪敢瞎瞅。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N015",
+      "type": "narration",
+      "next_node_id": "V02_S07_N016",
+      "text": "话音未落，窗外猛然爆出一阵杂乱呼喊：“着火了！前廊着火了！”一股呛鼻的黄白浓烟顺着窗缝与门厅底下直涌进来，我鼻尖立刻辨出湿木屑混硫磺的刺味，烟滚得吓人，却一点热气火星也没有。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S07_N016",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N017",
+      "text": "玛莎！别慌，先别打开正厅大窗——该死，怎么会有这么大的烟味？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S07_N017",
+      "type": "action",
+      "next_node_id": "V02_S07_C2",
+      "text": "浓烟骤起的一瞬，艾琳嘴上喊玛莎出去查探，眼角仍本能地往壁炉右侧第三块胡桃木护墙板微顿半拍，那板缝极窄，隐约露出一线暗红丝绒衬里。门厅缝隙外，老教士正顶着浓烟匆忙靠近门槛，借着救火的名头往客厅里头急探视线。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S07_C2",
+      "type": "choice",
+      "prompt": "浓烟迅速铺满地毯边缘，门外的呼喊声越发急促。艾琳的注意力刚被壁炉右墙牵走一秒，门廊里的夏洛蒂也正朝这边盯来。我只有这一瞬的机会：",
+      "options": [
+        {
+          "choice_id": "V02_S07_C2_OPT1",
+          "text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_memorize_fireplace_panel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_A1"
+        },
+        {
+          "choice_id": "V02_S07_C2_OPT2",
+          "text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_block_priest_line_of_sight",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_B1"
+        },
+        {
+          "choice_id": "V02_S07_C2_OPT3",
+          "text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s07_hint_smoke_trick_to_irene",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S07_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S07_C2_A1",
+      "type": "action",
+      "next_node_id": "V02_S07_C2_A2",
+      "text": "我掩着嘴轻咳两声，借着弯腰去拾刚从玛莎手里滑落地毯的礼盒缎带稳住身形，余光牢牢钉在壁炉右侧第三块护墙板上。木纹接缝比旁边宽了一丝，右下角嵌着枚不起眼的暗铜按扣。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S07_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C2_A3",
+      "text": "夫人受惊了！外头不过是谁扔了个冒烟的旧柴筒，幸好没引着窗帘。您没呛着吧？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S07_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N018",
+      "text": "咳……多谢神父手脚快，帮着喊了人。屋里没事就好，我也该收拾东西回铺子交差了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_C2_B1",
+      "type": "action",
+      "next_node_id": "V02_S07_C2_B2",
+      "text": "我顺手抓起茶几边折好的亚麻茶巾，假装慌里慌张往门厅扑过去挥烟，恰巧侧身卡在门框正中央，严实遮住了老教士投向壁炉右墙的那道视线。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S07_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C2_B3",
+      "text": "姑娘动作挺利落，就是挡着门槛，教老夫不太好帮着瞧屋里还有没有暗烟呢。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S07_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N018",
+      "text": "哎哟，对不住神父，我一慌就只顾着往外扇烟了。壁炉那边稳稳当当连火星都没有，您快请在外头歇着吧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S07_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C2_C2",
+      "text": "小姐别慌，这烟呛鼻却没一点热气火星，多半是门外有人想看您先往哪面墙瞧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S07_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_C2_C3",
+      "text": "好一招虚晃一枪，倒让我绷紧了半拍。小红雀，这笔账我记着，回头关起门慢慢算。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S07_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N018",
+      "text": "夫人请放心，门廊外已经清净了。看来只是场虚惊，老夫这就不多打扰。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "priest_disguise",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S07_N018",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N019",
+      "text": "多谢神父一番好意。玛莎既已浇灭湿柴、开了边窗散气，外头雾大路滑，就不留神父喝茶了。小红雀，这是蕾丝袖口的工钱，拿好走吧。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "parlor_evening",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N019",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N020",
+      "text": "后会有期，夫人。至于这位送货姑娘，今日倒是机灵得很。回程留神脚下，别把好不容易护住的袖口弄脏了。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "priest_disguise",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S07_N020",
+      "type": "dialogue",
+      "next_node_id": "V02_S07_N021",
+      "text": "承神父吉言，也祝艾德勒小姐明晚演出顺遂。我这就告辞了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S07_N021",
+      "type": "action",
+      "next_node_id": "V02_S07_N022",
+      "text": "我接过艾琳递来的银币塞进大衣内袋，避开暗缝里的三只深琥珀色玻璃药管。走到玄关木门边，我稳稳将深灰旧羊毛圆帽重新戴回头顶，用力压低帽檐，把每一缕暗赤铜发丝遮牢，黑羊皮长手套依然紧裹右腕酸蚀旧疤，随后礼貌欠身退出门廊。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S07_N022",
+      "type": "inner_thought",
+      "end_type": "scene_end",
+      "text": "暮色把圣约翰伍德吞进冷雾，衣角还沾着假火警的硫磺烟味。巷口那辆双轮马车刚拐过街角，斜对面那名波西米亚灰呢马夫也悄悄跟了上去。我隔着手套按了按口袋里叮当作响的现银，心里默记住壁炉右墙第三块胡桃木板的位置，转身隐进回白教堂的雾里。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    }
+  ]
+}

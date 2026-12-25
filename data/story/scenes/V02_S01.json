@@ -1,0 +1,1392 @@
+{
+  "scene_id": "V02_S01",
+  "title": "V02_S01｜波西米亚火漆与七分溶液：十二月初雪夜的221B新案",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V02_S01_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月5日（星期一）21:10，贝克街221B二楼起居室门外。初雪落满窗棂，梅格·凯恩收妥特调安神烟丝账款，复戴深灰旧羊毛圆帽严实遮住暗赤铜长发，全程戴黑羊皮长手套遮掩右腕酸蚀旧疤。她已确认夏洛蒂手头那封波西米亚厚羊皮纸匿名委托信所带黑红双色火漆与十一月歌剧院碎印同源，且壁炉边7%溶液药瓶见底、琼·华生对奎宁沉淀心生戒备，后续将在西区歌剧院外围与白教堂退路之间继续周旋。",
+  "location_id": "LOC_baker_street_221b_night",
+  "meta": {
+    "time": "1881年12月5日（星期一）20:15–21:10",
+    "location": "贝克街221B二楼起居室（室内）",
+    "location_id": "LOC_baker_street_221b_night",
+    "bg_asset_id": "BG_baker_street_221b_interior_v1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格·凯恩经赫德森太太通报入室后，显式摘下深灰旧羊毛圆帽露出暗赤铜长发，双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤；离室前显式复戴深灰旧羊毛圆帽并压严红发。夏洛蒂·福尔摩斯在室内未戴外出帽（深灰猎鹿帽搁于扶手椅旁）。琼·华生在室内未戴外出帽（深绿圆帽挂于门边衣架）。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_01_01",
+      "term": "黑红双色火漆",
+      "category": "clue",
+      "definition": "以松脂与暗红朱砂、黑烟炱分层融制的厚重封缄蜡，冷却后断面呈细密双纹，常混入微量肉桂脂遮盖焦味。",
+      "unlock_node_id": "V02_S01_N005",
+      "status": "unlocked",
+      "protagonist_note": "这股松脂混着焦肉桂的气味，跟上月二十四日在歌剧院后巷捡到的碎蜡印几乎同出一炉。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_01_02",
+      "term": "波西米亚厚羊皮纸",
+      "category": "document",
+      "definition": "中欧贵族圈常见的重磅亚麻羊皮信笺，纸纹硬挺、透光可见压水印记，伦敦普通文具铺很少进货。",
+      "unlock_node_id": "V02_S01_N003",
+      "status": "unlocked",
+      "protagonist_note": "夏洛蒂裁信刀切开纸折时发出清脆一响，绝不是东区或普通西区商行用的廉价信封。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_01_03",
+      "term": "七分溶液药瓶",
+      "category": "item",
+      "definition": "贝克街221B壁炉边常备的7%定制生物碱大烟与可卡因药瓶，瓶身刻有细度线，用于强行压制亢奋与耳鸣。",
+      "unlock_node_id": "V02_S01_N006",
+      "status": "unlocked",
+      "protagonist_note": "瓶底黑褐药液连最下面一道刻度线都快露出来了，福尔摩斯小姐近来怕是没少熬夜。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S01_N001",
+      "type": "narration",
+      "text": "1881年12月5日晚上八点一刻，伦敦落下今年第一场细雪。赫德森太太拉响门廊铜铃领我上楼，二楼起居室煤炉烧得旺，窗外雪粉扑打着毛玻璃。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S01_N002"
+    },
+    {
+      "node_id": "V02_S01_N002",
+      "type": "action",
+      "text": "我规矩站在门垫边，伸出戴着黑色羊皮长手套的双手，摘下头顶那顶深灰旧羊毛圆帽，暗赤铜长发随之散落肩背。衣架上挂着华生医生的深绿圆帽，扶手椅旁搁着福尔摩斯小姐的深灰猎鹿帽，两人都没戴帽。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S01_N003"
+    },
+    {
+      "node_id": "V02_S01_N003",
+      "type": "dialogue",
+      "text": "大雪天把白教堂那股煤烟味带进我客厅，哈罗德倒是会挑时间。把帽子拿稳，凯恩，地上刚化了雪水。手套倒不必摘，我这屋里还没暖和到让你赤手搓炉火。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S01_N004"
+    },
+    {
+      "node_id": "V02_S01_N004",
+      "type": "dialogue",
+      "text": "晚上好，福尔摩斯小姐，华生医生。老头子让我趁雪势没封路，把新焙好的特调安神烟丝和上月账单一并送来。我这就放门边小几上，不脏您的地毯。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N005"
+    },
+    {
+      "node_id": "V02_S01_N005",
+      "type": "action",
+      "text": "夏洛蒂没抬头看账单，右手捏着银裁信刀挑开一封波西米亚厚羊皮纸匿名信。黑红双色火漆应声碎裂，几片蜡渣滚到吸墨纸边，一股松脂混着焦肉桂的气味散开在炉火热气里。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "actor_id": "char_charlotte",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "focused",
+      "next_node_id": "V02_S01_N006"
+    },
+    {
+      "node_id": "V02_S01_N006",
+      "type": "inner_thought",
+      "text": "我屏住半口气分辨那股蜡味。黑烟炱压着暗红朱砂，连肉桂脂的焦气都一模一样，分明跟十一月二十四日歌剧院后巷捡到的碎蜡印同源。再往壁炉边桌角扫一眼，那只7%溶液药瓶的刻度已经快见底了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert",
+      "next_node_id": "V02_S01_N007"
+    },
+    {
+      "node_id": "V02_S01_N007",
+      "type": "dialogue",
+      "text": "把烟丝包搁下就够了，凯恩小姐。我记得上礼拜才跟夏洛蒂讲过，白教堂送来的东西少进二百二十一号。你这趟不光带来烟草，还顺便把外头寒气全裹进来了。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict",
+      "next_node_id": "V02_S01_N008"
+    },
+    {
+      "node_id": "V02_S01_N008",
+      "type": "action",
+      "text": "琼冷着脸坐在高背椅里，手里拿一块绒布一遍遍擦拭黑皮药箱的铜扣。她把听诊器规整压回箱内暗格，右手顺势按了按左肩锁骨下方。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "琼·H·华生",
+      "actor_id": "char_joan",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold",
+      "next_node_id": "V02_S01_N009"
+    },
+    {
+      "node_id": "V02_S01_N009",
+      "type": "dialogue",
+      "text": "华生医生言重了，这包里掺的是普通甘菊碎叶和弗吉尼亚旧烟丝，专门给失眠的人压火气用的。我要是真敢往您屋里递毒草，老头子第一个得打断我的腿。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N010"
+    },
+    {
+      "node_id": "V02_S01_N010",
+      "type": "dialogue",
+      "text": "省省吧，琼，甘菊碎叶骗得了赫德森太太，骗不了我的鼻子。里面压了少许陈年安息香脂，勉强算哈罗德还有点良心。至于那包账单，搁那儿就行。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "mocking",
+      "next_node_id": "V02_S01_N011"
+    },
+    {
+      "node_id": "V02_S01_N011",
+      "type": "dialogue",
+      "text": "夏洛蒂，别岔开话题。桌角那只七分溶液瓶子昨天还剩小半格，今天就已经见底了。你连着三夜没睡稳，要是再凭着这封来路不明的匿名信折腾，早晚得把自己耗干。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "tired",
+      "next_node_id": "V02_S01_N012"
+    },
+    {
+      "node_id": "V02_S01_N012",
+      "type": "dialogue",
+      "text": "波西米亚的重磅亚麻羊皮纸，伦敦普通文具铺买不到半张。寄信人没留真名，只说要在新年钟响前收回一张旧照片和几页信笺，怕是要惊动皇家歌剧院那帮体面人。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S01_N013"
+    },
+    {
+      "node_id": "V02_S01_N013",
+      "type": "dialogue",
+      "text": "对了，红头发的，我刚才挑开火漆那一秒，你连气都不喘了。一个白教堂学徒，怎么会对中欧贵族的黑红封蜡露出这么熟稔的眼神？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "focused",
+      "next_node_id": "V02_S01_N014"
+    },
+    {
+      "node_id": "V02_S01_N014",
+      "type": "action",
+      "text": "我左手拇指隔着羊皮料轻抵右腕内侧那道酸蚀旧疤，把怀里的湿羊毛帽拢紧了些，垂眼避开夏洛蒂刀锋般的目光。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S01_C1"
+    },
+    {
+      "node_id": "V02_S01_C1_A1",
+      "type": "dialogue",
+      "text": "哪敢在您面前藏私。上个月二十四号晚上，歌剧院后巷洗衣房的女工捡到过半片封蜡，也是这种黑红双纹，带着股焦肉桂味。听说那天深夜还有辆没点灯的黑色马车在侧门停过。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S01_C1_A2"
+    },
+    {
+      "node_id": "V02_S01_C1_A2",
+      "type": "dialogue",
+      "text": "有意思。你的洗衣房女工耳朵倒是比雷斯垂德那帮木头灵光多了。说吧，凯恩，把歌剧院外围的风声白白送到我桌前，你打算开什么价？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "interested",
+      "next_node_id": "V02_S01_C1_A3"
+    },
+    {
+      "node_id": "V02_S01_C1_A3",
+      "type": "dialogue",
+      "text": "不敢开高价。以后221B若要往东区和戏院后街递信找人，劳烦福尔摩斯小姐先想到我就好，总好过让巡警和老头子中间抽成。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N015"
+    },
+    {
+      "node_id": "V02_S01_C1_B1",
+      "type": "dialogue",
+      "text": "福尔摩斯小姐抬举我了，我一个熬药打杂的哪认得中欧贵族。我只是觉得那蜡呛人，跟老头子封廉价跌打膏时的松脂味差不多。倒是这账单再不结清，我回去不好交差。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S01_C1_B2"
+    },
+    {
+      "node_id": "V02_S01_C1_B2",
+      "type": "dialogue",
+      "text": "拿松脂糊弄我？也罢，爱尔兰小姑娘嘴里从来吐不出半句痛快实话。哈罗德的账我一便士都不会少，但你要是想揣着那点歌剧院的消息独吞，可别怪日后碰壁。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "mocking",
+      "next_node_id": "V02_S01_C1_B3"
+    },
+    {
+      "node_id": "V02_S01_C1_B3",
+      "type": "dialogue",
+      "text": "钱货两讫才睡得安稳嘛。歌剧院离白教堂隔着半个伦敦，那种体面人的是非，我沾不起。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N015"
+    },
+    {
+      "node_id": "V02_S01_C1_C1",
+      "type": "dialogue",
+      "text": "福尔摩斯小姐眼睛利得很，我确实多看了一眼。不过我瞧的不是火漆，是壁炉边那只快见底的药瓶。这大雪天一封，码头新货进不来，您那瓶底怕是撑不到礼拜三吧？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S01_C1_C2"
+    },
+    {
+      "node_id": "V02_S01_C1_C2",
+      "type": "dialogue",
+      "text": "胆子见长啊，凯恩。敢当着华生医生的面点我的药瓶。你要真以为捏着老哈罗德那点断货渠道就能拿住我，未免太小瞧贝克街了。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "cold",
+      "next_node_id": "V02_S01_C1_C3"
+    },
+    {
+      "node_id": "V02_S01_C1_C3",
+      "type": "dialogue",
+      "text": "哪敢呀，我只是替老头子多问一句，省得小姐半夜头疼找不着人。至于火漆的事，等您需要的时候，我再慢慢替您打听。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N015"
+    },
+    {
+      "node_id": "V02_S01_N015",
+      "type": "narration",
+      "text": "窗外雪势转密，贝克街的石板路被一层薄白盖住，双轮马车铁轮滚过的声音闷沉发涩。炉膛里一块炭爆出细小火花。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S01_N016"
+    },
+    {
+      "node_id": "V02_S01_N016",
+      "type": "dialogue",
+      "text": "凯恩小姐，账单和火漆可以先搁一边。我倒想问问上个月二十四号送来的那支药管，为什么残液里会沉出一层发苦的奎宁反应？",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict",
+      "next_node_id": "V02_S01_N017"
+    },
+    {
+      "node_id": "V02_S01_N017",
+      "type": "dialogue",
+      "text": "我在阿富汗战地诊所熬了几年，辨认生物碱和退热粉还用不着看标签。你年纪不大，说话倒滑得很。到底是谁让你往定制药管里掺东西的？",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold",
+      "next_node_id": "V02_S01_N018"
+    },
+    {
+      "node_id": "V02_S01_N018",
+      "type": "dialogue",
+      "text": "好了，琼，别吓唬跑腿的小姑娘。她若真想害我，早该在封口上做手脚，犯不着掺那点只管让人睡沉的奎宁。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "calm",
+      "next_node_id": "V02_S01_N019"
+    },
+    {
+      "node_id": "V02_S01_N019",
+      "type": "action",
+      "text": "琼合上黑皮药箱的铜扣，发出一声脆响。她的视线顺着我的袖口落到那双黑色羊皮长手套上，停顿了足足两秒。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "琼·H·华生",
+      "actor_id": "char_joan",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict",
+      "next_node_id": "V02_S01_N020"
+    },
+    {
+      "node_id": "V02_S01_N020",
+      "type": "inner_thought",
+      "text": "这位军医果然不好糊弄。她盯上的不光是奎宁沉淀，还有我藏在黑羊皮手套底下的右腕旧疤。可看着她气得眉心发紧、偏又死护着夏洛蒂的样子，我心里竟忍不住冒出点恶劣的兴味。既然如此，就顺手试一试她的底线，顺便替自己留条退路。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert",
+      "next_node_id": "V02_S01_C2"
+    },
+    {
+      "node_id": "V02_S01_C2_A1",
+      "type": "dialogue",
+      "text": "华生医生这么懂药理，应当明白过快的脉象最熬人。那点微苦的退热粉压不住神智，顶多让不肯睡觉的人多闭两小时眼。您嫌我越界，还是怕福尔摩斯小姐真停了药？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S01_C2_A2"
+    },
+    {
+      "node_id": "V02_S01_C2_A2",
+      "type": "dialogue",
+      "text": "凯恩小姐，轮不到你来替我决定怎么照顾夏洛蒂。不管你安的什么心，私自往别人的药管里动手动脚，就是越了线。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "angry",
+      "next_node_id": "V02_S01_C2_A3"
+    },
+    {
+      "node_id": "V02_S01_C2_A3",
+      "type": "dialogue",
+      "text": "是，是我多嘴了。下回封口之前，我先问过老头子再照方抓药，绝不惹华生医生不快。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N021"
+    },
+    {
+      "node_id": "V02_S01_C2_B1",
+      "type": "dialogue",
+      "text": "医生要是不放心老头子的铺子，往后也不必盯着白教堂后巷。歌剧院南边第三条街有家常年收西区戏服的洗衣房，里面干活的爱尔兰姑娘认得我，有急信只管托她转。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_C2_B2"
+    },
+    {
+      "node_id": "V02_S01_C2_B2",
+      "type": "dialogue",
+      "text": "你倒很会替自己找新靠山。可你别忘了，刚才那支药管里的奎宁还没说清楚来历，我不会轻易把二百二十一号的信交给你的熟人。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S01_C2_B3"
+    },
+    {
+      "node_id": "V02_S01_C2_B3",
+      "type": "dialogue",
+      "text": "信不信由您。反正大雪天里，多一条能避开巡警眼线的后门，总比白白站在街角挨冻强。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "next_node_id": "V02_S01_N021"
+    },
+    {
+      "node_id": "V02_S01_C2_C1",
+      "type": "dialogue",
+      "text": "医生冤枉我了，我一个按月领几先令工钱的送货姑娘，哪有本事碰内室药柜。近来码头断供，老头子进什么料我就封什么管，您要查底细，不如亲自去白教堂翻他的进货册子。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S01_C2_C2"
+    },
+    {
+      "node_id": "V02_S01_C2_C2",
+      "type": "dialogue",
+      "text": "推得倒干干净净。真要去老哈罗德后巷翻册子，只怕还没进门，他早就把账本塞进煤炉了。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold",
+      "next_node_id": "V02_S01_C2_C3"
+    },
+    {
+      "node_id": "V02_S01_C2_C3",
+      "type": "dialogue",
+      "text": "那我就真没法子了。今晚雪大，要是耽误了回店报账，老头子准得扣我半个月炭火钱。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N021"
+    },
+    {
+      "node_id": "V02_S01_N021",
+      "type": "dialogue",
+      "text": "行了，账款在茶盘底下压着，自己拿走吧。礼拜四入夜前雪若停了，带着干净货色过来，或者带点关于波西米亚黑红火漆的新消息来。记住，别撞到苏格兰场巡警枪口上。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "calm",
+      "next_node_id": "V02_S01_N022"
+    },
+    {
+      "node_id": "V02_S01_N022",
+      "type": "dialogue",
+      "text": "顺手拿这条干亚麻巾擦擦领口的雪水吧。还有，凯恩小姐，你右手腕一进门就发僵避力，雪夜阴湿，回去拿温盐水热敷半刻钟，别等落了病根再后悔。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "tired",
+      "next_node_id": "V02_S01_N023"
+    },
+    {
+      "node_id": "V02_S01_N023",
+      "type": "dialogue",
+      "text": "多谢华生医生挂心，祝两位今晚好眠。福尔摩斯小姐，礼拜四见。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile",
+      "next_node_id": "V02_S01_N024"
+    },
+    {
+      "node_id": "V02_S01_N024",
+      "type": "action",
+      "text": "我收好银币与账单塞进大衣内袋，小心避开暗缝里的三只深琥珀玻璃药管。走到橡木门边，我稳稳将深灰旧羊毛圆帽重新戴回头顶，往下压严帽檐，把每一缕暗赤铜长发严实藏好，随后礼貌欠身退出门外。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm",
+      "next_node_id": "V02_S01_N025"
+    },
+    {
+      "node_id": "V02_S01_N025",
+      "type": "inner_thought",
+      "text": "踏下昏黄的楼梯，外头的初雪正往衣领里钻。黑羊皮手套紧贴着右腕旧疤，掌心攥着贝克街付足的银币，鼻端还留着那抹黑红双色火漆的焦肉桂气味。礼拜四之前，我得先把歌剧院后巷那条线再捋一遍，别叫西区那位大侦探抢了先。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S01_C1",
+      "prompt": "夏洛蒂的目光正死盯在我脸上，琼也在一旁停下了擦拭铜扣的绒布。屋里炉火滋滋作响，我该怎么接这句话？",
+      "options": [
+        {
+          "choice_id": "V02_S01_C1_OPT1",
+          "text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_hint_opera_wax",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_A1"
+        },
+        {
+          "choice_id": "V02_S01_C1_OPT2",
+          "text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_play_dumb_bill_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_B1"
+        },
+        {
+          "choice_id": "V02_S01_C1_OPT3",
+          "text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_probe_empty_bottle",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S01_C2",
+      "prompt": "琼合着药箱等我开口，夏洛蒂也斜靠回扶手椅旁静静看戏。我攥着帽檐，决定这么回应军医的追问：",
+      "options": [
+        {
+          "choice_id": "V02_S01_C2_OPT1",
+          "text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_test_joan_quinine_line",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_A1"
+        },
+        {
+          "choice_id": "V02_S01_C2_OPT2",
+          "text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_offer_east_end_laundry_contact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_B1"
+        },
+        {
+          "choice_id": "V02_S01_C2_OPT3",
+          "text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_keep_harold_buffer_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S01_N001",
+      "type": "narration",
+      "next_node_id": "V02_S01_N002",
+      "text": "1881年12月5日晚上八点一刻，伦敦落下今年第一场细雪。赫德森太太拉响门廊铜铃领我上楼，二楼起居室煤炉烧得旺，窗外雪粉扑打着毛玻璃。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S01_N002",
+      "type": "action",
+      "next_node_id": "V02_S01_N003",
+      "text": "我规矩站在门垫边，伸出戴着黑色羊皮长手套的双手，摘下头顶那顶深灰旧羊毛圆帽，暗赤铜长发随之散落肩背。衣架上挂着华生医生的深绿圆帽，扶手椅旁搁着福尔摩斯小姐的深灰猎鹿帽，两人都没戴帽。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S01_N003",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N004",
+      "text": "大雪天把白教堂那股煤烟味带进我客厅，哈罗德倒是会挑时间。把帽子拿稳，凯恩，地上刚化了雪水。手套倒不必摘，我这屋里还没暖和到让你赤手搓炉火。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S01_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N005",
+      "text": "晚上好，福尔摩斯小姐，华生医生。老头子让我趁雪势没封路，把新焙好的特调安神烟丝和上月账单一并送来。我这就放门边小几上，不脏您的地毯。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_N005",
+      "type": "action",
+      "next_node_id": "V02_S01_N006",
+      "text": "夏洛蒂没抬头看账单，右手捏着银裁信刀挑开一封波西米亚厚羊皮纸匿名信。黑红双色火漆应声碎裂，几片蜡渣滚到吸墨纸边，一股松脂混着焦肉桂的气味散开在炉火热气里。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "actor_id": "char_charlotte",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S01_N006",
+      "type": "inner_thought",
+      "next_node_id": "V02_S01_N007",
+      "text": "我屏住半口气分辨那股蜡味。黑烟炱压着暗红朱砂，连肉桂脂的焦气都一模一样，分明跟十一月二十四日歌剧院后巷捡到的碎蜡印同源。再往壁炉边桌角扫一眼，那只7%溶液药瓶的刻度已经快见底了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S01_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N008",
+      "text": "把烟丝包搁下就够了，凯恩小姐。我记得上礼拜才跟夏洛蒂讲过，白教堂送来的东西少进二百二十一号。你这趟不光带来烟草，还顺便把外头寒气全裹进来了。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S01_N008",
+      "type": "action",
+      "next_node_id": "V02_S01_N009",
+      "text": "琼冷着脸坐在高背椅里，手里拿一块绒布一遍遍擦拭黑皮药箱的铜扣。她把听诊器规整压回箱内暗格，右手顺势按了按左肩锁骨下方。",
+      "speaker_label": "琼·H·华生",
+      "speaker_name": "琼·H·华生",
+      "actor_id": "char_joan",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S01_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N010",
+      "text": "华生医生言重了，这包里掺的是普通甘菊碎叶和弗吉尼亚旧烟丝，专门给失眠的人压火气用的。我要是真敢往您屋里递毒草，老头子第一个得打断我的腿。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N011",
+      "text": "省省吧，琼，甘菊碎叶骗得了赫德森太太，骗不了我的鼻子。里面压了少许陈年安息香脂，勉强算哈罗德还有点良心。至于那包账单，搁那儿就行。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "mocking"
+    },
+    {
+      "node_id": "V02_S01_N011",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N012",
+      "text": "夏洛蒂，别岔开话题。桌角那只七分溶液瓶子昨天还剩小半格，今天就已经见底了。你连着三夜没睡稳，要是再凭着这封来路不明的匿名信折腾，早晚得把自己耗干。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S01_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N013",
+      "text": "波西米亚的重磅亚麻羊皮纸，伦敦普通文具铺买不到半张。寄信人没留真名，只说要在新年钟响前收回一张旧照片和几页信笺，怕是要惊动皇家歌剧院那帮体面人。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S01_N013",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N014",
+      "text": "对了，红头发的，我刚才挑开火漆那一秒，你连气都不喘了。一个白教堂学徒，怎么会对中欧贵族的黑红封蜡露出这么熟稔的眼神？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S01_N014",
+      "type": "action",
+      "next_node_id": "V02_S01_C1",
+      "text": "我左手拇指隔着羊皮料轻抵右腕内侧那道酸蚀旧疤，把怀里的湿羊毛帽拢紧了些，垂眼避开夏洛蒂刀锋般的目光。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S01_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂的目光正死盯在我脸上，琼也在一旁停下了擦拭铜扣的绒布。屋里炉火滋滋作响，我该怎么接这句话？",
+      "options": [
+        {
+          "choice_id": "V02_S01_C1_OPT1",
+          "text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_hint_opera_wax",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_A1"
+        },
+        {
+          "choice_id": "V02_S01_C1_OPT2",
+          "text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_play_dumb_bill_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_B1"
+        },
+        {
+          "choice_id": "V02_S01_C1_OPT3",
+          "text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_probe_empty_bottle",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S01_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_A2",
+      "text": "哪敢在您面前藏私。上个月二十四号晚上，歌剧院后巷洗衣房的女工捡到过半片封蜡，也是这种黑红双纹，带着股焦肉桂味。听说那天深夜还有辆没点灯的黑色马车在侧门停过。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S01_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_A3",
+      "text": "有意思。你的洗衣房女工耳朵倒是比雷斯垂德那帮木头灵光多了。说吧，凯恩，把歌剧院外围的风声白白送到我桌前，你打算开什么价？",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "interested"
+    },
+    {
+      "node_id": "V02_S01_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N015",
+      "text": "不敢开高价。以后221B若要往东区和戏院后街递信找人，劳烦福尔摩斯小姐先想到我就好，总好过让巡警和老头子中间抽成。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_B2",
+      "text": "福尔摩斯小姐抬举我了，我一个熬药打杂的哪认得中欧贵族。我只是觉得那蜡呛人，跟老头子封廉价跌打膏时的松脂味差不多。倒是这账单再不结清，我回去不好交差。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S01_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_B3",
+      "text": "拿松脂糊弄我？也罢，爱尔兰小姑娘嘴里从来吐不出半句痛快实话。哈罗德的账我一便士都不会少，但你要是想揣着那点歌剧院的消息独吞，可别怪日后碰壁。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "mocking"
+    },
+    {
+      "node_id": "V02_S01_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N015",
+      "text": "钱货两讫才睡得安稳嘛。歌剧院离白教堂隔着半个伦敦，那种体面人的是非，我沾不起。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_C2",
+      "text": "福尔摩斯小姐眼睛利得很，我确实多看了一眼。不过我瞧的不是火漆，是壁炉边那只快见底的药瓶。这大雪天一封，码头新货进不来，您那瓶底怕是撑不到礼拜三吧？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S01_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C1_C3",
+      "text": "胆子见长啊，凯恩。敢当着华生医生的面点我的药瓶。你要真以为捏着老哈罗德那点断货渠道就能拿住我，未免太小瞧贝克街了。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S01_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N015",
+      "text": "哪敢呀，我只是替老头子多问一句，省得小姐半夜头疼找不着人。至于火漆的事，等您需要的时候，我再慢慢替您打听。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_N015",
+      "type": "narration",
+      "next_node_id": "V02_S01_N016",
+      "text": "窗外雪势转密，贝克街的石板路被一层薄白盖住，双轮马车铁轮滚过的声音闷沉发涩。炉膛里一块炭爆出细小火花。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S01_N016",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N017",
+      "text": "凯恩小姐，账单和火漆可以先搁一边。我倒想问问上个月二十四号送来的那支药管，为什么残液里会沉出一层发苦的奎宁反应？",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S01_N017",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N018",
+      "text": "我在阿富汗战地诊所熬了几年，辨认生物碱和退热粉还用不着看标签。你年纪不大，说话倒滑得很。到底是谁让你往定制药管里掺东西的？",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S01_N018",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N019",
+      "text": "好了，琼，别吓唬跑腿的小姑娘。她若真想害我，早该在封口上做手脚，犯不着掺那点只管让人睡沉的奎宁。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S01_N019",
+      "type": "action",
+      "next_node_id": "V02_S01_N020",
+      "text": "琼合上黑皮药箱的铜扣，发出一声脆响。她的视线顺着我的袖口落到那双黑色羊皮长手套上，停顿了足足两秒。",
+      "speaker_label": "琼·H·华生",
+      "speaker_name": "琼·H·华生",
+      "actor_id": "char_joan",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S01_N020",
+      "type": "inner_thought",
+      "next_node_id": "V02_S01_C2",
+      "text": "这位军医果然不好糊弄。她盯上的不光是奎宁沉淀，还有我藏在黑羊皮手套底下的右腕旧疤。可看着她气得眉心发紧、偏又死护着夏洛蒂的样子，我心里竟忍不住冒出点恶劣的兴味。既然如此，就顺手试一试她的底线，顺便替自己留条退路。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S01_C2",
+      "type": "choice",
+      "prompt": "琼合着药箱等我开口，夏洛蒂也斜靠回扶手椅旁静静看戏。我攥着帽檐，决定这么回应军医的追问：",
+      "options": [
+        {
+          "choice_id": "V02_S01_C2_OPT1",
+          "text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_test_joan_quinine_line",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_A1"
+        },
+        {
+          "choice_id": "V02_S01_C2_OPT2",
+          "text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_offer_east_end_laundry_contact",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_B1"
+        },
+        {
+          "choice_id": "V02_S01_C2_OPT3",
+          "text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s01_keep_harold_buffer_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S01_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S01_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_A2",
+      "text": "华生医生这么懂药理，应当明白过快的脉象最熬人。那点微苦的退热粉压不住神智，顶多让不肯睡觉的人多闭两小时眼。您嫌我越界，还是怕福尔摩斯小姐真停了药？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S01_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_A3",
+      "text": "凯恩小姐，轮不到你来替我决定怎么照顾夏洛蒂。不管你安的什么心，私自往别人的药管里动手动脚，就是越了线。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V02_S01_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N021",
+      "text": "是，是我多嘴了。下回封口之前，我先问过老头子再照方抓药，绝不惹华生医生不快。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_B2",
+      "text": "医生要是不放心老头子的铺子，往后也不必盯着白教堂后巷。歌剧院南边第三条街有家常年收西区戏服的洗衣房，里面干活的爱尔兰姑娘认得我，有急信只管托她转。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_B3",
+      "text": "你倒很会替自己找新靠山。可你别忘了，刚才那支药管里的奎宁还没说清楚来历，我不会轻易把二百二十一号的信交给你的熟人。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S01_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N021",
+      "text": "信不信由您。反正大雪天里，多一条能避开巡警眼线的后门，总比白白站在街角挨冻强。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    },
+    {
+      "node_id": "V02_S01_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_C2",
+      "text": "医生冤枉我了，我一个按月领几先令工钱的送货姑娘，哪有本事碰内室药柜。近来码头断供，老头子进什么料我就封什么管，您要查底细，不如亲自去白教堂翻他的进货册子。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S01_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_C2_C3",
+      "text": "推得倒干干净净。真要去老哈罗德后巷翻册子，只怕还没进门，他早就把账本塞进煤炉了。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S01_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N021",
+      "text": "那我就真没法子了。今晚雪大，要是耽误了回店报账，老头子准得扣我半个月炭火钱。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_N021",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N022",
+      "text": "行了，账款在茶盘底下压着，自己拿走吧。礼拜四入夜前雪若停了，带着干净货色过来，或者带点关于波西米亚黑红火漆的新消息来。记住，别撞到苏格兰场巡警枪口上。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "221b_indoor",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S01_N022",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N023",
+      "text": "顺手拿这条干亚麻巾擦擦领口的雪水吧。还有，凯恩小姐，你右手腕一进门就发僵避力，雪夜阴湿，回去拿温盐水热敷半刻钟，别等落了病根再后悔。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "221b_indoor",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S01_N023",
+      "type": "dialogue",
+      "next_node_id": "V02_S01_N024",
+      "text": "多谢华生医生挂心，祝两位今晚好眠。福尔摩斯小姐，礼拜四见。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "soft_smile"
+    },
+    {
+      "node_id": "V02_S01_N024",
+      "type": "action",
+      "next_node_id": "V02_S01_N025",
+      "text": "我收好银币与账单塞进大衣内袋，小心避开暗缝里的三只深琥珀玻璃药管。走到橡木门边，我稳稳将深灰旧羊毛圆帽重新戴回头顶，往下压严帽檐，把每一缕暗赤铜长发严实藏好，随后礼貌欠身退出门外。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S01_N025",
+      "type": "inner_thought",
+      "end_type": "scene_end",
+      "text": "踏下昏黄的楼梯，外头的初雪正往衣领里钻。黑羊皮手套紧贴着右腕旧疤，掌心攥着贝克街付足的银币，鼻端还留着那抹黑红双色火漆的焦肉桂气味。礼拜四之前，我得先把歌剧院后巷那条线再捋一遍，别叫西区那位大侦探抢了先。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "default_cloak",
+      "expression_id": "sly_smile"
+    }
+  ]
+}

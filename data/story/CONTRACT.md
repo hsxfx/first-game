@@ -28,16 +28,21 @@ Speaker label:
 
 - If the source node has `speaker_name`, `speaker_label` is that string.
 - Else if it has `speaker`, `speaker_label` is that string.
+- If that source string is empty, `speaker_label` is null and the empty source field is still copied.
 - `speaker_label_field` records which source field was used.
 - `speaker_id` and `actor_id` are copied when the source has them.
 
-A choice option keeps its `choice_id`, `conditions`, `effects`, and `next_node_id`. Apply `effects` when the player picks that option. A flag effect sets `flag_id` to `value`. An item effect keeps the script `item_id` and `action`.
+A choice option keeps its `choice_id`, `conditions`, `effects`, and `next_node_id`. If the script option also has `label`, that string is copied too. Apply `effects` when the player picks that option.
+
+`conditions` is copied as written. It is usually a list, and in `V02_S03` it is an empty object.
+
+`effects` is copied as written. Most effects are a list of objects: a flag effect sets `flag_id` to `value`, and an item effect keeps the script `item_id` plus `action` or `state`. `V02_S03` stores effects as an object of flag ids to values. Apply each key as that flag write. Do not rewrite that object into a list.
 
 ## Scene end
 
 A node with `end_type` `scene_end` ends the scene.
 
-`next_scene_id` is set only when `ending_anchor` names exactly one other scene id. If it is null, do not invent the next scene. See `gaps.json`.
+`next_scene_id` is set only when `ending_anchor` explicitly continues into one scene with `衔接`. A scene id mentioned only as an earlier reference is not a next scene. If `next_scene_id` is null, do not invent the next scene. See `gaps.json`.
 
 ## Locations
 

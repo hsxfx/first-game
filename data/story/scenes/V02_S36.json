@@ -1,0 +1,1329 @@
+{
+  "scene_id": "V02_S36",
+  "title": "V02_S36｜幕间 B｜达特穆尔行囊与未烧尽的焦布片：夏洛蒂·福尔摩斯的启程前夜",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_charlotte",
+  "entry_node_id": "V02_S36_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1882年2月7日（星期二）23:05，贝克街221B二楼起居室（室内）。夏洛蒂与琼·华生深夜均未戴外出帽（深灰猎鹿帽搁行囊旁、琼深绿圆帽挂衣架）。夏洛蒂完成砖拱巷焦酸布片与波西米亚黑红火漆碎渣的最后复检并分别封入马口铁盒，围绕达特穆尔此行系实局抑或调虎离山、以及留梅格在伦敦盯梢还是诱其南下或临时断联完成定调（两组3选1纯布尔Flag）。23:05，琼收拾茶杯回房，夏洛蒂吹熄煤气灯，准备明早09:10帕丁顿发车南下德文郡。",
+  "location_id": "LOC_baker_street_221b_night",
+  "meta": {
+    "time": "1882年2月7日（星期二）22:10–23:05",
+    "location": "贝克街221B二楼起居室（室内）",
+    "location_id": "LOC_baker_street_221b_night",
+    "bg_asset_id": "BG_BAKER_STREET_221B_INTERIOR_V1",
+    "cast": [
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "全程室内深夜，两人均不戴外出帽；夏洛蒂深灰猎鹿帽搁于行囊旁，琼深绿圆帽挂门后衣架。"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TIP_V02_S36_01",
+      "glossary_id": "GLOSS_V02_S36_01",
+      "term": "砖拱巷焦酸布片",
+      "category": "clue",
+      "unlock_node_id": "V02_S36_N002",
+      "status": "unlocked",
+      "short_def": "克勒肯维尔旧砖拱巡警遇害案留下的物证残片，沾有硫酸炭化痕迹与动物脂松烟灰。",
+      "protagonist_note": "砖拱巷案现场留下的焦酸粗布，边缘被强酸咬透，里头却还裹着没散尽的奇异底味，绝不能随便交进苏格兰场烘箱。"
+    },
+    {
+      "tooltip_id": "TIP_V02_S36_02",
+      "glossary_id": "GLOSS_V02_S36_02",
+      "term": "波西米亚黑红火漆",
+      "category": "clue",
+      "unlock_node_id": "V02_S36_N012",
+      "status": "unlocked",
+      "short_def": "来自厚羊皮纸匿名委托信的黑红火漆碎渣，牵涉皇家歌剧院旧照与信笺。",
+      "protagonist_note": "封蜡配方里混着松香和暗红矿粉，气味极偏。那个红发丫头上次在屋里凑近嗅了嗅就屏住气，装得多镇定都藏不住。"
+    },
+    {
+      "tooltip_id": "TIP_V02_S36_03",
+      "glossary_id": "GLOSS_V02_S36_03",
+      "term": "素数编号序列",
+      "category": "lore",
+      "unlock_node_id": "V02_S36_N014",
+      "status": "unlocked",
+      "short_def": "白教堂、阿格拉密仓与德文郡庄园相关密令中反复出现的157、163、167递进素数。",
+      "protagonist_note": "编号不是乱排的。越往后算，幕后放出来的权限越大；一六七落到德文郡这一格，下一格一七三才藏着更大的账。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S36_N001",
+      "type": "narration",
+      "text": "一八八二年二月七日，星期二，夜里十点十分。贝克街221B二楼起居室只亮着壁炉边那盏煤气灯，脚边已经码好两只扣紧铜扣的帆布行囊。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S36_N002"
+    },
+    {
+      "node_id": "V02_S36_N002",
+      "type": "action",
+      "text": "我把深灰猎鹿帽搁在皮箱旁，顺手挽起长发，用银镊子夹起一块边缘焦黑的粗布片，凑到火舌上方掠过一下，再放回冷铁盒。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused",
+      "next_node_id": "V02_S36_N003"
+    },
+    {
+      "node_id": "V02_S36_N003",
+      "type": "dialogue",
+      "text": "“夏洛蒂，帕丁顿明早九点十分发车。你再对着这块烧焦的酸布熬下去，明天在火车上连茶杯都端不稳。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm",
+      "next_node_id": "V02_S36_N004"
+    },
+    {
+      "node_id": "V02_S36_N004",
+      "type": "dialogue",
+      "text": "“急什么，琼。石碳酸和纱布你塞进夹层了没？德文郡的沼泽夜里潮气重，别光顾着催我收镊子。闻出新东西了没有？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_N005"
+    },
+    {
+      "node_id": "V02_S36_N005",
+      "type": "dialogue",
+      "text": "“那块布片还是十一月底那股硫酸味。你真打算把它装进大衣口袋，一路带去达特穆尔荒原？”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "tired",
+      "next_node_id": "V02_S36_N006"
+    },
+    {
+      "node_id": "V02_S36_N006",
+      "type": "dialogue",
+      "text": "“错了一半，琼。边缘焦黑是硫酸咬的，可布纹最里头渗着一层极薄的动物脂和松烟灰。格雷格森早先要来讨去复检，我没给。苏格兰场那帮人一进烘箱就会把底味全烧干净。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S36_N007"
+    },
+    {
+      "node_id": "V02_S36_N007",
+      "type": "action",
+      "text": "琼放下茶壶，顺手把桌角那只棕色药瓶往抽屉边拨了拨，眉心微蹙地看了我一眼。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious",
+      "next_node_id": "V02_S36_N008"
+    },
+    {
+      "node_id": "V02_S36_N008",
+      "type": "dialogue",
+      "text": "“底味留不留得住另说，你的脉象我已经数过了。前两夜你只睡了四个钟头，进了德文郡荒原要是犯起旧瘾头、手抖心慌，附近连间像样的药房都找不到。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "strict",
+      "next_node_id": "V02_S36_N009"
+    },
+    {
+      "node_id": "V02_S36_N009",
+      "type": "dialogue",
+      "text": "“放心，瓶子留着摆样就行，这趟我不带。老哈罗德那双粗手根本封不出这么齐整的蜡口，里头那股奎宁苦味也是后来硬掺进去的。卖药的红发丫头手倒是稳当，可惜骗不过我的舌头。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "impatient",
+      "next_node_id": "V02_S36_N010"
+    },
+    {
+      "node_id": "V02_S36_N010",
+      "type": "dialogue",
+      "text": "“你明知道是梅格·凯恩动的手脚，怎么还不让我把门闩上？她白教堂送药，又常跑去雷斯垂德家给克拉拉送缎带，现在连你的药管都敢掺东西。这哪像个安分跑腿的丫头。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "concern",
+      "next_node_id": "V02_S36_N011"
+    },
+    {
+      "node_id": "V02_S36_N011",
+      "type": "action",
+      "text": "我把焦酸布片搁回载玻片，食指移向旁边一只小白瓷碟。碟底躺着三块碎裂的黑红火漆，边缘印着半个模糊的徽纹。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused",
+      "next_node_id": "V02_S36_N012"
+    },
+    {
+      "node_id": "V02_S36_N012",
+      "type": "dialogue",
+      "text": "“再看这边这三块火漆碎渣。波西米亚厚羊皮纸配了黑红封蜡，皇家歌剧院旧照和信笺的那桩委托压根没收干净。上回在屋里，梅格看见了这封蜡的色泽，屏气顿了两息才挪开眼。她的鼻子和眼睛都比苏格兰场整间档案室灵光得多，我把她关在门外，上哪儿再找这么顺手的活探针？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "deduction",
+      "next_node_id": "V02_S36_N013"
+    },
+    {
+      "node_id": "V02_S36_N013",
+      "type": "dialogue",
+      "text": "“上礼拜德文郡的急电偏偏压到这两天才转进贝克街，二月初三南岸那批货船又趁夜换了道。连迈克罗夫特都在帕尔迈尔街替我留了话，这局哪是单纯找条乡下猎犬。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "skeptical",
+      "next_node_id": "V02_S36_N014"
+    },
+    {
+      "node_id": "V02_S36_N014",
+      "type": "dialogue",
+      "text": "“把时间线并到一处看，琼。从南岸那枚一五七火漆往后推，阿格拉旧案和这回德文郡急电的转运批号，我按素数排下去正好卡在一六三和一六七。下一个空位是一七三。有人急着把我支去荒原，好把伦敦腾出来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_C1"
+    },
+    {
+      "node_id": "V02_S36_N015A",
+      "type": "dialogue",
+      "text": "“越是故意支开我，越说明达特穆尔那头藏着绕不开的暗桩。对方肯把庄园旧案、乡下传闻和邮路延误摆在同一张桌上，德文郡这一格一六七里头，定然压着能牵动伦敦的死证。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S36_N016A"
+    },
+    {
+      "node_id": "V02_S36_N016A",
+      "type": "dialogue",
+      "text": "“行，那我把备用酒精和密封玻璃管也塞进外袋。真要是实局，咱们早一天摸清泥巴底细，就早一天少被人牵着鼻子走。不过你别忘了给雷斯垂德留个准信，免得格雷格森趁咱们不在乱翻你的化验台。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm",
+      "next_node_id": "V02_S36_N017"
+    },
+    {
+      "node_id": "V02_S36_N015B",
+      "type": "dialogue",
+      "text": "“这出戏多半是调虎离山。他们盼着贝克街灯一熄，伦敦城里的脏东西就能放心腾挪。好啊，明早咱们就大摇大摆去帕丁顿买头等座，让车站里每双眼睛都看个清楚。只要他们敢动，留下的鞋印比什么密报都准。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "mock",
+      "next_node_id": "V02_S36_N016B"
+    },
+    {
+      "node_id": "V02_S36_N016B",
+      "type": "dialogue",
+      "text": "“你哥那套算盘我也信不过。真叫他在伦敦独大，回头咱们连南岸的码头账都摸不着边。行，那火车上我就盯着外头动静。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious",
+      "next_node_id": "V02_S36_N017"
+    },
+    {
+      "node_id": "V02_S36_N015C",
+      "type": "dialogue",
+      "text": "“没必要押单边。德文郡可能是饵，也可能是藏着半截账本的副仓。我已经交代贝克街那群报童，明晚起每晚八点准时让赫德森太太点亮二楼窗灯，再放两张假便条在信箱里。人往南走，眼睛得留在伦敦。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused",
+      "next_node_id": "V02_S36_N016C"
+    },
+    {
+      "node_id": "V02_S36_N016C",
+      "type": "dialogue",
+      "text": "“这法子稳当些，就是别让赫德森太太冒太大险。我待会儿下楼叮嘱她一声，谁来敲门都说咱们去肯特郡散心了，不留帕丁顿的车次。两头都拴住一根线，总比瞎撞强。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm",
+      "next_node_id": "V02_S36_N017"
+    },
+    {
+      "node_id": "V02_S36_N017",
+      "type": "thought",
+      "text": "炉火噼啪爆了一星炭花。伦敦这盘棋刚咬开一道缝，偏偏在这个节骨眼上换了场子。我倒不担心达特穆尔的风雨，也不担心迈克罗夫特的眼线，我只盘算一件事：贝克街一空，那个红头发的小老鼠会往哪个洞口钻。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_N018"
+    },
+    {
+      "node_id": "V02_S36_N018",
+      "type": "dialogue",
+      "text": "“那丫头鬼精得很。前儿我去南岸诊所撞见她，她右腕套着厚黑皮手套死活不肯摘，问起氯仿缺口句句滴水不漏。你说她究竟替哪边跑腿？”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm",
+      "next_node_id": "V02_S36_N019"
+    },
+    {
+      "node_id": "V02_S36_N019",
+      "type": "dialogue",
+      "text": "“鞋跟蹭灰、蜡封齐整、认得出波西米亚封蜡，全是旁证，搬上法庭一推就倒。没拿到经手砖拱巷的死物之前，光凭几桩巧合扣不住她。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S36_N020"
+    },
+    {
+      "node_id": "V02_S36_N020",
+      "type": "dialogue",
+      "text": "“没拿到死物也挡不住她会搅风浪。你想想看，这姑娘能在白教堂药铺、雷斯垂德府邸和咱们这间起居室之间来回穿针，胆子比寻常男人还大。咱们前脚上火车，她后脚就敢借着给克拉拉送缎带的由头，把伦敦那点漏子全撬松。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious",
+      "next_node_id": "V02_S36_N021"
+    },
+    {
+      "node_id": "V02_S36_N021",
+      "type": "action",
+      "text": "我的右手食指在椅背扶手上轻叩了三下，一下比一下快。桌上那小碟黑红火漆碎渣在煤气灯下泛着冷硬的暗光。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "mock",
+      "next_node_id": "V02_S36_N022"
+    },
+    {
+      "node_id": "V02_S36_N022",
+      "type": "dialogue",
+      "text": "“她要真敢撬，倒省得我费神。就怕她滑得抓不住，趁咱们不在把尾巴全扫干净。放着不管，还是趁早动她？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_C2"
+    },
+    {
+      "node_id": "V02_S36_N023A",
+      "type": "dialogue",
+      "text": "“把她留在伦敦。荒原上地方太窄，把她引过去反倒容易打草惊蛇。小分队的维金斯机灵得很，叫他轮流守住白教堂药铺和雷斯垂德家后门，记下她每天见了谁、送了什么包裹、几点回屋。等咱们从德文郡回来，账本自然摆在桌上。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_N024A"
+    },
+    {
+      "node_id": "V02_S36_N024A",
+      "type": "dialogue",
+      "text": "“我赞成把她按在伦敦。只是你得交代报童们远着点跟，别跟丢也别暴露，那姑娘警觉性太高。还有，别让雷斯垂德知道你在盯他家门口，免得老警长又闹脾气。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm",
+      "next_node_id": "V02_S36_N025"
+    },
+    {
+      "node_id": "V02_S36_N023B",
+      "type": "dialogue",
+      "text": "“把她留在伦敦我睡不安稳。既然她手脚快、爱往漩涡里钻，不如放个德文郡急送药材的缺口出去。沼泽里没了伦敦那么多熟门熟路的暗巷，也没有老哈罗德兜底，她只要踩进来，每一步都得露在我的眼皮底下。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S36_N024B"
+    },
+    {
+      "node_id": "V02_S36_N024B",
+      "type": "dialogue",
+      "text": "“你这是把狼放进自家院子里再关门抓。真要把她诱去达特穆尔，药箱里那支剩底的定制溶液更得锁死。到了荒原上，谁要是敢再在你的药里动手脚，我可不会像在贝克街这样客气。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "tired",
+      "next_node_id": "V02_S36_N025"
+    },
+    {
+      "node_id": "V02_S36_N023C",
+      "type": "dialogue",
+      "text": "“既不放饵，也不白费人手。明早上车前叫赫德森太太回绝白教堂的一切送药单子。断了她的线头，她越慌越容易急着联系幕后东家。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "next_node_id": "V02_S36_N024C"
+    },
+    {
+      "node_id": "V02_S36_N024C",
+      "type": "dialogue",
+      "text": "“你能狠下心断了老哈罗德那边的药，倒是我最乐意听的一句话。趁这趟去德文郡好好睡几个整觉，别老靠奎宁压耳鸣。至于梅格那边，断就断得干干净净，别临出门又心软留个口子。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm",
+      "next_node_id": "V02_S36_N025"
+    },
+    {
+      "node_id": "V02_S36_N025",
+      "type": "action",
+      "text": "我起身把酒精灯盖灭，火苗嘶的一声缩进灯芯。接着分别找来两只贴了标签的马口铁扁盒，将砖拱巷焦酸布片压进蜡纸折好，把三块波西米亚黑红火漆碎渣连同瓷碟垫棉单独封存。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused",
+      "next_node_id": "V02_S36_N026"
+    },
+    {
+      "node_id": "V02_S36_N026",
+      "type": "dialogue",
+      "text": "“两只铁盒你替我分开装好了，焦酸布放进你的药箱暗格，这三块火漆碎渣放进我的马甲内袋。真要在站台被人碰了包，好歹还能留下一半底牌。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "detached",
+      "next_node_id": "V02_S36_N027"
+    },
+    {
+      "node_id": "V02_S36_N027",
+      "type": "dialogue",
+      "text": "“收好了。你那把左轮呢？我也替你擦过油了，子弹压了六发，放在床头抽屉最外边，明早出门前别忘带。火车上要是冷，把毛毯也搭在手臂上。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm",
+      "next_node_id": "V02_S36_N028"
+    },
+    {
+      "node_id": "V02_S36_N028",
+      "type": "dialogue",
+      "text": "“啰嗦。你的旧肩膀阴天疼，今晚早点歇着，别在火车上拖我后腿。窗闩我扣死过了，明早七点半喊你。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "detached",
+      "next_node_id": "V02_S36_N029"
+    },
+    {
+      "node_id": "V02_S36_N029",
+      "type": "dialogue",
+      "text": "“谁先睡还不一定呢。你也别盯那两张伦敦地图熬到天亮。桌上的热茶凉了，我顺手倒掉，明早咱们早点出发，去帕丁顿喝杯热咖啡。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "warm",
+      "next_node_id": "V02_S36_N030"
+    },
+    {
+      "node_id": "V02_S36_N030",
+      "type": "action",
+      "text": "卧室门轻轻合上，走廊里脚步声散去，起居室只剩壁炉炭块偶尔噼啪一声。那件深灰斗篷挂在门背铜钩上，衬布微微晃了一下。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm",
+      "next_node_id": "V02_S36_N031"
+    },
+    {
+      "node_id": "V02_S36_N031",
+      "type": "narration",
+      "text": "远处的教堂钟楼敲了十一点前的预备响，我吹熄了桌边的煤气灯，只留了一点壁炉的余烬。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S36_N032"
+    },
+    {
+      "node_id": "V02_S36_N032",
+      "type": "thought",
+      "text": "明早九点十分，帕丁顿的列车一开，伦敦这摊子就彻底空出来了。二月初三换船之后，且看那丫头和莫里亚蒂谁先伸手撬第一扇门。睡几个钟头，天亮走人。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S36_C1",
+      "prompt": "帕丁顿早班车明早发车，迈克罗夫特反常地没有拦截，素数编号却恰好跳向德文郡。你如何定性这趟达特穆尔之行？",
+      "options": [
+        {
+          "choice_id": "V02_S36_C1_A",
+          "text": "按实局准备，带齐全套化验箱去荒原掘根",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_as_real_board",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015A",
+          "label": "按实局准备，带齐全套化验箱去荒原掘根"
+        },
+        {
+          "choice_id": "V02_S36_C1_B",
+          "text": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_as_diversion_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015B",
+          "label": "判定为调虎离山，高调西行逼伦敦暗手现形"
+        },
+        {
+          "choice_id": "V02_S36_C1_C",
+          "text": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_dual_track_hedge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015C",
+          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S36_C2",
+      "prompt": "面对尚未掌握铁证却极度危险的梅格·凯恩，启程前你决定如何处置这颗棋子？",
+      "options": [
+        {
+          "choice_id": "V02_S36_C2_A",
+          "text": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_leave_watched",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023A",
+          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅"
+        },
+        {
+          "choice_id": "V02_S36_C2_B",
+          "text": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_lure_south",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023B",
+          "label": "放半截消息作饵，干脆诱她一同南下沼泽"
+        },
+        {
+          "choice_id": "V02_S36_C2_C",
+          "text": "临行断掉联系与药管，逼她背后的主子露面",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_cut_clean_temp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023C",
+          "label": "临行断掉联系与药管，逼她背后的主子露面"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S36_N001",
+      "type": "narration",
+      "next_node_id": "V02_S36_N002",
+      "text": "一八八二年二月七日，星期二，夜里十点十分。贝克街221B二楼起居室只亮着壁炉边那盏煤气灯，脚边已经码好两只扣紧铜扣的帆布行囊。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S36_N002",
+      "type": "action",
+      "next_node_id": "V02_S36_N003",
+      "text": "我把深灰猎鹿帽搁在皮箱旁，顺手挽起长发，用银镊子夹起一块边缘焦黑的粗布片，凑到火舌上方掠过一下，再放回冷铁盒。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S36_N003",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N004",
+      "text": "“夏洛蒂，帕丁顿明早九点十分发车。你再对着这块烧焦的酸布熬下去，明天在火车上连茶杯都端不稳。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm"
+    },
+    {
+      "node_id": "V02_S36_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N005",
+      "text": "“急什么，琼。石碳酸和纱布你塞进夹层了没？德文郡的沼泽夜里潮气重，别光顾着催我收镊子。闻出新东西了没有？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N006",
+      "text": "“那块布片还是十一月底那股硫酸味。你真打算把它装进大衣口袋，一路带去达特穆尔荒原？”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S36_N006",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N007",
+      "text": "“错了一半，琼。边缘焦黑是硫酸咬的，可布纹最里头渗着一层极薄的动物脂和松烟灰。格雷格森早先要来讨去复检，我没给。苏格兰场那帮人一进烘箱就会把底味全烧干净。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S36_N007",
+      "type": "action",
+      "next_node_id": "V02_S36_N008",
+      "text": "琼放下茶壶，顺手把桌角那只棕色药瓶往抽屉边拨了拨，眉心微蹙地看了我一眼。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S36_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N009",
+      "text": "“底味留不留得住另说，你的脉象我已经数过了。前两夜你只睡了四个钟头，进了德文郡荒原要是犯起旧瘾头、手抖心慌，附近连间像样的药房都找不到。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S36_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N010",
+      "text": "“放心，瓶子留着摆样就行，这趟我不带。老哈罗德那双粗手根本封不出这么齐整的蜡口，里头那股奎宁苦味也是后来硬掺进去的。卖药的红发丫头手倒是稳当，可惜骗不过我的舌头。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "impatient"
+    },
+    {
+      "node_id": "V02_S36_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N011",
+      "text": "“你明知道是梅格·凯恩动的手脚，怎么还不让我把门闩上？她白教堂送药，又常跑去雷斯垂德家给克拉拉送缎带，现在连你的药管都敢掺东西。这哪像个安分跑腿的丫头。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "concern"
+    },
+    {
+      "node_id": "V02_S36_N011",
+      "type": "action",
+      "next_node_id": "V02_S36_N012",
+      "text": "我把焦酸布片搁回载玻片，食指移向旁边一只小白瓷碟。碟底躺着三块碎裂的黑红火漆，边缘印着半个模糊的徽纹。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S36_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N013",
+      "text": "“再看这边这三块火漆碎渣。波西米亚厚羊皮纸配了黑红封蜡，皇家歌剧院旧照和信笺的那桩委托压根没收干净。上回在屋里，梅格看见了这封蜡的色泽，屏气顿了两息才挪开眼。她的鼻子和眼睛都比苏格兰场整间档案室灵光得多，我把她关在门外，上哪儿再找这么顺手的活探针？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "deduction"
+    },
+    {
+      "node_id": "V02_S36_N013",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N014",
+      "text": "“上礼拜德文郡的急电偏偏压到这两天才转进贝克街，二月初三南岸那批货船又趁夜换了道。连迈克罗夫特都在帕尔迈尔街替我留了话，这局哪是单纯找条乡下猎犬。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "skeptical"
+    },
+    {
+      "node_id": "V02_S36_N014",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_C1",
+      "text": "“把时间线并到一处看，琼。从南岸那枚一五七火漆往后推，阿格拉旧案和这回德文郡急电的转运批号，我按素数排下去正好卡在一六三和一六七。下一个空位是一七三。有人急着把我支去荒原，好把伦敦腾出来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_C1",
+      "type": "choice",
+      "prompt": "帕丁顿早班车明早发车，迈克罗夫特反常地没有拦截，素数编号却恰好跳向德文郡。你如何定性这趟达特穆尔之行？",
+      "options": [
+        {
+          "choice_id": "V02_S36_C1_A",
+          "text": "按实局准备，带齐全套化验箱去荒原掘根",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_as_real_board",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015A",
+          "label": "按实局准备，带齐全套化验箱去荒原掘根"
+        },
+        {
+          "choice_id": "V02_S36_C1_B",
+          "text": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_as_diversion_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015B",
+          "label": "判定为调虎离山，高调西行逼伦敦暗手现形"
+        },
+        {
+          "choice_id": "V02_S36_C1_C",
+          "text": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_moor_dual_track_hedge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N015C",
+          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S36_N015A",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N016A",
+      "text": "“越是故意支开我，越说明达特穆尔那头藏着绕不开的暗桩。对方肯把庄园旧案、乡下传闻和邮路延误摆在同一张桌上，德文郡这一格一六七里头，定然压着能牵动伦敦的死证。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S36_N016A",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N017",
+      "text": "“行，那我把备用酒精和密封玻璃管也塞进外袋。真要是实局，咱们早一天摸清泥巴底细，就早一天少被人牵着鼻子走。不过你别忘了给雷斯垂德留个准信，免得格雷格森趁咱们不在乱翻你的化验台。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm"
+    },
+    {
+      "node_id": "V02_S36_N015B",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N016B",
+      "text": "“这出戏多半是调虎离山。他们盼着贝克街灯一熄，伦敦城里的脏东西就能放心腾挪。好啊，明早咱们就大摇大摆去帕丁顿买头等座，让车站里每双眼睛都看个清楚。只要他们敢动，留下的鞋印比什么密报都准。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "mock"
+    },
+    {
+      "node_id": "V02_S36_N016B",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N017",
+      "text": "“你哥那套算盘我也信不过。真叫他在伦敦独大，回头咱们连南岸的码头账都摸不着边。行，那火车上我就盯着外头动静。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S36_N015C",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N016C",
+      "text": "“没必要押单边。德文郡可能是饵，也可能是藏着半截账本的副仓。我已经交代贝克街那群报童，明晚起每晚八点准时让赫德森太太点亮二楼窗灯，再放两张假便条在信箱里。人往南走，眼睛得留在伦敦。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S36_N016C",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N017",
+      "text": "“这法子稳当些，就是别让赫德森太太冒太大险。我待会儿下楼叮嘱她一声，谁来敲门都说咱们去肯特郡散心了，不留帕丁顿的车次。两头都拴住一根线，总比瞎撞强。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S36_N017",
+      "type": "thought",
+      "next_node_id": "V02_S36_N018",
+      "text": "炉火噼啪爆了一星炭花。伦敦这盘棋刚咬开一道缝，偏偏在这个节骨眼上换了场子。我倒不担心达特穆尔的风雨，也不担心迈克罗夫特的眼线，我只盘算一件事：贝克街一空，那个红头发的小老鼠会往哪个洞口钻。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_N018",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N019",
+      "text": "“那丫头鬼精得很。前儿我去南岸诊所撞见她，她右腕套着厚黑皮手套死活不肯摘，问起氯仿缺口句句滴水不漏。你说她究竟替哪边跑腿？”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm"
+    },
+    {
+      "node_id": "V02_S36_N019",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N020",
+      "text": "“鞋跟蹭灰、蜡封齐整、认得出波西米亚封蜡，全是旁证，搬上法庭一推就倒。没拿到经手砖拱巷的死物之前，光凭几桩巧合扣不住她。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S36_N020",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N021",
+      "text": "“没拿到死物也挡不住她会搅风浪。你想想看，这姑娘能在白教堂药铺、雷斯垂德府邸和咱们这间起居室之间来回穿针，胆子比寻常男人还大。咱们前脚上火车，她后脚就敢借着给克拉拉送缎带的由头，把伦敦那点漏子全撬松。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S36_N021",
+      "type": "action",
+      "next_node_id": "V02_S36_N022",
+      "text": "我的右手食指在椅背扶手上轻叩了三下，一下比一下快。桌上那小碟黑红火漆碎渣在煤气灯下泛着冷硬的暗光。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "mock"
+    },
+    {
+      "node_id": "V02_S36_N022",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_C2",
+      "text": "“她要真敢撬，倒省得我费神。就怕她滑得抓不住，趁咱们不在把尾巴全扫干净。放着不管，还是趁早动她？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_C2",
+      "type": "choice",
+      "prompt": "面对尚未掌握铁证却极度危险的梅格·凯恩，启程前你决定如何处置这颗棋子？",
+      "options": [
+        {
+          "choice_id": "V02_S36_C2_A",
+          "text": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_leave_watched",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023A",
+          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅"
+        },
+        {
+          "choice_id": "V02_S36_C2_B",
+          "text": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_lure_south",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023B",
+          "label": "放半截消息作饵，干脆诱她一同南下沼泽"
+        },
+        {
+          "choice_id": "V02_S36_C2_C",
+          "text": "临行断掉联系与药管，逼她背后的主子露面",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s36_meg_cut_clean_temp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S36_N023C",
+          "label": "临行断掉联系与药管，逼她背后的主子露面"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S36_N023A",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N024A",
+      "text": "“把她留在伦敦。荒原上地方太窄，把她引过去反倒容易打草惊蛇。小分队的维金斯机灵得很，叫他轮流守住白教堂药铺和雷斯垂德家后门，记下她每天见了谁、送了什么包裹、几点回屋。等咱们从德文郡回来，账本自然摆在桌上。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_N024A",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N025",
+      "text": "“我赞成把她按在伦敦。只是你得交代报童们远着点跟，别跟丢也别暴露，那姑娘警觉性太高。还有，别让雷斯垂德知道你在盯他家门口，免得老警长又闹脾气。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S36_N023B",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N024B",
+      "text": "“把她留在伦敦我睡不安稳。既然她手脚快、爱往漩涡里钻，不如放个德文郡急送药材的缺口出去。沼泽里没了伦敦那么多熟门熟路的暗巷，也没有老哈罗德兜底，她只要踩进来，每一步都得露在我的眼皮底下。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S36_N024B",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N025",
+      "text": "“你这是把狼放进自家院子里再关门抓。真要把她诱去达特穆尔，药箱里那支剩底的定制溶液更得锁死。到了荒原上，谁要是敢再在你的药里动手脚，我可不会像在贝克街这样客气。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S36_N023C",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N024C",
+      "text": "“既不放饵，也不白费人手。明早上车前叫赫德森太太回绝白教堂的一切送药单子。断了她的线头，她越慌越容易急着联系幕后东家。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S36_N024C",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N025",
+      "text": "“你能狠下心断了老哈罗德那边的药，倒是我最乐意听的一句话。趁这趟去德文郡好好睡几个整觉，别老靠奎宁压耳鸣。至于梅格那边，断就断得干干净净，别临出门又心软留个口子。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "firm"
+    },
+    {
+      "node_id": "V02_S36_N025",
+      "type": "action",
+      "next_node_id": "V02_S36_N026",
+      "text": "我起身把酒精灯盖灭，火苗嘶的一声缩进灯芯。接着分别找来两只贴了标签的马口铁扁盒，将砖拱巷焦酸布片压进蜡纸折好，把三块波西米亚黑红火漆碎渣连同瓷碟垫棉单独封存。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S36_N026",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N027",
+      "text": "“两只铁盒你替我分开装好了，焦酸布放进你的药箱暗格，这三块火漆碎渣放进我的马甲内袋。真要在站台被人碰了包，好歹还能留下一半底牌。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "detached"
+    },
+    {
+      "node_id": "V02_S36_N027",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N028",
+      "text": "“收好了。你那把左轮呢？我也替你擦过油了，子弹压了六发，放在床头抽屉最外边，明早出门前别忘带。火车上要是冷，把毛毯也搭在手臂上。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S36_N028",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N029",
+      "text": "“啰嗦。你的旧肩膀阴天疼，今晚早点歇着，别在火车上拖我后腿。窗闩我扣死过了，明早七点半喊你。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "detached"
+    },
+    {
+      "node_id": "V02_S36_N029",
+      "type": "dialogue",
+      "next_node_id": "V02_S36_N030",
+      "text": "“谁先睡还不一定呢。你也别盯那两张伦敦地图熬到天亮。桌上的热茶凉了，我顺手倒掉，明早咱们早点出发，去帕丁顿喝杯热咖啡。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "warm"
+    },
+    {
+      "node_id": "V02_S36_N030",
+      "type": "action",
+      "next_node_id": "V02_S36_N031",
+      "text": "卧室门轻轻合上，走廊里脚步声散去，起居室只剩壁炉炭块偶尔噼啪一声。那件深灰斗篷挂在门背铜钩上，衬布微微晃了一下。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "joan_indoor_hat_off",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S36_N031",
+      "type": "narration",
+      "next_node_id": "V02_S36_N032",
+      "text": "远处的教堂钟楼敲了十一点前的预备响，我吹熄了桌边的煤气灯，只留了一点壁炉的余烬。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S36_N032",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "明早九点十分，帕丁顿的列车一开，伦敦这摊子就彻底空出来了。二月初三换船之后，且看那丫头和莫里亚蒂谁先伸手撬第一扇门。睡几个钟头，天亮走人。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "charlotte_indoor_hat_off",
+      "expression_id": "cold"
+    }
+  ]
+}

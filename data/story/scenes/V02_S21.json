@@ -1,0 +1,1285 @@
+{
+  "scene_id": "V02_S21",
+  "title": "V02_S21｜四签名旧船图与未干的红墨水：221B 的暴风雪夜推理",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V02_S21_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1882年1月6日（星期五）20:55，贝克街221B二楼起居室。暴风雪夜，梅格·凯恩按约递交换装银灰锡盒的新配缓释烟丝，入室摘下深灰旧羊毛圆帽露暗赤铜长发，离室前复戴压严，全程扣严右腕黑羊皮长手套遮酸蚀旧疤；夏洛蒂与琼室内未戴帽。夏洛蒂在地毯摊开阿格拉号与极光号潮汐对照图、157号暗红火漆拓片（并对照诊所公报抄件里的同号黑蜡封残片）与克勒肯维尔巡逻缺口抄件，试探白教堂老哈罗德药房线，识破烟丝中的奎宁缓释配比出自梅格之手，限期1月7日上午10点前交出封箱凭据；琼因极光号名录与南岸诊所线牵连而反扣未干红墨水的《斯特兰德杂志》草稿。梅格稳住推理走向并对琼或烟丝分量落子，携暗手退入暴雪夜色。",
+  "location_id": "LOC_baker_street_221b",
+  "meta": {
+    "time": "1882年1月6日（星期五）20:00–20:55",
+    "location": "贝克街221B二楼起居室（室内）",
+    "location_id": "LOC_baker_street_221b",
+    "bg_asset_id": "BG_BAKER_STREET_221B_INTERIOR_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": "BGM_221b_snowstorm_deduction",
+    "hat_state_log": "梅格入室摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；夏洛蒂与琼在室内均未戴帽。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_21_01",
+      "term": "阿格拉号与极光号潮汐图",
+      "category": "document",
+      "unlock_node_id": "V02_S21_N003",
+      "status": "unlocked",
+      "protagonist_note": "地毯上摊着两张发黄的泰晤士河潮汐对照图，阿格拉号与极光号的吃水线被红铅笔连成了折线，旁边紧压着一五七号暗红火漆拓片。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_21_02",
+      "term": "《斯特兰德杂志》未干红墨水草稿",
+      "category": "evidence",
+      "unlock_node_id": "V02_S21_N006",
+      "status": "unlocked",
+      "protagonist_note": "琼写给全伦敦体面读者的连载草稿，页边几道红墨水改痕还没干透。她方才扫过地毯名录时肩头顿了一下，显然不想把脏局写进自己要签字的稿子里。"
+    },
+    {
+      "glossary_id": "GLOSS_V02_21_03",
+      "term": "新配缓释烟丝",
+      "category": "item",
+      "unlock_node_id": "V02_S21_M1",
+      "status": "unlocked",
+      "protagonist_note": "换了银灰锡盒装的新配缓释烟丝，里头拌着更匀的奎宁细末。只要锡盒的秤砣捏在我手里，贝克街二楼的门就永远得为我留一条缝。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S21_N001",
+      "type": "narration",
+      "text": "一八八二年一月六日，星期五，晚八点整。暴风雪扑打贝克街221B二楼窗格，壁炉煤块燃得旺，松木烟气与陈旧羊皮纸味漫满起居室。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S21_N002"
+    },
+    {
+      "node_id": "V02_S21_N002",
+      "type": "action",
+      "text": "赫德森太太替我拎走了滴水的旧油布伞。我反手带严起居室门，摘下深灰旧羊毛圆帽抖落雪沫，暗赤铜长发散在颈后。左手托着裹油纸的缓释烟丝锡盒，右腕黑羊皮长手套依然扣到袖口，把里面那道酸蚀旧疤捂得严严实实。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_N003"
+    },
+    {
+      "node_id": "V02_S21_N003",
+      "type": "action",
+      "text": "夏洛蒂没戴帽，散着黑发蹲在壁炉前的波斯地毯上。两张发黄的泰晤士河潮汐对照图摊满地面，阿格拉号与极光号的吃水线被红铅笔连成折线。放大镜旁边压着一五七号暗红火漆拓片，边角正对准克勒肯维尔巡逻缺口的抄件。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused",
+      "next_node_id": "V02_S21_N004"
+    },
+    {
+      "node_id": "V02_S21_N004",
+      "type": "dialogue",
+      "text": "“红头发的，别杵在门垫边挡风。靴底沾的是贝克街的雪，不是南岸煤泥。东西搁茶几上。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S21_N005"
+    },
+    {
+      "node_id": "V02_S21_N005",
+      "type": "dialogue",
+      "text": "“这么大的雪，我原以为今晚不会有人来敲门。凯恩小姐，外套若湿透了就挂门后架子上，别把水珠甩到夏洛蒂的船图上。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_N006"
+    },
+    {
+      "node_id": "V02_S21_N006",
+      "type": "action",
+      "text": "琼同样没戴帽，坐在窗边书桌前搁下蘸水笔。她面前摊着《斯特兰德杂志》的新一期手稿，页边几道红墨水改痕还没干透。她抬眼扫过地毯上紧挨着南岸诊所抄件的极光号名录，肩头顿了一下，很快把蘸水笔摆正进笔槽。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous",
+      "next_node_id": "V02_S21_N007"
+    },
+    {
+      "node_id": "V02_S21_N007",
+      "type": "dialogue",
+      "text": "“楼下擦过三遍靴底了，华生医生。福尔摩斯小姐，新配的烟丝放茶几边，您先过目？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S21_N008"
+    },
+    {
+      "node_id": "V02_S21_N008",
+      "type": "dialogue",
+      "text": "“烟盒先别急着打开。你看地毯上这条红线：十一月三日夜里，克勒肯维尔砖拱巷巡逻空了二十分钟；十二月二十六日我在六号码头摸回半片一五七号暗红碎火漆，警场抄来的南岸诊所公报里又记着，平安夜次日送去一个吸了过量氯仿的驳船工，衣袋里掉出同号黑蜡封残片。再看阿格拉号与极光号的潮汐表，两艘船三次夜间靠岸，白教堂老哈罗德药房的进货单次次都对得上号。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing",
+      "next_node_id": "V02_S21_N009"
+    },
+    {
+      "node_id": "V02_S21_N009",
+      "type": "dialogue",
+      "text": "“凯恩小姐，你在老哈罗德屋檐下跑腿，说句实话，他后巷货仓到底还替哪条驳船留着灯？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S21_N010"
+    },
+    {
+      "node_id": "V02_S21_N010",
+      "type": "dialogue",
+      "text": "“夏洛蒂，你先把红铅笔放下，人家刚冒雪赶过来，手还冻着呢。再说了，南岸那份诊所公报抄件上没提药房名字，光靠潮汐时刻表，苏格兰场可不会替你开搜查令。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S21_N011"
+    },
+    {
+      "node_id": "V02_S21_N011",
+      "type": "thought",
+      "text": "夏洛蒂手里的物证全是真的，偏偏还没摸到礼拜三夜里驳船暗箱那一节。琼嘴上替我挡了半句，余光却往极光号名录角落飘了两次，袖口压住了那张未干红墨水的新稿。今夜这步棋，得先稳住地毯上这位大侦探。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_C1"
+    },
+    {
+      "node_id": "V02_S21_C1_A1",
+      "type": "dialogue",
+      "text": "“福尔摩斯小姐，您这眼光可真吓人。不过老哈罗德胆子小得很，顶多收点码头中间人甩下来的碎料。真要查谁把货压上夜间驳船，您倒不如盯着东区几家做香料倒手的经纪铺，他们库房门口的红漆戳子可比药房勤快多了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S21_C1_A2"
+    },
+    {
+      "node_id": "V02_S21_C1_A2",
+      "type": "dialogue",
+      "text": "“香料经纪铺？你倒热心，顺嘴就把我的视线往东区码头推了半英里。红头发的，一个卖药学徒连经纪铺门口的火漆印色都记得这么清楚，你平时送药，眼睛全盯着人家货箱缝儿呢。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V02_S21_C1_A3"
+    },
+    {
+      "node_id": "V02_S21_C1_A3",
+      "type": "dialogue",
+      "text": "“穷人走在街上总得记牢哪家欠账、哪家养恶犬，省得摸黑撞进货栈平白挨上一棍。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S21_M1"
+    },
+    {
+      "node_id": "V02_S21_C1_B1",
+      "type": "dialogue",
+      "text": "“您这张图画得挺细致，可漏了一件小事。极光号吃水浅，按常理该等高潮过后才往南岸旧船坞靠，偏偏上回落潮早了半小时，船影却还贴在仓库灯笼底下。要说有人借雾气卸私货，单查白教堂药房可抓不到现行。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S21_C1_B2"
+    },
+    {
+      "node_id": "V02_S21_C1_B2",
+      "type": "dialogue",
+      "text": "“落潮早了半小时？好极了。我当苏格兰场抄错潮表，原来是船主故意卡了个没人盯的死角。琼，铅笔递我，重量南岸旧船坞锚位。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused",
+      "next_node_id": "V02_S21_C1_B3"
+    },
+    {
+      "node_id": "V02_S21_C1_B3",
+      "type": "dialogue",
+      "text": "“铅笔在这儿。凯恩小姐，连泰晤士河的落潮时刻都记得这么牢，你平时送货倒比港务局的书记还细心。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict",
+      "next_node_id": "V02_S21_M1"
+    },
+    {
+      "node_id": "V02_S21_C1_C1",
+      "type": "dialogue",
+      "text": "“您问船？我连伦敦桥东头还是西头都常走岔呢。老哈罗德叫我提盒就提盒，他后巷停着马车还是驳船，我哪敢多瞅一眼。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S21_C1_C2"
+    },
+    {
+      "node_id": "V02_S21_C1_C2",
+      "type": "dialogue",
+      "text": "“少装蒜。你包油纸的折痕里夹着新碾的奎宁细末，靴沿还带着南岸煤焦油的腥味。拿几便士跑腿钱的丫头，可不会大雪夜绕去河边沾一身船底味再爬上贝克街。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S21_C1_C3"
+    },
+    {
+      "node_id": "V02_S21_C1_C3",
+      "type": "dialogue",
+      "text": "“路滑嘛，在河边捷径摔了一跤，总不能耽误您抽新烟的时间。您鼻子这么灵，连我裤脚沾了哪家炉灰都闻得出，我还能瞒着您什么呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S21_M1"
+    },
+    {
+      "node_id": "V02_S21_M1",
+      "type": "action",
+      "text": "夏洛蒂站起身，走过来掀开茶几上的油纸。银灰锡盒一打开，一股微苦辛辣的烟草气散在暖空气里。她用指腹捻了极少一点放在舌尖尝过，敲在椅背上的右手食指停了停，抬眼冷冷看我。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing",
+      "next_node_id": "V02_S21_M2"
+    },
+    {
+      "node_id": "V02_S21_M2",
+      "type": "dialogue",
+      "text": "“换了锡盒装的新配缓释烟丝，苦味压得干净，颗粒也比上回匀得多。老哈罗德手抖得连天平砝码都夹不稳，配不出这种准头。行，你不认我也先不逼你。明天上午十点前，把这批药材的封箱凭据拿来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S21_M3"
+    },
+    {
+      "node_id": "V02_S21_M3",
+      "type": "action",
+      "text": "琼起身去提炉边的茶壶，路过地毯时余光又扫到极光号名录旁连着的南岸诊所抄件。她手指僵了半拍，折回书桌迅速将那页未干红墨水的《斯特兰德杂志》草稿反扣过来，右手隔着羊毛开衫按住左肩旧伤。",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned",
+      "next_node_id": "V02_S21_M4"
+    },
+    {
+      "node_id": "V02_S21_M4",
+      "type": "dialogue",
+      "text": "“茶倒好了，暖暖手。袖口勒得这么紧，阴雪天里冻疮化脓可别找我拆线。南岸和白教堂那摊浑水太深，你一个十九岁的姑娘，真不该替老哈罗德背这些来路不明的锡盒。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired",
+      "next_node_id": "V02_S21_C2"
+    },
+    {
+      "node_id": "V02_S21_C2_A1",
+      "type": "dialogue",
+      "text": "“华生医生，茶烫着呢，小心沾脏袖口。我顺嘴提醒一句，您那篇新稿子，里头要是碰了极光号几个字，送报馆前最好先刮干净。有人盯船单比盯苏格兰场还紧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_C2_A2"
+    },
+    {
+      "node_id": "V02_S21_C2_A2",
+      "type": "dialogue",
+      "text": "“你……你这话什么意思？我写的是体面杂志上的探案故事，该删什么、该留什么，用不着一个送药的丫头来教。茶喝完了就放桌上，外头雪越下越紧了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous",
+      "next_node_id": "V02_S21_C2_A3"
+    },
+    {
+      "node_id": "V02_S21_C2_A3",
+      "type": "dialogue",
+      "text": "“行，算我多嘴。医生您心地好，落笔前多留个神。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S21_M5"
+    },
+    {
+      "node_id": "V02_S21_C2_B1",
+      "type": "dialogue",
+      "text": "“华生医生，您这《斯特兰德杂志》的新稿子真抢眼呀。我刚才进门扫了两眼，字迹端正得像打印出来的，全伦敦太太小姐肯定爱看。就是页边红墨水还没干，可别让雪风吹花了体面句子。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S21_C2_B2"
+    },
+    {
+      "node_id": "V02_S21_C2_B2",
+      "type": "dialogue",
+      "text": "“那是刚校完的几处错字。读者花钱买杂志，看的是案子体面收场。凯恩小姐，你倒很留意我的书桌。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict",
+      "next_node_id": "V02_S21_C2_B3"
+    },
+    {
+      "node_id": "V02_S21_C2_B3",
+      "type": "dialogue",
+      "text": "“谁让医生写得干净呢。印成铅字就不怕漏风了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S21_M5"
+    },
+    {
+      "node_id": "V02_S21_C2_C1",
+      "type": "dialogue",
+      "text": "“忘了告诉福尔摩斯小姐，这盒里只有平时一半的分量。雪封了南岸码头，纯料运不过来，剩的那半盒我得先攒着。下回您想要新的，得早点差人来白教堂递话。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S21_C2_C2"
+    },
+    {
+      "node_id": "V02_S21_C2_C2",
+      "type": "dialogue",
+      "text": "“一半？你倒是会挑时候卡我的喉咙。行啊，凯恩小姐，账我先给你记着。下回再敢拿缺秤的锡盒来敷衍我，我就亲自去老哈罗德后巷翻箱倒柜，看看纯料究竟藏在哪块地砖底下。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S21_C2_C3"
+    },
+    {
+      "node_id": "V02_S21_C2_C3",
+      "type": "dialogue",
+      "text": "“一半已经足够了，夏洛蒂。今晚把这一半也锁进抽屉里，你的脉搏再经不起折腾了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_M5"
+    },
+    {
+      "node_id": "V02_S21_M5",
+      "type": "dialogue",
+      "text": "“行了，烟丝账清了。回去告诉老哈罗德，雪一停，南岸旧船坞和一五七号火漆的事还没完。下次来，把鞋底煤泥擦干净。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S21_M6"
+    },
+    {
+      "node_id": "V02_S21_M6",
+      "type": "dialogue",
+      "text": "“下楼小心结冰。记得抽空给右腕敷点温药膏，别总咬牙硬扛着。走吧，凯恩小姐，我就不送你到巷口了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned",
+      "next_node_id": "V02_S21_M7"
+    },
+    {
+      "node_id": "V02_S21_M7",
+      "type": "dialogue",
+      "text": "“谢啦，华生医生，也谢福尔摩斯小姐的茶。雪大了，我先走一步。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S21_N012"
+    },
+    {
+      "node_id": "V02_S21_N012",
+      "type": "action",
+      "text": "我拉开门前重新戴稳深灰旧羊毛圆帽，把暗赤铜长发一丝不漏地压进帽沿里，低头检查一遍右腕黑羊皮长手套的纽扣，确认遮严旧疤，才转身踏上木楼梯。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S21_N013"
+    },
+    {
+      "node_id": "V02_S21_N013",
+      "type": "narration",
+      "text": "八点五十五分，厚雪压静贝克街石板路。二楼窗后灯火未灭，红铅笔圈出的潮汐线与未干红墨水仍搁在同一间屋子里。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S21_N014"
+    },
+    {
+      "node_id": "V02_S21_N014",
+      "type": "thought",
+      "text": "二楼灯还亮着。锡盒压在茶几边——这场暴风雪一停，先耐不住性子的不会是我。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S21_C1",
+      "prompt": "夏洛蒂把火漆拓片与巡逻缺口排成一线，正顺藤摸瓜逼向白教堂老哈罗德药房。我该怎么接话：",
+      "options": [
+        {
+          "choice_id": "V02_S21_C1_OPT1",
+          "text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_nudge_charlotte_east",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_A1"
+        },
+        {
+          "choice_id": "V02_S21_C1_OPT2",
+          "text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_feed_aurora_tide_gap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_B1"
+        },
+        {
+          "choice_id": "V02_S21_C1_OPT3",
+          "text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_play_dumb_errand_girl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S21_C2",
+      "prompt": "夏洛蒂已认出这批烟丝经我亲手调配，琼又正对着反扣的杂志稿心神不宁。交付烟盒收尾前，我该怎么落这最后一子：",
+      "options": [
+        {
+          "choice_id": "V02_S21_C2_OPT1",
+          "text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_slip_joan_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_A1"
+        },
+        {
+          "choice_id": "V02_S21_C2_OPT2",
+          "text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_praise_strand_draft",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_B1"
+        },
+        {
+          "choice_id": "V02_S21_C2_OPT3",
+          "text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_leave_opium_tin_short",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S21_N001",
+      "type": "narration",
+      "next_node_id": "V02_S21_N002",
+      "text": "一八八二年一月六日，星期五，晚八点整。暴风雪扑打贝克街221B二楼窗格，壁炉煤块燃得旺，松木烟气与陈旧羊皮纸味漫满起居室。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S21_N002",
+      "type": "action",
+      "next_node_id": "V02_S21_N003",
+      "text": "赫德森太太替我拎走了滴水的旧油布伞。我反手带严起居室门，摘下深灰旧羊毛圆帽抖落雪沫，暗赤铜长发散在颈后。左手托着裹油纸的缓释烟丝锡盒，右腕黑羊皮长手套依然扣到袖口，把里面那道酸蚀旧疤捂得严严实实。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_N003",
+      "type": "action",
+      "next_node_id": "V02_S21_N004",
+      "text": "夏洛蒂没戴帽，散着黑发蹲在壁炉前的波斯地毯上。两张发黄的泰晤士河潮汐对照图摊满地面，阿格拉号与极光号的吃水线被红铅笔连成折线。放大镜旁边压着一五七号暗红火漆拓片，边角正对准克勒肯维尔巡逻缺口的抄件。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S21_N004",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N005",
+      "text": "“红头发的，别杵在门垫边挡风。靴底沾的是贝克街的雪，不是南岸煤泥。东西搁茶几上。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S21_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N006",
+      "text": "“这么大的雪，我原以为今晚不会有人来敲门。凯恩小姐，外套若湿透了就挂门后架子上，别把水珠甩到夏洛蒂的船图上。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_N006",
+      "type": "action",
+      "next_node_id": "V02_S21_N007",
+      "text": "琼同样没戴帽，坐在窗边书桌前搁下蘸水笔。她面前摊着《斯特兰德杂志》的新一期手稿，页边几道红墨水改痕还没干透。她抬眼扫过地毯上紧挨着南岸诊所抄件的极光号名录，肩头顿了一下，很快把蘸水笔摆正进笔槽。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V02_S21_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N008",
+      "text": "“楼下擦过三遍靴底了，华生医生。福尔摩斯小姐，新配的烟丝放茶几边，您先过目？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S21_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N009",
+      "text": "“烟盒先别急着打开。你看地毯上这条红线：十一月三日夜里，克勒肯维尔砖拱巷巡逻空了二十分钟；十二月二十六日我在六号码头摸回半片一五七号暗红碎火漆，警场抄来的南岸诊所公报里又记着，平安夜次日送去一个吸了过量氯仿的驳船工，衣袋里掉出同号黑蜡封残片。再看阿格拉号与极光号的潮汐表，两艘船三次夜间靠岸，白教堂老哈罗德药房的进货单次次都对得上号。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing"
+    },
+    {
+      "node_id": "V02_S21_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N010",
+      "text": "“凯恩小姐，你在老哈罗德屋檐下跑腿，说句实话，他后巷货仓到底还替哪条驳船留着灯？”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S21_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N011",
+      "text": "“夏洛蒂，你先把红铅笔放下，人家刚冒雪赶过来，手还冻着呢。再说了，南岸那份诊所公报抄件上没提药房名字，光靠潮汐时刻表，苏格兰场可不会替你开搜查令。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S21_N011",
+      "type": "thought",
+      "next_node_id": "V02_S21_C1",
+      "text": "夏洛蒂手里的物证全是真的，偏偏还没摸到礼拜三夜里驳船暗箱那一节。琼嘴上替我挡了半句，余光却往极光号名录角落飘了两次，袖口压住了那张未干红墨水的新稿。今夜这步棋，得先稳住地毯上这位大侦探。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂把火漆拓片与巡逻缺口排成一线，正顺藤摸瓜逼向白教堂老哈罗德药房。我该怎么接话：",
+      "options": [
+        {
+          "choice_id": "V02_S21_C1_OPT1",
+          "text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_nudge_charlotte_east",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_A1"
+        },
+        {
+          "choice_id": "V02_S21_C1_OPT2",
+          "text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_feed_aurora_tide_gap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_B1"
+        },
+        {
+          "choice_id": "V02_S21_C1_OPT3",
+          "text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c1_play_dumb_errand_girl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S21_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_A2",
+      "text": "“福尔摩斯小姐，您这眼光可真吓人。不过老哈罗德胆子小得很，顶多收点码头中间人甩下来的碎料。真要查谁把货压上夜间驳船，您倒不如盯着东区几家做香料倒手的经纪铺，他们库房门口的红漆戳子可比药房勤快多了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S21_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_A3",
+      "text": "“香料经纪铺？你倒热心，顺嘴就把我的视线往东区码头推了半英里。红头发的，一个卖药学徒连经纪铺门口的火漆印色都记得这么清楚，你平时送药，眼睛全盯着人家货箱缝儿呢。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S21_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M1",
+      "text": "“穷人走在街上总得记牢哪家欠账、哪家养恶犬，省得摸黑撞进货栈平白挨上一棍。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S21_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_B2",
+      "text": "“您这张图画得挺细致，可漏了一件小事。极光号吃水浅，按常理该等高潮过后才往南岸旧船坞靠，偏偏上回落潮早了半小时，船影却还贴在仓库灯笼底下。要说有人借雾气卸私货，单查白教堂药房可抓不到现行。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S21_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_B3",
+      "text": "“落潮早了半小时？好极了。我当苏格兰场抄错潮表，原来是船主故意卡了个没人盯的死角。琼，铅笔递我，重量南岸旧船坞锚位。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "focused"
+    },
+    {
+      "node_id": "V02_S21_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M1",
+      "text": "“铅笔在这儿。凯恩小姐，连泰晤士河的落潮时刻都记得这么牢，你平时送货倒比港务局的书记还细心。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S21_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_C2",
+      "text": "“您问船？我连伦敦桥东头还是西头都常走岔呢。老哈罗德叫我提盒就提盒，他后巷停着马车还是驳船，我哪敢多瞅一眼。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S21_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C1_C3",
+      "text": "“少装蒜。你包油纸的折痕里夹着新碾的奎宁细末，靴沿还带着南岸煤焦油的腥味。拿几便士跑腿钱的丫头，可不会大雪夜绕去河边沾一身船底味再爬上贝克街。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S21_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M1",
+      "text": "“路滑嘛，在河边捷径摔了一跤，总不能耽误您抽新烟的时间。您鼻子这么灵，连我裤脚沾了哪家炉灰都闻得出，我还能瞒着您什么呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S21_M1",
+      "type": "action",
+      "next_node_id": "V02_S21_M2",
+      "text": "夏洛蒂站起身，走过来掀开茶几上的油纸。银灰锡盒一打开，一股微苦辛辣的烟草气散在暖空气里。她用指腹捻了极少一点放在舌尖尝过，敲在椅背上的右手食指停了停，抬眼冷冷看我。",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "probing"
+    },
+    {
+      "node_id": "V02_S21_M2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M3",
+      "text": "“换了锡盒装的新配缓释烟丝，苦味压得干净，颗粒也比上回匀得多。老哈罗德手抖得连天平砝码都夹不稳，配不出这种准头。行，你不认我也先不逼你。明天上午十点前，把这批药材的封箱凭据拿来。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S21_M3",
+      "type": "action",
+      "next_node_id": "V02_S21_M4",
+      "text": "琼起身去提炉边的茶壶，路过地毯时余光又扫到极光号名录旁连着的南岸诊所抄件。她手指僵了半拍，折回书桌迅速将那页未干红墨水的《斯特兰德杂志》草稿反扣过来，右手隔着羊毛开衫按住左肩旧伤。",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned"
+    },
+    {
+      "node_id": "V02_S21_M4",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2",
+      "text": "“茶倒好了，暖暖手。袖口勒得这么紧，阴雪天里冻疮化脓可别找我拆线。南岸和白教堂那摊浑水太深，你一个十九岁的姑娘，真不该替老哈罗德背这些来路不明的锡盒。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S21_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂已认出这批烟丝经我亲手调配，琼又正对着反扣的杂志稿心神不宁。交付烟盒收尾前，我该怎么落这最后一子：",
+      "options": [
+        {
+          "choice_id": "V02_S21_C2_OPT1",
+          "text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_slip_joan_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_A1"
+        },
+        {
+          "choice_id": "V02_S21_C2_OPT2",
+          "text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_praise_strand_draft",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_B1"
+        },
+        {
+          "choice_id": "V02_S21_C2_OPT3",
+          "text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s21_c2_leave_opium_tin_short",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S21_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S21_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_A2",
+      "text": "“华生医生，茶烫着呢，小心沾脏袖口。我顺嘴提醒一句，您那篇新稿子，里头要是碰了极光号几个字，送报馆前最好先刮干净。有人盯船单比盯苏格兰场还紧。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_A3",
+      "text": "“你……你这话什么意思？我写的是体面杂志上的探案故事，该删什么、该留什么，用不着一个送药的丫头来教。茶喝完了就放桌上，外头雪越下越紧了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V02_S21_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M5",
+      "text": "“行，算我多嘴。医生您心地好，落笔前多留个神。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S21_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_B2",
+      "text": "“华生医生，您这《斯特兰德杂志》的新稿子真抢眼呀。我刚才进门扫了两眼，字迹端正得像打印出来的，全伦敦太太小姐肯定爱看。就是页边红墨水还没干，可别让雪风吹花了体面句子。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S21_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_B3",
+      "text": "“那是刚校完的几处错字。读者花钱买杂志，看的是案子体面收场。凯恩小姐，你倒很留意我的书桌。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "strict"
+    },
+    {
+      "node_id": "V02_S21_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M5",
+      "text": "“谁让医生写得干净呢。印成铅字就不怕漏风了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S21_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_C2",
+      "text": "“忘了告诉福尔摩斯小姐，这盒里只有平时一半的分量。雪封了南岸码头，纯料运不过来，剩的那半盒我得先攒着。下回您想要新的，得早点差人来白教堂递话。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S21_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_C2_C3",
+      "text": "“一半？你倒是会挑时候卡我的喉咙。行啊，凯恩小姐，账我先给你记着。下回再敢拿缺秤的锡盒来敷衍我，我就亲自去老哈罗德后巷翻箱倒柜，看看纯料究竟藏在哪块地砖底下。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S21_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M5",
+      "text": "“一半已经足够了，夏洛蒂。今晚把这一半也锁进抽屉里，你的脉搏再经不起折腾了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_M5",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M6",
+      "text": "“行了，烟丝账清了。回去告诉老哈罗德，雪一停，南岸旧船坞和一五七号火漆的事还没完。下次来，把鞋底煤泥擦干净。”",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S21_M6",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_M7",
+      "text": "“下楼小心结冰。记得抽空给右腕敷点温药膏，别总咬牙硬扛着。走吧，凯恩小姐，我就不送你到巷口了。”",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·H·华生",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "baker_street_unhatted",
+      "expression_id": "concerned"
+    },
+    {
+      "node_id": "V02_S21_M7",
+      "type": "dialogue",
+      "next_node_id": "V02_S21_N012",
+      "text": "“谢啦，华生医生，也谢福尔摩斯小姐的茶。雪大了，我先走一步。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "east_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S21_N012",
+      "type": "action",
+      "next_node_id": "V02_S21_N013",
+      "text": "我拉开门前重新戴稳深灰旧羊毛圆帽，把暗赤铜长发一丝不漏地压进帽沿里，低头检查一遍右腕黑羊皮长手套的纽扣，确认遮严旧疤，才转身踏上木楼梯。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S21_N013",
+      "type": "narration",
+      "next_node_id": "V02_S21_N014",
+      "text": "八点五十五分，厚雪压静贝克街石板路。二楼窗后灯火未灭，红铅笔圈出的潮汐线与未干红墨水仍搁在同一间屋子里。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S21_N014",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "二楼灯还亮着。锡盒压在茶几边——这场暴风雪一停，先耐不住性子的不会是我。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "east_end_hatted_petite",
+      "expression_id": "calm"
+    }
+  ]
+}

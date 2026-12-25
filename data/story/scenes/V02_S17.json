@@ -1,0 +1,1420 @@
+{
+  "scene_id": "V02_S17",
+  "title": "V02_S17｜黑檀算盘与雪夜回执：莫里亚蒂沙龙的第二次验货",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V02_S17_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月28日（星期三）20:35，梅费尔区莫里亚蒂数学沙龙内室。梅格·凯恩以西区「阿什沃斯小姐」假面赴约，入室摘下黑丝绒面纱女帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤；朱迪丝·莫里亚蒂与伊芙琳·万斯在室内均未戴帽（礼帽搁乌木帽架）。梅格顶住朱迪丝对极光号核销回执两天落差（12月23日至25日）的冷压试探及万斯暗账审视，稳住气场通过复核，拿到雪松蜡纹硬纸凭据与回报承诺，离席出门前复戴黑丝绒面纱女帽压严红发。",
+  "location_id": "LOC_moriarty_salon_inner",
+  "meta": {
+    "time": "1881年12月28日（星期三）19:40–20:35",
+    "location": "梅费尔区莫里亚蒂数学沙龙内室（室内）",
+    "location_id": "LOC_moriarty_salon_inner",
+    "bg_asset_id": "BG_MORIARTY_SALON_INNER_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_npc_vance"
+    ],
+    "bgm_id": "BGM_moriarty_salon_abacus",
+    "hat_state_log": "梅格以西区「阿什沃斯小姐」假面赴约，入室后摘下黑丝绒面纱女帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，离席出门前复戴黑丝绒面纱女帽压严红发；朱迪丝与伊芙琳·万斯在室内均未戴帽（礼帽搁乌木帽架）。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_S17_01",
+      "term": "黑檀算盘",
+      "unlock_node_id": "V02_S17_N004",
+      "status": "unlocked",
+      "protagonist_note": "朱迪丝书桌上那把乌黑发亮的算盘，拨落两颗珠子就能敲定一条驳船的生死。她习惯听着算珠响核对收益曲线，丝毫误差都瞒不过她的耳朵。",
+      "category": "item"
+    },
+    {
+      "glossary_id": "GLOSS_V02_S17_02",
+      "term": "铁胆墨水账本",
+      "unlock_node_id": "V02_S17_N007",
+      "status": "unlocked",
+      "protagonist_note": "万斯寸步不离的暗账底册，记满南岸货仓和外围信使的往来。一旦落进白厅手里，整座梅费尔沙龙都得翻个底朝天。",
+      "category": "document"
+    },
+    {
+      "glossary_id": "GLOSS_V02_S17_03",
+      "term": "南岸氯仿缺口",
+      "unlock_node_id": "V02_S17_N012",
+      "status": "unlocked",
+      "protagonist_note": "南岸货仓周转短账批次里，三号驳船少了两箱氯仿；加上极光号核销回执多延出两天落差（二十三日至二十五日），把沙龙的收益曲线拉出了一个扎眼的折角。",
+      "category": "clue"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S17_N001",
+      "type": "narration",
+      "text": "一八八一年十二月二十八日，星期三，晚上七点四十分。梅费尔区飘着细雪，莫里亚蒂沙龙内室炭火烧得安静，街灯隔着厚绒帘只透出一线昏白。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S17_N002"
+    },
+    {
+      "node_id": "V02_S17_N002",
+      "type": "action",
+      "text": "我反手带严雕花橡木门，瞥见门边乌木帽架上已并排搁着两顶女士礼帽。站到地毯边缘，我才抬手摘下黑丝绒面纱女帽，将暗赤铜长发松松拢回肩后，黑羊皮长手套依旧扣严右腕。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N003"
+    },
+    {
+      "node_id": "V02_S17_N003",
+      "type": "dialogue",
+      "text": "“帽檐带雪，搁门边铜托盘上。别踩脏地毯。今晚核圣诞前的回执，客套话省了。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_N004"
+    },
+    {
+      "node_id": "V02_S17_N004",
+      "type": "action",
+      "text": "朱迪丝未戴礼帽，深色长发规整挽在颈后。她坐在宽大的红木书桌后，面前摆着一只黑檀算盘，细长手指轻轻拨落两颗算珠，清脆木响落进安静的屋子。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed",
+      "next_node_id": "V02_S17_N005"
+    },
+    {
+      "node_id": "V02_S17_N005",
+      "type": "dialogue",
+      "text": "“坐吧，阿什沃斯小姐。茶刚沏好，稍微晾一晾再喝。外头雪大，您从西区绕过来，裙摆倒是没沾多少泥。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N006"
+    },
+    {
+      "node_id": "V02_S17_N006",
+      "type": "dialogue",
+      "text": "“谢教授体恤。马车停在转角，没叫车夫记门牌。茶我先放着吧，万斯小姐一直盯着我袖口，我怕手抖洒在您的地毯上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S17_N007"
+    },
+    {
+      "node_id": "V02_S17_N007",
+      "type": "dialogue",
+      "text": "“你刚从白教堂抄完单子过来，袖口还带着铁胆墨水味。这本暗账摊在这儿，每一页都得对得起实打实的金镑。凯恩小姐，少拿西区茶馆那套应付我。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_N008"
+    },
+    {
+      "node_id": "V02_S17_N008",
+      "type": "dialogue",
+      "text": "“万斯小姐好记性。教授刚叫我阿什沃斯小姐，您转眼就把我打回白教堂了。行吧，怎么算，听两位吩咐。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S17_N009"
+    },
+    {
+      "node_id": "V02_S17_N009",
+      "type": "dialogue",
+      "text": "“极光号那份假关税核销单，二十二日晚便按期塞进了苏格兰场的流转袋，赶在圣诞前夜六点的死线前封走了。雷斯垂德今早没再翻六号码头，第一关不算拖沓。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N010"
+    },
+    {
+      "node_id": "V02_S17_N010",
+      "type": "dialogue",
+      "text": "“托教授的福。那晚邮袋封口之前，我可是绕着雾气走了三条巷子，连鞋底都快冻透了。听起来南岸货仓的风波已经压下去了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "polite",
+      "next_node_id": "V02_S17_N011"
+    },
+    {
+      "node_id": "V02_S17_N011",
+      "type": "action",
+      "text": "朱迪丝合上手边的吸墨纸，把一张画满折线的收益曲线纸推到桌沿，又拿蓝黑铁胆墨水笔的笔尾，轻轻敲了一下十二月二十三日那一格。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S17_N012"
+    },
+    {
+      "node_id": "V02_S17_N012",
+      "type": "dialogue",
+      "text": "“压下去了，可曲线多出一个折角。南岸货仓周转这批，三号驳船少了两箱氯仿，我准许账面顺延一天平账。可外围暗桩从税关复核单抄回来的回执副条，进仓日期竟写成了二十五日清晨。两天落差，够把南岸周转率拉偏半成。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold",
+      "next_node_id": "V02_S17_N013"
+    },
+    {
+      "node_id": "V02_S17_N013",
+      "type": "dialogue",
+      "text": "“圣诞日清晨码头没有早班验货官，那是死档。教授准你替沙龙外围补这笔数，不是让你往里头塞假日期糊弄人。说吧，谁改的？”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S17_N014"
+    },
+    {
+      "node_id": "V02_S17_N014",
+      "type": "thought",
+      "text": "好毒的眼睛。二十二日晚在雷宅调包时，我顺手让克拉拉把骑缝日期多往后挪了两天，原想避开早班抽检，没想到这只黑檀算盘这么敏锐。她俩没叫莫兰堵门，说明还没打算撕破脸，只等着看我怎么圆过去。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_C1"
+    },
+    {
+      "node_id": "V02_S17_C1_A1",
+      "type": "dialogue",
+      "text": "“您先别动气，教授。那晚六号码头的文书喝多了劣质杜松子，把二十三日和二十四日的卸货签条全塞进了废纸篓。值班房早锁了门，我只能借圣诞清晨的空档把尾数压过去，总比叫警署瞧见一张白条强。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V02_S17_C1_A2"
+    },
+    {
+      "node_id": "V02_S17_C1_A2",
+      "type": "dialogue",
+      "text": "“醉酒误期？那名文书上个月才领过双倍封口钱。我会派人去南岸查他的酒账，若是撒谎，明天他就不用再碰码头的印章了。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_C1_A3"
+    },
+    {
+      "node_id": "V02_S17_C1_A3",
+      "type": "dialogue",
+      "text": "“推给醉汉倒省事，也挑不出大错。可往后你的回执里不准再出现别人的失误。既然拿了这份差事，码头文书醉死在沟里，你也得把数给我填平。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed",
+      "next_node_id": "V02_S17_M1"
+    },
+    {
+      "node_id": "V02_S17_C1_B1",
+      "type": "dialogue",
+      "text": "“瞒不过教授，是我自己挪了两天。圣诞前夜苏格兰场忙着清点流转袋，白厅电报员也盯着前一日急件。把日期挪进没人值班的圣诞清晨，他们回头翻查也找不到当天盖章的经手人。我怕死，想多垫一层缓冲。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S17_C1_B2"
+    },
+    {
+      "node_id": "V02_S17_C1_B2",
+      "type": "dialogue",
+      "text": "“怕死的人倒挺会算概率。你这一挪，确实躲开了电报局的交叉抽检，不过也让我这边的曲线多算了两遍。下次要垫缓冲，先递条子给伊芙琳报备。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V02_S17_C1_B3"
+    },
+    {
+      "node_id": "V02_S17_C1_B3",
+      "type": "dialogue",
+      "text": "“私自改期就是越权。账本上我给你记一笔黄标，下回别再自作主张。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_M1"
+    },
+    {
+      "node_id": "V02_S17_C1_C1",
+      "type": "dialogue",
+      "text": "“万斯小姐先别急着扣帽子。流转袋封口火漆是我照原样压严的，里头没动过日期栏。您手里这本抄录册是从沙龙外围信使那儿收来的吧？先翻翻自家暗桩的草稿，看是谁把二十三看成了二十五。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S17_C1_C2"
+    },
+    {
+      "node_id": "V02_S17_C1_C2",
+      "type": "dialogue",
+      "text": "“三年里，我的抄录员没把三和五写混过一次。凯恩小姐，推卸挺顺口，可惜在这本账面前没用。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "angry",
+      "next_node_id": "V02_S17_C1_C3"
+    },
+    {
+      "node_id": "V02_S17_C1_C3",
+      "type": "dialogue",
+      "text": "“好了，伊芙琳，不必动气。她敢当面质疑抄本，至少说明脑子还没被外面的大雪冻僵。那份外围原稿明早你再核一遍，省得叫外人看了笑话。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_M1"
+    },
+    {
+      "node_id": "V02_S17_M1",
+      "type": "action",
+      "text": "朱迪丝将黑檀算盘横推半掌，指尖搭上胸前暗银怀表链的搭扣，没有合盖，只安静地抬眼审视着我。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_M2"
+    },
+    {
+      "node_id": "V02_S17_M2",
+      "type": "dialogue",
+      "text": "“东区攒出来的机灵，应付雷斯垂德凑合，在我这儿收起来。两箱氯仿怎么平，我不问手段，只看账面稳不稳。听话的筹码伦敦多得是，能替我修正误差的，才配进这间屋子。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold",
+      "next_node_id": "V02_S17_M3"
+    },
+    {
+      "node_id": "V02_S17_M3",
+      "type": "dialogue",
+      "text": "“这么说，今晚这关算过了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "playful",
+      "next_node_id": "V02_S17_M4"
+    },
+    {
+      "node_id": "V02_S17_M4",
+      "type": "dialogue",
+      "text": "“小姐，让她碰南岸内账太冒险了。苏格兰场的袋子她经手过，氯仿亏空她也摸到了边，万一两头卖消息……”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V02_S17_M5"
+    },
+    {
+      "node_id": "V02_S17_M5",
+      "type": "dialogue",
+      "text": "“她要是想卖给白厅，圣诞前夜就卖了。迈克罗夫特的电报局不会等她喝完这杯茶。伊芙琳，开抽屉。阿什沃斯小姐，这关你稳住了，开个实在价。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed",
+      "next_node_id": "V02_S17_M6"
+    },
+    {
+      "node_id": "V02_S17_M6",
+      "type": "dialogue",
+      "text": "“总算谈到价钱了。白跑腿的事我不干，往后往更深的水里蹚，总得给我点趁手的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V02_S17_C2"
+    },
+    {
+      "node_id": "V02_S17_C2_A1",
+      "type": "dialogue",
+      "text": "“现钱花完就没了，我要一枚南岸核心货仓的夜间通行牌。往后再有氯仿缺口或临时船单，我不用在冷雾里干等信使，自己摸进去核验，省得中间多过一手。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_C2_A2"
+    },
+    {
+      "node_id": "V02_S17_C2_A2",
+      "type": "dialogue",
+      "text": "“小姐，夜间通行牌只有我和莫兰上校各有一枚。给了她，南岸三号泊位的防线等于多开了一道门。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_C2_A3"
+    },
+    {
+      "node_id": "V02_S17_C2_A3",
+      "type": "dialogue",
+      "text": "“那就给她副牌，只管十点到凌晨两点进出外栈房。钥匙纹路记清楚，丢了可没第二枚给你补。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N015"
+    },
+    {
+      "node_id": "V02_S17_C2_B1",
+      "type": "dialogue",
+      "text": "“虚的免谈，我要一笔不记名的金镑津贴。裁缝铺、报童和马车夫都张着嘴等钱，教授总不想看阿什沃斯小姐顶着旧面纱，为两便士跟车夫磨嘴皮吧？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S17_C2_B2"
+    },
+    {
+      "node_id": "V02_S17_C2_B2",
+      "type": "dialogue",
+      "text": "“挺实际。伊芙琳，点五十枚旧金镑装进牛皮袋里，别带瑞士银行的纸条。凯恩小姐，钱拿稳了，下个月的账目就得配得上这个价码。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed",
+      "next_node_id": "V02_S17_C2_B3"
+    },
+    {
+      "node_id": "V02_S17_C2_B3",
+      "type": "dialogue",
+      "text": "“明白，小姐。五十镑记外围杂支，明早不再预支。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_N015"
+    },
+    {
+      "node_id": "V02_S17_C2_C1",
+      "type": "dialogue",
+      "text": "“钱和牌子我先欠着，只要一份苏格兰场暗桩的短名单。不用真名，写代号和换班钟点就行。下回再往警署递东西，省得自家人撞上自家人的枪口。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S17_C2_C2"
+    },
+    {
+      "node_id": "V02_S17_C2_C2",
+      "type": "dialogue",
+      "text": "“胃口倒不小。苏格兰场的暗桩名单是沙龙底账，除了教授谁也不能整页带走。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "angry",
+      "next_node_id": "V02_S17_C2_C3"
+    },
+    {
+      "node_id": "V02_S17_C2_C3",
+      "type": "dialogue",
+      "text": "“只抄二楼档案室和夜班门房那三个代号给她，不写姓氏。凯恩小姐，眼睛放亮些，这份名单要是漏给白厅半个字，伦敦可就没有阿什沃斯小姐了。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold",
+      "next_node_id": "V02_S17_N015"
+    },
+    {
+      "node_id": "V02_S17_N015",
+      "type": "action",
+      "text": "万斯沉默地合上暗账底册，边角对齐桌面木纹，从暗屉取出一枚压着雪松蜡纹的硬纸片推过桌面，低声补了一句：“方才应下的物件，明早随单送到。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V02_S17_N016"
+    },
+    {
+      "node_id": "V02_S17_N016",
+      "type": "dialogue",
+      "text": "“茶凉了，不留你。东西收好，一月头一周，伊芙琳会把新单子送过去。出门前把面纱拉低，别让梅费尔街上的人记住这头红发。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N017"
+    },
+    {
+      "node_id": "V02_S17_N017",
+      "type": "dialogue",
+      "text": "“放心，教授。万斯小姐，下回见。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V02_S17_N018"
+    },
+    {
+      "node_id": "V02_S17_N018",
+      "type": "action",
+      "text": "我把准入凭据收进大衣内袋，走到门边取回黑丝绒面纱女帽，稳稳戴回发顶，把每一缕暗赤铜长发压得严严实实，拉低密网面纱遮住下半张脸，整好黑羊皮长手套后轻手拉开门。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "next_node_id": "V02_S17_N019"
+    },
+    {
+      "node_id": "V02_S17_N019",
+      "type": "narration",
+      "text": "晚上八点三十五分，沙龙门外的细雪积了薄薄一层，黑色雕花铁门无声合拢，把梅费尔内室的算盘响隔在身后。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S17_N020"
+    },
+    {
+      "node_id": "V02_S17_N020",
+      "type": "thought",
+      "text": "大衣内袋里那张硬纸抵着肋骨，雪松蜡纹还没捂热。下回往她的账上添数，可没今晚这么好圆了。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S17_C1",
+      "prompt": "朱迪丝指尖搭着黑檀算盘珠子没动，万斯翻开铁胆墨水账本盯着我。面对那处被点破的日期落差，我该怎么接招：",
+      "options": [
+        {
+          "choice_id": "V02_S17_C1_OPT1",
+          "text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_blame_yard_clerk_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_A1"
+        },
+        {
+          "choice_id": "V02_S17_C1_OPT2",
+          "text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_admit_safety_margin",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_B1"
+        },
+        {
+          "choice_id": "V02_S17_C1_OPT3",
+          "text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_counter_check_vance",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S17_C2",
+      "prompt": "朱迪丝松了口，准我开一个进入深水区的价码。万斯的眼睛还盯着我的黑羊皮手套，我该讨要哪样回报：",
+      "options": [
+        {
+          "choice_id": "V02_S17_C2_OPT1",
+          "text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_southbank_pass",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_A1"
+        },
+        {
+          "choice_id": "V02_S17_C2_OPT2",
+          "text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_cash_stipend",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_B1"
+        },
+        {
+          "choice_id": "V02_S17_C2_OPT3",
+          "text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_police_list",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S17_N001",
+      "type": "narration",
+      "next_node_id": "V02_S17_N002",
+      "text": "一八八一年十二月二十八日，星期三，晚上七点四十分。梅费尔区飘着细雪，莫里亚蒂沙龙内室炭火烧得安静，街灯隔着厚绒帘只透出一线昏白。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S17_N002",
+      "type": "action",
+      "next_node_id": "V02_S17_N003",
+      "text": "我反手带严雕花橡木门，瞥见门边乌木帽架上已并排搁着两顶女士礼帽。站到地毯边缘，我才抬手摘下黑丝绒面纱女帽，将暗赤铜长发松松拢回肩后，黑羊皮长手套依旧扣严右腕。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_N003",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N004",
+      "text": "“帽檐带雪，搁门边铜托盘上。别踩脏地毯。今晚核圣诞前的回执，客套话省了。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_N004",
+      "type": "action",
+      "next_node_id": "V02_S17_N005",
+      "text": "朱迪丝未戴礼帽，深色长发规整挽在颈后。她坐在宽大的红木书桌后，面前摆着一只黑檀算盘，细长手指轻轻拨落两颗算珠，清脆木响落进安静的屋子。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S17_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N006",
+      "text": "“坐吧，阿什沃斯小姐。茶刚沏好，稍微晾一晾再喝。外头雪大，您从西区绕过来，裙摆倒是没沾多少泥。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_N006",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N007",
+      "text": "“谢教授体恤。马车停在转角，没叫车夫记门牌。茶我先放着吧，万斯小姐一直盯着我袖口，我怕手抖洒在您的地毯上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S17_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N008",
+      "text": "“你刚从白教堂抄完单子过来，袖口还带着铁胆墨水味。这本暗账摊在这儿，每一页都得对得起实打实的金镑。凯恩小姐，少拿西区茶馆那套应付我。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N009",
+      "text": "“万斯小姐好记性。教授刚叫我阿什沃斯小姐，您转眼就把我打回白教堂了。行吧，怎么算，听两位吩咐。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S17_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N010",
+      "text": "“极光号那份假关税核销单，二十二日晚便按期塞进了苏格兰场的流转袋，赶在圣诞前夜六点的死线前封走了。雷斯垂德今早没再翻六号码头，第一关不算拖沓。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N011",
+      "text": "“托教授的福。那晚邮袋封口之前，我可是绕着雾气走了三条巷子，连鞋底都快冻透了。听起来南岸货仓的风波已经压下去了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "polite"
+    },
+    {
+      "node_id": "V02_S17_N011",
+      "type": "action",
+      "next_node_id": "V02_S17_N012",
+      "text": "朱迪丝合上手边的吸墨纸，把一张画满折线的收益曲线纸推到桌沿，又拿蓝黑铁胆墨水笔的笔尾，轻轻敲了一下十二月二十三日那一格。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S17_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N013",
+      "text": "“压下去了，可曲线多出一个折角。南岸货仓周转这批，三号驳船少了两箱氯仿，我准许账面顺延一天平账。可外围暗桩从税关复核单抄回来的回执副条，进仓日期竟写成了二十五日清晨。两天落差，够把南岸周转率拉偏半成。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold"
+    },
+    {
+      "node_id": "V02_S17_N013",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N014",
+      "text": "“圣诞日清晨码头没有早班验货官，那是死档。教授准你替沙龙外围补这笔数，不是让你往里头塞假日期糊弄人。说吧，谁改的？”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S17_N014",
+      "type": "thought",
+      "next_node_id": "V02_S17_C1",
+      "text": "好毒的眼睛。二十二日晚在雷宅调包时，我顺手让克拉拉把骑缝日期多往后挪了两天，原想避开早班抽检，没想到这只黑檀算盘这么敏锐。她俩没叫莫兰堵门，说明还没打算撕破脸，只等着看我怎么圆过去。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_C1",
+      "type": "choice",
+      "prompt": "朱迪丝指尖搭着黑檀算盘珠子没动，万斯翻开铁胆墨水账本盯着我。面对那处被点破的日期落差，我该怎么接招：",
+      "options": [
+        {
+          "choice_id": "V02_S17_C1_OPT1",
+          "text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_blame_yard_clerk_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_A1"
+        },
+        {
+          "choice_id": "V02_S17_C1_OPT2",
+          "text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_admit_safety_margin",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_B1"
+        },
+        {
+          "choice_id": "V02_S17_C1_OPT3",
+          "text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c1_counter_check_vance",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S17_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_A2",
+      "text": "“您先别动气，教授。那晚六号码头的文书喝多了劣质杜松子，把二十三日和二十四日的卸货签条全塞进了废纸篓。值班房早锁了门，我只能借圣诞清晨的空档把尾数压过去，总比叫警署瞧见一张白条强。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V02_S17_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_A3",
+      "text": "“醉酒误期？那名文书上个月才领过双倍封口钱。我会派人去南岸查他的酒账，若是撒谎，明天他就不用再碰码头的印章了。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M1",
+      "text": "“推给醉汉倒省事，也挑不出大错。可往后你的回执里不准再出现别人的失误。既然拿了这份差事，码头文书醉死在沟里，你也得把数给我填平。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S17_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_B2",
+      "text": "“瞒不过教授，是我自己挪了两天。圣诞前夜苏格兰场忙着清点流转袋，白厅电报员也盯着前一日急件。把日期挪进没人值班的圣诞清晨，他们回头翻查也找不到当天盖章的经手人。我怕死，想多垫一层缓冲。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S17_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_B3",
+      "text": "“怕死的人倒挺会算概率。你这一挪，确实躲开了电报局的交叉抽检，不过也让我这边的曲线多算了两遍。下次要垫缓冲，先递条子给伊芙琳报备。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V02_S17_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M1",
+      "text": "“私自改期就是越权。账本上我给你记一笔黄标，下回别再自作主张。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_C2",
+      "text": "“万斯小姐先别急着扣帽子。流转袋封口火漆是我照原样压严的，里头没动过日期栏。您手里这本抄录册是从沙龙外围信使那儿收来的吧？先翻翻自家暗桩的草稿，看是谁把二十三看成了二十五。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S17_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C1_C3",
+      "text": "“三年里，我的抄录员没把三和五写混过一次。凯恩小姐，推卸挺顺口，可惜在这本账面前没用。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V02_S17_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M1",
+      "text": "“好了，伊芙琳，不必动气。她敢当面质疑抄本，至少说明脑子还没被外面的大雪冻僵。那份外围原稿明早你再核一遍，省得叫外人看了笑话。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_M1",
+      "type": "action",
+      "next_node_id": "V02_S17_M2",
+      "text": "朱迪丝将黑檀算盘横推半掌，指尖搭上胸前暗银怀表链的搭扣，没有合盖，只安静地抬眼审视着我。",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_M2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M3",
+      "text": "“东区攒出来的机灵，应付雷斯垂德凑合，在我这儿收起来。两箱氯仿怎么平，我不问手段，只看账面稳不稳。听话的筹码伦敦多得是，能替我修正误差的，才配进这间屋子。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold"
+    },
+    {
+      "node_id": "V02_S17_M3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M4",
+      "text": "“这么说，今晚这关算过了？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V02_S17_M4",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M5",
+      "text": "“小姐，让她碰南岸内账太冒险了。苏格兰场的袋子她经手过，氯仿亏空她也摸到了边，万一两头卖消息……”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V02_S17_M5",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_M6",
+      "text": "“她要是想卖给白厅，圣诞前夜就卖了。迈克罗夫特的电报局不会等她喝完这杯茶。伊芙琳，开抽屉。阿什沃斯小姐，这关你稳住了，开个实在价。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S17_M6",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2",
+      "text": "“总算谈到价钱了。白跑腿的事我不干，往后往更深的水里蹚，总得给我点趁手的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V02_S17_C2",
+      "type": "choice",
+      "prompt": "朱迪丝松了口，准我开一个进入深水区的价码。万斯的眼睛还盯着我的黑羊皮手套，我该讨要哪样回报：",
+      "options": [
+        {
+          "choice_id": "V02_S17_C2_OPT1",
+          "text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_southbank_pass",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_A1"
+        },
+        {
+          "choice_id": "V02_S17_C2_OPT2",
+          "text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_cash_stipend",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_B1"
+        },
+        {
+          "choice_id": "V02_S17_C2_OPT3",
+          "text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s17_c2_ask_police_list",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S17_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S17_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_A2",
+      "text": "“现钱花完就没了，我要一枚南岸核心货仓的夜间通行牌。往后再有氯仿缺口或临时船单，我不用在冷雾里干等信使，自己摸进去核验，省得中间多过一手。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_A3",
+      "text": "“小姐，夜间通行牌只有我和莫兰上校各有一枚。给了她，南岸三号泊位的防线等于多开了一道门。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N015",
+      "text": "“那就给她副牌，只管十点到凌晨两点进出外栈房。钥匙纹路记清楚，丢了可没第二枚给你补。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_B2",
+      "text": "“虚的免谈，我要一笔不记名的金镑津贴。裁缝铺、报童和马车夫都张着嘴等钱，教授总不想看阿什沃斯小姐顶着旧面纱，为两便士跟车夫磨嘴皮吧？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S17_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_B3",
+      "text": "“挺实际。伊芙琳，点五十枚旧金镑装进牛皮袋里，别带瑞士银行的纸条。凯恩小姐，钱拿稳了，下个月的账目就得配得上这个价码。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S17_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N015",
+      "text": "“明白，小姐。五十镑记外围杂支，明早不再预支。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_C2",
+      "text": "“钱和牌子我先欠着，只要一份苏格兰场暗桩的短名单。不用真名，写代号和换班钟点就行。下回再往警署递东西，省得自家人撞上自家人的枪口。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S17_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_C2_C3",
+      "text": "“胃口倒不小。苏格兰场的暗桩名单是沙龙底账，除了教授谁也不能整页带走。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V02_S17_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N015",
+      "text": "“只抄二楼档案室和夜班门房那三个代号给她，不写姓氏。凯恩小姐，眼睛放亮些，这份名单要是漏给白厅半个字，伦敦可就没有阿什沃斯小姐了。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "gentle_cold"
+    },
+    {
+      "node_id": "V02_S17_N015",
+      "type": "action",
+      "next_node_id": "V02_S17_N016",
+      "text": "万斯沉默地合上暗账底册，边角对齐桌面木纹，从暗屉取出一枚压着雪松蜡纹的硬纸片推过桌面，低声补了一句：“方才应下的物件，明早随单送到。”",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker": "伊芙琳·万斯",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "vance_indoor_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S17_N016",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N017",
+      "text": "“茶凉了，不留你。东西收好，一月头一周，伊芙琳会把新单子送过去。出门前把面纱拉低，别让梅费尔街上的人记住这头红发。”",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "judith_indoor_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_N017",
+      "type": "dialogue",
+      "next_node_id": "V02_S17_N018",
+      "text": "“放心，教授。万斯小姐，下回见。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V02_S17_N018",
+      "type": "action",
+      "next_node_id": "V02_S17_N019",
+      "text": "我把准入凭据收进大衣内袋，走到门边取回黑丝绒面纱女帽，稳稳戴回发顶，把每一缕暗赤铜长发压得严严实实，拉低密网面纱遮住下半张脸，整好黑羊皮长手套后轻手拉开门。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S17_N019",
+      "type": "narration",
+      "next_node_id": "V02_S17_N020",
+      "text": "晚上八点三十五分，沙龙门外的细雪积了薄薄一层，黑色雕花铁门无声合拢，把梅费尔内室的算盘响隔在身后。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S17_N020",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "大衣内袋里那张硬纸抵着肋骨，雪松蜡纹还没捂热。下回往她的账上添数，可没今晚这么好圆了。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    }
+  ]
+}
