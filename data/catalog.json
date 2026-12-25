@@ -1,0 +1,142 @@
+{
+  "maps": [
+    {
+      "id": "LOC_baker_street_221b",
+      "slug": "baker_street_221b",
+      "title": "221B Baker Street porch, stair, and sitting room",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s02_player_carriage"
+    },
+    {
+      "id": "LOC_whitechapel_apothecary",
+      "slug": "whitechapel_apothecary",
+      "title": "Whitechapel back-alley apothecary and wet brick lane",
+      "glb": "assets/maps/whitechapel_apothecary.glb",
+      "spawn": "spawn_v01_s01_player_hearth"
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_mc",
+      "glb": "assets/characters/char_mc.glb",
+      "name": "Meg Kane placeholder"
+    },
+    {
+      "id": "char_mc_hatless",
+      "glb": "assets/characters/char_mc_hatless.glb",
+      "name": "Meg Kane hatless placeholder"
+    },
+    {
+      "id": "char_npc_harold",
+      "glb": "assets/characters/char_npc_harold.glb",
+      "name": "Old Harold placeholder"
+    },
+    {
+      "id": "char_joan",
+      "glb": "assets/characters/char_joan.glb",
+      "name": "Joan Watson placeholder"
+    },
+    {
+      "id": "char_charlotte",
+      "glb": "assets/characters/char_charlotte.glb",
+      "name": "Charlotte Holmes placeholder"
+    },
+    {
+      "id": "char_lestrade",
+      "glb": "assets/characters/char_lestrade.glb",
+      "name": "Inspector Lestrade placeholder"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "V01_S01",
+      "location_id": "LOC_whitechapel_apothecary",
+      "map": "assets/maps/whitechapel_apothecary.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s01_player_hearth",
+      "cast": [
+        "char_mc",
+        "char_npc_harold"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s01_player_hearth_pose",
+          "marker": "spawn_v01_s01_player_hearth",
+          "character": "char_mc_hatless"
+        },
+        {
+          "id": "stand_v01_s01_harold_counter",
+          "marker": "stand_v01_s01_harold_counter",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_v01_s01_player_back_door",
+          "marker": "stand_v01_s01_player_back_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s01_player_alley_corner",
+          "marker": "stand_v01_s01_player_alley_corner",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s01_harold_upstairs_window",
+          "marker": "stand_v01_s01_harold_upstairs_window",
+          "character": "char_npc_harold"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S02",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s02_player_carriage",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_charlotte",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s02_player_front_steps",
+          "marker": "stand_v01_s02_player_front_steps",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s02_joan_door",
+          "marker": "stand_v01_s02_joan_door",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s02_charlotte_armchair",
+          "marker": "stand_v01_s02_charlotte_armchair",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_v01_s02_player_tea_table",
+          "marker": "stand_v01_s02_player_tea_table",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s02_joan_stair",
+          "marker": "stand_v01_s02_joan_stair",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s02_player_lower_steps",
+          "marker": "stand_v01_s02_player_lower_steps",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s02_lestrade_carriage",
+          "marker": "stand_v01_s02_lestrade_carriage",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    }
+  ]
+}

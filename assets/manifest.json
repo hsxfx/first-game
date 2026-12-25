@@ -1,0 +1,153 @@
+{
+  "project": "FOG_SCARLET_V22 opening blockouts",
+  "units": "meters",
+  "up": "Y",
+  "format": "glTF 2.0 binary (.glb)",
+  "policy": [
+    "Original geometry generated in this repository.",
+    "No majo-no-tabitabi fan models.",
+    "No 2D portraits used as 3D models.",
+    "No Kenney, KayKit, or MakeHuman meshes in this pass; placeholders are original and editable."
+  ],
+  "assets": [
+    {
+      "id": "LOC_baker_street_221b",
+      "kind": "map",
+      "files": [
+        "assets/maps/baker_street_221b.glb",
+        "source/obj/baker_street_221b.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s02_player_carriage",
+        "stand_v01_s02_player_front_steps",
+        "stand_v01_s02_joan_door",
+        "stand_v01_s02_player_doormat",
+        "stand_v01_s02_charlotte_armchair",
+        "stand_v01_s02_player_tea_table",
+        "stand_v01_s02_joan_stair",
+        "stand_v01_s02_player_lower_steps",
+        "stand_v01_s02_lestrade_carriage",
+        "stand_v01_s02_lestrade_steps",
+        "spawn_v01_s06_player_parlor",
+        "stand_v01_s06_joan_parlor",
+        "stand_v01_s06_charlotte_parlor"
+      ]
+    },
+    {
+      "id": "LOC_whitechapel_apothecary",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitechapel_apothecary.glb",
+        "source/obj/whitechapel_apothecary.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s01_player_hearth",
+        "stand_v01_s01_harold_counter",
+        "stand_v01_s01_player_counter",
+        "stand_v01_s01_player_back_door",
+        "stand_v01_s01_player_alley_corner",
+        "stand_v01_s01_harold_upstairs_window",
+        "spawn_v01_s01_exit_carriage"
+      ]
+    },
+    {
+      "id": "char_mc",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mc.glb",
+        "source/obj/char_mc.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Petite adult silhouette, dark coat, copper hair, wool hat and gloves."
+    },
+    {
+      "id": "char_mc_hatless",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mc_hatless.glb",
+        "source/obj/char_mc_hatless.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Same figure without the street hat, for the pharmacy hearth beat."
+    },
+    {
+      "id": "char_npc_harold",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_harold.glb",
+        "source/obj/char_npc_harold.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Older, stooped apothecary with a flat cap."
+    },
+    {
+      "id": "char_joan",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_joan.glb",
+        "source/obj/char_joan.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Upright adult silhouette in a dark house cardigan."
+    },
+    {
+      "id": "char_charlotte",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_charlotte.glb",
+        "source/obj/char_charlotte.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Tall indoor silhouette, long dark hair, no outdoor hat."
+    },
+    {
+      "id": "char_lestrade",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_lestrade.glb",
+        "source/obj/char_lestrade.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Inspector coat and hard-brim bowler."
+    },
+    {
+      "id": "viewer_three",
+      "kind": "runtime_library",
+      "files": [
+        "viewer/vendor/three.module.js",
+        "viewer/vendor/loaders/GLTFLoader.js",
+        "viewer/vendor/utils/BufferGeometryUtils.js"
+      ],
+      "source": "three.js",
+      "license": "MIT",
+      "license_file": "assets/licenses/three-LICENSE.txt",
+      "editable": false
+    }
+  ]
+}
