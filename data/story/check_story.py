@@ -8,7 +8,8 @@ gaps.json does not record, when a choice or goto destination names a scene
 with no scene file and gaps.json does not record that destination, or when
 runtime.json disagrees with the catalogs. Also fails when a flag read,
 an unlisted flag write, or an effects.json row with no scene or node is
-missing from flag_gaps.json.
+missing from flag_gaps.json. Also fails when play_stops.json does not match
+gaps.json and flag_gaps.json.
 """
 
 from __future__ import annotations
@@ -569,6 +570,132 @@ def computed_flag_gaps(effects: dict) -> list[dict]:
     return gaps
 
 
+def recorded_gap_rows(doc: dict, kind: str) -> list[dict]:
+    return [row for row in doc.get("gaps") or [] if row.get("kind") == kind]
+
+
+def expected_play_stops(gaps_doc: dict, flag_gaps_doc: dict) -> dict:
+    """Play stops taken from gaps.json and flag_gaps.json. No new ids or reasons."""
+    missing: dict[str, dict] = {}
+
+    def missing_row(scene_id: str) -> dict:
+        row = missing.get(scene_id)
+        if row is None:
+            row = {
+                "kind": "missing_scene",
+                "scene_id": scene_id,
+                "pointed_by": [],
+                "gap_reasons": [],
+            }
+            missing[scene_id] = row
+        return row
+
+    def add_reason(row: dict, kind: str, detail: str | None) -> None:
+        reason = {"kind": kind, "detail": detail}
+        if detail and reason not in row["gap_reasons"]:
+            row["gap_reasons"].append(reason)
+
+    for gap in recorded_gap_rows(gaps_doc, "next_pointer_missing_scene"):
+        scene_id = gap.get("next_scene_id")
+        if not scene_id:
+            continue
+        row = missing_row(scene_id)
+        pointer = {
+            "scene_id": gap.get("scene_id"),
+            "pointer_kind": "next_pointer",
+            "sources": list(gap.get("sources") or []),
+        }
+        if pointer not in row["pointed_by"]:
+            row["pointed_by"].append(pointer)
+        add_reason(row, gap.get("kind"), gap.get("detail"))
+
+    for gap in recorded_gap_rows(gaps_doc, "destination_missing_scene"):
+        scene_id = gap.get("named_scene_id")
+        if not scene_id:
+            continue
+        row = missing_row(scene_id)
+        pointer = {
+            "scene_id": gap.get("scene_id"),
+            "pointer_kind": gap.get("destination_kind"),
+            "owner": gap.get("owner"),
+            "destination": gap.get("destination"),
+        }
+        if pointer not in row["pointed_by"]:
+            row["pointed_by"].append(pointer)
+        add_reason(row, gap.get("kind"), gap.get("detail"))
+
+    for gap in recorded_gap_rows(gaps_doc, "gap_source_recheck"):
+        scene_id = gap.get("next_scene_id")
+        if scene_id in missing:
+            add_reason(missing[scene_id], gap.get("kind"), gap.get("detail"))
+
+    for gap in recorded_gap_rows(gaps_doc, "destination_source_recheck"):
+        scene_id = gap.get("scene_id")
+        if scene_id in missing:
+            add_reason(missing[scene_id], gap.get("kind"), gap.get("detail"))
+
+    flag_stops = []
+    for gap in recorded_gap_rows(flag_gaps_doc, "flag_read_unwritten"):
+        flag_stops.append({
+            "kind": "unwritten_flag_read",
+            "flag_id": gap.get("flag_id"),
+            "scene_id": gap.get("scene_id"),
+            "node_id": gap.get("node_id"),
+            "choice_id": gap.get("choice_id"),
+            "read_field": gap.get("read_field"),
+            "gap_reason": gap.get("detail"),
+        })
+
+    end_stops = []
+    rechecks = {
+        (row.get("scene_id"), row.get("group")): row
+        for row in recorded_gap_rows(gaps_doc, "group_end_source_recheck")
+    }
+    for gap in recorded_gap_rows(gaps_doc, "group_end_without_continuation"):
+        reasons = [{"kind": gap.get("kind"), "detail": gap.get("detail")}]
+        recheck = rechecks.get((gap.get("scene_id"), gap.get("group")))
+        if recheck and recheck.get("detail"):
+            reasons.append({"kind": recheck.get("kind"), "detail": recheck.get("detail")})
+        end_stops.append({
+            "kind": "group_end",
+            "scene_id": gap.get("scene_id"),
+            "group": gap.get("group"),
+            "group_kind": gap.get("group_kind"),
+            "gap_reasons": reasons,
+        })
+
+    missing_stops = [missing[scene_id] for scene_id in sorted(missing)]
+    return {
+        "schema": "fog-scarlet-runtime-1",
+        "project_code": "FOG_SCARLET_V22",
+        "for": "playable client",
+        "matched_with": ["data/story/gaps.json", "data/story/flag_gaps.json"],
+        "counts": {
+            "missing_scene": len(missing_stops),
+            "unwritten_flag_read": len(flag_stops),
+            "group_end": len(end_stops),
+        },
+        "stops": missing_stops + flag_stops + end_stops,
+    }
+
+
+def check_play_stops(gaps_doc: dict, failures: list[str]) -> None:
+    path = STORY / "play_stops.json"
+    if not path.exists():
+        failures.append("play_stops.json is missing")
+        return
+    flag_path = STORY / "flag_gaps.json"
+    if not flag_path.exists():
+        failures.append("flag_gaps.json is missing")
+        return
+    recorded = load_json(path)
+    expected = expected_play_stops(gaps_doc, load_json(flag_path))
+    if recorded.get("counts") != expected["counts"]:
+        failures.append("play_stops.json counts do not match gaps.json and flag_gaps.json")
+    if recorded.get("stops") != expected["stops"]:
+        failures.append("play_stops.json stops do not match gaps.json and flag_gaps.json")
+
+
 def check_flag_gaps(effects: dict, failures: list[str]) -> None:
     path = STORY / "flag_gaps.json"
     if not path.exists():
@@ -667,6 +794,7 @@ def main() -> int:
 
     check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures)
     check_flag_gaps(effects, failures)
+    check_play_stops(gaps_doc, failures)
 
     if failures:
         print(f"FAIL {len(failures)}")
