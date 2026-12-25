@@ -231,15 +231,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_duty_back",
+      "id": "wall_duty_back_l",
       "kind": "box",
       "size": [
-        4.6,
+        1.8,
         1.05,
         0.16
       ],
       "position": [
-        0.1,
+        -1.3,
+        0.52,
+        4.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_duty_back_r",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.6,
         0.52,
         4.6
       ],
@@ -273,7 +289,7 @@
       "position": [
         0.1,
         0.45,
-        5.5
+        6.15
       ],
       "color": "wood",
       "role": "prop"
@@ -295,22 +311,6 @@
       "role": "prop"
     },
     {
-      "id": "copy_shop",
-      "kind": "box",
-      "size": [
-        3.6,
-        3.2,
-        3.0
-      ],
-      "position": [
-        -5.0,
-        1.6,
-        9.4
-      ],
-      "color": "brick",
-      "role": "mass"
-    },
-    {
       "id": "copy_shop_door",
       "kind": "box",
       "size": [
@@ -319,12 +319,13 @@
         0.08
       ],
       "position": [
-        -5.0,
+        -4.3,
         1.05,
         10.95
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "copy_press",
@@ -439,15 +440,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_yard_back",
+      "id": "wall_yard_back_l",
       "kind": "box",
       "size": [
-        5.4,
+        2.15,
         3.2,
         0.2
       ],
       "position": [
-        0.2,
+        -1.425,
+        1.6,
+        -7.5
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_yard_back_r",
+      "kind": "box",
+      "size": [
+        2.05,
+        3.2,
+        0.2
+      ],
+      "position": [
+        1.875,
         1.6,
         -7.5
       ],
@@ -463,13 +480,13 @@
         0.08
       ],
       "position": [
-        0.55,
+        1.3,
         1.08,
         -7.35
       ],
       "color": "wood",
       "role": "door",
-      "yaw": 22
+      "yaw": 90
     },
     {
       "id": "passage_floor",
@@ -477,12 +494,12 @@
       "size": [
         2.2,
         0.1,
-        3.4
+        3.8
       ],
       "position": [
         0.2,
         -0.05,
-        -9.3
+        -9.2
       ],
       "color": "wood",
       "role": "floor"
@@ -544,12 +561,13 @@
         0.08
       ],
       "position": [
-        -0.3,
+        0.4,
         1.05,
         -10.9
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "ledger_stack",
@@ -560,9 +578,9 @@
         0.22
       ],
       "position": [
-        0.35,
+        1.15,
         1.05,
-        -7.05
+        -6.9
       ],
       "color": "paper",
       "role": "prop"
@@ -594,7 +612,7 @@
       "position": [
         0.2,
         0.92,
-        5.5
+        6.15
       ],
       "color": "paper",
       "role": "prop"
@@ -623,10 +641,90 @@
       "position": [
         0.55,
         0.94,
-        5.45
+        6.1
       ],
       "color": "iron",
       "role": "prop"
+    },
+    {
+      "id": "copy_shop_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        3.0
+      ],
+      "position": [
+        -6.8,
+        1.6,
+        9.4
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "copy_shop_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        3.0
+      ],
+      "position": [
+        -3.2,
+        1.6,
+        9.4
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "copy_shop_south",
+      "kind": "box",
+      "size": [
+        3.6,
+        3.2,
+        0.16
+      ],
+      "position": [
+        -5.0,
+        1.6,
+        7.9
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "copy_shop_north_l",
+      "kind": "box",
+      "size": [
+        1.225,
+        3.2,
+        0.16
+      ],
+      "position": [
+        -6.1875,
+        1.6,
+        10.9
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "copy_shop_north_r",
+      "kind": "box",
+      "size": [
+        1.225,
+        3.2,
+        0.16
+      ],
+      "position": [
+        -3.8125,
+        1.6,
+        10.9
+      ],
+      "color": "brick",
+      "role": "wall"
     }
   ],
   "markers": [

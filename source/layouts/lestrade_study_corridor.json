@@ -39,31 +39,63 @@
       "role": "wall"
     },
     {
-      "id": "wall_corridor_east",
+      "id": "wall_corridor_east_l",
       "kind": "box",
       "size": [
         0.16,
         1.15,
-        8.0
+        2.425
       ],
       "position": [
         1.6,
         0.57,
-        0
+        -2.7875
       ],
       "color": "plaster",
       "role": "wall"
     },
     {
-      "id": "wall_corridor_back",
+      "id": "wall_corridor_east_r",
       "kind": "box",
       "size": [
-        3.2,
+        0.16,
+        1.15,
+        4.425
+      ],
+      "position": [
+        1.6,
+        0.57,
+        1.7875
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_corridor_back_l",
+      "kind": "box",
+      "size": [
+        1.025,
         1.05,
         0.16
       ],
       "position": [
-        0,
+        -1.0875,
+        0.52,
+        -4.0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_corridor_back_r",
+      "kind": "box",
+      "size": [
+        1.025,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.0875,
         0.52,
         -4.0
       ],
@@ -159,12 +191,13 @@
         0.08
       ],
       "position": [
-        0.0,
+        0.7,
         1.05,
         -3.9
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "clock_case",

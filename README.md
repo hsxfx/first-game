@@ -46,6 +46,7 @@ Each map includes simple original props, such as counters, lamps, ledgers, and f
 ```sh
 python3 tools/build_blockouts.py
 python3 tools/check_assets.py
+python3 tools/check_paths.py
 ```
 
 Edit a layout JSON, then rebuild. Marker ids are the contract with the runtime; keep them stable.

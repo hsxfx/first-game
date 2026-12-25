@@ -39,17 +39,33 @@
       "role": "wall"
     },
     {
-      "id": "wall_side_east",
+      "id": "wall_side_east_l",
       "kind": "box",
       "size": [
         0.16,
         1.15,
-        4.2
+        0.725
       ],
       "position": [
         0.6999999999999997,
         0.575,
-        0.6
+        -1.1375
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_side_east_r",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        2.325
+      ],
+      "position": [
+        0.6999999999999997,
+        0.575,
+        1.5375
       ],
       "color": "plaster",
       "role": "wall"
@@ -119,17 +135,33 @@
       "role": "floor"
     },
     {
-      "id": "wall_rear_west",
+      "id": "wall_rear_west_l",
       "kind": "box",
       "size": [
         0.16,
         1.15,
-        5.4
+        3.325
       ],
       "position": [
         0.7999999999999998,
         0.575,
-        -1.4
+        -2.4375
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_rear_west_r",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.15,
+        0.925
+      ],
+      "position": [
+        0.7999999999999998,
+        0.575,
+        0.8375
       ],
       "color": "plaster",
       "role": "wall"
@@ -151,15 +183,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_rear_back",
+      "id": "wall_rear_back_l",
       "kind": "box",
       "size": [
-        3.2,
+        1.05,
         1.15,
         0.16
       ],
       "position": [
-        2.4,
+        1.325,
+        0.575,
+        -4.1
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_rear_back_r",
+      "kind": "box",
+      "size": [
+        1.05,
+        1.15,
+        0.16
+      ],
+      "position": [
+        3.475,
         0.575,
         -4.1
       ],
@@ -239,12 +287,13 @@
         0.08
       ],
       "position": [
-        2.4,
+        3.1,
         1.02,
         -3.9
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "corridor_lamp",

@@ -55,15 +55,15 @@
       "role": "wall"
     },
     {
-      "id": "wall_annex_back",
+      "id": "wall_annex_back_l",
       "kind": "box",
       "size": [
-        6.2,
+        2.525,
         1.15,
         0.16
       ],
       "position": [
-        0,
+        -1.8375,
         0.575,
         -2.5
       ],
@@ -71,15 +71,47 @@
       "role": "wall"
     },
     {
-      "id": "wall_annex_front",
+      "id": "wall_annex_back_r",
       "kind": "box",
       "size": [
-        6.2,
+        2.525,
         1.15,
         0.16
       ],
       "position": [
-        0,
+        1.8375,
+        0.575,
+        -2.5
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_front_l",
+      "kind": "box",
+      "size": [
+        2.525,
+        1.15,
+        0.16
+      ],
+      "position": [
+        -1.8375,
+        0.575,
+        2.5
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_front_r",
+      "kind": "box",
+      "size": [
+        2.525,
+        1.15,
+        0.16
+      ],
+      "position": [
+        1.8375,
         0.575,
         2.5
       ],
@@ -175,12 +207,13 @@
         0.08
       ],
       "position": [
-        0.0,
+        0.7,
         1.08,
         -2.4
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "hat_hook",

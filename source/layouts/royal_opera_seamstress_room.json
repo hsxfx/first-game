@@ -39,17 +39,33 @@
       "role": "wall"
     },
     {
-      "id": "wall_seam_east",
+      "id": "wall_seam_east_l",
       "kind": "box",
       "size": [
         0.16,
         3.2,
-        4.8
+        2.05
       ],
       "position": [
         2.8,
         1.6,
-        0
+        -1.375
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_seam_east_r",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        1.65
+      ],
+      "position": [
+        2.8,
+        1.6,
+        1.575
       ],
       "color": "plaster",
       "role": "wall"
@@ -127,13 +143,13 @@
         0.08
       ],
       "position": [
-        0.35,
+        1.05,
         1.05,
         2.52
       ],
       "color": "wood",
       "role": "door",
-      "yaw": 24
+      "yaw": 90
     },
     {
       "id": "cutting_table",
@@ -224,12 +240,13 @@
         0.08
       ],
       "position": [
-        2.65,
+        3.3,
         1.02,
         0.2
       ],
       "color": "wood",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "prop_flatiron",
