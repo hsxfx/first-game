@@ -1,0 +1,942 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": "data/story/scenes",
+  "rules": {
+    "if_condition": "A stored conditions value is an if-condition when it is not an empty list, empty object, empty string, or null.",
+    "copied": "Each row copies the scene id, node id, choice id, and the conditions value exactly as the scene file stores it. Dialogue text is not copied."
+  },
+  "condition_count": 94,
+  "conditions": [
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N16",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N16",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N16",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "mobility": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N46",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N46",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S09",
+      "node_id": "N46",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "mobility": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N23",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N23",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N23",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N42",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N42",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S10",
+      "node_id": "N42",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "mobility": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N23",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N23",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N23",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N44",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N44",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "mobility": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S11",
+      "node_id": "N44",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N20",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N20",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N20",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N41",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N41",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S13",
+      "node_id": "R2_S13_N41",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "mobility": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N39",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "leverage": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N39",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "caution": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N39",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "cunning": ">= 0"
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s08_fold_clue_found",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s08_grey_wax_note",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c2",
+      "choice_id": "c2_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c2",
+      "choice_id": "c2_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S09",
+      "node_id": "c2",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s09_hijack_confirmed",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s09_demanded_order",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c2",
+      "choice_id": "c2_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c2",
+      "choice_id": "c2_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S10",
+      "node_id": "c2",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s10_audit_registry_demanded",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [
+          {
+            "flag": "r3_s10_original_kept_leverage",
+            "equals": true
+          }
+        ],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c1",
+      "choice_id": "c1_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c2",
+      "choice_id": "c2_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c2",
+      "choice_id": "c2_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S11",
+      "node_id": "c2",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N10",
+      "choice_id": "c1_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N10",
+      "choice_id": "c1_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N10",
+      "choice_id": "c1_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N35",
+      "choice_id": "c2_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N35",
+      "choice_id": "c2_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S13",
+      "node_id": "R3_S13_N35",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N10",
+      "choice_id": "c1_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N10",
+      "choice_id": "c1_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N10",
+      "choice_id": "c1_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N35",
+      "choice_id": "c2_a",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N35",
+      "choice_id": "c2_b",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R3_S14",
+      "node_id": "R3_S14_N35",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "all": [],
+        "fallback_visible": true
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N18",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N18",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N18",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N35",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N35",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S09",
+      "node_id": "N35",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "captain_cabin"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N13",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N13",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N13",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N37",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "flag": "mahogany_box_rehidden"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N37",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "flag": "mahogany_box_rehidden"
+      }
+    },
+    {
+      "scene_id": "R4_S10",
+      "node_id": "N37",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "second_deck_cabin",
+        "flag": "mahogany_box_rehidden"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N13",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_pier_gangway",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N13",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_pier_gangway",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N13",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_pier_gangway",
+        "has_item": "mahogany_box"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N37",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "customs_shed_gallery",
+        "flag": "calais_pier_landed"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N37",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "customs_shed_gallery",
+        "flag": "calais_pier_landed"
+      }
+    },
+    {
+      "scene_id": "R4_S11",
+      "node_id": "N37",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "customs_shed_gallery",
+        "flag": "calais_pier_landed"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N13",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_luggage_scale",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N13",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_luggage_scale",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N13",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_luggage_scale",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N37",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_ticket_gate",
+        "flag": "scale_cleared"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N37",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_ticket_gate",
+        "flag": "scale_cleared"
+      }
+    },
+    {
+      "scene_id": "R4_S13",
+      "node_id": "R4_S13_N37",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "calais_ticket_gate",
+        "flag": "scale_cleared"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N13",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_first_class_compartment",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N13",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_first_class_compartment",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N13",
+      "choice_id": "C1_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_first_class_compartment",
+        "has_item": "paris_leather_trunk"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N37",
+      "choice_id": "C2_A",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_dining_junction",
+        "flag": "trunk_secured"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N37",
+      "choice_id": "C2_B",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_dining_junction",
+        "flag": "trunk_secured"
+      }
+    },
+    {
+      "scene_id": "R4_S14",
+      "node_id": "R4_S14_N37",
+      "choice_id": "C2_C",
+      "owner": "choice",
+      "conditions": {
+        "location": "express_dining_junction",
+        "flag": "trunk_secured"
+      }
+    },
+    {
+      "scene_id": "R5_S10",
+      "node_id": "R5_S10_N15",
+      "choice_id": "C1_A",
+      "owner": "choice",
+      "conditions": {
+        "has_item": "lead_box_1879_W_04"
+      }
+    },
+    {
+      "scene_id": "R5_S10",
+      "node_id": "R5_S10_N15",
+      "choice_id": "C1_B",
+      "owner": "choice",
+      "conditions": {
+        "has_clue": "shortage_ledger_1lb9oz"
+      }
+    },
+    {
+      "scene_id": "R6_S09",
+      "node_id": "n051",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "inspect_sluice": 1
+      }
+    },
+    {
+      "scene_id": "R6_S10",
+      "node_id": "n045",
+      "choice_id": "c2_c",
+      "owner": "choice",
+      "conditions": {
+        "c1_scout_shack": 1
+      }
+    }
+  ]
+}

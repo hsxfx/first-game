@@ -1,0 +1,1356 @@
+{
+  "scene_id": "V01_S10",
+  "title": "V01_S10｜两块方糖与蓝黑墨水：雷宅茶室的初次交锋",
+  "volume_id": "V01",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V01_S10_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年11月6日（星期日）16:25，梅格·凯恩以落魄乡绅女伴“玛格丽特·阿什沃斯小姐”身份完成雷宅茶室初次下午茶，全程黑丝绒面纱女帽与黑羊皮手套遮严红发与右腕旧疤；目睹雷斯垂德借两块方糖的茶席敲定下月将克拉拉许配给年长债主格雷厄姆勋爵，并趁其上书房取卷宗间隙点破克拉拉茶盘下的蓝黑墨水换班笔记与南岸当铺字据，在克拉拉心底种下对父亲寒心的第一根刺，约下周三午后后门再会，推进 HK_C01 警署线。",
+  "location_id": "LOC_lestrade_parlor",
+  "meta": {
+    "time": "1881年11月6日（星期日）15:30–16:25",
+    "location": "雷宅体面客厅茶室",
+    "location_id": "LOC_lestrade_parlor",
+    "bg_asset_id": "BG_lestrade_parlor",
+    "cast": [
+      "char_mc",
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格全程戴黑丝绒面纱女帽与黑羊皮手套严遮红发与右腕旧疤；克拉拉戴蕾丝束带闺秀软帽并绞手帕流苏；雷斯垂德室内摘帽夹臂弯，喝茶必放两块方糖并摩挲大衣第二颗铜扣与黑皮记事本。",
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_10_01",
+      "term": "蓝黑墨水换班笔记",
+      "unlock_node_id": "V01_S10_N015",
+      "status": "unlocked",
+      "protagonist_note": "苏格兰场内部档案室只有正经文书才领得到这种铁胆蓝黑墨水。克拉拉一个大门不出的闺秀，茶盘底下怎么会压着这种笔记，比两块方糖甜得多。",
+      "category": "clue"
+    },
+    {
+      "glossary_id": "GLOSS_V01_10_02",
+      "term": "南岸当铺字据",
+      "unlock_node_id": "V01_S10_N016",
+      "status": "unlocked",
+      "protagonist_note": "雷斯垂德嘴上喊着体面，背地里连女儿手上的字据都压在茶盘底下见不得光。拿去填格雷厄姆勋爵的债洞，难怪他急着办喜事。",
+      "category": "clue"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V01_S10_N001",
+      "type": "narration",
+      "text": "一八八一年十一月六日，星期日，下午三点半。泰晤士河北岸的雷宅客厅里燃着壁炉，银茶壶嘴飘出伯爵茶和炭火的暖气。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S10_N002"
+    },
+    {
+      "node_id": "V01_S10_N002",
+      "type": "action",
+      "text": "我端端正正坐在丝绒扶手椅边缘，黑丝绒面纱女帽的纱帘遮住半张脸，连一缕红发都没露出来，黑羊皮手套也严严实实裹住了右腕旧疤。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm",
+      "next_node_id": "V01_S10_N003"
+    },
+    {
+      "node_id": "V01_S10_N003",
+      "type": "action",
+      "text": "雷斯垂德摘了圆顶礼帽夹在臂弯里，站在壁炉边又摩挲了两下大衣第二颗铜扣，另一只手按着兜里的黑皮记事本，给骨瓷茶杯丢进两块方糖。旁边的克拉拉戴着蕾丝束带闺秀软帽，正低头轻轻绞着浅白手帕的流苏。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "雷斯垂德",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_N004"
+    },
+    {
+      "node_id": "V01_S10_N004",
+      "type": "dialogue",
+      "text": "阿什沃斯小姐，您别见怪。这屋里茶具虽旧，好歹是我太太生前置办的正经骨瓷。上回在后门仓促，倒委屈您站着说话了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_N005"
+    },
+    {
+      "node_id": "V01_S10_N005",
+      "type": "dialogue",
+      "text": "警长先生言重了。我家道中落，能在体面人家的炉火边讨一杯热茶，已经是求之不得的礼遇。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure",
+      "next_node_id": "V01_S10_N006"
+    },
+    {
+      "node_id": "V01_S10_N006",
+      "type": "dialogue",
+      "text": "您看人准。苏格兰场最近几桩头疼案子，报纸上都点着我的名夸呢。厅里几位上司前天还拍着我的肩膀说，年底升迁的名额跑不了。趁着今儿高兴，我也把克拉拉的终身大事定下来了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_N007"
+    },
+    {
+      "node_id": "V01_S10_N007",
+      "type": "dialogue",
+      "text": "爸，茶凉了，我替您再添点热水吧。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "timid",
+      "next_node_id": "V01_S10_N008"
+    },
+    {
+      "node_id": "V01_S10_N008",
+      "type": "dialogue",
+      "text": "添什么水，这两块方糖才刚化开。阿什沃斯小姐，您听我说，格雷厄姆勋爵虽说年纪大了二十来岁，可人家手里攥着西区的门路，又是我多年的旧债主。下个月婚事一办，旧账一笔勾销，我在厅里的位子也就彻底稳了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "smug",
+      "next_node_id": "V01_S10_N009"
+    },
+    {
+      "node_id": "V01_S10_N009",
+      "type": "inner_thought",
+      "text": "拿亲女儿去填旧债主的窟窿，嘴上还说得这么冠冕堂皇。我垂眼抿茶，隔着黑纱正好瞥见克拉拉手里的银茶盘底沿，压着一角露出蓝黑墨水字迹的便条。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm",
+      "next_node_id": "V01_S10_N010"
+    },
+    {
+      "node_id": "V01_S10_N010",
+      "type": "action",
+      "text": "克拉拉乖顺地点了点头，手里那块手帕的流苏却已经被她绞成了一团细麻绳，茶勺碰在瓷杯沿上发出一声轻响。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "nervous",
+      "next_node_id": "V01_S10_C1"
+    },
+    {
+      "node_id": "V01_S10_C1_A1",
+      "type": "dialogue",
+      "text": "警长先生真是把账算得通透。既有勋爵做靠山，又能顺势抹平旧人情，换作旁人，怕是想破脑袋也凑不出这么周全的体面。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure",
+      "next_node_id": "V01_S10_C1_A2"
+    },
+    {
+      "node_id": "V01_S10_C1_A2",
+      "type": "dialogue",
+      "text": "到底是大户人家出身的阿什沃斯小姐，听得懂我的苦心。做男人嘛，外头撑门面，家里讲究个安稳配合。克拉拉从小就省心，不会叫我丢脸。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_C1_A3"
+    },
+    {
+      "node_id": "V01_S10_C1_A3",
+      "type": "dialogue",
+      "text": "嗯，我听爸安排。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "sad_quiet",
+      "next_node_id": "V01_S10_N011"
+    },
+    {
+      "node_id": "V01_S10_C1_B1",
+      "type": "dialogue",
+      "text": "格雷厄姆勋爵的名字，我在西区茶会上倒是耳熟。只是听说他性子挑剔得很，警长先生和他究竟是哪年结下的交情呀？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "curious_innocent",
+      "next_node_id": "V01_S10_C1_B2"
+    },
+    {
+      "node_id": "V01_S10_C1_B2",
+      "type": "dialogue",
+      "text": "那都是几年前置办体面宅子留下的周转事了，说出来也不怕您笑话，如今西区物价高，做警长的也得打肿脸撑场面。好在勋爵赏识我办事利索，答应这桩婚事就替我压住旧债。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "defensive_proud",
+      "next_node_id": "V01_S10_C1_B3"
+    },
+    {
+      "node_id": "V01_S10_C1_B3",
+      "type": "dialogue",
+      "text": "爸，阿什沃斯小姐只是随口问问，您喝口茶顺顺气吧。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "timid",
+      "next_node_id": "V01_S10_N011"
+    },
+    {
+      "node_id": "V01_S10_C1_C1",
+      "type": "dialogue",
+      "text": "这桩亲事体面归体面，我看还是克拉拉小姐心善懂事。年纪轻轻就能守得住规矩，安安静静替父亲撑起茶席，可比什么爵位都难得。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure",
+      "next_node_id": "V01_S10_C1_C2"
+    },
+    {
+      "node_id": "V01_S10_C1_C2",
+      "type": "dialogue",
+      "text": "那是自然，我女儿随我，出门从来不让人挑毛病。只是小姑娘家家的，哪懂什么叫前程？有我替她挑着，总强过她自个儿胡乱瞎撞。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_C1_C3"
+    },
+    {
+      "node_id": "V01_S10_C1_C3",
+      "type": "dialogue",
+      "text": "谢谢阿什沃斯小姐夸奖，我做得还不够好。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "shy_sad",
+      "next_node_id": "V01_S10_N011"
+    },
+    {
+      "node_id": "V01_S10_N011",
+      "type": "dialogue",
+      "text": "对了，阿什沃斯小姐方才不是想打听旧案的章法么？我楼上书房刚好压着两本去年的破案旧卷宗，您稍坐一会儿，我这就上去取下来给您开开眼。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_N012"
+    },
+    {
+      "node_id": "V01_S10_N012",
+      "type": "action",
+      "text": "他将黑皮记事本塞回内袋，夹着礼帽迈步上了木楼梯，皮鞋底踩得台阶咚咚直响，很快消失在二楼拐角。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "雷斯垂德",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "calm",
+      "next_node_id": "V01_S10_N013"
+    },
+    {
+      "node_id": "V01_S10_N013",
+      "type": "dialogue",
+      "text": "阿什沃斯小姐，您别见笑。我爸他……一说起厅里的案子就停不下来，其实他对家里向来也是极看重体面的，只是有时候说话直了些，您千万别放在心上。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "nervous",
+      "next_node_id": "V01_S10_N014"
+    },
+    {
+      "node_id": "V01_S10_N014",
+      "type": "action",
+      "text": "我没摘黑羊皮手套，端起骨瓷杯轻轻抿了一口，目光越过茶杯沿，稳稳落在她茶盘底边那两张露了角的纸上。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "tease",
+      "next_node_id": "V01_S10_N015"
+    },
+    {
+      "node_id": "V01_S10_N015",
+      "type": "dialogue",
+      "text": "放心，我不会放在心上。倒是克拉拉小姐，您端着茶盘手一直发颤，压在底下的那张蓝黑墨水换班笔记，和南岸当铺的字据，怕是再藏不住啦。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S10_N016"
+    },
+    {
+      "node_id": "V01_S10_N016",
+      "type": "dialogue",
+      "text": "您怎么看得见？求您小声点，别让我爸听见！那两张纸……我真的没有偷看警署机密，我只是怕他账目对不上，才偷偷记下来的。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "panicked",
+      "next_node_id": "V01_S10_C2"
+    },
+    {
+      "node_id": "V01_S10_C2_A1",
+      "type": "dialogue",
+      "text": "小姑娘真乖，可惜乖得太天真了。南岸当铺的票据一旦转到格雷厄姆勋爵手上，你猜你父亲会替你遮掩，还是把责任全推给你这个不懂事的女儿？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S10_C2_A2"
+    },
+    {
+      "node_id": "V01_S10_C2_A2",
+      "type": "dialogue",
+      "text": "他不会的……他只是最近手头紧，才总爱发脾气。可上回我把母亲留的银胸针拿去周转，他连问都没问一句，只怪我没早点把银钱凑齐。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "hurt_realization",
+      "next_node_id": "V01_S10_C2_A3"
+    },
+    {
+      "node_id": "V01_S10_C2_A3",
+      "type": "dialogue",
+      "text": "你看，你自己心里明明有数。赶紧把字据塞回袖口里去，等会儿茶凉了，你还得笑着听他吹嘘体面呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "tease",
+      "next_node_id": "V01_S10_N017"
+    },
+    {
+      "node_id": "V01_S10_C2_B1",
+      "type": "dialogue",
+      "text": "怕什么呀，我又不是来告状的。今天这事我可以替你烂在肚子里，不过你得答应我，下次警署档案室再改蓝黑墨水的换班表，记得顺手抄一份给我。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S10_C2_B2"
+    },
+    {
+      "node_id": "V01_S10_C2_B2",
+      "type": "dialogue",
+      "text": "您……您要档案室的换班表做什么？那可是犯规矩的事呀。要是我爸知道了，他肯定会把我关在阁楼里不准出门。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "panicked",
+      "next_node_id": "V01_S10_C2_B3"
+    },
+    {
+      "node_id": "V01_S10_C2_B3",
+      "type": "dialogue",
+      "text": "总好过下个月就被送去给老勋爵抵债强吧？慢慢想，小姐。把纸收好了，楼上书房的门响了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm",
+      "next_node_id": "V01_S10_N017"
+    },
+    {
+      "node_id": "V01_S10_C2_C1",
+      "type": "dialogue",
+      "text": "真可怜哪。你替他跑南岸当铺赎东西，连档案室的换班时间都偷偷抄下来怕出纰漏，结果他转头喝着两块方糖的红茶，就把你按斤两卖给了旧债主。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S10_C2_C2"
+    },
+    {
+      "node_id": "V01_S10_C2_C2",
+      "type": "dialogue",
+      "text": "别说了……求您别这么说！我明明知道他眼里只有升迁和面子，可我连反驳的话都不知道该怎么开口，难道我这辈子就只值他一张旧欠条么？",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "hurt_realization",
+      "next_node_id": "V01_S10_C2_C3"
+    },
+    {
+      "node_id": "V01_S10_C2_C3",
+      "type": "dialogue",
+      "text": "值多少，得你自己去称。先把字据藏进袖口，擦干眼角，别让你亲爱的父亲瞧出破绽。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure",
+      "next_node_id": "V01_S10_N017"
+    },
+    {
+      "node_id": "V01_S10_N017",
+      "type": "action",
+      "text": "克拉拉飞快将茶盘下的换班笔记和南岸当铺字据卷起来塞进袖口暗袋，松开被绞皱的手帕流苏，硬把快涌出来的眼泪忍了回去。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "determined_sad",
+      "next_node_id": "V01_S10_N018"
+    },
+    {
+      "node_id": "V01_S10_N018",
+      "type": "dialogue",
+      "text": "阿什沃斯小姐，下周三午后我爸要去厅里值班。您要是还想来喝茶，就走后门吧。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "quiet_resolve",
+      "next_node_id": "V01_S10_N019"
+    },
+    {
+      "node_id": "V01_S10_N019",
+      "type": "narration",
+      "text": "楼梯木板传来沉重的脚步声，雷斯垂德抱着两本泛黄卷宗回到客厅，墙上的黄铜挂钟刚好指向四点二十分。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S10_N020"
+    },
+    {
+      "node_id": "V01_S10_N020",
+      "type": "dialogue",
+      "text": "久等了，阿什沃斯小姐！您瞧这两本旧案记录，当年全靠我盯死了几个关键证人。来，克拉拉，再给阿什沃斯小姐换杯热的。",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud",
+      "next_node_id": "V01_S10_N021"
+    },
+    {
+      "node_id": "V01_S10_N021",
+      "type": "dialogue",
+      "text": "警长先生的本事真是令人佩服。只是天色渐渐暗下来，我雇的马车夫不能在门外久等，旧卷宗留待下回再来拜读吧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure",
+      "next_node_id": "V01_S10_N022"
+    },
+    {
+      "node_id": "V01_S10_N022",
+      "type": "action",
+      "text": "我起身按了按黑丝绒面纱女帽，黑羊皮手套稳稳搭在手包铜扣上。出门前，我朝茶盘边的克拉拉轻轻眨了眨眼，她垂下头没再绞手帕。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm",
+      "next_node_id": "V01_S10_N023"
+    },
+    {
+      "node_id": "V01_S10_N023",
+      "type": "inner_thought",
+      "text": "两块方糖化尽了，茶底却是苦的。苏格兰场这潭死水里，第一根刺已经扎进了雷斯垂德最不起眼的后院，下周三午后，就该轮到蓝黑墨水自己开口说话了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V01_S10_C1",
+      "prompt": "雷斯垂德正等着我捧他的场。我该怎么接这句关于格雷厄姆勋爵与仕途的话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V01_S10_C1_OPT1",
+          "text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_flatter_lestrade_promotion",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_A1",
+          "source_text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。"
+        },
+        {
+          "choice_id": "V01_S10_C1_OPT2",
+          "text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_probe_graham_debt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_B1",
+          "source_text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。"
+        },
+        {
+          "choice_id": "V01_S10_C1_OPT3",
+          "text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_compliment_clara_needlework",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_C1",
+          "source_text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S10_C2",
+      "prompt": "雷斯垂德随时会抱着旧卷宗下楼。我要怎么对付手里捏着把柄的克拉拉？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V01_S10_C2_OPT1",
+          "text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_warn_pawnbroker_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_A1",
+          "source_text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。"
+        },
+        {
+          "choice_id": "V01_S10_C2_OPT2",
+          "text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_offer_quiet_shelter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_B1",
+          "source_text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。"
+        },
+        {
+          "choice_id": "V01_S10_C2_OPT3",
+          "text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_twist_blade_cold_father",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_C1",
+          "source_text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V01_S10_N001",
+      "type": "narration",
+      "next_node_id": "V01_S10_N002",
+      "text": "一八八一年十一月六日，星期日，下午三点半。泰晤士河北岸的雷宅客厅里燃着壁炉，银茶壶嘴飘出伯爵茶和炭火的暖气。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S10_N002",
+      "type": "action",
+      "next_node_id": "V01_S10_N003",
+      "text": "我端端正正坐在丝绒扶手椅边缘，黑丝绒面纱女帽的纱帘遮住半张脸，连一缕红发都没露出来，黑羊皮手套也严严实实裹住了右腕旧疤。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S10_N003",
+      "type": "action",
+      "next_node_id": "V01_S10_N004",
+      "text": "雷斯垂德摘了圆顶礼帽夹在臂弯里，站在壁炉边又摩挲了两下大衣第二颗铜扣，另一只手按着兜里的黑皮记事本，给骨瓷茶杯丢进两块方糖。旁边的克拉拉戴着蕾丝束带闺秀软帽，正低头轻轻绞着浅白手帕的流苏。",
+      "speaker_label": "雷斯垂德",
+      "speaker_name": "雷斯垂德",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_N004",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N005",
+      "text": "阿什沃斯小姐，您别见怪。这屋里茶具虽旧，好歹是我太太生前置办的正经骨瓷。上回在后门仓促，倒委屈您站着说话了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_N005",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N006",
+      "text": "警长先生言重了。我家道中落，能在体面人家的炉火边讨一杯热茶，已经是求之不得的礼遇。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure"
+    },
+    {
+      "node_id": "V01_S10_N006",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N007",
+      "text": "您看人准。苏格兰场最近几桩头疼案子，报纸上都点着我的名夸呢。厅里几位上司前天还拍着我的肩膀说，年底升迁的名额跑不了。趁着今儿高兴，我也把克拉拉的终身大事定下来了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_N007",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N008",
+      "text": "爸，茶凉了，我替您再添点热水吧。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "timid"
+    },
+    {
+      "node_id": "V01_S10_N008",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N009",
+      "text": "添什么水，这两块方糖才刚化开。阿什沃斯小姐，您听我说，格雷厄姆勋爵虽说年纪大了二十来岁，可人家手里攥着西区的门路，又是我多年的旧债主。下个月婚事一办，旧账一笔勾销，我在厅里的位子也就彻底稳了。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S10_N009",
+      "type": "inner_thought",
+      "next_node_id": "V01_S10_N010",
+      "text": "拿亲女儿去填旧债主的窟窿，嘴上还说得这么冠冕堂皇。我垂眼抿茶，隔着黑纱正好瞥见克拉拉手里的银茶盘底沿，压着一角露出蓝黑墨水字迹的便条。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S10_N010",
+      "type": "action",
+      "next_node_id": "V01_S10_C1",
+      "text": "克拉拉乖顺地点了点头，手里那块手帕的流苏却已经被她绞成了一团细麻绳，茶勺碰在瓷杯沿上发出一声轻响。",
+      "speaker_label": "克拉拉",
+      "speaker_name": "克拉拉",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V01_S10_C1",
+      "type": "choice",
+      "prompt": "雷斯垂德正等着我捧他的场。我该怎么接这句关于格雷厄姆勋爵与仕途的话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V01_S10_C1_OPT1",
+          "text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_flatter_lestrade_promotion",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_A1",
+          "source_text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。"
+        },
+        {
+          "choice_id": "V01_S10_C1_OPT2",
+          "text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_probe_graham_debt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_B1",
+          "source_text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。"
+        },
+        {
+          "choice_id": "V01_S10_C1_OPT3",
+          "text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_compliment_clara_needlework",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C1_C1",
+          "source_text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S10_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_A2",
+      "text": "警长先生真是把账算得通透。既有勋爵做靠山，又能顺势抹平旧人情，换作旁人，怕是想破脑袋也凑不出这么周全的体面。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure"
+    },
+    {
+      "node_id": "V01_S10_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_A3",
+      "text": "到底是大户人家出身的阿什沃斯小姐，听得懂我的苦心。做男人嘛，外头撑门面，家里讲究个安稳配合。克拉拉从小就省心，不会叫我丢脸。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N011",
+      "text": "嗯，我听爸安排。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "sad_quiet"
+    },
+    {
+      "node_id": "V01_S10_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_B2",
+      "text": "格雷厄姆勋爵的名字，我在西区茶会上倒是耳熟。只是听说他性子挑剔得很，警长先生和他究竟是哪年结下的交情呀？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "curious_innocent"
+    },
+    {
+      "node_id": "V01_S10_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_B3",
+      "text": "那都是几年前置办体面宅子留下的周转事了，说出来也不怕您笑话，如今西区物价高，做警长的也得打肿脸撑场面。好在勋爵赏识我办事利索，答应这桩婚事就替我压住旧债。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "defensive_proud"
+    },
+    {
+      "node_id": "V01_S10_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N011",
+      "text": "爸，阿什沃斯小姐只是随口问问，您喝口茶顺顺气吧。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "timid"
+    },
+    {
+      "node_id": "V01_S10_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_C2",
+      "text": "这桩亲事体面归体面，我看还是克拉拉小姐心善懂事。年纪轻轻就能守得住规矩，安安静静替父亲撑起茶席，可比什么爵位都难得。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure"
+    },
+    {
+      "node_id": "V01_S10_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C1_C3",
+      "text": "那是自然，我女儿随我，出门从来不让人挑毛病。只是小姑娘家家的，哪懂什么叫前程？有我替她挑着，总强过她自个儿胡乱瞎撞。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N011",
+      "text": "谢谢阿什沃斯小姐夸奖，我做得还不够好。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "shy_sad"
+    },
+    {
+      "node_id": "V01_S10_N011",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N012",
+      "text": "对了，阿什沃斯小姐方才不是想打听旧案的章法么？我楼上书房刚好压着两本去年的破案旧卷宗，您稍坐一会儿，我这就上去取下来给您开开眼。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_N012",
+      "type": "action",
+      "next_node_id": "V01_S10_N013",
+      "text": "他将黑皮记事本塞回内袋，夹着礼帽迈步上了木楼梯，皮鞋底踩得台阶咚咚直响，很快消失在二楼拐角。",
+      "speaker_label": "雷斯垂德",
+      "speaker_name": "雷斯垂德",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S10_N013",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N014",
+      "text": "阿什沃斯小姐，您别见笑。我爸他……一说起厅里的案子就停不下来，其实他对家里向来也是极看重体面的，只是有时候说话直了些，您千万别放在心上。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "nervous"
+    },
+    {
+      "node_id": "V01_S10_N014",
+      "type": "action",
+      "next_node_id": "V01_S10_N015",
+      "text": "我没摘黑羊皮手套，端起骨瓷杯轻轻抿了一口，目光越过茶杯沿，稳稳落在她茶盘底边那两张露了角的纸上。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "tease"
+    },
+    {
+      "node_id": "V01_S10_N015",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N016",
+      "text": "放心，我不会放在心上。倒是克拉拉小姐，您端着茶盘手一直发颤，压在底下的那张蓝黑墨水换班笔记，和南岸当铺的字据，怕是再藏不住啦。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S10_N016",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2",
+      "text": "您怎么看得见？求您小声点，别让我爸听见！那两张纸……我真的没有偷看警署机密，我只是怕他账目对不上，才偷偷记下来的。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "panicked"
+    },
+    {
+      "node_id": "V01_S10_C2",
+      "type": "choice",
+      "prompt": "雷斯垂德随时会抱着旧卷宗下楼。我要怎么对付手里捏着把柄的克拉拉？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V01_S10_C2_OPT1",
+          "text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_warn_pawnbroker_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_A1",
+          "source_text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。"
+        },
+        {
+          "choice_id": "V01_S10_C2_OPT2",
+          "text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_offer_quiet_shelter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_B1",
+          "source_text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。"
+        },
+        {
+          "choice_id": "V01_S10_C2_OPT3",
+          "text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s10_twist_blade_cold_father",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S10_C2_C1",
+          "source_text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S10_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_A2",
+      "text": "小姑娘真乖，可惜乖得太天真了。南岸当铺的票据一旦转到格雷厄姆勋爵手上，你猜你父亲会替你遮掩，还是把责任全推给你这个不懂事的女儿？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S10_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_A3",
+      "text": "他不会的……他只是最近手头紧，才总爱发脾气。可上回我把母亲留的银胸针拿去周转，他连问都没问一句，只怪我没早点把银钱凑齐。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "hurt_realization"
+    },
+    {
+      "node_id": "V01_S10_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N017",
+      "text": "你看，你自己心里明明有数。赶紧把字据塞回袖口里去，等会儿茶凉了，你还得笑着听他吹嘘体面呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "tease"
+    },
+    {
+      "node_id": "V01_S10_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_B2",
+      "text": "怕什么呀，我又不是来告状的。今天这事我可以替你烂在肚子里，不过你得答应我，下次警署档案室再改蓝黑墨水的换班表，记得顺手抄一份给我。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S10_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_B3",
+      "text": "您……您要档案室的换班表做什么？那可是犯规矩的事呀。要是我爸知道了，他肯定会把我关在阁楼里不准出门。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "panicked"
+    },
+    {
+      "node_id": "V01_S10_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N017",
+      "text": "总好过下个月就被送去给老勋爵抵债强吧？慢慢想，小姐。把纸收好了，楼上书房的门响了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S10_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_C2",
+      "text": "真可怜哪。你替他跑南岸当铺赎东西，连档案室的换班时间都偷偷抄下来怕出纰漏，结果他转头喝着两块方糖的红茶，就把你按斤两卖给了旧债主。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S10_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_C2_C3",
+      "text": "别说了……求您别这么说！我明明知道他眼里只有升迁和面子，可我连反驳的话都不知道该怎么开口，难道我这辈子就只值他一张旧欠条么？",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "hurt_realization"
+    },
+    {
+      "node_id": "V01_S10_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N017",
+      "text": "值多少，得你自己去称。先把字据藏进袖口，擦干眼角，别让你亲爱的父亲瞧出破绽。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure"
+    },
+    {
+      "node_id": "V01_S10_N017",
+      "type": "action",
+      "next_node_id": "V01_S10_N018",
+      "text": "克拉拉飞快将茶盘下的换班笔记和南岸当铺字据卷起来塞进袖口暗袋，松开被绞皱的手帕流苏，硬把快涌出来的眼泪忍了回去。",
+      "speaker_label": "克拉拉",
+      "speaker_name": "克拉拉",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "determined_sad"
+    },
+    {
+      "node_id": "V01_S10_N018",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N019",
+      "text": "阿什沃斯小姐，下周三午后我爸要去厅里值班。您要是还想来喝茶，就走后门吧。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉",
+      "box_type": "dialogue",
+      "slot": "center",
+      "form_id": "debutante_lace_bonnet",
+      "expression_id": "quiet_resolve"
+    },
+    {
+      "node_id": "V01_S10_N019",
+      "type": "narration",
+      "next_node_id": "V01_S10_N020",
+      "text": "楼梯木板传来沉重的脚步声，雷斯垂德抱着两本泛黄卷宗回到客厅，墙上的黄铜挂钟刚好指向四点二十分。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S10_N020",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N021",
+      "text": "久等了，阿什沃斯小姐！您瞧这两本旧案记录，当年全靠我盯死了几个关键证人。来，克拉拉，再给阿什沃斯小姐换杯热的。",
+      "speaker_label": "雷斯垂德",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "inspector_home_coat",
+      "expression_id": "proud"
+    },
+    {
+      "node_id": "V01_S10_N021",
+      "type": "dialogue",
+      "next_node_id": "V01_S10_N022",
+      "text": "警长先生的本事真是令人佩服。只是天色渐渐暗下来，我雇的马车夫不能在门外久等，旧卷宗留待下回再来拜读吧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "gentle_demure"
+    },
+    {
+      "node_id": "V01_S10_N022",
+      "type": "action",
+      "next_node_id": "V01_S10_N023",
+      "text": "我起身按了按黑丝绒面纱女帽，黑羊皮手套稳稳搭在手包铜扣上。出门前，我朝茶盘边的克拉拉轻轻眨了眨眼，她垂下头没再绞手帕。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S10_N023",
+      "type": "inner_thought",
+      "end_type": "scene_end",
+      "text": "两块方糖化尽了，茶底却是苦的。苏格兰场这潭死水里，第一根刺已经扎进了雷斯垂德最不起眼的后院，下周三午后，就该轮到蓝黑墨水自己开口说话了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "lady_ashworth_veiled",
+      "expression_id": "mesugaki_tease"
+    }
+  ]
+}

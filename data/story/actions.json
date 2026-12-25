@@ -1,0 +1,111 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": "data/story/scenes",
+  "rules": {
+    "action_key": "An action key is action, state, or a key that ends in _action.",
+    "copied": "Each row copies the scene id, node id, choice id, action key, and action value exactly as the scene file stores it. Dialogue text is not copied.",
+    "omit": "A scene with no such action is omitted. A node whose type is action is not itself an action key."
+  },
+  "action_count": 13,
+  "action_keys": [
+    "action",
+    "box_action",
+    "plate_tamper_action",
+    "shed_action",
+    "state"
+  ],
+  "actions": [
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_A",
+      "action_key": "plate_tamper_action",
+      "action_value": "seal_in_lead"
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_B",
+      "action_key": "plate_tamper_action",
+      "action_value": "keep_code_leverage"
+    },
+    {
+      "scene_id": "R2_S14",
+      "node_id": "R2_S14_N20",
+      "choice_id": "C1_C",
+      "action_key": "plate_tamper_action",
+      "action_value": "copy_and_blur"
+    },
+    {
+      "scene_id": "R5_S08",
+      "node_id": "R5_S08_N40",
+      "choice_id": "C2_A",
+      "action_key": "box_action",
+      "action_value": "seal_intact"
+    },
+    {
+      "scene_id": "R5_S08",
+      "node_id": "R5_S08_N40",
+      "choice_id": "C2_B",
+      "action_key": "box_action",
+      "action_value": "slip_peek"
+    },
+    {
+      "scene_id": "R5_S08",
+      "node_id": "R5_S08_N40",
+      "choice_id": "C2_C",
+      "action_key": "box_action",
+      "action_value": "plant_false_slip"
+    },
+    {
+      "scene_id": "R5_S09",
+      "node_id": "R5_S09_N44",
+      "choice_id": "C2_A",
+      "action_key": "shed_action",
+      "action_value": "copy_ledger_keep_seal"
+    },
+    {
+      "scene_id": "R5_S09",
+      "node_id": "R5_S09_N44",
+      "choice_id": "C2_B",
+      "action_key": "shed_action",
+      "action_value": "pry_corner_receipt"
+    },
+    {
+      "scene_id": "R5_S09",
+      "node_id": "R5_S09_N44",
+      "choice_id": "C2_C",
+      "action_key": "shed_action",
+      "action_value": "false_bait_east"
+    },
+    {
+      "scene_id": "V01_S04",
+      "node_id": "V01_S04_C2",
+      "choice_id": "V01_S04_C2_OPT1",
+      "action_key": "action",
+      "action_value": "deliver_to_irene"
+    },
+    {
+      "scene_id": "V01_S04",
+      "node_id": "V01_S04_C2",
+      "choice_id": "V01_S04_C2_OPT2",
+      "action_key": "action",
+      "action_value": "deliver_to_irene"
+    },
+    {
+      "scene_id": "V01_S04",
+      "node_id": "V01_S04_C2",
+      "choice_id": "V01_S04_C2_OPT3",
+      "action_key": "action",
+      "action_value": "deliver_to_irene"
+    },
+    {
+      "scene_id": "V02_S06",
+      "node_id": "V02_S06_C1",
+      "choice_id": "V02_S06_C1_OPT1",
+      "action_key": "state",
+      "action_value": "moved_to_vault_queue"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "for": "playable client",
+  "matched_with": [
+    "data/story/gaps.json",
+    "data/story/flag_gaps.json"
+  ],
+  "counts": {
+    "missing_scene": 2,
+    "unwritten_flag_read": 3,
+    "group_end": 11
+  },
+  "stops": [
+    {
+      "kind": "missing_scene",
+      "scene_id": "R5_S04",
+      "pointed_by": [
+        {
+          "scene_id": "R5_S03",
+          "pointer_kind": "next_pointer",
+          "sources": [
+            "locations.json",
+            "order.json",
+            "scenes/R5_S03.json"
+          ]
+        }
+      ],
+      "gap_reasons": [
+        {
+          "kind": "next_pointer_missing_scene",
+          "detail": "A next pointer names a scene id that has no scene file."
+        },
+        {
+          "kind": "gap_source_recheck",
+          "detail": "Drive source for R5_S03 still names R5_S04. R5_S03 stays converted. The Drive file for R5_S04 is PENDING_QA, so conversion rules leave R5_S04 unconverted and both next-pointer gaps stay documented."
+        }
+      ]
+    },
+    {
+      "kind": "missing_scene",
+      "scene_id": "R6_S05",
+      "pointed_by": [
+        {
+          "scene_id": "R6_S04",
+          "pointer_kind": "goto",
+          "owner": "R6_S04_N032",
+          "destination": "R6_S05_N001"
+        }
+      ],
+      "gap_reasons": [
+        {
+          "kind": "destination_missing_scene",
+          "detail": "A choice or goto destination names a scene that has no scene file."
+        },
+        {
+          "kind": "destination_source_recheck",
+          "detail": "Drive source for R6_S05 is present and is not PENDING_QA, but the file has no RELEASED status and the project index does not list it as released. Conversion rules leave it unconverted. No choice in R6_S04 names this scene; node R6_S04_N032 does."
+        }
+      ]
+    },
+    {
+      "kind": "unwritten_flag_read",
+      "flag_id": "r3_s08_fold_clue_found",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "read_field": "conditions.all.flag",
+      "gap_reason": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "unwritten_flag_read",
+      "flag_id": "r3_s08_grey_wax_note",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "read_field": "conditions.all.flag",
+      "gap_reason": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "unwritten_flag_read",
+      "flag_id": "r3_s09_hijack_confirmed",
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "read_field": "conditions.all.flag",
+      "gap_reason": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "V01_S26",
+      "group": "V01",
+      "group_kind": "volume",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "V02_S36",
+      "group": "V02",
+      "group_kind": "volume",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "V03_S36",
+      "group": "V03",
+      "group_kind": "volume",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "V04_S28",
+      "group": "V04",
+      "group_kind": "volume",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "V05_S30",
+      "group": "V05",
+      "group_kind": "volume",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R1_S38",
+      "group": "R1",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R2_S38",
+      "group": "R2",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R3_S38",
+      "group": "R3",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R4_S38",
+      "group": "R4",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R5_S38",
+      "group": "R5",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    },
+    {
+      "kind": "group_end",
+      "scene_id": "R6_S38",
+      "group": "R6",
+      "group_kind": "route",
+      "gap_reasons": [
+        {
+          "kind": "group_end_without_continuation",
+          "detail": "Play order ends this volume or route and no next pointer continues it."
+        },
+        {
+          "kind": "group_end_source_recheck",
+          "detail": "Drive source script does not name a following scene, so this volume or route end stays an end."
+        }
+      ]
+    }
+  ]
+}

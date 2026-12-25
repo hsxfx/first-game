@@ -1,0 +1,1529 @@
+{
+  "scene_id": "V03_S07",
+  "title": "V03_S07｜捕虫网与假姓氏：梅里皮特之家的下午茶陷阱",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S07_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1882年2月13日（星期一）15:15，梅里皮特之家玻璃暖房外荒原沼泽小径（半公开室内转室外，T3_STAGE_DARTMOOR）。梅格·凯恩借风寒全程戴严深灰旧羊毛圆帽压严暗赤铜长发、全程黑羊皮长手套遮右腕旧疤；她在雪松标本夹暗格摸出半张撕毁的伦敦药商寄运单（带白教堂断供药船同批次钢印与埃克塞特邮路延误批注）。夏洛蒂由此点出荒原与伦敦两头同时借尸还魂，琼警觉梅格对药商印记的异常熟悉并紧咬其右腕避力习惯。梅格借力打力既守住双面潜伏底牌，又把斯台普顿线的真假姓氏疑云撬开第一道缺口；夏洛蒂收起碎单拟电核邮路，三人未碰那壶冷茶，退回沼泽小径。",
+  "location_id": "LOC_merripit_conservatory",
+  "meta": {
+    "time": "1882年2月13日（星期一）14:20–15:15",
+    "location": "梅里皮特之家玻璃暖房与荒原沼泽小径（半公开室内）",
+    "location_id": "LOC_merripit_conservatory",
+    "bg_asset_id": "BG_MERRIPIT_CONSERVATORY_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_joan"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "暖房属半公开场域，梅格·凯恩借风寒全程戴严深灰旧羊毛圆帽压严暗赤铜长发，全程黑羊皮长手套遮右腕旧疤，绝不摘下。",
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TOOLTIP_V03_S07_01",
+      "glossary_id": "GLOSS_V03_S07_01",
+      "term": "白教堂断供钢印",
+      "category": "clue",
+      "unlock_node_id": "V03_S07_N015",
+      "status": "unlocked",
+      "short_def": "无墨压印在伦敦药商寄运单底角的批次暗记，与白教堂近期断供药船的货单同源。",
+      "protagonist_note": "这批印子我在东区药船交割单上见过好几回，绝不会错。能把同一号货拆到德文郡来，背后肯定有人两头通吃。"
+    },
+    {
+      "tooltip_id": "TOOLTIP_V03_S07_02",
+      "glossary_id": "GLOSS_V03_S07_02",
+      "term": "埃克塞特邮路延误",
+      "category": "lore",
+      "unlock_node_id": "V03_S07_N019",
+      "status": "unlocked",
+      "short_def": "寄运单背面的铁胆墨水批注，显示发往达特穆尔周边的药商包裹在埃克塞特分拣站滞留两日。",
+      "protagonist_note": "大雾封路刚好成了掩人耳目的好借口，让伦敦和荒原两边的账面时间差出整整两天。"
+    },
+    {
+      "tooltip_id": "TOOLTIP_V03_S07_03",
+      "glossary_id": "GLOSS_V03_S07_03",
+      "term": "绿纱捕虫网与假姓氏",
+      "category": "item",
+      "unlock_node_id": "V03_S07_N006",
+      "status": "unlocked",
+      "short_def": "倚在梅里皮特之家玻璃暖房角落的绿纱博物采集网，与桌边雪松蝶匣一同勾勒出暖房主人的乡绅做派。",
+      "protagonist_note": "抓蛾子抓得连热茶都备好在半公开暖房里等人上门，这位主人家藏着的心思，怕不止标本那么简单。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S07_N001",
+      "type": "narration",
+      "text": "一八八二年二月十三日，午后两点二十分。格林彭泥潭对岸的梅里皮特之家玻璃暖房闷着股湿草药味，冷雾贴在棚顶没散。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V03_S07_N002"
+    },
+    {
+      "node_id": "V03_S07_N002",
+      "type": "action",
+      "text": "我踩着石板小径跨进半敞的铁框玻璃门，顺手把深灰旧羊毛圆帽又往下压了一截，黑羊皮长手套扣紧袖口，半点没让暗赤铜长发和右腕旧疤透出风来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N003"
+    },
+    {
+      "node_id": "V03_S07_N003",
+      "type": "dialogue",
+      "text": "「门别关死，梅格。暖房里潮气重，你刚才在泥潭边咳了两声，捂这么严实倒容易发汗受凉。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N004"
+    },
+    {
+      "node_id": "V03_S07_N004",
+      "type": "dialogue",
+      "text": "「哎呀，华生医生心真细。庄园风寒刚压下去点，我可不想吹两口荒原风，回头还得烦您开苦汤子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N005"
+    },
+    {
+      "node_id": "V03_S07_N005",
+      "type": "dialogue",
+      "text": "「茶壶还是温的。主人说去西坡追蝶，留了一桌银器茶点，人却没影儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N006"
+    },
+    {
+      "node_id": "V03_S07_N006",
+      "type": "action",
+      "text": "夏洛蒂没碰茶杯，只用指背贴了贴银壶外壁，目光很快扫过墙角靠着的那柄绿纱捕虫网，又落到花架边两排整齐码放的雪松蝶匣上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N007"
+    },
+    {
+      "node_id": "V03_S07_N007",
+      "type": "dialogue",
+      "text": "「水刚离火，茶沫还浮着。荒原上哪有把热茶摆在暖房里等生客的规矩。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N008"
+    },
+    {
+      "node_id": "V03_S07_N008",
+      "type": "dialogue",
+      "text": "「兴许乡绅热心肠？杯子倒擦得真亮，连灰都没落一星。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N009"
+    },
+    {
+      "node_id": "V03_S07_N009",
+      "type": "dialogue",
+      "text": "「离茶盘远点。去花架那边看窗栓，有没有外头撬过的痕。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N010"
+    },
+    {
+      "node_id": "V03_S07_N010",
+      "type": "thought",
+      "text": "好个支开人的法子。她眼神全锁在茶壶和脚印上，倒忘了九号夜里偏厅旧药柜翻出的磷粉，还有十号夜里泥潭边的枪声，跟这间暖房隔着一道沟就能对上暗号。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center",
+      "next_node_id": "V03_S07_N011"
+    },
+    {
+      "node_id": "V03_S07_N011",
+      "type": "action",
+      "text": "我乖巧应了一声，慢吞吞蹭到铁艺花架旁，借着假装看蝶类标本的姿势，隔着黑羊皮手套按了按最底层那本厚皮标本夹的书脊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N012"
+    },
+    {
+      "node_id": "V03_S07_N012",
+      "type": "dialogue",
+      "text": "「梅格，让你看窗栓，你摸人家的蝶夹做什么？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N013"
+    },
+    {
+      "node_id": "V03_S07_N013",
+      "type": "dialogue",
+      "text": "「我瞧这只蓝翅子蛾子钉歪了嘛，手欠碰了一下。……哟，这夹层怎么鼓出来一块，塞了旧信纸？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N014"
+    },
+    {
+      "node_id": "V03_S07_N014",
+      "type": "action",
+      "text": "指尖顺着松开的暗格缝一勾，半张撕毁的伦敦药商寄运单滑进掌心。纸边沾着点发潮黄泥，还有一抹极淡的黄绿粉末，跟九号夜里偏厅旧药瓶底沉着的磷粉气味几乎同源。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N015"
+    },
+    {
+      "node_id": "V03_S07_N015",
+      "type": "thought",
+      "text": "坏了，这钢印我太熟了。白教堂断供那艘药船的货单角上压着一模一样的暗纹，底下还用铁胆墨水批了一行埃克塞特邮路延误的小字。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center",
+      "next_node_id": "V03_S07_N016"
+    },
+    {
+      "node_id": "V03_S07_N016",
+      "type": "dialogue",
+      "text": "「站住别动。把手里那张纸摊开，这股草纸味绝不是德文郡本地的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N017"
+    },
+    {
+      "node_id": "V03_S07_N017",
+      "type": "dialogue",
+      "text": "「她捏纸角的姿势不对，夏洛蒂。那半张单子背面还有字，她刚才先翻到带印记那面瞧了一眼。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N018"
+    },
+    {
+      "node_id": "V03_S07_N018",
+      "type": "dialogue",
+      "text": "「大医生冤枉人可不讲道理，我隔着厚手套哪摸得出正反面呀。不信您自己听这纸脆的，跟药铺包苦粉的废单没两样。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N019"
+    },
+    {
+      "node_id": "V03_S07_N019",
+      "type": "dialogue",
+      "text": "「少贫嘴。伦敦药行的草纸，怎么会撕剩半截藏在捉虫人的蝶夹里？给我。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N020"
+    },
+    {
+      "node_id": "V03_S07_N020",
+      "type": "narration",
+      "text": "棚顶冷凝水滴落铁茶盘，轻响一声。夏洛蒂摊开掌心朝我伸手，琼退半步卡住门光，两道视线钉在碎单上。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V03_S07_C1"
+    },
+    {
+      "node_id": "V03_S07_N021A",
+      "type": "dialogue",
+      "text": "「拿去拿去，谁稀罕一张破纸。上头写着埃克塞特邮路延误两天，我光看懂这几个歪字，角边折着免得风吹碎了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N022A"
+    },
+    {
+      "node_id": "V03_S07_N022A",
+      "type": "dialogue",
+      "text": "「别给我折边。你手指压住的正好是发货钢印，想藏给谁看。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N023A"
+    },
+    {
+      "node_id": "V03_S07_N023A",
+      "type": "action",
+      "text": "她一把捏住碎纸上端抽过去，顺手摊平在银茶盘干燥的边缘，压印纹路清清楚楚暴露在午后斜光里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N024"
+    },
+    {
+      "node_id": "V03_S07_N021B",
+      "type": "dialogue",
+      "text": "「给您，福尔摩斯小姐，我连边角都没敢揉皱。邮戳上的埃克塞特倒是真清楚，至于底下压的那串印子，我个跑腿的哪认得那么细。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N022B"
+    },
+    {
+      "node_id": "V03_S07_N022B",
+      "type": "dialogue",
+      "text": "「不认得你刚才倒翻得挺准。那串钢印没有蘸墨，隔着手套你都能避开折痕，梅格，你眼力比我想的好得多。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N023B"
+    },
+    {
+      "node_id": "V03_S07_N023B",
+      "type": "action",
+      "text": "夏洛蒂冷哼一声接过碎纸，指腹轻轻刮过纸面凹凸的钢印槽，眉头越锁越紧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N024"
+    },
+    {
+      "node_id": "V03_S07_N021C",
+      "type": "dialogue",
+      "text": "「先别急着审我呀，大侦探。您自己瞧瞧这无墨钢印，跟前阵子白教堂断供那批药船是不是同一号货？这暖房主人捉蛾子捉到东区码头去了，挺新鲜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N022C"
+    },
+    {
+      "node_id": "V03_S07_N022C",
+      "type": "dialogue",
+      "text": "「你也知道白教堂断供的船号？有意思。单子给我，账咱们待会儿分开算。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N023C"
+    },
+    {
+      "node_id": "V03_S07_N023C",
+      "type": "action",
+      "text": "琼没接话，只把目光从碎纸边角挪回我帽檐底下，手按在医药包铜扣上收紧了几分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N024"
+    },
+    {
+      "node_id": "V03_S07_N024",
+      "type": "dialogue",
+      "text": "「行了，都看清楚。伦敦药商寄运单，邮戳走埃克塞特分拣，铁胆墨批注写着大雾延误两日。撕口是新的，边上沾了格林彭南坡的泥炭灰，还有受潮磷粉。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N025"
+    },
+    {
+      "node_id": "V03_S07_N025",
+      "type": "dialogue",
+      "text": "「九号夜里偏厅旧药柜冒出劣质氯仿沉淀，十号夜里泥潭矮墙外响枪，今天又在这儿翻出白教堂断供药船同批的钢印。两头有人借壳换号，伦敦销货，荒原拿蝶网遮眼。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N026"
+    },
+    {
+      "node_id": "V03_S07_N026",
+      "type": "dialogue",
+      "text": "「你是说，这屋子的主人，和伦敦那批断供药船是同一路人？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N027"
+    },
+    {
+      "node_id": "V03_S07_N027",
+      "type": "dialogue",
+      "text": "「姓氏最容易换。蝶匣标签的笔迹锋利，压笔很重，写埃克塞特邮路批注的人刻意换了左斜草体，可字母转折的顿笔一模一样。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N028"
+    },
+    {
+      "node_id": "V03_S07_N028",
+      "type": "action",
+      "text": "琼没有立刻点头，反而转身面向我，挡住了半扇玻璃透进来的冷白光。她盯着我垂在身侧的黑羊皮手套，声音压得很稳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N029"
+    },
+    {
+      "node_id": "V03_S07_N029",
+      "type": "dialogue",
+      "text": "「先别说斯台普顿。梅格，我问你一句实话。你右手刚才捏那张单子时，腕子一直避着受力，连茶杯边沿都不敢碰，跟你在伦敦药铺递货时的习惯太像了。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N030"
+    },
+    {
+      "node_id": "V03_S07_N030",
+      "type": "dialogue",
+      "text": "「白教堂断供药船的无墨钢印，连苏格兰场的档案员都未必一眼看得出。你刚才捏纸避折痕的手法太熟了，梅格，你一个南下躲风寒的跑腿丫头，打哪儿认得这种暗记？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N031"
+    },
+    {
+      "node_id": "V03_S07_N031",
+      "type": "thought",
+      "text": "这退伍军医平时闷着不吭声，真抠起细节来比猎犬还咬死不放。我右腕那道酸蚀旧疤隔着黑羊皮手套藏得严实，可避力的习惯却没瞒过她的眼睛。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center",
+      "next_node_id": "V03_S07_N032"
+    },
+    {
+      "node_id": "V03_S07_N032",
+      "type": "dialogue",
+      "text": "「哎哟，华生医生，您这审人的架势，不知道的还以为我才是偷船卖药的头目呢。伦敦东区讨生活的人，哪个没替药铺扛过两箱受潮板条。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N033"
+    },
+    {
+      "node_id": "V03_S07_N033",
+      "type": "dialogue",
+      "text": "「扛板条认不出海关钢印。别拿老一套搪塞她，也别拿搪塞我。说点有用的，怎么撬开斯台普顿这层假皮。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N034"
+    },
+    {
+      "node_id": "V03_S07_N034",
+      "type": "narration",
+      "text": "风吹掀茶盘旁那张烫金请帖，「斯台普顿」四个花体字压在雪松蝶匣边。我垂着帽檐顺手把最上层的蝶匣挪偏了些，匣底一道旧刮痕正好露出来，里头还留着半截带弯钩的字母。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V03_S07_C2"
+    },
+    {
+      "node_id": "V03_S07_N035A",
+      "type": "dialogue",
+      "text": "「大侦探自己不也说了，姓氏最容易换。您瞧刚露出来的蝶匣底签，被刮掉的起头字母还剩个带弯钩的『B』，哪来的『S』？寄运单收件栏签的也是旧庄园支脉的简称。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N036A"
+    },
+    {
+      "node_id": "V03_S07_N036A",
+      "type": "dialogue",
+      "text": "「『B』？……巴斯克维尔的旁支？难怪他挑了离泥潭小径最近的一栋屋子，守的恐怕不止几只蛾子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N037A"
+    },
+    {
+      "node_id": "V03_S07_N037A",
+      "type": "dialogue",
+      "text": "「就算他换了姓氏，你眼下也还是躲不过钢印那一问，梅格。回去之后你最好跟我把药单的事说清楚。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N038"
+    },
+    {
+      "node_id": "V03_S07_N035B",
+      "type": "dialogue",
+      "text": "「咳……咳，医生您别瞪我啦，吓得我风寒都重了三分。以前在白教堂老哈罗德后巷帮忙搬箱子，错拿过一回印坏的废单，被他抽了一记手背，这才记死那串钢印的。不信您问福尔摩斯小姐，伦敦底层哪有不认得药钱记号的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N036B"
+    },
+    {
+      "node_id": "V03_S07_N036B",
+      "type": "dialogue",
+      "text": "「老哈罗德后巷？行，你这套说辞我先记着。手腕真发炎了别硬捂着皮手套，回庄园再给你看。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N037B"
+    },
+    {
+      "node_id": "V03_S07_N037B",
+      "type": "dialogue",
+      "text": "「老哈罗德没胆子把手伸进德文郡。别扯东区旧账，拿铅笔把名帖和寄运单的笔迹拓下来，带回庄园比对。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N038"
+    },
+    {
+      "node_id": "V03_S07_N035C",
+      "type": "dialogue",
+      "text": "「行，华生医生眼睛够亮，我也不陪您绕弯子。真要我现在当众掀了底，明天伦敦报上写的就不是乡绅捉蝶，是庄园里混进了个东区药贩子。您确定这笔账，福尔摩斯小姐替我背得起？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N036C"
+    },
+    {
+      "node_id": "V03_S07_N036C",
+      "type": "dialogue",
+      "text": "「梅格，你别拿报社名声吓唬我。人在荒原上失踪过不止一个，你要是敢在药单上瞒报半句，我照样按规矩记在手记里。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N037C"
+    },
+    {
+      "node_id": "V03_S07_N037C",
+      "type": "dialogue",
+      "text": "「都闭嘴。外头碎石径上有动静，像有人路过篱笆外。这局先搁在这儿，谁也不许在暖房里撕破脸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N038"
+    },
+    {
+      "node_id": "V03_S07_N038",
+      "type": "action",
+      "text": "外头小径很快重归风声。我抬手替夏洛蒂把雪松蝶匣合回原位，顺手把那张烫金请帖挪正半边。茶壶里的水已经彻底凉透，壶口飘着一丝极淡的杏仁苦涩气，谁也没真去倒那杯下午茶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none",
+      "next_node_id": "V03_S07_N039"
+    },
+    {
+      "node_id": "V03_S07_N039",
+      "type": "dialogue",
+      "text": "「碎单我收走了，埃克塞特邮路的延误单明天发电报去核。斯台普顿这个名字挂在门牌上太新，底下的旧账迟早得翻出来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left",
+      "next_node_id": "V03_S07_N040"
+    },
+    {
+      "node_id": "V03_S07_N040",
+      "type": "dialogue",
+      "text": "「走吧。天色暗得早，雾要是再压下来，回庄园的小径就看不清泥窝了。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right",
+      "next_node_id": "V03_S07_N041"
+    },
+    {
+      "node_id": "V03_S07_N041",
+      "type": "dialogue",
+      "text": "「好嘞，烦劳两位大侦探前头带路。这壶冷茶挺体面的，下回主人家再请客，咱们可得挑个没起雾的日子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center",
+      "next_node_id": "V03_S07_N042"
+    },
+    {
+      "node_id": "V03_S07_N042",
+      "type": "narration",
+      "text": "午后三点一刻，我压紧深灰旧羊毛圆帽，戴着黑羊皮手套随夏洛蒂和琼退回沼泽小径。冷雾漫过暖房玻璃，斯台普顿那块假姓氏门牌，终于松动第一道缝。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S07_C1",
+      "prompt": "夏洛蒂要我交出半张寄运单，琼又紧盯着我读印记的眼神。我该怎么亮这张牌？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S07_C1_A",
+          "text": "折起白教堂钢印角，只亮埃克塞特邮路批注",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_show_exeter_hide_stamp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021A",
+          "label": "折起白教堂钢印角，只亮埃克塞特邮路批注",
+          "source_text": "折起白教堂钢印角，只亮埃克塞特邮路批注"
+        },
+        {
+          "choice_id": "V03_S07_C1_B",
+          "text": "爽快把单子整张递过去，装傻说只认得邮戳",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_hand_slip_feign_blind",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021B",
+          "label": "爽快把单子整张递过去，装傻说只认得邮戳",
+          "source_text": "爽快把单子整张递过去，装傻说只认得邮戳"
+        },
+        {
+          "choice_id": "V03_S07_C1_C",
+          "text": "主动点出钢印像旧药船批次，把祸水引向暖房主人",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_trace_stamp_bluff_debt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021C",
+          "label": "主动点出钢印像旧药船批次，把祸水引向暖房主人",
+          "source_text": "主动点出钢印像旧药船批次，把祸水引向暖房主人"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S07_C2",
+      "prompt": "夏洛蒂催着撬假姓氏，琼还咬着我不放。我该怎么借力打力把这一局圆过去？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S07_C2_A",
+          "text": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_bait_stapleton_latin_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035A",
+          "label": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏",
+          "source_text": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏"
+        },
+        {
+          "choice_id": "V03_S07_C2_B",
+          "text": "装风寒咳两声软顶琼，把钢印推给东区旧差事",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_flirt_tease_joan_gloves",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035B",
+          "label": "装风寒咳两声软顶琼，把钢印推给东区旧差事",
+          "source_text": "装风寒咳两声软顶琼，把钢印推给东区旧差事"
+        },
+        {
+          "choice_id": "V03_S07_C2_C",
+          "text": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_cold_bargain_marsh_path",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035C",
+          "label": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代",
+          "source_text": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S07_N001",
+      "type": "narration",
+      "next_node_id": "V03_S07_N002",
+      "text": "一八八二年二月十三日，午后两点二十分。格林彭泥潭对岸的梅里皮特之家玻璃暖房闷着股湿草药味，冷雾贴在棚顶没散。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N002",
+      "type": "action",
+      "next_node_id": "V03_S07_N003",
+      "text": "我踩着石板小径跨进半敞的铁框玻璃门，顺手把深灰旧羊毛圆帽又往下压了一截，黑羊皮长手套扣紧袖口，半点没让暗赤铜长发和右腕旧疤透出风来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N003",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N004",
+      "text": "「门别关死，梅格。暖房里潮气重，你刚才在泥潭边咳了两声，捂这么严实倒容易发汗受凉。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N004",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N005",
+      "text": "「哎呀，华生医生心真细。庄园风寒刚压下去点，我可不想吹两口荒原风，回头还得烦您开苦汤子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N005",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N006",
+      "text": "「茶壶还是温的。主人说去西坡追蝶，留了一桌银器茶点，人却没影儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N006",
+      "type": "action",
+      "next_node_id": "V03_S07_N007",
+      "text": "夏洛蒂没碰茶杯，只用指背贴了贴银壶外壁，目光很快扫过墙角靠着的那柄绿纱捕虫网，又落到花架边两排整齐码放的雪松蝶匣上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N007",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N008",
+      "text": "「水刚离火，茶沫还浮着。荒原上哪有把热茶摆在暖房里等生客的规矩。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N008",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N009",
+      "text": "「兴许乡绅热心肠？杯子倒擦得真亮，连灰都没落一星。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N009",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N010",
+      "text": "「离茶盘远点。去花架那边看窗栓，有没有外头撬过的痕。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N010",
+      "type": "thought",
+      "next_node_id": "V03_S07_N011",
+      "text": "好个支开人的法子。她眼神全锁在茶壶和脚印上，倒忘了九号夜里偏厅旧药柜翻出的磷粉，还有十号夜里泥潭边的枪声，跟这间暖房隔着一道沟就能对上暗号。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N011",
+      "type": "action",
+      "next_node_id": "V03_S07_N012",
+      "text": "我乖巧应了一声，慢吞吞蹭到铁艺花架旁，借着假装看蝶类标本的姿势，隔着黑羊皮手套按了按最底层那本厚皮标本夹的书脊。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N012",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N013",
+      "text": "「梅格，让你看窗栓，你摸人家的蝶夹做什么？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N013",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N014",
+      "text": "「我瞧这只蓝翅子蛾子钉歪了嘛，手欠碰了一下。……哟，这夹层怎么鼓出来一块，塞了旧信纸？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N014",
+      "type": "action",
+      "next_node_id": "V03_S07_N015",
+      "text": "指尖顺着松开的暗格缝一勾，半张撕毁的伦敦药商寄运单滑进掌心。纸边沾着点发潮黄泥，还有一抹极淡的黄绿粉末，跟九号夜里偏厅旧药瓶底沉着的磷粉气味几乎同源。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N015",
+      "type": "thought",
+      "next_node_id": "V03_S07_N016",
+      "text": "坏了，这钢印我太熟了。白教堂断供那艘药船的货单角上压着一模一样的暗纹，底下还用铁胆墨水批了一行埃克塞特邮路延误的小字。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N016",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N017",
+      "text": "「站住别动。把手里那张纸摊开，这股草纸味绝不是德文郡本地的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N017",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N018",
+      "text": "「她捏纸角的姿势不对，夏洛蒂。那半张单子背面还有字，她刚才先翻到带印记那面瞧了一眼。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N018",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N019",
+      "text": "「大医生冤枉人可不讲道理，我隔着厚手套哪摸得出正反面呀。不信您自己听这纸脆的，跟药铺包苦粉的废单没两样。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N019",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N020",
+      "text": "「少贫嘴。伦敦药行的草纸，怎么会撕剩半截藏在捉虫人的蝶夹里？给我。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N020",
+      "type": "narration",
+      "next_node_id": "V03_S07_C1",
+      "text": "棚顶冷凝水滴落铁茶盘，轻响一声。夏洛蒂摊开掌心朝我伸手，琼退半步卡住门光，两道视线钉在碎单上。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂要我交出半张寄运单，琼又紧盯着我读印记的眼神。我该怎么亮这张牌？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S07_C1_A",
+          "text": "折起白教堂钢印角，只亮埃克塞特邮路批注",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_show_exeter_hide_stamp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021A",
+          "label": "折起白教堂钢印角，只亮埃克塞特邮路批注",
+          "source_text": "折起白教堂钢印角，只亮埃克塞特邮路批注"
+        },
+        {
+          "choice_id": "V03_S07_C1_B",
+          "text": "爽快把单子整张递过去，装傻说只认得邮戳",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_hand_slip_feign_blind",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021B",
+          "label": "爽快把单子整张递过去，装傻说只认得邮戳",
+          "source_text": "爽快把单子整张递过去，装傻说只认得邮戳"
+        },
+        {
+          "choice_id": "V03_S07_C1_C",
+          "text": "主动点出钢印像旧药船批次，把祸水引向暖房主人",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c1_trace_stamp_bluff_debt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N021C",
+          "label": "主动点出钢印像旧药船批次，把祸水引向暖房主人",
+          "source_text": "主动点出钢印像旧药船批次，把祸水引向暖房主人"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S07_N021A",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N022A",
+      "text": "「拿去拿去，谁稀罕一张破纸。上头写着埃克塞特邮路延误两天，我光看懂这几个歪字，角边折着免得风吹碎了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N022A",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N023A",
+      "text": "「别给我折边。你手指压住的正好是发货钢印，想藏给谁看。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N023A",
+      "type": "action",
+      "next_node_id": "V03_S07_N024",
+      "text": "她一把捏住碎纸上端抽过去，顺手摊平在银茶盘干燥的边缘，压印纹路清清楚楚暴露在午后斜光里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N021B",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N022B",
+      "text": "「给您，福尔摩斯小姐，我连边角都没敢揉皱。邮戳上的埃克塞特倒是真清楚，至于底下压的那串印子，我个跑腿的哪认得那么细。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N022B",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N023B",
+      "text": "「不认得你刚才倒翻得挺准。那串钢印没有蘸墨，隔着手套你都能避开折痕，梅格，你眼力比我想的好得多。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N023B",
+      "type": "action",
+      "next_node_id": "V03_S07_N024",
+      "text": "夏洛蒂冷哼一声接过碎纸，指腹轻轻刮过纸面凹凸的钢印槽，眉头越锁越紧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N021C",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N022C",
+      "text": "「先别急着审我呀，大侦探。您自己瞧瞧这无墨钢印，跟前阵子白教堂断供那批药船是不是同一号货？这暖房主人捉蛾子捉到东区码头去了，挺新鲜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N022C",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N023C",
+      "text": "「你也知道白教堂断供的船号？有意思。单子给我，账咱们待会儿分开算。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N023C",
+      "type": "action",
+      "next_node_id": "V03_S07_N024",
+      "text": "琼没接话，只把目光从碎纸边角挪回我帽檐底下，手按在医药包铜扣上收紧了几分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N024",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N025",
+      "text": "「行了，都看清楚。伦敦药商寄运单，邮戳走埃克塞特分拣，铁胆墨批注写着大雾延误两日。撕口是新的，边上沾了格林彭南坡的泥炭灰，还有受潮磷粉。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N025",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N026",
+      "text": "「九号夜里偏厅旧药柜冒出劣质氯仿沉淀，十号夜里泥潭矮墙外响枪，今天又在这儿翻出白教堂断供药船同批的钢印。两头有人借壳换号，伦敦销货，荒原拿蝶网遮眼。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N026",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N027",
+      "text": "「你是说，这屋子的主人，和伦敦那批断供药船是同一路人？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N027",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N028",
+      "text": "「姓氏最容易换。蝶匣标签的笔迹锋利，压笔很重，写埃克塞特邮路批注的人刻意换了左斜草体，可字母转折的顿笔一模一样。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N028",
+      "type": "action",
+      "next_node_id": "V03_S07_N029",
+      "text": "琼没有立刻点头，反而转身面向我，挡住了半扇玻璃透进来的冷白光。她盯着我垂在身侧的黑羊皮手套，声音压得很稳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N029",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N030",
+      "text": "「先别说斯台普顿。梅格，我问你一句实话。你右手刚才捏那张单子时，腕子一直避着受力，连茶杯边沿都不敢碰，跟你在伦敦药铺递货时的习惯太像了。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N030",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N031",
+      "text": "「白教堂断供药船的无墨钢印，连苏格兰场的档案员都未必一眼看得出。你刚才捏纸避折痕的手法太熟了，梅格，你一个南下躲风寒的跑腿丫头，打哪儿认得这种暗记？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N031",
+      "type": "thought",
+      "next_node_id": "V03_S07_N032",
+      "text": "这退伍军医平时闷着不吭声，真抠起细节来比猎犬还咬死不放。我右腕那道酸蚀旧疤隔着黑羊皮手套藏得严实，可避力的习惯却没瞒过她的眼睛。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N032",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N033",
+      "text": "「哎哟，华生医生，您这审人的架势，不知道的还以为我才是偷船卖药的头目呢。伦敦东区讨生活的人，哪个没替药铺扛过两箱受潮板条。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N033",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N034",
+      "text": "「扛板条认不出海关钢印。别拿老一套搪塞她，也别拿搪塞我。说点有用的，怎么撬开斯台普顿这层假皮。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N034",
+      "type": "narration",
+      "next_node_id": "V03_S07_C2",
+      "text": "风吹掀茶盘旁那张烫金请帖，「斯台普顿」四个花体字压在雪松蝶匣边。我垂着帽檐顺手把最上层的蝶匣挪偏了些，匣底一道旧刮痕正好露出来，里头还留着半截带弯钩的字母。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂催着撬假姓氏，琼还咬着我不放。我该怎么借力打力把这一局圆过去？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S07_C2_A",
+          "text": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_bait_stapleton_latin_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035A",
+          "label": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏",
+          "source_text": "拿蝶匣标签拼写与邮路签收名做局，引夏洛蒂追假姓氏"
+        },
+        {
+          "choice_id": "V03_S07_C2_B",
+          "text": "装风寒咳两声软顶琼，把钢印推给东区旧差事",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_flirt_tease_joan_gloves",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035B",
+          "label": "装风寒咳两声软顶琼，把钢印推给东区旧差事",
+          "source_text": "装风寒咳两声软顶琼，把钢印推给东区旧差事"
+        },
+        {
+          "choice_id": "V03_S07_C2_C",
+          "text": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s07_c2_cold_bargain_marsh_path",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S07_N035C",
+          "label": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代",
+          "source_text": "收笑反压琼，暗示要撕破脸谁也没法向荒原外头交代"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S07_N035A",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N036A",
+      "text": "「大侦探自己不也说了，姓氏最容易换。您瞧刚露出来的蝶匣底签，被刮掉的起头字母还剩个带弯钩的『B』，哪来的『S』？寄运单收件栏签的也是旧庄园支脉的简称。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N036A",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N037A",
+      "text": "「『B』？……巴斯克维尔的旁支？难怪他挑了离泥潭小径最近的一栋屋子，守的恐怕不止几只蛾子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N037A",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N038",
+      "text": "「就算他换了姓氏，你眼下也还是躲不过钢印那一问，梅格。回去之后你最好跟我把药单的事说清楚。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N035B",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N036B",
+      "text": "「咳……咳，医生您别瞪我啦，吓得我风寒都重了三分。以前在白教堂老哈罗德后巷帮忙搬箱子，错拿过一回印坏的废单，被他抽了一记手背，这才记死那串钢印的。不信您问福尔摩斯小姐，伦敦底层哪有不认得药钱记号的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N036B",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N037B",
+      "text": "「老哈罗德后巷？行，你这套说辞我先记着。手腕真发炎了别硬捂着皮手套，回庄园再给你看。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N037B",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N038",
+      "text": "「老哈罗德没胆子把手伸进德文郡。别扯东区旧账，拿铅笔把名帖和寄运单的笔迹拓下来，带回庄园比对。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N035C",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N036C",
+      "text": "「行，华生医生眼睛够亮，我也不陪您绕弯子。真要我现在当众掀了底，明天伦敦报上写的就不是乡绅捉蝶，是庄园里混进了个东区药贩子。您确定这笔账，福尔摩斯小姐替我背得起？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N036C",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N037C",
+      "text": "「梅格，你别拿报社名声吓唬我。人在荒原上失踪过不止一个，你要是敢在药单上瞒报半句，我照样按规矩记在手记里。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N037C",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N038",
+      "text": "「都闭嘴。外头碎石径上有动静，像有人路过篱笆外。这局先搁在这儿，谁也不许在暖房里撕破脸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N038",
+      "type": "action",
+      "next_node_id": "V03_S07_N039",
+      "text": "外头小径很快重归风声。我抬手替夏洛蒂把雪松蝶匣合回原位，顺手把那张烫金请帖挪正半边。茶壶里的水已经彻底凉透，壶口飘着一丝极淡的杏仁苦涩气，谁也没真去倒那杯下午茶。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "slot": "none"
+    },
+    {
+      "node_id": "V03_S07_N039",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N040",
+      "text": "「碎单我收走了，埃克塞特邮路的延误单明天发电报去核。斯台普顿这个名字挂在门牌上太新，底下的旧账迟早得翻出来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂·福尔摩斯",
+      "box_type": "dialogue",
+      "slot": "left"
+    },
+    {
+      "node_id": "V03_S07_N040",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N041",
+      "text": "「走吧。天色暗得早，雾要是再压下来，回庄园的小径就看不清泥窝了。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "slot": "right"
+    },
+    {
+      "node_id": "V03_S07_N041",
+      "type": "dialogue",
+      "next_node_id": "V03_S07_N042",
+      "text": "「好嘞，烦劳两位大侦探前头带路。这壶冷茶挺体面的，下回主人家再请客，咱们可得挑个没起雾的日子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "center"
+    },
+    {
+      "node_id": "V03_S07_N042",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "午后三点一刻，我压紧深灰旧羊毛圆帽，戴着黑羊皮手套随夏洛蒂和琼退回沼泽小径。冷雾漫过暖房玻璃，斯台普顿那块假姓氏门牌，终于松动第一道缝。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    }
+  ]
+}

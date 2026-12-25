@@ -1,0 +1,1471 @@
+{
+  "scene_id": "R4_S01",
+  "title": "残蜡封口与歌剧后台的早茶：南岸冷库后的黑金拆账",
+  "volume_id": "R4",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "R4_S01_N001",
+  "next_scene_id": null,
+  "ending_anchor": "R4_S01_N031：1882年5月10日07:35，皇家歌剧院后台化妆间早茶凉透。梅格压低黑丝绒面纱女帽、戴紧黑羊皮长手套踏出后台走廊；她与艾琳完成白厅底细与多佛黑金副联的拆账，并定下处置伊芙琳·万斯潜逃暗线的章程。",
+  "location_id": "loc_royal_opera_dressing_room",
+  "meta": {
+    "time": "1882-05-10 06:40-07:35",
+    "location": "伦敦·南岸皇家歌剧院后台二楼私密化妆间（反锁室内）",
+    "location_id": "loc_royal_opera_dressing_room",
+    "bg_asset_id": "BG_OPERA_DRESSING_ROOM_DAWN_V1",
+    "cast": [
+      "char_mc",
+      "char_irene"
+    ],
+    "bgm_id": "bgm_backstage_morning_tea",
+    "hat_state_log": {
+      "char_mc": "反锁前严戴黑丝绒面纱女帽遮暗赤铜红发；反锁私密后微松纱网露眉眼，仍留帽未摘；黑羊皮长手套遮右腕旧疤全程不离手；散场离开前重新压严面纱",
+      "char_irene": "室内免帽，宽檐毡帽搁于梳妆台角铜钩，披酒红晨袍外搭深色披肩，指间转银柄小剪"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R4_S01_01",
+      "glossary_id": "GL_R4_OPERA_DRESSING_ROOM",
+      "term": "皇家歌剧院后台化妆间",
+      "category": "核心场所",
+      "unlock_node_id": "R4_S01_N001",
+      "short_def": "艾琳·艾德勒在南岸皇家歌剧院二楼的专属私密空间，厚木门包有软皮隔音，暗道可通往地下道具冷库与后巷货运水门。",
+      "protagonist_note": "屋里头混着脂粉气和焦蜡味，坐稳了才晓得这位女伶小姐手里的活儿一点不比白厅干净。"
+    },
+    {
+      "tooltip_id": "TT_R4_S01_02",
+      "glossary_id": "GL_R4_DOVER_BILL_CORNER",
+      "term": "多佛黑金提单副联残角",
+      "category": "关键证物",
+      "unlock_node_id": "R4_S01_N015",
+      "short_def": "昨夜伊芙琳·万斯自南岸旧印务仓抢出的焦边副联残角，载有西堤灯房少报两箱铅锭的账面数字，背面原附萨里郡驿站旧木章。",
+      "protagonist_note": "剪口齐齐整整，艾琳藏得严实，到底还是为了护住乡下那点血亲平安。"
+    },
+    {
+      "tooltip_id": "TT_R4_S01_03",
+      "glossary_id": "GL_R4_SURREY_POST_ROUTE",
+      "term": "萨里郡挂号邮路",
+      "category": "暗线线索",
+      "unlock_node_id": "R4_S01_N020",
+      "short_def": "多佛旧船帮水手误用的乡下挂号转寄渠道，因残留褪色紫墨水戳记，险些将艾琳在萨里郡的血亲卷入白厅封港调查。",
+      "protagonist_note": "体面人护短起来比东区恶霸还狠，这条线千万别当面戳太痛。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "R4_S01_N001",
+      "type": "narration",
+      "text": "一八八二年五月十日，星期三清晨六点四十分。南岸皇家歌剧院刚过了早班扫街的时辰，后台二楼走廊还浮着湿冷的煤烟味和隔夜脂粉气。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "R4_S01_N002"
+    },
+    {
+      "node_id": "R4_S01_N002",
+      "type": "action",
+      "text": "我压低黑丝绒面纱女帽的檐角，扣紧黑羊皮长手套遮住右腕旧疤，在包着软皮的木门上轻敲两长一短。门缝一开，里头暖烘烘的红茶香裹着一股极淡的焦纸灰味扑出来。等我迈进门槛，艾琳反手落了两道铜栓，门外走廊彻底隔开了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N003"
+    },
+    {
+      "node_id": "R4_S01_N003",
+      "type": "dialogue",
+      "text": "「准点。门栓锁严了，纱网可以松一松，凯恩小姐。我这儿可没白厅的书记官盯着。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N004"
+    },
+    {
+      "node_id": "R4_S01_N004",
+      "type": "action",
+      "text": "艾琳没戴帽，宽檐毡帽挂在梳妆台角的铜钩上。她穿了件暗酒红丝绒晨袍，外头松松搭着深色羊毛披肩，手里拎着骨瓷茶壶替我斟茶。我只将面纱往上拨开两指宽，露出眉眼，黑羊皮长手套半点没褪。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N005"
+    },
+    {
+      "node_id": "R4_S01_N005",
+      "type": "dialogue",
+      "text": "「艾德勒小姐这茶香得紧，就是屋里头混了股别的气味儿。昨夜您这化妆间没生炭盆吧，怎么一股子煤油残蜡味？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N006"
+    },
+    {
+      "node_id": "R4_S01_N006",
+      "type": "dialogue",
+      "text": "「鼻子真灵。刚从冷库取了件旧道具上来，湿气重，熏了两根蜡烛。倒是你，大清早靴底沾着帕尔默街的白碎石粉，刚从那位爷的冷厅出来？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N007"
+    },
+    {
+      "node_id": "R4_S01_N007",
+      "type": "dialogue",
+      "text": "「哎哟，小姐眼睛毒着呢。六点整那声钟才响完，我就赶紧往南岸赶，生怕来晚了喝不上您这壶热早茶。怎么，您早知道我清早要走那一趟？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N008"
+    },
+    {
+      "node_id": "R4_S01_N008",
+      "type": "dialogue",
+      "text": "「我不猜白厅的心思，只看码头上的风向。天刚蒙蒙亮，南岸旧印务仓外头就围了一圈灰篷马车，巡警连送戏服的平板车都拦下来翻了两遍。风声都吹到我后门来了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N009"
+    },
+    {
+      "node_id": "R4_S01_N009",
+      "type": "dialogue",
+      "text": "「印务仓封了就封了吧，那破地方漏雨又漏风的。您急着留暗记叫我来，总不能真是请我喝两口大吉岭吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N010"
+    },
+    {
+      "node_id": "R4_S01_N010",
+      "type": "dialogue",
+      "text": "「喝茶是顺便，算账才是正经。先别忙着加糖，凯恩小姐，把你今早在冷厅听见的动静漏两句。上校从昨夜起就没给南岸传过平安信，外头都说北岸昨晚动了真格。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N011"
+    },
+    {
+      "node_id": "R4_S01_N011",
+      "type": "thought",
+      "text": "（哦？她只听说北岸动了真格，还不知道莫兰已经进了苏格兰场候审室，更别提白教堂药房地窖里躲着谁了。可她袖口沾的那股焦纸味，肯定不只是熏湿戏服那么简单。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R4_S01_N012"
+    },
+    {
+      "node_id": "R4_S01_N012",
+      "type": "dialogue",
+      "text": "「您倒挺会空手套白狼呀。白厅的茶我喝完就忘了大半，您这儿还没掀盖呢，我先开了口岂不吃亏？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N013"
+    },
+    {
+      "node_id": "R4_S01_N013",
+      "type": "action",
+      "text": "艾琳笑了笑，放下茶壶，从梳妆台抽屉里捏出一只白瓷小碟，推到圆桌中央。碟子里平摊着半张边缘焦黑的硬纸残角，背面还留着剪刀裁过后齐整的缺口，空气里的煤油残蜡味一下子浓了起来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N014"
+    },
+    {
+      "node_id": "R4_S01_N014",
+      "type": "dialogue",
+      "text": "「看仔细了，别拿脏茶水溅上去。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N015"
+    },
+    {
+      "node_id": "R4_S01_N015",
+      "type": "dialogue",
+      "text": "「多佛黑金提单的副联残角……左上角这排数字，记的还是五月二日西堤灯房那批少报的铅锭吧。小姐，这玩意儿怎么跑到您抽屉里来了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N016"
+    },
+    {
+      "node_id": "R4_S01_N016",
+      "type": "dialogue",
+      "text": "「昨夜快十一点，有个刚弃了旧印务仓的女人，揣着这半张没烧透的纸摸进了我的地下冷库。她叫伊芙琳·万斯。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N017"
+    },
+    {
+      "node_id": "R4_S01_N017",
+      "type": "dialogue",
+      "text": "「万斯？那个替教授收尾账的女人！好嘛，白厅把印务仓盯死了，她倒会挑地方躲清静，直接钻到皇家歌剧院地下去了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N018"
+    },
+    {
+      "node_id": "R4_S01_N018",
+      "type": "dialogue",
+      "text": "「她不敢久留，十一点四十五就顺后巷退进了雾里。可这纸片上烫手的东西多着呢。你瞧背面那个缺口。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N019"
+    },
+    {
+      "node_id": "R4_S01_N019",
+      "type": "action",
+      "text": "我隔着黑羊皮手套凑近两寸看去。硬纸背面的右缘被人利落地剪掉了一窄条，留下的弧口边缘隐约还蹭着一点褪色的紫墨印痕。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N020"
+    },
+    {
+      "node_id": "R4_S01_N020",
+      "type": "dialogue",
+      "text": "「萨里郡乡下驿站的挂号转寄戳？您这银柄小剪下刀挺狠哪。那批粗手水手用了您家那条邮路吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N021"
+    },
+    {
+      "node_id": "R4_S01_N021",
+      "type": "dialogue",
+      "text": "「闭嘴，别乱猜地址。多佛旧船帮的人图省事，借过同一家挂号驿站转寄退票回执。真叫白厅顺着半枚木章摸过去，我乡下的亲人连安生日子都过不了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N022"
+    },
+    {
+      "node_id": "R4_S01_N022",
+      "type": "dialogue",
+      "text": "「消消气嘛，我又没往外嚷嚷。不过万斯既然摸透了这邮戳，还敢揣着伯尔斯通的残码乱跑，您今儿光靠一把小剪子，怕是剪不断这摊烂账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N023"
+    },
+    {
+      "node_id": "R4_S01_N023",
+      "type": "dialogue",
+      "text": "「所以我才请你来喝早茶。货底我手头有一半，退路在我脚底下。现在轮到你说话了，梅格。今早在冷厅，迈克罗夫特到底亮了什么价码？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N024"
+    },
+    {
+      "node_id": "R4_S01_N024",
+      "type": "dialogue",
+      "text": "「嘿，总算叫我教名啦。要我交底也成，您先别把手按在那碟子边上，这第一轮账咱们得摆明怎么拆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1"
+    },
+    {
+      "node_id": "R4_S01_C1_A1",
+      "type": "dialogue",
+      "text": "「好吧，咱们痛快点。莫兰昨夜折在北岸了，人连着气枪和火漆残封全进了苏格兰场候审室，咬死只认私怨，没提汇兑账房。迈克罗夫特桌上还压着帕廷顿计划缺的那三页真本，他急着要我替白厅系红带封口呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_A2"
+    },
+    {
+      "node_id": "R4_S01_C1_A2",
+      "type": "dialogue",
+      "text": "「候审室……难怪南岸封港提前了半天。他嘴硬倒替我们抢出了半日空当。既然你肯把这么要紧的信儿告诉我，这半张残角上的船期数，连同后台货运水门的铁匙，我分你一半。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_A3"
+    },
+    {
+      "node_id": "R4_S01_C1_A3",
+      "type": "dialogue",
+      "text": "「够爽快。白教堂药房那边的事您别打听，我自有用处；只要您这水门真能通到退潮外锚地，咱们这笔账就不算亏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_A4"
+    },
+    {
+      "node_id": "R4_S01_C1_A4",
+      "type": "dialogue",
+      "text": "「我不打听你东区药铺后头的门道，你别碰萨里郡的信箱。公平。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N025"
+    },
+    {
+      "node_id": "R4_S01_C1_B1",
+      "type": "dialogue",
+      "text": "「我只能告诉您这么多，莫兰上校昨夜已经栽在北岸了，短期内别指望他给南岸递信。白厅那边盯得紧，我自个儿也才脱身。至于冷厅里谈了哪几页旧纸，小姐您就别追问了吧，知道多了招灾。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_B2"
+    },
+    {
+      "node_id": "R4_S01_C1_B2",
+      "type": "dialogue",
+      "text": "「滑头得很。行，话留三分也符合你的性子。既然上校栽了，南岸这些账早晚要重算。副联原角我还得留着，多佛外锚地的接应船期我可以抄给你。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_B3"
+    },
+    {
+      "node_id": "R4_S01_C1_B3",
+      "type": "dialogue",
+      "text": "「有船期数字就行，焦纸留在您梳妆台上熏味儿吧，我也懒得沾一手煤灰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_B4"
+    },
+    {
+      "node_id": "R4_S01_C1_B4",
+      "type": "dialogue",
+      "text": "「抄在演目单边角上了，拿好。不过别怪没提醒你，白厅那把筛子越收越密，藏太深迟早捂不住。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N025"
+    },
+    {
+      "node_id": "R4_S01_C1_C1",
+      "type": "dialogue",
+      "text": "「白厅的筛子已经抖到旧印务仓了，下一站就是南岸三号栈桥，再往后可就挨着您这座歌剧院啦。小姐搁着焦纸等巡警叩门可不划算，干脆交给我来托管。我替您把尾巴抹平，萨里郡那条邮路保证再没人翻出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_C2"
+    },
+    {
+      "node_id": "R4_S01_C1_C2",
+      "type": "dialogue",
+      "text": "「胃口倒不小，凯恩。想拿我的焦纸去同白厅讨价还价？我要是拒绝呢。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_C3"
+    },
+    {
+      "node_id": "R4_S01_C1_C3",
+      "type": "dialogue",
+      "text": "「那您就自个儿抱着残角听早班警哨响呗。我十九岁，脚程快得很，白厅查下来头一个遭殃的可是您这台大戏和戏班子。交给我代管，明面暗面都有人挡着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C1_C4"
+    },
+    {
+      "node_id": "R4_S01_C1_C4",
+      "type": "dialogue",
+      "text": "「放肆。……行吧，你确实算准了我的软肋。提单数字可以交你托管，萨里郡挂号驿站的底根留在我这儿。敢漏半个字母，我亲自教你唱哑嗓子。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N025"
+    },
+    {
+      "node_id": "R4_S01_N025",
+      "type": "action",
+      "text": "化妆间窗外传来泰晤士河早班拖船的汽笛声，低闷地穿过晨雾。艾琳端起凉了一半的茶杯抿了一口，指间那把银柄小剪轻轻点在白瓷碟沿上，发出叮的一声脆响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N026"
+    },
+    {
+      "node_id": "R4_S01_N026",
+      "type": "dialogue",
+      "text": "「多佛黑金和萨里郡这一截算拢住了。可昨夜跑出冷库的那个女人，才是真正悬在咱们头顶的刀子。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N027"
+    },
+    {
+      "node_id": "R4_S01_N027",
+      "type": "dialogue",
+      "text": "「你是说伊芙琳·万斯。她手头还握着伯尔斯通残码，对吧？那东西能认出多佛雾夜的巡逻艇灯序，她要是真急眼了，拿去换条命也不是没可能。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N028"
+    },
+    {
+      "node_id": "R4_S01_N028",
+      "type": "dialogue",
+      "text": "「她嘴上说绝不卖主，可人到了绝境什么账都敢掀。北岸昨夜既动了真格，上校又断了信儿，她在伦敦眼下没多少倚仗。白厅封港只围得住粗笨的货船，围不住她那样会钻暗道的老手。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N029"
+    },
+    {
+      "node_id": "R4_S01_N029",
+      "type": "dialogue",
+      "text": "「那就得趁她还没上船或者还没进北岸衙门前，咱们先拍板怎么处置这条尾巴。艾德勒小姐，你说吧，是引走、放线，还是干脆一刀切了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2"
+    },
+    {
+      "node_id": "R4_S01_C2_A1",
+      "type": "dialogue",
+      "text": "「闹大了谁都别想收场。不如借您旧船帮的手，傍晚在西堤外头挂盏假灯，顺道放出改道口令。白厅的巡哨艇准得扑过去瞎忙活，万斯也会顺水推舟往别处逃。歌剧院干干净净，萨里郡也稳当。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_A2"
+    },
+    {
+      "node_id": "R4_S01_C2_A2",
+      "type": "dialogue",
+      "text": "「调虎离山。稳妥，还不留血迹。这事我午后叫船头去办，改道口令用『巴塞尔旧账』的倒序。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_A3"
+    },
+    {
+      "node_id": "R4_S01_C2_A3",
+      "type": "dialogue",
+      "text": "「行啊，您办事我放心。风头引开了，咱们明晚再碰头分账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N030"
+    },
+    {
+      "node_id": "R4_S01_C2_B1",
+      "type": "dialogue",
+      "text": "「放她走吧。真把人逼死在伦敦，咱们手里那几串备付账户反而成了死数。留一条南岸煤场小道放她过海，她只要一到欧陆动账，维也纳和苏黎世哪家钱庄吐钱，咱们一眼就能瞄着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_B2"
+    },
+    {
+      "node_id": "R4_S01_C2_B2",
+      "type": "dialogue",
+      "text": "「放长线钓大鱼？胆子够大的。万一她转头在欧陆卖了我们的行踪呢。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_B3"
+    },
+    {
+      "node_id": "R4_S01_C2_B3",
+      "type": "dialogue",
+      "text": "「怕什么呀，您不早把萨里郡的邮戳剪干净了么。她手里没真凭据，只有咱们才晓得哪艘驳船能送她活命。这笔买卖划得来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N030"
+    },
+    {
+      "node_id": "R4_S01_C2_C1",
+      "type": "dialogue",
+      "text": "「别留活口线了。今儿起就把万斯往南岸、多佛和苏黎世递话的路子全掐断，旧码废掉，码头接应人全换暗语。伦敦南岸剩下的这截黑金尾盘，干脆咱们俩关起门来独吞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_C2"
+    },
+    {
+      "node_id": "R4_S01_C2_C2",
+      "type": "dialogue",
+      "text": "「够狠。断尾吞盘，正合我胃口。不过这么一来，教授那边早晚会派第二批人来算账。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_C2_C3"
+    },
+    {
+      "node_id": "R4_S01_C2_C3",
+      "type": "dialogue",
+      "text": "「来一个算一个呗，伦敦雾这么大，多埋两个人也不显眼。先拿银剪子把这碟底灰刮干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R4_S01_N030"
+    },
+    {
+      "node_id": "R4_S01_N030",
+      "type": "action",
+      "text": "艾琳合上银柄小剪，把白瓷碟里剩下的残纸收进贴身暗袋，起身拉开了一道铜栓。我顺手把黑丝绒面纱重新压回鼻梁前，隔着黑羊皮手套检查了一遍衣襟内袋里折好的字条。梳妆台边的座钟刚好走到七点三十五分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R4_S01_N031"
+    },
+    {
+      "node_id": "R4_S01_N031",
+      "type": "narration",
+      "text": "早茶彻底凉透了。门外走廊响起戏服女工搬动木箱的脚步声，艾琳微笑着退后半步，目送我踩进渐亮的后巷晨雾里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "R4_S01_C1",
+      "prompt": "艾琳的指尖搭在盛着黑金提单残角的白瓷碟沿上，等我拿白厅冷厅的底细来换。这一笔账我该交出多少实话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R4_S01_C1_A",
+          "text": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_full_whitehall_swap",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_A1",
+          "label": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。",
+          "source_text": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。"
+        },
+        {
+          "choice_id": "R4_S01_C1_B",
+          "text": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_partial_moran_hint",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_B1",
+          "label": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。",
+          "source_text": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。"
+        },
+        {
+          "choice_id": "R4_S01_C1_C",
+          "text": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_press_escrow_control",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_C1",
+          "label": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。",
+          "source_text": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。"
+        }
+      ],
+      "choice_group": "R4_S01_C1"
+    },
+    {
+      "node_id": "R4_S01_C2",
+      "prompt": "离上午歌剧院开排只剩不到半小时，早茶渐凉。面对仍在雾里潜逃的伊芙琳·万斯与残码暗线，我得敲定 R4 这局的第一步。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R4_S01_C2_A",
+          "text": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_divert_false_beacon",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_A1",
+          "label": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。",
+          "source_text": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。"
+        },
+        {
+          "choice_id": "R4_S01_C2_B",
+          "text": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_let_vance_run_bait",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_B1",
+          "label": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。",
+          "source_text": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。"
+        },
+        {
+          "choice_id": "R4_S01_C2_C",
+          "text": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_sever_and_swallow",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_C1",
+          "label": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。",
+          "source_text": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。"
+        }
+      ],
+      "choice_group": "R4_S01_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "R4_S01_N001",
+      "type": "narration",
+      "next_node_id": "R4_S01_N002",
+      "text": "一八八二年五月十日，星期三清晨六点四十分。南岸皇家歌剧院刚过了早班扫街的时辰，后台二楼走廊还浮着湿冷的煤烟味和隔夜脂粉气。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "R4_S01_N002",
+      "type": "action",
+      "next_node_id": "R4_S01_N003",
+      "text": "我压低黑丝绒面纱女帽的檐角，扣紧黑羊皮长手套遮住右腕旧疤，在包着软皮的木门上轻敲两长一短。门缝一开，里头暖烘烘的红茶香裹着一股极淡的焦纸灰味扑出来。等我迈进门槛，艾琳反手落了两道铜栓，门外走廊彻底隔开了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N003",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N004",
+      "text": "「准点。门栓锁严了，纱网可以松一松，凯恩小姐。我这儿可没白厅的书记官盯着。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N004",
+      "type": "action",
+      "next_node_id": "R4_S01_N005",
+      "text": "艾琳没戴帽，宽檐毡帽挂在梳妆台角的铜钩上。她穿了件暗酒红丝绒晨袍，外头松松搭着深色羊毛披肩，手里拎着骨瓷茶壶替我斟茶。我只将面纱往上拨开两指宽，露出眉眼，黑羊皮长手套半点没褪。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N005",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N006",
+      "text": "「艾德勒小姐这茶香得紧，就是屋里头混了股别的气味儿。昨夜您这化妆间没生炭盆吧，怎么一股子煤油残蜡味？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N006",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N007",
+      "text": "「鼻子真灵。刚从冷库取了件旧道具上来，湿气重，熏了两根蜡烛。倒是你，大清早靴底沾着帕尔默街的白碎石粉，刚从那位爷的冷厅出来？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N007",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N008",
+      "text": "「哎哟，小姐眼睛毒着呢。六点整那声钟才响完，我就赶紧往南岸赶，生怕来晚了喝不上您这壶热早茶。怎么，您早知道我清早要走那一趟？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N008",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N009",
+      "text": "「我不猜白厅的心思，只看码头上的风向。天刚蒙蒙亮，南岸旧印务仓外头就围了一圈灰篷马车，巡警连送戏服的平板车都拦下来翻了两遍。风声都吹到我后门来了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N009",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N010",
+      "text": "「印务仓封了就封了吧，那破地方漏雨又漏风的。您急着留暗记叫我来，总不能真是请我喝两口大吉岭吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N010",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N011",
+      "text": "「喝茶是顺便，算账才是正经。先别忙着加糖，凯恩小姐，把你今早在冷厅听见的动静漏两句。上校从昨夜起就没给南岸传过平安信，外头都说北岸昨晚动了真格。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N011",
+      "type": "thought",
+      "next_node_id": "R4_S01_N012",
+      "text": "（哦？她只听说北岸动了真格，还不知道莫兰已经进了苏格兰场候审室，更别提白教堂药房地窖里躲着谁了。可她袖口沾的那股焦纸味，肯定不只是熏湿戏服那么简单。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R4_S01_N012",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N013",
+      "text": "「您倒挺会空手套白狼呀。白厅的茶我喝完就忘了大半，您这儿还没掀盖呢，我先开了口岂不吃亏？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N013",
+      "type": "action",
+      "next_node_id": "R4_S01_N014",
+      "text": "艾琳笑了笑，放下茶壶，从梳妆台抽屉里捏出一只白瓷小碟，推到圆桌中央。碟子里平摊着半张边缘焦黑的硬纸残角，背面还留着剪刀裁过后齐整的缺口，空气里的煤油残蜡味一下子浓了起来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N014",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N015",
+      "text": "「看仔细了，别拿脏茶水溅上去。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N015",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N016",
+      "text": "「多佛黑金提单的副联残角……左上角这排数字，记的还是五月二日西堤灯房那批少报的铅锭吧。小姐，这玩意儿怎么跑到您抽屉里来了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N016",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N017",
+      "text": "「昨夜快十一点，有个刚弃了旧印务仓的女人，揣着这半张没烧透的纸摸进了我的地下冷库。她叫伊芙琳·万斯。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N017",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N018",
+      "text": "「万斯？那个替教授收尾账的女人！好嘛，白厅把印务仓盯死了，她倒会挑地方躲清静，直接钻到皇家歌剧院地下去了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N018",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N019",
+      "text": "「她不敢久留，十一点四十五就顺后巷退进了雾里。可这纸片上烫手的东西多着呢。你瞧背面那个缺口。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N019",
+      "type": "action",
+      "next_node_id": "R4_S01_N020",
+      "text": "我隔着黑羊皮手套凑近两寸看去。硬纸背面的右缘被人利落地剪掉了一窄条，留下的弧口边缘隐约还蹭着一点褪色的紫墨印痕。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N020",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N021",
+      "text": "「萨里郡乡下驿站的挂号转寄戳？您这银柄小剪下刀挺狠哪。那批粗手水手用了您家那条邮路吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N021",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N022",
+      "text": "「闭嘴，别乱猜地址。多佛旧船帮的人图省事，借过同一家挂号驿站转寄退票回执。真叫白厅顺着半枚木章摸过去，我乡下的亲人连安生日子都过不了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N022",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N023",
+      "text": "「消消气嘛，我又没往外嚷嚷。不过万斯既然摸透了这邮戳，还敢揣着伯尔斯通的残码乱跑，您今儿光靠一把小剪子，怕是剪不断这摊烂账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N023",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N024",
+      "text": "「所以我才请你来喝早茶。货底我手头有一半，退路在我脚底下。现在轮到你说话了，梅格。今早在冷厅，迈克罗夫特到底亮了什么价码？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N024",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1",
+      "text": "「嘿，总算叫我教名啦。要我交底也成，您先别把手按在那碟子边上，这第一轮账咱们得摆明怎么拆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1",
+      "type": "choice",
+      "prompt": "艾琳的指尖搭在盛着黑金提单残角的白瓷碟沿上，等我拿白厅冷厅的底细来换。这一笔账我该交出多少实话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R4_S01_C1_A",
+          "text": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_full_whitehall_swap",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_A1",
+          "label": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。",
+          "source_text": "托出莫兰已进候审室与白厅今晨暗戳动向，换完整副联数字与歌剧院水门共用。"
+        },
+        {
+          "choice_id": "R4_S01_C1_B",
+          "text": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_partial_moran_hint",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_B1",
+          "label": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。",
+          "source_text": "只露莫兰昨夜折在北岸，隐下帕廷顿缺页与保释底账，单换多佛接应船期。"
+        },
+        {
+          "choice_id": "R4_S01_C1_C",
+          "text": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c1_press_escrow_control",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C1_C1",
+          "label": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。",
+          "source_text": "拿白厅即将深挖南岸旧印务仓反压，逼艾琳先交副联托管权由我代为断尾。"
+        }
+      ],
+      "choice_group": "R4_S01_C1"
+    },
+    {
+      "node_id": "R4_S01_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_A2",
+      "text": "「好吧，咱们痛快点。莫兰昨夜折在北岸了，人连着气枪和火漆残封全进了苏格兰场候审室，咬死只认私怨，没提汇兑账房。迈克罗夫特桌上还压着帕廷顿计划缺的那三页真本，他急着要我替白厅系红带封口呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_A3",
+      "text": "「候审室……难怪南岸封港提前了半天。他嘴硬倒替我们抢出了半日空当。既然你肯把这么要紧的信儿告诉我，这半张残角上的船期数，连同后台货运水门的铁匙，我分你一半。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_A4",
+      "text": "「够爽快。白教堂药房那边的事您别打听，我自有用处；只要您这水门真能通到退潮外锚地，咱们这笔账就不算亏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N025",
+      "text": "「我不打听你东区药铺后头的门道，你别碰萨里郡的信箱。公平。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_B2",
+      "text": "「我只能告诉您这么多，莫兰上校昨夜已经栽在北岸了，短期内别指望他给南岸递信。白厅那边盯得紧，我自个儿也才脱身。至于冷厅里谈了哪几页旧纸，小姐您就别追问了吧，知道多了招灾。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_B3",
+      "text": "「滑头得很。行，话留三分也符合你的性子。既然上校栽了，南岸这些账早晚要重算。副联原角我还得留着，多佛外锚地的接应船期我可以抄给你。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_B4",
+      "text": "「有船期数字就行，焦纸留在您梳妆台上熏味儿吧，我也懒得沾一手煤灰。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N025",
+      "text": "「抄在演目单边角上了，拿好。不过别怪没提醒你，白厅那把筛子越收越密，藏太深迟早捂不住。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_C2",
+      "text": "「白厅的筛子已经抖到旧印务仓了，下一站就是南岸三号栈桥，再往后可就挨着您这座歌剧院啦。小姐搁着焦纸等巡警叩门可不划算，干脆交给我来托管。我替您把尾巴抹平，萨里郡那条邮路保证再没人翻出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_C3",
+      "text": "「胃口倒不小，凯恩。想拿我的焦纸去同白厅讨价还价？我要是拒绝呢。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C1_C4",
+      "text": "「那您就自个儿抱着残角听早班警哨响呗。我十九岁，脚程快得很，白厅查下来头一个遭殃的可是您这台大戏和戏班子。交给我代管，明面暗面都有人挡着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N025",
+      "text": "「放肆。……行吧，你确实算准了我的软肋。提单数字可以交你托管，萨里郡挂号驿站的底根留在我这儿。敢漏半个字母，我亲自教你唱哑嗓子。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N025",
+      "type": "action",
+      "next_node_id": "R4_S01_N026",
+      "text": "化妆间窗外传来泰晤士河早班拖船的汽笛声，低闷地穿过晨雾。艾琳端起凉了一半的茶杯抿了一口，指间那把银柄小剪轻轻点在白瓷碟沿上，发出叮的一声脆响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N026",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N027",
+      "text": "「多佛黑金和萨里郡这一截算拢住了。可昨夜跑出冷库的那个女人，才是真正悬在咱们头顶的刀子。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N027",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N028",
+      "text": "「你是说伊芙琳·万斯。她手头还握着伯尔斯通残码，对吧？那东西能认出多佛雾夜的巡逻艇灯序，她要是真急眼了，拿去换条命也不是没可能。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N028",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N029",
+      "text": "「她嘴上说绝不卖主，可人到了绝境什么账都敢掀。北岸昨夜既动了真格，上校又断了信儿，她在伦敦眼下没多少倚仗。白厅封港只围得住粗笨的货船，围不住她那样会钻暗道的老手。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N029",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2",
+      "text": "「那就得趁她还没上船或者还没进北岸衙门前，咱们先拍板怎么处置这条尾巴。艾德勒小姐，你说吧，是引走、放线，还是干脆一刀切了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2",
+      "type": "choice",
+      "prompt": "离上午歌剧院开排只剩不到半小时，早茶渐凉。面对仍在雾里潜逃的伊芙琳·万斯与残码暗线，我得敲定 R4 这局的第一步。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R4_S01_C2_A",
+          "text": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_divert_false_beacon",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_A1",
+          "label": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。",
+          "source_text": "借多佛旧船帮放假信标与改道口令，把万斯和白厅追兵一并引离歌剧院与萨里郡。"
+        },
+        {
+          "choice_id": "R4_S01_C2_B",
+          "text": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_let_vance_run_bait",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_B1",
+          "label": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。",
+          "source_text": "留一条离港暗口放万斯过海，顺着维也纳与苏黎世备付账户反盯教授的回流黑金。"
+        },
+        {
+          "choice_id": "R4_S01_C2_C",
+          "text": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r4_s01_c2_sever_and_swallow",
+              "value": true
+            }
+          ],
+          "next_node_id": "R4_S01_C2_C1",
+          "label": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。",
+          "source_text": "立封口死契断绝万斯全部联络通道，由我与艾琳联手吞下南岸黑金暗账的尾盘。"
+        }
+      ],
+      "choice_group": "R4_S01_C2"
+    },
+    {
+      "node_id": "R4_S01_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_A2",
+      "text": "「闹大了谁都别想收场。不如借您旧船帮的手，傍晚在西堤外头挂盏假灯，顺道放出改道口令。白厅的巡哨艇准得扑过去瞎忙活，万斯也会顺水推舟往别处逃。歌剧院干干净净，萨里郡也稳当。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_A3",
+      "text": "「调虎离山。稳妥，还不留血迹。这事我午后叫船头去办，改道口令用『巴塞尔旧账』的倒序。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N030",
+      "text": "「行啊，您办事我放心。风头引开了，咱们明晚再碰头分账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_B2",
+      "text": "「放她走吧。真把人逼死在伦敦，咱们手里那几串备付账户反而成了死数。留一条南岸煤场小道放她过海，她只要一到欧陆动账，维也纳和苏黎世哪家钱庄吐钱，咱们一眼就能瞄着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_B3",
+      "text": "「放长线钓大鱼？胆子够大的。万一她转头在欧陆卖了我们的行踪呢。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N030",
+      "text": "「怕什么呀，您不早把萨里郡的邮戳剪干净了么。她手里没真凭据，只有咱们才晓得哪艘驳船能送她活命。这笔买卖划得来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_C2",
+      "text": "「别留活口线了。今儿起就把万斯往南岸、多佛和苏黎世递话的路子全掐断，旧码废掉，码头接应人全换暗语。伦敦南岸剩下的这截黑金尾盘，干脆咱们俩关起门来独吞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_C2_C3",
+      "text": "「够狠。断尾吞盘，正合我胃口。不过这么一来，教授那边早晚会派第二批人来算账。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "R4_S01_N030",
+      "text": "「来一个算一个呗，伦敦雾这么大，多埋两个人也不显眼。先拿银剪子把这碟底灰刮干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R4_S01_N030",
+      "type": "action",
+      "next_node_id": "R4_S01_N031",
+      "text": "艾琳合上银柄小剪，把白瓷碟里剩下的残纸收进贴身暗袋，起身拉开了一道铜栓。我顺手把黑丝绒面纱重新压回鼻梁前，隔着黑羊皮手套检查了一遍衣襟内袋里折好的字条。梳妆台边的座钟刚好走到七点三十五分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R4_S01_N031",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "早茶彻底凉透了。门外走廊响起戏服女工搬动木箱的脚步声，艾琳微笑着退后半步，目送我踩进渐亮的后巷晨雾里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

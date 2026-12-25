@@ -1,0 +1,1720 @@
+{
+  "scene_id": "V03_S30",
+  "title": "幕间 B｜冷茶与双栏赤字表：迈克罗夫特的伦敦棋盘清算",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mycroft",
+  "entry_node_id": "V03_S30_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S30_N040：1882年3月8日23:55，迈克罗夫特弹开又合拢黄铜怀表盖送走雷斯垂德，将双栏赤字表对折收入马甲内袋，冷茶未动一口。",
+  "location_id": "LOC_DIOGENES_ANNEX",
+  "meta": {
+    "time": "1882-03-08 23:10–23:55",
+    "location": "伦敦·第欧根尼俱乐部外侧静室",
+    "location_id": "LOC_DIOGENES_ANNEX",
+    "bg_asset_id": "BG_DIOGENES_ANNEX_PARLOR_V1",
+    "cast": [
+      "char_mycroft",
+      "char_lestrade"
+    ],
+    "bgm_id": "BGM_DIOGENES_COLD_TEA",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S30_01",
+      "term": "双栏赤字表",
+      "category": "核心道具",
+      "unlock_node_id": "V03_S30_N014",
+      "short_def": "迈克罗夫特将报关单号、证物错档日期与电报延误时长分栏并列的私有核账表，用来衡量跨区事件背后的真实损耗与收益。",
+      "protagonist_note": "单看每一行都是寻常疏漏，并排折算进同一账期，哪只手在暗中分利便一目了然。"
+    },
+    {
+      "tooltip_id": "TT_V03_S30_02",
+      "term": "南岸氯仿缺口",
+      "category": "暗线线索",
+      "unlock_node_id": "V03_S30_N007",
+      "short_def": "萨瑟克货栈近期报关抽检中短少的七桶工业氯仿，账面挂在药房折耗科目下，编号前缀却与转运错档同出一辙。",
+      "protagonist_note": "码头小偷只会顺手牵羊，不会替警署和西行驳船同步修平了日期尾数。"
+    },
+    {
+      "tooltip_id": "TT_V03_S30_03",
+      "term": "三十六小时电报差",
+      "category": "时空锚点",
+      "unlock_node_id": "V03_S30_N022",
+      "short_def": "帕丁顿电报局与埃克塞特中继站上个月底出现的一段规整延误，恰好卡住两班德文郡邮车的空档。",
+      "protagonist_note": "坏天气只会打乱班次，精准卡死两班邮车空档的延迟，说明有人在西行线上拨过表。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S30_N001",
+      "type": "narration",
+      "text": "一八八二年三月八日，晚十一点十分。第欧根尼俱乐部的外侧静室里，壁炉压着一层将熄的余炭，桌角的红茶早凉透了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S30_N002"
+    },
+    {
+      "node_id": "V03_S30_N002",
+      "type": "action",
+      "text": "我已摘下了深灰礼帽，搁在长柄黑伞的旁边。右手拇指贴着合拢的黄铜怀表边缘，顺着雕纹慢慢地摩挲。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N003"
+    },
+    {
+      "node_id": "V03_S30_N003",
+      "type": "action",
+      "text": "门轻敲了两声。雷斯垂德警长走进静室，摘下警用的硬檐帽夹在臂弯里，带进了一股河边的潮冷煤烟味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N004"
+    },
+    {
+      "node_id": "V03_S30_N004",
+      "type": "dialogue",
+      "text": "「福尔摩斯阁下，这么晚打扰了。格雷格森白天把证物库的亏空捅到了局长桌上，我不敢拖到明早。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N005"
+    },
+    {
+      "node_id": "V03_S30_N005",
+      "type": "action",
+      "text": "我没请他落座，只把骨瓷茶盘往外推开了两寸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N006"
+    },
+    {
+      "node_id": "V03_S30_N006",
+      "type": "dialogue",
+      "text": "「站那儿就行，警长。内阁没空听苏格兰场的牢骚，直接报你手里的亏空。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N007"
+    },
+    {
+      "node_id": "V03_S30_N007",
+      "type": "dialogue",
+      "text": "「是，福尔摩斯阁下。第一份是克勒肯维尔旧证物库的错档清单，三批杂证晚了两天入库。第二份是南岸萨瑟克货栈的报关表，工业氯仿少了七桶，全划进了药房的折耗。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N008"
+    },
+    {
+      "node_id": "V03_S30_N008",
+      "type": "dialogue",
+      "text": "「七桶氯仿。放桌角吧，别挨着我的双栏赤字表，墨迹还没干呢。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N009"
+    },
+    {
+      "node_id": "V03_S30_N009",
+      "type": "action",
+      "text": "雷斯垂德放妥了牛皮纸夹，退回地毯的边缘，右手拇指不停地揉着大衣的第二颗铜扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N010"
+    },
+    {
+      "node_id": "V03_S30_N010",
+      "type": "dialogue",
+      "text": "「阁下，警署今年裁了六个缺，人手实在紧。码头苦力手脚不干净，多报几桶药水损耗也是老毛病了。我想着押两个管事问话，把氯仿的账补齐就算了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N011"
+    },
+    {
+      "node_id": "V03_S30_N011",
+      "type": "dialogue",
+      "text": "「你打算抓两个苦力，替内务部省事？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N012"
+    },
+    {
+      "node_id": "V03_S30_N012",
+      "type": "dialogue",
+      "text": "「属下岂敢。只是证物库的老抄写员查过了，没见撬锁的痕迹。我估摸着，兴许就是碰巧错档，跟南岸的货撞了同一周。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N013"
+    },
+    {
+      "node_id": "V03_S30_N013",
+      "type": "thought",
+      "text": "他心里装的全是那顶警长帽子。白厅今晚刚送来了三份不相干的回单，摊开刚好够把账算清。",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V03_S30_N014"
+    },
+    {
+      "node_id": "V03_S30_N014",
+      "type": "action",
+      "text": "我从边几抽出了三页折好的副本，并排摊在灯底下，把双栏赤字表压在了最右边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N015"
+    },
+    {
+      "node_id": "V03_S30_N015",
+      "type": "dialogue",
+      "text": "「看清第一页和第三页右下角的编号。甲单是南岸的氯仿折耗，乙单是克勒肯维尔的转运回执，丙单是塔桥驳船的船税单。你瞧出什么了？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N016"
+    },
+    {
+      "node_id": "V03_S30_N016",
+      "type": "action",
+      "text": "雷斯垂德倾身凑近了灯影，顺手掏出那本毛边的黑皮记事本和半截铅笔。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N017"
+    },
+    {
+      "node_id": "V03_S30_N017",
+      "type": "dialogue",
+      "text": "「福尔摩斯阁下，这三家衙门各管各的，编号连位数都不一样。属下眼钝，实在没瞧出它们哪儿搭界。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N018"
+    },
+    {
+      "node_id": "V03_S30_N018",
+      "type": "dialogue",
+      "text": "「看前缀。三份单子的流水号前头都多了一道短横，尾数取整的习气也一样。码头搬运工可没本事替警署改日期，更碰不了塔桥夜间驳船的押运栏。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N019"
+    },
+    {
+      "node_id": "V03_S30_N019",
+      "type": "dialogue",
+      "text": "「塔桥的驳船也改了？那船卸在了哪儿？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N020"
+    },
+    {
+      "node_id": "V03_S30_N020",
+      "type": "dialogue",
+      "text": "「西头的转运泊位，刚好对接去帕丁顿货站的夜车。再看赤字表的右栏。帕丁顿电报局和埃克塞特中继站上月底压了两批急电，延误的钟点分毫不差。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N021"
+    },
+    {
+      "node_id": "V03_S30_N021",
+      "type": "dialogue",
+      "text": "「压了多久？前天我倒是听驿路的人提了一嘴，说德文郡雨大，邮车误了班。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N022"
+    },
+    {
+      "node_id": "V03_S30_N022",
+      "type": "dialogue",
+      "text": "「三十六个钟头，两班邮车的空档。雨只会砸湿泥路，不会挑着白厅最难核账的日子把两批回执掐点扣下。错档、氯仿、东区药行的税单、还有西行的电报延误，四笔账全落在一个账期里了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N023"
+    },
+    {
+      "node_id": "V03_S30_N023",
+      "type": "dialogue",
+      "text": "「阁下的意思是，背后有一只手在通盘拨弄？可福尔摩斯小姐还在达特穆尔查案呢，伦敦这边没人敢趁这会儿捅大娄子吧。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N024"
+    },
+    {
+      "node_id": "V03_S30_N024",
+      "type": "dialogue",
+      "text": "「正因为夏洛蒂南下了，伦敦的账房才热闹。这只手算得精，不撞白厅的铁门，只把每条线的损耗削掉一角，贴着咱们的死角借势分利。等账面透支了，坏账全记在皇室和警署头上。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N025"
+    },
+    {
+      "node_id": "V03_S30_N025",
+      "type": "action",
+      "text": "雷斯垂德的铅笔尖停在了本子上，额角渗出了一层细汗，匆忙补记了两行。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N026"
+    },
+    {
+      "node_id": "V03_S30_N026",
+      "type": "dialogue",
+      "text": "「属下糊涂了。阁下，东区药行的税单，还有您早先叫盯的那个红发丫头，也跟这批货沾边吗？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N027"
+    },
+    {
+      "node_id": "V03_S30_N027",
+      "type": "dialogue",
+      "text": "「没拿到实证之前，白厅不凭猜测给活人定罪。警长只要记住，警署的纸页漏风，往往先从最不起眼的旧抽屉或者家里人开始。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N028"
+    },
+    {
+      "node_id": "V03_S30_N028",
+      "type": "dialogue",
+      "text": "「阁下放心！我家的书房天天上锁，钥匙贴身带着，女儿克拉拉又最是乖巧。至于局里，格雷格森盯着我的位子呢，您一句话，我明早就把证物库翻个底朝天。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N029"
+    },
+    {
+      "node_id": "V03_S30_N029",
+      "type": "thought",
+      "text": "铜锁防不住已经改了的日期。我没必要替他查家里的门锁，先定下明天苏格兰场该怎么动吧。",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V03_S30_C1"
+    },
+    {
+      "node_id": "V03_S30_C1_A1",
+      "type": "dialogue",
+      "text": "「明早九点，挂牌清库。把那三批转运单当众摆出来逐页核对，动静闹大些。暗处的人改惯了账，见台面翻箱倒柜，难免会急着替自己擦屁股。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_A2"
+    },
+    {
+      "node_id": "V03_S30_C1_A2",
+      "type": "dialogue",
+      "text": "「明查也好，福尔摩斯阁下！这样格雷格森就没话说了。只是南岸那几家药房的老板多有体面人牵线，真查起来怕不好收场。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_A3"
+    },
+    {
+      "node_id": "V03_S30_C1_A3",
+      "type": "dialogue",
+      "text": "「不好收场才好逼他们露面。谁找内务部喊冤，你就把名单原样递进来。记住，这叫敲山，别急着真扣人。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_A4"
+    },
+    {
+      "node_id": "V03_S30_C1_A4",
+      "type": "action",
+      "text": "雷斯垂德松了口气，在黑皮记事本上重重写下了明早清库的钟点。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N030"
+    },
+    {
+      "node_id": "V03_S30_C1_B1",
+      "type": "dialogue",
+      "text": "「明天回警署，一切照旧。格雷格森的折子内务部会压三天。你只挑两个嘴严的老巡警换上便衣，分昼夜盯死萨瑟克货栈和西行驳船，只记脸和车牌，不准拿人。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_B2"
+    },
+    {
+      "node_id": "V03_S30_C1_B2",
+      "type": "dialogue",
+      "text": "「遵命，福尔摩斯阁下！压三天风声我就踏实了。万一他们夜里又急着运货往西边发呢？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_B3"
+    },
+    {
+      "node_id": "V03_S30_C1_B3",
+      "type": "dialogue",
+      "text": "「让他们运。带货动起来，下一道接应口才会露出来。每晚八点把记下的车牌装进双层信封，送帕尔迈尔大街的后门。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_B4"
+    },
+    {
+      "node_id": "V03_S30_C1_B4",
+      "type": "action",
+      "text": "雷斯垂德连连点头，飞快划下了暗桩的代号，把臂弯里的帽子夹紧了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N030"
+    },
+    {
+      "node_id": "V03_S30_C1_C1",
+      "type": "dialogue",
+      "text": "「今晚你亲手把错档原件封箱，明早六点前送进白厅三号库。警署桌面换一份把日期往后错改了一天的假清点表。谁急着来碰它，谁就是你没找着的内鬼。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_C2"
+    },
+    {
+      "node_id": "V03_S30_C1_C2",
+      "type": "dialogue",
+      "text": "「抽走原件是稳妥了。可桌面摆一份假表，万一被格雷格森抢先拿去做文章，我这顶帽子可就保不住了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_C3"
+    },
+    {
+      "node_id": "V03_S30_C1_C3",
+      "type": "dialogue",
+      "text": "「他要是急着去翻你的假表，正好省了内务部的排查功夫。表背我会盖暗戳，出了差池由白厅担着。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C1_C4"
+    },
+    {
+      "node_id": "V03_S30_C1_C4",
+      "type": "action",
+      "text": "雷斯垂德脸色一松，赶紧在记事本的边角补记了假表的日期，插回了铅笔。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N030"
+    },
+    {
+      "node_id": "V03_S30_N030",
+      "type": "narration",
+      "text": "窗外的雾气沉了下来，泰晤士河方向传过了一声闷长的汽笛，很快就被厚窗帘挡住了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S30_N031"
+    },
+    {
+      "node_id": "V03_S30_N031",
+      "type": "dialogue",
+      "text": "「伦敦有了章程，还有半笔账没结。夏洛蒂在达特穆尔，手里未必有南岸氯仿和驳船改道的消息。西行电报线不太干净，你觉得该不该补一封加密警电？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N032"
+    },
+    {
+      "node_id": "V03_S30_N032",
+      "type": "dialogue",
+      "text": "「福尔摩斯阁下，帕丁顿柜台刚压过三十六个钟头，再走普通电报局怕是白送给外人瞧了。可要是不提醒，万一福尔摩斯小姐在荒原上吃了亏呢。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N033"
+    },
+    {
+      "node_id": "V03_S30_N033",
+      "type": "dialogue",
+      "text": "「她吃不吃亏不归警长操心。我算的是账面损耗。发出去，对手立刻晓得伦敦已经并账；扣下不发，她返程前得多担一层风险。两头都有成本，得挑亏得少的那一头。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N034"
+    },
+    {
+      "node_id": "V03_S30_N034",
+      "type": "action",
+      "text": "我松开了合拢的黄铜怀表，把表身平平地搁在了双栏赤字表上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N035"
+    },
+    {
+      "node_id": "V03_S30_N035",
+      "type": "dialogue",
+      "text": "「属下不敢拿大主意。若走白厅的军用专线呢？听说埃克塞特兵营有直通的电台，总比普通柜台稳妥了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N036"
+    },
+    {
+      "node_id": "V03_S30_N036",
+      "type": "dialogue",
+      "text": "「专线留底少，却更容易招来查调阅记录的眼睛。你替我备好明天早班快车的信使名单就行，发不发，我此刻定盘。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2"
+    },
+    {
+      "node_id": "V03_S30_C2_A1",
+      "type": "dialogue",
+      "text": "「天亮前，我亲自签白厅专线，经埃克塞特发一封十二字的暗码警电。只点出氯仿缺七桶和四线并账，不提东区旧案，也不落警署的名字。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_A2"
+    },
+    {
+      "node_id": "V03_S30_C2_A2",
+      "type": "dialogue",
+      "text": "「不落警署的名字最好，省得格雷格森乱咬。那福尔摩斯小姐收到暗码，准会提前回伦敦了吧？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_A3"
+    },
+    {
+      "node_id": "V03_S30_C2_A3",
+      "type": "dialogue",
+      "text": "「她动不动身是她的事，白厅把提醒记上账就够了。回署里把专线的调阅栏空出来，别叫外头摸到发报时间。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_A4"
+    },
+    {
+      "node_id": "V03_S30_C2_A4",
+      "type": "action",
+      "text": "雷斯垂德连忙应声，把黑皮记事本揣回了内袋，又按了按那颗铜扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N037"
+    },
+    {
+      "node_id": "V03_S30_C2_B1",
+      "type": "dialogue",
+      "text": "「不发。线上多一个字，就多一分给对手对账的把柄。夏洛蒂连这点风向都嗅不到的话，白厅也不必替她花电报费了。等她自己回帕丁顿站。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_B2"
+    },
+    {
+      "node_id": "V03_S30_C2_B2",
+      "type": "dialogue",
+      "text": "「阁下说得极是，西行线确实浑。那帕丁顿站那边，要不要派两个制服巡警去迎着？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_B3"
+    },
+    {
+      "node_id": "V03_S30_C2_B3",
+      "type": "dialogue",
+      "text": "「绝不要派制服巡警。你想替全伦敦报她的车次吗？把人撤了，车站自有俱乐部的眼睛看着。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_B4"
+    },
+    {
+      "node_id": "V03_S30_C2_B4",
+      "type": "action",
+      "text": "雷斯垂德缩了缩脖子，急忙划掉了记事本上的那半行字。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N037"
+    },
+    {
+      "node_id": "V03_S30_C2_C1",
+      "type": "dialogue",
+      "text": "「普通柜台发一封催房租的明电，给偷看电报的人留口嚼头。真正的预警写成密条，明早交俱乐部直属的信使，乘头班快车送去德文郡。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_C2"
+    },
+    {
+      "node_id": "V03_S30_C2_C2",
+      "type": "dialogue",
+      "text": "「阁下想得周全！催房租谁听了也不起疑，快车五个钟头也就到了。用不用我派人在发车站台外围护送一下？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_C3"
+    },
+    {
+      "node_id": "V03_S30_C2_C3",
+      "type": "dialogue",
+      "text": "「用不着。我的人比苏格兰场安静得多。你管好明早的那几份报告，别多出不该有的手指印。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_C2_C4"
+    },
+    {
+      "node_id": "V03_S30_C2_C4",
+      "type": "action",
+      "text": "雷斯垂德讪讪地应了一声，收起了记事本，挺直腰板站在地毯边上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N037"
+    },
+    {
+      "node_id": "V03_S30_N037",
+      "type": "action",
+      "text": "我拾起怀表，拇指在表冠上一按。黄铜表盖弹开了，指针正好停在十一点五十五分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S30_N038"
+    },
+    {
+      "node_id": "V03_S30_N038",
+      "type": "dialogue",
+      "text": "「今晚的账就核到这儿了。出去把门带上，叫侍者明早换一壶新茶。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N039"
+    },
+    {
+      "node_id": "V03_S30_N039",
+      "type": "dialogue",
+      "text": "「是，福尔摩斯阁下！属下这就回去办妥，不耽搁您安歇了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S30_N040"
+    },
+    {
+      "node_id": "V03_S30_N040",
+      "type": "action",
+      "text": "雷斯垂德夹紧硬檐帽躬了躬身，轻轻带上了厚重的橡木门。我合拢怀表盖，把双栏赤字表对折塞进马甲内袋，桌角的冷茶自始至终没碰过一口。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S30_C1",
+      "prompt": "赤字表摊在灯影里，雷斯垂德握着铅笔等我示下。苏格兰场这条明线该怎么走：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S30_C1_A",
+          "text": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_overt_audit_order",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_A1",
+          "label": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。",
+          "source_text": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。"
+        },
+        {
+          "choice_id": "V03_S30_C1_B",
+          "text": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_covert_watch_order",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_B1",
+          "label": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。",
+          "source_text": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。"
+        },
+        {
+          "choice_id": "V03_S30_C1_C",
+          "text": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_seal_and_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_C1",
+          "label": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。",
+          "source_text": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。"
+        }
+      ],
+      "choice_group": "V03_S30_C1"
+    },
+    {
+      "node_id": "V03_S30_C2",
+      "prompt": "黄铜怀表压在赤字表上，距午夜只剩二十来分钟。该怎么向达特穆尔递出预警：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S30_C2_A",
+          "text": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_send_encrypted_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_A1",
+          "label": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。",
+          "source_text": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。"
+        },
+        {
+          "choice_id": "V03_S30_C2_B",
+          "text": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_hold_wire_observe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_B1",
+          "label": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。",
+          "source_text": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。"
+        },
+        {
+          "choice_id": "V03_S30_C2_C",
+          "text": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_send_decoy_courier",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_C1",
+          "label": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。",
+          "source_text": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。"
+        }
+      ],
+      "choice_group": "V03_S30_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S30_N001",
+      "type": "narration",
+      "next_node_id": "V03_S30_N002",
+      "text": "一八八二年三月八日，晚十一点十分。第欧根尼俱乐部的外侧静室里，壁炉压着一层将熄的余炭，桌角的红茶早凉透了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S30_N002",
+      "type": "action",
+      "next_node_id": "V03_S30_N003",
+      "text": "我已摘下了深灰礼帽，搁在长柄黑伞的旁边。右手拇指贴着合拢的黄铜怀表边缘，顺着雕纹慢慢地摩挲。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N003",
+      "type": "action",
+      "next_node_id": "V03_S30_N004",
+      "text": "门轻敲了两声。雷斯垂德警长走进静室，摘下警用的硬檐帽夹在臂弯里，带进了一股河边的潮冷煤烟味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N004",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N005",
+      "text": "「福尔摩斯阁下，这么晚打扰了。格雷格森白天把证物库的亏空捅到了局长桌上，我不敢拖到明早。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N005",
+      "type": "action",
+      "next_node_id": "V03_S30_N006",
+      "text": "我没请他落座，只把骨瓷茶盘往外推开了两寸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N006",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N007",
+      "text": "「站那儿就行，警长。内阁没空听苏格兰场的牢骚，直接报你手里的亏空。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N007",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N008",
+      "text": "「是，福尔摩斯阁下。第一份是克勒肯维尔旧证物库的错档清单，三批杂证晚了两天入库。第二份是南岸萨瑟克货栈的报关表，工业氯仿少了七桶，全划进了药房的折耗。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N008",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N009",
+      "text": "「七桶氯仿。放桌角吧，别挨着我的双栏赤字表，墨迹还没干呢。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N009",
+      "type": "action",
+      "next_node_id": "V03_S30_N010",
+      "text": "雷斯垂德放妥了牛皮纸夹，退回地毯的边缘，右手拇指不停地揉着大衣的第二颗铜扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N010",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N011",
+      "text": "「阁下，警署今年裁了六个缺，人手实在紧。码头苦力手脚不干净，多报几桶药水损耗也是老毛病了。我想着押两个管事问话，把氯仿的账补齐就算了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N011",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N012",
+      "text": "「你打算抓两个苦力，替内务部省事？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N012",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N013",
+      "text": "「属下岂敢。只是证物库的老抄写员查过了，没见撬锁的痕迹。我估摸着，兴许就是碰巧错档，跟南岸的货撞了同一周。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N013",
+      "type": "thought",
+      "next_node_id": "V03_S30_N014",
+      "text": "他心里装的全是那顶警长帽子。白厅今晚刚送来了三份不相干的回单，摊开刚好够把账算清。",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S30_N014",
+      "type": "action",
+      "next_node_id": "V03_S30_N015",
+      "text": "我从边几抽出了三页折好的副本，并排摊在灯底下，把双栏赤字表压在了最右边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N015",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N016",
+      "text": "「看清第一页和第三页右下角的编号。甲单是南岸的氯仿折耗，乙单是克勒肯维尔的转运回执，丙单是塔桥驳船的船税单。你瞧出什么了？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N016",
+      "type": "action",
+      "next_node_id": "V03_S30_N017",
+      "text": "雷斯垂德倾身凑近了灯影，顺手掏出那本毛边的黑皮记事本和半截铅笔。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N017",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N018",
+      "text": "「福尔摩斯阁下，这三家衙门各管各的，编号连位数都不一样。属下眼钝，实在没瞧出它们哪儿搭界。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N018",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N019",
+      "text": "「看前缀。三份单子的流水号前头都多了一道短横，尾数取整的习气也一样。码头搬运工可没本事替警署改日期，更碰不了塔桥夜间驳船的押运栏。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N019",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N020",
+      "text": "「塔桥的驳船也改了？那船卸在了哪儿？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N020",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N021",
+      "text": "「西头的转运泊位，刚好对接去帕丁顿货站的夜车。再看赤字表的右栏。帕丁顿电报局和埃克塞特中继站上月底压了两批急电，延误的钟点分毫不差。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N021",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N022",
+      "text": "「压了多久？前天我倒是听驿路的人提了一嘴，说德文郡雨大，邮车误了班。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N022",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N023",
+      "text": "「三十六个钟头，两班邮车的空档。雨只会砸湿泥路，不会挑着白厅最难核账的日子把两批回执掐点扣下。错档、氯仿、东区药行的税单、还有西行的电报延误，四笔账全落在一个账期里了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N023",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N024",
+      "text": "「阁下的意思是，背后有一只手在通盘拨弄？可福尔摩斯小姐还在达特穆尔查案呢，伦敦这边没人敢趁这会儿捅大娄子吧。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N024",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N025",
+      "text": "「正因为夏洛蒂南下了，伦敦的账房才热闹。这只手算得精，不撞白厅的铁门，只把每条线的损耗削掉一角，贴着咱们的死角借势分利。等账面透支了，坏账全记在皇室和警署头上。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N025",
+      "type": "action",
+      "next_node_id": "V03_S30_N026",
+      "text": "雷斯垂德的铅笔尖停在了本子上，额角渗出了一层细汗，匆忙补记了两行。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N026",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N027",
+      "text": "「属下糊涂了。阁下，东区药行的税单，还有您早先叫盯的那个红发丫头，也跟这批货沾边吗？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N027",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N028",
+      "text": "「没拿到实证之前，白厅不凭猜测给活人定罪。警长只要记住，警署的纸页漏风，往往先从最不起眼的旧抽屉或者家里人开始。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N028",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N029",
+      "text": "「阁下放心！我家的书房天天上锁，钥匙贴身带着，女儿克拉拉又最是乖巧。至于局里，格雷格森盯着我的位子呢，您一句话，我明早就把证物库翻个底朝天。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N029",
+      "type": "thought",
+      "next_node_id": "V03_S30_C1",
+      "text": "铜锁防不住已经改了的日期。我没必要替他查家里的门锁，先定下明天苏格兰场该怎么动吧。",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S30_C1",
+      "type": "choice",
+      "prompt": "赤字表摊在灯影里，雷斯垂德握着铅笔等我示下。苏格兰场这条明线该怎么走：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S30_C1_A",
+          "text": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_overt_audit_order",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_A1",
+          "label": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。",
+          "source_text": "令他明查：明早挂牌整顿证物库，逼幕后的账房露头。"
+        },
+        {
+          "choice_id": "V03_S30_C1_B",
+          "text": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_covert_watch_order",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_B1",
+          "label": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。",
+          "source_text": "令他暗盯：压下风声，只派心腹暗盯南岸的氯仿货栈。"
+        },
+        {
+          "choice_id": "V03_S30_C1_C",
+          "text": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c1_seal_and_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C1_C1",
+          "label": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。",
+          "source_text": "封档设饵：错档原件抽进白厅，警署桌面留一份假清点表。"
+        }
+      ],
+      "choice_group": "V03_S30_C1"
+    },
+    {
+      "node_id": "V03_S30_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_A2",
+      "text": "「明早九点，挂牌清库。把那三批转运单当众摆出来逐页核对，动静闹大些。暗处的人改惯了账，见台面翻箱倒柜，难免会急着替自己擦屁股。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_A3",
+      "text": "「明查也好，福尔摩斯阁下！这样格雷格森就没话说了。只是南岸那几家药房的老板多有体面人牵线，真查起来怕不好收场。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_A4",
+      "text": "「不好收场才好逼他们露面。谁找内务部喊冤，你就把名单原样递进来。记住，这叫敲山，别急着真扣人。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_A4",
+      "type": "action",
+      "next_node_id": "V03_S30_N030",
+      "text": "雷斯垂德松了口气，在黑皮记事本上重重写下了明早清库的钟点。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_B2",
+      "text": "「明天回警署，一切照旧。格雷格森的折子内务部会压三天。你只挑两个嘴严的老巡警换上便衣，分昼夜盯死萨瑟克货栈和西行驳船，只记脸和车牌，不准拿人。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_B3",
+      "text": "「遵命，福尔摩斯阁下！压三天风声我就踏实了。万一他们夜里又急着运货往西边发呢？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_B4",
+      "text": "「让他们运。带货动起来，下一道接应口才会露出来。每晚八点把记下的车牌装进双层信封，送帕尔迈尔大街的后门。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_B4",
+      "type": "action",
+      "next_node_id": "V03_S30_N030",
+      "text": "雷斯垂德连连点头，飞快划下了暗桩的代号，把臂弯里的帽子夹紧了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_C2",
+      "text": "「今晚你亲手把错档原件封箱，明早六点前送进白厅三号库。警署桌面换一份把日期往后错改了一天的假清点表。谁急着来碰它，谁就是你没找着的内鬼。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_C3",
+      "text": "「抽走原件是稳妥了。可桌面摆一份假表，万一被格雷格森抢先拿去做文章，我这顶帽子可就保不住了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C1_C4",
+      "text": "「他要是急着去翻你的假表，正好省了内务部的排查功夫。表背我会盖暗戳，出了差池由白厅担着。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C1_C4",
+      "type": "action",
+      "next_node_id": "V03_S30_N030",
+      "text": "雷斯垂德脸色一松，赶紧在记事本的边角补记了假表的日期，插回了铅笔。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N030",
+      "type": "narration",
+      "next_node_id": "V03_S30_N031",
+      "text": "窗外的雾气沉了下来，泰晤士河方向传过了一声闷长的汽笛，很快就被厚窗帘挡住了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S30_N031",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N032",
+      "text": "「伦敦有了章程，还有半笔账没结。夏洛蒂在达特穆尔，手里未必有南岸氯仿和驳船改道的消息。西行电报线不太干净，你觉得该不该补一封加密警电？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N032",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N033",
+      "text": "「福尔摩斯阁下，帕丁顿柜台刚压过三十六个钟头，再走普通电报局怕是白送给外人瞧了。可要是不提醒，万一福尔摩斯小姐在荒原上吃了亏呢。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N033",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N034",
+      "text": "「她吃不吃亏不归警长操心。我算的是账面损耗。发出去，对手立刻晓得伦敦已经并账；扣下不发，她返程前得多担一层风险。两头都有成本，得挑亏得少的那一头。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N034",
+      "type": "action",
+      "next_node_id": "V03_S30_N035",
+      "text": "我松开了合拢的黄铜怀表，把表身平平地搁在了双栏赤字表上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N035",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N036",
+      "text": "「属下不敢拿大主意。若走白厅的军用专线呢？听说埃克塞特兵营有直通的电台，总比普通柜台稳妥了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N036",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2",
+      "text": "「专线留底少，却更容易招来查调阅记录的眼睛。你替我备好明天早班快车的信使名单就行，发不发，我此刻定盘。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2",
+      "type": "choice",
+      "prompt": "黄铜怀表压在赤字表上，距午夜只剩二十来分钟。该怎么向达特穆尔递出预警：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S30_C2_A",
+          "text": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_send_encrypted_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_A1",
+          "label": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。",
+          "source_text": "补发加密警电：经白厅专线发给夏洛蒂，只提四线并账与氯仿缺口。"
+        },
+        {
+          "choice_id": "V03_S30_C2_B",
+          "text": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_hold_wire_observe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_B1",
+          "label": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。",
+          "source_text": "暂扣不发：防西行电报局再泄密，先压住风声等夏洛蒂返程。"
+        },
+        {
+          "choice_id": "V03_S30_C2_C",
+          "text": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s30_c2_send_decoy_courier",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S30_C2_C1",
+          "label": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。",
+          "source_text": "明电掩护加信使：普通柜台发催账明电，另派信使乘早班快车南下。"
+        }
+      ],
+      "choice_group": "V03_S30_C2"
+    },
+    {
+      "node_id": "V03_S30_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_A2",
+      "text": "「天亮前，我亲自签白厅专线，经埃克塞特发一封十二字的暗码警电。只点出氯仿缺七桶和四线并账，不提东区旧案，也不落警署的名字。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_A3",
+      "text": "「不落警署的名字最好，省得格雷格森乱咬。那福尔摩斯小姐收到暗码，准会提前回伦敦了吧？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_A4",
+      "text": "「她动不动身是她的事，白厅把提醒记上账就够了。回署里把专线的调阅栏空出来，别叫外头摸到发报时间。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_A4",
+      "type": "action",
+      "next_node_id": "V03_S30_N037",
+      "text": "雷斯垂德连忙应声，把黑皮记事本揣回了内袋，又按了按那颗铜扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_B2",
+      "text": "「不发。线上多一个字，就多一分给对手对账的把柄。夏洛蒂连这点风向都嗅不到的话，白厅也不必替她花电报费了。等她自己回帕丁顿站。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_B3",
+      "text": "「阁下说得极是，西行线确实浑。那帕丁顿站那边，要不要派两个制服巡警去迎着？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_B4",
+      "text": "「绝不要派制服巡警。你想替全伦敦报她的车次吗？把人撤了，车站自有俱乐部的眼睛看着。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_B4",
+      "type": "action",
+      "next_node_id": "V03_S30_N037",
+      "text": "雷斯垂德缩了缩脖子，急忙划掉了记事本上的那半行字。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_C2",
+      "text": "「普通柜台发一封催房租的明电，给偷看电报的人留口嚼头。真正的预警写成密条，明早交俱乐部直属的信使，乘头班快车送去德文郡。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_C3",
+      "text": "「阁下想得周全！催房租谁听了也不起疑，快车五个钟头也就到了。用不用我派人在发车站台外围护送一下？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_C2_C4",
+      "text": "「用不着。我的人比苏格兰场安静得多。你管好明早的那几份报告，别多出不该有的手指印。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_C2_C4",
+      "type": "action",
+      "next_node_id": "V03_S30_N037",
+      "text": "雷斯垂德讪讪地应了一声，收起了记事本，挺直腰板站在地毯边上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N037",
+      "type": "action",
+      "next_node_id": "V03_S30_N038",
+      "text": "我拾起怀表，拇指在表冠上一按。黄铜表盖弹开了，指针正好停在十一点五十五分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S30_N038",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N039",
+      "text": "「今晚的账就核到这儿了。出去把门带上，叫侍者明早换一壶新茶。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N039",
+      "type": "dialogue",
+      "next_node_id": "V03_S30_N040",
+      "text": "「是，福尔摩斯阁下！属下这就回去办妥，不耽搁您安歇了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S30_N040",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "雷斯垂德夹紧硬檐帽躬了躬身，轻轻带上了厚重的橡木门。我合拢怀表盖，把双栏赤字表对折塞进马甲内袋，桌角的冷茶自始至终没碰过一口。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

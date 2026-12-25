@@ -1,0 +1,1504 @@
+{
+  "scene_id": "V05_S06",
+  "title": "幕间 B｜莱茵夜雾与瑞士箱行暗匙：朱迪丝·莫里亚蒂的迈林根夜车",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_judith",
+  "entry_node_id": "V05_S06_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S06_N032：1882年5月3日23:20，巴塞尔南下往卢塞恩方向的夜车驶近豪恩施泰因山洞隧道（明早转抵迈林根）。朱迪丝扣紧红木手提箱铜扣，莫兰扣好粗呢猎装外套立于门侧；朱迪丝拨低煤油灯芯时，指腹擦过箱盖内衬天鹅绒旁三号匙位绒槽边沿一道陌生的干蜡印痕，动作骤然凝住。",
+  "location_id": "loc_basel_meiringen_night_train",
+  "meta": {
+    "time": "1882-05-03 22:30-23:20",
+    "location": "瑞士·巴塞尔南下卢塞恩转迈林根的夜间一等包厢车厢（密闭私密室内）",
+    "location_id": "loc_basel_meiringen_night_train",
+    "bg_asset_id": "BG_SWISS_NIGHT_TRAIN_COMP_V1",
+    "cast": [
+      "char_judith",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_judith_alpine_rails",
+    "hat_state_log": {
+      "char_judith": "密闭包厢内免帽，黑发冷硬低髻，深炭灰旅行大衣挂于门侧铜钩",
+      "char_moran": "脱帽搁于头顶行李架，粗呢猎装外套搭于膝旁"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S06_01",
+      "term": "多佛黑金回执",
+      "category": "核心道具",
+      "unlock_node_id": "V05_S06_N008",
+      "short_def": "莫兰自多佛渡海带回的黑金装船底单，总重较伦敦电报记录短少两箱压舱铅锭折算重。",
+      "protagonist_note": "两箱的差额未必只是码头的失误，更像是有人赶在封仓前借散货的名目悄悄动过手脚。"
+    },
+    {
+      "tooltip_id": "TT_V05_S06_02",
+      "term": "伯尔斯通密码残页",
+      "category": "暗线线索",
+      "unlock_node_id": "V05_S06_N011",
+      "short_def": "记录伯尔斯通旧案联络密数的残页，边缘铅笔抄录时刻比伦敦发报戳早出半个钟头。",
+      "protagonist_note": "时辰倒挂说明伦敦与多佛之间存在提前抄底的中间人，梅格经手这一环的可能性最高。"
+    },
+    {
+      "tooltip_id": "TT_V05_S06_03",
+      "term": "瑞士箱行三把编号铜匙",
+      "category": "关键伏笔",
+      "unlock_node_id": "V05_S06_N014",
+      "short_def": "依缺齿暗匙主模配制的一号、二号、三号瑞士箱行黄铜暗匙，牵涉苏黎世与日内瓦之间的终局备付匣。",
+      "protagonist_note": "红木箱三号匙位绒槽边沿多出的那道干蜡印痕来历不明，明早抵迈林根后必须第一时间核查。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S06_N001",
+      "type": "narration",
+      "text": "一八八二年五月三日，星期三，晚十点半。巴塞尔南下卢塞恩的夜间一等快车扎进了莱茵河谷的夜雾里，明早转车便到迈林根。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S06_N002"
+    },
+    {
+      "node_id": "V05_S06_N002",
+      "type": "action",
+      "text": "铁轨的接缝叩打着车底，包厢的门在发车前就反锁了。我摘下了帽子，黑发挽成冷硬的低髻，深炭灰的旅行大衣挂在门侧的铜钩上；莫兰的礼帽随手搁在了头顶的行李架边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N003"
+    },
+    {
+      "node_id": "V05_S06_N003",
+      "type": "dialogue",
+      "text": "「教授，加来港昨晚起大风，夜渡晚点四十分钟。好在巴黎转车顺当，巴塞尔没误点。您要的东西都在邮袋里。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N004"
+    },
+    {
+      "node_id": "V05_S06_N004",
+      "type": "action",
+      "text": "莫兰解开了牛皮邮袋的搭扣，把油纸包、电报的底条和三把黄铜钥匙排在了窗下的折叠木桌上。车顶的煤油灯随车身摇晃出了冷黄的光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N005"
+    },
+    {
+      "node_id": "V05_S06_N005",
+      "type": "dialogue",
+      "text": "「辛苦了。把百叶帘拉严实些。多佛码头那边，没挂上什么尾巴吧？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N006"
+    },
+    {
+      "node_id": "V05_S06_N006",
+      "type": "dialogue",
+      "text": "「五月二号夜里上船前，货场外头只剩两个烤火的老海关。」莫兰的眼皮极快地垂了一下，略过了旧灯房那段没提，「倒是船舱的过道里有个穿灰斗篷的女人多盯了我两眼，下跳板前我绕过煤堆把她甩在了栈桥东头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N007"
+    },
+    {
+      "node_id": "V05_S06_N007",
+      "type": "thought",
+      "text": "（五月二号夜里离多佛，三号晚抵巴塞尔，脚程没差。可五月一日午夜电报窗没收到伦敦全信，多佛那双眼睛，未必只是白厅的闲人。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought",
+      "next_node_id": "V05_S06_N008"
+    },
+    {
+      "node_id": "V05_S06_N008",
+      "type": "dialogue",
+      "text": "「先看多佛黑金回执。这份底单总重跟我上周收到的伦敦电报对不上，少了整整两箱压舱铅锭的折算重。码头上听见动静了吗？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N009"
+    },
+    {
+      "node_id": "V05_S06_N009",
+      "type": "dialogue",
+      "text": "「码头账房说多佛仓口临时抽走两箱改走散货，赶着涨潮封舱。我核过封条，边角规整，没见硬撬的印子。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N010"
+    },
+    {
+      "node_id": "V05_S06_N010",
+      "type": "action",
+      "text": "我拿起了黄铜放大镜压住伯尔斯通密码残页的边缘。昏暗的灯影底下，纸角铅笔写的抄录时刻竟比伦敦的发报时刻早出了半个钟头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N011"
+    },
+    {
+      "node_id": "V05_S06_N011",
+      "type": "dialogue",
+      "text": "「第二处偏差。这份残页的抄录时刻早于发报戳半个钟头——伦敦和多佛之间，有人提前摸过原件，替我改了半页数。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N012"
+    },
+    {
+      "node_id": "V05_S06_N012",
+      "type": "dialogue",
+      "text": "「伊芙琳那边的人手规矩得很，绝不会犯这种低级错。多半又是那个红发丫头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N013"
+    },
+    {
+      "node_id": "V05_S06_N013",
+      "type": "dialogue",
+      "text": "「正是她。纸角留着五月一日伦敦那回萨塞克斯移位字码的断笔习惯，加上B-319那套旧记号，除了梅格没别人。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N014"
+    },
+    {
+      "node_id": "V05_S06_N014",
+      "type": "action",
+      "text": "我拨开了油纸，把瑞士箱行那三把依缺齿暗匙的主模配齿的编号铜匙摊平在黑绒布上。一号、二号、三号，齿口那道特制的缺痕在灯下泛着冷硬的哑光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N015"
+    },
+    {
+      "node_id": "V05_S06_N015",
+      "type": "dialogue",
+      "text": "「五月一日上午我给了她双轨的契约，她倒先摸走了蜡拓。伦敦那头只要还留着半枚缺齿的样本，她就能顺着序号掀开我半条退路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N016"
+    },
+    {
+      "node_id": "V05_S06_N016",
+      "type": "dialogue",
+      "text": "「教授，干脆明早到迈林根清空原匣，连夜换假名转维也纳，省得被那丫头牵着走。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N017"
+    },
+    {
+      "node_id": "V05_S06_N017",
+      "type": "dialogue",
+      "text": "「太急了。箱行刚过季度对账，此刻动原匣，等于替福尔摩斯小姐指路。进迈林根前，先定这三把铜匙怎么放。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N018"
+    },
+    {
+      "node_id": "V05_S06_N018",
+      "type": "dialogue",
+      "text": "「全听莫里亚蒂小姐定夺。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1"
+    },
+    {
+      "node_id": "V05_S06_C1_A1",
+      "type": "action",
+      "text": "我挑开了二号与三号铜匙的细麻线，利落地对调了两块骨质号牌，重新系紧了死结放回黑绒垫上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C1_A2"
+    },
+    {
+      "node_id": "V05_S06_C1_A2",
+      "type": "dialogue",
+      "text": "「对调二号和三号牌。她按旧账序号开匣，只会摸到一匣碎纸。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_A3"
+    },
+    {
+      "node_id": "V05_S06_C1_A3",
+      "type": "dialogue",
+      "text": "「明白。明早我去箱行外头守着，谁拿错牌进门，连人带票一并扣下。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_A4"
+    },
+    {
+      "node_id": "V05_S06_C1_A4",
+      "type": "dialogue",
+      "text": "「别惊动瑞士柜员。记下她落脚的旅馆就行，总账留到瀑布底下算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N019"
+    },
+    {
+      "node_id": "V05_S06_C1_B1",
+      "type": "action",
+      "text": "我没有动任何一枚号牌，将三把铜匙按原来的顺序装进了蜡纸袋，点燃了小银匣里的火漆，在折口压下了极淡的暗纹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C1_B2"
+    },
+    {
+      "node_id": "V05_S06_C1_B2",
+      "type": "dialogue",
+      "text": "「原样封好。突然改号反显心虚，真匙在我手里，她带再多蜡拓也是废铁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_B3"
+    },
+    {
+      "node_id": "V05_S06_C1_B3",
+      "type": "dialogue",
+      "text": "「是。今晚门栓我插死，中途停站加水，谁敲门都不开。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_B4"
+    },
+    {
+      "node_id": "V05_S06_C1_B4",
+      "type": "dialogue",
+      "text": "「火漆冷透前别碰，明早抵迈林根再核一遍。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N019"
+    },
+    {
+      "node_id": "V05_S06_C1_C1",
+      "type": "action",
+      "text": "我收起了一号主匙放进了贴身的袖袋，把二号、三号副匙连同多佛的黑金底单推过桌面，稳稳停在了莫兰的手边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C1_C2"
+    },
+    {
+      "node_id": "V05_S06_C1_C2",
+      "type": "dialogue",
+      "text": "「三把真匙不能压在一只箱里。一号归我；二、三号副匙连同多佛底单，你缝进猎装内衬。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_C3"
+    },
+    {
+      "node_id": "V05_S06_C1_C3",
+      "type": "dialogue",
+      "text": "「放心，教授。谁想拿这两枚铜片，得先踩过我的肋骨。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C1_C4"
+    },
+    {
+      "node_id": "V05_S06_C1_C4",
+      "type": "dialogue",
+      "text": "「少和瑞士铁路警察起摩擦。你在多佛港已被灰斗篷盯过一回了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N019"
+    },
+    {
+      "node_id": "V05_S06_N019",
+      "type": "narration",
+      "text": "怀表的指针滑过了十点五十五。列车钻进了山麓的短隧道，煤烟气沿窗缝渗入，转瞬就被阿尔卑斯的寒风抽净了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S06_N020"
+    },
+    {
+      "node_id": "V05_S06_N020",
+      "type": "action",
+      "text": "我摊开了迈林根山道的简图，用铅笔尖在莱辛巴赫瀑布栈道的上方划了一道短横，又敲了敲伦敦发来的电报纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N021"
+    },
+    {
+      "node_id": "V05_S06_N021",
+      "type": "dialogue",
+      "text": "「夏洛蒂五月一日清晨便抢先离了英，这会儿怕是已比我们先踏上欧陆。瀑布栈道留给她，至于梅格，如今只剩两条路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N022"
+    },
+    {
+      "node_id": "V05_S06_N022",
+      "type": "dialogue",
+      "text": "「追来瑞士，或者缩回伦敦。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N023"
+    },
+    {
+      "node_id": "V05_S06_N023",
+      "type": "dialogue",
+      "text": "「不错。她若追到迈林根，你藏在北坡高石后盯死栈道口——不等夏洛蒂露面，先把梅格截在半道，逼她交出缺齿暗匙副本。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N024"
+    },
+    {
+      "node_id": "V05_S06_N024",
+      "type": "dialogue",
+      "text": "「山谷风大，三百码内准星还稳得住。交出副本之后呢？人是留还是不留？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N025"
+    },
+    {
+      "node_id": "V05_S06_N025",
+      "type": "dialogue",
+      "text": "「先撬出她在伦敦藏底档的暗站。敢耍滑头，再留她跟山石作伴。若她没敢过海、缩在了伦敦，便让伊芙琳发信，令伦敦那边自行断尾收场。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N026"
+    },
+    {
+      "node_id": "V05_S06_N026",
+      "type": "thought",
+      "text": "（伊芙琳最懂怎样把纸面烧干净。明早迈林根电报局发出一句暗号，明午之前，伦敦南岸与多佛两条线便会断得干干净净。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought",
+      "next_node_id": "V05_S06_C2"
+    },
+    {
+      "node_id": "V05_S06_C2_A1",
+      "type": "action",
+      "text": "我在电报的草稿纸上写下了「首等泊位停运」的暗语缩写，折成窄条压在了怀表底下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C2_A2"
+    },
+    {
+      "node_id": "V05_S06_C2_A2",
+      "type": "dialogue",
+      "text": "「保住金库比抓人要紧。明早电报一发，伊芙琳先烧平多佛账面，梅格拿铅锭缺口再也掀不起风浪。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_A3"
+    },
+    {
+      "node_id": "V05_S06_C2_A3",
+      "type": "dialogue",
+      "text": "「干脆。伦敦一断尾，那丫头躲在泰晤士河边也没戏唱了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_A4"
+    },
+    {
+      "node_id": "V05_S06_C2_A4",
+      "type": "dialogue",
+      "text": "「断得够早，才不至于把迈林根这一局拖进泥潭。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N027"
+    },
+    {
+      "node_id": "V05_S06_C2_B1",
+      "type": "action",
+      "text": "我在草稿纸上添了一组数字，标明了暂缓清场，只盯紧南岸的旧仓库与贝克街的后巷。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C2_B2"
+    },
+    {
+      "node_id": "V05_S06_C2_B2",
+      "type": "dialogue",
+      "text": "「此刻在伦敦把她逼死，副本只会落进夏洛蒂或白厅的手里。叫伊芙琳略松一点绳子，看她急了先往哪家邮柜递信。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_B3"
+    },
+    {
+      "node_id": "V05_S06_C2_B3",
+      "type": "dialogue",
+      "text": "「明白，教授。只要伊芙琳盯死，三天就能刨出她藏样本的窝。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_B4"
+    },
+    {
+      "node_id": "V05_S06_C2_B4",
+      "type": "dialogue",
+      "text": "「她算账向来比我还有耐心。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N027"
+    },
+    {
+      "node_id": "V05_S06_C2_C1",
+      "type": "action",
+      "text": "我在草稿纸上连划了两道横线，把瑞士的山道与伦敦的清档两项指令并进了同一封加密的电报。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_C2_C2"
+    },
+    {
+      "node_id": "V05_S06_C2_C2",
+      "type": "dialogue",
+      "text": "「两头并收。迈林根这边你按住栈道，伦敦那头伊芙琳即刻销毁伯尔斯通密码旧档，不给任何人留喘息空当。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_C3"
+    },
+    {
+      "node_id": "V05_S06_C2_C3",
+      "type": "dialogue",
+      "text": "「是，教授。明早到了迈林根，电报局那边我替您跑一趟？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_C2_C4"
+    },
+    {
+      "node_id": "V05_S06_C2_C4",
+      "type": "dialogue",
+      "text": "「不用。你进旅馆避开前台眼线，发报我自己走侧门去。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N027"
+    },
+    {
+      "node_id": "V05_S06_N027",
+      "type": "narration",
+      "text": "车窗外的坡道闪过了一盏发暗的信号灯，车轮减速摩擦出了细长的啸声，豪恩施泰因山洞隧道就在前方。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S06_N028"
+    },
+    {
+      "node_id": "V05_S06_N028",
+      "type": "action",
+      "text": "莫兰站起了身，从行李架取下了礼帽拿在手里拍了拍灰，顺手按了按粗呢猎装的左袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S06_N029"
+    },
+    {
+      "node_id": "V05_S06_N029",
+      "type": "dialogue",
+      "text": "「教授，快进豪恩施泰因山洞了。明早抵迈林根前我先去北坡探路，旅馆那头您稳住英国客人的视线。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N030"
+    },
+    {
+      "node_id": "V05_S06_N030",
+      "type": "dialogue",
+      "text": "「记住，没见我的信号前别先开响枪。瀑布底下水声大，留给夏洛蒂和梅格的时间不多。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N031"
+    },
+    {
+      "node_id": "V05_S06_N031",
+      "type": "dialogue",
+      "text": "「明白。天亮转车时我在站台候着。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S06_N032"
+    },
+    {
+      "node_id": "V05_S06_N032",
+      "type": "action",
+      "text": "我将电报的底稿与箱行的杂件收进了红木手提箱，莫兰扣好了粗呢猎装立在门侧。伸手合盖前，我拨低了煤油灯芯，指腹忽然擦过了箱盖内衬天鹅绒旁、三号匙位绒槽边沿一道陌生的干蜡印痕，那绝不是我留下的印子。我的手指一下子停在了绒槽边缘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S06_C1",
+      "prompt": "折叠木桌上摊着瑞士箱行的三把编号铜匙。梅格留下的两处账目偏差已经摆明她摸过了暗匙的账线，进迈林根之前该怎样处置这三把钥匙：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S06_C1_A",
+          "text": "对调副匙的挂牌：把二号与三号铜匙的编号签互换，抵迈林根后另租一只空匣作饵，引梅格拿着样本自己踩空。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_swap_key_tags": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_A1",
+          "source_text": "对调副匙的挂牌：把二号与三号铜匙的编号签互换，抵迈林根后另租一只空匣作饵，引梅格拿着样本自己踩空。"
+        },
+        {
+          "choice_id": "V05_S06_C1_B",
+          "text": "原样封存留作核验：不动铜匙的序号，只用火漆暗印重新封住袋口，留着原数等梅格真敢现身时当面试出真伪。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_seal_keys_intact": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_B1",
+          "source_text": "原样封存留作核验：不动铜匙的序号，只用火漆暗印重新封住袋口，留着原数等梅格真敢现身时当面试出真伪。"
+        },
+        {
+          "choice_id": "V05_S06_C1_C",
+          "text": "拆分两处分开携行：一号主匙由我贴身收管，二号三号副匙与多佛底单交给莫兰缝进猎装夹层，防夜车中途失窃。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_split_key_custody": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_C1",
+          "source_text": "拆分两处分开携行：一号主匙由我贴身收管，二号三号副匙与多佛底单交给莫兰缝进猎装夹层，防夜车中途失窃。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S06_C2",
+      "prompt": "明早抵达迈林根后，电报局发往伦敦伊芙琳·万斯的加密指令必须定下先后次序。双轨反制先收哪一头：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S06_C2_A",
+          "text": "优先封死黑金线：令万斯先行切掉多佛黑金与北仓的账面，梅格若留伦敦即按违约断尾，不留协商余地。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_seal_black_gold_first": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_A1",
+          "source_text": "优先封死黑金线：令万斯先行切掉多佛黑金与北仓的账面，梅格若留伦敦即按违约断尾，不留协商余地。"
+        },
+        {
+          "choice_id": "V05_S06_C2_B",
+          "text": "暂缓清理留活口：令万斯只收紧贝克街外围的耳目，放梅格露出一角破绽，逼她亲口吐出暗匙副本下落。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_bait_meg_in_london": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_B1",
+          "source_text": "暂缓清理留活口：令万斯只收紧贝克街外围的耳目，放梅格露出一角破绽，逼她亲口吐出暗匙副本下落。"
+        },
+        {
+          "choice_id": "V05_S06_C2_C",
+          "text": "双轨同步收网：迈林根的山道由莫兰盯死，伦敦那边万斯同步销毁伯尔斯通密码旧档，两头不留回旋余地。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_simultaneous_sweep": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_C1",
+          "source_text": "双轨同步收网：迈林根的山道由莫兰盯死，伦敦那边万斯同步销毁伯尔斯通密码旧档，两头不留回旋余地。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S06_N001",
+      "type": "narration",
+      "next_node_id": "V05_S06_N002",
+      "text": "一八八二年五月三日，星期三，晚十点半。巴塞尔南下卢塞恩的夜间一等快车扎进了莱茵河谷的夜雾里，明早转车便到迈林根。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S06_N002",
+      "type": "action",
+      "next_node_id": "V05_S06_N003",
+      "text": "铁轨的接缝叩打着车底，包厢的门在发车前就反锁了。我摘下了帽子，黑发挽成冷硬的低髻，深炭灰的旅行大衣挂在门侧的铜钩上；莫兰的礼帽随手搁在了头顶的行李架边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N003",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N004",
+      "text": "「教授，加来港昨晚起大风，夜渡晚点四十分钟。好在巴黎转车顺当，巴塞尔没误点。您要的东西都在邮袋里。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N004",
+      "type": "action",
+      "next_node_id": "V05_S06_N005",
+      "text": "莫兰解开了牛皮邮袋的搭扣，把油纸包、电报的底条和三把黄铜钥匙排在了窗下的折叠木桌上。车顶的煤油灯随车身摇晃出了冷黄的光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N006",
+      "text": "「辛苦了。把百叶帘拉严实些。多佛码头那边，没挂上什么尾巴吧？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N007",
+      "text": "「五月二号夜里上船前，货场外头只剩两个烤火的老海关。」莫兰的眼皮极快地垂了一下，略过了旧灯房那段没提，「倒是船舱的过道里有个穿灰斗篷的女人多盯了我两眼，下跳板前我绕过煤堆把她甩在了栈桥东头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N007",
+      "type": "thought",
+      "next_node_id": "V05_S06_N008",
+      "text": "（五月二号夜里离多佛，三号晚抵巴塞尔，脚程没差。可五月一日午夜电报窗没收到伦敦全信，多佛那双眼睛，未必只是白厅的闲人。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S06_N008",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N009",
+      "text": "「先看多佛黑金回执。这份底单总重跟我上周收到的伦敦电报对不上，少了整整两箱压舱铅锭的折算重。码头上听见动静了吗？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N010",
+      "text": "「码头账房说多佛仓口临时抽走两箱改走散货，赶着涨潮封舱。我核过封条，边角规整，没见硬撬的印子。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N010",
+      "type": "action",
+      "next_node_id": "V05_S06_N011",
+      "text": "我拿起了黄铜放大镜压住伯尔斯通密码残页的边缘。昏暗的灯影底下，纸角铅笔写的抄录时刻竟比伦敦的发报时刻早出了半个钟头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N011",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N012",
+      "text": "「第二处偏差。这份残页的抄录时刻早于发报戳半个钟头——伦敦和多佛之间，有人提前摸过原件，替我改了半页数。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N013",
+      "text": "「伊芙琳那边的人手规矩得很，绝不会犯这种低级错。多半又是那个红发丫头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N014",
+      "text": "「正是她。纸角留着五月一日伦敦那回萨塞克斯移位字码的断笔习惯，加上B-319那套旧记号，除了梅格没别人。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N014",
+      "type": "action",
+      "next_node_id": "V05_S06_N015",
+      "text": "我拨开了油纸，把瑞士箱行那三把依缺齿暗匙的主模配齿的编号铜匙摊平在黑绒布上。一号、二号、三号，齿口那道特制的缺痕在灯下泛着冷硬的哑光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N016",
+      "text": "「五月一日上午我给了她双轨的契约，她倒先摸走了蜡拓。伦敦那头只要还留着半枚缺齿的样本，她就能顺着序号掀开我半条退路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N016",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N017",
+      "text": "「教授，干脆明早到迈林根清空原匣，连夜换假名转维也纳，省得被那丫头牵着走。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N017",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N018",
+      "text": "「太急了。箱行刚过季度对账，此刻动原匣，等于替福尔摩斯小姐指路。进迈林根前，先定这三把铜匙怎么放。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1",
+      "text": "「全听莫里亚蒂小姐定夺。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1",
+      "type": "choice",
+      "prompt": "折叠木桌上摊着瑞士箱行的三把编号铜匙。梅格留下的两处账目偏差已经摆明她摸过了暗匙的账线，进迈林根之前该怎样处置这三把钥匙：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S06_C1_A",
+          "text": "对调副匙的挂牌：把二号与三号铜匙的编号签互换，抵迈林根后另租一只空匣作饵，引梅格拿着样本自己踩空。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_swap_key_tags": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_A1",
+          "source_text": "对调副匙的挂牌：把二号与三号铜匙的编号签互换，抵迈林根后另租一只空匣作饵，引梅格拿着样本自己踩空。"
+        },
+        {
+          "choice_id": "V05_S06_C1_B",
+          "text": "原样封存留作核验：不动铜匙的序号，只用火漆暗印重新封住袋口，留着原数等梅格真敢现身时当面试出真伪。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_seal_keys_intact": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_B1",
+          "source_text": "原样封存留作核验：不动铜匙的序号，只用火漆暗印重新封住袋口，留着原数等梅格真敢现身时当面试出真伪。"
+        },
+        {
+          "choice_id": "V05_S06_C1_C",
+          "text": "拆分两处分开携行：一号主匙由我贴身收管，二号三号副匙与多佛底单交给莫兰缝进猎装夹层，防夜车中途失窃。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c1_split_key_custody": true
+            }
+          },
+          "next_node_id": "V05_S06_C1_C1",
+          "source_text": "拆分两处分开携行：一号主匙由我贴身收管，二号三号副匙与多佛底单交给莫兰缝进猎装夹层，防夜车中途失窃。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S06_C1_A1",
+      "type": "action",
+      "next_node_id": "V05_S06_C1_A2",
+      "text": "我挑开了二号与三号铜匙的细麻线，利落地对调了两块骨质号牌，重新系紧了死结放回黑绒垫上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_A3",
+      "text": "「对调二号和三号牌。她按旧账序号开匣，只会摸到一匣碎纸。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_A4",
+      "text": "「明白。明早我去箱行外头守着，谁拿错牌进门，连人带票一并扣下。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N019",
+      "text": "「别惊动瑞士柜员。记下她落脚的旅馆就行，总账留到瀑布底下算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_B1",
+      "type": "action",
+      "next_node_id": "V05_S06_C1_B2",
+      "text": "我没有动任何一枚号牌，将三把铜匙按原来的顺序装进了蜡纸袋，点燃了小银匣里的火漆，在折口压下了极淡的暗纹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_B3",
+      "text": "「原样封好。突然改号反显心虚，真匙在我手里，她带再多蜡拓也是废铁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_B4",
+      "text": "「是。今晚门栓我插死，中途停站加水，谁敲门都不开。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N019",
+      "text": "「火漆冷透前别碰，明早抵迈林根再核一遍。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_C1",
+      "type": "action",
+      "next_node_id": "V05_S06_C1_C2",
+      "text": "我收起了一号主匙放进了贴身的袖袋，把二号、三号副匙连同多佛的黑金底单推过桌面，稳稳停在了莫兰的手边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_C3",
+      "text": "「三把真匙不能压在一只箱里。一号归我；二、三号副匙连同多佛底单，你缝进猎装内衬。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C1_C4",
+      "text": "「放心，教授。谁想拿这两枚铜片，得先踩过我的肋骨。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N019",
+      "text": "「少和瑞士铁路警察起摩擦。你在多佛港已被灰斗篷盯过一回了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N019",
+      "type": "narration",
+      "next_node_id": "V05_S06_N020",
+      "text": "怀表的指针滑过了十点五十五。列车钻进了山麓的短隧道，煤烟气沿窗缝渗入，转瞬就被阿尔卑斯的寒风抽净了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S06_N020",
+      "type": "action",
+      "next_node_id": "V05_S06_N021",
+      "text": "我摊开了迈林根山道的简图，用铅笔尖在莱辛巴赫瀑布栈道的上方划了一道短横，又敲了敲伦敦发来的电报纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N022",
+      "text": "「夏洛蒂五月一日清晨便抢先离了英，这会儿怕是已比我们先踏上欧陆。瀑布栈道留给她，至于梅格，如今只剩两条路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N023",
+      "text": "「追来瑞士，或者缩回伦敦。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N024",
+      "text": "「不错。她若追到迈林根，你藏在北坡高石后盯死栈道口——不等夏洛蒂露面，先把梅格截在半道，逼她交出缺齿暗匙副本。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N024",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N025",
+      "text": "「山谷风大，三百码内准星还稳得住。交出副本之后呢？人是留还是不留？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N026",
+      "text": "「先撬出她在伦敦藏底档的暗站。敢耍滑头，再留她跟山石作伴。若她没敢过海、缩在了伦敦，便让伊芙琳发信，令伦敦那边自行断尾收场。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N026",
+      "type": "thought",
+      "next_node_id": "V05_S06_C2",
+      "text": "（伊芙琳最懂怎样把纸面烧干净。明早迈林根电报局发出一句暗号，明午之前，伦敦南岸与多佛两条线便会断得干干净净。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S06_C2",
+      "type": "choice",
+      "prompt": "明早抵达迈林根后，电报局发往伦敦伊芙琳·万斯的加密指令必须定下先后次序。双轨反制先收哪一头：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S06_C2_A",
+          "text": "优先封死黑金线：令万斯先行切掉多佛黑金与北仓的账面，梅格若留伦敦即按违约断尾，不留协商余地。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_seal_black_gold_first": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_A1",
+          "source_text": "优先封死黑金线：令万斯先行切掉多佛黑金与北仓的账面，梅格若留伦敦即按违约断尾，不留协商余地。"
+        },
+        {
+          "choice_id": "V05_S06_C2_B",
+          "text": "暂缓清理留活口：令万斯只收紧贝克街外围的耳目，放梅格露出一角破绽，逼她亲口吐出暗匙副本下落。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_bait_meg_in_london": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_B1",
+          "source_text": "暂缓清理留活口：令万斯只收紧贝克街外围的耳目，放梅格露出一角破绽，逼她亲口吐出暗匙副本下落。"
+        },
+        {
+          "choice_id": "V05_S06_C2_C",
+          "text": "双轨同步收网：迈林根的山道由莫兰盯死，伦敦那边万斯同步销毁伯尔斯通密码旧档，两头不留回旋余地。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s06_c2_simultaneous_sweep": true
+            }
+          },
+          "next_node_id": "V05_S06_C2_C1",
+          "source_text": "双轨同步收网：迈林根的山道由莫兰盯死，伦敦那边万斯同步销毁伯尔斯通密码旧档，两头不留回旋余地。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S06_C2_A1",
+      "type": "action",
+      "next_node_id": "V05_S06_C2_A2",
+      "text": "我在电报的草稿纸上写下了「首等泊位停运」的暗语缩写，折成窄条压在了怀表底下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_A3",
+      "text": "「保住金库比抓人要紧。明早电报一发，伊芙琳先烧平多佛账面，梅格拿铅锭缺口再也掀不起风浪。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_A4",
+      "text": "「干脆。伦敦一断尾，那丫头躲在泰晤士河边也没戏唱了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N027",
+      "text": "「断得够早，才不至于把迈林根这一局拖进泥潭。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_B1",
+      "type": "action",
+      "next_node_id": "V05_S06_C2_B2",
+      "text": "我在草稿纸上添了一组数字，标明了暂缓清场，只盯紧南岸的旧仓库与贝克街的后巷。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_B3",
+      "text": "「此刻在伦敦把她逼死，副本只会落进夏洛蒂或白厅的手里。叫伊芙琳略松一点绳子，看她急了先往哪家邮柜递信。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_B4",
+      "text": "「明白，教授。只要伊芙琳盯死，三天就能刨出她藏样本的窝。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N027",
+      "text": "「她算账向来比我还有耐心。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_C1",
+      "type": "action",
+      "next_node_id": "V05_S06_C2_C2",
+      "text": "我在草稿纸上连划了两道横线，把瑞士的山道与伦敦的清档两项指令并进了同一封加密的电报。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_C3",
+      "text": "「两头并收。迈林根这边你按住栈道，伦敦那头伊芙琳即刻销毁伯尔斯通密码旧档，不给任何人留喘息空当。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_C2_C4",
+      "text": "「是，教授。明早到了迈林根，电报局那边我替您跑一趟？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N027",
+      "text": "「不用。你进旅馆避开前台眼线，发报我自己走侧门去。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N027",
+      "type": "narration",
+      "next_node_id": "V05_S06_N028",
+      "text": "车窗外的坡道闪过了一盏发暗的信号灯，车轮减速摩擦出了细长的啸声，豪恩施泰因山洞隧道就在前方。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S06_N028",
+      "type": "action",
+      "next_node_id": "V05_S06_N029",
+      "text": "莫兰站起了身，从行李架取下了礼帽拿在手里拍了拍灰，顺手按了按粗呢猎装的左袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S06_N029",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N030",
+      "text": "「教授，快进豪恩施泰因山洞了。明早抵迈林根前我先去北坡探路，旅馆那头您稳住英国客人的视线。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N030",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N031",
+      "text": "「记住，没见我的信号前别先开响枪。瀑布底下水声大，留给夏洛蒂和梅格的时间不多。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S06_N032",
+      "text": "「明白。天亮转车时我在站台候着。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S06_N032",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我将电报的底稿与箱行的杂件收进了红木手提箱，莫兰扣好了粗呢猎装立在门侧。伸手合盖前，我拨低了煤油灯芯，指腹忽然擦过了箱盖内衬天鹅绒旁、三号匙位绒槽边沿一道陌生的干蜡印痕，那绝不是我留下的印子。我的手指一下子停在了绒槽边缘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

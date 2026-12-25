@@ -1,0 +1,1826 @@
+{
+  "scene_id": "V04_S04",
+  "title": "潮声、铁闸与多佛暗仓：泰晤士地下暗渠的夜间拦截",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S04_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S04_N043：1882年3月28日22:10，梅格与艾琳携加铅账盒退入高处检修巷，暗渠下方仍飘来莫兰上校的印度雪茄余味。",
+  "location_id": "loc_thames_culvert_gate",
+  "meta": {
+    "time": "1882-03-28 21:15-22:10",
+    "location": "伦敦·Z4_泰晤士地下暗渠铁闸口",
+    "location_id": "loc_thames_culvert_gate",
+    "bg_asset_id": "BG_THAMES_CULVERT_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_thames_fog_suspense",
+    "hat_state_log": {
+      "char_mc": "深灰炭绿旧羊毛圆帽死压赤铜长发，全程戴黑色羊皮长手套",
+      "char_irene": "黑羽酒红宽檐帽压低遮面，隐于砖拱阴影",
+      "char_moran": "深色压檐帽，肩挎双膛猎枪"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S04_01",
+      "term": "加铅账盒",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S04_N011",
+      "short_def": "底部铸有重铅、外裹防水黑油布并盖有编号 157 火漆的暗仓运账箱，遇水不浮且专供多佛港夜间驳船秘密转运。",
+      "protagonist_note": "沉得差点拽断麻绳，里面装的绝对不止几张船期表。"
+    },
+    {
+      "tooltip_id": "TT_V04_S04_02",
+      "term": "多佛暗仓木牌",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S04_N015",
+      "short_def": "刷有白漆与驳船暗码的航运挂牌，用于标识由伦敦泰晤士南岸经地下暗渠私运往多佛港的夜间暗账货物。",
+      "protagonist_note": "火漆、南岸、多佛港全串成一条线了，莫兰亲自压闸口更是坐实了他们心虚。"
+    },
+    {
+      "tooltip_id": "TT_V04_S04_03",
+      "term": "格林彭泥潭旧怨",
+      "category": "人物纠葛",
+      "unlock_node_id": "V04_S04_N025",
+      "short_def": "一八八二年三月荒原外缘（HK_T3_MORAN_GRIMPEN_AMBUSH），莫兰上校曾在双膛猎枪暗哨下记住提空灯油壶的红发少女。",
+      "protagonist_note": "他鼻子比猎狗还灵，往后再想在雾里装哑巴混过去怕是不成了。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S04_N001",
+      "type": "narration",
+      "text": "一八八二年三月二十八日，晚九点十五分。黄昏刚从南岸渡口脱开身，这会儿涨潮前的泰晤士河水隔着青砖拱壁发闷地滚响，煤灰和淤泥的气味顺着铁闸口灌了进来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S04_N002"
+    },
+    {
+      "node_id": "V04_S04_N002",
+      "type": "action",
+      "text": "我蹲在石台上按紧深灰旧羊毛帽的帽檐，把红发压严实了，又用黑羊皮手套抵了抵右腕发酸的旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N003"
+    },
+    {
+      "node_id": "V04_S04_N003",
+      "type": "dialogue",
+      "text": "「别往水线低的地方凑，梅格。今晚的大潮提前了一刻钟，铁闸底下那股回旋暗流能把人卷进石缝里。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N004"
+    },
+    {
+      "node_id": "V04_S04_N004",
+      "type": "dialogue",
+      "text": "「我又不傻，艾德勒小姐。真要喂鱼的话，我也得先把您那双黑缎短靴扯下来垫底。您绑在桩上的铁钩结实了没有？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N005"
+    },
+    {
+      "node_id": "V04_S04_N005",
+      "type": "action",
+      "text": "艾琳压低了黑羽宽檐帽，轻敲着砖缝里的熟铁环。浸过桐油的麻绳垂进了黑水里，绳头绑着一只生铁抓钩。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N006"
+    },
+    {
+      "node_id": "V04_S04_N006",
+      "type": "dialogue",
+      "text": "「我傍晚亲手系在承重桩上的，比苏格兰场的牢门还结实。驳船擦过闸口的时候，你盯住船尾第二块帆布，勾住了暗环就往石槽里拽。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N007"
+    },
+    {
+      "node_id": "V04_S04_N007",
+      "type": "dialogue",
+      "text": "「说得轻巧，加了铅的账盒沉水少说有四十磅。船工要是回头看了一眼，我这副小身板可扛不住一桨板拍下来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N008"
+    },
+    {
+      "node_id": "V04_S04_N008",
+      "type": "dialogue",
+      "text": "「小红雀，回伦敦那天你自己嘴快漏了一句，说在泥潭边提着空灯油壶都能把枪口搪塞过去。今晚对付两个醉船工，倒喊起沉来了？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N009"
+    },
+    {
+      "node_id": "V04_S04_N009",
+      "type": "dialogue",
+      "text": "「那能一样吗？泥潭边至少没臭水往领口里灌。这只箱子发往多佛港，里头压的是谁家的黑账，您到现在也只漏了一半给我。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N010"
+    },
+    {
+      "node_id": "V04_S04_N010",
+      "type": "action",
+      "text": "艾琳从袖口滑出了一截银柄小剪刀的尖角，稳稳抵了一下麻绳的活扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N011"
+    },
+    {
+      "node_id": "V04_S04_N011",
+      "type": "dialogue",
+      "text": "「多佛暗仓收的是南岸货栈的过水银两，封箱火漆带着编号一五七。今晚只截箱子，别露了红发，更别惹来水警。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N012"
+    },
+    {
+      "node_id": "V04_S04_N012",
+      "type": "thought",
+      "text": "（今晚早先在南岸渡口摸到的风声全对上了。这盒子里压着的，怕不止是几笔私账。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S04_N013"
+    },
+    {
+      "node_id": "V04_S04_N013",
+      "type": "dialogue",
+      "text": "「规矩我记下了。不过箱子捞上来以后，外头的封签归您看，里头记着多佛船期和收账人的那一页，得让我抄一份留底。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N014"
+    },
+    {
+      "node_id": "V04_S04_N014",
+      "type": "dialogue",
+      "text": "「梅格，你开价向来挑时候。先把东西拽出河水，空手谈不成买卖。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N014B"
+    },
+    {
+      "node_id": "V04_S04_N014B",
+      "type": "dialogue",
+      "text": "「话先说在前头总没错。我冒着被大潮卷走的风险替您下水钩箱子，总不能回头只分得两张发霉的船票吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N014C"
+    },
+    {
+      "node_id": "V04_S04_N014C",
+      "type": "dialogue",
+      "text": "「放心，你要真把东西稳稳扣进了石槽，多佛那张底单的誊抄件少不了你的。现在闭嘴，听水声。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N015"
+    },
+    {
+      "node_id": "V04_S04_N015",
+      "type": "action",
+      "text": "闸外响起木桨磕碰声，平底驳船贴雾滑近，船尾露出半块白漆多佛暗仓木牌。水线上拖着只黑油布裹紧的方盒，底角坠了铅，擦着船帮沉得只剩铜环露在水面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N016"
+    },
+    {
+      "node_id": "V04_S04_N016",
+      "type": "dialogue",
+      "text": "「来了。趁他们慢下来，盯准船尾铜环，准备落钩。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N017"
+    },
+    {
+      "node_id": "V04_S04_N017",
+      "type": "action",
+      "text": "我攥紧麻绳刚要递钩，上层石梯切下来一道牛眼灯窄光，呛人的印度雪茄与枪油味顺风灌下来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N018"
+    },
+    {
+      "node_id": "V04_S04_N018",
+      "type": "dialogue",
+      "text": "「缩回来！那不是船工，鞋跟钉着军靴铁掌。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N019"
+    },
+    {
+      "node_id": "V04_S04_N019",
+      "type": "thought",
+      "text": "（枪油混印度烟草，我在格林彭泥潭外闻过。莫兰上校亲自来押闸口了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S04_N020"
+    },
+    {
+      "node_id": "V04_S04_N020",
+      "type": "dialogue",
+      "text": "「把脚放轻，灯不准照水面。箱子出了岔子，你们自己去填泥滩。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N021"
+    },
+    {
+      "node_id": "V04_S04_N021",
+      "type": "action",
+      "text": "冷光贴着石阶往下压，艾琳闪进砖柱背阴凹槽，油布账盒正好擦到铁闸外缘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N022"
+    },
+    {
+      "node_id": "V04_S04_N022",
+      "type": "dialogue",
+      "text": "「梅格，他带了两名暗哨守住出口，退不回去了。涨潮前只剩这一回过闸，你拿主意。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1"
+    },
+    {
+      "node_id": "V04_S04_C1_A1",
+      "type": "action",
+      "text": "潮浪拍响铁栅，我甩出铁钩咬住账盒铜环，绷紧麻绳往石槽狠拽。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C1_A2"
+    },
+    {
+      "node_id": "V04_S04_C1_A2",
+      "type": "dialogue",
+      "text": "「沉得要命！这哪是账盒，分明灌了半箱铅弹。快搭把手，绳子要勒断我的手套了！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_A3"
+    },
+    {
+      "node_id": "V04_S04_C1_A3",
+      "type": "dialogue",
+      "text": "「稳住手腕，别让钩铁磕着闸柱。借浪头顶起的力道收绳，拖进石凹里再放气！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_A4"
+    },
+    {
+      "node_id": "V04_S04_C1_A4",
+      "type": "action",
+      "text": "账盒沉进脚边暗槽，牛眼灯却劈开水雾直照铁闸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N023"
+    },
+    {
+      "node_id": "V04_S04_C1_B1",
+      "type": "dialogue",
+      "text": "「艾琳，西侧泄水口回音最大。您帮我甩两块碎砖引开那两个跟班，盒子我够得着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_B2"
+    },
+    {
+      "node_id": "V04_S04_C1_B2",
+      "type": "dialogue",
+      "text": "「机灵点，小红雀。给你十秒工夫，不管捞没捞着都得撤回柱后。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_B3"
+    },
+    {
+      "node_id": "V04_S04_C1_B3",
+      "type": "action",
+      "text": "西侧连响两声落水，两名暗哨扑过去。我解开活扣，借着浪头托起的浮力顺铁环绞绳，把沉盒一路拖进了斜坡石凹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C1_B4"
+    },
+    {
+      "node_id": "V04_S04_C1_B4",
+      "type": "dialogue",
+      "text": "「湿铅疙瘩差点闪了我的腰。得，上头那位老兵没跟过去，反倒盯着闸口这边了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N023"
+    },
+    {
+      "node_id": "V04_S04_C1_C1",
+      "type": "action",
+      "text": "我拿旧油布盖住铁钩，抱起空玻璃药瓶蹲在排水口边缩了缩脖子。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C1_C2"
+    },
+    {
+      "node_id": "V04_S04_C1_C2",
+      "type": "dialogue",
+      "text": "「哎哟，长官别开枪！我是白教堂药房出来找碎玻璃和浮木的学徒，药筐让急水冲进铁闸底下了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_C3"
+    },
+    {
+      "node_id": "V04_S04_C1_C3",
+      "type": "dialogue",
+      "text": "「大半夜来暗渠捞空瓶子？黑呢大衣挺体面，哪家铺子养得起你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C1_C4"
+    },
+    {
+      "node_id": "V04_S04_C1_C4",
+      "type": "action",
+      "text": "趁他冷嗤的转眼，我顺手拽住压在脚边的滑绳，借着暗流涌力把沉盒滑进了身后石槽。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N023"
+    },
+    {
+      "node_id": "V04_S04_N023",
+      "type": "narration",
+      "text": "晚九点三十八分。涨潮闷浪撞进闸门，黑水漫过两级石阶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S04_N024"
+    },
+    {
+      "node_id": "V04_S04_N024",
+      "type": "action",
+      "text": "莫兰臂弯夹着双膛猎枪，左手拎着牛眼灯压下来，拇指顶着一枚银币冷嗤了一声。灯束先扫过我滴水的黑羊皮长手套，又停在帽檐下被水打湿、刚滑出来的一缕赤铜发梢上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N025"
+    },
+    {
+      "node_id": "V04_S04_N025",
+      "type": "dialogue",
+      "text": "「这副黑手套，还有这撮湿红头发……格林彭泥潭外提空灯油壶的，果然是你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N026"
+    },
+    {
+      "node_id": "V04_S04_N026",
+      "type": "dialogue",
+      "text": "「上校记性真好，可惜您认错人了。我手里连灯油壶都没有，就一副怕着凉的旧手套。您要不信，倒可以再往下走两级搜一搜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N027"
+    },
+    {
+      "node_id": "V04_S04_N027",
+      "type": "dialogue",
+      "text": "「少跟我耍滑头。德文郡那晚你的油壶就干净得不像话，回伦敦倒先撞到泰晤士暗渠来了。把脚底下压的东西踢出来，少挨一粒铅弹。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N028"
+    },
+    {
+      "node_id": "V04_S04_N028",
+      "type": "action",
+      "text": "莫兰收起银币，抽出麂皮擦净准星水雾，枪口垂向我膝前砖缝。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N029"
+    },
+    {
+      "node_id": "V04_S04_N029",
+      "type": "dialogue",
+      "text": "「上校把双膛猎枪带进伦敦地底，就为了看守一只多佛木牌箱？那箱子要是正经货账，您何必半夜蹲在这儿闻臭水沟？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N030"
+    },
+    {
+      "node_id": "V04_S04_N030",
+      "type": "action",
+      "text": "艾琳的声音从石柱后飘出来，平得像冷铁。左手无名指外侧空心银戒里的薄钢片一闪即隐。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N031"
+    },
+    {
+      "node_id": "V04_S04_N031",
+      "type": "dialogue",
+      "text": "「哼，还藏着一位贵客。艾德勒小姐，歌剧院丝绒椅子坐腻了，也想趟这浑水？教授说过，聪明女人最容易死在多余的好奇心上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N032"
+    },
+    {
+      "node_id": "V04_S04_N032",
+      "type": "dialogue",
+      "text": "「那位教授爱讲大道理，可惜多佛港的潮水不等人。上校，这铁闸再过半小时就得没顶，真响了枪招来水警，谁也走不了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N033"
+    },
+    {
+      "node_id": "V04_S04_N033",
+      "type": "thought",
+      "text": "（莫兰嘴里这位「教授」，八成就是今晚早先南岸渡口背后牵线的人。他此刻不敢开响枪惊动水警，这就是缝隙。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S04_N034"
+    },
+    {
+      "node_id": "V04_S04_N034",
+      "type": "dialogue",
+      "text": "「少拿潮水压我。把箱子推过来，贝克街查到哪儿了？趁我还没扣扳机。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N035"
+    },
+    {
+      "node_id": "V04_S04_N035",
+      "type": "dialogue",
+      "text": "「您找错债主了，上校。我可没替福尔摩斯小姐卖命，论拿工钱办事，我比您还讲规矩。真开枪惊动水警，多佛账盒谁也带不走。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N036"
+    },
+    {
+      "node_id": "V04_S04_N036",
+      "type": "action",
+      "text": "莫兰食指扣上护圈，拉开了击锤。浪声盖过拱顶水珠，我左手摸到内袋里临出门现灌的深琥珀硫磺药管。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N037"
+    },
+    {
+      "node_id": "V04_S04_N037",
+      "type": "dialogue",
+      "text": "「梅格，他靴子站的地方正是铁闸浮标绳的回转角。要动手，现在就给我个准信儿。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2"
+    },
+    {
+      "node_id": "V04_S04_C2_A1",
+      "type": "dialogue",
+      "text": "「动手！艾琳，割断浮标绳！让他尝尝大潮灌进军靴里是什么滋味！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_A2"
+    },
+    {
+      "node_id": "V04_S04_C2_A2",
+      "type": "action",
+      "text": "薄钢片划断浮标绳，铁闸裹着浪头重重砸向石阶，激起黑浊水幕。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C2_A3"
+    },
+    {
+      "node_id": "V04_S04_C2_A3",
+      "type": "dialogue",
+      "text": "「该死的老鼠！别想从我眼皮底下带着箱子跑！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_A4"
+    },
+    {
+      "node_id": "V04_S04_C2_A4",
+      "type": "action",
+      "text": "空枪打飞闸柱青苔。我扯紧麻绳，随艾琳钻进柱后窄道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N038"
+    },
+    {
+      "node_id": "V04_S04_C2_B1",
+      "type": "action",
+      "text": "硫磺药管在牛眼灯侧边炸开，刺鼻灰黄呛雾扑向莫兰面门。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C2_B2"
+    },
+    {
+      "node_id": "V04_S04_C2_B2",
+      "type": "dialogue",
+      "text": "「咳咳！什么脏药粉！别乱开枪，别打着箱子！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_B3"
+    },
+    {
+      "node_id": "V04_S04_C2_B3",
+      "type": "dialogue",
+      "text": "「快走，小红雀！你配的这玩意儿连我都呛，把绳头给我，咱俩拉盒上暗梯！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_B4"
+    },
+    {
+      "node_id": "V04_S04_C2_B4",
+      "type": "action",
+      "text": "灯影被呛雾吞没，我们合力将账盒扯上平台，钻进排水管。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N038"
+    },
+    {
+      "node_id": "V04_S04_C2_C1",
+      "type": "dialogue",
+      "text": "「真要开枪，先想想多佛明天怎么对账。一五七号封签少了三成过水银两，您手底下怕是有人先漏了风。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_C2"
+    },
+    {
+      "node_id": "V04_S04_C2_C2",
+      "type": "dialogue",
+      "text": "「少了三成？……谁漏的风声。说清楚，哪个账房在背后动手脚？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_C2_C3"
+    },
+    {
+      "node_id": "V04_S04_C2_C3",
+      "type": "action",
+      "text": "莫兰枪口一抬。艾琳扯开铁钩卡销，铁闸坠落半截横在两人之间。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_C2_C4"
+    },
+    {
+      "node_id": "V04_S04_C2_C4",
+      "type": "dialogue",
+      "text": "「想知道谁改的字，上校自己去问涨潮的泰晤士河吧！梅格，搭把手，咱俩把箱子拽上窄道！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N038"
+    },
+    {
+      "node_id": "V04_S04_N038",
+      "type": "narration",
+      "text": "晚十点十分。高潮水彻底涌进闸下，隔开了怒吼回音与急促靴声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S04_N039"
+    },
+    {
+      "node_id": "V04_S04_N039",
+      "type": "action",
+      "text": "我们退进高处干爽检修巷，加铅账盒搁在脚边，铜锁旁的一五七火漆依旧完整。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S04_N040"
+    },
+    {
+      "node_id": "V04_S04_N040",
+      "type": "dialogue",
+      "text": "「你这趟倒真把箱子从莫兰枪口底下抠出来了。手没伤着吧，梅格？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N041"
+    },
+    {
+      "node_id": "V04_S04_N041",
+      "type": "dialogue",
+      "text": "「手套浸了点冷水，旧疤发僵，不耽误数银子。方才多亏您压阵搭那把手，配合得真利落，没叫那老兵沾着半片衣角。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N042"
+    },
+    {
+      "node_id": "V04_S04_N042",
+      "type": "dialogue",
+      "text": "「学会留一手，才活得到明天晚上。这箱子沾了多佛暗仓的木牌，明晚前我就得拆开铜锁。压好红发，跟我走南岸马车线。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S04_N043"
+    },
+    {
+      "node_id": "V04_S04_N043",
+      "type": "action",
+      "text": "我替她掸净帽沿河泥，按住冰冷账盒。漆黑巷底传来两声铁柱敲响，淡淡的印度雪茄余味仍顺着铁缝往上飘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S04_C1",
+      "prompt": "牛眼灯窄光逼近铁闸，莫兰的军靴声压上石梯。我该先走哪一步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S04_C1_A",
+          "text": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_hook_box_blind",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_A1",
+          "label": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。",
+          "source_text": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。"
+        },
+        {
+          "choice_id": "V04_S04_C1_B",
+          "text": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_decoy_west_drain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_B1",
+          "label": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。",
+          "source_text": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。"
+        },
+        {
+          "choice_id": "V04_S04_C1_C",
+          "text": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_feign_errand_girl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_C1",
+          "label": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。",
+          "source_text": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。"
+        }
+      ],
+      "choice_group": "V04_S04_C1"
+    },
+    {
+      "node_id": "V04_S04_C2",
+      "prompt": "莫兰拉开了击锤，猎枪冷光锁着砖缝。这一击脱身兼带盒怎么打：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S04_C2_A",
+          "text": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_cut_buoy_flood_gate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_A1",
+          "label": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。",
+          "source_text": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。"
+        },
+        {
+          "choice_id": "V04_S04_C2_B",
+          "text": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_break_ampoule_smoke",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_B1",
+          "label": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。",
+          "source_text": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。"
+        },
+        {
+          "choice_id": "V04_S04_C2_C",
+          "text": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_bluff_dover_tally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_C1",
+          "label": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。",
+          "source_text": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。"
+        }
+      ],
+      "choice_group": "V04_S04_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S04_N001",
+      "type": "narration",
+      "next_node_id": "V04_S04_N002",
+      "text": "一八八二年三月二十八日，晚九点十五分。黄昏刚从南岸渡口脱开身，这会儿涨潮前的泰晤士河水隔着青砖拱壁发闷地滚响，煤灰和淤泥的气味顺着铁闸口灌了进来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S04_N002",
+      "type": "action",
+      "next_node_id": "V04_S04_N003",
+      "text": "我蹲在石台上按紧深灰旧羊毛帽的帽檐，把红发压严实了，又用黑羊皮手套抵了抵右腕发酸的旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N003",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N004",
+      "text": "「别往水线低的地方凑，梅格。今晚的大潮提前了一刻钟，铁闸底下那股回旋暗流能把人卷进石缝里。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N005",
+      "text": "「我又不傻，艾德勒小姐。真要喂鱼的话，我也得先把您那双黑缎短靴扯下来垫底。您绑在桩上的铁钩结实了没有？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N005",
+      "type": "action",
+      "next_node_id": "V04_S04_N006",
+      "text": "艾琳压低了黑羽宽檐帽，轻敲着砖缝里的熟铁环。浸过桐油的麻绳垂进了黑水里，绳头绑着一只生铁抓钩。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N007",
+      "text": "「我傍晚亲手系在承重桩上的，比苏格兰场的牢门还结实。驳船擦过闸口的时候，你盯住船尾第二块帆布，勾住了暗环就往石槽里拽。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N008",
+      "text": "「说得轻巧，加了铅的账盒沉水少说有四十磅。船工要是回头看了一眼，我这副小身板可扛不住一桨板拍下来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N009",
+      "text": "「小红雀，回伦敦那天你自己嘴快漏了一句，说在泥潭边提着空灯油壶都能把枪口搪塞过去。今晚对付两个醉船工，倒喊起沉来了？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N010",
+      "text": "「那能一样吗？泥潭边至少没臭水往领口里灌。这只箱子发往多佛港，里头压的是谁家的黑账，您到现在也只漏了一半给我。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N010",
+      "type": "action",
+      "next_node_id": "V04_S04_N011",
+      "text": "艾琳从袖口滑出了一截银柄小剪刀的尖角，稳稳抵了一下麻绳的活扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N012",
+      "text": "「多佛暗仓收的是南岸货栈的过水银两，封箱火漆带着编号一五七。今晚只截箱子，别露了红发，更别惹来水警。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N012",
+      "type": "thought",
+      "next_node_id": "V04_S04_N013",
+      "text": "（今晚早先在南岸渡口摸到的风声全对上了。这盒子里压着的，怕不止是几笔私账。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S04_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N014",
+      "text": "「规矩我记下了。不过箱子捞上来以后，外头的封签归您看，里头记着多佛船期和收账人的那一页，得让我抄一份留底。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N014B",
+      "text": "「梅格，你开价向来挑时候。先把东西拽出河水，空手谈不成买卖。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N014B",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N014C",
+      "text": "「话先说在前头总没错。我冒着被大潮卷走的风险替您下水钩箱子，总不能回头只分得两张发霉的船票吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N014C",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N015",
+      "text": "「放心，你要真把东西稳稳扣进了石槽，多佛那张底单的誊抄件少不了你的。现在闭嘴，听水声。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N015",
+      "type": "action",
+      "next_node_id": "V04_S04_N016",
+      "text": "闸外响起木桨磕碰声，平底驳船贴雾滑近，船尾露出半块白漆多佛暗仓木牌。水线上拖着只黑油布裹紧的方盒，底角坠了铅，擦着船帮沉得只剩铜环露在水面。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N016",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N017",
+      "text": "「来了。趁他们慢下来，盯准船尾铜环，准备落钩。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N017",
+      "type": "action",
+      "next_node_id": "V04_S04_N018",
+      "text": "我攥紧麻绳刚要递钩，上层石梯切下来一道牛眼灯窄光，呛人的印度雪茄与枪油味顺风灌下来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N019",
+      "text": "「缩回来！那不是船工，鞋跟钉着军靴铁掌。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N019",
+      "type": "thought",
+      "next_node_id": "V04_S04_N020",
+      "text": "（枪油混印度烟草，我在格林彭泥潭外闻过。莫兰上校亲自来押闸口了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S04_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N021",
+      "text": "「把脚放轻，灯不准照水面。箱子出了岔子，你们自己去填泥滩。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N021",
+      "type": "action",
+      "next_node_id": "V04_S04_N022",
+      "text": "冷光贴着石阶往下压，艾琳闪进砖柱背阴凹槽，油布账盒正好擦到铁闸外缘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1",
+      "text": "「梅格，他带了两名暗哨守住出口，退不回去了。涨潮前只剩这一回过闸，你拿主意。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1",
+      "type": "choice",
+      "prompt": "牛眼灯窄光逼近铁闸，莫兰的军靴声压上石梯。我该先走哪一步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S04_C1_A",
+          "text": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_hook_box_blind",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_A1",
+          "label": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。",
+          "source_text": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。"
+        },
+        {
+          "choice_id": "V04_S04_C1_B",
+          "text": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_decoy_west_drain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_B1",
+          "label": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。",
+          "source_text": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。"
+        },
+        {
+          "choice_id": "V04_S04_C1_C",
+          "text": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c1_feign_errand_girl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C1_C1",
+          "label": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。",
+          "source_text": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。"
+        }
+      ],
+      "choice_group": "V04_S04_C1"
+    },
+    {
+      "node_id": "V04_S04_C1_A1",
+      "type": "action",
+      "next_node_id": "V04_S04_C1_A2",
+      "text": "潮浪拍响铁栅，我甩出铁钩咬住账盒铜环，绷紧麻绳往石槽狠拽。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_A3",
+      "text": "「沉得要命！这哪是账盒，分明灌了半箱铅弹。快搭把手，绳子要勒断我的手套了！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_A4",
+      "text": "「稳住手腕，别让钩铁磕着闸柱。借浪头顶起的力道收绳，拖进石凹里再放气！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_A4",
+      "type": "action",
+      "next_node_id": "V04_S04_N023",
+      "text": "账盒沉进脚边暗槽，牛眼灯却劈开水雾直照铁闸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_B2",
+      "text": "「艾琳，西侧泄水口回音最大。您帮我甩两块碎砖引开那两个跟班，盒子我够得着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_B3",
+      "text": "「机灵点，小红雀。给你十秒工夫，不管捞没捞着都得撤回柱后。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_B3",
+      "type": "action",
+      "next_node_id": "V04_S04_C1_B4",
+      "text": "西侧连响两声落水，两名暗哨扑过去。我解开活扣，借着浪头托起的浮力顺铁环绞绳，把沉盒一路拖进了斜坡石凹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N023",
+      "text": "「湿铅疙瘩差点闪了我的腰。得，上头那位老兵没跟过去，反倒盯着闸口这边了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_C1",
+      "type": "action",
+      "next_node_id": "V04_S04_C1_C2",
+      "text": "我拿旧油布盖住铁钩，抱起空玻璃药瓶蹲在排水口边缩了缩脖子。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_C3",
+      "text": "「哎哟，长官别开枪！我是白教堂药房出来找碎玻璃和浮木的学徒，药筐让急水冲进铁闸底下了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C1_C4",
+      "text": "「大半夜来暗渠捞空瓶子？黑呢大衣挺体面，哪家铺子养得起你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C1_C4",
+      "type": "action",
+      "next_node_id": "V04_S04_N023",
+      "text": "趁他冷嗤的转眼，我顺手拽住压在脚边的滑绳，借着暗流涌力把沉盒滑进了身后石槽。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N023",
+      "type": "narration",
+      "next_node_id": "V04_S04_N024",
+      "text": "晚九点三十八分。涨潮闷浪撞进闸门，黑水漫过两级石阶。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S04_N024",
+      "type": "action",
+      "next_node_id": "V04_S04_N025",
+      "text": "莫兰臂弯夹着双膛猎枪，左手拎着牛眼灯压下来，拇指顶着一枚银币冷嗤了一声。灯束先扫过我滴水的黑羊皮长手套，又停在帽檐下被水打湿、刚滑出来的一缕赤铜发梢上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N026",
+      "text": "「这副黑手套，还有这撮湿红头发……格林彭泥潭外提空灯油壶的，果然是你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N027",
+      "text": "「上校记性真好，可惜您认错人了。我手里连灯油壶都没有，就一副怕着凉的旧手套。您要不信，倒可以再往下走两级搜一搜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N028",
+      "text": "「少跟我耍滑头。德文郡那晚你的油壶就干净得不像话，回伦敦倒先撞到泰晤士暗渠来了。把脚底下压的东西踢出来，少挨一粒铅弹。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N028",
+      "type": "action",
+      "next_node_id": "V04_S04_N029",
+      "text": "莫兰收起银币，抽出麂皮擦净准星水雾，枪口垂向我膝前砖缝。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N030",
+      "text": "「上校把双膛猎枪带进伦敦地底，就为了看守一只多佛木牌箱？那箱子要是正经货账，您何必半夜蹲在这儿闻臭水沟？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N030",
+      "type": "action",
+      "next_node_id": "V04_S04_N031",
+      "text": "艾琳的声音从石柱后飘出来，平得像冷铁。左手无名指外侧空心银戒里的薄钢片一闪即隐。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N032",
+      "text": "「哼，还藏着一位贵客。艾德勒小姐，歌剧院丝绒椅子坐腻了，也想趟这浑水？教授说过，聪明女人最容易死在多余的好奇心上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N033",
+      "text": "「那位教授爱讲大道理，可惜多佛港的潮水不等人。上校，这铁闸再过半小时就得没顶，真响了枪招来水警，谁也走不了。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N033",
+      "type": "thought",
+      "next_node_id": "V04_S04_N034",
+      "text": "（莫兰嘴里这位「教授」，八成就是今晚早先南岸渡口背后牵线的人。他此刻不敢开响枪惊动水警，这就是缝隙。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S04_N034",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N035",
+      "text": "「少拿潮水压我。把箱子推过来，贝克街查到哪儿了？趁我还没扣扳机。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N035",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N036",
+      "text": "「您找错债主了，上校。我可没替福尔摩斯小姐卖命，论拿工钱办事，我比您还讲规矩。真开枪惊动水警，多佛账盒谁也带不走。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N036",
+      "type": "action",
+      "next_node_id": "V04_S04_N037",
+      "text": "莫兰食指扣上护圈，拉开了击锤。浪声盖过拱顶水珠，我左手摸到内袋里临出门现灌的深琥珀硫磺药管。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N037",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2",
+      "text": "「梅格，他靴子站的地方正是铁闸浮标绳的回转角。要动手，现在就给我个准信儿。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2",
+      "type": "choice",
+      "prompt": "莫兰拉开了击锤，猎枪冷光锁着砖缝。这一击脱身兼带盒怎么打：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S04_C2_A",
+          "text": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_cut_buoy_flood_gate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_A1",
+          "label": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。",
+          "source_text": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。"
+        },
+        {
+          "choice_id": "V04_S04_C2_B",
+          "text": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_break_ampoule_smoke",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_B1",
+          "label": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。",
+          "source_text": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。"
+        },
+        {
+          "choice_id": "V04_S04_C2_C",
+          "text": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s04_c2_bluff_dover_tally",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S04_C2_C1",
+          "label": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。",
+          "source_text": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。"
+        }
+      ],
+      "choice_group": "V04_S04_C2"
+    },
+    {
+      "node_id": "V04_S04_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_A2",
+      "text": "「动手！艾琳，割断浮标绳！让他尝尝大潮灌进军靴里是什么滋味！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_A2",
+      "type": "action",
+      "next_node_id": "V04_S04_C2_A3",
+      "text": "薄钢片划断浮标绳，铁闸裹着浪头重重砸向石阶，激起黑浊水幕。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_A4",
+      "text": "「该死的老鼠！别想从我眼皮底下带着箱子跑！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_A4",
+      "type": "action",
+      "next_node_id": "V04_S04_N038",
+      "text": "空枪打飞闸柱青苔。我扯紧麻绳，随艾琳钻进柱后窄道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C2_B1",
+      "type": "action",
+      "next_node_id": "V04_S04_C2_B2",
+      "text": "硫磺药管在牛眼灯侧边炸开，刺鼻灰黄呛雾扑向莫兰面门。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_B3",
+      "text": "「咳咳！什么脏药粉！别乱开枪，别打着箱子！」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_B4",
+      "text": "「快走，小红雀！你配的这玩意儿连我都呛，把绳头给我，咱俩拉盒上暗梯！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S04_N038",
+      "text": "灯影被呛雾吞没，我们合力将账盒扯上平台，钻进排水管。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_C2",
+      "text": "「真要开枪，先想想多佛明天怎么对账。一五七号封签少了三成过水银两，您手底下怕是有人先漏了风。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_C2_C3",
+      "text": "「少了三成？……谁漏的风声。说清楚，哪个账房在背后动手脚？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_C2_C3",
+      "type": "action",
+      "next_node_id": "V04_S04_C2_C4",
+      "text": "莫兰枪口一抬。艾琳扯开铁钩卡销，铁闸坠落半截横在两人之间。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N038",
+      "text": "「想知道谁改的字，上校自己去问涨潮的泰晤士河吧！梅格，搭把手，咱俩把箱子拽上窄道！」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N038",
+      "type": "narration",
+      "next_node_id": "V04_S04_N039",
+      "text": "晚十点十分。高潮水彻底涌进闸下，隔开了怒吼回音与急促靴声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S04_N039",
+      "type": "action",
+      "next_node_id": "V04_S04_N040",
+      "text": "我们退进高处干爽检修巷，加铅账盒搁在脚边，铜锁旁的一五七火漆依旧完整。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S04_N040",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N041",
+      "text": "「你这趟倒真把箱子从莫兰枪口底下抠出来了。手没伤着吧，梅格？」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N041",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N042",
+      "text": "「手套浸了点冷水，旧疤发僵，不耽误数银子。方才多亏您压阵搭那把手，配合得真利落，没叫那老兵沾着半片衣角。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N042",
+      "type": "dialogue",
+      "next_node_id": "V04_S04_N043",
+      "text": "「学会留一手，才活得到明天晚上。这箱子沾了多佛暗仓的木牌，明晚前我就得拆开铜锁。压好红发，跟我走南岸马车线。」",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S04_N043",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我替她掸净帽沿河泥，按住冰冷账盒。漆黑巷底传来两声铁柱敲响，淡淡的印度雪茄余味仍顺着铁缝往上飘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

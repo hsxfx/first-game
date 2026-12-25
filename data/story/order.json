@@ -1,0 +1,5438 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": {
+    "timeline_file": "world_timeline.json",
+    "timeline_file_id": "18tjH8F4pAmTZTlH4G2EgmL8FDOsMfZIc",
+    "timeline_updated_at": "2026-12-25T12:04:00+08:00",
+    "converted_scenes": "data/story/scenes"
+  },
+  "rules": {
+    "scope": "Only converted scenes are ordered, separately inside each volume and each route.",
+    "script_link": "If the converted scene next_scene_id names the following scene, the link basis is script.",
+    "timeline_link": "If the converted scene does not state that next scene, and both scenes are placed by the project timeline, the link basis is timeline.",
+    "scene_file_link": "If the timeline does not place one of the scenes, or the timeline list is not a play sequence, the link basis is scene_file. The order then comes from the converted scene time or scene id. It is not a script link.",
+    "no_invention": "No dialogue or flags are added. A next scene is not written onto the scene files."
+  },
+  "ordered_scene_count": 276,
+  "link_basis_counts": {
+    "script": 2,
+    "timeline": 181,
+    "scene_file": 82
+  },
+  "volumes": {
+    "V01": {
+      "id": "V01",
+      "kind": "volume",
+      "order_method": "timeline_sequence",
+      "timeline_sequence": [
+        "V01_S01",
+        "V01_S02",
+        "V01_S03",
+        "V01_S04",
+        "V01_S05",
+        "V01_S06",
+        "V01_S07",
+        "V01_S08",
+        "V01_S09",
+        "V01_S10",
+        "V01_S11",
+        "V01_S12",
+        "V01_S13",
+        "V01_S14",
+        "V01_S15",
+        "V01_S16",
+        "V01_S17",
+        "V01_S18",
+        "V01_S19",
+        "V01_S20",
+        "V01_S21",
+        "V01_S22",
+        "V01_S23",
+        "V01_S24",
+        "V01_S25",
+        "V01_S26"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "V01_S01",
+        "V01_S02",
+        "V01_S03",
+        "V01_S04",
+        "V01_S05",
+        "V01_S06",
+        "V01_S07",
+        "V01_S08",
+        "V01_S09",
+        "V01_S10",
+        "V01_S11",
+        "V01_S12",
+        "V01_S13",
+        "V01_S14",
+        "V01_S15",
+        "V01_S16",
+        "V01_S17",
+        "V01_S18",
+        "V01_S19",
+        "V01_S20",
+        "V01_S21",
+        "V01_S22",
+        "V01_S23",
+        "V01_S24",
+        "V01_S25",
+        "V01_S26"
+      ],
+      "scenes": [
+        {
+          "scene_id": "V01_S01",
+          "time": "1881-11-04 06:40–07:05",
+          "time_source": "timeline",
+          "timeline_time": "1881-11-04 06:40–07:05",
+          "scene_time": "1881年11月4日（星期五）06:40–07:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": "V01_S02",
+          "on_timeline": true,
+          "position": 1
+        },
+        {
+          "scene_id": "V01_S02",
+          "time": "1881-11-04 07:45–08:25",
+          "time_source": "timeline",
+          "timeline_time": "1881-11-04 07:45–08:25",
+          "scene_time": "1881年11月4日（星期五）07:45–08:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": "V01_S03",
+          "on_timeline": true,
+          "position": 2
+        },
+        {
+          "scene_id": "V01_S03",
+          "time": "1881年11月4日（星期五）09:30-10:15",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月4日（星期五）09:30-10:15",
+          "scene_time": "1881年11月4日（星期五）09:30-10:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 3
+        },
+        {
+          "scene_id": "V01_S04",
+          "time": "1881年11月4日（星期五）14:15–15:00",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月4日（星期五）14:15–15:00",
+          "scene_time": "1881年11月4日（星期五）14:15–15:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "V01_S05",
+          "time": "1881年11月4日（星期五）16:20–17:00",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月4日（星期五）16:20–17:00",
+          "scene_time": "1881年11月4日（星期五）16:20–17:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "V01_S06",
+          "time": "1881年11月5日（星期六）21:10–21:55",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月5日（星期六）21:10–21:55",
+          "scene_time": "1881年11月5日（星期六）21:10–21:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "V01_S07",
+          "time": "1881年11月6日（星期日）11:00–11:45",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月6日（星期日）11:00–11:45",
+          "scene_time": "1881年11月6日（星期日）11:00–11:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "V01_S08",
+          "time": "1881年11月7日（星期一）15:30–16:10",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月7日（星期一）15:30–16:10",
+          "scene_time": "1881年11月7日（星期一）15:30–16:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "V01_S09",
+          "time": "1881-11-05 21:10–22:00",
+          "time_source": "timeline",
+          "timeline_time": "1881-11-05 21:10–22:00",
+          "scene_time": "1881-11-05 21:10–22:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "V01_S10",
+          "time": "1881年11月6日（星期日）15:30–16:25",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月6日（星期日）15:30–16:25",
+          "scene_time": "1881年11月6日（星期日）15:30–16:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "V01_S11",
+          "time": "1881年11月7日（星期一）20:40–21:35",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月7日（星期一）20:40–21:35",
+          "scene_time": "1881年11月7日（星期一）20:40–21:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "V01_S12",
+          "time": "1881年11月8日（星期二）19:20–20:15",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月8日（星期二）19:20–20:15",
+          "scene_time": "1881年11月8日（星期二）19:20–20:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "V01_S13",
+          "time": "1881年11月10日（星期四）16:00–16:50",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月10日（星期四）16:00–16:50",
+          "scene_time": "1881年11月10日（星期四）16:00–16:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "V01_S14",
+          "time": "1881年11月11日（星期五）23:10–23:55",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月11日（星期五）23:10–23:55",
+          "scene_time": "1881年11月11日（星期五）23:10–23:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "V01_S15",
+          "time": "1881年11月12日（星期六）10:15–11:05",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月12日（星期六）10:15–11:05",
+          "scene_time": "1881年11月12日（星期六）10:15–11:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "V01_S16",
+          "time": "1881年11月13日（星期日）14:40–15:30",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月13日（星期日）14:40–15:30",
+          "scene_time": "1881年11月13日（星期日）14:40–15:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "V01_S17",
+          "time": "1881年11月14日（星期一）19:30–20:20",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月14日（星期一）19:30–20:20",
+          "scene_time": "1881年11月14日（星期一）19:30–20:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "V01_S18",
+          "time": "1881年11月15日（星期二）16:10–17:00",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月15日（星期二）16:10–17:00",
+          "scene_time": "1881年11月15日（星期二）16:10–17:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "V01_S19",
+          "time": "1881年11月16日（星期三）20:15–21:05",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月16日（星期三）20:15–21:05",
+          "scene_time": "1881年11月16日（星期三）20:15–21:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "V01_S20",
+          "time": "1881年11月18日（星期五）14:20–15:10",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月18日（星期五）14:20–15:10",
+          "scene_time": "1881年11月18日（星期五）14:20–15:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "V01_S21",
+          "time": "1881年11月19日（星期六）16:30–17:20",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月19日（星期六）16:30–17:20",
+          "scene_time": "1881年11月19日（星期六）16:30–17:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "V01_S22",
+          "time": "1881年11月20日（星期日）20:40–21:30",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月20日（星期日）20:40–21:30",
+          "scene_time": "1881年11月20日（星期日）20:40–21:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "V01_S23",
+          "time": "1881年11月21日（星期一）15:00–15:50",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月21日（星期一）15:00–15:50",
+          "scene_time": "1881年11月21日（星期一）15:00–15:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "V01_S24",
+          "time": "1881年11月22日（星期二）21:30–22:20",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月22日（星期二）21:30–22:20",
+          "scene_time": "1881年11月22日（星期二）21:30–22:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        },
+        {
+          "scene_id": "V01_S25",
+          "time": "1881年11月24日（星期四）19:00–19:55",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月24日（星期四）19:00–19:55",
+          "scene_time": "1881年11月24日（星期四）19:00–19:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 25
+        },
+        {
+          "scene_id": "V01_S26",
+          "time": "1881年11月25日（星期五）22:30–23:20",
+          "time_source": "timeline",
+          "timeline_time": "1881年11月25日（星期五）22:30–23:20",
+          "scene_time": "1881年11月25日（星期五）22:30–23:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 26
+        }
+      ],
+      "links": [
+        {
+          "from": "V01_S01",
+          "to": "V01_S02",
+          "basis": "script",
+          "script_next_scene_id": "V01_S02"
+        },
+        {
+          "from": "V01_S02",
+          "to": "V01_S03",
+          "basis": "script",
+          "script_next_scene_id": "V01_S03"
+        },
+        {
+          "from": "V01_S03",
+          "to": "V01_S04",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S04",
+          "to": "V01_S05",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S05",
+          "to": "V01_S06",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S06",
+          "to": "V01_S07",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S07",
+          "to": "V01_S08",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S08",
+          "to": "V01_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S09",
+          "to": "V01_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S10",
+          "to": "V01_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S11",
+          "to": "V01_S12",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S12",
+          "to": "V01_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S13",
+          "to": "V01_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S14",
+          "to": "V01_S15",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S15",
+          "to": "V01_S16",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S16",
+          "to": "V01_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S17",
+          "to": "V01_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S18",
+          "to": "V01_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S19",
+          "to": "V01_S20",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S20",
+          "to": "V01_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S21",
+          "to": "V01_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S22",
+          "to": "V01_S23",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S23",
+          "to": "V01_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S24",
+          "to": "V01_S25",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V01_S25",
+          "to": "V01_S26",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Start-time order differs from the timeline sequence. Play order follows the timeline sequence, which keeps interlude scenes in the order the timeline lists them."
+      ],
+      "unconverted_on_timeline_sequence": []
+    },
+    "V02": {
+      "id": "V02",
+      "kind": "volume",
+      "order_method": "timeline_sequence",
+      "timeline_sequence": [
+        "V02_S01",
+        "V02_S02",
+        "V02_S03",
+        "V02_S04",
+        "V02_S05",
+        "V02_S07",
+        "V02_S08",
+        "V02_S09",
+        "V02_S10",
+        "V02_S11",
+        "V02_S12",
+        "V02_S13",
+        "V02_S14",
+        "V02_S15",
+        "V02_S16",
+        "V02_S17",
+        "V02_S18",
+        "V02_S19",
+        "V02_S20",
+        "V02_S21",
+        "V02_S22",
+        "V02_S23",
+        "V02_S24",
+        "V02_S25",
+        "V02_S26",
+        "V02_S27",
+        "V02_S28",
+        "V02_S29",
+        "V02_S30",
+        "V02_S31",
+        "V02_S32",
+        "V02_S33",
+        "V02_S34",
+        "V02_S35",
+        "V02_S36"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "V02_S01",
+        "V02_S02",
+        "V02_S03",
+        "V02_S04",
+        "V02_S05",
+        "V02_S06",
+        "V02_S07",
+        "V02_S08",
+        "V02_S09",
+        "V02_S10",
+        "V02_S11",
+        "V02_S12",
+        "V02_S13",
+        "V02_S14",
+        "V02_S15",
+        "V02_S16",
+        "V02_S17",
+        "V02_S18",
+        "V02_S19",
+        "V02_S20",
+        "V02_S21",
+        "V02_S22",
+        "V02_S23",
+        "V02_S24",
+        "V02_S25",
+        "V02_S26",
+        "V02_S27",
+        "V02_S28",
+        "V02_S29",
+        "V02_S30",
+        "V02_S31",
+        "V02_S32",
+        "V02_S33",
+        "V02_S34",
+        "V02_S35",
+        "V02_S36"
+      ],
+      "scenes": [
+        {
+          "scene_id": "V02_S01",
+          "time": "1881年12月5日（星期一）20:15–21:10",
+          "time_source": "timeline",
+          "timeline_time": "1881年12月5日（星期一）20:15–21:10",
+          "scene_time": "1881年12月5日（星期一）20:15–21:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 1
+        },
+        {
+          "scene_id": "V02_S02",
+          "time": "1881年12月7日（星期三）18:40-19:35",
+          "time_source": "timeline",
+          "timeline_time": "1881年12月7日（星期三）18:40-19:35",
+          "scene_time": "1881年12月7日（星期三）18:40-19:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 2
+        },
+        {
+          "scene_id": "V02_S03",
+          "time": "1881年12月9日（星期五）21:30–22:25",
+          "time_source": "timeline",
+          "timeline_time": "1881年12月9日（星期五）21:30–22:25",
+          "scene_time": "1881年12月9日（星期五）21:30–22:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 3
+        },
+        {
+          "scene_id": "V02_S04",
+          "time": "1881年12月11日（星期日）14:30–15:20",
+          "time_source": "timeline",
+          "timeline_time": "1881年12月11日（星期日）14:30–15:20",
+          "scene_time": "1881年12月11日（星期日）14:30–15:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "V02_S05",
+          "time": "1881年12月13日（星期二）19:00–19:55",
+          "time_source": "scene_file",
+          "timeline_time": "19:00-19:55",
+          "scene_time": "1881年12月13日（星期二）19:00–19:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "V02_S06",
+          "time": "1881年12月14日（星期三）23:10–23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1881年12月14日（星期三）23:10–23:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 6
+        },
+        {
+          "scene_id": "V02_S07",
+          "time": "1881年12月15日（星期四）16:10–17:05",
+          "time_source": "scene_file",
+          "timeline_time": "16:10-17:00",
+          "scene_time": "1881年12月15日（星期四）16:10–17:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "V02_S08",
+          "time": "1881年12月16日（星期五）20:30–21:25",
+          "time_source": "scene_file",
+          "timeline_time": "20:30-21:25",
+          "scene_time": "1881年12月16日（星期五）20:30–21:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "V02_S09",
+          "time": "1881年12月17日（星期六）15:00–15:55",
+          "time_source": "scene_file",
+          "timeline_time": "15:00-15:55",
+          "scene_time": "1881年12月17日（星期六）15:00–15:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "V02_S10",
+          "time": "1881年12月18日（星期日）19:20–20:15",
+          "time_source": "scene_file",
+          "timeline_time": "19:20-20:15",
+          "scene_time": "1881年12月18日（星期日）19:20–20:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "V02_S11",
+          "time": "1881年12月20日（星期二）17:45–18:40",
+          "time_source": "scene_file",
+          "timeline_time": "17:45-18:40",
+          "scene_time": "1881年12月20日（星期二）17:45–18:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "V02_S12",
+          "time": "1881年12月21日（星期三）22:15–23:00",
+          "time_source": "scene_file",
+          "timeline_time": "22:15-23:00",
+          "scene_time": "1881年12月21日（星期三）22:15–23:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "V02_S13",
+          "time": "1881年12月22日（星期四）19:00–19:55",
+          "time_source": "scene_file",
+          "timeline_time": "19:00-19:55",
+          "scene_time": "1881年12月22日（星期四）19:00–19:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "V02_S14",
+          "time": "1881年12月24日（星期六）20:40–21:35",
+          "time_source": "scene_file",
+          "timeline_time": "20:40-21:35",
+          "scene_time": "1881年12月24日（星期六）20:40–21:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "V02_S15",
+          "time": "1881年12月25日（星期日）22:10–23:05",
+          "time_source": "scene_file",
+          "timeline_time": "22:10-23:05",
+          "scene_time": "1881年12月25日（星期日）22:10–23:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "V02_S16",
+          "time": "1881年12月26日（星期一）15:30–16:25",
+          "time_source": "scene_file",
+          "timeline_time": "15:30-16:25",
+          "scene_time": "1881年12月26日（星期一）15:30–16:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "V02_S17",
+          "time": "1881年12月28日（星期三）19:40–20:35",
+          "time_source": "scene_file",
+          "timeline_time": "19:40-20:35",
+          "scene_time": "1881年12月28日（星期三）19:40–20:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "V02_S18",
+          "time": "1881年12月29日（星期四）23:05–23:50",
+          "time_source": "scene_file",
+          "timeline_time": "23:05-23:50",
+          "scene_time": "1881年12月29日（星期四）23:05–23:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "V02_S19",
+          "time": "1882年1月2日（星期一）14:15–15:10",
+          "time_source": "scene_file",
+          "timeline_time": "14:15-15:10",
+          "scene_time": "1882年1月2日（星期一）14:15–15:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "V02_S20",
+          "time": "1882年1月4日（星期三）21:30–22:25",
+          "time_source": "scene_file",
+          "timeline_time": "21:30-22:25",
+          "scene_time": "1882年1月4日（星期三）21:30–22:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "V02_S21",
+          "time": "1882年1月6日（星期五）20:00–20:55",
+          "time_source": "scene_file",
+          "timeline_time": "20:00-20:55",
+          "scene_time": "1882年1月6日（星期五）20:00–20:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "V02_S22",
+          "time": "1882年1月9日（星期一）21:10–22:05",
+          "time_source": "scene_file",
+          "timeline_time": "21:10-22:05",
+          "scene_time": "1882年1月9日（星期一）21:10–22:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "V02_S23",
+          "time": "1882年1月11日（星期三）18:50–19:45",
+          "time_source": "scene_file",
+          "timeline_time": "18:50-19:45",
+          "scene_time": "1882年1月11日（星期三）18:50–19:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "V02_S24",
+          "time": "1882年1月14日（星期六）22:40–23:30",
+          "time_source": "scene_file",
+          "timeline_time": "22:40-23:30",
+          "scene_time": "1882年1月14日（星期六）22:40–23:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        },
+        {
+          "scene_id": "V02_S25",
+          "time": "1882年1月16日（星期一）08:15–09:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月16日（星期一）08:15–09:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 25
+        },
+        {
+          "scene_id": "V02_S26",
+          "time": "1882年1月18日（星期三）20:20–21:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月18日（星期三）20:20–21:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 26
+        },
+        {
+          "scene_id": "V02_S27",
+          "time": "1882年1月21日（星期六）21:40–22:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月21日（星期六）21:40–22:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 27
+        },
+        {
+          "scene_id": "V02_S28",
+          "time": "1882年1月24日（星期二）16:10–17:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月24日（星期二）16:10–17:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 28
+        },
+        {
+          "scene_id": "V02_S29",
+          "time": "1882年1月26日（星期四）19:00–19:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月26日（星期四）19:00–19:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 29
+        },
+        {
+          "scene_id": "V02_S30",
+          "time": "1882年1月29日（星期日）23:10–23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月29日（星期日）23:10–23:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 30
+        },
+        {
+          "scene_id": "V02_S31",
+          "time": "1882年1月30日（星期一）15:20–16:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月30日（星期一）15:20–16:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 31
+        },
+        {
+          "scene_id": "V02_S32",
+          "time": "1882年1月31日（星期二）20:40–21:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年1月31日（星期二）20:40–21:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 32
+        },
+        {
+          "scene_id": "V02_S33",
+          "time": "1882年2月2日（星期四）21:15–22:10",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月2日（星期四）21:15–22:10",
+          "scene_time": "1882年2月2日（星期四）21:15–22:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 33
+        },
+        {
+          "scene_id": "V02_S34",
+          "time": "1882年2月3日（星期五）19:30–20:20",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月3日（星期五）19:30–20:20",
+          "scene_time": "1882年2月3日（星期五）19:30–20:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 34
+        },
+        {
+          "scene_id": "V02_S35",
+          "time": "1882年2月5日（星期日）18:45–19:40",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月5日（星期日）18:45–19:40",
+          "scene_time": "1882年2月5日（星期日）18:45–19:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 35
+        },
+        {
+          "scene_id": "V02_S36",
+          "time": "1882年2月7日（星期二）22:10–23:05",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月7日（星期二）22:10–23:05",
+          "scene_time": "1882年2月7日（星期二）22:10–23:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 36
+        }
+      ],
+      "links": [
+        {
+          "from": "V02_S01",
+          "to": "V02_S02",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S02",
+          "to": "V02_S03",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S03",
+          "to": "V02_S04",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S04",
+          "to": "V02_S05",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S05",
+          "to": "V02_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S06",
+          "to": "V02_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S07",
+          "to": "V02_S08",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S08",
+          "to": "V02_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S09",
+          "to": "V02_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S10",
+          "to": "V02_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S11",
+          "to": "V02_S12",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S12",
+          "to": "V02_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S13",
+          "to": "V02_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S14",
+          "to": "V02_S15",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S15",
+          "to": "V02_S16",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S16",
+          "to": "V02_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S17",
+          "to": "V02_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S18",
+          "to": "V02_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S19",
+          "to": "V02_S20",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S20",
+          "to": "V02_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S21",
+          "to": "V02_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S22",
+          "to": "V02_S23",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S23",
+          "to": "V02_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S24",
+          "to": "V02_S25",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S25",
+          "to": "V02_S26",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S26",
+          "to": "V02_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S27",
+          "to": "V02_S28",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S28",
+          "to": "V02_S29",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S29",
+          "to": "V02_S30",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S30",
+          "to": "V02_S31",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S31",
+          "to": "V02_S32",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S32",
+          "to": "V02_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S33",
+          "to": "V02_S34",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S34",
+          "to": "V02_S35",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V02_S35",
+          "to": "V02_S36",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "V02_S06 is not on the timeline sequence and is placed by start time."
+      ],
+      "unconverted_on_timeline_sequence": []
+    },
+    "V03": {
+      "id": "V03",
+      "kind": "volume",
+      "order_method": "converted_scene_id",
+      "timeline_sequence": [
+        "V03_S01",
+        "V03_S02",
+        "V03_S13",
+        "V03_S25",
+        "V03_S27",
+        "V03_S26",
+        "V03_S28",
+        "V03_S29",
+        "V03_S30",
+        "V03_S24",
+        "V03_S03",
+        "V03_S04",
+        "V03_S05",
+        "V03_S06",
+        "V03_S07",
+        "V03_S08",
+        "V03_S09",
+        "V03_S10",
+        "V03_S11",
+        "V03_S12",
+        "V03_S14",
+        "V03_S15",
+        "V03_S16",
+        "V03_S19",
+        "V03_S20",
+        "V03_S21",
+        "V03_S22",
+        "V03_S23",
+        "V03_S31",
+        "V03_S32",
+        "V03_S33",
+        "V03_S34",
+        "V03_S35",
+        "V03_S36"
+      ],
+      "timeline_sequence_increasing": false,
+      "scene_order": [
+        "V03_S01",
+        "V03_S02",
+        "V03_S03",
+        "V03_S04",
+        "V03_S05",
+        "V03_S06",
+        "V03_S07",
+        "V03_S08",
+        "V03_S09",
+        "V03_S10",
+        "V03_S11",
+        "V03_S12",
+        "V03_S13",
+        "V03_S14",
+        "V03_S15",
+        "V03_S16",
+        "V03_S17",
+        "V03_S18",
+        "V03_S19",
+        "V03_S20",
+        "V03_S21",
+        "V03_S24",
+        "V03_S25",
+        "V03_S26",
+        "V03_S27",
+        "V03_S28",
+        "V03_S29",
+        "V03_S30",
+        "V03_S33",
+        "V03_S34",
+        "V03_S35",
+        "V03_S36"
+      ],
+      "scenes": [
+        {
+          "scene_id": "V03_S01",
+          "time": "1882年2月8日（星期三）09:10–10:05",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月8日（星期三）09:10–10:05",
+          "scene_time": "1882年2月8日（星期三）09:10–10:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 1
+        },
+        {
+          "scene_id": "V03_S02",
+          "time": "1882年2月9日（星期四）19:30–20:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月9日（星期四）19:30–20:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 2
+        },
+        {
+          "scene_id": "V03_S03",
+          "time": "1882年2月10日（星期五）21:35–21:55",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月10日（星期五）21:35–21:55",
+          "scene_time": "1882年2月10日（星期五）21:35–21:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 3
+        },
+        {
+          "scene_id": "V03_S04",
+          "time": "1882年2月11日（星期六）19:45–20:40",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月11日（星期六）19:45–20:40",
+          "scene_time": "1882年2月11日（星期六）19:45–20:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "V03_S05",
+          "time": "1882年2月12日（星期日）18:30–19:25",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月12日（星期日）18:30–19:25",
+          "scene_time": "1882年2月12日（星期日）18:30–19:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "V03_S06",
+          "time": "1882年2月13日（星期一）22:20–23:15",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月13日（星期一）22:20–23:15",
+          "scene_time": "1882年2月13日（星期一）22:20–23:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "V03_S07",
+          "time": "1882年2月13日（星期一）14:20–15:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月13日（星期一）14:20–15:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "V03_S08",
+          "time": "1882年2月14日（星期二）22:10–23:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月14日（星期二）22:10–23:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "V03_S09",
+          "time": "1882年2月14日（星期二）17:40–18:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月14日（星期二）17:40–18:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "V03_S10",
+          "time": "1882年2月15日（星期三）21:00–21:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月15日（星期三）21:00–21:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "V03_S11",
+          "time": "1882-02-16 20:15-21:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-16 20:15-21:10",
+          "scene_time": "1882年2月16日（星期四）20:15–21:10",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "V03_S12",
+          "time": "1882-02-17 23:10-23:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-17 23:10-23:55",
+          "scene_time": "1882年2月17日（星期五）23:10–23:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "V03_S13",
+          "time": "1882年2月18日（星期六）16:10–17:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月18日（星期六）16:10–17:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "V03_S14",
+          "time": "1882-02-19 20:40-21:35",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-19 20:40-21:35",
+          "scene_time": "1882年2月19日（星期日）20:40–21:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "V03_S15",
+          "time": "1882-02-20 15:20-16:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-20 15:20-16:15",
+          "scene_time": "1882年2月20日（星期一）15:20–16:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "V03_S16",
+          "time": "1882年2月21日（星期二）21:30–22:25",
+          "time_source": "timeline",
+          "timeline_time": "1882年2月21日（星期二）21:30–22:25",
+          "scene_time": "1882年2月21日（星期二）21:30–22:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "V03_S17",
+          "time": "1882年2月22日（星期三）19:45–20:40",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月22日（星期三）19:45–20:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 17
+        },
+        {
+          "scene_id": "V03_S18",
+          "time": "1882年2月23日（星期四）23:10–23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年2月23日（星期四）23:10–23:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 18
+        },
+        {
+          "scene_id": "V03_S19",
+          "time": "1882-02-24 22:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-24 22:15",
+          "scene_time": "1882-02-24 22:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "V03_S20",
+          "time": "1882-02-25 23:40",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-25 23:40",
+          "scene_time": "1882-02-25 23:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "V03_S21",
+          "time": "1882-02-26 18:35",
+          "time_source": "timeline",
+          "timeline_time": "1882-02-26 18:35",
+          "scene_time": "1882-02-26 18:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "V03_S24",
+          "time": "1882-03-01 00:30",
+          "time_source": "scene_file",
+          "timeline_time": "00:30-01:15",
+          "scene_time": "1882-03-01 00:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "V03_S25",
+          "time": "1882-03-02 16:40–17:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-02 16:40–17:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "V03_S26",
+          "time": "1882年3月4日（星期六）21:20–22:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年3月4日（星期六）21:20–22:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        },
+        {
+          "scene_id": "V03_S27",
+          "time": "1882年3月3日（星期五）19:15–20:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年3月3日（星期五）19:15–20:10",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 25
+        },
+        {
+          "scene_id": "V03_S28",
+          "time": "1882年3月5日（星期日）22:00–22:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年3月5日（星期日）22:00–22:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 26
+        },
+        {
+          "scene_id": "V03_S29",
+          "time": "1882年3月7日（星期二）20:30–21:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年3月7日（星期二）20:30–21:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 27
+        },
+        {
+          "scene_id": "V03_S30",
+          "time": "1882-03-08 23:10–23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-08 23:10–23:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 28
+        },
+        {
+          "scene_id": "V03_S33",
+          "time": "1882-03-11 21:00–21:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-11 21:00–21:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 29
+        },
+        {
+          "scene_id": "V03_S34",
+          "time": "1882-03-14 20:20–21:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-14 20:20–21:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 30
+        },
+        {
+          "scene_id": "V03_S35",
+          "time": "1882年3月16日（星期四）19:30–20:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882年3月16日（星期四）19:30–20:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 31
+        },
+        {
+          "scene_id": "V03_S36",
+          "time": "1882-03-18 22:45–23:40",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-18 22:45–23:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 32
+        }
+      ],
+      "links": [
+        {
+          "from": "V03_S01",
+          "to": "V03_S02",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S02",
+          "to": "V03_S03",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S03",
+          "to": "V03_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S04",
+          "to": "V03_S05",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S05",
+          "to": "V03_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S06",
+          "to": "V03_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S07",
+          "to": "V03_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S08",
+          "to": "V03_S09",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S09",
+          "to": "V03_S10",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S10",
+          "to": "V03_S11",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S11",
+          "to": "V03_S12",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S12",
+          "to": "V03_S13",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S13",
+          "to": "V03_S14",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S14",
+          "to": "V03_S15",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S15",
+          "to": "V03_S16",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S16",
+          "to": "V03_S17",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S17",
+          "to": "V03_S18",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S18",
+          "to": "V03_S19",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S19",
+          "to": "V03_S20",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S20",
+          "to": "V03_S21",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S21",
+          "to": "V03_S24",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S24",
+          "to": "V03_S25",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S25",
+          "to": "V03_S26",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S26",
+          "to": "V03_S27",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S27",
+          "to": "V03_S28",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S28",
+          "to": "V03_S29",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S29",
+          "to": "V03_S30",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S30",
+          "to": "V03_S33",
+          "basis": "scene_file",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "V03_S22",
+            "V03_S23",
+            "V03_S31",
+            "V03_S32"
+          ]
+        },
+        {
+          "from": "V03_S33",
+          "to": "V03_S34",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S34",
+          "to": "V03_S35",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V03_S35",
+          "to": "V03_S36",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "The timeline milestone list for this volume is not in increasing scene order, so it is not used as play order. Converted scenes are ordered by scene id. Start-time order would move some interlude scenes ahead of earlier scene ids.",
+        "Timeline milestone order: V03_S01, V03_S02, V03_S13, V03_S25, V03_S27, V03_S26, V03_S28, V03_S29, V03_S30, V03_S24, V03_S03, V03_S04, V03_S05, V03_S06, V03_S07, V03_S08, V03_S09, V03_S10, V03_S11, V03_S12, V03_S14, V03_S15, V03_S16, V03_S19, V03_S20, V03_S21, V03_S22, V03_S23, V03_S31, V03_S32, V03_S33, V03_S34, V03_S35, V03_S36"
+      ],
+      "unconverted_on_timeline_sequence": [
+        "V03_S22",
+        "V03_S23",
+        "V03_S31",
+        "V03_S32"
+      ]
+    },
+    "V04": {
+      "id": "V04",
+      "kind": "volume",
+      "order_method": "timeline_sequence",
+      "timeline_sequence": [
+        "V04_S01",
+        "V04_S02",
+        "V04_S03",
+        "V04_S04",
+        "V04_S05",
+        "V04_S06",
+        "V04_S07",
+        "V04_S08",
+        "V04_S09",
+        "V04_S10",
+        "V04_S11",
+        "V04_S12",
+        "V04_S13",
+        "V04_S14",
+        "V04_S15",
+        "V04_S16",
+        "V04_S17",
+        "V04_S18",
+        "V04_S19",
+        "V04_S20",
+        "V04_S21",
+        "V04_S22",
+        "V04_S23",
+        "V04_S24",
+        "V04_S25",
+        "V04_S26",
+        "V04_S27",
+        "V04_S28",
+        "V04_S29",
+        "V04_S30"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "V04_S01",
+        "V04_S02",
+        "V04_S03",
+        "V04_S04",
+        "V04_S05",
+        "V04_S06",
+        "V04_S07",
+        "V04_S08",
+        "V04_S09",
+        "V04_S10",
+        "V04_S11",
+        "V04_S12",
+        "V04_S13",
+        "V04_S14",
+        "V04_S15",
+        "V04_S16",
+        "V04_S17",
+        "V04_S18",
+        "V04_S19",
+        "V04_S20",
+        "V04_S21",
+        "V04_S22",
+        "V04_S23",
+        "V04_S24",
+        "V04_S25",
+        "V04_S26",
+        "V04_S27",
+        "V04_S28"
+      ],
+      "scenes": [
+        {
+          "scene_id": "V04_S01",
+          "time": "1882-03-25 18:10-19:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-25 18:10-19:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 1
+        },
+        {
+          "scene_id": "V04_S02",
+          "time": "1882-03-26 20:00-20:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-26 20:00-20:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 2
+        },
+        {
+          "scene_id": "V04_S03",
+          "time": "1882-03-27 14:30-15:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-27 14:30-15:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 3
+        },
+        {
+          "scene_id": "V04_S04",
+          "time": "1882-03-28 21:15-22:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-28 21:15-22:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "V04_S05",
+          "time": "1882-03-30 19:20-20:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-30 19:20-20:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "V04_S06",
+          "time": "1882-03-31 22:30-23:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-03-31 22:30-23:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "V04_S07",
+          "time": "1882-04-02 19:20-20:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-02 19:20-20:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "V04_S08",
+          "time": "1882-04-03 21:40-22:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-03 21:40-22:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "V04_S09",
+          "time": "1882-04-04 20:15-21:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-04 20:15-21:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "V04_S10",
+          "time": "1882-04-05 22:10-23:00",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-05 22:10-23:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "V04_S11",
+          "time": "1882-04-06 20:30-21:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-06 20:30-21:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "V04_S12",
+          "time": "1882-04-08 00:15-01:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-08 00:15-01:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "V04_S13",
+          "time": "1882-04-09 22:15-23:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-09 22:15-23:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "V04_S14",
+          "time": "1882-04-11 04:20-05:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-11 04:20-05:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "V04_S15",
+          "time": "1882-04-12 16:40-17:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-12 16:40-17:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "V04_S16",
+          "time": "1882-04-13 21:10-22:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-13 21:10-22:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "V04_S17",
+          "time": "1882-04-14 23:00-23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-14 23:00-23:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "V04_S18",
+          "time": "1882-04-15 01:20-02:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-15 01:20-02:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "V04_S19",
+          "time": "1882-04-16 21:10-22:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-16 21:10-22:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "V04_S20",
+          "time": "1882-04-17 22:20-23:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-17 22:20-23:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "V04_S21",
+          "time": "1882-04-18 23:30-00:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-18 23:30-00:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "V04_S22",
+          "time": "1882-04-19 21:40-22:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-19 21:40-22:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "V04_S23",
+          "time": "1882-04-20 16:10-17:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-20 16:10-17:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "V04_S24",
+          "time": "1882-04-21 23:05-23:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-21 23:05-23:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        },
+        {
+          "scene_id": "V04_S25",
+          "time": "1882-04-22 22:15-23:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-22 22:15-23:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 25
+        },
+        {
+          "scene_id": "V04_S26",
+          "time": "1882-04-23 20:30-21:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-23 20:30-21:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 26
+        },
+        {
+          "scene_id": "V04_S27",
+          "time": "1882-04-24 21:15-22:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-24 21:15-22:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 27
+        },
+        {
+          "scene_id": "V04_S28",
+          "time": "1882-04-25 22:00-22:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-04-25 22:00-22:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 28
+        }
+      ],
+      "links": [
+        {
+          "from": "V04_S01",
+          "to": "V04_S02",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S02",
+          "to": "V04_S03",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S03",
+          "to": "V04_S04",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S04",
+          "to": "V04_S05",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S05",
+          "to": "V04_S06",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S06",
+          "to": "V04_S07",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S07",
+          "to": "V04_S08",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S08",
+          "to": "V04_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S09",
+          "to": "V04_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S10",
+          "to": "V04_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S11",
+          "to": "V04_S12",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S12",
+          "to": "V04_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S13",
+          "to": "V04_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S14",
+          "to": "V04_S15",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S15",
+          "to": "V04_S16",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S16",
+          "to": "V04_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S17",
+          "to": "V04_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S18",
+          "to": "V04_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S19",
+          "to": "V04_S20",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S20",
+          "to": "V04_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S21",
+          "to": "V04_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S22",
+          "to": "V04_S23",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S23",
+          "to": "V04_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S24",
+          "to": "V04_S25",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S25",
+          "to": "V04_S26",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S26",
+          "to": "V04_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V04_S27",
+          "to": "V04_S28",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [],
+      "unconverted_on_timeline_sequence": [
+        "V04_S29",
+        "V04_S30"
+      ]
+    },
+    "V05": {
+      "id": "V05",
+      "kind": "volume",
+      "order_method": "timeline_sequence",
+      "timeline_sequence": [
+        "V05_S01",
+        "V05_S02",
+        "V05_S03",
+        "V05_S04",
+        "V05_S05",
+        "V05_S06",
+        "V05_S07",
+        "V05_S08",
+        "V05_S09",
+        "V05_S10",
+        "V05_S11",
+        "V05_S12",
+        "V05_S13",
+        "V05_S14",
+        "V05_S15",
+        "V05_S16",
+        "V05_S17",
+        "V05_S18",
+        "V05_S19",
+        "V05_S20",
+        "V05_S21",
+        "V05_S22",
+        "V05_S23",
+        "V05_S24",
+        "V05_S25",
+        "V05_S26",
+        "V05_S27",
+        "V05_S28",
+        "V05_S29",
+        "V05_S30"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "V05_S03",
+        "V05_S04",
+        "V05_S05",
+        "V05_S06",
+        "V05_S07",
+        "V05_S08",
+        "V05_S09",
+        "V05_S10",
+        "V05_S11",
+        "V05_S12",
+        "V05_S13",
+        "V05_S14",
+        "V05_S15",
+        "V05_S16",
+        "V05_S17",
+        "V05_S18",
+        "V05_S19",
+        "V05_S20",
+        "V05_S21",
+        "V05_S22",
+        "V05_S23",
+        "V05_S24",
+        "V05_S29",
+        "V05_S30"
+      ],
+      "scenes": [
+        {
+          "scene_id": "V05_S03",
+          "time": "1882-05-01 16:40-17:30",
+          "time_source": "scene_file",
+          "timeline_time": "16:00-17:15",
+          "scene_time": "1882-05-01 16:40-17:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 1
+        },
+        {
+          "scene_id": "V05_S04",
+          "time": "1882-05-02 09:30-10:20",
+          "time_source": "scene_file",
+          "timeline_time": "10:20-11:15",
+          "scene_time": "1882-05-02 09:30-10:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 2
+        },
+        {
+          "scene_id": "V05_S05",
+          "time": "1882-05-02 21:15-22:05",
+          "time_source": "scene_file",
+          "timeline_time": "21:15-22:05",
+          "scene_time": "1882-05-02 21:15-22:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 3
+        },
+        {
+          "scene_id": "V05_S06",
+          "time": "1882-05-03 22:30-23:20",
+          "time_source": "scene_file",
+          "timeline_time": "22:30-23:20",
+          "scene_time": "1882-05-03 22:30-23:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "V05_S07",
+          "time": "1882-05-04 14:20-15:10",
+          "time_source": "scene_file",
+          "timeline_time": "14:20-15:10",
+          "scene_time": "1882-05-04 14:20-15:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "V05_S08",
+          "time": "1882-05-04 17:40-18:30",
+          "time_source": "scene_file",
+          "timeline_time": "17:40-18:30",
+          "scene_time": "1882-05-04 17:40-18:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "V05_S09",
+          "time": "1882-05-04 21:00-21:50",
+          "time_source": "scene_file",
+          "timeline_time": "21:00-21:50",
+          "scene_time": "1882-05-04 21:00-21:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "V05_S10",
+          "time": "1882-05-05 08:30-09:20",
+          "time_source": "scene_file",
+          "timeline_time": "08:30-09:20",
+          "scene_time": "1882-05-05 08:30-09:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "V05_S11",
+          "time": "1882-05-05 11:40-12:30",
+          "time_source": "scene_file",
+          "timeline_time": "11:40-12:30",
+          "scene_time": "1882-05-05 11:40-12:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "V05_S12",
+          "time": "1882-05-05 14:15-15:05",
+          "time_source": "scene_file",
+          "timeline_time": "14:15-15:05",
+          "scene_time": "1882-05-05 14:15-15:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "V05_S13",
+          "time": "1882-05-05 星期五 13:30-14:20",
+          "time_source": "scene_file",
+          "timeline_time": "星期五 13:30-14:20",
+          "scene_time": "1882-05-05 星期五 13:30-14:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "V05_S14",
+          "time": "1882-05-05 星期五 14:25-15:10",
+          "time_source": "scene_file",
+          "timeline_time": "星期五 14:25-15:10",
+          "scene_time": "1882-05-05 星期五 14:25-15:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "V05_S15",
+          "time": "1882-05-05 星期五 15:15-16:10",
+          "time_source": "scene_file",
+          "timeline_time": "星期五 15:15-16:10",
+          "scene_time": "1882-05-05 星期五 15:15-16:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "V05_S16",
+          "time": "1882-05-04 星期四 15:30-16:20",
+          "time_source": "scene_file",
+          "timeline_time": "星期四 15:30-16:20",
+          "scene_time": "1882-05-04 星期四 15:30-16:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "V05_S17",
+          "time": "1882-05-05 星期五 19:20-20:15",
+          "time_source": "scene_file",
+          "timeline_time": "星期五 19:20-20:15",
+          "scene_time": "1882-05-05 星期五 19:20-20:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "V05_S18",
+          "time": "1882-05-06 星期六 05:10-05:55",
+          "time_source": "scene_file",
+          "timeline_time": "星期六 05:10-05:55",
+          "scene_time": "1882-05-06 星期六 05:10-05:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "V05_S19",
+          "time": "1882-05-06 14:30-15:20",
+          "time_source": "scene_file",
+          "timeline_time": "14:30-15:20",
+          "scene_time": "1882-05-06 14:30-15:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "V05_S20",
+          "time": "1882-05-06 19:00-19:50",
+          "time_source": "scene_file",
+          "timeline_time": "19:00-19:50",
+          "scene_time": "1882-05-06 19:00-19:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "V05_S21",
+          "time": "1882-05-07 16:40-17:35",
+          "time_source": "scene_file",
+          "timeline_time": "16:40-17:35",
+          "scene_time": "1882-05-07 16:40-17:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "V05_S22",
+          "time": "1882-05-08 09:15-10:10",
+          "time_source": "scene_file",
+          "timeline_time": "09:15-10:10",
+          "scene_time": "1882-05-08 09:15-10:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "V05_S23",
+          "time": "1882-05-08 21:30-23:45",
+          "time_source": "scene_file",
+          "timeline_time": "21:30-23:45",
+          "scene_time": "1882-05-08 21:30-23:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "V05_S24",
+          "time": "1882-05-09 15:00-15:55",
+          "time_source": "scene_file",
+          "timeline_time": "15:00-15:55",
+          "scene_time": "1882-05-09 15:00-15:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "V05_S29",
+          "time": "1882-05-10 00:30-01:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-10 00:30-01:25",
+          "scene_time": "1882-05-10 00:30-01:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "V05_S30",
+          "time": "1882-05-10 05:15-06:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-10 05:15-06:10",
+          "scene_time": "1882-05-10 05:15-06:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        }
+      ],
+      "links": [
+        {
+          "from": "V05_S03",
+          "to": "V05_S04",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S04",
+          "to": "V05_S05",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S05",
+          "to": "V05_S06",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S06",
+          "to": "V05_S07",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S07",
+          "to": "V05_S08",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S08",
+          "to": "V05_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S09",
+          "to": "V05_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S10",
+          "to": "V05_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S11",
+          "to": "V05_S12",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S12",
+          "to": "V05_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S13",
+          "to": "V05_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S14",
+          "to": "V05_S15",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S15",
+          "to": "V05_S16",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S16",
+          "to": "V05_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S17",
+          "to": "V05_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S18",
+          "to": "V05_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S19",
+          "to": "V05_S20",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S20",
+          "to": "V05_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S21",
+          "to": "V05_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S22",
+          "to": "V05_S23",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S23",
+          "to": "V05_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "V05_S24",
+          "to": "V05_S29",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "V05_S25",
+            "V05_S26",
+            "V05_S27",
+            "V05_S28"
+          ]
+        },
+        {
+          "from": "V05_S29",
+          "to": "V05_S30",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Start-time order differs from the timeline sequence. Play order follows the timeline sequence, which keeps interlude scenes in the order the timeline lists them."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "V05_S01",
+        "V05_S02",
+        "V05_S25",
+        "V05_S26",
+        "V05_S27",
+        "V05_S28"
+      ]
+    }
+  },
+  "routes": {
+    "R1": {
+      "id": "R1",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R1_S08",
+        "R1_S10",
+        "R1_S20",
+        "R1_S21",
+        "R1_S22",
+        "R1_S24",
+        "R1_S27",
+        "R1_S33",
+        "R1_S36",
+        "R1_S37",
+        "R1_S38",
+        "R1_S39"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R1_S01",
+        "R1_S03",
+        "R1_S04",
+        "R1_S06",
+        "R1_S07",
+        "R1_S08",
+        "R1_S09",
+        "R1_S10",
+        "R1_S11",
+        "R1_S13",
+        "R1_S14",
+        "R1_S17",
+        "R1_S18",
+        "R1_S20",
+        "R1_S22",
+        "R1_S24",
+        "R1_S27",
+        "R1_S28",
+        "R1_S29",
+        "R1_S30",
+        "R1_S32",
+        "R1_S33",
+        "R1_S37",
+        "R1_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R1_S01",
+          "time": "1882-05-10 06:35-07:30",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 06:35-07:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R1_S03",
+          "time": "1882-05-10 09:15-10:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 09:15-10:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R1_S04",
+          "time": "1882-05-10 10:15-11:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 10:15-11:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R1_S06",
+          "time": "1882-05-11 09:40-10:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-11 09:40-10:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 4
+        },
+        {
+          "scene_id": "R1_S07",
+          "time": "1882-05-12 06:20-07:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 06:20-07:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 5
+        },
+        {
+          "scene_id": "R1_S08",
+          "time": "1882-05-12 07:25-08:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 07:25-08:05",
+          "scene_time": "1882-05-12 07:25-08:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "R1_S09",
+          "time": "1882-05-12 08:15-08:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 08:15-08:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 7
+        },
+        {
+          "scene_id": "R1_S10",
+          "time": "1882-05-12 08:55-09:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 08:55-09:30",
+          "scene_time": "1882-05-12 08:55-09:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R1_S11",
+          "time": "1882-05-12 09:20-09:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 09:20-09:55",
+          "scene_time": "1882-05-12 09:20-09:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R1_S13",
+          "time": "1882-05-12 10:35-11:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 10:35-11:15",
+          "scene_time": "1882-05-12 10:35-11:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "R1_S14",
+          "time": "1882-05-12 11:25-12:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 11:25-12:55",
+          "scene_time": "1882-05-12 11:25-12:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "R1_S17",
+          "time": "1882-05-12 16:15-17:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 16:15-17:05",
+          "scene_time": "1882-05-12 16:15-17:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R1_S18",
+          "time": "1882-05-12 17:45-18:40",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 17:45-18:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 13
+        },
+        {
+          "scene_id": "R1_S20",
+          "time": "1882-05-12 20:55-21:40",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 20:55-21:40",
+          "scene_time": "1882-05-12 20:55-21:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R1_S22",
+          "time": "1882-05-12 23:12-00:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 23:12-00:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "R1_S24",
+          "time": "1882-05-13 01:25-02:08",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 01:25-02:08",
+          "scene_time": "1882-05-13 01:25-02:08",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R1_S27",
+          "time": "1882-05-13 04:15-05:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 04:15-05:05",
+          "scene_time": "1882-05-13 04:15-05:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "R1_S28",
+          "time": "1882-05-13 05:05-05:42",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 05:05-05:42",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 18
+        },
+        {
+          "scene_id": "R1_S29",
+          "time": "1882-05-13 05:42-06:08",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 05:42-06:08",
+          "scene_time": "1882-05-13 05:42-06:08",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "R1_S30",
+          "time": "1882-05-13 06:20-06:58",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 06:20-06:58",
+          "scene_time": "1882-05-13 06:20-06:58",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "R1_S32",
+          "time": "1882-05-13 07:39-07:56",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 07:39-07:56",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "R1_S33",
+          "time": "1882-05-13 07:56-08:12",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 07:56-08:12",
+          "scene_time": "1882-05-13 07:56-08:12",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "R1_S37",
+          "time": "1882-05-13 09:54-10:18",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 09:54-10:18",
+          "scene_time": "1882-05-13 09:54-10:18",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "R1_S38",
+          "time": "1882-05-13 10:18-10:45",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 10:18-10:45",
+          "scene_time": "1882-05-13 10:18-10:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        }
+      ],
+      "links": [
+        {
+          "from": "R1_S01",
+          "to": "R1_S03",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S03",
+          "to": "R1_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S04",
+          "to": "R1_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S06",
+          "to": "R1_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S07",
+          "to": "R1_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S08",
+          "to": "R1_S09",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S09",
+          "to": "R1_S10",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S10",
+          "to": "R1_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S11",
+          "to": "R1_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S13",
+          "to": "R1_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S14",
+          "to": "R1_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S17",
+          "to": "R1_S18",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S18",
+          "to": "R1_S20",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S20",
+          "to": "R1_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R1_S21"
+          ]
+        },
+        {
+          "from": "R1_S22",
+          "to": "R1_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S24",
+          "to": "R1_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S27",
+          "to": "R1_S28",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S28",
+          "to": "R1_S29",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S29",
+          "to": "R1_S30",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S30",
+          "to": "R1_S32",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S32",
+          "to": "R1_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R1_S33",
+          "to": "R1_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R1_S36"
+          ]
+        },
+        {
+          "from": "R1_S37",
+          "to": "R1_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R1_S21",
+        "R1_S36",
+        "R1_S39"
+      ]
+    },
+    "R2": {
+      "id": "R2",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R2_S08",
+        "R2_S10",
+        "R2_S20",
+        "R2_S21",
+        "R2_S22",
+        "R2_S24",
+        "R2_S27",
+        "R2_S33",
+        "R2_S36",
+        "R2_S37",
+        "R2_S38",
+        "R2_S39"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R2_S01",
+        "R2_S03",
+        "R2_S04",
+        "R2_S06",
+        "R2_S07",
+        "R2_S08",
+        "R2_S09",
+        "R2_S10",
+        "R2_S11",
+        "R2_S13",
+        "R2_S14",
+        "R2_S17",
+        "R2_S18",
+        "R2_S20",
+        "R2_S22",
+        "R2_S24",
+        "R2_S27",
+        "R2_S28",
+        "R2_S29",
+        "R2_S30",
+        "R2_S32",
+        "R2_S33",
+        "R2_S37",
+        "R2_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R2_S01",
+          "time": "1882-05-10 06:15-07:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 06:15-07:10",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R2_S03",
+          "time": "1882-05-10 08:15-09:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 08:15-09:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R2_S04",
+          "time": "1882-05-10 09:15-10:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 09:15-10:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R2_S06",
+          "time": "1882-05-11 13:15-14:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-11 13:15-14:10",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 4
+        },
+        {
+          "scene_id": "R2_S07",
+          "time": "1882-05-12 06:15-07:10",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 06:15-07:10",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 5
+        },
+        {
+          "scene_id": "R2_S08",
+          "time": "1882-05-12 07:15-08:00",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 07:15-08:00",
+          "scene_time": "1882-05-12 07:15-08:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "R2_S09",
+          "time": "1882-05-12 09:10-10:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 09:10-10:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 7
+        },
+        {
+          "scene_id": "R2_S10",
+          "time": "1882-05-12 10:15-11:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 10:15-11:05",
+          "scene_time": "1882-05-12 10:15-11:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R2_S11",
+          "time": "1882-05-12 11:05-11:40",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 11:05-11:40",
+          "scene_time": "1882-05-12 11:05-11:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R2_S13",
+          "time": "1882-05-12 12:05-12:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 12:05-12:30",
+          "scene_time": "1882-05-12 12:05-12:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "R2_S14",
+          "time": "1882-05-12 12:35-13:45",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 12:35-13:45",
+          "scene_time": "1882-05-12 12:35-13:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "R2_S17",
+          "time": "1882-05-12 16:00-16:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 16:00-16:55",
+          "scene_time": "1882-05-12 16:00-16:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R2_S18",
+          "time": "1882-05-12 17:30-18:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 17:30-18:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 13
+        },
+        {
+          "scene_id": "R2_S20",
+          "time": "1882-05-12 19:22-19:45",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 19:22-19:45",
+          "scene_time": "1882-05-12 19:22-19:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R2_S22",
+          "time": "1882-05-12 21:18-22:00",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 21:18-22:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "R2_S24",
+          "time": "1882-05-12 23:35-00:00",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 23:35-00:00",
+          "scene_time": "1882-05-12 23:35-00:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R2_S27",
+          "time": "1882-05-13 02:32-02:58",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 02:32-02:58",
+          "scene_time": "1882-05-13 02:32-02:58",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "R2_S28",
+          "time": "1882-05-13 02:58-03:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 02:58-03:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 18
+        },
+        {
+          "scene_id": "R2_S29",
+          "time": "1882-05-13 03:35-04:12",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 03:35-04:12",
+          "scene_time": "1882-05-13 03:35-04:12",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "R2_S30",
+          "time": "1882-05-13 04:12-04:52",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 04:12-04:52",
+          "scene_time": "1882-05-13 04:12-04:52",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "R2_S32",
+          "time": "1882-05-13 05:14-05:32",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 05:14-05:32",
+          "scene_time": "1882-05-13 05:14-05:32",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "R2_S33",
+          "time": "1882-05-13 05:32-05:50",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 05:32-05:50",
+          "scene_time": "1882-05-13 05:32-05:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        },
+        {
+          "scene_id": "R2_S37",
+          "time": "1882-05-13 07:28-07:54",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 07:28-07:54",
+          "scene_time": "1882-05-13 07:28-07:54",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 23
+        },
+        {
+          "scene_id": "R2_S38",
+          "time": "1882-05-13 07:54-08:20",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 07:54-08:20",
+          "scene_time": "1882-05-13 07:54-08:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 24
+        }
+      ],
+      "links": [
+        {
+          "from": "R2_S01",
+          "to": "R2_S03",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S03",
+          "to": "R2_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S04",
+          "to": "R2_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S06",
+          "to": "R2_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S07",
+          "to": "R2_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S08",
+          "to": "R2_S09",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S09",
+          "to": "R2_S10",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S10",
+          "to": "R2_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S11",
+          "to": "R2_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S13",
+          "to": "R2_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S14",
+          "to": "R2_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S17",
+          "to": "R2_S18",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S18",
+          "to": "R2_S20",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S20",
+          "to": "R2_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R2_S21"
+          ]
+        },
+        {
+          "from": "R2_S22",
+          "to": "R2_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S24",
+          "to": "R2_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S27",
+          "to": "R2_S28",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S28",
+          "to": "R2_S29",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S29",
+          "to": "R2_S30",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S30",
+          "to": "R2_S32",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S32",
+          "to": "R2_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R2_S33",
+          "to": "R2_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R2_S36"
+          ]
+        },
+        {
+          "from": "R2_S37",
+          "to": "R2_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R2_S21",
+        "R2_S36",
+        "R2_S39"
+      ]
+    },
+    "R3": {
+      "id": "R3",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R3_S08",
+        "R3_S09",
+        "R3_S10",
+        "R3_S21",
+        "R3_S22",
+        "R3_S24",
+        "R3_S27",
+        "R3_S30",
+        "R3_S32",
+        "R3_S33",
+        "R3_S36",
+        "R3_S37",
+        "R3_S39"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R3_S01",
+        "R3_S03",
+        "R3_S04",
+        "R3_S06",
+        "R3_S07",
+        "R3_S08",
+        "R3_S09",
+        "R3_S10",
+        "R3_S11",
+        "R3_S13",
+        "R3_S14",
+        "R3_S17",
+        "R3_S18",
+        "R3_S21",
+        "R3_S22",
+        "R3_S24",
+        "R3_S27",
+        "R3_S29",
+        "R3_S33",
+        "R3_S37",
+        "R3_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R3_S01",
+          "time": "1882-05-10 06:20-07:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 06:20-07:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R3_S03",
+          "time": "1882-05-10 09:15-10:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 09:15-10:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R3_S04",
+          "time": "1882-05-10 10:30-11:30",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 10:30-11:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R3_S06",
+          "time": "1882-05-11 17:30-17:50",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-11 17:30-17:50",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 4
+        },
+        {
+          "scene_id": "R3_S07",
+          "time": "1882-05-12 09:30-10:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 09:30-10:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 5
+        },
+        {
+          "scene_id": "R3_S08",
+          "time": "1882-05-12 10:25-11:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 10:25-11:10",
+          "scene_time": "1882-05-12 10:25-11:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "R3_S09",
+          "time": "1882-05-12 11:20-11:50",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 11:20-11:50",
+          "scene_time": "1882-05-12 11:20-11:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "R3_S10",
+          "time": "1882-05-12 11:50-12:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 11:50-12:25",
+          "scene_time": "1882-05-12 11:50-12:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R3_S11",
+          "time": "1882-05-12 12:25-12:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 12:25-12:55",
+          "scene_time": "1882-05-12 12:25-12:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R3_S13",
+          "time": "1882-05-12 13:45-15:20",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 13:45-15:20",
+          "scene_time": "1882-05-12 13:45-15:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "R3_S14",
+          "time": "1882-05-12 15:25-17:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 15:25-17:10",
+          "scene_time": "1882-05-12 15:25-17:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "R3_S17",
+          "time": "1882-05-12 20:30-21:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 20:30-21:25",
+          "scene_time": "1882-05-12 20:30-21:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R3_S18",
+          "time": "1882-05-12 21:35-22:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 21:35-22:30",
+          "scene_time": "1882-05-12 21:35-22:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "R3_S21",
+          "time": "1882-05-13 00:35-01:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 00:35-01:30",
+          "scene_time": "1882-05-13 00:35-01:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R3_S22",
+          "time": "1882-05-13 01:32-02:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 01:32-02:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "R3_S24",
+          "time": "1882-05-13 03:35-04:28",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 03:35-04:28",
+          "scene_time": "1882-05-13 03:35-04:28",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R3_S27",
+          "time": "1882-05-13 07:02-07:50",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 07:02-07:50",
+          "scene_time": "1882-05-13 07:02-07:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "R3_S29",
+          "time": "1882-05-13 08:30-09:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 08:30-09:10",
+          "scene_time": "1882-05-13 08:30-09:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "R3_S33",
+          "time": "1882-05-13 14:15-14:48",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 14:15-14:48",
+          "scene_time": "1882-05-13 14:15-14:48",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "R3_S37",
+          "time": "1882-05-14 13:18-13:45",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 13:18-13:45",
+          "scene_time": "1882-05-14 13:18-13:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "R3_S38",
+          "time": "1882-05-14 13:45-14:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 13:45-14:15",
+          "scene_time": "1882-05-14 13:45-14:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        }
+      ],
+      "links": [
+        {
+          "from": "R3_S01",
+          "to": "R3_S03",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S03",
+          "to": "R3_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S04",
+          "to": "R3_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S06",
+          "to": "R3_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S07",
+          "to": "R3_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S08",
+          "to": "R3_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S09",
+          "to": "R3_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S10",
+          "to": "R3_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S11",
+          "to": "R3_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S13",
+          "to": "R3_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S14",
+          "to": "R3_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S17",
+          "to": "R3_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S18",
+          "to": "R3_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S21",
+          "to": "R3_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S22",
+          "to": "R3_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S24",
+          "to": "R3_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S27",
+          "to": "R3_S29",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S29",
+          "to": "R3_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R3_S33",
+          "to": "R3_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R3_S36"
+          ]
+        },
+        {
+          "from": "R3_S37",
+          "to": "R3_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R3_S30",
+        "R3_S32",
+        "R3_S36",
+        "R3_S39"
+      ]
+    },
+    "R4": {
+      "id": "R4",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R4_S09",
+        "R4_S10",
+        "R4_S21",
+        "R4_S22",
+        "R4_S24",
+        "R4_S27",
+        "R4_S30",
+        "R4_S32",
+        "R4_S33",
+        "R4_S36",
+        "R4_S37",
+        "R4_S39"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R4_S01",
+        "R4_S03",
+        "R4_S04",
+        "R4_S06",
+        "R4_S07",
+        "R4_S08",
+        "R4_S09",
+        "R4_S10",
+        "R4_S11",
+        "R4_S13",
+        "R4_S14",
+        "R4_S17",
+        "R4_S18",
+        "R4_S24",
+        "R4_S27",
+        "R4_S29",
+        "R4_S33",
+        "R4_S37",
+        "R4_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R4_S01",
+          "time": "1882-05-10 06:40-07:35",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 06:40-07:35",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R4_S03",
+          "time": "1882-05-10 14:00-15:00",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 14:00-15:00",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R4_S04",
+          "time": "1882-05-10 16:30-17:30",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 16:30-17:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R4_S06",
+          "time": "1882-05-11 20:45-21:40",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-11 20:45-21:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 4
+        },
+        {
+          "scene_id": "R4_S07",
+          "time": "1882-05-12 04:20-05:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 04:20-05:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 5
+        },
+        {
+          "scene_id": "R4_S08",
+          "time": "1882-05-12 05:20-06:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 05:20-06:05",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 6
+        },
+        {
+          "scene_id": "R4_S09",
+          "time": "1882-05-12 06:10-06:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 06:10-06:55",
+          "scene_time": "1882-05-12 06:10-06:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "R4_S10",
+          "time": "1882-05-12 06:55-07:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 06:55-07:30",
+          "scene_time": "1882-05-12 06:55-07:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R4_S11",
+          "time": "1882-05-12 07:30-08:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 07:30-08:05",
+          "scene_time": "1882-05-12 07:30-08:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R4_S13",
+          "time": "1882-05-12 08:55-10:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 08:55-10:05",
+          "scene_time": "1882-05-12 08:55-10:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "R4_S14",
+          "time": "1882-05-12 10:05-11:30",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 10:05-11:30",
+          "scene_time": "1882-05-12 10:05-11:30",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "R4_S17",
+          "time": "1882-05-12 19:20-20:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 19:20-20:15",
+          "scene_time": "1882-05-12 19:20-20:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R4_S18",
+          "time": "1882-05-12 20:30-21:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 20:30-21:25",
+          "scene_time": "1882-05-12 20:30-21:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "R4_S24",
+          "time": "1882-05-13 11:35-12:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 11:35-12:25",
+          "scene_time": "1882-05-13 11:35-12:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R4_S27",
+          "time": "1882-05-13 18:42-19:28",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 18:42-19:28",
+          "scene_time": "1882-05-13 18:42-19:28",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "R4_S29",
+          "time": "1882-05-13 20:10-20:48",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 20:10-20:48",
+          "scene_time": "1882-05-13 20:10-20:48",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R4_S33",
+          "time": "1882-05-13 22:28-22:56",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 22:28-22:56",
+          "scene_time": "1882-05-13 22:28-22:56",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "R4_S37",
+          "time": "1882-05-14 00:18-00:42",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 00:18-00:42",
+          "scene_time": "1882-05-14 00:18-00:42",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "R4_S38",
+          "time": "1882-05-14 00:42-01:12",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 00:42-01:12",
+          "scene_time": "1882-05-14 00:42-01:12",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        }
+      ],
+      "links": [
+        {
+          "from": "R4_S01",
+          "to": "R4_S03",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S03",
+          "to": "R4_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S04",
+          "to": "R4_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S06",
+          "to": "R4_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S07",
+          "to": "R4_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S08",
+          "to": "R4_S09",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S09",
+          "to": "R4_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S10",
+          "to": "R4_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S11",
+          "to": "R4_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S13",
+          "to": "R4_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S14",
+          "to": "R4_S17",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S17",
+          "to": "R4_S18",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S18",
+          "to": "R4_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S24",
+          "to": "R4_S27",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S27",
+          "to": "R4_S29",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S29",
+          "to": "R4_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R4_S33",
+          "to": "R4_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R4_S36"
+          ]
+        },
+        {
+          "from": "R4_S37",
+          "to": "R4_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R4_S21",
+        "R4_S22",
+        "R4_S30",
+        "R4_S32",
+        "R4_S36",
+        "R4_S39"
+      ]
+    },
+    "R5": {
+      "id": "R5",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R5_S08",
+        "R5_S09",
+        "R5_S10",
+        "R5_S19",
+        "R5_S21",
+        "R5_S22",
+        "R5_S23",
+        "R5_S24",
+        "R5_S30",
+        "R5_S32",
+        "R5_S33",
+        "R5_S36",
+        "R5_S37"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R5_S03",
+        "R5_S06",
+        "R5_S07",
+        "R5_S08",
+        "R5_S09",
+        "R5_S10",
+        "R5_S11",
+        "R5_S13",
+        "R5_S14",
+        "R5_S17",
+        "R5_S18",
+        "R5_S19",
+        "R5_S21",
+        "R5_S24",
+        "R5_S27",
+        "R5_S29",
+        "R5_S33",
+        "R5_S36",
+        "R5_S37",
+        "R5_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R5_S03",
+          "time": "1882-05-10 09:15-10:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 09:15-10:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": "R5_S04",
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R5_S06",
+          "time": "1882-05-10 14:40-15:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 14:40-15:15",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R5_S07",
+          "time": "1882-05-12 08:10-08:55",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 08:10-08:55",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R5_S08",
+          "time": "1882-05-12 09:20-09:50",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 09:20-09:50",
+          "scene_time": "1882-05-12 09:20-09:50",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 4
+        },
+        {
+          "scene_id": "R5_S09",
+          "time": "1882-05-12 09:52-10:35",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 09:52-10:35",
+          "scene_time": "1882-05-12 09:52-10:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 5
+        },
+        {
+          "scene_id": "R5_S10",
+          "time": "1882-05-12 10:35-11:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 10:35-11:10",
+          "scene_time": "1882-05-12 10:35-11:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "R5_S11",
+          "time": "1882-05-12 11:10-11:40",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 11:10-11:40",
+          "scene_time": "1882-05-12 11:10-11:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "R5_S13",
+          "time": "1882-05-12 12:05-13:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 12:05-13:55",
+          "scene_time": "1882-05-12 12:05-13:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R5_S14",
+          "time": "1882-05-12 13:55-14:40",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 13:55-14:40",
+          "scene_time": "1882-05-12 13:55-14:40",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R5_S17",
+          "time": "1882-05-12 19:35-20:30",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 19:35-20:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 10
+        },
+        {
+          "scene_id": "R5_S18",
+          "time": "1882-05-12 21:10-22:05",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 21:10-22:05",
+          "scene_time": "1882-05-12 21:10-22:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 11
+        },
+        {
+          "scene_id": "R5_S19",
+          "time": "1882-05-12 22:10-23:10",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 22:10-23:10",
+          "scene_time": "1882-05-12 22:10-23:10",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R5_S21",
+          "time": "1882-05-13 07:10-08:05",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 07:10-08:05",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "R5_S24",
+          "time": "1882-05-13 10:05-10:55",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 10:05-10:55",
+          "scene_time": "1882-05-13 10:05-10:55",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R5_S27",
+          "time": "1882-05-13 12:35-12:56",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 12:35-12:56",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 15
+        },
+        {
+          "scene_id": "R5_S29",
+          "time": "1882-05-13 13:55-14:35",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 13:55-14:35",
+          "scene_time": "1882-05-13 13:55-14:35",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R5_S33",
+          "time": "1882-05-13 16:32-17:12",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 16:32-17:12",
+          "scene_time": "1882-05-13 16:32-17:12",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 17
+        },
+        {
+          "scene_id": "R5_S36",
+          "time": "1882-05-13 18:58-19:26",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 18:58-19:26",
+          "scene_time": "1882-05-13 18:58-19:26",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "R5_S37",
+          "time": "1882-05-13 19:26-19:54",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 19:26-19:54",
+          "scene_time": "1882-05-13 19:26-19:54",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "R5_S38",
+          "time": "1882-05-13 19:54-20:24",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 19:54-20:24",
+          "scene_time": "1882-05-13 19:54-20:24",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        }
+      ],
+      "links": [
+        {
+          "from": "R5_S03",
+          "to": "R5_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": "R5_S04",
+          "script_next_converted": false,
+          "note": "The converted scene states R5_S04 as the next scene. R5_S04 is not converted. R5_S06 is the next converted scene by start time, and the timeline does not list R5_S03."
+        },
+        {
+          "from": "R5_S06",
+          "to": "R5_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S07",
+          "to": "R5_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S08",
+          "to": "R5_S09",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S09",
+          "to": "R5_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S10",
+          "to": "R5_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S11",
+          "to": "R5_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S13",
+          "to": "R5_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S14",
+          "to": "R5_S17",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S17",
+          "to": "R5_S18",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S18",
+          "to": "R5_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S19",
+          "to": "R5_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S21",
+          "to": "R5_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R5_S22",
+            "R5_S23"
+          ]
+        },
+        {
+          "from": "R5_S24",
+          "to": "R5_S27",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S27",
+          "to": "R5_S29",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S29",
+          "to": "R5_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S33",
+          "to": "R5_S36",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S36",
+          "to": "R5_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R5_S37",
+          "to": "R5_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R5_S22",
+        "R5_S23",
+        "R5_S30",
+        "R5_S32"
+      ]
+    },
+    "R6": {
+      "id": "R6",
+      "kind": "route",
+      "order_method": "start_time",
+      "timeline_sequence": [
+        "R6_S09",
+        "R6_S10",
+        "R6_S19",
+        "R6_S21",
+        "R6_S22",
+        "R6_S23",
+        "R6_S24",
+        "R6_S30",
+        "R6_S32",
+        "R6_S33",
+        "R6_S36",
+        "R6_S37"
+      ],
+      "timeline_sequence_increasing": true,
+      "scene_order": [
+        "R6_S03",
+        "R6_S04",
+        "R6_S06",
+        "R6_S07",
+        "R6_S08",
+        "R6_S09",
+        "R6_S10",
+        "R6_S11",
+        "R6_S13",
+        "R6_S14",
+        "R6_S17",
+        "R6_S18",
+        "R6_S19",
+        "R6_S21",
+        "R6_S22",
+        "R6_S24",
+        "R6_S27",
+        "R6_S29",
+        "R6_S33",
+        "R6_S36",
+        "R6_S37",
+        "R6_S38"
+      ],
+      "scenes": [
+        {
+          "scene_id": "R6_S03",
+          "time": "1882-05-10 09:30-10:30",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 09:30-10:30",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 1
+        },
+        {
+          "scene_id": "R6_S04",
+          "time": "1882-05-10 10:45-11:45",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-10 10:45-11:45",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 2
+        },
+        {
+          "scene_id": "R6_S06",
+          "time": "1882-05-11 22:30-23:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-11 22:30-23:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 3
+        },
+        {
+          "scene_id": "R6_S07",
+          "time": "1882-05-12 19:30-20:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 19:30-20:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 4
+        },
+        {
+          "scene_id": "R6_S08",
+          "time": "1882-05-12 20:55-21:45",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-12 20:55-21:45",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 5
+        },
+        {
+          "scene_id": "R6_S09",
+          "time": "1882-05-12 21:54-22:25",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 21:54-22:25",
+          "scene_time": "1882-05-12 21:54-22:25",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 6
+        },
+        {
+          "scene_id": "R6_S10",
+          "time": "1882-05-12 22:25-23:00",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 22:25-23:00",
+          "scene_time": "1882-05-12 22:25-23:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 7
+        },
+        {
+          "scene_id": "R6_S11",
+          "time": "1882-05-12 23:00-23:45",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-12 23:00-23:45",
+          "scene_time": "1882-05-12 23:00-23:45",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 8
+        },
+        {
+          "scene_id": "R6_S13",
+          "time": "1882-05-13 02:50-03:38",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 02:50-03:38",
+          "scene_time": "1882-05-13 03:18-03:38",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 9
+        },
+        {
+          "scene_id": "R6_S14",
+          "time": "1882-05-13 03:38-04:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 03:38-04:15",
+          "scene_time": "1882-05-13 03:38-04:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 10
+        },
+        {
+          "scene_id": "R6_S17",
+          "time": "1882-05-13 06:30-07:25",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 06:30-07:25",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 11
+        },
+        {
+          "scene_id": "R6_S18",
+          "time": "1882-05-13 07:26-08:20",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 07:26-08:20",
+          "scene_time": "1882-05-13 07:26-08:20",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 12
+        },
+        {
+          "scene_id": "R6_S19",
+          "time": "1882-05-13 08:20-09:15",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 08:20-09:15",
+          "scene_time": "1882-05-13 08:20-09:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 13
+        },
+        {
+          "scene_id": "R6_S21",
+          "time": "1882-05-13 10:22-11:15",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 10:22-11:15",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 14
+        },
+        {
+          "scene_id": "R6_S22",
+          "time": "1882-05-13 11:08-12:00",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 11:08-12:00",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 15
+        },
+        {
+          "scene_id": "R6_S24",
+          "time": "1882-05-13 13:18-14:12",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 13:18-14:12",
+          "scene_time": "1882-05-13 13:18-14:12",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 16
+        },
+        {
+          "scene_id": "R6_S27",
+          "time": "1882-05-13 20:52-21:40",
+          "time_source": "scene_file",
+          "timeline_time": null,
+          "scene_time": "1882-05-13 20:52-21:40",
+          "placed_by": "scene_file",
+          "script_next_scene_id": null,
+          "on_timeline": false,
+          "position": 17
+        },
+        {
+          "scene_id": "R6_S29",
+          "time": "1882-05-13 22:20-22:58",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-13 22:20-22:58",
+          "scene_time": "1882-05-13 22:20-22:58",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 18
+        },
+        {
+          "scene_id": "R6_S33",
+          "time": "1882-05-14 06:04-06:52",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 06:04-06:52",
+          "scene_time": "1882-05-14 06:04-06:52",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 19
+        },
+        {
+          "scene_id": "R6_S36",
+          "time": "1882-05-14 08:32-08:48",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 08:32-08:48",
+          "scene_time": "1882-05-14 08:32-08:58",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 20
+        },
+        {
+          "scene_id": "R6_S37",
+          "time": "1882-05-14 08:48-09:26",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 08:48-09:26",
+          "scene_time": "1882-05-14 08:48-09:26",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 21
+        },
+        {
+          "scene_id": "R6_S38",
+          "time": "1882-05-14 09:26-09:32",
+          "time_source": "timeline",
+          "timeline_time": "1882-05-14 09:26-09:32",
+          "scene_time": "1882-05-14 09:26-09:32",
+          "placed_by": "timeline",
+          "script_next_scene_id": null,
+          "on_timeline": true,
+          "position": 22
+        }
+      ],
+      "links": [
+        {
+          "from": "R6_S03",
+          "to": "R6_S04",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S04",
+          "to": "R6_S06",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S06",
+          "to": "R6_S07",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S07",
+          "to": "R6_S08",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S08",
+          "to": "R6_S09",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S09",
+          "to": "R6_S10",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S10",
+          "to": "R6_S11",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S11",
+          "to": "R6_S13",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S13",
+          "to": "R6_S14",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S14",
+          "to": "R6_S17",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S17",
+          "to": "R6_S18",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S18",
+          "to": "R6_S19",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S19",
+          "to": "R6_S21",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S21",
+          "to": "R6_S22",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S22",
+          "to": "R6_S24",
+          "basis": "timeline",
+          "script_next_scene_id": null,
+          "unconverted_timeline_scenes_between": [
+            "R6_S23"
+          ]
+        },
+        {
+          "from": "R6_S24",
+          "to": "R6_S27",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S27",
+          "to": "R6_S29",
+          "basis": "scene_file",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S29",
+          "to": "R6_S33",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S33",
+          "to": "R6_S36",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S36",
+          "to": "R6_S37",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        },
+        {
+          "from": "R6_S37",
+          "to": "R6_S38",
+          "basis": "timeline",
+          "script_next_scene_id": null
+        }
+      ],
+      "notes": [
+        "Route scenes are split across timeline lists. Play order follows start time. Timeline time is used when it includes a date; otherwise the converted scene time is used."
+      ],
+      "unconverted_on_timeline_sequence": [
+        "R6_S23",
+        "R6_S30",
+        "R6_S32"
+      ]
+    }
+  }
+}

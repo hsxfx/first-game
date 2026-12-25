@@ -1,0 +1,1565 @@
+{
+  "scene_id": "V03_S12",
+  "title": "幕间 B｜反锁的红封皮与半枚蜡印：克拉拉·雷斯垂德的真空反击",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_clara",
+  "entry_node_id": "V03_S12_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S12_N42：克拉拉于23:55封好深蓝蜡印密信收入暗袋，退出书房。",
+  "location_id": "LOC_lestrade_study",
+  "meta": {
+    "time": "1882年2月17日（星期五）23:10–23:55",
+    "location": "雷斯垂德府邸二楼书房与走廊（室内）",
+    "location_id": "LOC_lestrade_study",
+    "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1",
+    "cast": [
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S12_01",
+      "term": "黑漆座钟备用铁钥匙",
+      "category": "道具线索",
+      "unlock_node_id": "V03_S12_N08",
+      "short_def": "藏于雷斯垂德书房壁炉架黑漆座钟底座第三格后方的档案室备用铁钥匙。",
+      "protagonist_note": "早在他上回换锁时，我就把蜡模留在了手边，早已原样放回。他没见撬痕，只会把疑心往外泼。"
+    },
+    {
+      "tooltip_id": "TT_V03_S12_02",
+      "term": "克勒肯维尔夜巡空窗",
+      "category": "警政暗线",
+      "unlock_node_id": "V03_S12_N22",
+      "short_def": "因格雷格森私自签发码头调令，导致克勒肯维尔西口夜间少去一班巡警。",
+      "protagonist_note": "父女俩聊着家事，真正撕开口子的是那枚私章。这班空窗足够替她挡开耳目。"
+    },
+    {
+      "tooltip_id": "TT_V03_S12_03",
+      "term": "半枚蓝蜡印",
+      "category": "联络暗号",
+      "unlock_node_id": "V03_S12_N39",
+      "short_def": "以深蓝封蜡遮掩于普通商行账单之中，防红蜡惹眼与黑蜡晦气。",
+      "protagonist_note": "父亲嫌红封皮被换惹祸，我偏把最要紧的话封进这抹不起眼的蓝色里。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S12_N01",
+      "type": "narration",
+      "text": "二楼走廊的壁灯拧在低档，十一点十分的雾气顺着窗缝渗进木地板。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S12_N02"
+    },
+    {
+      "node_id": "V03_S12_N02",
+      "type": "action",
+      "text": "我端稳托盘停在橡木门外，轻叩两下门板。里头传来皮靴踩过地毯的闷响和铜搭扣磕碰桌沿的声音。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N03"
+    },
+    {
+      "node_id": "V03_S12_N03",
+      "type": "dialogue",
+      "text": "「谁啊？都过十一点了，还站在门外磨蹭什么。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N04"
+    },
+    {
+      "node_id": "V03_S12_N04",
+      "type": "dialogue",
+      "text": "「是我，父亲。厨房炉火还没封，我熬了半壶热姜茶，您刚从白厅那边冒雾回来，趁热喝两口暖暖身子吧。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N05"
+    },
+    {
+      "node_id": "V03_S12_N05",
+      "type": "action",
+      "text": "门锁从里头拧开，父亲解了一颗警服领扣，鬓角沾着湿雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N06"
+    },
+    {
+      "node_id": "V03_S12_N06",
+      "type": "dialogue",
+      "text": "「进来把门带上，别叫穿堂风吹灭桌灯。怎么还没歇着，账册对到这么晚？」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N07"
+    },
+    {
+      "node_id": "V03_S12_N07",
+      "type": "dialogue",
+      "text": "「菜肉铺子和煤行的单子早理清了。听见马车碾过石阶，怕您晚饭没吃踏实，才上来问一声。茶里放了老姜和陈蜜，不呛嗓子。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N08"
+    },
+    {
+      "node_id": "V03_S12_N08",
+      "type": "action",
+      "text": "我放下茶杯，扶正火漆棒，余光扫过壁炉架上的黑漆座钟。底座第三格木板合得严实。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N09"
+    },
+    {
+      "node_id": "V03_S12_N09",
+      "type": "dialogue",
+      "text": "「放那儿吧。局里这阵子乱成一锅粥，内务部换了两个主事，底下的文书连夜递条子，谁都想趁空当往上挪半级。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N10"
+    },
+    {
+      "node_id": "V03_S12_N10",
+      "type": "dialogue",
+      "text": "「父亲您别太操心，苏格兰场离了您哪儿转得动。您这副手套全湿透了，明早我叫人放到壁炉旁烘着。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N11"
+    },
+    {
+      "node_id": "V03_S12_N11",
+      "type": "dialogue",
+      "text": "「烘什么烘，明早天不亮我就要出门。克勒肯维尔那份红封皮旧档今晚又被人二次调包了！上回少的两页船期表还没查清，今儿连骑缝编号都拿警署的蓝黑墨水换成了上个月废纸。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N12"
+    },
+    {
+      "node_id": "V03_S12_N12",
+      "type": "thought",
+      "text": "二次调包。我替梅格塞进去的那页假账，本来只瞒着格雷格森，今晚竟有人抢先又动了一次手。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V03_S12_N13"
+    },
+    {
+      "node_id": "V03_S12_N13",
+      "type": "dialogue",
+      "text": "「天哪，苏格兰场二楼档案室不是整夜都有巡警守着吗？怎么会接连被人动两次手脚呢？会不会是值班书记拿混了旧箱子？」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N14"
+    },
+    {
+      "node_id": "V03_S12_N14",
+      "type": "dialogue",
+      "text": "「拿混？那份红封皮锁在东头铁柜里，外头挂着双簧老铜锁！全警署有钥匙的就三个人：局长一份、老书记一份，再就是我家里这把备用的。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N15"
+    },
+    {
+      "node_id": "V03_S12_N15",
+      "type": "dialogue",
+      "text": "「克拉拉，我问你一句实话。这两天我在局里宿夜，书房里有没有进过外人？或者谁动过壁炉架上那座黑漆座钟？」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N16"
+    },
+    {
+      "node_id": "V03_S12_N16",
+      "type": "thought",
+      "text": "他果然绕到底座第三格后那把备用铁钥匙上了。急着辩白只会惹他多想。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V03_S12_N17"
+    },
+    {
+      "node_id": "V03_S12_N17",
+      "type": "dialogue",
+      "text": "「父亲，您这样看着我，我倒真有些紧张了。那座钟是母亲生前留下的物件，平时除了我拿掸子扫灰，连新来的帮佣都不许碰呢。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N18"
+    },
+    {
+      "node_id": "V03_S12_N18",
+      "type": "dialogue",
+      "text": "「我没说你乱动。我就问这两天送煤的、跑腿的、或是哪个女伴坐在这儿等过人。上回你去取茶叶，白教堂那位凯恩小姐是不是也在客厅待过？」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N19"
+    },
+    {
+      "node_id": "V03_S12_N19",
+      "type": "dialogue",
+      "text": "「父亲怎么突然问起她？凯恩小姐那天压根没上过二楼，只在一楼偏厅把药膏和缎带交给我便走了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N20"
+    },
+    {
+      "node_id": "V03_S12_N20",
+      "type": "dialogue",
+      "text": "「我照规矩多问一嘴！局里那帮只会喝茶画押的文书全指望不上，眼下上头紧盯克勒肯维尔的旧账，我总得先把自家门口理干净。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1"
+    },
+    {
+      "node_id": "V03_S12_C1_A_1",
+      "type": "dialogue",
+      "text": "「哪有什么外人进来呀。倒是星期三早晨，厨房帮佣打扫窗台，拿着干布顺手抹了座钟底座，把边上的木插销碰松了点。我当时吓了一跳，替您原样按回去了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_A_2"
+    },
+    {
+      "node_id": "V03_S12_C1_A_2",
+      "type": "dialogue",
+      "text": "「笨手笨脚的东西！我早说过这间屋子的钟不准下人乱擦。回头扣她半周工钱，让她长点记性。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_A_3"
+    },
+    {
+      "node_id": "V03_S12_C1_A_3",
+      "type": "dialogue",
+      "text": "「父亲息怒，她到底是乡下来的姑娘，哪晓得您里头锁着要紧公物。不过您若实在不放心，不如明天去查查苏格兰场那边的钥匙登记簿？」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N21"
+    },
+    {
+      "node_id": "V03_S12_C1_B_1",
+      "type": "dialogue",
+      "text": "「凯恩小姐那天一直在楼下。倒是星期二下午，格雷格森警长派了个勤务兵来送巡区调令，在楼梯口站了足足一刻钟呢。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_B_2"
+    },
+    {
+      "node_id": "V03_S12_C1_B_2",
+      "type": "dialogue",
+      "text": "「格雷格森的勤务兵？他跑我家里送什么调令，局里办公室不能递吗！这小子手伸得越来越长，连我宅里的门都敢摸！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_B_3"
+    },
+    {
+      "node_id": "V03_S12_C1_B_3",
+      "type": "dialogue",
+      "text": "「我也奇怪呢，那兵丁走时还一个劲儿往二楼扶手那边瞄，问我书房是不是朝南。我怕多嘴，只说您不在家，他就急急忙忙走了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N21"
+    },
+    {
+      "node_id": "V03_S12_C1_C_1",
+      "type": "dialogue",
+      "text": "「父亲瞧，我这本家用账全用褐墨，凯恩小姐送货签单用的是东区粗炭墨。可您刚说红封皮的骑缝废纸，那是警署独有的蓝黑墨水吧？」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_C_2"
+    },
+    {
+      "node_id": "V03_S12_C1_C_2",
+      "type": "dialogue",
+      "text": "「嗯？蓝黑墨水……对了，那批墨水归总务房管着，上礼拜格雷格森还打条子领走两大瓶，说是要重抄克勒肯维尔的巡逻花名册！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_C1_C_3"
+    },
+    {
+      "node_id": "V03_S12_C1_C_3",
+      "type": "dialogue",
+      "text": "「这就巧了呀。家中书房哪有那样的公文墨水，真要查起来，恐怕还是警署自个儿的库房出漏子了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N21"
+    },
+    {
+      "node_id": "V03_S12_N21",
+      "type": "action",
+      "text": "父亲把茶杯墩在托碟上，茶水溅出几滴，慢慢洇进漆木桌面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N22"
+    },
+    {
+      "node_id": "V03_S12_N22",
+      "type": "dialogue",
+      "text": "「我说呢！克勒肯维尔西口那段夜巡，前天起就莫名少了一班人马。我问过值班表，上头盖的偏偏是格雷格森的私章，说是临时调去码头盯走私！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N23"
+    },
+    {
+      "node_id": "V03_S12_N23",
+      "type": "dialogue",
+      "text": "「西口夜巡空着一班，岂不是谁都能借着雾大绕进后街？父亲，您今晚还要赶回警署吗？局长要是问起责任，您总得先留份底稿。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N24"
+    },
+    {
+      "node_id": "V03_S12_N24",
+      "type": "dialogue",
+      "text": "「留底稿有什么用，内务部如今只看谁手脚快！今晚回来前走廊还传出风声，有人清点旧证物箱时翻出一枚三年前巡防队遗失的旧铜徽章，上头还带着陈血。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N25"
+    },
+    {
+      "node_id": "V03_S12_N25",
+      "type": "dialogue",
+      "text": "「沾过血的旧铜徽章？那是哪一年的失物，怎么会混进克勒肯维尔的柜子里？」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N26"
+    },
+    {
+      "node_id": "V03_S12_N26",
+      "type": "dialogue",
+      "text": "「谁知道呢！编号磨花了一半，看纹路像是三年前巡防队丢的。明早局里肯定要挨个盘查经手人，格雷格森要是拿这事发难，咱们谁都别想讨好！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N26B"
+    },
+    {
+      "node_id": "V03_S12_N26B",
+      "type": "dialogue",
+      "text": "「父亲，上个月德文郡那桩案子内务部才刚夸过您办得利落，局长难道不护着自己人吗？他总不能听格雷格森几句闲话就寒了老部下的心吧。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N26C"
+    },
+    {
+      "node_id": "V03_S12_N26C",
+      "type": "dialogue",
+      "text": "「护着？上头那几位爷眼里只有报纸头条和体面账本！真出了纰漏，谁把替罪羊先捆上去，谁的警长位子就稳一分。克勒肯维尔那班夜巡调令签得那么巧，明早头一件事我就去掀格雷格森的底！」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N26D"
+    },
+    {
+      "node_id": "V03_S12_N26D",
+      "type": "dialogue",
+      "text": "「您去掀他的底也好，免得咱们家里平白背黑锅。只是明早动身前，您先把那本值班抄本放进内袋里，路上雾重，别叫不长眼的勤务兵撞散了纸页。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N26E"
+    },
+    {
+      "node_id": "V03_S12_N26E",
+      "type": "dialogue",
+      "text": "「行了行了，我知道怎么护着公文。这回亏你提醒我别光盯着自家院门，明早我就去总务房查值班花名册。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N27"
+    },
+    {
+      "node_id": "V03_S12_N27",
+      "type": "dialogue",
+      "text": "「那您更该早点歇着，明早精神足了才好应对呢。茶温刚好，您趁热喝完靠在椅背上闭会儿眼，六点半我准时叫厨房备早点。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N28"
+    },
+    {
+      "node_id": "V03_S12_N28",
+      "type": "dialogue",
+      "text": "「唉，家里也就你省心。不像局里那帮庸才，领着高薪，出了事只知道往我头上推。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N29"
+    },
+    {
+      "node_id": "V03_S12_N29",
+      "type": "dialogue",
+      "text": "「您别动气，我顺手替您把案头那几叠废信收进抽屉，免得明早风一吹乱了顺序。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N30"
+    },
+    {
+      "node_id": "V03_S12_N30",
+      "type": "dialogue",
+      "text": "「随你吧，红封皮那只袋子别动，其余纸片叠齐就成。我连着两夜在署里熬班，眼皮早打架了，这杯热姜茶倒让我胃里暖和些。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N31"
+    },
+    {
+      "node_id": "V03_S12_N31",
+      "type": "dialogue",
+      "text": "「我替您把羊毛披毯拉到膝头上。格雷厄姆勋爵那边的回帖您放心，明早若送来了，我一定按家里的礼数回话。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N32"
+    },
+    {
+      "node_id": "V03_S12_N32",
+      "type": "dialogue",
+      "text": "「好，好。等局里这阵风头过去，我就把你那门亲事定下来，省得你整天闷在家里陪我发愁。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N33"
+    },
+    {
+      "node_id": "V03_S12_N33",
+      "type": "dialogue",
+      "text": "「全凭父亲做主。烛火我给您捻暗些，您快养养神吧。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N34"
+    },
+    {
+      "node_id": "V03_S12_N34",
+      "type": "thought",
+      "text": "那把备用铁钥匙拓完蜡模早已放回原处。他连着熬了两宿，又灌下热茶，眼下正打算拿我的亲事当体面谈资，我倒要瞧明早谁替他收拾这摊烂账。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V03_S12_N35"
+    },
+    {
+      "node_id": "V03_S12_N35",
+      "type": "action",
+      "text": "他揉着眉心打了个长哈欠，不到十分钟，扶手椅里便响起沉重匀称的鼾声，头往右肩偏去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N36"
+    },
+    {
+      "node_id": "V03_S12_N36",
+      "type": "narration",
+      "text": "书房壁灯只剩一豆昏黄，把红封皮公文袋的影子拉长在桌沿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S12_N37"
+    },
+    {
+      "node_id": "V03_S12_N37",
+      "type": "action",
+      "text": "我踮脚绕过书桌，取出袖袋里折好的信纸，就着烛焰烤干最后一行墨迹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N38"
+    },
+    {
+      "node_id": "V03_S12_N38",
+      "type": "dialogue",
+      "text": "「红封皮二次被换，克勒肯维尔西口空出一班，明早查旧徽章，别露面。」我借壁炉噼啪声压到气音，对着字条默核一遍。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N39"
+    },
+    {
+      "node_id": "V03_S12_N39",
+      "type": "thought",
+      "text": "她教我打蓝蜡时说过，红蜡招摇，黑蜡像丧信，深蓝混在商行账单里最不起眼。蜡滴得比上回还稳，边沿连一丝毛刺都没挂。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V03_S12_C2"
+    },
+    {
+      "node_id": "V03_S12_C2_A_1",
+      "type": "action",
+      "text": "我摸出磕缺一角的旧银印章按进温热蓝蜡，蜡面凝出利落的半圆缺口。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_C2_A_2"
+    },
+    {
+      "node_id": "V03_S12_C2_A_2",
+      "type": "dialogue",
+      "text": "「缺口朝左，平安。」我极轻地吐出六个字，把蜡印朝下压进暗袋。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N40"
+    },
+    {
+      "node_id": "V03_S12_C2_B_1",
+      "type": "action",
+      "text": "我把记牢的换岗空窗写在窄纸条上，折成细签塞进信封最里层。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_C2_B_2"
+    },
+    {
+      "node_id": "V03_S12_C2_B_2",
+      "type": "dialogue",
+      "text": "「西口空出那一班，够你绕路。」声线压得比炭火还低。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N40"
+    },
+    {
+      "node_id": "V03_S12_C2_C_1",
+      "type": "action",
+      "text": "我蘸上褐墨，在信封内折边缘飞快补上一行极细的小字，吹干封紧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_C2_C_2"
+    },
+    {
+      "node_id": "V03_S12_C2_C_2",
+      "type": "dialogue",
+      "text": "「别沾那枚旧铜徽章，明早退远些看。」我对着火光默念半句，吹干墨迹。",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N40"
+    },
+    {
+      "node_id": "V03_S12_N40",
+      "type": "action",
+      "text": "蓝蜡凉透，我反手拨稳书房暗门铜栓，把信封塞进围裙暗袋，将碎蜡扫入炉灰。居家未戴帽，松垂的鬓发被我顺手别到耳后，明早天亮前就把信压去侧门青花瓷盆底下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S12_N41"
+    },
+    {
+      "node_id": "V03_S12_N41",
+      "type": "dialogue",
+      "text": "「父亲，晚安。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S12_N42"
+    },
+    {
+      "node_id": "V03_S12_N42",
+      "type": "narration",
+      "text": "挂钟敲响十一点五十五分，父亲的鼾声仍沉，我吹熄书案烛火，扣紧暗袋轻步退出了走廊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S12_C1",
+      "prompt": "父亲的试探已经压到黑漆座钟旁边，我得用最温顺稳妥的话，把他的怀疑引出这间书房：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S12_C1_A",
+          "text": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_blame_housekeeper_dust",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_A_1",
+          "label": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。",
+          "source_text": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。"
+        },
+        {
+          "choice_id": "V03_S12_C1_B",
+          "text": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_cite_gregerson_visit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_B_1",
+          "label": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。",
+          "source_text": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。"
+        },
+        {
+          "choice_id": "V03_S12_C1_C",
+          "text": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_show_ledger_ink",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_C_1",
+          "label": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。",
+          "source_text": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。"
+        }
+      ],
+      "choice_group": "V03_S12_C1"
+    },
+    {
+      "node_id": "V03_S12_C2",
+      "prompt": "蓝蜡已经化开，封口前我还剩最后几息功夫，该在信里留下哪一道暗记？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S12_C2_A",
+          "text": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_seal_with_half_crest",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_A_1",
+          "label": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。",
+          "source_text": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。"
+        },
+        {
+          "choice_id": "V03_S12_C2_B",
+          "text": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_slip_patrol_schedule",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_B_1",
+          "label": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。",
+          "source_text": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。"
+        },
+        {
+          "choice_id": "V03_S12_C2_C",
+          "text": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_add_blood_badge_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_C_1",
+          "label": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。",
+          "source_text": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。"
+        }
+      ],
+      "choice_group": "V03_S12_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S12_N01",
+      "type": "narration",
+      "next_node_id": "V03_S12_N02",
+      "text": "二楼走廊的壁灯拧在低档，十一点十分的雾气顺着窗缝渗进木地板。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S12_N02",
+      "type": "action",
+      "next_node_id": "V03_S12_N03",
+      "text": "我端稳托盘停在橡木门外，轻叩两下门板。里头传来皮靴踩过地毯的闷响和铜搭扣磕碰桌沿的声音。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N04",
+      "text": "「谁啊？都过十一点了，还站在门外磨蹭什么。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N05",
+      "text": "「是我，父亲。厨房炉火还没封，我熬了半壶热姜茶，您刚从白厅那边冒雾回来，趁热喝两口暖暖身子吧。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N05",
+      "type": "action",
+      "next_node_id": "V03_S12_N06",
+      "text": "门锁从里头拧开，父亲解了一颗警服领扣，鬓角沾着湿雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N07",
+      "text": "「进来把门带上，别叫穿堂风吹灭桌灯。怎么还没歇着，账册对到这么晚？」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N08",
+      "text": "「菜肉铺子和煤行的单子早理清了。听见马车碾过石阶，怕您晚饭没吃踏实，才上来问一声。茶里放了老姜和陈蜜，不呛嗓子。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N08",
+      "type": "action",
+      "next_node_id": "V03_S12_N09",
+      "text": "我放下茶杯，扶正火漆棒，余光扫过壁炉架上的黑漆座钟。底座第三格木板合得严实。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N10",
+      "text": "「放那儿吧。局里这阵子乱成一锅粥，内务部换了两个主事，底下的文书连夜递条子，谁都想趁空当往上挪半级。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N11",
+      "text": "「父亲您别太操心，苏格兰场离了您哪儿转得动。您这副手套全湿透了，明早我叫人放到壁炉旁烘着。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N12",
+      "text": "「烘什么烘，明早天不亮我就要出门。克勒肯维尔那份红封皮旧档今晚又被人二次调包了！上回少的两页船期表还没查清，今儿连骑缝编号都拿警署的蓝黑墨水换成了上个月废纸。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N12",
+      "type": "thought",
+      "next_node_id": "V03_S12_N13",
+      "text": "二次调包。我替梅格塞进去的那页假账，本来只瞒着格雷格森，今晚竟有人抢先又动了一次手。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S12_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N14",
+      "text": "「天哪，苏格兰场二楼档案室不是整夜都有巡警守着吗？怎么会接连被人动两次手脚呢？会不会是值班书记拿混了旧箱子？」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N15",
+      "text": "「拿混？那份红封皮锁在东头铁柜里，外头挂着双簧老铜锁！全警署有钥匙的就三个人：局长一份、老书记一份，再就是我家里这把备用的。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N15",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N16",
+      "text": "「克拉拉，我问你一句实话。这两天我在局里宿夜，书房里有没有进过外人？或者谁动过壁炉架上那座黑漆座钟？」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N16",
+      "type": "thought",
+      "next_node_id": "V03_S12_N17",
+      "text": "他果然绕到底座第三格后那把备用铁钥匙上了。急着辩白只会惹他多想。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S12_N17",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N18",
+      "text": "「父亲，您这样看着我，我倒真有些紧张了。那座钟是母亲生前留下的物件，平时除了我拿掸子扫灰，连新来的帮佣都不许碰呢。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N18",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N19",
+      "text": "「我没说你乱动。我就问这两天送煤的、跑腿的、或是哪个女伴坐在这儿等过人。上回你去取茶叶，白教堂那位凯恩小姐是不是也在客厅待过？」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N20",
+      "text": "「父亲怎么突然问起她？凯恩小姐那天压根没上过二楼，只在一楼偏厅把药膏和缎带交给我便走了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1",
+      "text": "「我照规矩多问一嘴！局里那帮只会喝茶画押的文书全指望不上，眼下上头紧盯克勒肯维尔的旧账，我总得先把自家门口理干净。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1",
+      "type": "choice",
+      "prompt": "父亲的试探已经压到黑漆座钟旁边，我得用最温顺稳妥的话，把他的怀疑引出这间书房：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S12_C1_A",
+          "text": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_blame_housekeeper_dust",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_A_1",
+          "label": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。",
+          "source_text": "顺着说女佣擦钟上油时拨偏过底座木插销，绝不提任何来客。"
+        },
+        {
+          "choice_id": "V03_S12_C1_B",
+          "text": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_cite_gregerson_visit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_B_1",
+          "label": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。",
+          "source_text": "轻轻提起周二格雷格森的勤务兵送过巡区条子，在玄关等了一刻钟。"
+        },
+        {
+          "choice_id": "V03_S12_C1_C",
+          "text": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c1_show_ledger_ink",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C1_C_1",
+          "label": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。",
+          "source_text": "捧出家用账册指认褐墨，顺带点出蓝黑公文墨水最近只有外勤能领。"
+        }
+      ],
+      "choice_group": "V03_S12_C1"
+    },
+    {
+      "node_id": "V03_S12_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_A_2",
+      "text": "「哪有什么外人进来呀。倒是星期三早晨，厨房帮佣打扫窗台，拿着干布顺手抹了座钟底座，把边上的木插销碰松了点。我当时吓了一跳，替您原样按回去了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_A_3",
+      "text": "「笨手笨脚的东西！我早说过这间屋子的钟不准下人乱擦。回头扣她半周工钱，让她长点记性。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N21",
+      "text": "「父亲息怒，她到底是乡下来的姑娘，哪晓得您里头锁着要紧公物。不过您若实在不放心，不如明天去查查苏格兰场那边的钥匙登记簿？」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_B_2",
+      "text": "「凯恩小姐那天一直在楼下。倒是星期二下午，格雷格森警长派了个勤务兵来送巡区调令，在楼梯口站了足足一刻钟呢。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_B_3",
+      "text": "「格雷格森的勤务兵？他跑我家里送什么调令，局里办公室不能递吗！这小子手伸得越来越长，连我宅里的门都敢摸！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N21",
+      "text": "「我也奇怪呢，那兵丁走时还一个劲儿往二楼扶手那边瞄，问我书房是不是朝南。我怕多嘴，只说您不在家，他就急急忙忙走了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_C_2",
+      "text": "「父亲瞧，我这本家用账全用褐墨，凯恩小姐送货签单用的是东区粗炭墨。可您刚说红封皮的骑缝废纸，那是警署独有的蓝黑墨水吧？」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_C1_C_3",
+      "text": "「嗯？蓝黑墨水……对了，那批墨水归总务房管着，上礼拜格雷格森还打条子领走两大瓶，说是要重抄克勒肯维尔的巡逻花名册！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N21",
+      "text": "「这就巧了呀。家中书房哪有那样的公文墨水，真要查起来，恐怕还是警署自个儿的库房出漏子了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N21",
+      "type": "action",
+      "next_node_id": "V03_S12_N22",
+      "text": "父亲把茶杯墩在托碟上，茶水溅出几滴，慢慢洇进漆木桌面。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N23",
+      "text": "「我说呢！克勒肯维尔西口那段夜巡，前天起就莫名少了一班人马。我问过值班表，上头盖的偏偏是格雷格森的私章，说是临时调去码头盯走私！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N23",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N24",
+      "text": "「西口夜巡空着一班，岂不是谁都能借着雾大绕进后街？父亲，您今晚还要赶回警署吗？局长要是问起责任，您总得先留份底稿。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N25",
+      "text": "「留底稿有什么用，内务部如今只看谁手脚快！今晚回来前走廊还传出风声，有人清点旧证物箱时翻出一枚三年前巡防队遗失的旧铜徽章，上头还带着陈血。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N26",
+      "text": "「沾过血的旧铜徽章？那是哪一年的失物，怎么会混进克勒肯维尔的柜子里？」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N26",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N26B",
+      "text": "「谁知道呢！编号磨花了一半，看纹路像是三年前巡防队丢的。明早局里肯定要挨个盘查经手人，格雷格森要是拿这事发难，咱们谁都别想讨好！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N26B",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N26C",
+      "text": "「父亲，上个月德文郡那桩案子内务部才刚夸过您办得利落，局长难道不护着自己人吗？他总不能听格雷格森几句闲话就寒了老部下的心吧。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N26C",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N26D",
+      "text": "「护着？上头那几位爷眼里只有报纸头条和体面账本！真出了纰漏，谁把替罪羊先捆上去，谁的警长位子就稳一分。克勒肯维尔那班夜巡调令签得那么巧，明早头一件事我就去掀格雷格森的底！」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N26D",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N26E",
+      "text": "「您去掀他的底也好，免得咱们家里平白背黑锅。只是明早动身前，您先把那本值班抄本放进内袋里，路上雾重，别叫不长眼的勤务兵撞散了纸页。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N26E",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N27",
+      "text": "「行了行了，我知道怎么护着公文。这回亏你提醒我别光盯着自家院门，明早我就去总务房查值班花名册。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N27",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N28",
+      "text": "「那您更该早点歇着，明早精神足了才好应对呢。茶温刚好，您趁热喝完靠在椅背上闭会儿眼，六点半我准时叫厨房备早点。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N28",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N29",
+      "text": "「唉，家里也就你省心。不像局里那帮庸才，领着高薪，出了事只知道往我头上推。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N29",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N30",
+      "text": "「您别动气，我顺手替您把案头那几叠废信收进抽屉，免得明早风一吹乱了顺序。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N30",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N31",
+      "text": "「随你吧，红封皮那只袋子别动，其余纸片叠齐就成。我连着两夜在署里熬班，眼皮早打架了，这杯热姜茶倒让我胃里暖和些。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N31",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N32",
+      "text": "「我替您把羊毛披毯拉到膝头上。格雷厄姆勋爵那边的回帖您放心，明早若送来了，我一定按家里的礼数回话。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N33",
+      "text": "「好，好。等局里这阵风头过去，我就把你那门亲事定下来，省得你整天闷在家里陪我发愁。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N34",
+      "text": "「全凭父亲做主。烛火我给您捻暗些，您快养养神吧。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N34",
+      "type": "thought",
+      "next_node_id": "V03_S12_N35",
+      "text": "那把备用铁钥匙拓完蜡模早已放回原处。他连着熬了两宿，又灌下热茶，眼下正打算拿我的亲事当体面谈资，我倒要瞧明早谁替他收拾这摊烂账。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S12_N35",
+      "type": "action",
+      "next_node_id": "V03_S12_N36",
+      "text": "他揉着眉心打了个长哈欠，不到十分钟，扶手椅里便响起沉重匀称的鼾声，头往右肩偏去。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N36",
+      "type": "narration",
+      "next_node_id": "V03_S12_N37",
+      "text": "书房壁灯只剩一豆昏黄，把红封皮公文袋的影子拉长在桌沿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S12_N37",
+      "type": "action",
+      "next_node_id": "V03_S12_N38",
+      "text": "我踮脚绕过书桌，取出袖袋里折好的信纸，就着烛焰烤干最后一行墨迹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N38",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N39",
+      "text": "「红封皮二次被换，克勒肯维尔西口空出一班，明早查旧徽章，别露面。」我借壁炉噼啪声压到气音，对着字条默核一遍。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N39",
+      "type": "thought",
+      "next_node_id": "V03_S12_C2",
+      "text": "她教我打蓝蜡时说过，红蜡招摇，黑蜡像丧信，深蓝混在商行账单里最不起眼。蜡滴得比上回还稳，边沿连一丝毛刺都没挂。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S12_C2",
+      "type": "choice",
+      "prompt": "蓝蜡已经化开，封口前我还剩最后几息功夫，该在信里留下哪一道暗记？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S12_C2_A",
+          "text": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_seal_with_half_crest",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_A_1",
+          "label": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。",
+          "source_text": "用断了角的旧银印章压出半枚纹章，只让收信人一眼认出是我亲封。"
+        },
+        {
+          "choice_id": "V03_S12_C2_B",
+          "text": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_slip_patrol_schedule",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_B_1",
+          "label": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。",
+          "source_text": "将抄下的克勒肯维尔夜间换岗空窗条子夹进信封夹层，提前替她扫路。"
+        },
+        {
+          "choice_id": "V03_S12_C2_C",
+          "text": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s12_c2_add_blood_badge_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S12_C2_C_1",
+          "label": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。",
+          "source_text": "在折角内侧添一句小字，叮嘱她明早别碰带血迹的旧铜徽章。"
+        }
+      ],
+      "choice_group": "V03_S12_C2"
+    },
+    {
+      "node_id": "V03_S12_C2_A_1",
+      "type": "action",
+      "next_node_id": "V03_S12_C2_A_2",
+      "text": "我摸出磕缺一角的旧银印章按进温热蓝蜡，蜡面凝出利落的半圆缺口。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N40",
+      "text": "「缺口朝左，平安。」我极轻地吐出六个字，把蜡印朝下压进暗袋。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C2_B_1",
+      "type": "action",
+      "next_node_id": "V03_S12_C2_B_2",
+      "text": "我把记牢的换岗空窗写在窄纸条上，折成细签塞进信封最里层。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N40",
+      "text": "「西口空出那一班，够你绕路。」声线压得比炭火还低。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_C2_C_1",
+      "type": "action",
+      "next_node_id": "V03_S12_C2_C_2",
+      "text": "我蘸上褐墨，在信封内折边缘飞快补上一行极细的小字，吹干封紧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N40",
+      "text": "「别沾那枚旧铜徽章，明早退远些看。」我对着火光默念半句，吹干墨迹。",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N40",
+      "type": "action",
+      "next_node_id": "V03_S12_N41",
+      "text": "蓝蜡凉透，我反手拨稳书房暗门铜栓，把信封塞进围裙暗袋，将碎蜡扫入炉灰。居家未戴帽，松垂的鬓发被我顺手别到耳后，明早天亮前就把信压去侧门青花瓷盆底下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S12_N41",
+      "type": "dialogue",
+      "next_node_id": "V03_S12_N42",
+      "text": "「父亲，晚安。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S12_N42",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "挂钟敲响十一点五十五分，父亲的鼾声仍沉，我吹熄书案烛火，扣紧暗袋轻步退出了走廊。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

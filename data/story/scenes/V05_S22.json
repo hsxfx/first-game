@@ -1,0 +1,1527 @@
+{
+  "scene_id": "V05_S22",
+  "title": "幕间 B｜焦灰电报与空屋子弹：南岸旧仓的断尾秘审",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S22_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S22_N033：1882年5月8日10:10，南岸旧印务仓暗室炭盆火舌转弱。伊芙琳·万斯将最后一份伯尔斯通残册锁进铁匣或化作黑灰，塞巴斯蒂安·莫兰提着帆布长包推开临巷暗门跨入伦敦上午的湿雾，门扉合拢后脚步声迅速消失。",
+  "location_id": "loc_southbank_print_warehouse",
+  "meta": {
+    "time": "1882-05-08 09:15-10:10",
+    "location": "伦敦·南岸旧印务仓暗室（密闭室内）",
+    "location_id": "loc_southbank_print_warehouse",
+    "bg_asset_id": "BG_SOUTHBANK_WAREHOUSE_V1",
+    "cast": [
+      "char_npc_vance",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_southbank_embers",
+    "hat_state_log": {
+      "char_npc_vance": "密闭暗室内免帽，黑发盘成低髻，领口别磨徽旧铜针",
+      "char_moran": "脱旧呢帽搁于木箱上，粗呢猎装沾湿雾，指背翻动银币"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S22_01",
+      "term": "多佛黑金余账",
+      "category": "核心道具",
+      "unlock_node_id": "V05_S22_N008",
+      "short_def": "记录多佛西堤灯房转运压舱铅锭与苏黎世箱行备付匣费用的暗账明细，存在两箱铅锭的未平缺口。",
+      "protagonist_note": "莫兰返英后始终隐瞒灯房失窃一节，这笔亏空与那个红发姑娘在多佛的踪迹脱不开干系。"
+    },
+    {
+      "tooltip_id": "TT_V05_S22_02",
+      "term": "莱辛巴赫坠崖电报",
+      "category": "暗线线索",
+      "unlock_node_id": "V05_S22_N015",
+      "short_def": "五月八日清晨抵伦敦电报局并见报的瑞士急电，报称莱辛巴赫瀑布栈道发生坠崖，双方下落待查。",
+      "protagonist_note": "五月六日黎明教授尚在迈林根派我们分头返英清仓，莫兰却借这份官电顺水推舟称教授已死，显是在借死讯销账。"
+    },
+    {
+      "tooltip_id": "TT_V05_S22_03",
+      "term": "贝克街空屋气枪",
+      "category": "关键伏笔",
+      "unlock_node_id": "V05_S22_N023",
+      "short_def": "莫兰随身携带的特制无声大口径气枪，计划架设于贝克街二二一号B对面的空置联排屋二楼。",
+      "protagonist_note": "五月十日全面收网近在眼前，这支气枪既可能清除余党，也可能反过来把白厅的火力引向南岸残部。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S22_N001",
+      "type": "narration",
+      "text": "一八八二年五月八日，星期一，上午九点十五分。伦敦南岸旧印务仓暗室，木门从内侧插死了两道铁栓。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S22_N002"
+    },
+    {
+      "node_id": "V05_S22_N002",
+      "type": "action",
+      "text": "铁皮炭盆里烧着半册伯尔斯通旧档，纸灰卷起了暗红火边。我的帽子早搁在门后钩上，黑发盘成低髻，领口别着磨徽旧铜针，左手将黑金总册的边角重新对齐木桌纹路。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N003"
+    },
+    {
+      "node_id": "V05_S22_N003",
+      "type": "action",
+      "text": "木箱盖上搁着塞巴斯蒂安·莫兰的旧呢帽。他左肩还隐隐垫着绷带，周身裹着印度雪茄与枪油的呛味，一枚银币在指节间翻了个面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N004"
+    },
+    {
+      "node_id": "V05_S22_N004",
+      "type": "dialogue",
+      "text": "「炭火再旺些，万斯小姐。白厅那群猎狗正沿泰晤士南岸一户户搜查，留到明晚就是招祸的灰了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N005"
+    },
+    {
+      "node_id": "V05_S22_N005",
+      "type": "dialogue",
+      "text": "「火候我心里有数，上校。烧完了这叠伯尔斯通电报底稿，仓里就只剩最后三份货运的回执。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N006"
+    },
+    {
+      "node_id": "V05_S22_N006",
+      "type": "dialogue",
+      "text": "「别磨蹭了。苏格兰场把全面收网的日子提前到了五月十日，后天一早，这间印务仓就得变成一座空壳。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N007"
+    },
+    {
+      "node_id": "V05_S22_N007",
+      "type": "dialogue",
+      "text": "「清空仓房之前，账目得先平了。我们自瑞士分头返英，你绕道多佛回来，西堤灯房的移交回执在何处？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N008"
+    },
+    {
+      "node_id": "V05_S22_N008",
+      "type": "action",
+      "text": "我拔下领口那枚旧铜针，划开牛皮信封火漆，将多佛黑金余账的明细页摊平在炭火映亮的桌面上，逐行指过折算英镑的铅锭数目。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N009"
+    },
+    {
+      "node_id": "V05_S22_N009",
+      "type": "dialogue",
+      "text": "「五月二日夜里，多佛西堤灯房少报了两箱压舱铅锭，折合四百二十镑。同一批货单转进苏黎世箱行，又平白空出了三号备付匣的寄存费。这笔缺口是谁动的手？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N010"
+    },
+    {
+      "node_id": "V05_S22_N010",
+      "type": "action",
+      "text": "莫兰鼻腔发出一声短促冷嗤，指背上的银币停住，被他按进掌心。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N011"
+    },
+    {
+      "node_id": "V05_S22_N011",
+      "type": "dialogue",
+      "text": "「涨潮封舱的时候，散货漏记很常见。你要查清每一颗钉子，先去问加来港的海关老头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N012"
+    },
+    {
+      "node_id": "V05_S22_N012",
+      "type": "dialogue",
+      "text": "「加来港管不着苏黎世箱行的寄存印戳。教授发回来的巴塞尔对账回电里，同样没提西堤灯房那晚的事。上校，你到底瞒了什么？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N013"
+    },
+    {
+      "node_id": "V05_S22_N013",
+      "type": "dialogue",
+      "text": "「别拿查账的腔调审我，万斯小姐。今早电报与报纸都登了教授坠崖，账本烧成了灰照样能平。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N014"
+    },
+    {
+      "node_id": "V05_S22_N014",
+      "type": "thought",
+      "text": "（五月六日黎明在迈林根阁楼，教授明明活着派我们分头返英清仓。这份比邮船还晚一步抵伦敦的官电死讯，不过是教授放出的烟雾，莫兰却借它顺水推舟，眼神躲着灯房的缺口。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought",
+      "next_node_id": "V05_S22_N015"
+    },
+    {
+      "node_id": "V05_S22_N015",
+      "type": "dialogue",
+      "text": "「电报局七点半才抄出莱辛巴赫的官电。莫兰上校，你在迈林根亲眼见教授活着定下巴塞尔的局，如今反倒拿伦敦的假讣闻来搪塞多佛的账？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N016"
+    },
+    {
+      "node_id": "V05_S22_N016",
+      "type": "dialogue",
+      "text": "「山谷里变故多着呢！谁知道她去了巴塞尔之后又出了什么岔子？瀑布下头确实有人跌下去，大侦探的外套还挂在石头上，剩下的用不着我替你编报告。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N017"
+    },
+    {
+      "node_id": "V05_S22_N017",
+      "type": "dialogue",
+      "text": "「在我眼里，未经两头核实的死讯就是废纸。教授的命令一向清晰，账上少了两箱铅锭，我就得记清它流去了哪里。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N018"
+    },
+    {
+      "node_id": "V05_S22_N018",
+      "type": "dialogue",
+      "text": "「随你。把苏黎世那张补发副券盖章交给我，我趁今日雾重就去替教授把伦敦的尾事扫干净。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1"
+    },
+    {
+      "node_id": "V05_S22_C1_A1",
+      "type": "action",
+      "text": "我将苏黎世补发副券收回铁匣，咔哒扣上铜锁，钥匙攥紧在右手掌心。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C1_A2"
+    },
+    {
+      "node_id": "V05_S22_C1_A2",
+      "type": "dialogue",
+      "text": "「副券扣下。你把多佛西堤灯房的实话交代清楚，还有你到底见没见过那个红发姑娘，否则一个便士也别想从苏黎世提走。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_A3"
+    },
+    {
+      "node_id": "V05_S22_C1_A3",
+      "type": "dialogue",
+      "text": "「好吧，你比银行里的老账房还讨厌。西堤灯房那晚有人提前撬了封箱，穿灰斗篷的红发姑娘带走了半截账纸，人跑了，我没能拿住。我不想叫教授动身前分心，这才压了下来。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_A4"
+    },
+    {
+      "node_id": "V05_S22_C1_A4",
+      "type": "dialogue",
+      "text": "「瞒报比失窃更坏事。苏黎世副券留在我这里，等你把后续办完再谈。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N019"
+    },
+    {
+      "node_id": "V05_S22_C1_B1",
+      "type": "action",
+      "text": "我蘸了半笔黑墨，在总册末尾补上一行「多佛风浪损毁待核」，再把账册边角推齐桌面木纹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C1_B2"
+    },
+    {
+      "node_id": "V05_S22_C1_B2",
+      "type": "dialogue",
+      "text": "「四百二十镑暂入海运损耗死账。白厅眼线紧逼南岸，眼下没工夫为旧账吵翻。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_B3"
+    },
+    {
+      "node_id": "V05_S22_C1_B3",
+      "type": "dialogue",
+      "text": "「干脆。这才像话——等伦敦这批碍事的家伙收拾干净，亏空自然有人加倍补上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_B4"
+    },
+    {
+      "node_id": "V05_S22_C1_B4",
+      "type": "dialogue",
+      "text": "「死账只是暂挂。副券上我只签了一半字码，伦敦事了再补齐。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N019"
+    },
+    {
+      "node_id": "V05_S22_C1_C1",
+      "type": "action",
+      "text": "我抽出夹在总册里的多佛缺口副本，松手任它滑落炭盆。火苗窜高半尺，迅速卷黑了纸角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C1_C2"
+    },
+    {
+      "node_id": "V05_S22_C1_C2",
+      "type": "dialogue",
+      "text": "「副本烧了，我不拿旧账绊你。把你一路盯梢的真话告诉我，那个红发姑娘究竟去了哪儿？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_C3"
+    },
+    {
+      "node_id": "V05_S22_C1_C3",
+      "type": "dialogue",
+      "text": "「你够干脆。迈林根大雾里我也没见到福尔摩斯的尸首，可昨晚在多佛渡口外头，我手下确确实实瞧见那个红发姑娘搭夜船摸回伦敦南岸了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C1_C4"
+    },
+    {
+      "node_id": "V05_S22_C1_C4",
+      "type": "dialogue",
+      "text": "「没见到尸首，便不能按结案处置。记住你说过的每一个字。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N019"
+    },
+    {
+      "node_id": "V05_S22_N019",
+      "type": "narration",
+      "text": "窗板缝隙漏进一缕泰晤士河面的湿风，吹动了桌上灰白纸屑。墙角挂钟的指针滑过九点四十分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S22_N020"
+    },
+    {
+      "node_id": "V05_S22_N020",
+      "type": "action",
+      "text": "莫兰转身踢开脚边长条帆布包，扯出一段缠着浸油麂皮的无声气枪枪管，牵动左肩绷带皱了下眉，又摸出两枚铅弹排在木箱沿上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N021"
+    },
+    {
+      "node_id": "V05_S22_N021",
+      "type": "dialogue",
+      "text": "「账先搁着。我昨晚刚回伦敦就探明了贝克街对面那栋空屋，二楼百叶窗正对着二二一号B的客厅。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N022"
+    },
+    {
+      "node_id": "V05_S22_N022",
+      "type": "dialogue",
+      "text": "「你要在白厅全面收网前两天，公然在贝克街开枪？这违背了教授悄然撤走的规矩。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N023"
+    },
+    {
+      "node_id": "V05_S22_N023",
+      "type": "dialogue",
+      "text": "「无声气枪动静比打喷嚏还轻。要是夏洛蒂真在瀑布底下活了下来，她早晚会摸回客厅点灯。还有那个红发姑娘，留着她迟早把苏黎世的底细全掀给白厅。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N024"
+    },
+    {
+      "node_id": "V05_S22_N024",
+      "type": "dialogue",
+      "text": "「梅格·凯恩不好对付。三月白教堂后库的氯仿副册她就敢在骑缝动心思，瀑崖前她又拿走了铜匙拓本。你一个人进空屋，未必占得了上风。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N025"
+    },
+    {
+      "node_id": "V05_S22_N025",
+      "type": "dialogue",
+      "text": "「我在印度丛林里猎过孟加拉虎，一个药房里出来的姑娘，还能掀起什么风波？隔着一条马路，铅弹可不管她玩什么把戏。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N026"
+    },
+    {
+      "node_id": "V05_S22_N026",
+      "type": "thought",
+      "text": "（猎虎的脾气改不了。他越急着去空屋打这一枪，越说明他心底怕那个红发姑娘把多佛的窟窿捅穿。教授若在场，绝不会许他如此失控。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought",
+      "next_node_id": "V05_S22_N027"
+    },
+    {
+      "node_id": "V05_S22_N027",
+      "type": "dialogue",
+      "text": "「空屋的备用钥匙和南岸暗桩的撤离口令都在我手里，上校。没有我的字条，你连后巷的煤场门都进不去。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N028"
+    },
+    {
+      "node_id": "V05_S22_N028",
+      "type": "dialogue",
+      "text": "「给个准话吧，万斯小姐。你跟我一起断尾，还是放我进空屋替教授收最后一道账？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2"
+    },
+    {
+      "node_id": "V05_S22_C2_A1",
+      "type": "action",
+      "text": "我将那枚生锈的贝克街空屋钥匙压回铁匣底层，顺手抄起桌边最后半本伯尔斯通密码旧档投入炭盆。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C2_A2"
+    },
+    {
+      "node_id": "V05_S22_C2_A2",
+      "type": "dialogue",
+      "text": "「钥匙留在我这里。现在断尾，烧平核心旧档，所有暗桩在天黑前一律断开联络，暂避风头。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_A3"
+    },
+    {
+      "node_id": "V05_S22_C2_A3",
+      "type": "dialogue",
+      "text": "「你就这么怕苏格兰场？行，没钥匙我也找得到爬水管上二楼的法子，这一枪迟早得打响。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_A4"
+    },
+    {
+      "node_id": "V05_S22_C2_A4",
+      "type": "dialogue",
+      "text": "「你擅自开枪，南岸不会再替你付一便士善后钱。各自好自为之。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N029"
+    },
+    {
+      "node_id": "V05_S22_C2_B1",
+      "type": "action",
+      "text": "我取出空屋钥匙与一包备用铅弹油纸，借整理油纸的空当，用旧铜针尖在夹层背面划下三道从白厅旧密件里记下的斜十字反间暗记。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C2_B2"
+    },
+    {
+      "node_id": "V05_S22_C2_B2",
+      "type": "dialogue",
+      "text": "「钥匙和油纸拿去。空屋后窗的插销松了，进去之前自己查一遍，别惊动巡街警员。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_B3"
+    },
+    {
+      "node_id": "V05_S22_C2_B3",
+      "type": "dialogue",
+      "text": "「算你懂规矩。只要灯影一亮，我保证不给贝克街留下喘气的机会。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_B4"
+    },
+    {
+      "node_id": "V05_S22_C2_B4",
+      "type": "thought",
+      "text": "（暗记留在油纸夹层里。白厅若真在五月十日收网，他这一枪恰好能替南岸旧仓挡掉火力，也替教授算清瞒报的代价。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought",
+      "next_node_id": "V05_S22_N029"
+    },
+    {
+      "node_id": "V05_S22_C2_C1",
+      "type": "action",
+      "text": "我撕下一条窄白纸，飞快写下南岸外围暗桩的截留暗号，折好塞进莫兰大衣外袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_C2_C2"
+    },
+    {
+      "node_id": "V05_S22_C2_C2",
+      "type": "dialogue",
+      "text": "「先不进空屋。我派两名暗桩守住贝克街后巷口，只记进出人名，不开枪。苏黎世和维也纳的船期明早就要兑现。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_C3"
+    },
+    {
+      "node_id": "V05_S22_C2_C3",
+      "type": "dialogue",
+      "text": "「只盯不打？你打算放任那个红发姑娘继续添乱？行，我先去空屋看看地形；动不动手，我自己心里有数。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_C2_C4"
+    },
+    {
+      "node_id": "V05_S22_C2_C4",
+      "type": "dialogue",
+      "text": "「看地形可以。明早九点前没见到你发来的平安暗号，退路就按断尾方案销账。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N029"
+    },
+    {
+      "node_id": "V05_S22_N029",
+      "type": "narration",
+      "text": "上午十点零五分，炭盆里的火舌低了下去，最后一页焦纸塌成薄灰，暗室只剩木梁缝隙漏进的冷白光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S22_N030"
+    },
+    {
+      "node_id": "V05_S22_N030",
+      "type": "action",
+      "text": "莫兰拿起木箱上的旧呢帽扣在头上，帽檐压低半截眉眼，顺手扎紧装有气枪枪管的长条帆布包。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S22_N031"
+    },
+    {
+      "node_id": "V05_S22_N031",
+      "type": "dialogue",
+      "text": "「南岸这边交给你收尾。后巷若听见警哨，别管账本，直接走三号栈桥的驳船。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N032"
+    },
+    {
+      "node_id": "V05_S22_N032",
+      "type": "dialogue",
+      "text": "「不用你提醒。若你执意踏进贝克街对面那栋空屋，窗口对着马路，后果自己担着。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S22_N033"
+    },
+    {
+      "node_id": "V05_S22_N033",
+      "type": "action",
+      "text": "莫兰拉开临巷暗门铁栓，夹着帆布长包跨进伦敦上午的湿雾，门扉合拢后很快没了脚步声。我吹熄煤油灯，将旧铜针重新别回领口，抱起封好的铁匣走向仓后暗道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S22_C1",
+      "prompt": "多佛西堤灯房与苏黎世箱行的缺口摆在炭盆旁，莫兰含糊其辞并索要补发副券。面对这笔隐瞒，我该如何处置：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S22_C1_A",
+          "text": "扣留苏黎世补发副券，逼莫兰当场交代西堤灯房缺口与梅格的接触实情。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_withhold_zurich_voucher": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_A1",
+          "source_text": "扣留苏黎世补发副券，逼莫兰当场交代西堤灯房缺口与梅格的接触实情。"
+        },
+        {
+          "choice_id": "V05_S22_C1_B",
+          "text": "将四百二十镑记入海运损耗死账，先稳住南岸撤离次序不惊动外围耳目。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_writeoff_dover_gap": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_B1",
+          "source_text": "将四百二十镑记入海运损耗死账，先稳住南岸撤离次序不惊动外围耳目。"
+        },
+        {
+          "choice_id": "V05_S22_C1_C",
+          "text": "当面将缺口副本投入炭盆，以暂且搁置追究换莫兰吐露迈林根栈道实况。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_burn_gap_ledger": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_C1",
+          "source_text": "当面将缺口副本投入炭盆，以暂且搁置追究换莫兰吐露迈林根栈道实况。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S22_C2",
+      "prompt": "五月十日全面收网迫在眉睫，莫兰执意携气枪潜入贝克街对面空屋。此刻我的决断，将定下南岸旧仓与贝克街那栋空屋的收场：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S22_C2_A",
+          "text": "彻底断尾保住核心旧档：扣下贝克街空屋钥匙，将最后残册焚毁后全员悄然撤离伦敦。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_cut_tail_burn_core": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_A1",
+          "source_text": "彻底断尾保住核心旧档：扣下贝克街空屋钥匙，将最后残册焚毁后全员悄然撤离伦敦。"
+        },
+        {
+          "choice_id": "V05_S22_C2_B",
+          "text": "默许莫兰前往空屋架枪，趁交递铅弹油纸包时在夹层暗留给白厅的斜十字暗记。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_permit_airgun_plant_mark": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_B1",
+          "source_text": "默许莫兰前往空屋架枪，趁交递铅弹油纸包时在夹层暗留给白厅的斜十字暗记。"
+        },
+        {
+          "choice_id": "V05_S22_C2_C",
+          "text": "改派南岸外围暗桩截断贝克街后巷，暂缓架枪先保住苏黎世与维也纳退路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_redirect_alley_watch": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_C1",
+          "source_text": "改派南岸外围暗桩截断贝克街后巷，暂缓架枪先保住苏黎世与维也纳退路。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S22_N001",
+      "type": "narration",
+      "next_node_id": "V05_S22_N002",
+      "text": "一八八二年五月八日，星期一，上午九点十五分。伦敦南岸旧印务仓暗室，木门从内侧插死了两道铁栓。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S22_N002",
+      "type": "action",
+      "next_node_id": "V05_S22_N003",
+      "text": "铁皮炭盆里烧着半册伯尔斯通旧档，纸灰卷起了暗红火边。我的帽子早搁在门后钩上，黑发盘成低髻，领口别着磨徽旧铜针，左手将黑金总册的边角重新对齐木桌纹路。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N003",
+      "type": "action",
+      "next_node_id": "V05_S22_N004",
+      "text": "木箱盖上搁着塞巴斯蒂安·莫兰的旧呢帽。他左肩还隐隐垫着绷带，周身裹着印度雪茄与枪油的呛味，一枚银币在指节间翻了个面。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N004",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N005",
+      "text": "「炭火再旺些，万斯小姐。白厅那群猎狗正沿泰晤士南岸一户户搜查，留到明晚就是招祸的灰了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N006",
+      "text": "「火候我心里有数，上校。烧完了这叠伯尔斯通电报底稿，仓里就只剩最后三份货运的回执。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N007",
+      "text": "「别磨蹭了。苏格兰场把全面收网的日子提前到了五月十日，后天一早，这间印务仓就得变成一座空壳。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N008",
+      "text": "「清空仓房之前，账目得先平了。我们自瑞士分头返英，你绕道多佛回来，西堤灯房的移交回执在何处？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N008",
+      "type": "action",
+      "next_node_id": "V05_S22_N009",
+      "text": "我拔下领口那枚旧铜针，划开牛皮信封火漆，将多佛黑金余账的明细页摊平在炭火映亮的桌面上，逐行指过折算英镑的铅锭数目。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N010",
+      "text": "「五月二日夜里，多佛西堤灯房少报了两箱压舱铅锭，折合四百二十镑。同一批货单转进苏黎世箱行，又平白空出了三号备付匣的寄存费。这笔缺口是谁动的手？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N010",
+      "type": "action",
+      "next_node_id": "V05_S22_N011",
+      "text": "莫兰鼻腔发出一声短促冷嗤，指背上的银币停住，被他按进掌心。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N011",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N012",
+      "text": "「涨潮封舱的时候，散货漏记很常见。你要查清每一颗钉子，先去问加来港的海关老头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N013",
+      "text": "「加来港管不着苏黎世箱行的寄存印戳。教授发回来的巴塞尔对账回电里，同样没提西堤灯房那晚的事。上校，你到底瞒了什么？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N014",
+      "text": "「别拿查账的腔调审我，万斯小姐。今早电报与报纸都登了教授坠崖，账本烧成了灰照样能平。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N014",
+      "type": "thought",
+      "next_node_id": "V05_S22_N015",
+      "text": "（五月六日黎明在迈林根阁楼，教授明明活着派我们分头返英清仓。这份比邮船还晚一步抵伦敦的官电死讯，不过是教授放出的烟雾，莫兰却借它顺水推舟，眼神躲着灯房的缺口。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S22_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N016",
+      "text": "「电报局七点半才抄出莱辛巴赫的官电。莫兰上校，你在迈林根亲眼见教授活着定下巴塞尔的局，如今反倒拿伦敦的假讣闻来搪塞多佛的账？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N016",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N017",
+      "text": "「山谷里变故多着呢！谁知道她去了巴塞尔之后又出了什么岔子？瀑布下头确实有人跌下去，大侦探的外套还挂在石头上，剩下的用不着我替你编报告。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N017",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N018",
+      "text": "「在我眼里，未经两头核实的死讯就是废纸。教授的命令一向清晰，账上少了两箱铅锭，我就得记清它流去了哪里。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1",
+      "text": "「随你。把苏黎世那张补发副券盖章交给我，我趁今日雾重就去替教授把伦敦的尾事扫干净。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1",
+      "type": "choice",
+      "prompt": "多佛西堤灯房与苏黎世箱行的缺口摆在炭盆旁，莫兰含糊其辞并索要补发副券。面对这笔隐瞒，我该如何处置：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S22_C1_A",
+          "text": "扣留苏黎世补发副券，逼莫兰当场交代西堤灯房缺口与梅格的接触实情。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_withhold_zurich_voucher": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_A1",
+          "source_text": "扣留苏黎世补发副券，逼莫兰当场交代西堤灯房缺口与梅格的接触实情。"
+        },
+        {
+          "choice_id": "V05_S22_C1_B",
+          "text": "将四百二十镑记入海运损耗死账，先稳住南岸撤离次序不惊动外围耳目。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_writeoff_dover_gap": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_B1",
+          "source_text": "将四百二十镑记入海运损耗死账，先稳住南岸撤离次序不惊动外围耳目。"
+        },
+        {
+          "choice_id": "V05_S22_C1_C",
+          "text": "当面将缺口副本投入炭盆，以暂且搁置追究换莫兰吐露迈林根栈道实况。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c1_burn_gap_ledger": true
+            }
+          },
+          "next_node_id": "V05_S22_C1_C1",
+          "source_text": "当面将缺口副本投入炭盆，以暂且搁置追究换莫兰吐露迈林根栈道实况。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S22_C1_A1",
+      "type": "action",
+      "next_node_id": "V05_S22_C1_A2",
+      "text": "我将苏黎世补发副券收回铁匣，咔哒扣上铜锁，钥匙攥紧在右手掌心。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_A3",
+      "text": "「副券扣下。你把多佛西堤灯房的实话交代清楚，还有你到底见没见过那个红发姑娘，否则一个便士也别想从苏黎世提走。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_A4",
+      "text": "「好吧，你比银行里的老账房还讨厌。西堤灯房那晚有人提前撬了封箱，穿灰斗篷的红发姑娘带走了半截账纸，人跑了，我没能拿住。我不想叫教授动身前分心，这才压了下来。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N019",
+      "text": "「瞒报比失窃更坏事。苏黎世副券留在我这里，等你把后续办完再谈。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_B1",
+      "type": "action",
+      "next_node_id": "V05_S22_C1_B2",
+      "text": "我蘸了半笔黑墨，在总册末尾补上一行「多佛风浪损毁待核」，再把账册边角推齐桌面木纹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_B3",
+      "text": "「四百二十镑暂入海运损耗死账。白厅眼线紧逼南岸，眼下没工夫为旧账吵翻。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_B4",
+      "text": "「干脆。这才像话——等伦敦这批碍事的家伙收拾干净，亏空自然有人加倍补上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N019",
+      "text": "「死账只是暂挂。副券上我只签了一半字码，伦敦事了再补齐。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_C1",
+      "type": "action",
+      "next_node_id": "V05_S22_C1_C2",
+      "text": "我抽出夹在总册里的多佛缺口副本，松手任它滑落炭盆。火苗窜高半尺，迅速卷黑了纸角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_C3",
+      "text": "「副本烧了，我不拿旧账绊你。把你一路盯梢的真话告诉我，那个红发姑娘究竟去了哪儿？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C1_C4",
+      "text": "「你够干脆。迈林根大雾里我也没见到福尔摩斯的尸首，可昨晚在多佛渡口外头，我手下确确实实瞧见那个红发姑娘搭夜船摸回伦敦南岸了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N019",
+      "text": "「没见到尸首，便不能按结案处置。记住你说过的每一个字。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N019",
+      "type": "narration",
+      "next_node_id": "V05_S22_N020",
+      "text": "窗板缝隙漏进一缕泰晤士河面的湿风，吹动了桌上灰白纸屑。墙角挂钟的指针滑过九点四十分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S22_N020",
+      "type": "action",
+      "next_node_id": "V05_S22_N021",
+      "text": "莫兰转身踢开脚边长条帆布包，扯出一段缠着浸油麂皮的无声气枪枪管，牵动左肩绷带皱了下眉，又摸出两枚铅弹排在木箱沿上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N022",
+      "text": "「账先搁着。我昨晚刚回伦敦就探明了贝克街对面那栋空屋，二楼百叶窗正对着二二一号B的客厅。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N023",
+      "text": "「你要在白厅全面收网前两天，公然在贝克街开枪？这违背了教授悄然撤走的规矩。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N024",
+      "text": "「无声气枪动静比打喷嚏还轻。要是夏洛蒂真在瀑布底下活了下来，她早晚会摸回客厅点灯。还有那个红发姑娘，留着她迟早把苏黎世的底细全掀给白厅。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N024",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N025",
+      "text": "「梅格·凯恩不好对付。三月白教堂后库的氯仿副册她就敢在骑缝动心思，瀑崖前她又拿走了铜匙拓本。你一个人进空屋，未必占得了上风。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N026",
+      "text": "「我在印度丛林里猎过孟加拉虎，一个药房里出来的姑娘，还能掀起什么风波？隔着一条马路，铅弹可不管她玩什么把戏。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N026",
+      "type": "thought",
+      "next_node_id": "V05_S22_N027",
+      "text": "（猎虎的脾气改不了。他越急着去空屋打这一枪，越说明他心底怕那个红发姑娘把多佛的窟窿捅穿。教授若在场，绝不会许他如此失控。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S22_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N028",
+      "text": "「空屋的备用钥匙和南岸暗桩的撤离口令都在我手里，上校。没有我的字条，你连后巷的煤场门都进不去。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2",
+      "text": "「给个准话吧，万斯小姐。你跟我一起断尾，还是放我进空屋替教授收最后一道账？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2",
+      "type": "choice",
+      "prompt": "五月十日全面收网迫在眉睫，莫兰执意携气枪潜入贝克街对面空屋。此刻我的决断，将定下南岸旧仓与贝克街那栋空屋的收场：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S22_C2_A",
+          "text": "彻底断尾保住核心旧档：扣下贝克街空屋钥匙，将最后残册焚毁后全员悄然撤离伦敦。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_cut_tail_burn_core": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_A1",
+          "source_text": "彻底断尾保住核心旧档：扣下贝克街空屋钥匙，将最后残册焚毁后全员悄然撤离伦敦。"
+        },
+        {
+          "choice_id": "V05_S22_C2_B",
+          "text": "默许莫兰前往空屋架枪，趁交递铅弹油纸包时在夹层暗留给白厅的斜十字暗记。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_permit_airgun_plant_mark": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_B1",
+          "source_text": "默许莫兰前往空屋架枪，趁交递铅弹油纸包时在夹层暗留给白厅的斜十字暗记。"
+        },
+        {
+          "choice_id": "V05_S22_C2_C",
+          "text": "改派南岸外围暗桩截断贝克街后巷，暂缓架枪先保住苏黎世与维也纳退路。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s22_c2_redirect_alley_watch": true
+            }
+          },
+          "next_node_id": "V05_S22_C2_C1",
+          "source_text": "改派南岸外围暗桩截断贝克街后巷，暂缓架枪先保住苏黎世与维也纳退路。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S22_C2_A1",
+      "type": "action",
+      "next_node_id": "V05_S22_C2_A2",
+      "text": "我将那枚生锈的贝克街空屋钥匙压回铁匣底层，顺手抄起桌边最后半本伯尔斯通密码旧档投入炭盆。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_A3",
+      "text": "「钥匙留在我这里。现在断尾，烧平核心旧档，所有暗桩在天黑前一律断开联络，暂避风头。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_A4",
+      "text": "「你就这么怕苏格兰场？行，没钥匙我也找得到爬水管上二楼的法子，这一枪迟早得打响。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N029",
+      "text": "「你擅自开枪，南岸不会再替你付一便士善后钱。各自好自为之。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_B1",
+      "type": "action",
+      "next_node_id": "V05_S22_C2_B2",
+      "text": "我取出空屋钥匙与一包备用铅弹油纸，借整理油纸的空当，用旧铜针尖在夹层背面划下三道从白厅旧密件里记下的斜十字反间暗记。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_B3",
+      "text": "「钥匙和油纸拿去。空屋后窗的插销松了，进去之前自己查一遍，别惊动巡街警员。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_B4",
+      "text": "「算你懂规矩。只要灯影一亮，我保证不给贝克街留下喘气的机会。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_B4",
+      "type": "thought",
+      "next_node_id": "V05_S22_N029",
+      "text": "（暗记留在油纸夹层里。白厅若真在五月十日收网，他这一枪恰好能替南岸旧仓挡掉火力，也替教授算清瞒报的代价。）",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S22_C2_C1",
+      "type": "action",
+      "next_node_id": "V05_S22_C2_C2",
+      "text": "我撕下一条窄白纸，飞快写下南岸外围暗桩的截留暗号，折好塞进莫兰大衣外袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_C3",
+      "text": "「先不进空屋。我派两名暗桩守住贝克街后巷口，只记进出人名，不开枪。苏黎世和维也纳的船期明早就要兑现。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_C2_C4",
+      "text": "「只盯不打？你打算放任那个红发姑娘继续添乱？行，我先去空屋看看地形；动不动手，我自己心里有数。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N029",
+      "text": "「看地形可以。明早九点前没见到你发来的平安暗号，退路就按断尾方案销账。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N029",
+      "type": "narration",
+      "next_node_id": "V05_S22_N030",
+      "text": "上午十点零五分，炭盆里的火舌低了下去，最后一页焦纸塌成薄灰，暗室只剩木梁缝隙漏进的冷白光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S22_N030",
+      "type": "action",
+      "next_node_id": "V05_S22_N031",
+      "text": "莫兰拿起木箱上的旧呢帽扣在头上，帽檐压低半截眉眼，顺手扎紧装有气枪枪管的长条帆布包。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S22_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N032",
+      "text": "「南岸这边交给你收尾。后巷若听见警哨，别管账本，直接走三号栈桥的驳船。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N032",
+      "type": "dialogue",
+      "next_node_id": "V05_S22_N033",
+      "text": "「不用你提醒。若你执意踏进贝克街对面那栋空屋，窗口对着马路，后果自己担着。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S22_N033",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "莫兰拉开临巷暗门铁栓，夹着帆布长包跨进伦敦上午的湿雾，门扉合拢后很快没了脚步声。我吹熄煤油灯，将旧铜针重新别回领口，抱起封好的铁匣走向仓后暗道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

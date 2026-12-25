@@ -1,0 +1,1658 @@
+{
+  "scene_id": "V04_S23",
+  "title": "冷银怀表与瑞士暗匙：梅费尔温室的毒茶试探",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S23_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S23_N034：1882年4月20日17:05，梅格放下黑丝绒面纱退出花房，隔着黑羊皮手套摩挲掌心里记牢的那道第三齿槽磨痕轮廓，玻璃门在雨声里轻咔合拢。",
+  "location_id": "loc_mayfair_conservatory_tea",
+  "meta": {
+    "time": "1882-04-20 16:10-17:05",
+    "location": "梅费尔莫里亚蒂宅邸玻璃花房与茶室（室内）",
+    "location_id": "loc_mayfair_conservatory_tea",
+    "bg_asset_id": "BG_MAYFAIR_CONSERVATORY_TEA_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_charlotte"
+    ],
+    "bgm_id": "bgm_mayfair_conservatory_rain",
+    "hat_state_log": {
+      "char_mc": "戴黑丝绒面纱女帽，茶桌前微掀面纱仍压严暗赤铜长发，离开复放面纱；全程黑羊皮长手套严遮右腕旧疤",
+      "char_judith": "戴暗紫黑纱贵妇帽，捻暗银怀表搭扣，指尖微沾铁胆墨水",
+      "char_charlotte": "戴深灰猎鹿帽入室未摘，檐口滴雨，持马鞭与扁银烟丝盒"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S23_01",
+      "glossary_id": "GL_V04_BASEL_BRASS_KEY",
+      "term": "瑞士巴塞尔黄铜暗匙",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S23_N006",
+      "short_def": "莫里亚蒂茶盘上并排摆放的一对巴塞尔齿轮印记黄铜小匙，外形高度一致，其中一把第三道齿槽有磨损细痕，疑为瑞士专线暗锁钥匙。",
+      "protagonist_note": "一模一样的东西搁在茶盘里，通常有一把专为冤大头准备。"
+    },
+    {
+      "tooltip_id": "TT_V04_S23_02",
+      "glossary_id": "GL_V04_BITTER_ALMOND_TEA",
+      "term": "苦杏仁慢毒红茶",
+      "category": "毒理线索",
+      "unlock_node_id": "V04_S23_N007",
+      "short_def": "看似寻常的阿萨姆热红茶，茶烟里暗藏极淡苦杏仁气味与慢毒配伍，意在以试探方式施压入座者。",
+      "protagonist_note": "梅费尔请客从不白倒水，越香的茶盏越要离嘴远些。"
+    },
+    {
+      "tooltip_id": "TT_V04_S23_03",
+      "glossary_id": "GL_V04_SILVER_WATCH_CLASP",
+      "term": "暗银怀表搭扣",
+      "category": "人物标识",
+      "unlock_node_id": "V04_S23_N003",
+      "short_def": "朱迪丝·莫里亚蒂贴身佩戴的暗银怀表搭扣，内藏瑞士车厢表核对基准，也是她衡量谈判时间差与发车期限的惯用道具。",
+      "protagonist_note": "表盖每响一声，她心里那笔冷账又往前推了一格。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S23_N001",
+      "type": "narration",
+      "text": "春雨敲在梅费尔莫里亚蒂宅邸的玻璃花房拱顶上，噼啪作响。四月二十日星期四，下午四点十分，铁艺花架间浮动着湿羊齿草与冷茶的气味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S23_N002"
+    },
+    {
+      "node_id": "V04_S23_N002",
+      "type": "action",
+      "text": "我跨进门槛，指尖扶正黑丝绒面纱女帽。在藤桌前只掀开半幅面纱露出眉眼，暗赤铜长发仍压得严实。黑羊皮长手套紧裹腕骨，遮牢右腕内侧的旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N003"
+    },
+    {
+      "node_id": "V04_S23_N003",
+      "type": "action",
+      "text": "朱迪丝·莫里亚蒂坐在对面，暗紫黑纱贵妇帽压着眉梢。她右手食指沾了点极淡的铁胆墨迹，左手慢悠悠捻着暗银怀表的搭扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N004"
+    },
+    {
+      "node_id": "V04_S23_N004",
+      "type": "dialogue",
+      "text": "「帽檐湿透了。凯恩小姐从南岸一路赶来？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N005"
+    },
+    {
+      "node_id": "V04_S23_N005",
+      "type": "dialogue",
+      "text": "「夫人抬举。梅费尔的石板路干净，踩湿靴子不碍事，误了茶点才是我的过错。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N006"
+    },
+    {
+      "node_id": "V04_S23_N006",
+      "type": "dialogue",
+      "text": "「坐吧。阿萨姆红茶在炉上温了十五分钟，火候正好。桌角那两把瑞士巴塞尔的黄铜暗匙，样式一样，你不妨顺眼瞧瞧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N007"
+    },
+    {
+      "node_id": "V04_S23_N007",
+      "type": "action",
+      "text": "茶盘上摆了两盏飘着细白热雾的红茶，香气底下压着极淡的苦杏仁味。盘沿并排躺着两把黄铜小匙，柄身刻着同样的巴塞尔齿轮印。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N008"
+    },
+    {
+      "node_id": "V04_S23_N008",
+      "type": "thought",
+      "text": "（礼拜天夜里万斯才夜查了药房，四天后这壶茶就飘出苦杏仁味。她捻着表扣不紧不慢的，明摆着在称我的分量。两把匙子必有一真一假，碰错了走不出这扇门。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S23_N009"
+    },
+    {
+      "node_id": "V04_S23_N009",
+      "type": "dialogue",
+      "text": "「双胞胎似的，您也不怕我挑花眼？先说哪盏不烫嘴。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N010"
+    },
+    {
+      "node_id": "V04_S23_N010",
+      "type": "dialogue",
+      "text": "「只凭眼睛猜真假，难免出错。四月十四夜里帕廷顿少掉的七十分钟，还有南岸对不上的氯仿数额，总得有人端起来尝一口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N011"
+    },
+    {
+      "node_id": "V04_S23_N011",
+      "type": "action",
+      "text": "朱迪丝刚把左边的茶盏往我面前推近了些，铜框玻璃门外就响起急促的靴声。门扇被人一把推开，冷雨气一股脑灌进花房，羊齿草叶跟着晃了两下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N012"
+    },
+    {
+      "node_id": "V04_S23_N012",
+      "type": "action",
+      "text": "夏洛蒂·福尔摩斯大步闯进来，深灰猎鹿帽檐直滴水珠，靴底裹着湿透的帕廷顿硬煤灰。她嘴唇发干，握着马鞭的手背青筋绷紧，拇指烦躁地磕了下扁银烟丝盒，径直逼近茶桌两步。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N013"
+    },
+    {
+      "node_id": "V04_S23_N013",
+      "type": "dialogue",
+      "text": "「别倒了。帕廷顿的硬煤灰一路从门缝引我到这儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N014"
+    },
+    {
+      "node_id": "V04_S23_N014",
+      "type": "dialogue",
+      "text": "「不递拜帖，连帽子也不摘？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N015"
+    },
+    {
+      "node_id": "V04_S23_N015",
+      "type": "dialogue",
+      "text": "「免了。」夏洛蒂站定在桌边，冷眼扫过杯沿热雾，又俯下身瞥见匙柄上的齿轮印，「苦杏仁气味这么冲，旁边还搁着巴塞尔齿轮印的黄铜匙。凯恩，你也在这儿？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N016"
+    },
+    {
+      "node_id": "V04_S23_N016",
+      "type": "thought",
+      "text": "（糟了，她眼眶青黑，指节磕烟丝盒的节奏全乱了，七分溶液戒断正熬着她。那双冷眼刚刮过我的黑羊皮手套，再慢半拍，这桌底细就全露馅了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S23_N017"
+    },
+    {
+      "node_id": "V04_S23_N017",
+      "type": "dialogue",
+      "text": "「替东区裁缝送几码黑纱边料，顺道讨口热茶暖手。您淋成这样，华生医生回头又要皱眉了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N018"
+    },
+    {
+      "node_id": "V04_S23_N018",
+      "type": "dialogue",
+      "text": "「少提华生。你左手扶杯沿挺稳，右手怎么一直压在膝盖边上？还有这两把匙子，跟贝克街丢的残页什么关系？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N018B"
+    },
+    {
+      "node_id": "V04_S23_N018B",
+      "type": "dialogue",
+      "text": "「查客人的手，不是梅费尔的规矩。真想问，坐下喝一口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N018C"
+    },
+    {
+      "node_id": "V04_S23_N018C",
+      "type": "dialogue",
+      "text": "「两位别顶着话锋，站着说话腿酸，这壶茶也快凉透了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1"
+    },
+    {
+      "node_id": "V04_S23_C1_A1",
+      "type": "action",
+      "text": "我起身递银匙，手肘顺势碰翻白瓷方糖罐。十几粒方糖蹦进茶盘，几颗滚到夏洛蒂沾满煤灰的靴尖边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C1_A2"
+    },
+    {
+      "node_id": "V04_S23_C1_A2",
+      "type": "dialogue",
+      "text": "「手滑了，这皮手套抓不稳瓷罐。别动，我替夫人把湿糖块捡出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_A3"
+    },
+    {
+      "node_id": "V04_S23_C1_A3",
+      "type": "dialogue",
+      "text": "「无妨。甜腻了反倒压住苦味。福尔摩斯小姐低头看看，糖粒上是不是沾了西区货场的煤灰？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_A4"
+    },
+    {
+      "node_id": "V04_S23_C1_A4",
+      "type": "dialogue",
+      "text": "「慌什么，不过打翻个糖罐。凯恩，你这一下倒碰得巧，正好把她推到你面前的那盏茶拨开了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N019"
+    },
+    {
+      "node_id": "V04_S23_C1_B1",
+      "type": "dialogue",
+      "text": "「两位先别盯着我的手。瞧左边杯沿，好大一道蓝黑墨痕，是夫人核货单忘了洗手？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_B2"
+    },
+    {
+      "node_id": "V04_S23_C1_B2",
+      "type": "action",
+      "text": "朱迪丝低头瞥了眼食指，慢条斯理地拿起白亚麻手帕轻沾指尖，连眉梢也没抬。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C1_B3"
+    },
+    {
+      "node_id": "V04_S23_C1_B3",
+      "type": "dialogue",
+      "text": "「眼力不错。今早核对巴塞尔货运清单沾了些铁胆墨。福尔摩斯小姐袖里那卷纸，墨味散干了么？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_B4"
+    },
+    {
+      "node_id": "V04_S23_C1_B4",
+      "type": "dialogue",
+      "text": "「铁胆墨混明矾，改时刻最方便。夫人连杯沿印子都不遮掩。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N019"
+    },
+    {
+      "node_id": "V04_S23_C1_C1",
+      "type": "action",
+      "text": "我拎起银茶壶，把滚水倾进两只茶盏。浓白水汽腾空而起，隔开对面两道紧咬的视线。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C1_C2"
+    },
+    {
+      "node_id": "V04_S23_C1_C2",
+      "type": "dialogue",
+      "text": "「外头冷，茶凉了伤胃。两位先闻口热气醒醒神。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_C3"
+    },
+    {
+      "node_id": "V04_S23_C1_C3",
+      "type": "dialogue",
+      "text": "「拿开！这股苦杏仁味直冲鼻腔。生怕我闻不清里头兑了什么？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C1_C4"
+    },
+    {
+      "node_id": "V04_S23_C1_C4",
+      "type": "dialogue",
+      "text": "「热汽最逼陈香。福尔摩斯小姐受不住，往花架后退一步。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N019"
+    },
+    {
+      "node_id": "V04_S23_N019",
+      "type": "narration",
+      "text": "顶棚上的雨点密了不少。墙角铸铁挂钟指向四点三十五分，瓷盘边的两把钥匙在湿光里泛着冷色。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S23_N020"
+    },
+    {
+      "node_id": "V04_S23_N020",
+      "type": "action",
+      "text": "夏洛蒂指尖轻颤了一瞬，压住马鞭，从怀里摸出一块压扁的帕廷顿铅封碎角，啪地拍在玻璃桌面上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N021"
+    },
+    {
+      "node_id": "V04_S23_N021",
+      "type": "dialogue",
+      "text": "「少绕茶话。四月十四夜北侧货运线少了七十分钟，压痕与这枚铅封一致。多佛电报副联还缺十二小时，总不是耗子啃的？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N022"
+    },
+    {
+      "node_id": "V04_S23_N022",
+      "type": "dialogue",
+      "text": "「耗子啃不动铅。车厢调派按时刻表走，下周多佛那趟夜车照旧发往巴塞尔。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N023"
+    },
+    {
+      "node_id": "V04_S23_N023",
+      "type": "action",
+      "text": "朱迪丝轻叩怀表搭扣，表盖弹出一声清响。她没看铅封，反而把表盘转向夏洛蒂。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N024"
+    },
+    {
+      "node_id": "V04_S23_N024",
+      "type": "dialogue",
+      "text": "「差一步，全盘皆输。你只顾盯北侧车皮，却没核清楚瑞士专线几时停靠迈林根。早一天与晚一天，价码差得远。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N025"
+    },
+    {
+      "node_id": "V04_S23_N025",
+      "type": "dialogue",
+      "text": "夏洛蒂把马鞭柄攥紧，掌背青筋跳了一下，停顿了半息才抬眼：「迈林根，莱辛巴赫。你倒是大方，提前报出坟地。可惜我的马鞭不挑日子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N025B"
+    },
+    {
+      "node_id": "V04_S23_N025B",
+      "type": "dialogue",
+      "text": "「马鞭打不穿时刻表。想去吹山风，大可顺着巴塞尔那班夜车找。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N026"
+    },
+    {
+      "node_id": "V04_S23_N026",
+      "type": "thought",
+      "text": "（就是现在。她们俩眼神全钉在怀表与铅封上，没余光顾着桌角。两把钥匙就滑在瓷碟边，只剩十秒空档。刚才茶盏推过来时挨着左边那把，底下的齿槽应该还留着细磨痕。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S23_C2"
+    },
+    {
+      "node_id": "V04_S23_C2_A1",
+      "type": "action",
+      "text": "我假作收拢湿餐巾，隔着黑羊皮手套擦过瓷碟边缘。右边那把冷硬平滑，左边那把刚贴过热茶杯底，第三道齿槽带着一道细磨痕。拇指一扣，真钥匙滑进左袖暗袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C2_A2"
+    },
+    {
+      "node_id": "V04_S23_C2_A2",
+      "type": "dialogue",
+      "text": "「茶水漫到表链上了，我顺手擦干。银链锈了可惜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C2_A3"
+    },
+    {
+      "node_id": "V04_S23_C2_A3",
+      "type": "dialogue",
+      "text": "「有劳。就怕有人拿假钥匙去敲瑞士铁匣子，白跑一趟。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C2_A4"
+    },
+    {
+      "node_id": "V04_S23_C2_A4",
+      "type": "dialogue",
+      "text": "「手脚挺利索。小心把脏东西塞进袖口，墨渍洗不掉。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N027"
+    },
+    {
+      "node_id": "V04_S23_C2_B1",
+      "type": "action",
+      "text": "我假装躲开热汽往后退了半步，袖角带过桌沿。那把平滑的假钥匙滚落瓷砖，贴着夏洛蒂靴跟停住。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C2_B2"
+    },
+    {
+      "node_id": "V04_S23_C2_B2",
+      "type": "action",
+      "text": "夏洛蒂眼风一扫，俯身用马鞭梢挑起假钥匙，塞进大衣内袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C2_B3"
+    },
+    {
+      "node_id": "V04_S23_C2_B3",
+      "type": "dialogue",
+      "text": "「挺轻便。谢了，我回去比比能开哪节车厢。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C2_B4"
+    },
+    {
+      "node_id": "V04_S23_C2_B4",
+      "type": "dialogue",
+      "text": "「留作纪念吧。梅费尔不缺仿品，别拿它去敲真锁眼。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N027"
+    },
+    {
+      "node_id": "V04_S23_C2_C1",
+      "type": "action",
+      "text": "我没躲没藏，当着两个人的面，把两把钥匙齐齐推回朱迪丝怀表旁。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_C2_C2"
+    },
+    {
+      "node_id": "V04_S23_C2_C2",
+      "type": "dialogue",
+      "text": "「这么金贵的小东西搁桌角太悬。掉地上又得赖我这个跑腿的，夫人自己收好。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C2_C3"
+    },
+    {
+      "node_id": "V04_S23_C2_C3",
+      "type": "dialogue",
+      "text": "「难得守规矩。不该碰的不伸手，伦敦城里少见。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_C2_C4"
+    },
+    {
+      "node_id": "V04_S23_C2_C4",
+      "type": "dialogue",
+      "text": "「撇得真快。全推回庄家手边，越学越精了，凯恩。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N027"
+    },
+    {
+      "node_id": "V04_S23_N027",
+      "type": "narration",
+      "text": "挂钟走过四点五十五分。花房里的雾气渐渐散了，冷茶表面结出一层发暗的薄油。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S23_N028"
+    },
+    {
+      "node_id": "V04_S23_N028",
+      "type": "dialogue",
+      "text": "「茶凉了。二位慢走。下周发往巴塞尔的车厢表不等谁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N029"
+    },
+    {
+      "node_id": "V04_S23_N029",
+      "type": "dialogue",
+      "text": "「不必劳神。这壶茶与帕廷顿的铅封，莱辛巴赫见。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N030"
+    },
+    {
+      "node_id": "V04_S23_N030",
+      "type": "action",
+      "text": "夏洛蒂收起烟丝盒，马鞭在门框上轻磕一下，头也不回地跨进雨幕。朱迪丝坐在藤椅里，慢吞吞合上表盖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S23_N031"
+    },
+    {
+      "node_id": "V04_S23_N031",
+      "type": "dialogue",
+      "text": "「凯恩。回白教堂路滑，手套戴严实些。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N032"
+    },
+    {
+      "node_id": "V04_S23_N032",
+      "type": "dialogue",
+      "text": "「破手套挡风而已。谢了夫人的茶，告辞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S23_N033"
+    },
+    {
+      "node_id": "V04_S23_N033",
+      "type": "thought",
+      "text": "（她最后直呼我的姓，连白教堂都点破了，摆明已经查到了门缝边。不管那把钥匙此刻落进谁袋里，第三道齿槽的磨痕我都刻牢了。天黑以前，得先把这处暗门摸透。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S23_N034"
+    },
+    {
+      "node_id": "V04_S23_N034",
+      "type": "narration",
+      "text": "五点零五分，我放下黑丝绒面纱遮严眉眼，退出花房。黑羊皮手套里的指尖轻抵掌心，回味着方才记牢的那道细磨痕。身后铜框玻璃门轻咔合拢，春雨拍打着走廊石砖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S23_C1",
+      "prompt": "夏洛蒂的目光扫过我的黑羊皮手套和朱迪丝的茶盘，双方视线撞在一起。我得立刻搅乱这道对视：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S23_C1_A",
+          "text": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_spill_sugar_bowl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_A1",
+          "label": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。",
+          "source_text": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。"
+        },
+        {
+          "choice_id": "V04_S23_C1_B",
+          "text": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_point_gall_ink",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_B1",
+          "label": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。",
+          "source_text": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。"
+        },
+        {
+          "choice_id": "V04_S23_C1_C",
+          "text": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_pour_bitter_tea",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_C1",
+          "label": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。",
+          "source_text": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。"
+        }
+      ],
+      "choice_group": "V04_S23_C1"
+    },
+    {
+      "node_id": "V04_S23_C2",
+      "prompt": "趁着「瑞士车厢表」与「帕廷顿铅封」咬死的十秒空档，两把黄铜暗匙滑在桌角瓷碟边。我怎么下手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S23_C2_A",
+          "text": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_swap_true_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_A1",
+          "label": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。",
+          "source_text": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。"
+        },
+        {
+          "choice_id": "V04_S23_C2_B",
+          "text": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_slide_fake_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_B1",
+          "label": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。",
+          "source_text": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。"
+        },
+        {
+          "choice_id": "V04_S23_C2_C",
+          "text": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_return_both_keys",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_C1",
+          "label": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。",
+          "source_text": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。"
+        }
+      ],
+      "choice_group": "V04_S23_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S23_N001",
+      "type": "narration",
+      "next_node_id": "V04_S23_N002",
+      "text": "春雨敲在梅费尔莫里亚蒂宅邸的玻璃花房拱顶上，噼啪作响。四月二十日星期四，下午四点十分，铁艺花架间浮动着湿羊齿草与冷茶的气味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S23_N002",
+      "type": "action",
+      "next_node_id": "V04_S23_N003",
+      "text": "我跨进门槛，指尖扶正黑丝绒面纱女帽。在藤桌前只掀开半幅面纱露出眉眼，暗赤铜长发仍压得严实。黑羊皮长手套紧裹腕骨，遮牢右腕内侧的旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N003",
+      "type": "action",
+      "next_node_id": "V04_S23_N004",
+      "text": "朱迪丝·莫里亚蒂坐在对面，暗紫黑纱贵妇帽压着眉梢。她右手食指沾了点极淡的铁胆墨迹，左手慢悠悠捻着暗银怀表的搭扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N005",
+      "text": "「帽檐湿透了。凯恩小姐从南岸一路赶来？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N006",
+      "text": "「夫人抬举。梅费尔的石板路干净，踩湿靴子不碍事，误了茶点才是我的过错。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N007",
+      "text": "「坐吧。阿萨姆红茶在炉上温了十五分钟，火候正好。桌角那两把瑞士巴塞尔的黄铜暗匙，样式一样，你不妨顺眼瞧瞧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N007",
+      "type": "action",
+      "next_node_id": "V04_S23_N008",
+      "text": "茶盘上摆了两盏飘着细白热雾的红茶，香气底下压着极淡的苦杏仁味。盘沿并排躺着两把黄铜小匙，柄身刻着同样的巴塞尔齿轮印。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N008",
+      "type": "thought",
+      "next_node_id": "V04_S23_N009",
+      "text": "（礼拜天夜里万斯才夜查了药房，四天后这壶茶就飘出苦杏仁味。她捻着表扣不紧不慢的，明摆着在称我的分量。两把匙子必有一真一假，碰错了走不出这扇门。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S23_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N010",
+      "text": "「双胞胎似的，您也不怕我挑花眼？先说哪盏不烫嘴。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N011",
+      "text": "「只凭眼睛猜真假，难免出错。四月十四夜里帕廷顿少掉的七十分钟，还有南岸对不上的氯仿数额，总得有人端起来尝一口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N011",
+      "type": "action",
+      "next_node_id": "V04_S23_N012",
+      "text": "朱迪丝刚把左边的茶盏往我面前推近了些，铜框玻璃门外就响起急促的靴声。门扇被人一把推开，冷雨气一股脑灌进花房，羊齿草叶跟着晃了两下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N012",
+      "type": "action",
+      "next_node_id": "V04_S23_N013",
+      "text": "夏洛蒂·福尔摩斯大步闯进来，深灰猎鹿帽檐直滴水珠，靴底裹着湿透的帕廷顿硬煤灰。她嘴唇发干，握着马鞭的手背青筋绷紧，拇指烦躁地磕了下扁银烟丝盒，径直逼近茶桌两步。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N014",
+      "text": "「别倒了。帕廷顿的硬煤灰一路从门缝引我到这儿。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N015",
+      "text": "「不递拜帖，连帽子也不摘？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N016",
+      "text": "「免了。」夏洛蒂站定在桌边，冷眼扫过杯沿热雾，又俯下身瞥见匙柄上的齿轮印，「苦杏仁气味这么冲，旁边还搁着巴塞尔齿轮印的黄铜匙。凯恩，你也在这儿？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N016",
+      "type": "thought",
+      "next_node_id": "V04_S23_N017",
+      "text": "（糟了，她眼眶青黑，指节磕烟丝盒的节奏全乱了，七分溶液戒断正熬着她。那双冷眼刚刮过我的黑羊皮手套，再慢半拍，这桌底细就全露馅了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S23_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N018",
+      "text": "「替东区裁缝送几码黑纱边料，顺道讨口热茶暖手。您淋成这样，华生医生回头又要皱眉了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N018B",
+      "text": "「少提华生。你左手扶杯沿挺稳，右手怎么一直压在膝盖边上？还有这两把匙子，跟贝克街丢的残页什么关系？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N018B",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N018C",
+      "text": "「查客人的手，不是梅费尔的规矩。真想问，坐下喝一口。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N018C",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1",
+      "text": "「两位别顶着话锋，站着说话腿酸，这壶茶也快凉透了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂的目光扫过我的黑羊皮手套和朱迪丝的茶盘，双方视线撞在一起。我得立刻搅乱这道对视：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S23_C1_A",
+          "text": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_spill_sugar_bowl",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_A1",
+          "label": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。",
+          "source_text": "借递茶匙失手打翻方糖罐：让糖块滚进茶盘与煤灰里，趁乱挪开茶盏。"
+        },
+        {
+          "choice_id": "V04_S23_C1_B",
+          "text": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_point_gall_ink",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_B1",
+          "label": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。",
+          "source_text": "笑着指出茶盏边缘的铁胆墨水污渍：把话头引向朱迪丝刚核过的账册。"
+        },
+        {
+          "choice_id": "V04_S23_C1_C",
+          "text": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c1_pour_bitter_tea",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C1_C1",
+          "label": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。",
+          "source_text": "抢先替两人重新斟满滚茶：借升腾的水汽挡住视线，逼夏洛蒂闻清茶烟。"
+        }
+      ],
+      "choice_group": "V04_S23_C1"
+    },
+    {
+      "node_id": "V04_S23_C1_A1",
+      "type": "action",
+      "next_node_id": "V04_S23_C1_A2",
+      "text": "我起身递银匙，手肘顺势碰翻白瓷方糖罐。十几粒方糖蹦进茶盘，几颗滚到夏洛蒂沾满煤灰的靴尖边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_A3",
+      "text": "「手滑了，这皮手套抓不稳瓷罐。别动，我替夫人把湿糖块捡出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_A4",
+      "text": "「无妨。甜腻了反倒压住苦味。福尔摩斯小姐低头看看，糖粒上是不是沾了西区货场的煤灰？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N019",
+      "text": "「慌什么，不过打翻个糖罐。凯恩，你这一下倒碰得巧，正好把她推到你面前的那盏茶拨开了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_B2",
+      "text": "「两位先别盯着我的手。瞧左边杯沿，好大一道蓝黑墨痕，是夫人核货单忘了洗手？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_B2",
+      "type": "action",
+      "next_node_id": "V04_S23_C1_B3",
+      "text": "朱迪丝低头瞥了眼食指，慢条斯理地拿起白亚麻手帕轻沾指尖，连眉梢也没抬。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_B4",
+      "text": "「眼力不错。今早核对巴塞尔货运清单沾了些铁胆墨。福尔摩斯小姐袖里那卷纸，墨味散干了么？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N019",
+      "text": "「铁胆墨混明矾，改时刻最方便。夫人连杯沿印子都不遮掩。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_C1",
+      "type": "action",
+      "next_node_id": "V04_S23_C1_C2",
+      "text": "我拎起银茶壶，把滚水倾进两只茶盏。浓白水汽腾空而起，隔开对面两道紧咬的视线。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_C3",
+      "text": "「外头冷，茶凉了伤胃。两位先闻口热气醒醒神。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C1_C4",
+      "text": "「拿开！这股苦杏仁味直冲鼻腔。生怕我闻不清里头兑了什么？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N019",
+      "text": "「热汽最逼陈香。福尔摩斯小姐受不住，往花架后退一步。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N019",
+      "type": "narration",
+      "next_node_id": "V04_S23_N020",
+      "text": "顶棚上的雨点密了不少。墙角铸铁挂钟指向四点三十五分，瓷盘边的两把钥匙在湿光里泛着冷色。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S23_N020",
+      "type": "action",
+      "next_node_id": "V04_S23_N021",
+      "text": "夏洛蒂指尖轻颤了一瞬，压住马鞭，从怀里摸出一块压扁的帕廷顿铅封碎角，啪地拍在玻璃桌面上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N022",
+      "text": "「少绕茶话。四月十四夜北侧货运线少了七十分钟，压痕与这枚铅封一致。多佛电报副联还缺十二小时，总不是耗子啃的？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N023",
+      "text": "「耗子啃不动铅。车厢调派按时刻表走，下周多佛那趟夜车照旧发往巴塞尔。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N023",
+      "type": "action",
+      "next_node_id": "V04_S23_N024",
+      "text": "朱迪丝轻叩怀表搭扣，表盖弹出一声清响。她没看铅封，反而把表盘转向夏洛蒂。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N024",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N025",
+      "text": "「差一步，全盘皆输。你只顾盯北侧车皮，却没核清楚瑞士专线几时停靠迈林根。早一天与晚一天，价码差得远。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N025B",
+      "text": "夏洛蒂把马鞭柄攥紧，掌背青筋跳了一下，停顿了半息才抬眼：「迈林根，莱辛巴赫。你倒是大方，提前报出坟地。可惜我的马鞭不挑日子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N025B",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N026",
+      "text": "「马鞭打不穿时刻表。想去吹山风，大可顺着巴塞尔那班夜车找。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N026",
+      "type": "thought",
+      "next_node_id": "V04_S23_C2",
+      "text": "（就是现在。她们俩眼神全钉在怀表与铅封上，没余光顾着桌角。两把钥匙就滑在瓷碟边，只剩十秒空档。刚才茶盏推过来时挨着左边那把，底下的齿槽应该还留着细磨痕。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S23_C2",
+      "type": "choice",
+      "prompt": "趁着「瑞士车厢表」与「帕廷顿铅封」咬死的十秒空档，两把黄铜暗匙滑在桌角瓷碟边。我怎么下手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S23_C2_A",
+          "text": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_swap_true_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_A1",
+          "label": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。",
+          "source_text": "隔着黑羊皮手套摸出真钥匙齿槽的温差与磨痕：趁茶影悄悄调包。"
+        },
+        {
+          "choice_id": "V04_S23_C2_B",
+          "text": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_slide_fake_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_B1",
+          "label": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。",
+          "source_text": "用袖角把假暗匙轻推滑到夏洛蒂脚边：引她当场误判捡走。"
+        },
+        {
+          "choice_id": "V04_S23_C2_C",
+          "text": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s23_c2_return_both_keys",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S23_C2_C1",
+          "label": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。",
+          "source_text": "当面把两把暗匙一并推回朱迪丝的怀表旁：以退为进先换信任。"
+        }
+      ],
+      "choice_group": "V04_S23_C2"
+    },
+    {
+      "node_id": "V04_S23_C2_A1",
+      "type": "action",
+      "next_node_id": "V04_S23_C2_A2",
+      "text": "我假作收拢湿餐巾，隔着黑羊皮手套擦过瓷碟边缘。右边那把冷硬平滑，左边那把刚贴过热茶杯底，第三道齿槽带着一道细磨痕。拇指一扣，真钥匙滑进左袖暗袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C2_A3",
+      "text": "「茶水漫到表链上了，我顺手擦干。银链锈了可惜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C2_A4",
+      "text": "「有劳。就怕有人拿假钥匙去敲瑞士铁匣子，白跑一趟。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N027",
+      "text": "「手脚挺利索。小心把脏东西塞进袖口，墨渍洗不掉。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_B1",
+      "type": "action",
+      "next_node_id": "V04_S23_C2_B2",
+      "text": "我假装躲开热汽往后退了半步，袖角带过桌沿。那把平滑的假钥匙滚落瓷砖，贴着夏洛蒂靴跟停住。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C2_B2",
+      "type": "action",
+      "next_node_id": "V04_S23_C2_B3",
+      "text": "夏洛蒂眼风一扫，俯身用马鞭梢挑起假钥匙，塞进大衣内袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C2_B4",
+      "text": "「挺轻便。谢了，我回去比比能开哪节车厢。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N027",
+      "text": "「留作纪念吧。梅费尔不缺仿品，别拿它去敲真锁眼。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_C1",
+      "type": "action",
+      "next_node_id": "V04_S23_C2_C2",
+      "text": "我没躲没藏，当着两个人的面，把两把钥匙齐齐推回朱迪丝怀表旁。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C2_C3",
+      "text": "「这么金贵的小东西搁桌角太悬。掉地上又得赖我这个跑腿的，夫人自己收好。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_C2_C4",
+      "text": "「难得守规矩。不该碰的不伸手，伦敦城里少见。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N027",
+      "text": "「撇得真快。全推回庄家手边，越学越精了，凯恩。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N027",
+      "type": "narration",
+      "next_node_id": "V04_S23_N028",
+      "text": "挂钟走过四点五十五分。花房里的雾气渐渐散了，冷茶表面结出一层发暗的薄油。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S23_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N029",
+      "text": "「茶凉了。二位慢走。下周发往巴塞尔的车厢表不等谁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N030",
+      "text": "「不必劳神。这壶茶与帕廷顿的铅封，莱辛巴赫见。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N030",
+      "type": "action",
+      "next_node_id": "V04_S23_N031",
+      "text": "夏洛蒂收起烟丝盒，马鞭在门框上轻磕一下，头也不回地跨进雨幕。朱迪丝坐在藤椅里，慢吞吞合上表盖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S23_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N032",
+      "text": "「凯恩。回白教堂路滑，手套戴严实些。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S23_N033",
+      "text": "「破手套挡风而已。谢了夫人的茶，告辞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S23_N033",
+      "type": "thought",
+      "next_node_id": "V04_S23_N034",
+      "text": "（她最后直呼我的姓，连白教堂都点破了，摆明已经查到了门缝边。不管那把钥匙此刻落进谁袋里，第三道齿槽的磨痕我都刻牢了。天黑以前，得先把这处暗门摸透。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S23_N034",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "五点零五分，我放下黑丝绒面纱遮严眉眼，退出花房。黑羊皮手套里的指尖轻抵掌心，回味着方才记牢的那道细磨痕。身后铜框玻璃门轻咔合拢，春雨拍打着走廊石砖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

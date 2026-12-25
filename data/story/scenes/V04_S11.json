@@ -1,0 +1,1628 @@
+{
+  "scene_id": "V04_S11",
+  "title": "黑檀算珠与瑞士车票：梅费尔沙龙的最终试秤",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S11_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S11_N041：1882年4月6日21:25，梅格复戴深灰旧羊毛圆帽压严暗赤铜发髻，黑羊皮长手套攥着半枚未盖全戳的回执边角，离开莫里亚蒂梅费尔数学沙龙内室。",
+  "location_id": "loc_mayfair_salon_inner",
+  "meta": {
+    "time": "1882-04-06 20:30-21:25",
+    "location": "莫里亚蒂梅费尔数学沙龙内室（室内）",
+    "location_id": "loc_mayfair_salon_inner",
+    "bg_asset_id": "BG_MAYFAIR_SALON_INNER_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_mayfair_salon_clock",
+    "hat_state_log": {
+      "char_mc": "入室摘深灰旧羊毛圆帽露挽紧的暗赤铜发髻，离室复戴压严；全程黑羊皮长手套遮右腕旧疤",
+      "char_judith": "全程戴暗紫黑纱贵妇礼帽",
+      "char_moran": "室内免帽，壁炉旁持布擦拭双膛猎枪护木"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S11_01",
+      "glossary_id": "GL_V04_SWISS_EVAC_TICKET",
+      "term": "欧陆撤离联票边角",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S11_N016",
+      "short_def": "朱迪丝亮出的加莱至法瑞线撤离凭证残角，含渡峡船票存根与欧陆夜班车票半角，压有极光号旧版蓝色暗戳。",
+      "protagonist_note": "半张票角吊着人的命，谁先信她真给整票，谁就先输一半。"
+    },
+    {
+      "tooltip_id": "TT_V04_S11_02",
+      "glossary_id": "GL_V04_EBONY_ABACUS_BID",
+      "term": "黑檀算盘与最终报价",
+      "category": "黑市暗线",
+      "unlock_node_id": "V04_S11_N012",
+      "short_def": "莫里亚蒂在梅费尔沙龙核算多佛夜班前收尾账目的旧黑檀算盘，也是逼迫梅格在南岸末批押运与帕廷顿陷阱间立约的试秤。",
+      "protagonist_note": "算珠每响一声，都是要把人按进她排好的数里。"
+    },
+    {
+      "tooltip_id": "TT_V04_S11_03",
+      "glossary_id": "GL_V04_DIOGENES_WATCH_WINDOW",
+      "term": "第欧根尼盯梢钟点",
+      "category": "情报暗线",
+      "unlock_node_id": "V04_S11_N027",
+      "short_def": "莫兰昨夜蹲守回报的迈克罗夫特外围观察哨规律：四月五日晚八点一刻曾挪动哨位，留出四十分钟空窗。",
+      "protagonist_note": "两头都在数我的步子，稍踩偏一点就得挨双份的账。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S11_N001",
+      "type": "narration",
+      "text": "一八八二年四月六日，星期四，晚八点半。梅费尔区比东区安静得多，厚绒窗帘隔绝了马车铁轮声，只剩壁炉里的煤块偶尔轻爆。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S11_N002"
+    },
+    {
+      "node_id": "V04_S11_N002",
+      "type": "action",
+      "text": "侍者轻叩两声推开镶铜橡木门，我侧身入室，摘下深灰旧羊毛圆帽挟在左肘弯里，帽下挽紧的暗赤铜发髻松出一缕垂在颈侧。黑羊皮长手套贴紧腕骨，将右腕旧疤严实遮在袖口底下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N003"
+    },
+    {
+      "node_id": "V04_S11_N003",
+      "type": "action",
+      "text": "壁炉边坐着莫兰上校，棉布裹着大拇指，正顺着双膛猎枪的胡桃木护木来回擦拭。书案后的朱迪丝没起身，依旧戴着那顶暗紫黑纱贵妇礼帽，纱檐压住半张冷白的脸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N004"
+    },
+    {
+      "node_id": "V04_S11_N004",
+      "type": "dialogue",
+      "text": "「准时。比我算的早了四分钟。坐吧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N005"
+    },
+    {
+      "node_id": "V04_S11_N005",
+      "type": "dialogue",
+      "text": "「教授召见，我哪敢迟到。三月二十六那把缺齿铜匙和伯尔斯通密账第三栏，我回去核了好几遍。今晚您把账盘都搬出来了，是打算结清？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N006"
+    },
+    {
+      "node_id": "V04_S11_N006",
+      "type": "dialogue",
+      "text": "「坐。今夜不叙旧，我也没工夫听你绕东区的弯子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N007"
+    },
+    {
+      "node_id": "V04_S11_N007",
+      "type": "dialogue",
+      "text": "「嘴倒是比暗渠闸口那晚利索。四十磅加铅盒从我眼皮底下溜走，今晚你还敢戴着这双黑手套推门。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N008"
+    },
+    {
+      "node_id": "V04_S11_N008",
+      "type": "dialogue",
+      "text": "「那晚水冷，上校。我替您把盒里的死账挡在雷斯垂德外头，您才没吃白厅的闭门羹。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N009"
+    },
+    {
+      "node_id": "V04_S11_N009",
+      "type": "dialogue",
+      "text": "「护木受潮容易走偏。人也一样。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N010"
+    },
+    {
+      "node_id": "V04_S11_N010",
+      "type": "thought",
+      "text": "（壁炉暖得发闷，哪来的潮气。他就是拿枪托敲打我，既记着暗渠截盒的账，又嫌我三月二十六之后十一天没交实底。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S11_N011"
+    },
+    {
+      "node_id": "V04_S11_N011",
+      "type": "dialogue",
+      "text": "「莫兰，歇手。让她把账看完。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N012"
+    },
+    {
+      "node_id": "V04_S11_N012",
+      "type": "action",
+      "text": "朱迪丝伸出两根戴着蕾丝护指的手指，将案角一架旧黑檀算盘推到桌心。黑檀木框擦得乌亮，算珠碰撞发出一声沉钝的脆响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N013"
+    },
+    {
+      "node_id": "V04_S11_N013",
+      "type": "dialogue",
+      "text": "「距明晚多佛夜班发车，还剩二十四小时。伦敦这盘账到头了，小数点后面多余的零，我今晚全部抹平。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N014"
+    },
+    {
+      "node_id": "V04_S11_N014",
+      "type": "dialogue",
+      "text": "「教授这是要挪窝？外头都在传多佛那班车查得紧，我这点小生意，在您的总账上还能算几便士？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N015"
+    },
+    {
+      "node_id": "V04_S11_N015",
+      "type": "action",
+      "text": "她掀开铜镇纸，抽出两张裁齐了边的硬纸片，顺着光面桌面滑到我手边。上头一张是渡峡的船票存根，下面叠着半角法瑞夜班车票，纸角还压着一枚极光号假通关的蓝色暗戳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N016"
+    },
+    {
+      "node_id": "V04_S11_N016",
+      "type": "dialogue",
+      "text": "「欧陆撤离联票。加莱过境，再转法瑞线。海关注册印记是极光号退下来的旧版，多佛查得再严，见这个戳也得抬杆。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N017"
+    },
+    {
+      "node_id": "V04_S11_N017",
+      "type": "thought",
+      "text": "（法瑞线。连极光号的旧戳都留了后门，她压根没打算死守伦敦——明夜一过，留在这边收尾的人多半要被清掉。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S11_N018"
+    },
+    {
+      "node_id": "V04_S11_N018",
+      "type": "dialogue",
+      "text": "「挺漂亮的票角，可惜没写名字。教授打算捎我一起过海峡？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N019"
+    },
+    {
+      "node_id": "V04_S11_N019",
+      "type": "dialogue",
+      "text": "「我只带算得清的筹码。港务署的停泊令已经压下来，万斯刚报，白厅的收网电报最迟明晚落印。要一张填了名字的整票，今晚先把凭据押在桌上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N020"
+    },
+    {
+      "node_id": "V04_S11_N020",
+      "type": "dialogue",
+      "text": "「两条路。第一，明夜替我押运南岸最后一批货，过桥进货栈，接应多佛早班前的清点。第二，明天傍晚之前，把夏洛蒂·福尔摩斯引到帕廷顿货运线北侧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N021"
+    },
+    {
+      "node_id": "V04_S11_N021",
+      "type": "dialogue",
+      "text": "「这两桩差事都够烫手。南岸那批货里，不会还混着三月没销干净的那本毒账吧？至于福尔摩斯小姐，她鼻子比猎犬还灵，哪是我随便画个圈就能请去帕廷顿的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N022"
+    },
+    {
+      "node_id": "V04_S11_N022",
+      "type": "dialogue",
+      "text": "「骗不动，就说明你连这点用处也没有。留着也没意思。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N023"
+    },
+    {
+      "node_id": "V04_S11_N023",
+      "type": "dialogue",
+      "text": "「二选一。我不听第三种废话。现在拨珠。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1"
+    },
+    {
+      "node_id": "V04_S11_C1_A1",
+      "type": "dialogue",
+      "text": "「我选南岸。明夜十一点前过桥，趁退潮走水路。东区那几条暗沟我比上校熟，巡警靴子响在哪条石板路上，闭着眼都听得清。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_A2"
+    },
+    {
+      "node_id": "V04_S11_C1_A2",
+      "type": "dialogue",
+      "text": "「务实。南岸最后七箱贴的都是干药材封条，你若敢少报半箱，加莱码头不会放你上船。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_A3"
+    },
+    {
+      "node_id": "V04_S11_C1_A3",
+      "type": "dialogue",
+      "text": "「南岸栈桥北口归我盯。她要是拐弯，我不用请示。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N024"
+    },
+    {
+      "node_id": "V04_S11_C1_B1",
+      "type": "dialogue",
+      "text": "「南岸扛箱子太沉，我可搬不动。帕廷顿倒是顺路——明天傍晚我递封真假掺半的旧货单过去，沾点南华克码头的泥水气，把那位大侦探请去北侧月台吹吹晚风，行不行？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_B2"
+    },
+    {
+      "node_id": "V04_S11_C1_B2",
+      "type": "dialogue",
+      "text": "「你笑得太轻了，凯恩。夏洛蒂不是雷斯垂德。明天五点前她若没出现在三号月台西侧，交易作废。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_B3"
+    },
+    {
+      "node_id": "V04_S11_C1_B3",
+      "type": "dialogue",
+      "text": "「放心，教授。我办事向来挑最体面的由头，绝不砸您的牌子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N024"
+    },
+    {
+      "node_id": "V04_S11_C1_C1",
+      "type": "dialogue",
+      "text": "「半角没填名字的废纸就想让我明夜替您押南岸那批货，太便宜了。先给一句欧陆接应暗记压桌，南岸栈桥我才替您走。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_C2"
+    },
+    {
+      "node_id": "V04_S11_C1_C2",
+      "type": "dialogue",
+      "text": "「在这张桌上讨定钱？上一个跟我讲价的，早沉进泰晤士了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C1_C3"
+    },
+    {
+      "node_id": "V04_S11_C1_C3",
+      "type": "dialogue",
+      "text": "「歇手，莫兰。南岸最后七箱归你，明夜十一点前过桥。至于定钱——加莱过境后的口头暗记叫『黑松』，去哪儿兑票，等货进仓再说。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N024"
+    },
+    {
+      "node_id": "V04_S11_N024",
+      "type": "narration",
+      "text": "壁炉架上的黑漆座钟敲了九点整，钟摆沉沉撞过铜壳，声音在安静的沙龙里格外清楚。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S11_N025"
+    },
+    {
+      "node_id": "V04_S11_N025",
+      "type": "dialogue",
+      "text": "「第一道算过了，还有第二道。我刚才没问你为什么肯来。你该知道，今晚门外盯着梅费尔的，不止苏格兰场。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N026"
+    },
+    {
+      "node_id": "V04_S11_N026",
+      "type": "dialogue",
+      "text": "「第欧根尼俱乐部那位福尔摩斯先生？他门房外头最近多了两个爱看晚报的闲汉，翻页和吐烟圈的钟点都掐得分毫不差。刚才我绕了两条暗巷才进来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N027"
+    },
+    {
+      "node_id": "V04_S11_N027",
+      "type": "dialogue",
+      "text": "「眼尖。莫兰昨夜在帕尔默街角蹲到八点一刻，看见迈克罗夫特的人换班挪了哨位，空出四十分钟。你进门之前，没踩着他的影子吧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N028"
+    },
+    {
+      "node_id": "V04_S11_N028",
+      "type": "thought",
+      "text": "（八点一刻换班……我进梅费尔正好八点二十。我以为绕开了暗巷，其实正好踩在两家共同留出的空当里。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S11_N029"
+    },
+    {
+      "node_id": "V04_S11_N029",
+      "type": "dialogue",
+      "text": "「她要是带了尾巴来，这会儿街对面就该亮烟斗了。教授，还要再等吗。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N030"
+    },
+    {
+      "node_id": "V04_S11_N030",
+      "type": "dialogue",
+      "text": "「不用。嘴上立约不算数。明早七点半发往多佛的暗码电报，只认落了印的凭据。今晚留个实凭在桌上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N031"
+    },
+    {
+      "node_id": "V04_S11_N031",
+      "type": "dialogue",
+      "text": "「行吧，教授既然信不过人话，那就说点实在的。您想要毒账的尾差、极光号的抄件，还是我明晚亲手递回去的回执？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N032"
+    },
+    {
+      "node_id": "V04_S11_N032",
+      "type": "dialogue",
+      "text": "「挑一样。你交出来的分量，决定我给你的票能走多远。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2"
+    },
+    {
+      "node_id": "V04_S11_C2_A1",
+      "type": "dialogue",
+      "text": "「毒账尾差您别光盯着东区。上回我在第欧根尼后廊外头撞见白厅的跑腿，抄本边角沾着帕尔默街口那家烟丝铺的灰。把风声往那边送一截，够苏格兰场忙到礼拜天。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_A2"
+    },
+    {
+      "node_id": "V04_S11_C2_A2",
+      "type": "dialogue",
+      "text": "「烟草店。记下了。够迈克罗夫特喝两壶冷茶。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_A3"
+    },
+    {
+      "node_id": "V04_S11_C2_A3",
+      "type": "action",
+      "text": "她抬手将算盘最顶上那颗黑檀珠拨归原位，黑纱礼帽下的嘴角没有半点松动。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N033"
+    },
+    {
+      "node_id": "V04_S11_C2_B1",
+      "type": "dialogue",
+      "text": "「极光号那张真通关单的核验码，我手头还留着一份底抄，正好补上海关夜班的差额。搁您桌上，换明天白天莫兰上校撤开跟着我的人。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_B2"
+    },
+    {
+      "node_id": "V04_S11_C2_B2",
+      "type": "dialogue",
+      "text": "「一张底抄就想换白天撤哨？你这买卖做得倒是省本钱。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_B3"
+    },
+    {
+      "node_id": "V04_S11_C2_B3",
+      "type": "dialogue",
+      "text": "「能骗过海关夜班就够用。莫兰，明早八点到下午五点，撤开她背后的人。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N033"
+    },
+    {
+      "node_id": "V04_S11_C2_C1",
+      "type": "dialogue",
+      "text": "「现底我今晚不掏。您桌上那张票角也没盖全戳，各留半截才公道。明晚九点整，我把签好字的回执送到老信箱，少一分钟算我违约。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_C2"
+    },
+    {
+      "node_id": "V04_S11_C2_C2",
+      "type": "dialogue",
+      "text": "「不交现底，明早多佛电报里就不带你的假名。九点整前见不到回执，莫兰的人直接封你东区的退路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_C2_C3"
+    },
+    {
+      "node_id": "V04_S11_C2_C3",
+      "type": "action",
+      "text": "炉火映着她黑纱帽檐，莫兰手里的枪托轻轻磕了下椅背。我收起笑，没往后退半步。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N033"
+    },
+    {
+      "node_id": "V04_S11_N033",
+      "type": "dialogue",
+      "text": "「这半枚未盖全戳的回执边角你收好。明夜办完事，拿着它换整张瑞士船票。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N034"
+    },
+    {
+      "node_id": "V04_S11_N034",
+      "type": "action",
+      "text": "她将那枚厚实的硬纸角推过黑檀算盘，边缘压纹清晰未磨，最末端的算珠随即咔嗒落定。桌面归于死寂。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N035"
+    },
+    {
+      "node_id": "V04_S11_N035",
+      "type": "dialogue",
+      "text": "「谢教授费心。就怕明晚多佛海风一吹，连这半张念想都刮进海峡里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N036"
+    },
+    {
+      "node_id": "V04_S11_N036",
+      "type": "dialogue",
+      "text": "「只要你不手抖，它就不会散。回去吧，莫兰送客。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N037"
+    },
+    {
+      "node_id": "V04_S11_N037",
+      "type": "dialogue",
+      "text": "「后门没上锁。走西巷，别往灯底下凑。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N038"
+    },
+    {
+      "node_id": "V04_S11_N038",
+      "type": "dialogue",
+      "text": "「上校这叮嘱挺体贴。那我就先告辞了，明晚见分晓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S11_N039"
+    },
+    {
+      "node_id": "V04_S11_N039",
+      "type": "action",
+      "text": "我用黑羊皮长手套捏起那半枚硬纸角塞进内袋，起身将深灰旧羊毛圆帽重新扣回头上，把散出一缕的暗赤铜发丝连同发髻全压进帽檐底下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S11_N040"
+    },
+    {
+      "node_id": "V04_S11_N040",
+      "type": "thought",
+      "text": "（内袋里那半枚硬纸角硌着肋骨。离明夜九点不到二十四小时，出门先看清西巷口有没有亮烟斗。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S11_N041"
+    },
+    {
+      "node_id": "V04_S11_N041",
+      "type": "narration",
+      "text": "九点二十五分，镶铜橡木门在我身后合拢。门外梅费尔长廊冷清无声，我按紧帽檐，踏进了夜雾里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S11_C1",
+      "prompt": "黑檀算珠停在中梁，莫兰的拇指按在枪托卡榫上。第一道试秤，我怎么接朱迪丝的报价：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S11_C1_A",
+          "text": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_accept_southbank_run",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_A1",
+          "label": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。",
+          "source_text": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。"
+        },
+        {
+          "choice_id": "V04_S11_C1_B",
+          "text": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_feign_paddington_bait",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_B1",
+          "label": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。",
+          "source_text": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。"
+        },
+        {
+          "choice_id": "V04_S11_C1_C",
+          "text": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_demand_swiss_counter_token",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_C1",
+          "label": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。",
+          "source_text": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。"
+        }
+      ],
+      "choice_group": "V04_S11_C1"
+    },
+    {
+      "node_id": "V04_S11_C2",
+      "prompt": "黑檀算珠再响两声。朱迪丝要一个能过明晨早班电报的凭据，我押下哪张底牌：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S11_C2_A",
+          "text": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_pin_ledger_on_diogenes",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_A1",
+          "label": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。",
+          "source_text": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。"
+        },
+        {
+          "choice_id": "V04_S11_C2_B",
+          "text": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_sell_aurora_clearance_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_B1",
+          "label": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。",
+          "source_text": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。"
+        },
+        {
+          "choice_id": "V04_S11_C2_C",
+          "text": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_hold_silence_leave_margin",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_C1",
+          "label": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。",
+          "source_text": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。"
+        }
+      ],
+      "choice_group": "V04_S11_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S11_N001",
+      "type": "narration",
+      "next_node_id": "V04_S11_N002",
+      "text": "一八八二年四月六日，星期四，晚八点半。梅费尔区比东区安静得多，厚绒窗帘隔绝了马车铁轮声，只剩壁炉里的煤块偶尔轻爆。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S11_N002",
+      "type": "action",
+      "next_node_id": "V04_S11_N003",
+      "text": "侍者轻叩两声推开镶铜橡木门，我侧身入室，摘下深灰旧羊毛圆帽挟在左肘弯里，帽下挽紧的暗赤铜发髻松出一缕垂在颈侧。黑羊皮长手套贴紧腕骨，将右腕旧疤严实遮在袖口底下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N003",
+      "type": "action",
+      "next_node_id": "V04_S11_N004",
+      "text": "壁炉边坐着莫兰上校，棉布裹着大拇指，正顺着双膛猎枪的胡桃木护木来回擦拭。书案后的朱迪丝没起身，依旧戴着那顶暗紫黑纱贵妇礼帽，纱檐压住半张冷白的脸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N005",
+      "text": "「准时。比我算的早了四分钟。坐吧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N006",
+      "text": "「教授召见，我哪敢迟到。三月二十六那把缺齿铜匙和伯尔斯通密账第三栏，我回去核了好几遍。今晚您把账盘都搬出来了，是打算结清？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N007",
+      "text": "「坐。今夜不叙旧，我也没工夫听你绕东区的弯子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N008",
+      "text": "「嘴倒是比暗渠闸口那晚利索。四十磅加铅盒从我眼皮底下溜走，今晚你还敢戴着这双黑手套推门。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N009",
+      "text": "「那晚水冷，上校。我替您把盒里的死账挡在雷斯垂德外头，您才没吃白厅的闭门羹。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N010",
+      "text": "「护木受潮容易走偏。人也一样。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N010",
+      "type": "thought",
+      "next_node_id": "V04_S11_N011",
+      "text": "（壁炉暖得发闷，哪来的潮气。他就是拿枪托敲打我，既记着暗渠截盒的账，又嫌我三月二十六之后十一天没交实底。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S11_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N012",
+      "text": "「莫兰，歇手。让她把账看完。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N012",
+      "type": "action",
+      "next_node_id": "V04_S11_N013",
+      "text": "朱迪丝伸出两根戴着蕾丝护指的手指，将案角一架旧黑檀算盘推到桌心。黑檀木框擦得乌亮，算珠碰撞发出一声沉钝的脆响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N014",
+      "text": "「距明晚多佛夜班发车，还剩二十四小时。伦敦这盘账到头了，小数点后面多余的零，我今晚全部抹平。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N015",
+      "text": "「教授这是要挪窝？外头都在传多佛那班车查得紧，我这点小生意，在您的总账上还能算几便士？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N015",
+      "type": "action",
+      "next_node_id": "V04_S11_N016",
+      "text": "她掀开铜镇纸，抽出两张裁齐了边的硬纸片，顺着光面桌面滑到我手边。上头一张是渡峡的船票存根，下面叠着半角法瑞夜班车票，纸角还压着一枚极光号假通关的蓝色暗戳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N016",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N017",
+      "text": "「欧陆撤离联票。加莱过境，再转法瑞线。海关注册印记是极光号退下来的旧版，多佛查得再严，见这个戳也得抬杆。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N017",
+      "type": "thought",
+      "next_node_id": "V04_S11_N018",
+      "text": "（法瑞线。连极光号的旧戳都留了后门，她压根没打算死守伦敦——明夜一过，留在这边收尾的人多半要被清掉。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S11_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N019",
+      "text": "「挺漂亮的票角，可惜没写名字。教授打算捎我一起过海峡？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N020",
+      "text": "「我只带算得清的筹码。港务署的停泊令已经压下来，万斯刚报，白厅的收网电报最迟明晚落印。要一张填了名字的整票，今晚先把凭据押在桌上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N021",
+      "text": "「两条路。第一，明夜替我押运南岸最后一批货，过桥进货栈，接应多佛早班前的清点。第二，明天傍晚之前，把夏洛蒂·福尔摩斯引到帕廷顿货运线北侧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N022",
+      "text": "「这两桩差事都够烫手。南岸那批货里，不会还混着三月没销干净的那本毒账吧？至于福尔摩斯小姐，她鼻子比猎犬还灵，哪是我随便画个圈就能请去帕廷顿的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N023",
+      "text": "「骗不动，就说明你连这点用处也没有。留着也没意思。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1",
+      "text": "「二选一。我不听第三种废话。现在拨珠。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1",
+      "type": "choice",
+      "prompt": "黑檀算珠停在中梁，莫兰的拇指按在枪托卡榫上。第一道试秤，我怎么接朱迪丝的报价：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S11_C1_A",
+          "text": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_accept_southbank_run",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_A1",
+          "label": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。",
+          "source_text": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。"
+        },
+        {
+          "choice_id": "V04_S11_C1_B",
+          "text": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_feign_paddington_bait",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_B1",
+          "label": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。",
+          "source_text": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。"
+        },
+        {
+          "choice_id": "V04_S11_C1_C",
+          "text": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c1_demand_swiss_counter_token",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C1_C1",
+          "label": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。",
+          "source_text": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。"
+        }
+      ],
+      "choice_group": "V04_S11_C1"
+    },
+    {
+      "node_id": "V04_S11_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_A2",
+      "text": "「我选南岸。明夜十一点前过桥，趁退潮走水路。东区那几条暗沟我比上校熟，巡警靴子响在哪条石板路上，闭着眼都听得清。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_A3",
+      "text": "「务实。南岸最后七箱贴的都是干药材封条，你若敢少报半箱，加莱码头不会放你上船。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N024",
+      "text": "「南岸栈桥北口归我盯。她要是拐弯，我不用请示。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_B2",
+      "text": "「南岸扛箱子太沉，我可搬不动。帕廷顿倒是顺路——明天傍晚我递封真假掺半的旧货单过去，沾点南华克码头的泥水气，把那位大侦探请去北侧月台吹吹晚风，行不行？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_B3",
+      "text": "「你笑得太轻了，凯恩。夏洛蒂不是雷斯垂德。明天五点前她若没出现在三号月台西侧，交易作废。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N024",
+      "text": "「放心，教授。我办事向来挑最体面的由头，绝不砸您的牌子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_C2",
+      "text": "「半角没填名字的废纸就想让我明夜替您押南岸那批货，太便宜了。先给一句欧陆接应暗记压桌，南岸栈桥我才替您走。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C1_C3",
+      "text": "「在这张桌上讨定钱？上一个跟我讲价的，早沉进泰晤士了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N024",
+      "text": "「歇手，莫兰。南岸最后七箱归你，明夜十一点前过桥。至于定钱——加莱过境后的口头暗记叫『黑松』，去哪儿兑票，等货进仓再说。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N024",
+      "type": "narration",
+      "next_node_id": "V04_S11_N025",
+      "text": "壁炉架上的黑漆座钟敲了九点整，钟摆沉沉撞过铜壳，声音在安静的沙龙里格外清楚。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S11_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N026",
+      "text": "「第一道算过了，还有第二道。我刚才没问你为什么肯来。你该知道，今晚门外盯着梅费尔的，不止苏格兰场。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N027",
+      "text": "「第欧根尼俱乐部那位福尔摩斯先生？他门房外头最近多了两个爱看晚报的闲汉，翻页和吐烟圈的钟点都掐得分毫不差。刚才我绕了两条暗巷才进来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N028",
+      "text": "「眼尖。莫兰昨夜在帕尔默街角蹲到八点一刻，看见迈克罗夫特的人换班挪了哨位，空出四十分钟。你进门之前，没踩着他的影子吧。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N028",
+      "type": "thought",
+      "next_node_id": "V04_S11_N029",
+      "text": "（八点一刻换班……我进梅费尔正好八点二十。我以为绕开了暗巷，其实正好踩在两家共同留出的空当里。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S11_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N030",
+      "text": "「她要是带了尾巴来，这会儿街对面就该亮烟斗了。教授，还要再等吗。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N031",
+      "text": "「不用。嘴上立约不算数。明早七点半发往多佛的暗码电报，只认落了印的凭据。今晚留个实凭在桌上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N032",
+      "text": "「行吧，教授既然信不过人话，那就说点实在的。您想要毒账的尾差、极光号的抄件，还是我明晚亲手递回去的回执？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2",
+      "text": "「挑一样。你交出来的分量，决定我给你的票能走多远。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2",
+      "type": "choice",
+      "prompt": "黑檀算珠再响两声。朱迪丝要一个能过明晨早班电报的凭据，我押下哪张底牌：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S11_C2_A",
+          "text": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_pin_ledger_on_diogenes",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_A1",
+          "label": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。",
+          "source_text": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。"
+        },
+        {
+          "choice_id": "V04_S11_C2_B",
+          "text": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_sell_aurora_clearance_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_B1",
+          "label": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。",
+          "source_text": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。"
+        },
+        {
+          "choice_id": "V04_S11_C2_C",
+          "text": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s11_c2_hold_silence_leave_margin",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S11_C2_C1",
+          "label": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。",
+          "source_text": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。"
+        }
+      ],
+      "choice_group": "V04_S11_C2"
+    },
+    {
+      "node_id": "V04_S11_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_A2",
+      "text": "「毒账尾差您别光盯着东区。上回我在第欧根尼后廊外头撞见白厅的跑腿，抄本边角沾着帕尔默街口那家烟丝铺的灰。把风声往那边送一截，够苏格兰场忙到礼拜天。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_A3",
+      "text": "「烟草店。记下了。够迈克罗夫特喝两壶冷茶。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_A3",
+      "type": "action",
+      "next_node_id": "V04_S11_N033",
+      "text": "她抬手将算盘最顶上那颗黑檀珠拨归原位，黑纱礼帽下的嘴角没有半点松动。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_B2",
+      "text": "「极光号那张真通关单的核验码，我手头还留着一份底抄，正好补上海关夜班的差额。搁您桌上，换明天白天莫兰上校撤开跟着我的人。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_B3",
+      "text": "「一张底抄就想换白天撤哨？你这买卖做得倒是省本钱。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N033",
+      "text": "「能骗过海关夜班就够用。莫兰，明早八点到下午五点，撤开她背后的人。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_C2",
+      "text": "「现底我今晚不掏。您桌上那张票角也没盖全戳，各留半截才公道。明晚九点整，我把签好字的回执送到老信箱，少一分钟算我违约。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_C2_C3",
+      "text": "「不交现底，明早多佛电报里就不带你的假名。九点整前见不到回执，莫兰的人直接封你东区的退路。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_C2_C3",
+      "type": "action",
+      "next_node_id": "V04_S11_N033",
+      "text": "炉火映着她黑纱帽檐，莫兰手里的枪托轻轻磕了下椅背。我收起笑，没往后退半步。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N034",
+      "text": "「这半枚未盖全戳的回执边角你收好。明夜办完事，拿着它换整张瑞士船票。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N034",
+      "type": "action",
+      "next_node_id": "V04_S11_N035",
+      "text": "她将那枚厚实的硬纸角推过黑檀算盘，边缘压纹清晰未磨，最末端的算珠随即咔嗒落定。桌面归于死寂。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N035",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N036",
+      "text": "「谢教授费心。就怕明晚多佛海风一吹，连这半张念想都刮进海峡里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N036",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N037",
+      "text": "「只要你不手抖，它就不会散。回去吧，莫兰送客。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N037",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N038",
+      "text": "「后门没上锁。走西巷，别往灯底下凑。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N038",
+      "type": "dialogue",
+      "next_node_id": "V04_S11_N039",
+      "text": "「上校这叮嘱挺体贴。那我就先告辞了，明晚见分晓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S11_N039",
+      "type": "action",
+      "next_node_id": "V04_S11_N040",
+      "text": "我用黑羊皮长手套捏起那半枚硬纸角塞进内袋，起身将深灰旧羊毛圆帽重新扣回头上，把散出一缕的暗赤铜发丝连同发髻全压进帽檐底下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S11_N040",
+      "type": "thought",
+      "next_node_id": "V04_S11_N041",
+      "text": "（内袋里那半枚硬纸角硌着肋骨。离明夜九点不到二十四小时，出门先看清西巷口有没有亮烟斗。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S11_N041",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "九点二十五分，镶铜橡木门在我身后合拢。门外梅费尔长廊冷清无声，我按紧帽檐，踏进了夜雾里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

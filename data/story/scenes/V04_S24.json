@@ -1,0 +1,1565 @@
+{
+  "scene_id": "V04_S24",
+  "title": "幕间 B｜雨夜黑伞与赤字电报：迈克罗夫特·福尔摩斯的白厅铁柜",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_interlude",
+  "entry_node_id": "V04_S24_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S24_N035：1882年4月21日23:55，迈克罗夫特合上怀表盖，把火漆暗令压进白厅铁柜，望向雨夜长街——T4最终摊牌倒计时正式开启。",
+  "location_id": "loc_whitehall_cabinet_night",
+  "meta": {
+    "time": "1882-04-21 23:05-23:55",
+    "location": "白厅内务部二楼冷厅与档案密室（室内）",
+    "location_id": "loc_whitehall_cabinet_night",
+    "bg_asset_id": "BG_WHITEHALL_CABINET_NIGHT_V1",
+    "cast": [
+      "char_mycroft",
+      "char_lestrade",
+      "char_npc_clerk"
+    ],
+    "bgm_id": "bgm_whitehall_rain_iron",
+    "hat_state_log": {
+      "char_mycroft": "室内已摘深灰礼帽，搁在靠墙长柄黑伞旁；全程免帽，摩挲怀表",
+      "char_lestrade": "深夜冒雨而来，进门摘警用圆顶硬檐帽夹在腋下，告退时复戴",
+      "char_npc_clerk": "内务部夜班机要书吏，室内免帽，递电报后退下"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S24_01",
+      "term": "三份赤字电报",
+      "category": "暗线线索",
+      "unlock_node_id": "V04_S24_N005",
+      "short_def": "分别来自多佛港夜班轮渡、帕廷顿西棚货单与梅费尔花房三方对峙后的白厅密电，三处损耗与时间缺口相互咬合。",
+      "protagonist_note": "单看任何一份都像伦敦寻常的疏漏，摆在同一张橡木案面上，便是足以让内务部亏损整季信用的赤字。"
+    },
+    {
+      "tooltip_id": "TT_V04_S24_02",
+      "term": "苏格兰场东翼换档记录",
+      "category": "核心道具",
+      "unlock_node_id": "V04_S24_N014",
+      "short_def": "苏格兰场东翼档案室近期更换红封套编号的登记册，雷斯垂德坚称封蜡完好无损，实则未能察觉内页已被悄然调包。",
+      "protagonist_note": "封蜡完好只说明开封的人手艺够细。这位警长迟早得为自己家门里的钥匙串买单。"
+    },
+    {
+      "tooltip_id": "TT_V04_S24_03",
+      "term": "多佛港与肯特郡双轨暗令",
+      "category": "关键伏笔",
+      "unlock_node_id": "V04_S24_N031",
+      "short_def": "迈克罗夫特在白厅档案密室签发的火漆密令，一条通往多佛港海路，一条指向肯特郡内陆与疗养院防线。",
+      "protagonist_note": "梅格·凯恩与莫里亚蒂越急着过海，帝国就越要在多佛港和肯特郡留足止损的砝码。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S24_N001",
+      "type": "narration",
+      "text": "一八八二年四月二十一日，星期五，晚上十一点零五分。雨丝斜斜敲着白厅内务部二楼冷厅的长窗，壁炉里的碎煤燃得微弱，火光勉强照亮了橡木案面上的三份赤字电报。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S24_N002"
+    },
+    {
+      "node_id": "V04_S24_N002",
+      "type": "action",
+      "text": "我的深灰礼帽早已摘下，搁在靠墙的长柄黑伞旁边，伞尖还在往铜托盘里渗雨水。我坐进高背皮椅，拇指顺着金质怀表的表盖边缘缓缓摩挲了一圈。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N003"
+    },
+    {
+      "node_id": "V04_S24_N003",
+      "type": "action",
+      "text": "门轴轻响，夜班机要书吏端着黄铜托盘进来，放下第四张刚拆封的电报纸，脚步轻得几乎贴着地毯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N004"
+    },
+    {
+      "node_id": "V04_S24_N004",
+      "type": "dialogue",
+      "text": "「先生，盯梢梅费尔花房的外围眼线守满一昼夜后刚译完汇总急电，确认昨午三方谈完各自散场，各自都往车站与码头探了路。雷斯垂德警长已在门外候了十分钟，身上淋得湿透。」",
+      "speaker_label": "夜班机要书吏",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_clerk",
+      "speaker_name": "夜班机要书吏",
+      "speaker": "char_npc_clerk",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N005"
+    },
+    {
+      "node_id": "V04_S24_N005",
+      "type": "dialogue",
+      "text": "「搁在多佛港那份电报旁边。让警长进来吧，顺便把门带严，别让穿堂风吹散了这几页损耗单。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N006"
+    },
+    {
+      "node_id": "V04_S24_N006",
+      "type": "action",
+      "text": "书吏欠身退下，雷斯垂德警长侧身跨进冷厅。他把警用圆顶硬檐帽摘下夹在左腋下，帽檐滴下的水珠砸在地毯边缘，袖口还带着泰晤士河边的潮气。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N007"
+    },
+    {
+      "node_id": "V04_S24_N007",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生，冒昧深夜打扰了。按您昨午留的话，我带人把苏格兰场东翼的旧档核了一遍，又盯紧了帕廷顿西棚的夜班交接。这是整理出来的清单，请您过目。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N008"
+    },
+    {
+      "node_id": "V04_S24_N008",
+      "type": "action",
+      "text": "警长右手摩挲着第二颗铜扣，左手掏出毛边黑皮记事本，翻开时指腹蹭过纸角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N009"
+    },
+    {
+      "node_id": "V04_S24_N009",
+      "type": "dialogue",
+      "text": "「不必急着念页码，雷斯垂德。白厅的冷厅从来不缺勤勉的夜班报告，缺的是能把赤字解释清楚的会计。这三份电报里哪一笔最要命，你先说说多佛港，还是先说说帕廷顿西棚？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N010"
+    },
+    {
+      "node_id": "V04_S24_N010",
+      "type": "dialogue",
+      "text": "「先报帕廷顿。西棚四月十一日的入库簿确实比验签晚了七十分钟，两只铁箱封铅轻了四盎司。可码头管事咬定是雨夜秤杆受潮，值班巡警也没撞见闲人翻越围栏。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N011"
+    },
+    {
+      "node_id": "V04_S24_N011",
+      "type": "dialogue",
+      "text": "「潮气能让秤杆偏差半盎司，却不能替人重新烫平铅印。苏格兰场如果连物理损耗和人工偷换都分不清，财政部明年就会替你们砍掉两成夜班经费。既然你替码头管事作保，就接着报多佛港吧。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N012"
+    },
+    {
+      "node_id": "V04_S24_N012",
+      "type": "dialogue",
+      "text": "「多佛港那边，今晚有两份假名头等舱预订挂在海运代理账上，船票用现钞付讫，没留汇票底根。海事巡查员去核对笔迹，对方说订票的先生半小时前刚改了下一班夜渡，行踪摸不着。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N013"
+    },
+    {
+      "node_id": "V04_S24_N013",
+      "type": "thought",
+      "text": "（三处消息凑在一起，他报的全是皮毛，真正的漏洞多半还压在他自己的东翼铁柜里。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_N014"
+    },
+    {
+      "node_id": "V04_S24_N014",
+      "type": "dialogue",
+      "text": "「那么东翼档案室呢？我记得苏格兰场前晚刚换过一批红封套的编号。你亲自去查了每一页底单，还是照旧交给底下的文书代劳、自己只在封皮上签了个名字？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N015"
+    },
+    {
+      "node_id": "V04_S24_N015",
+      "type": "dialogue",
+      "text": "「呃，东翼的铜锁一直完好，封蜡也没裂。我只是抽查了目录页，里头压着几份旧商栈传票和白教堂药房的报验单，没发现有人擅动。您放心，钥匙每天都拴在我自己腰上，我每天都亲自点印。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N016"
+    },
+    {
+      "node_id": "V04_S24_N016",
+      "type": "action",
+      "text": "说到“白教堂药房”，他停顿半拍，拇指又在第二颗铜扣上多转半圈。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N017"
+    },
+    {
+      "node_id": "V04_S24_N017",
+      "type": "dialogue",
+      "text": "「雷斯垂德，在白厅的账本里，封蜡完好只说明开封的人手艺够细，不说明内容没有缺损。你最近往东翼跑得这么勤，是不是也在替某家药铺掩盖几笔见不得光的坏账？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N018"
+    },
+    {
+      "node_id": "V04_S24_N018",
+      "type": "dialogue",
+      "text": "「先生，这话可冤枉我了。我跟着您办案这些年，哪敢私下藏匿药铺单据？东区的账本来就烂得发臭，我怕惊动了上面，才没敢贸然贴封条查封，更没收过白教堂半便士的好处。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1"
+    },
+    {
+      "node_id": "V04_S24_C1_A1",
+      "type": "dialogue",
+      "text": "「克勒肯维尔那年冬天也有一笔糊涂账，封蜡同样完好无损。雷斯垂德，你还记得那次白厅替你兜了多少人情体面吗？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_A2"
+    },
+    {
+      "node_id": "V04_S24_C1_A2",
+      "type": "dialogue",
+      "text": "「我当然记得，先生。那回是我手下疏忽，绝不会再有第二次。我今晚回警署就把东翼的红封套逐页拆开复核，连药房的每张收条都抄给您过目。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_A3"
+    },
+    {
+      "node_id": "V04_S24_C1_A3",
+      "type": "dialogue",
+      "text": "「拆之前先洗干净你家里那本旧账。若是发现哪一页换了墨水，不必慌着报案，先看看是谁借了你的钥匙。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_A4"
+    },
+    {
+      "node_id": "V04_S24_C1_A4",
+      "type": "dialogue",
+      "text": "「是，先生。我一定先查清自己这摊子，明早八点前把复核的细目送到您案头。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N019"
+    },
+    {
+      "node_id": "V04_S24_C1_B1",
+      "type": "dialogue",
+      "text": "「既然你把东翼看得这么牢靠，我倒放心了。案角那张牛皮纸信封是给多佛港海关的督查令，写着明夜十一点封锁三号泊位。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_B2"
+    },
+    {
+      "node_id": "V04_S24_C1_B2",
+      "type": "dialogue",
+      "text": "「您要我明早亲自送往多佛？可苏格兰场这边还有几桩零碎失窃案，我怕离开伦敦一天，白教堂那边会闹出乱子。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_B3"
+    },
+    {
+      "node_id": "V04_S24_C1_B3",
+      "type": "dialogue",
+      "text": "「你只需在苏格兰场的收发簿上挂个账，派个稳妥的副手去跑腿就够了。记住，这趟差事越少人知道，损耗就越低。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_B4"
+    },
+    {
+      "node_id": "V04_S24_C1_B4",
+      "type": "dialogue",
+      "text": "「明白，我回去就把督查令锁进抽屉，天亮后挑两个最老实的探员带往车站。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N019"
+    },
+    {
+      "node_id": "V04_S24_C1_C1",
+      "type": "dialogue",
+      "text": "「我不打算怀疑你的忠诚，雷斯垂德。只是伦敦最近雨多，年轻人鞋底容易沾上东区的泥。你女儿平日热心救济穷人，也该劝她少往药铺那边走动。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_C2"
+    },
+    {
+      "node_id": "V04_S24_C1_C2",
+      "type": "dialogue",
+      "text": "「先生，您怎么突然提起我女儿克拉拉？她不过跟着教会义工送些绷带和旧衣裳，从来不碰苏格兰场的案卷，更不会沾白教堂的药铺生意。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_C3"
+    },
+    {
+      "node_id": "V04_S24_C1_C3",
+      "type": "dialogue",
+      "text": "「教会义工的手套有时也会擦到别处的墨渍。我不替别人管教家眷，只提醒你一句，白厅清算坏账时从来不按亲疏打折。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C1_C4"
+    },
+    {
+      "node_id": "V04_S24_C1_C4",
+      "type": "dialogue",
+      "text": "「您放心，我今晚回去就管束她，这半个月绝不准她再往东区街巷乱跑半步。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N019"
+    },
+    {
+      "node_id": "V04_S24_N019",
+      "type": "narration",
+      "text": "壁炉上的挂钟敲过十一点二十五分。警长还站在地毯边缘，显然想再套一点口风。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S24_N020"
+    },
+    {
+      "node_id": "V04_S24_N020",
+      "type": "dialogue",
+      "text": "「先生，还有一件事得请示您。底下线人昨晚才递上补报，说前几日帕廷顿西棚出事后，贝克街那位福尔摩斯小姐曾去查过货棚外围，旧档里记过名的那个白教堂姑娘梅格·凯恩也露了面。苏格兰场要不要先发一张传票？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N021"
+    },
+    {
+      "node_id": "V04_S24_N021",
+      "type": "dialogue",
+      "text": "「我妹妹做事从来不看警署的传票。你若是发出去，只会替《泰晤士报》添一段免费的花边新闻。至于白教堂那位梅格·凯恩，她的账归内务部自行处置，不必劳烦你插手。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N022"
+    },
+    {
+      "node_id": "V04_S24_N022",
+      "type": "dialogue",
+      "text": "「明白了。那我就只管盯着帕廷顿和多佛港的外围线人，把内圈彻底让出来。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N023"
+    },
+    {
+      "node_id": "V04_S24_N023",
+      "type": "dialogue",
+      "text": "「去吧，警长。雨越下越大，趁马车夫还没睡着，早些回苏格兰场核对你的钥匙串。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N024"
+    },
+    {
+      "node_id": "V04_S24_N024",
+      "type": "action",
+      "text": "雷斯垂德把记事本塞回内袋，仓促欠身致意，退到门廊外才把圆顶硬檐帽重新扣回头上。门锁轻咔一声落位，走廊里的靴音渐渐远去了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N025"
+    },
+    {
+      "node_id": "V04_S24_N025",
+      "type": "action",
+      "text": "我起身绕过橡木长案，推开壁炉左侧那扇裹着黑铁皮的暗门，走进内务部档案密室。煤气壁灯调在最暗的一格，铁柜排成两列冷硬的影子。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N026"
+    },
+    {
+      "node_id": "V04_S24_N026",
+      "type": "action",
+      "text": "我拧开第三格铁柜的铜锁，抽出那份越写越厚的灰皮档案。封面右上角用红墨水写着“梅格·凯恩”，底下夹着第欧根尼侧廊那张反剪电报的抄件。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N027"
+    },
+    {
+      "node_id": "V04_S24_N027",
+      "type": "thought",
+      "text": "（四月十二日在第欧根尼暖阁，她连黑羊皮手套都没脱，就敢拿私扣货单反咬白厅一口。我当时只给了她四十八小时宽限，如今已经超期了整整九天。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_N028"
+    },
+    {
+      "node_id": "V04_S24_N028",
+      "type": "action",
+      "text": "我把梅费尔花房的急电摊在灰皮档案旁边，指腹敲了敲“瑞士转运”和“伯尔斯通”那几行铅字，炭火的光影落在表盖的细纹上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N029"
+    },
+    {
+      "node_id": "V04_S24_N029",
+      "type": "thought",
+      "text": "（莫里亚蒂急着在四月底过海，夏洛蒂又总爱往最危险的崖边凑。至于梅格·凯恩，我看不清她在暗室里究竟替谁盘算，却知道她手里的每张废纸都在抬高帝国的代价底线。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_N030"
+    },
+    {
+      "node_id": "V04_S24_N030",
+      "type": "dialogue",
+      "text": "「好吧，凯恩小姐。既然你不肯安分地当一枚便宜的筹码，我就只好把多佛港和肯特郡的折旧账一并算在你的名下了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_N031"
+    },
+    {
+      "node_id": "V04_S24_N031",
+      "type": "narration",
+      "text": "黄铜印章和暗红火漆就搁在档案旁边，电报机室的夜班收发员还在楼下等着签发今夜最后一道双轨暗令。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S24_C2"
+    },
+    {
+      "node_id": "V04_S24_C2_A1",
+      "type": "action",
+      "text": "我蘸墨在多佛港密令写下“只记船名，不扣行李”，另附肯特郡观察指令。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_C2_A2"
+    },
+    {
+      "node_id": "V04_S24_C2_A2",
+      "type": "thought",
+      "text": "（扣下白教堂那个跑腿姑娘，至多罚没三百镑；撬开莫里亚蒂瑞士金库，却能抵消半季赤字。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_C2_A3"
+    },
+    {
+      "node_id": "V04_S24_C2_A3",
+      "type": "dialogue",
+      "text": "「替我省一点抓人的力气，凯恩小姐。你只管往海边跑，我会替你记清每一个接头的名字和班次。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C2_A4"
+    },
+    {
+      "node_id": "V04_S24_C2_A4",
+      "type": "action",
+      "text": "暗红火漆滴落，黄铜印章烙下一枚素面圆环。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N032"
+    },
+    {
+      "node_id": "V04_S24_C2_B1",
+      "type": "action",
+      "text": "我抽出内务部素笺，致信肯特郡疗养院院长，留出二楼朝南的带锁套间。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_C2_B2"
+    },
+    {
+      "node_id": "V04_S24_C2_B2",
+      "type": "thought",
+      "text": "（夏洛蒂从来不看结算单上的损耗。她若在多佛港前还不回头，我就替她订好肯特郡的返程票。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_C2_B3"
+    },
+    {
+      "node_id": "V04_S24_C2_B3",
+      "type": "dialogue",
+      "text": "「把夏洛蒂关在铁窗里很难看，但总比让她在阿尔卑斯转运线或多佛港海雾里变成一笔坏账体面得多。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C2_B4"
+    },
+    {
+      "node_id": "V04_S24_C2_B4",
+      "type": "action",
+      "text": "火漆凝固，我把肯特郡车次表夹进信页背后。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N032"
+    },
+    {
+      "node_id": "V04_S24_C2_C1",
+      "type": "action",
+      "text": "我签下两道查封通知，明早九点同时冻结白教堂药房的外围货款与汇票。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_C2_C2"
+    },
+    {
+      "node_id": "V04_S24_C2_C2",
+      "type": "thought",
+      "text": "（留太多退路只会纵容她咬伤管家。掐断她的货款与汇兑，她明晚就会自己走进白厅。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_C2_C3"
+    },
+    {
+      "node_id": "V04_S24_C2_C3",
+      "type": "dialogue",
+      "text": "「既然讲条件太费口舌，那就直接断掉她的赊账与汇票。我倒想看看，没有现钞和药票的凯恩小姐还能撑几个钟头。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S24_C2_C4"
+    },
+    {
+      "node_id": "V04_S24_C2_C4",
+      "type": "action",
+      "text": "暗红火漆压实，两道调令并排扣进公文皮囊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N032"
+    },
+    {
+      "node_id": "V04_S24_N032",
+      "type": "narration",
+      "text": "伦敦雨夜的钟声隔着厚重石墙闷闷地传进来，已经接近十一点五十五分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S24_N033"
+    },
+    {
+      "node_id": "V04_S24_N033",
+      "type": "action",
+      "text": "我掏出金质怀表看了一眼指针，轻轻按合表盖，“咔哒”一声在空旷的档案密室里显得格外清脆。随后我将封好火漆的双轨暗令压进白厅铁柜最底层，重新转死了黄铜锁舌。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S24_N034"
+    },
+    {
+      "node_id": "V04_S24_N034",
+      "type": "thought",
+      "text": "（多佛港、帕廷顿、白教堂、梅费尔。四笔账凑齐在同一张结算单上，连白厅也替这出戏付不起拖延的利息了。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought",
+      "next_node_id": "V04_S24_N035"
+    },
+    {
+      "node_id": "V04_S24_N035",
+      "type": "action",
+      "text": "我走回冷厅的长窗前，望向被雨水泡暗的白厅长街。煤气街灯在雾气里排成一串冷黄的算珠，四月最后的摊牌已经开始倒数计时了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S24_C1",
+      "prompt": "雷斯垂德握紧毛边记事本，额角沾着未擦干的雨水。白教堂药房的账路明显漏了风，该如何敲打这位警长并试出他的底细：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S24_C1_A",
+          "text": "点出克勒肯维尔旧账：轻声提起他当年遗漏的旧案折耗，逼他今晚回去自查家门与东翼红封套。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_clerkenwell_probe": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_A1",
+          "source_text": "点出克勒肯维尔旧账：轻声提起他当年遗漏的旧案折耗，逼他今晚回去自查家门与东翼红封套。"
+        },
+        {
+          "choice_id": "V04_S24_C1_B",
+          "text": "顺手递出假督查令：装作满意他的汇报，签一张多佛港的假督查令，看他把风声漏给哪一方。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_dover_fake_order": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_B1",
+          "source_text": "顺手递出假督查令：装作满意他的汇报，签一张多佛港的假督查令，看他把风声漏给哪一方。"
+        },
+        {
+          "choice_id": "V04_S24_C1_C",
+          "text": "冷淡提醒家眷边界：不追问封套真伪，只淡淡提醒他别让年轻女儿卷进东区药铺的坏账里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_daughter_warning": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_C1",
+          "source_text": "冷淡提醒家眷边界：不追问封套真伪，只淡淡提醒他别让年轻女儿卷进东区药铺的坏账里。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S24_C2",
+      "prompt": "面对梅格·凯恩越写越厚的赤字档案与三份急电，迈克罗夫特决定签发哪一道发往多佛港与肯特郡的双轨暗令：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S24_C2_A",
+          "text": "放长线撬瑞士金库：暂缓抓捕梅格，密令多佛港放行异常船客，借她把莫里亚蒂的瑞士金库账本逼出水面。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_bait_swiss_vault": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_A1",
+          "source_text": "放长线撬瑞士金库：暂缓抓捕梅格，密令多佛港放行异常船客，借她把莫里亚蒂的瑞士金库账本逼出水面。"
+        },
+        {
+          "choice_id": "V04_S24_C2_B",
+          "text": "预留肯特郡疗养院：致信肯特郡疗养院院长提前留出软禁床位，一旦夏洛蒂过海失控便直接拦下强制休养。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_kent_sanatorium_bed": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_B1",
+          "source_text": "预留肯特郡疗养院：致信肯特郡疗养院院长提前留出软禁床位，一旦夏洛蒂过海失控便直接拦下强制休养。"
+        },
+        {
+          "choice_id": "V04_S24_C2_C",
+          "text": "封锁白教堂药房账路：命税关与内务部明早切断药房所有外围账路，逼梅格走投无路自己走进白厅戴上项圈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_lock_whitechapel_ledger": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_C1",
+          "source_text": "封锁白教堂药房账路：命税关与内务部明早切断药房所有外围账路，逼梅格走投无路自己走进白厅戴上项圈。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S24_N001",
+      "type": "narration",
+      "next_node_id": "V04_S24_N002",
+      "text": "一八八二年四月二十一日，星期五，晚上十一点零五分。雨丝斜斜敲着白厅内务部二楼冷厅的长窗，壁炉里的碎煤燃得微弱，火光勉强照亮了橡木案面上的三份赤字电报。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S24_N002",
+      "type": "action",
+      "next_node_id": "V04_S24_N003",
+      "text": "我的深灰礼帽早已摘下，搁在靠墙的长柄黑伞旁边，伞尖还在往铜托盘里渗雨水。我坐进高背皮椅，拇指顺着金质怀表的表盖边缘缓缓摩挲了一圈。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N003",
+      "type": "action",
+      "next_node_id": "V04_S24_N004",
+      "text": "门轴轻响，夜班机要书吏端着黄铜托盘进来，放下第四张刚拆封的电报纸，脚步轻得几乎贴着地毯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N005",
+      "text": "「先生，盯梢梅费尔花房的外围眼线守满一昼夜后刚译完汇总急电，确认昨午三方谈完各自散场，各自都往车站与码头探了路。雷斯垂德警长已在门外候了十分钟，身上淋得湿透。」",
+      "speaker_label": "夜班机要书吏",
+      "speaker_id": "char_npc_clerk",
+      "speaker_name": "夜班机要书吏",
+      "speaker": "char_npc_clerk",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N006",
+      "text": "「搁在多佛港那份电报旁边。让警长进来吧，顺便把门带严，别让穿堂风吹散了这几页损耗单。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N006",
+      "type": "action",
+      "next_node_id": "V04_S24_N007",
+      "text": "书吏欠身退下，雷斯垂德警长侧身跨进冷厅。他把警用圆顶硬檐帽摘下夹在左腋下，帽檐滴下的水珠砸在地毯边缘，袖口还带着泰晤士河边的潮气。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N008",
+      "text": "「福尔摩斯先生，冒昧深夜打扰了。按您昨午留的话，我带人把苏格兰场东翼的旧档核了一遍，又盯紧了帕廷顿西棚的夜班交接。这是整理出来的清单，请您过目。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N008",
+      "type": "action",
+      "next_node_id": "V04_S24_N009",
+      "text": "警长右手摩挲着第二颗铜扣，左手掏出毛边黑皮记事本，翻开时指腹蹭过纸角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N010",
+      "text": "「不必急着念页码，雷斯垂德。白厅的冷厅从来不缺勤勉的夜班报告，缺的是能把赤字解释清楚的会计。这三份电报里哪一笔最要命，你先说说多佛港，还是先说说帕廷顿西棚？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N011",
+      "text": "「先报帕廷顿。西棚四月十一日的入库簿确实比验签晚了七十分钟，两只铁箱封铅轻了四盎司。可码头管事咬定是雨夜秤杆受潮，值班巡警也没撞见闲人翻越围栏。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N012",
+      "text": "「潮气能让秤杆偏差半盎司，却不能替人重新烫平铅印。苏格兰场如果连物理损耗和人工偷换都分不清，财政部明年就会替你们砍掉两成夜班经费。既然你替码头管事作保，就接着报多佛港吧。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N013",
+      "text": "「多佛港那边，今晚有两份假名头等舱预订挂在海运代理账上，船票用现钞付讫，没留汇票底根。海事巡查员去核对笔迹，对方说订票的先生半小时前刚改了下一班夜渡，行踪摸不着。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N013",
+      "type": "thought",
+      "next_node_id": "V04_S24_N014",
+      "text": "（三处消息凑在一起，他报的全是皮毛，真正的漏洞多半还压在他自己的东翼铁柜里。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N015",
+      "text": "「那么东翼档案室呢？我记得苏格兰场前晚刚换过一批红封套的编号。你亲自去查了每一页底单，还是照旧交给底下的文书代劳、自己只在封皮上签了个名字？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N016",
+      "text": "「呃，东翼的铜锁一直完好，封蜡也没裂。我只是抽查了目录页，里头压着几份旧商栈传票和白教堂药房的报验单，没发现有人擅动。您放心，钥匙每天都拴在我自己腰上，我每天都亲自点印。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N016",
+      "type": "action",
+      "next_node_id": "V04_S24_N017",
+      "text": "说到“白教堂药房”，他停顿半拍，拇指又在第二颗铜扣上多转半圈。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N018",
+      "text": "「雷斯垂德，在白厅的账本里，封蜡完好只说明开封的人手艺够细，不说明内容没有缺损。你最近往东翼跑得这么勤，是不是也在替某家药铺掩盖几笔见不得光的坏账？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1",
+      "text": "「先生，这话可冤枉我了。我跟着您办案这些年，哪敢私下藏匿药铺单据？东区的账本来就烂得发臭，我怕惊动了上面，才没敢贸然贴封条查封，更没收过白教堂半便士的好处。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1",
+      "type": "choice",
+      "prompt": "雷斯垂德握紧毛边记事本，额角沾着未擦干的雨水。白教堂药房的账路明显漏了风，该如何敲打这位警长并试出他的底细：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S24_C1_A",
+          "text": "点出克勒肯维尔旧账：轻声提起他当年遗漏的旧案折耗，逼他今晚回去自查家门与东翼红封套。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_clerkenwell_probe": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_A1",
+          "source_text": "点出克勒肯维尔旧账：轻声提起他当年遗漏的旧案折耗，逼他今晚回去自查家门与东翼红封套。"
+        },
+        {
+          "choice_id": "V04_S24_C1_B",
+          "text": "顺手递出假督查令：装作满意他的汇报，签一张多佛港的假督查令，看他把风声漏给哪一方。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_dover_fake_order": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_B1",
+          "source_text": "顺手递出假督查令：装作满意他的汇报，签一张多佛港的假督查令，看他把风声漏给哪一方。"
+        },
+        {
+          "choice_id": "V04_S24_C1_C",
+          "text": "冷淡提醒家眷边界：不追问封套真伪，只淡淡提醒他别让年轻女儿卷进东区药铺的坏账里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c1_daughter_warning": true
+            }
+          },
+          "next_node_id": "V04_S24_C1_C1",
+          "source_text": "冷淡提醒家眷边界：不追问封套真伪，只淡淡提醒他别让年轻女儿卷进东区药铺的坏账里。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S24_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_A2",
+      "text": "「克勒肯维尔那年冬天也有一笔糊涂账，封蜡同样完好无损。雷斯垂德，你还记得那次白厅替你兜了多少人情体面吗？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_A3",
+      "text": "「我当然记得，先生。那回是我手下疏忽，绝不会再有第二次。我今晚回警署就把东翼的红封套逐页拆开复核，连药房的每张收条都抄给您过目。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_A4",
+      "text": "「拆之前先洗干净你家里那本旧账。若是发现哪一页换了墨水，不必慌着报案，先看看是谁借了你的钥匙。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N019",
+      "text": "「是，先生。我一定先查清自己这摊子，明早八点前把复核的细目送到您案头。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_B2",
+      "text": "「既然你把东翼看得这么牢靠，我倒放心了。案角那张牛皮纸信封是给多佛港海关的督查令，写着明夜十一点封锁三号泊位。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_B3",
+      "text": "「您要我明早亲自送往多佛？可苏格兰场这边还有几桩零碎失窃案，我怕离开伦敦一天，白教堂那边会闹出乱子。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_B4",
+      "text": "「你只需在苏格兰场的收发簿上挂个账，派个稳妥的副手去跑腿就够了。记住，这趟差事越少人知道，损耗就越低。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N019",
+      "text": "「明白，我回去就把督查令锁进抽屉，天亮后挑两个最老实的探员带往车站。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_C2",
+      "text": "「我不打算怀疑你的忠诚，雷斯垂德。只是伦敦最近雨多，年轻人鞋底容易沾上东区的泥。你女儿平日热心救济穷人，也该劝她少往药铺那边走动。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_C3",
+      "text": "「先生，您怎么突然提起我女儿克拉拉？她不过跟着教会义工送些绷带和旧衣裳，从来不碰苏格兰场的案卷，更不会沾白教堂的药铺生意。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C1_C4",
+      "text": "「教会义工的手套有时也会擦到别处的墨渍。我不替别人管教家眷，只提醒你一句，白厅清算坏账时从来不按亲疏打折。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N019",
+      "text": "「您放心，我今晚回去就管束她，这半个月绝不准她再往东区街巷乱跑半步。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N019",
+      "type": "narration",
+      "next_node_id": "V04_S24_N020",
+      "text": "壁炉上的挂钟敲过十一点二十五分。警长还站在地毯边缘，显然想再套一点口风。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S24_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N021",
+      "text": "「先生，还有一件事得请示您。底下线人昨晚才递上补报，说前几日帕廷顿西棚出事后，贝克街那位福尔摩斯小姐曾去查过货棚外围，旧档里记过名的那个白教堂姑娘梅格·凯恩也露了面。苏格兰场要不要先发一张传票？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N022",
+      "text": "「我妹妹做事从来不看警署的传票。你若是发出去，只会替《泰晤士报》添一段免费的花边新闻。至于白教堂那位梅格·凯恩，她的账归内务部自行处置，不必劳烦你插手。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N023",
+      "text": "「明白了。那我就只管盯着帕廷顿和多佛港的外围线人，把内圈彻底让出来。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N024",
+      "text": "「去吧，警长。雨越下越大，趁马车夫还没睡着，早些回苏格兰场核对你的钥匙串。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N024",
+      "type": "action",
+      "next_node_id": "V04_S24_N025",
+      "text": "雷斯垂德把记事本塞回内袋，仓促欠身致意，退到门廊外才把圆顶硬檐帽重新扣回头上。门锁轻咔一声落位，走廊里的靴音渐渐远去了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N025",
+      "type": "action",
+      "next_node_id": "V04_S24_N026",
+      "text": "我起身绕过橡木长案，推开壁炉左侧那扇裹着黑铁皮的暗门，走进内务部档案密室。煤气壁灯调在最暗的一格，铁柜排成两列冷硬的影子。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N026",
+      "type": "action",
+      "next_node_id": "V04_S24_N027",
+      "text": "我拧开第三格铁柜的铜锁，抽出那份越写越厚的灰皮档案。封面右上角用红墨水写着“梅格·凯恩”，底下夹着第欧根尼侧廊那张反剪电报的抄件。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N027",
+      "type": "thought",
+      "next_node_id": "V04_S24_N028",
+      "text": "（四月十二日在第欧根尼暖阁，她连黑羊皮手套都没脱，就敢拿私扣货单反咬白厅一口。我当时只给了她四十八小时宽限，如今已经超期了整整九天。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_N028",
+      "type": "action",
+      "next_node_id": "V04_S24_N029",
+      "text": "我把梅费尔花房的急电摊在灰皮档案旁边，指腹敲了敲“瑞士转运”和“伯尔斯通”那几行铅字，炭火的光影落在表盖的细纹上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N029",
+      "type": "thought",
+      "next_node_id": "V04_S24_N030",
+      "text": "（莫里亚蒂急着在四月底过海，夏洛蒂又总爱往最危险的崖边凑。至于梅格·凯恩，我看不清她在暗室里究竟替谁盘算，却知道她手里的每张废纸都在抬高帝国的代价底线。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_N031",
+      "text": "「好吧，凯恩小姐。既然你不肯安分地当一枚便宜的筹码，我就只好把多佛港和肯特郡的折旧账一并算在你的名下了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_N031",
+      "type": "narration",
+      "next_node_id": "V04_S24_C2",
+      "text": "黄铜印章和暗红火漆就搁在档案旁边，电报机室的夜班收发员还在楼下等着签发今夜最后一道双轨暗令。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S24_C2",
+      "type": "choice",
+      "prompt": "面对梅格·凯恩越写越厚的赤字档案与三份急电，迈克罗夫特决定签发哪一道发往多佛港与肯特郡的双轨暗令：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S24_C2_A",
+          "text": "放长线撬瑞士金库：暂缓抓捕梅格，密令多佛港放行异常船客，借她把莫里亚蒂的瑞士金库账本逼出水面。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_bait_swiss_vault": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_A1",
+          "source_text": "放长线撬瑞士金库：暂缓抓捕梅格，密令多佛港放行异常船客，借她把莫里亚蒂的瑞士金库账本逼出水面。"
+        },
+        {
+          "choice_id": "V04_S24_C2_B",
+          "text": "预留肯特郡疗养院：致信肯特郡疗养院院长提前留出软禁床位，一旦夏洛蒂过海失控便直接拦下强制休养。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_kent_sanatorium_bed": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_B1",
+          "source_text": "预留肯特郡疗养院：致信肯特郡疗养院院长提前留出软禁床位，一旦夏洛蒂过海失控便直接拦下强制休养。"
+        },
+        {
+          "choice_id": "V04_S24_C2_C",
+          "text": "封锁白教堂药房账路：命税关与内务部明早切断药房所有外围账路，逼梅格走投无路自己走进白厅戴上项圈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v04_s24_c2_lock_whitechapel_ledger": true
+            }
+          },
+          "next_node_id": "V04_S24_C2_C1",
+          "source_text": "封锁白教堂药房账路：命税关与内务部明早切断药房所有外围账路，逼梅格走投无路自己走进白厅戴上项圈。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S24_C2_A1",
+      "type": "action",
+      "next_node_id": "V04_S24_C2_A2",
+      "text": "我蘸墨在多佛港密令写下“只记船名，不扣行李”，另附肯特郡观察指令。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_C2_A2",
+      "type": "thought",
+      "next_node_id": "V04_S24_C2_A3",
+      "text": "（扣下白教堂那个跑腿姑娘，至多罚没三百镑；撬开莫里亚蒂瑞士金库，却能抵消半季赤字。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C2_A4",
+      "text": "「替我省一点抓人的力气，凯恩小姐。你只管往海边跑，我会替你记清每一个接头的名字和班次。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C2_A4",
+      "type": "action",
+      "next_node_id": "V04_S24_N032",
+      "text": "暗红火漆滴落，黄铜印章烙下一枚素面圆环。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_C2_B1",
+      "type": "action",
+      "next_node_id": "V04_S24_C2_B2",
+      "text": "我抽出内务部素笺，致信肯特郡疗养院院长，留出二楼朝南的带锁套间。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_C2_B2",
+      "type": "thought",
+      "next_node_id": "V04_S24_C2_B3",
+      "text": "（夏洛蒂从来不看结算单上的损耗。她若在多佛港前还不回头，我就替她订好肯特郡的返程票。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C2_B4",
+      "text": "「把夏洛蒂关在铁窗里很难看，但总比让她在阿尔卑斯转运线或多佛港海雾里变成一笔坏账体面得多。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S24_N032",
+      "text": "火漆凝固，我把肯特郡车次表夹进信页背后。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_C2_C1",
+      "type": "action",
+      "next_node_id": "V04_S24_C2_C2",
+      "text": "我签下两道查封通知，明早九点同时冻结白教堂药房的外围货款与汇票。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_C2_C2",
+      "type": "thought",
+      "next_node_id": "V04_S24_C2_C3",
+      "text": "（留太多退路只会纵容她咬伤管家。掐断她的货款与汇兑，她明晚就会自己走进白厅。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S24_C2_C4",
+      "text": "「既然讲条件太费口舌，那就直接断掉她的赊账与汇票。我倒想看看，没有现钞和药票的凯恩小姐还能撑几个钟头。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S24_C2_C4",
+      "type": "action",
+      "next_node_id": "V04_S24_N032",
+      "text": "暗红火漆压实，两道调令并排扣进公文皮囊。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N032",
+      "type": "narration",
+      "next_node_id": "V04_S24_N033",
+      "text": "伦敦雨夜的钟声隔着厚重石墙闷闷地传进来，已经接近十一点五十五分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S24_N033",
+      "type": "action",
+      "next_node_id": "V04_S24_N034",
+      "text": "我掏出金质怀表看了一眼指针，轻轻按合表盖，“咔哒”一声在空旷的档案密室里显得格外清脆。随后我将封好火漆的双轨暗令压进白厅铁柜最底层，重新转死了黄铜锁舌。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S24_N034",
+      "type": "thought",
+      "next_node_id": "V04_S24_N035",
+      "text": "（多佛港、帕廷顿、白教堂、梅费尔。四笔账凑齐在同一张结算单上，连白厅也替这出戏付不起拖延的利息了。）",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S24_N035",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我走回冷厅的长窗前，望向被雨水泡暗的白厅长街。煤气街灯在雾气里排成一串冷黄的算珠，四月最后的摊牌已经开始倒数计时了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

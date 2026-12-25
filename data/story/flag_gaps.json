@@ -1,0 +1,46 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": "data/story/scenes",
+  "compared_with": "data/story/effects.json",
+  "rules": {
+    "reads": "A flag read is a choice condition flag field, a flag inside conditions.all, or a condition key that a converted scene writes. A comparison such as >= 0 is not a flag read.",
+    "writes": "A flag write is taken from the converted scene option and its stored effects. clue:, item:, and risk: strings are not flag writes.",
+    "prefix": "A flag: prefix is the same flag id as the unprefixed id.",
+    "listed": "A scene flag write is listed when effects.json has a row for the same scene, node, choice, and flag id."
+  },
+  "counts": {
+    "flag_read_unwritten": 3,
+    "flag_write_unlisted": 0,
+    "effect_row_missing_target": 0
+  },
+  "gaps": [
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "flag_id": "r3_s08_fold_clue_found",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "flag_id": "r3_s08_grey_wax_note",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "flag_id": "r3_s09_hijack_confirmed",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    }
+  ]
+}

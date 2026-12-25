@@ -1,0 +1,1411 @@
+{
+  "scene_id": "V02_S18",
+  "title": "V02_S18｜幕间 B｜窗棂霜花与第二把黄铜钥匙：克拉拉·雷斯垂德的深夜反守",
+  "volume_id": "V02",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_clara",
+  "entry_node_id": "V02_S18_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年12月29日（星期四）23:50，雷斯垂德府邸二楼闺房。克拉拉·雷斯垂德戴素白蕾丝束带软帽，在残烛下稳住心神，接住了半夜醉醒索水、披睡袍毛呢外衣却未戴警帽的父亲关于白教堂送药姑娘的盘问，未露破绽。父亲退回主卧后，她独自核对城西公证行催款信、东区码头旧卷抄本及照肥皂蜡模挫出的第二把黄铜钥匙，敲定了新年前的藏匿与递交安排，吹灯入暗并隔着裙袋按住钥匙默背旧卷编号。",
+  "location_id": "LOC_lestrade_parlor_night",
+  "meta": {
+    "time": "1881年12月29日（星期四）23:05–23:50",
+    "location": "雷斯垂德府邸二楼闺房与走廊（室内）",
+    "location_id": "LOC_lestrade_parlor_night",
+    "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1",
+    "cast": [
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": "BGM_clara_frost_midnight",
+    "hat_state_log": "深夜室内场景：克拉拉未戴外出礼帽，长发松挽并戴素白蕾丝束带软帽；雷斯垂德半夜醉醒索水，披深褐睡袍与警用毛呢外衣，未戴警帽。",
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V02_18_01",
+      "term": "城西催款信与展期日",
+      "unlock_node_id": "V02_S18_N002",
+      "status": "unlocked",
+      "protagonist_note": "城西公证行昨日寄来的信件（前天下午先派穿灰大衣的人到门廊留过口信），催促父亲年前结清旧账，落款展期日正好撞上东区码头旧卷里的巡逻空岗日。",
+      "category": "clue"
+    },
+    {
+      "glossary_id": "GLOSS_V02_18_02",
+      "term": "第二把黄铜钥匙",
+      "unlock_node_id": "V02_S18_N003",
+      "status": "unlocked",
+      "protagonist_note": "照着前些天用香皂拓下的蜡模新挫的书房暗屉副匙，齿痕干净利落，刚好能开父亲书房左手底层的档案暗锁（与早先收回的挂钟后旧匙不同）。",
+      "category": "item"
+    },
+    {
+      "glossary_id": "GLOSS_V02_18_03",
+      "term": "克勒肯维尔夜岗空缺",
+      "unlock_node_id": "V02_S18_N020",
+      "status": "unlocked",
+      "protagonist_note": "旧卷背面用蓝黑墨水标的几个深夜钟点，与父亲嘴里说‘巡逻队抽去盯码头’的日子对得上，显然早有人借公务做手脚。",
+      "category": "document"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V02_S18_N001",
+      "type": "narration",
+      "text": "1881年12月29日，星期四，夜里十一点零五分。泰晤士河吹来的干冷夜风顶着二楼玻璃窗，窗棂内侧已经爬满了一层细碎的霜花。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S18_N002"
+    },
+    {
+      "node_id": "V02_S18_N002",
+      "type": "action",
+      "text": "我长发松松挽着，头上只拢着一顶素白蕾丝束带软帽。床头牛脂蜡烛火苗偏斜，我掀开亚麻针线布，露出昨日城西公证行寄来的催款信与书房暗屉里多抄出来的东区码头旧卷。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "next_node_id": "V02_S18_N003"
+    },
+    {
+      "node_id": "V02_S18_N003",
+      "type": "action",
+      "text": "旧卷背面用蓝黑墨水标着克勒肯维尔夜岗空出的日子，与催款信展期日叠在同一天。线轴盒底下压着照肥皂蜡模新挫的第二把黄铜钥匙。走廊尽头忽然响起拖鞋蹭地声与一声酒嗝。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "alert",
+      "next_node_id": "V02_S18_N004"
+    },
+    {
+      "node_id": "V02_S18_N004",
+      "type": "action",
+      "text": "我把纸张卷进针线匣夹层扣好，钥匙滑进裙袋。刚端起矮几上的温壶，虚掩的房门就被指节叩了两下。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed",
+      "next_node_id": "V02_S18_N005"
+    },
+    {
+      "node_id": "V02_S18_N005",
+      "type": "dialogue",
+      "text": "“克拉拉，还没睡？我老远就看见你门缝里漏着亮光。去楼下替我倒杯温水，嗓子干得冒烟。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "impatient",
+      "next_node_id": "V02_S18_N006"
+    },
+    {
+      "node_id": "V02_S18_N006",
+      "type": "action",
+      "text": "门扇半开，父亲未戴警帽，披着深褐睡袍，外头罩着警用毛呢外衣，一身白兰地与冷煤烟味。他斜倚门框，拇指又去摩挲外衣第二颗铜扣。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "suspicious",
+      "next_node_id": "V02_S18_N007"
+    },
+    {
+      "node_id": "V02_S18_N007",
+      "type": "dialogue",
+      "text": "“父亲，灶间的火这个钟点早封上了，壶里倒还有温着的大麦茶。您夜里起得急，外头走廊风硬，先进来靠火炉边站会儿，我这就给您斟。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle",
+      "next_node_id": "V02_S18_N008"
+    },
+    {
+      "node_id": "V02_S18_N008",
+      "type": "dialogue",
+      "text": "“少操心火炉。大麦茶凑合吧，搁两块方糖。十一点多了，你还点着蜡烛摆弄什么？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern",
+      "next_node_id": "V02_S18_N009"
+    },
+    {
+      "node_id": "V02_S18_N009",
+      "type": "dialogue",
+      "text": "“给您缝常穿那件旧毛呢外套的里衬呢，前天出门袖口又磨线了。糖罐就在杯盘边上，您先抿一口润润嗓子。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild",
+      "next_node_id": "V02_S18_N010"
+    },
+    {
+      "node_id": "V02_S18_N010",
+      "type": "dialogue",
+      "text": "“你倒懂事，知道替家里省着点。今天在局里喝闷酒，不全是为了格雷格森抢功。开春后若能把西区那门亲事定下来，你也不用天天熬夜缝衣服。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "calculating",
+      "next_node_id": "V02_S18_N011"
+    },
+    {
+      "node_id": "V02_S18_N011",
+      "type": "dialogue",
+      "text": "“父亲操心了。家里柴炭用度都要靠您张罗，我多补几针算不了什么。只是西区那位先生年长许多，上回连咱们家茶具都要挑剔几句。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "quiet",
+      "next_node_id": "V02_S18_N011B"
+    },
+    {
+      "node_id": "V02_S18_N011B",
+      "type": "dialogue",
+      "text": "“挑剔几句怎么了？人家有体面产业，挑剔才叫讲究！明年开春苏格兰场要调刑事侦缉科主管，格雷格森天天在局长跟前献殷勤，我总得替咱们家铺条后路。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "impatient",
+      "next_node_id": "V02_S18_N011C"
+    },
+    {
+      "node_id": "V02_S18_N011C",
+      "type": "dialogue",
+      "text": "“父亲说的是，我自然听您的安排。茶快凉了，您要不要再添一点热茶？”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild",
+      "next_node_id": "V02_S18_N012"
+    },
+    {
+      "node_id": "V02_S18_N012",
+      "type": "dialogue",
+      "text": "“别打岔。上礼拜四晚上我回来，撞见白教堂那个送药的小丫头坐在偏厅里，当时累糊涂了没细问。前天听门房老太太提一嘴，说她圣诞节前拢共敲了三回后门？她到底找你什么事？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S18_N013"
+    },
+    {
+      "node_id": "V02_S18_N013",
+      "type": "dialogue",
+      "text": "“别当我忙着卷宗就糊涂了。上回折返拿皮卷宗袋，茶几边就多出条羊毛披肩。体面人家的闺女，怎么能跟白教堂来的丫头来往不清？她是不是往我书房里探过头？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern",
+      "next_node_id": "V02_S18_N014"
+    },
+    {
+      "node_id": "V02_S18_N014",
+      "type": "thought",
+      "text": "上个月我早把帕子流苏绞烂了。这会儿指尖落在膝头却很稳。他嘴里护着体面，眼角却直往抽屉边瞟。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "next_node_id": "V02_S18_C1"
+    },
+    {
+      "node_id": "V02_S18_C1_A1",
+      "type": "dialogue",
+      "text": "“父亲您误会了。教区太太上礼拜组织冬日缝补，叫我替几户寒门捎些旧毛线和润喉药膏。她就是药房派来送膏药和交旧线头的，哪敢往您书房里凑？您看那条披肩，里头针脚还是我自己夜里一针针改瘦的，省得去牛津街花冤枉钱。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle",
+      "next_node_id": "V02_S18_C1_A2"
+    },
+    {
+      "node_id": "V02_S18_C1_A2",
+      "type": "dialogue",
+      "text": "“教区太太的差事？那也该挑白天的钟点。前几天门房老太太糊里糊涂的，说什么天擦黑才走。省钱是好事，可门里门外总得讲分寸。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "awkward",
+      "next_node_id": "V02_S18_C1_A3"
+    },
+    {
+      "node_id": "V02_S18_C1_A3",
+      "type": "dialogue",
+      "text": "“知道了，父亲。以后我只叫她上午十点前搁在厨房门阶上，绝不叫她踏进客厅半步。您明天还得早起去局里看新案卷，别为这点小事气着自己。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "next_node_id": "V02_S18_C1_A4"
+    },
+    {
+      "node_id": "V02_S18_C1_A4",
+      "type": "dialogue",
+      "text": "“这话还算像样。我当了一辈子警察，最见不得家里乱了章法。行了，趁着茶还温着我喝完这口，你也早些吹灯。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "relieved",
+      "next_node_id": "V02_S18_N015"
+    },
+    {
+      "node_id": "V02_S18_C1_B1",
+      "type": "dialogue",
+      "text": "“门房老太太耳朵背，怕是把人记混了。送药的姑娘除了上回送节前干果和披肩那一趟，平时放下草药就走。倒是前天下午，城西来了个穿灰大衣的先生在门廊站了快刻把钟，非说找您讨什么年前的展期。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "innocent",
+      "next_node_id": "V02_S18_C1_B2"
+    },
+    {
+      "node_id": "V02_S18_C1_B2",
+      "type": "action",
+      "text": "父亲端着茶杯的手顿住，杯盖磕响一声。他松开杯耳，右手按住毛呢衣襟，拇指照旧把第二颗铜扣来回蹭了两遍。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "flustered",
+      "next_node_id": "V02_S18_C1_B3"
+    },
+    {
+      "node_id": "V02_S18_C1_B3",
+      "type": "dialogue",
+      "text": "“胡闹！城西公证行是公事周转，哪里是什么讨债的！你个丫头片子懂什么账目？门房老太太那个糊涂东西，明早我就得训她。以后前门来信，不许乱问，原封搁我书桌上。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "defensive",
+      "next_node_id": "V02_S18_C1_B4"
+    },
+    {
+      "node_id": "V02_S18_C1_B4",
+      "type": "dialogue",
+      "text": "“是，父亲，我自然不懂外头的账。只是想着您这阵子忙升迁已经够累了，那信我都没敢拆，您明早得空自己瞅吧。至于送药的姑娘，我以后也叫她少来凑热闹。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "next_node_id": "V02_S18_N015"
+    },
+    {
+      "node_id": "V02_S18_C1_C1",
+      "type": "dialogue",
+      "text": "“哎呦，父亲您小声些……我右边槽牙疼了一下午，才托药房捎来两包丁香粉敷着。对了，平安夜前夹在核销单底下的那页克勒肯维尔旧抄纸，没耽误您上交吧？”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "tired",
+      "next_node_id": "V02_S18_C1_C2"
+    },
+    {
+      "node_id": "V02_S18_C1_C2",
+      "type": "dialogue",
+      "text": "“什么克勒肯维尔……咳，那是我自己搁错了夹子！局长那边压根没提。牙疼就早点躺下，少记警署里这些琐碎名字。听清没有？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "uneasy",
+      "next_node_id": "V02_S18_C1_C3"
+    },
+    {
+      "node_id": "V02_S18_C1_C3",
+      "type": "dialogue",
+      "text": "“听清楚了，父亲。本来我算账就笨，多记几笔也容易弄混。丁香粉还是苦得很，我再漱口一回就吹灯。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild",
+      "next_node_id": "V02_S18_C1_C4"
+    },
+    {
+      "node_id": "V02_S18_C1_C4",
+      "type": "dialogue",
+      "text": "“记得把窗户扣严实，这鬼天气冻坏了脸面，过完年怎么出门见客。后门那丫头也别往屋里领了，省得外人嚼舌根。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "gruff",
+      "next_node_id": "V02_S18_N015"
+    },
+    {
+      "node_id": "V02_S18_N015",
+      "type": "action",
+      "text": "父亲一口喝干大麦茶，搁下空杯，理了理八字胡梢。他扫了眼针线匣，没看出破绽，便转身退回走廊。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "tired",
+      "next_node_id": "V02_S18_N016"
+    },
+    {
+      "node_id": "V02_S18_N016",
+      "type": "dialogue",
+      "text": "“对了，新年夜局里兴许要留守当值，后院铁闩早点插上。白教堂那边不太平，巡逻队都抽去盯码头了，听见敲门先问清是谁。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern",
+      "next_node_id": "V02_S18_N017"
+    },
+    {
+      "node_id": "V02_S18_N017",
+      "type": "dialogue",
+      "text": "“知道了，父亲。您慢走，走廊里黑，小心脚下台阶。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle",
+      "next_node_id": "V02_S18_N018"
+    },
+    {
+      "node_id": "V02_S18_N018",
+      "type": "narration",
+      "text": "脚步声慢慢远去，主卧房门轻轻阖上，插销闷响一声。二楼重新静下来，只剩墙角老座钟走着针。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S18_N019"
+    },
+    {
+      "node_id": "V02_S18_N019",
+      "type": "action",
+      "text": "我反锁房门，等了二十下钟摆，才端着烛台摊开催款信、东区码头旧卷抄本与第二把黄铜钥匙。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold",
+      "next_node_id": "V02_S18_N020"
+    },
+    {
+      "node_id": "V02_S18_N020",
+      "type": "dialogue",
+      "text": "“十一月三日，十二月五日的催函……”我把两页日期并排按在烛光下，声音压得极低，“再算上圣诞前我替梅格调包的那张核销单。原来公家的夜巡空岗，全拿去给城西的旧债展期铺路了。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed",
+      "next_node_id": "V02_S18_N021"
+    },
+    {
+      "node_id": "V02_S18_N021",
+      "type": "dialogue",
+      "text": "“离新年只剩两天了。梅格托人捎过字条，说新年前总得备妥一份干净凭据。父亲连开春的去处都替我盘算好了，我总不能再闭着眼替他瞒下去。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "determined",
+      "next_node_id": "V02_S18_C2"
+    },
+    {
+      "node_id": "V02_S18_C2_A1",
+      "type": "action",
+      "text": "我撬开玫瑰木针线匣的底衬，塞进旧卷抄本，上头码齐六卷蓝丝线与半块蜂蜡。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "next_node_id": "V02_S18_C2_A2"
+    },
+    {
+      "node_id": "V02_S18_C2_A2",
+      "type": "dialogue",
+      "text": "“这一份先压在我手边，谁翻书房也翻不着。明早得托人给梅格递个信，叫她来取东西时别急着露面。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold",
+      "next_node_id": "V02_S18_N022"
+    },
+    {
+      "node_id": "V02_S18_C2_B1",
+      "type": "action",
+      "text": "我用棕色油纸裹紧抄本与夜岗日期，套进粗麻布药包，滴两滴暗红封蜡压平线结。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed",
+      "next_node_id": "V02_S18_C2_B2"
+    },
+    {
+      "node_id": "V02_S18_C2_B2",
+      "type": "dialogue",
+      "text": "“东西理干净了，蜡也封严了。新年钟声敲响前，梅格只要在后巷轻敲两下，铁闩我随时能抽开。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle",
+      "next_node_id": "V02_S18_N022"
+    },
+    {
+      "node_id": "V02_S18_C2_C1",
+      "type": "action",
+      "text": "我擦净第二把黄铜钥匙上的铜屑黑灰，穿进黑缎带系紧，塞进衬衣内袋贴着心口放好。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "sharp",
+      "next_node_id": "V02_S18_C2_C2"
+    },
+    {
+      "node_id": "V02_S18_C2_C2",
+      "type": "dialogue",
+      "text": "“纸张容易受潮，账面也能重写。只要这把副匙贴身带着，书房暗屉里的东西就跑不掉。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold",
+      "next_node_id": "V02_S18_N022"
+    },
+    {
+      "node_id": "V02_S18_N022",
+      "type": "narration",
+      "text": "十一点五十，床头那截牛脂蜡烛只剩贴着铜托底的一洼热油。窗玻璃内侧的霜花顺着木棂又往前爬了一小片，把街灯的光筛成碎白的冷雾。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V02_S18_N023"
+    },
+    {
+      "node_id": "V02_S18_N023",
+      "type": "thought",
+      "text": "我抬手吹灭了最后的灯芯。屋里黑透之后，我隔着裙袋按住冰凉的钥匙齿，把书房暗屉里那份旧卷的编号又默背了一遍。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V02_S18_C1",
+      "prompt": "父亲攥着茶杯堵在门边，追问白教堂送药姑娘为何频繁登门。我该怎么接话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S18_C1_OPT1",
+          "text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_cite_charity_sewing",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_A1",
+          "source_text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。"
+        },
+        {
+          "choice_id": "V02_S18_C1_OPT2",
+          "text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_mention_debt_collector",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_B1",
+          "source_text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。"
+        },
+        {
+          "choice_id": "V02_S18_C1_OPT3",
+          "text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_feign_toothache_fatigue",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_C1",
+          "source_text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S18_C2",
+      "prompt": "离新年前夜只剩两天。摊在眼前的旧卷抄本与第二把黄铜钥匙，我该先怎么处置？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S18_C2_OPT1",
+          "text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_hide_copy_sewing_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_A1",
+          "source_text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。"
+        },
+        {
+          "choice_id": "V02_S18_C2_OPT2",
+          "text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_prepare_meg_packet",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_B1",
+          "source_text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。"
+        },
+        {
+          "choice_id": "V02_S18_C2_OPT3",
+          "text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_keep_duplicate_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_C1",
+          "source_text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V02_S18_N001",
+      "type": "narration",
+      "next_node_id": "V02_S18_N002",
+      "text": "1881年12月29日，星期四，夜里十一点零五分。泰晤士河吹来的干冷夜风顶着二楼玻璃窗，窗棂内侧已经爬满了一层细碎的霜花。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S18_N002",
+      "type": "action",
+      "next_node_id": "V02_S18_N003",
+      "text": "我长发松松挽着，头上只拢着一顶素白蕾丝束带软帽。床头牛脂蜡烛火苗偏斜，我掀开亚麻针线布，露出昨日城西公证行寄来的催款信与书房暗屉里多抄出来的东区码头旧卷。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S18_N003",
+      "type": "action",
+      "next_node_id": "V02_S18_N004",
+      "text": "旧卷背面用蓝黑墨水标着克勒肯维尔夜岗空出的日子，与催款信展期日叠在同一天。线轴盒底下压着照肥皂蜡模新挫的第二把黄铜钥匙。走廊尽头忽然响起拖鞋蹭地声与一声酒嗝。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "alert"
+    },
+    {
+      "node_id": "V02_S18_N004",
+      "type": "action",
+      "next_node_id": "V02_S18_N005",
+      "text": "我把纸张卷进针线匣夹层扣好，钥匙滑进裙袋。刚端起矮几上的温壶，虚掩的房门就被指节叩了两下。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S18_N005",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N006",
+      "text": "“克拉拉，还没睡？我老远就看见你门缝里漏着亮光。去楼下替我倒杯温水，嗓子干得冒烟。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "impatient"
+    },
+    {
+      "node_id": "V02_S18_N006",
+      "type": "action",
+      "next_node_id": "V02_S18_N007",
+      "text": "门扇半开，父亲未戴警帽，披着深褐睡袍，外头罩着警用毛呢外衣，一身白兰地与冷煤烟味。他斜倚门框，拇指又去摩挲外衣第二颗铜扣。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V02_S18_N007",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N008",
+      "text": "“父亲，灶间的火这个钟点早封上了，壶里倒还有温着的大麦茶。您夜里起得急，外头走廊风硬，先进来靠火炉边站会儿，我这就给您斟。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle"
+    },
+    {
+      "node_id": "V02_S18_N008",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N009",
+      "text": "“少操心火炉。大麦茶凑合吧，搁两块方糖。十一点多了，你还点着蜡烛摆弄什么？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern"
+    },
+    {
+      "node_id": "V02_S18_N009",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N010",
+      "text": "“给您缝常穿那件旧毛呢外套的里衬呢，前天出门袖口又磨线了。糖罐就在杯盘边上，您先抿一口润润嗓子。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild"
+    },
+    {
+      "node_id": "V02_S18_N010",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N011",
+      "text": "“你倒懂事，知道替家里省着点。今天在局里喝闷酒，不全是为了格雷格森抢功。开春后若能把西区那门亲事定下来，你也不用天天熬夜缝衣服。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "calculating"
+    },
+    {
+      "node_id": "V02_S18_N011",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N011B",
+      "text": "“父亲操心了。家里柴炭用度都要靠您张罗，我多补几针算不了什么。只是西区那位先生年长许多，上回连咱们家茶具都要挑剔几句。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "quiet"
+    },
+    {
+      "node_id": "V02_S18_N011B",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N011C",
+      "text": "“挑剔几句怎么了？人家有体面产业，挑剔才叫讲究！明年开春苏格兰场要调刑事侦缉科主管，格雷格森天天在局长跟前献殷勤，我总得替咱们家铺条后路。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "impatient"
+    },
+    {
+      "node_id": "V02_S18_N011C",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N012",
+      "text": "“父亲说的是，我自然听您的安排。茶快凉了，您要不要再添一点热茶？”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild"
+    },
+    {
+      "node_id": "V02_S18_N012",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N013",
+      "text": "“别打岔。上礼拜四晚上我回来，撞见白教堂那个送药的小丫头坐在偏厅里，当时累糊涂了没细问。前天听门房老太太提一嘴，说她圣诞节前拢共敲了三回后门？她到底找你什么事？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S18_N013",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N014",
+      "text": "“别当我忙着卷宗就糊涂了。上回折返拿皮卷宗袋，茶几边就多出条羊毛披肩。体面人家的闺女，怎么能跟白教堂来的丫头来往不清？她是不是往我书房里探过头？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern"
+    },
+    {
+      "node_id": "V02_S18_N014",
+      "type": "thought",
+      "next_node_id": "V02_S18_C1",
+      "text": "上个月我早把帕子流苏绞烂了。这会儿指尖落在膝头却很稳。他嘴里护着体面，眼角却直往抽屉边瞟。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S18_C1",
+      "type": "choice",
+      "prompt": "父亲攥着茶杯堵在门边，追问白教堂送药姑娘为何频繁登门。我该怎么接话？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S18_C1_OPT1",
+          "text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_cite_charity_sewing",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_A1",
+          "source_text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。"
+        },
+        {
+          "choice_id": "V02_S18_C1_OPT2",
+          "text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_mention_debt_collector",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_B1",
+          "source_text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。"
+        },
+        {
+          "choice_id": "V02_S18_C1_OPT3",
+          "text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c1_feign_toothache_fatigue",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C1_C1",
+          "source_text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S18_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_A2",
+      "text": "“父亲您误会了。教区太太上礼拜组织冬日缝补，叫我替几户寒门捎些旧毛线和润喉药膏。她就是药房派来送膏药和交旧线头的，哪敢往您书房里凑？您看那条披肩，里头针脚还是我自己夜里一针针改瘦的，省得去牛津街花冤枉钱。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle"
+    },
+    {
+      "node_id": "V02_S18_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_A3",
+      "text": "“教区太太的差事？那也该挑白天的钟点。前几天门房老太太糊里糊涂的，说什么天擦黑才走。省钱是好事，可门里门外总得讲分寸。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "awkward"
+    },
+    {
+      "node_id": "V02_S18_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_A4",
+      "text": "“知道了，父亲。以后我只叫她上午十点前搁在厨房门阶上，绝不叫她踏进客厅半步。您明天还得早起去局里看新案卷，别为这点小事气着自己。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S18_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N015",
+      "text": "“这话还算像样。我当了一辈子警察，最见不得家里乱了章法。行了，趁着茶还温着我喝完这口，你也早些吹灯。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "relieved"
+    },
+    {
+      "node_id": "V02_S18_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_B2",
+      "text": "“门房老太太耳朵背，怕是把人记混了。送药的姑娘除了上回送节前干果和披肩那一趟，平时放下草药就走。倒是前天下午，城西来了个穿灰大衣的先生在门廊站了快刻把钟，非说找您讨什么年前的展期。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "innocent"
+    },
+    {
+      "node_id": "V02_S18_C1_B2",
+      "type": "action",
+      "next_node_id": "V02_S18_C1_B3",
+      "text": "父亲端着茶杯的手顿住，杯盖磕响一声。他松开杯耳，右手按住毛呢衣襟，拇指照旧把第二颗铜扣来回蹭了两遍。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "flustered"
+    },
+    {
+      "node_id": "V02_S18_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_B4",
+      "text": "“胡闹！城西公证行是公事周转，哪里是什么讨债的！你个丫头片子懂什么账目？门房老太太那个糊涂东西，明早我就得训她。以后前门来信，不许乱问，原封搁我书桌上。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "defensive"
+    },
+    {
+      "node_id": "V02_S18_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N015",
+      "text": "“是，父亲，我自然不懂外头的账。只是想着您这阵子忙升迁已经够累了，那信我都没敢拆，您明早得空自己瞅吧。至于送药的姑娘，我以后也叫她少来凑热闹。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S18_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_C2",
+      "text": "“哎呦，父亲您小声些……我右边槽牙疼了一下午，才托药房捎来两包丁香粉敷着。对了，平安夜前夹在核销单底下的那页克勒肯维尔旧抄纸，没耽误您上交吧？”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S18_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_C3",
+      "text": "“什么克勒肯维尔……咳，那是我自己搁错了夹子！局长那边压根没提。牙疼就早点躺下，少记警署里这些琐碎名字。听清没有？”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "uneasy"
+    },
+    {
+      "node_id": "V02_S18_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C1_C4",
+      "text": "“听清楚了，父亲。本来我算账就笨，多记几笔也容易弄混。丁香粉还是苦得很，我再漱口一回就吹灯。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "mild"
+    },
+    {
+      "node_id": "V02_S18_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N015",
+      "text": "“记得把窗户扣严实，这鬼天气冻坏了脸面，过完年怎么出门见客。后门那丫头也别往屋里领了，省得外人嚼舌根。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "gruff"
+    },
+    {
+      "node_id": "V02_S18_N015",
+      "type": "action",
+      "next_node_id": "V02_S18_N016",
+      "text": "父亲一口喝干大麦茶，搁下空杯，理了理八字胡梢。他扫了眼针线匣，没看出破绽，便转身退回走廊。",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_name": "雷斯垂德警长",
+      "actor_id": "char_lestrade",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "tired"
+    },
+    {
+      "node_id": "V02_S18_N016",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N017",
+      "text": "“对了，新年夜局里兴许要留守当值，后院铁闩早点插上。白教堂那边不太平，巡逻队都抽去盯码头了，听见敲门先问清是谁。”",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "night_gown_overcoat_no_cap",
+      "expression_id": "stern"
+    },
+    {
+      "node_id": "V02_S18_N017",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N018",
+      "text": "“知道了，父亲。您慢走，走廊里黑，小心脚下台阶。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle"
+    },
+    {
+      "node_id": "V02_S18_N018",
+      "type": "narration",
+      "next_node_id": "V02_S18_N019",
+      "text": "脚步声慢慢远去，主卧房门轻轻阖上，插销闷响一声。二楼重新静下来，只剩墙角老座钟走着针。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S18_N019",
+      "type": "action",
+      "next_node_id": "V02_S18_N020",
+      "text": "我反锁房门，等了二十下钟摆，才端着烛台摊开催款信、东区码头旧卷抄本与第二把黄铜钥匙。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S18_N020",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N021",
+      "text": "“十一月三日，十二月五日的催函……”我把两页日期并排按在烛光下，声音压得极低，“再算上圣诞前我替梅格调包的那张核销单。原来公家的夜巡空岗，全拿去给城西的旧债展期铺路了。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S18_N021",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_C2",
+      "text": "“离新年只剩两天了。梅格托人捎过字条，说新年前总得备妥一份干净凭据。父亲连开春的去处都替我盘算好了，我总不能再闭着眼替他瞒下去。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "determined"
+    },
+    {
+      "node_id": "V02_S18_C2",
+      "type": "choice",
+      "prompt": "离新年前夜只剩两天。摊在眼前的旧卷抄本与第二把黄铜钥匙，我该先怎么处置？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V02_S18_C2_OPT1",
+          "text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_hide_copy_sewing_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_A1",
+          "source_text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。"
+        },
+        {
+          "choice_id": "V02_S18_C2_OPT2",
+          "text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_prepare_meg_packet",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_B1",
+          "source_text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。"
+        },
+        {
+          "choice_id": "V02_S18_C2_OPT3",
+          "text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v02_s18_c2_keep_duplicate_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V02_S18_C2_C1",
+          "source_text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。"
+        }
+      ]
+    },
+    {
+      "node_id": "V02_S18_C2_A1",
+      "type": "action",
+      "next_node_id": "V02_S18_C2_A2",
+      "text": "我撬开玫瑰木针线匣的底衬，塞进旧卷抄本，上头码齐六卷蓝丝线与半块蜂蜡。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V02_S18_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N022",
+      "text": "“这一份先压在我手边，谁翻书房也翻不着。明早得托人给梅格递个信，叫她来取东西时别急着露面。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S18_C2_B1",
+      "type": "action",
+      "next_node_id": "V02_S18_C2_B2",
+      "text": "我用棕色油纸裹紧抄本与夜岗日期，套进粗麻布药包，滴两滴暗红封蜡压平线结。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "composed"
+    },
+    {
+      "node_id": "V02_S18_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N022",
+      "text": "“东西理干净了，蜡也封严了。新年钟声敲响前，梅格只要在后巷轻敲两下，铁闩我随时能抽开。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "gentle"
+    },
+    {
+      "node_id": "V02_S18_C2_C1",
+      "type": "action",
+      "next_node_id": "V02_S18_C2_C2",
+      "text": "我擦净第二把黄铜钥匙上的铜屑黑灰，穿进黑缎带系紧，塞进衬衣内袋贴着心口放好。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "actor_id": "char_clara",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V02_S18_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V02_S18_N022",
+      "text": "“纸张容易受潮，账面也能重写。只要这把副匙贴身带着，书房暗屉里的东西就跑不掉。”",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V02_S18_N022",
+      "type": "narration",
+      "next_node_id": "V02_S18_N023",
+      "text": "十一点五十，床头那截牛脂蜡烛只剩贴着铜托底的一洼热油。窗玻璃内侧的霜花顺着木棂又往前爬了一小片，把街灯的光筛成碎白的冷雾。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V02_S18_N023",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "我抬手吹灭了最后的灯芯。屋里黑透之后，我隔着裙袋按住冰凉的钥匙齿，把书房暗屉里那份旧卷的编号又默背了一遍。",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "bedroom_softcap_night",
+      "expression_id": "calm"
+    }
+  ]
+}

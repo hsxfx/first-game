@@ -1,0 +1,1614 @@
+{
+  "scene_id": "V04_S17",
+  "title": "提琴断弦与帕廷顿煤灰：221B 的雾夜摊牌",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S17_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S17_N036：1882年4月14日23:55，梅格复戴深灰旧羊毛圆帽压严暗赤铜长发，黑羊皮长手套依然遮牢右腕旧疤，离开贝克街221B起居室步入夜雾。",
+  "location_id": "loc_baker_street_221b_interior",
+  "meta": {
+    "time": "1882-04-14 23:00-23:55",
+    "location": "贝克街 221B 起居室壁炉旁（室内）",
+    "location_id": "loc_baker_street_221b_interior",
+    "bg_asset_id": "BG_BAKER_STREET_221B_INTERIOR_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte"
+    ],
+    "bgm_id": "bgm_baker_street_fireplace_tension",
+    "hat_state_log": {
+      "char_mc": "经房东放行垂手立门边，待主人示意入室后再借炉火暖意摘下深灰旧羊毛圆帽、暗赤铜长发微散，离室前复戴压严红发；黑羊皮长手套遮右腕旧疤",
+      "char_charlotte": "室内免帽，壁炉旁摆着断了一根弦的小提琴与七分溶液药盒"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S17_01",
+      "glossary_id": "GL_V04_PADDINGTON_ASH_CLUE",
+      "term": "帕廷顿西侧煤灰",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S17_N008",
+      "short_def": "混有粗颗粒硬煤渣与西线铁路道砟黄泥锈的煤灰，仅见于帕廷顿车站西侧货场，成为夏洛蒂识破梅格夜间行踪的直接物证。",
+      "protagonist_note": "东区的灰细，西线的灰带锈，以后夜里赶路得先看脚底下。"
+    },
+    {
+      "tooltip_id": "TT_V04_S17_02",
+      "glossary_id": "GL_V04_BROKEN_VIOLIN_STRING",
+      "term": "断弦小提琴与七分溶液",
+      "category": "角色锚点",
+      "unlock_node_id": "V04_S17_N018",
+      "short_def": "夏洛蒂在连日推演伯尔斯通残码与多佛潮汐期间绷断了E弦，一旁雕花药盒内留有析出盐酸盐沉淀的生物碱缓释溶液。",
+      "protagonist_note": "弦断了还能换，脑子转过了头可没处配新零件。"
+    },
+    {
+      "tooltip_id": "TT_V04_S17_03",
+      "glossary_id": "GL_V04_ALKALOID_SLOW_RELEASE",
+      "term": "生物碱缓释配比",
+      "category": "黑市暗线",
+      "unlock_node_id": "V04_S17_N021",
+      "short_def": "梅格经手的定制镇静药液，掺有苦味奎宁与盐酸盐成分，其析出沉淀与起效延迟成为夏洛蒂怀疑梅格暗中拖慢推演节奏的切入口。",
+      "protagonist_note": "秤盘往左边偏一点，她少熬一夜，我多喘一口气。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S17_N001",
+      "type": "narration",
+      "text": "一八八二年四月十四日，星期五，晚十一点。贝克街的煤雾贴着窗玻璃，221B壁炉里的炭块燃到了底，橘红火光铺在旧地毯上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S17_N002"
+    },
+    {
+      "node_id": "V04_S17_N002",
+      "type": "action",
+      "text": "楼下哈德森太太放我上了楼，通报过后，我垂手停在门边，没敢擅自往里迈步。深灰旧羊毛圆帽还扣在头上，黑羊皮长手套稳稳遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N003"
+    },
+    {
+      "node_id": "V04_S17_N003",
+      "type": "action",
+      "text": "壁炉旁的矮凳上躺着一把旧小提琴，E弦崩断了，银丝卷在琴码边。挨着琴盒摆着雕花七分溶液药盒，盒盖敞开了一条缝。夏洛蒂没戴帽子，长发松松挽在脑后，站在炉沿前捏着一张折了三道的灰黄残纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N004"
+    },
+    {
+      "node_id": "V04_S17_N004",
+      "type": "dialogue",
+      "text": "「进来。门带上。右脚往前伸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N005"
+    },
+    {
+      "node_id": "V04_S17_N005",
+      "type": "dialogue",
+      "text": "「大半夜叫我跑一趟，进门先查鞋呀？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N006"
+    },
+    {
+      "node_id": "V04_S17_N006",
+      "type": "dialogue",
+      "text": "「少耍嘴皮子。脚跟抬起来，凑近火光。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N007"
+    },
+    {
+      "node_id": "V04_S17_N007",
+      "type": "action",
+      "text": "听她发了话，我才带上门走近炉边，顺手摘下深灰旧羊毛圆帽夹在臂弯里，暗赤铜长发垂在肩侧，人仍站着没敢卸防。夏洛蒂蹲下身，抽出壁炉架上的银柄放大镜抵近我的右脚靴底，指尖捻起缝里的干灰与一点灰白碎石粉，搓开在手帕角上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N008"
+    },
+    {
+      "node_id": "V04_S17_N008",
+      "type": "dialogue",
+      "text": "「硬煤渣，颗粒比东区粗一倍，掺着西线铁路道砟里的黄泥锈。这东西伦敦只有帕廷顿西侧货场有。四月十四日晚十一点，你在贝克街，靴底却带着帕廷顿的灰。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N009"
+    },
+    {
+      "node_id": "V04_S17_N009",
+      "type": "dialogue",
+      "text": "「西头抄个近道，沾两粒灰也算罪证啦？琴弦断了，火气别冲我撒。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N010"
+    },
+    {
+      "node_id": "V04_S17_N010",
+      "type": "dialogue",
+      "text": "「别碰琴。E弦是我刚才拉断的。看这个。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N011"
+    },
+    {
+      "node_id": "V04_S17_N011",
+      "type": "action",
+      "text": "她起身将一片折了三道的伯尔斯通复抄残角甩上茶几。纸角沾着淡淡蜡渍，翻过来的背面印着半枚蓝印。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N012"
+    },
+    {
+      "node_id": "V04_S17_N012",
+      "type": "dialogue",
+      "text": "「四月三日你来对表，原件我锁进了抽屉，唯独这张复抄折角不见了。昨晚我让外围报童在帕尔默街电报局后巷捡了回来。蜡渍和你包药管的油纸同色，背面还蹭着那儿的蓝印。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N013"
+    },
+    {
+      "node_id": "V04_S17_N013",
+      "type": "thought",
+      "text": "（糟了，帕廷顿煤灰、油纸蜡渍与帕尔默街蓝印全串成了一条线。三天前步子太急，漏查了靴底那点黄泥锈。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S17_N014"
+    },
+    {
+      "node_id": "V04_S17_N014",
+      "type": "dialogue",
+      "text": "「东区卖药的，哪有本事两头转？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N015"
+    },
+    {
+      "node_id": "V04_S17_N015",
+      "type": "dialogue",
+      "text": "「不止两头。鞋跟缝里还刮出灰白碎石粉。昨晚报童见你在梅费尔西角下了车，你近来往帕尔默街和那座宅邸之间跑得够勤。说，谁让你两头递信？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N016"
+    },
+    {
+      "node_id": "V04_S17_N016",
+      "type": "action",
+      "text": "夏洛蒂把放大镜磕在茶几沿上，一声脆响。炉火映得她脸色发冷，目光盯住残页。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N017"
+    },
+    {
+      "node_id": "V04_S17_N017",
+      "type": "dialogue",
+      "text": "「收起东区跑腿那套敷衍。灰、蜡、印，全摆在眼前了。现在开口，挑一句实话。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1"
+    },
+    {
+      "node_id": "V04_S17_C1_A1",
+      "type": "dialogue",
+      "text": "「行吧，西侧货场我确实踩了一脚。不过您要查的真东西，可不在我靴子底下。前天傍晚帕尔默街突然换了暗哨，听说白厅递了查封令，连带把几箱旧档案一块锁死了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_A2"
+    },
+    {
+      "node_id": "V04_S17_C1_A2",
+      "type": "dialogue",
+      "text": "「白厅的查封令？我哥真要封帕尔默街电报局后门，绝不会先走漏风声让你一个东区送药的听说。别拿他当挡箭牌，把梅费尔那段说清楚。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_A3"
+    },
+    {
+      "node_id": "V04_S17_C1_A3",
+      "type": "dialogue",
+      "text": "「令官刚走，货场就收废纸。我顺手拾了一张，能怪我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_A4"
+    },
+    {
+      "node_id": "V04_S17_C1_A4",
+      "type": "action",
+      "text": "夏洛蒂没再追问蓝印的事，只冷哼了一声，将桌上的残页拨向了药盒侧边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N018"
+    },
+    {
+      "node_id": "V04_S17_C1_B1",
+      "type": "dialogue",
+      "text": "「雾夜里哪条街没煤渣呀？西风一吹，灰早飘进窗缝了。倒是您熬得连琴弦都断了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_B2"
+    },
+    {
+      "node_id": "V04_S17_C1_B2",
+      "type": "dialogue",
+      "text": "「西风刮不来道砟里的黄泥锈，也刮不来油纸上的蜡渍。你越是往琴上扯，越说明靴底踩进了要紧的地方。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_B3"
+    },
+    {
+      "node_id": "V04_S17_C1_B3",
+      "type": "dialogue",
+      "text": "「我说不过您。明早让报童送把硬刷来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N018"
+    },
+    {
+      "node_id": "V04_S17_C1_C1",
+      "type": "dialogue",
+      "text": "「放大镜收收吧。西角那座宅邸我是去过，替人捎了两趟信。开个价？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_C2"
+    },
+    {
+      "node_id": "V04_S17_C1_C2",
+      "type": "dialogue",
+      "text": "「我不跟嫌疑人讨价还价。但既然你敢把梅费尔摆到明面上，我倒可以听听你开什么条件。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_C3"
+    },
+    {
+      "node_id": "V04_S17_C1_C3",
+      "type": "dialogue",
+      "text": "「别拿手铐吓唬我。咱们算算，谁更急着要下周的准信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C1_C4"
+    },
+    {
+      "node_id": "V04_S17_C1_C4",
+      "type": "action",
+      "text": "炉火啪地爆了一粒火星，夏洛蒂退回了暗处，手指搭在雕花药盒的铜扣上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N018"
+    },
+    {
+      "node_id": "V04_S17_N018",
+      "type": "action",
+      "text": "夏洛蒂掀开药盒的盖子，从里面拎出两支玻璃小管。一支空了大半，管底沉淀了一圈白雾；另一支封着浅黄色的蜡，标签上留着我前两日的批号。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N019"
+    },
+    {
+      "node_id": "V04_S17_N019",
+      "type": "dialogue",
+      "text": "「煤灰的事先挂账。现在算第二笔。挪开你的手套，帮我核对一下这批生物碱的缓释配比。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N020"
+    },
+    {
+      "node_id": "V04_S17_N020",
+      "type": "dialogue",
+      "text": "「屋里漏风，手套摘不得。标签写清了，还核什么？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N021"
+    },
+    {
+      "node_id": "V04_S17_N021",
+      "type": "dialogue",
+      "text": "「标得清楚才怪。四月三日那管掺了苦味奎宁，这笔我没忘。昨晚补配七分溶液的时候，管底析出了盐酸盐的细晶，缓释起效晚了整整一刻钟。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N022"
+    },
+    {
+      "node_id": "V04_S17_N022",
+      "type": "action",
+      "text": "她把两支玻璃管并排推到了桌心，灯影透过了管壁，底下的白雾确实比上回更浓了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N023"
+    },
+    {
+      "node_id": "V04_S17_N023",
+      "type": "dialogue",
+      "text": "「东区药栈置办不起控得住析晶的精细蒸馏器。这药单你扣着不肯配平，到底想替谁拖慢我算多佛账期的钟点？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N024"
+    },
+    {
+      "node_id": "V04_S17_N024",
+      "type": "thought",
+      "text": "（够狠。借着核对沉淀，直接把刀架在了我的颈上。我手里压着莫里亚蒂去瑞士的发车日期，也握着能拖慢她脑子转速的缓释剂量。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S17_N025"
+    },
+    {
+      "node_id": "V04_S17_N025",
+      "type": "dialogue",
+      "text": "「这话真怪。您真出岔子，明早苏格兰场堵门，我找谁结药账？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N026"
+    },
+    {
+      "node_id": "V04_S17_N026",
+      "type": "dialogue",
+      "text": "「少扯账款。两条路。要么交出梅费尔的发车日期，要么当面把缓释剂量配平。别再藏着掖着了。说！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N027"
+    },
+    {
+      "node_id": "V04_S17_N027",
+      "type": "action",
+      "text": "夏洛蒂把空了大半的玻璃管滚向我的袖口，管身磕着木桌发出咚的一声钝响。屋里只剩炭块塌落的细声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_C2"
+    },
+    {
+      "node_id": "V04_S17_C2_A1",
+      "type": "dialogue",
+      "text": "「沉淀是南岸湿气逼的，真没下黑手。那帮人早不守伦敦了，加莱经巴塞尔往迈林根，四月二十一日晚上发车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_A2"
+    },
+    {
+      "node_id": "V04_S17_C2_A2",
+      "type": "dialogue",
+      "text": "「加莱，巴塞尔，迈林根。四月二十一日。是谁递给你的这条线？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_A3"
+    },
+    {
+      "node_id": "V04_S17_C2_A3",
+      "type": "dialogue",
+      "text": "「管它哪来的，比您那张残页值钱。敢不敢往瑞士追，看您的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_A4"
+    },
+    {
+      "node_id": "V04_S17_C2_A4",
+      "type": "action",
+      "text": "夏洛蒂默念了一遍日期，抓起炭笔在残页的空白处重重划了一道横线，笔尖崩下了黑屑。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N028"
+    },
+    {
+      "node_id": "V04_S17_C2_B1",
+      "type": "dialogue",
+      "text": "「哪来的瑞士日期，我可听不懂。倒是药盒里剩下的七分溶液，我今晚说什么也得压低两成缓释剂量。瞧瞧您那根断了的弦，再这么连轴转，不等潮汐涨起来您就先趴下了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_B2"
+    },
+    {
+      "node_id": "V04_S17_C2_B2",
+      "type": "dialogue",
+      "text": "「你敢擅自改我的配比？梅格，你在拖我的时间。四月二十日前要是拼不齐这条线，白厅和梅费尔全得乱套！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_B3"
+    },
+    {
+      "node_id": "V04_S17_C2_B3",
+      "type": "dialogue",
+      "text": "「乱就乱呗。这两成剂量我扣下了，要补配明晚九点来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_B4"
+    },
+    {
+      "node_id": "V04_S17_C2_B4",
+      "type": "action",
+      "text": "我戴着黑羊皮手套收回了浅黄蜡封管，夏洛蒂盯住我的袖口两秒，终究没伸手硬抢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N028"
+    },
+    {
+      "node_id": "V04_S17_C2_C1",
+      "type": "dialogue",
+      "text": "「全交出去，明早我连进门讨药账的由头都没了。这半张纸角只写着法瑞换乘的钟点，您留着去核，条件就一条：别碰我东区的退路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_C2"
+    },
+    {
+      "node_id": "V04_S17_C2_C2",
+      "type": "dialogue",
+      "text": "「拿半张废纸角跟我讨保命？梅格，你当221B是什么地方？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_C3"
+    },
+    {
+      "node_id": "V04_S17_C2_C3",
+      "type": "dialogue",
+      "text": "「您缺个能往梅费尔墙根底下钻的眼线，我缺个关键时候肯护着点后路的主顾。买卖摆在这儿，您看着签呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_C2_C4"
+    },
+    {
+      "node_id": "V04_S17_C2_C4",
+      "type": "action",
+      "text": "夏洛蒂盯着滑过桌面的纸角，停顿了几秒，才把它压进了药盒底座的底下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N028"
+    },
+    {
+      "node_id": "V04_S17_N028",
+      "type": "action",
+      "text": "壁炉里最后一截炭块塌落下去，屋里的光线暗了一截。夏洛蒂合拢七分溶液的药盒，把断了弦的小提琴靠稳在炉边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N029"
+    },
+    {
+      "node_id": "V04_S17_N029",
+      "type": "dialogue",
+      "text": "「今晚先到这儿。帕廷顿的灰和药单我都记着。记住一点。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N030"
+    },
+    {
+      "node_id": "V04_S17_N030",
+      "type": "dialogue",
+      "text": "「您说，我记着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N031"
+    },
+    {
+      "node_id": "V04_S17_N031",
+      "type": "dialogue",
+      "text": "「往后帕尔默街与梅费尔再有什么动静，你最好跑得比苏格兰场的马车快一步。别等我的放大镜再盯上你这双靴子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N032"
+    },
+    {
+      "node_id": "V04_S17_N032",
+      "type": "dialogue",
+      "text": "「放心，福尔摩斯小姐。下回登门先刷鞋，顺道捎把新琴弦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N033"
+    },
+    {
+      "node_id": "V04_S17_N033",
+      "type": "dialogue",
+      "text": "「不必。我自己的弦，我自己换。时间不早了，凯恩小姐，门在那边，慢走。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S17_N034"
+    },
+    {
+      "node_id": "V04_S17_N034",
+      "type": "action",
+      "text": "我重新戴好深灰旧羊毛圆帽，压严散在肩侧的暗赤铜长发，黑羊皮长手套依然稳稳遮牢右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S17_N035"
+    },
+    {
+      "node_id": "V04_S17_N035",
+      "type": "thought",
+      "text": "（她咬线索咬得越来越紧。下周发车前，总得先把海峡对岸的风向摸清。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S17_N036"
+    },
+    {
+      "node_id": "V04_S17_N036",
+      "type": "narration",
+      "text": "十一点五十五分，起居室的木门在背后合拢。我按紧帽檐，踩着楼梯的回响步入了贝克街的夜雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S17_C1",
+      "prompt": "帕廷顿煤灰与伯尔斯通残页全摆上了茶几。面对夏洛蒂当面质询，我先怎么接这第一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S17_C1_A",
+          "text": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_blame_whitehall_warrant",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_A1",
+          "label": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。",
+          "source_text": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。"
+        },
+        {
+          "choice_id": "V04_S17_C1_B",
+          "text": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_mock_violin_and_dose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_B1",
+          "label": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。",
+          "source_text": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。"
+        },
+        {
+          "choice_id": "V04_S17_C1_C",
+          "text": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_admit_mayfair_bargain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_C1",
+          "label": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。",
+          "source_text": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。"
+        }
+      ],
+      "choice_group": "V04_S17_C1"
+    },
+    {
+      "node_id": "V04_S17_C2",
+      "prompt": "夏洛蒂把药管沉淀与发车日期绑上了同一杆秤。第二轮交锋，怎么押注：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S17_C2_A",
+          "text": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_leak_swiss_departure_date",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_A1",
+          "label": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。",
+          "source_text": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。"
+        },
+        {
+          "choice_id": "V04_S17_C2_B",
+          "text": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_throttle_alkaloid_dose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_B1",
+          "label": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。",
+          "source_text": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。"
+        },
+        {
+          "choice_id": "V04_S17_C2_C",
+          "text": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_trade_partial_transfer_time",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_C1",
+          "label": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。",
+          "source_text": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。"
+        }
+      ],
+      "choice_group": "V04_S17_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S17_N001",
+      "type": "narration",
+      "next_node_id": "V04_S17_N002",
+      "text": "一八八二年四月十四日，星期五，晚十一点。贝克街的煤雾贴着窗玻璃，221B壁炉里的炭块燃到了底，橘红火光铺在旧地毯上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S17_N002",
+      "type": "action",
+      "next_node_id": "V04_S17_N003",
+      "text": "楼下哈德森太太放我上了楼，通报过后，我垂手停在门边，没敢擅自往里迈步。深灰旧羊毛圆帽还扣在头上，黑羊皮长手套稳稳遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N003",
+      "type": "action",
+      "next_node_id": "V04_S17_N004",
+      "text": "壁炉旁的矮凳上躺着一把旧小提琴，E弦崩断了，银丝卷在琴码边。挨着琴盒摆着雕花七分溶液药盒，盒盖敞开了一条缝。夏洛蒂没戴帽子，长发松松挽在脑后，站在炉沿前捏着一张折了三道的灰黄残纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N005",
+      "text": "「进来。门带上。右脚往前伸。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N006",
+      "text": "「大半夜叫我跑一趟，进门先查鞋呀？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N007",
+      "text": "「少耍嘴皮子。脚跟抬起来，凑近火光。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N007",
+      "type": "action",
+      "next_node_id": "V04_S17_N008",
+      "text": "听她发了话，我才带上门走近炉边，顺手摘下深灰旧羊毛圆帽夹在臂弯里，暗赤铜长发垂在肩侧，人仍站着没敢卸防。夏洛蒂蹲下身，抽出壁炉架上的银柄放大镜抵近我的右脚靴底，指尖捻起缝里的干灰与一点灰白碎石粉，搓开在手帕角上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N009",
+      "text": "「硬煤渣，颗粒比东区粗一倍，掺着西线铁路道砟里的黄泥锈。这东西伦敦只有帕廷顿西侧货场有。四月十四日晚十一点，你在贝克街，靴底却带着帕廷顿的灰。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N010",
+      "text": "「西头抄个近道，沾两粒灰也算罪证啦？琴弦断了，火气别冲我撒。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N011",
+      "text": "「别碰琴。E弦是我刚才拉断的。看这个。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N011",
+      "type": "action",
+      "next_node_id": "V04_S17_N012",
+      "text": "她起身将一片折了三道的伯尔斯通复抄残角甩上茶几。纸角沾着淡淡蜡渍，翻过来的背面印着半枚蓝印。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N013",
+      "text": "「四月三日你来对表，原件我锁进了抽屉，唯独这张复抄折角不见了。昨晚我让外围报童在帕尔默街电报局后巷捡了回来。蜡渍和你包药管的油纸同色，背面还蹭着那儿的蓝印。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N013",
+      "type": "thought",
+      "next_node_id": "V04_S17_N014",
+      "text": "（糟了，帕廷顿煤灰、油纸蜡渍与帕尔默街蓝印全串成了一条线。三天前步子太急，漏查了靴底那点黄泥锈。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S17_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N015",
+      "text": "「东区卖药的，哪有本事两头转？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N016",
+      "text": "「不止两头。鞋跟缝里还刮出灰白碎石粉。昨晚报童见你在梅费尔西角下了车，你近来往帕尔默街和那座宅邸之间跑得够勤。说，谁让你两头递信？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N016",
+      "type": "action",
+      "next_node_id": "V04_S17_N017",
+      "text": "夏洛蒂把放大镜磕在茶几沿上，一声脆响。炉火映得她脸色发冷，目光盯住残页。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1",
+      "text": "「收起东区跑腿那套敷衍。灰、蜡、印，全摆在眼前了。现在开口，挑一句实话。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1",
+      "type": "choice",
+      "prompt": "帕廷顿煤灰与伯尔斯通残页全摆上了茶几。面对夏洛蒂当面质询，我先怎么接这第一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S17_C1_A",
+          "text": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_blame_whitehall_warrant",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_A1",
+          "label": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。",
+          "source_text": "半真半假认下去过帕廷顿西侧，把疑点引向帕尔默街与白厅查封令。"
+        },
+        {
+          "choice_id": "V04_S17_C1_B",
+          "text": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_mock_violin_and_dose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_B1",
+          "label": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。",
+          "source_text": "嘴硬把煤灰推给夜雾泥水，反拿提琴断弦敲打她熬夜过头。"
+        },
+        {
+          "choice_id": "V04_S17_C1_C",
+          "text": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c1_admit_mayfair_bargain",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C1_C1",
+          "label": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。",
+          "source_text": "痛快认下替梅费尔跑过腿，反问大侦探拿什么筹码买我下句实底。"
+        }
+      ],
+      "choice_group": "V04_S17_C1"
+    },
+    {
+      "node_id": "V04_S17_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_A2",
+      "text": "「行吧，西侧货场我确实踩了一脚。不过您要查的真东西，可不在我靴子底下。前天傍晚帕尔默街突然换了暗哨，听说白厅递了查封令，连带把几箱旧档案一块锁死了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_A3",
+      "text": "「白厅的查封令？我哥真要封帕尔默街电报局后门，绝不会先走漏风声让你一个东区送药的听说。别拿他当挡箭牌，把梅费尔那段说清楚。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_A4",
+      "text": "「令官刚走，货场就收废纸。我顺手拾了一张，能怪我？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_A4",
+      "type": "action",
+      "next_node_id": "V04_S17_N018",
+      "text": "夏洛蒂没再追问蓝印的事，只冷哼了一声，将桌上的残页拨向了药盒侧边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_B2",
+      "text": "「雾夜里哪条街没煤渣呀？西风一吹，灰早飘进窗缝了。倒是您熬得连琴弦都断了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_B3",
+      "text": "「西风刮不来道砟里的黄泥锈，也刮不来油纸上的蜡渍。你越是往琴上扯，越说明靴底踩进了要紧的地方。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N018",
+      "text": "「我说不过您。明早让报童送把硬刷来？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_C2",
+      "text": "「放大镜收收吧。西角那座宅邸我是去过，替人捎了两趟信。开个价？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_C3",
+      "text": "「我不跟嫌疑人讨价还价。但既然你敢把梅费尔摆到明面上，我倒可以听听你开什么条件。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C1_C4",
+      "text": "「别拿手铐吓唬我。咱们算算，谁更急着要下周的准信。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C1_C4",
+      "type": "action",
+      "next_node_id": "V04_S17_N018",
+      "text": "炉火啪地爆了一粒火星，夏洛蒂退回了暗处，手指搭在雕花药盒的铜扣上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N018",
+      "type": "action",
+      "next_node_id": "V04_S17_N019",
+      "text": "夏洛蒂掀开药盒的盖子，从里面拎出两支玻璃小管。一支空了大半，管底沉淀了一圈白雾；另一支封着浅黄色的蜡，标签上留着我前两日的批号。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N020",
+      "text": "「煤灰的事先挂账。现在算第二笔。挪开你的手套，帮我核对一下这批生物碱的缓释配比。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N021",
+      "text": "「屋里漏风，手套摘不得。标签写清了，还核什么？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N022",
+      "text": "「标得清楚才怪。四月三日那管掺了苦味奎宁，这笔我没忘。昨晚补配七分溶液的时候，管底析出了盐酸盐的细晶，缓释起效晚了整整一刻钟。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N022",
+      "type": "action",
+      "next_node_id": "V04_S17_N023",
+      "text": "她把两支玻璃管并排推到了桌心，灯影透过了管壁，底下的白雾确实比上回更浓了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N024",
+      "text": "「东区药栈置办不起控得住析晶的精细蒸馏器。这药单你扣着不肯配平，到底想替谁拖慢我算多佛账期的钟点？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N024",
+      "type": "thought",
+      "next_node_id": "V04_S17_N025",
+      "text": "（够狠。借着核对沉淀，直接把刀架在了我的颈上。我手里压着莫里亚蒂去瑞士的发车日期，也握着能拖慢她脑子转速的缓释剂量。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S17_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N026",
+      "text": "「这话真怪。您真出岔子，明早苏格兰场堵门，我找谁结药账？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N027",
+      "text": "「少扯账款。两条路。要么交出梅费尔的发车日期，要么当面把缓释剂量配平。别再藏着掖着了。说！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N027",
+      "type": "action",
+      "next_node_id": "V04_S17_C2",
+      "text": "夏洛蒂把空了大半的玻璃管滚向我的袖口，管身磕着木桌发出咚的一声钝响。屋里只剩炭块塌落的细声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂把药管沉淀与发车日期绑上了同一杆秤。第二轮交锋，怎么押注：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S17_C2_A",
+          "text": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_leak_swiss_departure_date",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_A1",
+          "label": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。",
+          "source_text": "半真半假抛出莫里亚蒂瑞士发车日期，借夏洛蒂的刀去掀梅费尔局。"
+        },
+        {
+          "choice_id": "V04_S17_C2_B",
+          "text": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_throttle_alkaloid_dose",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_B1",
+          "label": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。",
+          "source_text": "借口药效过猛伤神，压低生物碱缓释剂量，拖慢她推演节奏。"
+        },
+        {
+          "choice_id": "V04_S17_C2_C",
+          "text": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s17_c2_trade_partial_transfer_time",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S17_C2_C1",
+          "label": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。",
+          "source_text": "两头不交死底，只留半张法瑞换乘钟点纸角，逼她立共犯默契。"
+        }
+      ],
+      "choice_group": "V04_S17_C2"
+    },
+    {
+      "node_id": "V04_S17_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_A2",
+      "text": "「沉淀是南岸湿气逼的，真没下黑手。那帮人早不守伦敦了，加莱经巴塞尔往迈林根，四月二十一日晚上发车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_A3",
+      "text": "「加莱，巴塞尔，迈林根。四月二十一日。是谁递给你的这条线？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_A4",
+      "text": "「管它哪来的，比您那张残页值钱。敢不敢往瑞士追，看您的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_A4",
+      "type": "action",
+      "next_node_id": "V04_S17_N028",
+      "text": "夏洛蒂默念了一遍日期，抓起炭笔在残页的空白处重重划了一道横线，笔尖崩下了黑屑。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_B2",
+      "text": "「哪来的瑞士日期，我可听不懂。倒是药盒里剩下的七分溶液，我今晚说什么也得压低两成缓释剂量。瞧瞧您那根断了的弦，再这么连轴转，不等潮汐涨起来您就先趴下了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_B3",
+      "text": "「你敢擅自改我的配比？梅格，你在拖我的时间。四月二十日前要是拼不齐这条线，白厅和梅费尔全得乱套！」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_B4",
+      "text": "「乱就乱呗。这两成剂量我扣下了，要补配明晚九点来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S17_N028",
+      "text": "我戴着黑羊皮手套收回了浅黄蜡封管，夏洛蒂盯住我的袖口两秒，终究没伸手硬抢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_C2",
+      "text": "「全交出去，明早我连进门讨药账的由头都没了。这半张纸角只写着法瑞换乘的钟点，您留着去核，条件就一条：别碰我东区的退路。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_C3",
+      "text": "「拿半张废纸角跟我讨保命？梅格，你当221B是什么地方？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_C2_C4",
+      "text": "「您缺个能往梅费尔墙根底下钻的眼线，我缺个关键时候肯护着点后路的主顾。买卖摆在这儿，您看着签呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_C2_C4",
+      "type": "action",
+      "next_node_id": "V04_S17_N028",
+      "text": "夏洛蒂盯着滑过桌面的纸角，停顿了几秒，才把它压进了药盒底座的底下。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N028",
+      "type": "action",
+      "next_node_id": "V04_S17_N029",
+      "text": "壁炉里最后一截炭块塌落下去，屋里的光线暗了一截。夏洛蒂合拢七分溶液的药盒，把断了弦的小提琴靠稳在炉边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N030",
+      "text": "「今晚先到这儿。帕廷顿的灰和药单我都记着。记住一点。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N031",
+      "text": "「您说，我记着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N032",
+      "text": "「往后帕尔默街与梅费尔再有什么动静，你最好跑得比苏格兰场的马车快一步。别等我的放大镜再盯上你这双靴子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N033",
+      "text": "「放心，福尔摩斯小姐。下回登门先刷鞋，顺道捎把新琴弦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S17_N034",
+      "text": "「不必。我自己的弦，我自己换。时间不早了，凯恩小姐，门在那边，慢走。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S17_N034",
+      "type": "action",
+      "next_node_id": "V04_S17_N035",
+      "text": "我重新戴好深灰旧羊毛圆帽，压严散在肩侧的暗赤铜长发，黑羊皮长手套依然稳稳遮牢右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S17_N035",
+      "type": "thought",
+      "next_node_id": "V04_S17_N036",
+      "text": "（她咬线索咬得越来越紧。下周发车前，总得先把海峡对岸的风向摸清。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S17_N036",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十一点五十五分，起居室的木门在背后合拢。我按紧帽檐，踩着楼梯的回响步入了贝克街的夜雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}
