@@ -56,7 +56,7 @@ Some V03 nodes have no `type`. Runtime `type` is then taken from `box_type`, or 
 
 A node with `end_type` `scene_end` ends the scene.
 
-`next_scene_id` is set only when `ending_anchor` explicitly continues into one scene with `衔接`. A scene id mentioned only as an earlier reference is not a next scene. If `next_scene_id` is null, do not invent the next scene. See `gaps.json`.
+`next_scene_id` is set only when `ending_anchor` explicitly continues into one scene with `衔接` or `指向`. A scene id mentioned only as an earlier reference is not a next scene. If `next_scene_id` is null, do not invent the next scene. See `gaps.json`.
 
 ## Locations
 
@@ -70,6 +70,8 @@ Use the script ids:
 Some released scenes store `location_id` on the scene object instead of `meta`. `locations.json` still uses that script id. Those scenes are listed in `gaps.json`.
 
 Each location lists the converted scenes that use it, with that scene's own `location`, `time`, and `bg_asset_id`.
+
+`locations.json` also has a `scenes` list with every converted scene id, its `location_id`, speakers copied from the script, and `next_scene_id` when the source names one. Scenes with no `location_id` are still in that list.
 
 ## Flags
 

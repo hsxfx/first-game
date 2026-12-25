@@ -1,0 +1,1516 @@
+{
+  "scene_id": "V05_S29",
+  "title": "冷枪铅弹与半盏残茶：五月十日凌晨的暗室验货",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S29_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S29_N035：1882年5月10日星期三凌晨01:25，距清晨六点迈克罗夫特总期限剩四个半小时出头。梅格倒去残茶添上温水，收妥从空屋灰堆抠回的那颗散落旧铅弹并按住三号瑞士铜匙，重新扣稳黑丝绒面纱女帽反锁铁门离室，带着或记下朱迪丝交出的素数暗账进位破绽准备赴天亮之约。",
+  "location_id": "loc_whitechapel_apothecary_cellar",
+  "meta": {
+    "time": "1882-05-10 00:30-01:25",
+    "location": "伦敦·白教堂老哈罗德后巷药房地下暗室（双栓反锁密闭暗室）",
+    "location_id": "loc_whitechapel_apothecary_cellar",
+    "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1",
+    "cast": [
+      "char_mc",
+      "char_judith"
+    ],
+    "bgm_id": "bgm_cellar_cold_tea_reckoning",
+    "hat_state_log": {
+      "char_mc": "反锁两道铁门插销后摘下黑丝绒面纱女帽挂于铁钉，散落暗赤铜长发，仍戴黑羊皮长手套遮盖右腕旧疤；离室前重新扣稳女帽",
+      "char_judith": "永久免帽，黑发微松垂肩，穿深炭灰高领素面毛衣，指尖留有铁胆墨水淡痕"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S29_01",
+      "term": "私炉铸槽铅弹",
+      "category": "关键物证",
+      "unlock_node_id": "V05_S29_N013",
+      "short_def": "莫兰在贝克街对面空屋失手后，梅格趁乱从窗缝灰堆里抠回的一颗散落特制铅弹，弹头压有三道浅槽，弹底偏重，非英国军械厂制式通货。",
+      "protagonist_note": "弹底刻号早被朱迪丝磨平一半，足以证明真伪，却不至直接牵出欧陆私炉旧址。"
+    },
+    {
+      "tooltip_id": "TT_V05_S29_02",
+      "term": "素数暗账进位破绽",
+      "category": "反制线索",
+      "unlock_node_id": "V05_S29_N028",
+      "short_def": "伯尔斯通密码在质数位须往前倒推三位记账，白厅抄本遗漏此规则，误将三笔暗款并入同一特别拨款户头。",
+      "protagonist_note": "这是朱迪丝交出的反制把柄，天亮赴第欧根尼俱乐部时可借此逼迈克罗夫特让步。"
+    },
+    {
+      "tooltip_id": "TT_V05_S29_03",
+      "term": "星期三清晨六点期限",
+      "category": "倒计时节点",
+      "unlock_node_id": "V05_S29_N001",
+      "short_def": "迈克罗夫特划定的总期限，跨过五月十日午夜后进入星期三凌晨：零点半剩五个半小时，一点二十五分剩四个半小时出头。",
+      "protagonist_note": "白厅要在日报出街前压下所有风声，留给白教堂暗室反制的余地越来越窄。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S29_N001",
+      "type": "narration",
+      "text": "一八八二年五月十日，星期三，凌晨零点三十分。白教堂老哈罗德后巷药房的地下暗室，距清晨六点迈克罗夫特划下的总期限，还剩五个半小时。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S29_N002"
+    },
+    {
+      "node_id": "V05_S29_N002",
+      "type": "action",
+      "text": "我推上两道铁门插销，反手试了试门框的松紧，这才摘下黑丝绒面纱女帽挂回门侧铁钉。暗赤铜长发松松散过肩头，手上的黑羊皮长手套依然紧扣腕口，严严实实地遮住了右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N003"
+    },
+    {
+      "node_id": "V05_S29_N003",
+      "type": "action",
+      "text": "炭炉里余火暗红，没再添新的煤块。旧木桌旁那盏粗瓷茶已经冷透了大半，茶面浮着一层极薄的涩膜。朱迪丝坐在对面的木椅上，仍旧没戴帽子，深炭灰高领素面毛衣衬得颈侧发白，指尖带着铁胆墨水的淡痕，脊背挺得跟白天一样直。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N004"
+    },
+    {
+      "node_id": "V05_S29_N004",
+      "type": "dialogue",
+      "text": "「钟楼刚敲过换日子的点。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N005"
+    },
+    {
+      "node_id": "V05_S29_N005",
+      "type": "dialogue",
+      "text": "「您倒还熬着呢。我还以为这会儿下来，能瞧见您伏在桌上打个盹儿。炭盆再闷下去，真像替谁守夜了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N006"
+    },
+    {
+      "node_id": "V05_S29_N006",
+      "type": "dialogue",
+      "text": "「闭眼也睡不踏实。不如听听外头的动静。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N007"
+    },
+    {
+      "node_id": "V05_S29_N007",
+      "type": "dialogue",
+      "text": "「门刚推开，一股子潮湿火药味和西区石灰灰就灌进来了。贝克街对面那间空屋，收场了？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N008"
+    },
+    {
+      "node_id": "V05_S29_N008",
+      "type": "action",
+      "text": "我拉过矮凳坐下，从呢料大衣内袋里摸出一颗裹着黑枪油与灰尘的散落铅弹，顺手推过木桌，叮一声停在那半盏残茶旁边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N009"
+    },
+    {
+      "node_id": "V05_S29_N009",
+      "type": "dialogue",
+      "text": "「哎呀，这鼻子比苏格兰场的猎犬还灵。给您带回一颗散落的夜宵，趁乱从窗缝灰堆里抠回来的，您自个儿验验成色吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N010"
+    },
+    {
+      "node_id": "V05_S29_N010",
+      "type": "dialogue",
+      "text": "「顺便捎个准信儿，莫兰上校十点半前后栽了。那一枪虽打穿了玻璃，可没响动也没伤着人，刚想重装第二发就被按住了，枪和整包弹头全叫警长抱走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N011"
+    },
+    {
+      "node_id": "V05_S29_N011",
+      "type": "thought",
+      "text": "（我没提是谁先动的手，也没提那间空屋最后交给了哪边收尾。她耳朵尖得很，多余的话少说一句，反倒少留一处缝隙。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S29_N012"
+    },
+    {
+      "node_id": "V05_S29_N012",
+      "type": "action",
+      "text": "朱迪丝没有立刻接话。她伸出沾着淡墨的手指，捏起桌面上那颗沉甸甸的散落铅弹，凑近炭炉微暗的火光掂了掂分量。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N013"
+    },
+    {
+      "node_id": "V05_S29_N013",
+      "type": "dialogue",
+      "text": "「铜皮边缘磨旧了，弹头侧面压进去三道浅槽。这不是伦敦军械厂出来的通货，连膛线留下的吃痕都偏了一厘。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N014"
+    },
+    {
+      "node_id": "V05_S29_N014",
+      "type": "dialogue",
+      "text": "「去年冬天我叫人在欧陆私炉浇铸的那批，弹底加了重铅，专配改装过的风压长枪。你从哪儿抠出来的？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N015"
+    },
+    {
+      "node_id": "V05_S29_N015",
+      "type": "dialogue",
+      "text": "「沾着黑枪油和灰白的壁灰，气味骗不了人。真货。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1"
+    },
+    {
+      "node_id": "V05_S29_C1_A1",
+      "type": "dialogue",
+      "text": "「哪敢糊弄您呀。十点二十分刚过，贝克街斜对面那间空屋二楼，人连长枪一块儿落了网。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_A2"
+    },
+    {
+      "node_id": "V05_S29_C1_A2",
+      "type": "dialogue",
+      "text": "「铁铐已经扣死了，人也压走了。不管最后是谁接手审讯，天亮以前白厅必然把消息封死，您可别盼着他还有本事递半句活话出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_A3"
+    },
+    {
+      "node_id": "V05_S29_C1_A3",
+      "type": "dialogue",
+      "text": "「他向来嫌自己命长。白天刚嘱咐过避开贝克街旧线，偏要往窗口低位去钻。打碎一扇空窗、连第二发都没装上就落了铐，倒省了不少麻烦。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_A4"
+    },
+    {
+      "node_id": "V05_S29_C1_A4",
+      "type": "dialogue",
+      "text": "「啧，您这口气倒挺省心。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N016"
+    },
+    {
+      "node_id": "V05_S29_C1_B1",
+      "type": "dialogue",
+      "text": "「哎哟，先摸铅弹的槽口，再问活人的下场，教授这心肠可真够凉薄的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_B2"
+    },
+    {
+      "node_id": "V05_S29_C1_B2",
+      "type": "dialogue",
+      "text": "「莫兰十点半前后连枪带匣全栽在空屋里啦，这会儿早铐稳了。私炉剩下的那批货，您打算叫白厅替您封存，还是教我认个暗门去收走？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_B3"
+    },
+    {
+      "node_id": "V05_S29_C1_B3",
+      "type": "dialogue",
+      "text": "「铅丸不会招供，人才会。弹底暗记早磨平了一半，查不回私炉旧址。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_B4"
+    },
+    {
+      "node_id": "V05_S29_C1_B4",
+      "type": "dialogue",
+      "text": "「行吧，怪不得他栽得那么利索，您连后手都替自己抹干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N016"
+    },
+    {
+      "node_id": "V05_S29_C1_C1",
+      "type": "dialogue",
+      "text": "「都快凌晨一点了，离清晨六点满打满算也就五个钟头出头。验完真假就别拖着啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_C2"
+    },
+    {
+      "node_id": "V05_S29_C1_C2",
+      "type": "dialogue",
+      "text": "「莫兰十点半前后栽了跟头，第欧根尼俱乐部那位爷听见风声，必定抢在早报出街前把所有旧案封死。咱们可没工夫在这儿怀旧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_C3"
+    },
+    {
+      "node_id": "V05_S29_C1_C3",
+      "type": "dialogue",
+      "text": "「急躁填不平漏掉的账。把弹头收好，我已经在算白厅天亮前第一道封口令会落在哪张桌子上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C1_C4"
+    },
+    {
+      "node_id": "V05_S29_C1_C4",
+      "type": "dialogue",
+      "text": "「那正好，您算您的，我歇会儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N016"
+    },
+    {
+      "node_id": "V05_S29_N016",
+      "type": "action",
+      "text": "朱迪丝把那颗散落铅弹放回桌心，指腹抵住冰凉的瓷茶杯沿，停了好一会儿没再说话。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N017"
+    },
+    {
+      "node_id": "V05_S29_N017",
+      "type": "narration",
+      "text": "暗室里只剩炭火偶尔崩裂的细响。头顶药铺的木地板静悄悄的，怀表指针正悄悄逼近凌晨一点。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S29_N018"
+    },
+    {
+      "node_id": "V05_S29_N018",
+      "type": "dialogue",
+      "text": "「伊芙琳那边彻底断了音讯。南岸旧印务仓多半被白厅盯死了，今夜连半张对账草稿都没送过来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N019"
+    },
+    {
+      "node_id": "V05_S29_N019",
+      "type": "dialogue",
+      "text": "「如今莫兰又在空屋折了手。苏黎世三号柜空了，北仓贴了封条，外头连个跑腿收尾的人都不剩了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N020"
+    },
+    {
+      "node_id": "V05_S29_N020",
+      "type": "dialogue",
+      "text": "「五年攒下来的班子，散干净了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N021"
+    },
+    {
+      "node_id": "V05_S29_N021",
+      "type": "dialogue",
+      "text": "「听着确实够惨的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N022"
+    },
+    {
+      "node_id": "V05_S29_N022",
+      "type": "dialogue",
+      "text": "「不过您也瞧瞧四周嘛，至少头顶还有药铺的瓦片遮着雨，炭盆里还有火气。我这不也没把您绑去苏格兰场换赏钱么。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N023"
+    },
+    {
+      "node_id": "V05_S29_N023",
+      "type": "dialogue",
+      "text": "「卖了我才蠢。留着活人在地下，还能替你算出迈克罗夫特不敢见光的那笔烂账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N024"
+    },
+    {
+      "node_id": "V05_S29_N024",
+      "type": "thought",
+      "text": "（她嗓音很快又冷了回去，听不出多少怨气，倒比昨儿午后刚醒那会儿更像彻底认清了眼下的唯一活路。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S29_N025"
+    },
+    {
+      "node_id": "V05_S29_N025",
+      "type": "dialogue",
+      "text": "「纸笔拿来。我不能叫你两手空空地去第欧根尼俱乐部挨宰。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N026"
+    },
+    {
+      "node_id": "V05_S29_N026",
+      "type": "action",
+      "text": "我拉开木桌抽屉，递出半张干净草纸和一截削短的铅笔。朱迪丝铺平纸面，悬腕写下三行极工整的数字，末尾重重圈住了一个素数。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N027"
+    },
+    {
+      "node_id": "V05_S29_N027",
+      "type": "dialogue",
+      "text": "「迈克罗夫特急着催要素数残册，想赶在早报前把波西米亚停兑和南岸货栈的损耗一笔抹平。前天你拿回来的白厅回执编号缺了两格，他手底下那群书吏一准按老复式账法急抄，抄漏了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N028"
+    },
+    {
+      "node_id": "V05_S29_N028",
+      "type": "dialogue",
+      "text": "「按伯尔斯通的老规矩，逢质数位须往前倒退三位。白厅的抄本少退了这一步，硬生生把三笔见不得光的暗款并进了同一栏。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N029"
+    },
+    {
+      "node_id": "V05_S29_N029",
+      "type": "dialogue",
+      "text": "「户头背面盖着内阁特别拨款章。梅格，天亮赴约别把东西全交出去，留一手。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N030"
+    },
+    {
+      "node_id": "V05_S29_N030",
+      "type": "dialogue",
+      "text": "「噢哟，这可是专门勒白厅领口的套索呀。教授倒真舍得，把这么大一份礼直接塞我手里？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N031"
+    },
+    {
+      "node_id": "V05_S29_N031",
+      "type": "dialogue",
+      "text": "「不给你，难道等他明早收完残册，转头就封了这间药铺？到时候连我也得陪你移进白厅的铁栅栏里候审。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2"
+    },
+    {
+      "node_id": "V05_S29_C2_A1",
+      "type": "dialogue",
+      "text": "「这几行数字我背熟了。草纸还是留给您收着吧，别叫衣兜里的炭灰给蹭花了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_A2"
+    },
+    {
+      "node_id": "V05_S29_C2_A2",
+      "type": "dialogue",
+      "text": "「天亮我进了第欧根尼，先只报出那笔并错了的拨款尾数。我倒要瞧瞧，那位大爷端茶的手会不会抖一下。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_A3"
+    },
+    {
+      "node_id": "V05_S29_C2_A3",
+      "type": "dialogue",
+      "text": "「算你懂规矩。先露一点锋口就够了，聪明人自己会递出刀鞘。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N032"
+    },
+    {
+      "node_id": "V05_S29_C2_B1",
+      "type": "dialogue",
+      "text": "「独一份儿全揣兜里容易翻船。咱们拆开誊抄两份，半页压在老哈罗德灶砖底下，半页我带去白厅周旋。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_B2"
+    },
+    {
+      "node_id": "V05_S29_C2_B2",
+      "type": "dialogue",
+      "text": "「万一明早我没按时下楼开锁，您自个儿摸出那半页去跟外头做买卖，也算我不曾拖累您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_B3"
+    },
+    {
+      "node_id": "V05_S29_C2_B3",
+      "type": "dialogue",
+      "text": "「这法子稳妥。不过药铺灶砖底下的湿气重，外面记得再多裹一层防潮的油纸。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N032"
+    },
+    {
+      "node_id": "V05_S29_C2_C1",
+      "type": "dialogue",
+      "text": "「那就这么定了。天亮要是顺利过了关，我提壶热姜茶和几块干炭下来陪您接着算账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_C2"
+    },
+    {
+      "node_id": "V05_S29_C2_C2",
+      "type": "dialogue",
+      "text": "「倘若白厅真不讲半点体面，那就劳烦教授按这组素数，把那几份贴着内阁暗章的缺口数全漏给泰晤士街的报馆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_C2_C3"
+    },
+    {
+      "node_id": "V05_S29_C2_C3",
+      "type": "dialogue",
+      "text": "「你尽管放心去谈。只要我这双手还能写字，没人能让我们空着口袋离开伦敦。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N032"
+    },
+    {
+      "node_id": "V05_S29_N032",
+      "type": "action",
+      "text": "我起身端起木桌上那半盏残茶倒进墙角灰桶，重新斟了半杯温水放回原处，再把那颗散落铅弹收拢进大衣内袋，指尖隔着黑羊皮按过三号瑞士铜匙的棱角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S29_N033"
+    },
+    {
+      "node_id": "V05_S29_N033",
+      "type": "dialogue",
+      "text": "「一点二十五分了，我该动身了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N034"
+    },
+    {
+      "node_id": "V05_S29_N034",
+      "type": "dialogue",
+      "text": "「去吧。铁门记得反锁，天亮后回来开锁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S29_N035"
+    },
+    {
+      "node_id": "V05_S29_N035",
+      "type": "action",
+      "text": "我取下铁钉上的黑丝绒面纱女帽重新扣稳，把暗赤铜长发全拢进帽檐底下，拉开铁门退出暗室反手落锁。门外夜雾顺着冰凉的石阶往下灌，暗道里只剩靴跟踩过湿砖的轻响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S29_C1",
+      "prompt": "朱迪丝验完了散落铅弹的铸槽真伪，目光正停在桌面上等你把空屋的实情交代明白。该怎样接话：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S29_C1_A",
+          "text": "摊开实情不绕弯：直言莫兰已被拷住收走，天亮前白厅必然严密封口，别再指望旧部通风报信。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_lay_bare_capture": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_A1",
+          "source_text": "摊开实情不绕弯：直言莫兰已被拷住收走，天亮前白厅必然严密封口，别再指望旧部通风报信。"
+        },
+        {
+          "choice_id": "V05_S29_C1_B",
+          "text": "轻佻打岔顺势反将：笑她先认铅弹再问活人，问她莫兰落网后那批私炉弹药还要不要收尾清账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_tease_and_hedge": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_B1",
+          "source_text": "轻佻打岔顺势反将：笑她先认铅弹再问活人，问她莫兰落网后那批私炉弹药还要不要收尾清账。"
+        },
+        {
+          "choice_id": "V05_S29_C1_C",
+          "text": "拿清晨倒计时压她：把五个半钟头的期限摆上台面，催她核完真伪趁早算清白厅天亮后的动作。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_push_whitehall_clock": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_C1",
+          "source_text": "拿清晨倒计时压她：把五个半钟头的期限摆上台面，催她核完真伪趁早算清白厅天亮后的动作。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S29_C2",
+      "prompt": "朱迪丝主动交出了白厅素数暗账的进位破绽，并叮嘱你天亮赴约务必留一手。该怎样收下这把反制的刀：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S29_C2_A",
+          "text": "记下破绽并反扣印记：把素数进位背进脑海，原稿仍留在朱迪丝手边，明早直接拿尾数试探迈克罗夫特。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_memorize_cipher_trap": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_A1",
+          "source_text": "记下破绽并反扣印记：把素数进位背进脑海，原稿仍留在朱迪丝手边，明早直接拿尾数试探迈克罗夫特。"
+        },
+        {
+          "choice_id": "V05_S29_C2_B",
+          "text": "双份誊抄各留半页：把真账数拆成上下两截，半页压在药铺灶砖下，半页揣进袖口带去赴约。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_split_ledger_backup": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_B1",
+          "source_text": "双份誊抄各留半页：把真账数拆成上下两截，半页压在药铺灶砖下，半页揣进袖口带去赴约。"
+        },
+        {
+          "choice_id": "V05_S29_C2_C",
+          "text": "立下天亮后退路约定：许诺活着回来便续炭开锁，倘若白厅翻脸，就按这组素数搅浑伦敦金融城。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_demand_dawn_vow": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_C1",
+          "source_text": "立下天亮后退路约定：许诺活着回来便续炭开锁，倘若白厅翻脸，就按这组素数搅浑伦敦金融城。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S29_N001",
+      "type": "narration",
+      "next_node_id": "V05_S29_N002",
+      "text": "一八八二年五月十日，星期三，凌晨零点三十分。白教堂老哈罗德后巷药房的地下暗室，距清晨六点迈克罗夫特划下的总期限，还剩五个半小时。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S29_N002",
+      "type": "action",
+      "next_node_id": "V05_S29_N003",
+      "text": "我推上两道铁门插销，反手试了试门框的松紧，这才摘下黑丝绒面纱女帽挂回门侧铁钉。暗赤铜长发松松散过肩头，手上的黑羊皮长手套依然紧扣腕口，严严实实地遮住了右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N003",
+      "type": "action",
+      "next_node_id": "V05_S29_N004",
+      "text": "炭炉里余火暗红，没再添新的煤块。旧木桌旁那盏粗瓷茶已经冷透了大半，茶面浮着一层极薄的涩膜。朱迪丝坐在对面的木椅上，仍旧没戴帽子，深炭灰高领素面毛衣衬得颈侧发白，指尖带着铁胆墨水的淡痕，脊背挺得跟白天一样直。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N004",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N005",
+      "text": "「钟楼刚敲过换日子的点。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N006",
+      "text": "「您倒还熬着呢。我还以为这会儿下来，能瞧见您伏在桌上打个盹儿。炭盆再闷下去，真像替谁守夜了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N007",
+      "text": "「闭眼也睡不踏实。不如听听外头的动静。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N008",
+      "text": "「门刚推开，一股子潮湿火药味和西区石灰灰就灌进来了。贝克街对面那间空屋，收场了？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N008",
+      "type": "action",
+      "next_node_id": "V05_S29_N009",
+      "text": "我拉过矮凳坐下，从呢料大衣内袋里摸出一颗裹着黑枪油与灰尘的散落铅弹，顺手推过木桌，叮一声停在那半盏残茶旁边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N010",
+      "text": "「哎呀，这鼻子比苏格兰场的猎犬还灵。给您带回一颗散落的夜宵，趁乱从窗缝灰堆里抠回来的，您自个儿验验成色吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N011",
+      "text": "「顺便捎个准信儿，莫兰上校十点半前后栽了。那一枪虽打穿了玻璃，可没响动也没伤着人，刚想重装第二发就被按住了，枪和整包弹头全叫警长抱走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N011",
+      "type": "thought",
+      "next_node_id": "V05_S29_N012",
+      "text": "（我没提是谁先动的手，也没提那间空屋最后交给了哪边收尾。她耳朵尖得很，多余的话少说一句，反倒少留一处缝隙。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S29_N012",
+      "type": "action",
+      "next_node_id": "V05_S29_N013",
+      "text": "朱迪丝没有立刻接话。她伸出沾着淡墨的手指，捏起桌面上那颗沉甸甸的散落铅弹，凑近炭炉微暗的火光掂了掂分量。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N014",
+      "text": "「铜皮边缘磨旧了，弹头侧面压进去三道浅槽。这不是伦敦军械厂出来的通货，连膛线留下的吃痕都偏了一厘。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N015",
+      "text": "「去年冬天我叫人在欧陆私炉浇铸的那批，弹底加了重铅，专配改装过的风压长枪。你从哪儿抠出来的？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N015",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1",
+      "text": "「沾着黑枪油和灰白的壁灰，气味骗不了人。真货。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1",
+      "type": "choice",
+      "prompt": "朱迪丝验完了散落铅弹的铸槽真伪，目光正停在桌面上等你把空屋的实情交代明白。该怎样接话：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S29_C1_A",
+          "text": "摊开实情不绕弯：直言莫兰已被拷住收走，天亮前白厅必然严密封口，别再指望旧部通风报信。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_lay_bare_capture": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_A1",
+          "source_text": "摊开实情不绕弯：直言莫兰已被拷住收走，天亮前白厅必然严密封口，别再指望旧部通风报信。"
+        },
+        {
+          "choice_id": "V05_S29_C1_B",
+          "text": "轻佻打岔顺势反将：笑她先认铅弹再问活人，问她莫兰落网后那批私炉弹药还要不要收尾清账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_tease_and_hedge": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_B1",
+          "source_text": "轻佻打岔顺势反将：笑她先认铅弹再问活人，问她莫兰落网后那批私炉弹药还要不要收尾清账。"
+        },
+        {
+          "choice_id": "V05_S29_C1_C",
+          "text": "拿清晨倒计时压她：把五个半钟头的期限摆上台面，催她核完真伪趁早算清白厅天亮后的动作。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c1_push_whitehall_clock": true
+            }
+          },
+          "next_node_id": "V05_S29_C1_C1",
+          "source_text": "拿清晨倒计时压她：把五个半钟头的期限摆上台面，催她核完真伪趁早算清白厅天亮后的动作。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S29_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_A2",
+      "text": "「哪敢糊弄您呀。十点二十分刚过，贝克街斜对面那间空屋二楼，人连长枪一块儿落了网。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_A3",
+      "text": "「铁铐已经扣死了，人也压走了。不管最后是谁接手审讯，天亮以前白厅必然把消息封死，您可别盼着他还有本事递半句活话出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_A4",
+      "text": "「他向来嫌自己命长。白天刚嘱咐过避开贝克街旧线，偏要往窗口低位去钻。打碎一扇空窗、连第二发都没装上就落了铐，倒省了不少麻烦。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N016",
+      "text": "「啧，您这口气倒挺省心。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_B2",
+      "text": "「哎哟，先摸铅弹的槽口，再问活人的下场，教授这心肠可真够凉薄的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_B3",
+      "text": "「莫兰十点半前后连枪带匣全栽在空屋里啦，这会儿早铐稳了。私炉剩下的那批货，您打算叫白厅替您封存，还是教我认个暗门去收走？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_B4",
+      "text": "「铅丸不会招供，人才会。弹底暗记早磨平了一半，查不回私炉旧址。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N016",
+      "text": "「行吧，怪不得他栽得那么利索，您连后手都替自己抹干净了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_C2",
+      "text": "「都快凌晨一点了，离清晨六点满打满算也就五个钟头出头。验完真假就别拖着啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_C3",
+      "text": "「莫兰十点半前后栽了跟头，第欧根尼俱乐部那位爷听见风声，必定抢在早报出街前把所有旧案封死。咱们可没工夫在这儿怀旧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C1_C4",
+      "text": "「急躁填不平漏掉的账。把弹头收好，我已经在算白厅天亮前第一道封口令会落在哪张桌子上。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N016",
+      "text": "「那正好，您算您的，我歇会儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N016",
+      "type": "action",
+      "next_node_id": "V05_S29_N017",
+      "text": "朱迪丝把那颗散落铅弹放回桌心，指腹抵住冰凉的瓷茶杯沿，停了好一会儿没再说话。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N017",
+      "type": "narration",
+      "next_node_id": "V05_S29_N018",
+      "text": "暗室里只剩炭火偶尔崩裂的细响。头顶药铺的木地板静悄悄的，怀表指针正悄悄逼近凌晨一点。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S29_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N019",
+      "text": "「伊芙琳那边彻底断了音讯。南岸旧印务仓多半被白厅盯死了，今夜连半张对账草稿都没送过来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N019",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N020",
+      "text": "「如今莫兰又在空屋折了手。苏黎世三号柜空了，北仓贴了封条，外头连个跑腿收尾的人都不剩了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N020",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N021",
+      "text": "「五年攒下来的班子，散干净了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N022",
+      "text": "「听着确实够惨的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N023",
+      "text": "「不过您也瞧瞧四周嘛，至少头顶还有药铺的瓦片遮着雨，炭盆里还有火气。我这不也没把您绑去苏格兰场换赏钱么。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N024",
+      "text": "「卖了我才蠢。留着活人在地下，还能替你算出迈克罗夫特不敢见光的那笔烂账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N024",
+      "type": "thought",
+      "next_node_id": "V05_S29_N025",
+      "text": "（她嗓音很快又冷了回去，听不出多少怨气，倒比昨儿午后刚醒那会儿更像彻底认清了眼下的唯一活路。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S29_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N026",
+      "text": "「纸笔拿来。我不能叫你两手空空地去第欧根尼俱乐部挨宰。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N026",
+      "type": "action",
+      "next_node_id": "V05_S29_N027",
+      "text": "我拉开木桌抽屉，递出半张干净草纸和一截削短的铅笔。朱迪丝铺平纸面，悬腕写下三行极工整的数字，末尾重重圈住了一个素数。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N028",
+      "text": "「迈克罗夫特急着催要素数残册，想赶在早报前把波西米亚停兑和南岸货栈的损耗一笔抹平。前天你拿回来的白厅回执编号缺了两格，他手底下那群书吏一准按老复式账法急抄，抄漏了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N029",
+      "text": "「按伯尔斯通的老规矩，逢质数位须往前倒退三位。白厅的抄本少退了这一步，硬生生把三笔见不得光的暗款并进了同一栏。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N029",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N030",
+      "text": "「户头背面盖着内阁特别拨款章。梅格，天亮赴约别把东西全交出去，留一手。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N030",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N031",
+      "text": "「噢哟，这可是专门勒白厅领口的套索呀。教授倒真舍得，把这么大一份礼直接塞我手里？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2",
+      "text": "「不给你，难道等他明早收完残册，转头就封了这间药铺？到时候连我也得陪你移进白厅的铁栅栏里候审。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2",
+      "type": "choice",
+      "prompt": "朱迪丝主动交出了白厅素数暗账的进位破绽，并叮嘱你天亮赴约务必留一手。该怎样收下这把反制的刀：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S29_C2_A",
+          "text": "记下破绽并反扣印记：把素数进位背进脑海，原稿仍留在朱迪丝手边，明早直接拿尾数试探迈克罗夫特。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_memorize_cipher_trap": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_A1",
+          "source_text": "记下破绽并反扣印记：把素数进位背进脑海，原稿仍留在朱迪丝手边，明早直接拿尾数试探迈克罗夫特。"
+        },
+        {
+          "choice_id": "V05_S29_C2_B",
+          "text": "双份誊抄各留半页：把真账数拆成上下两截，半页压在药铺灶砖下，半页揣进袖口带去赴约。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_split_ledger_backup": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_B1",
+          "source_text": "双份誊抄各留半页：把真账数拆成上下两截，半页压在药铺灶砖下，半页揣进袖口带去赴约。"
+        },
+        {
+          "choice_id": "V05_S29_C2_C",
+          "text": "立下天亮后退路约定：许诺活着回来便续炭开锁，倘若白厅翻脸，就按这组素数搅浑伦敦金融城。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flags": {
+              "v05_s29_c2_demand_dawn_vow": true
+            }
+          },
+          "next_node_id": "V05_S29_C2_C1",
+          "source_text": "立下天亮后退路约定：许诺活着回来便续炭开锁，倘若白厅翻脸，就按这组素数搅浑伦敦金融城。"
+        }
+      ]
+    },
+    {
+      "node_id": "V05_S29_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_A2",
+      "text": "「这几行数字我背熟了。草纸还是留给您收着吧，别叫衣兜里的炭灰给蹭花了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_A3",
+      "text": "「天亮我进了第欧根尼，先只报出那笔并错了的拨款尾数。我倒要瞧瞧，那位大爷端茶的手会不会抖一下。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N032",
+      "text": "「算你懂规矩。先露一点锋口就够了，聪明人自己会递出刀鞘。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_B2",
+      "text": "「独一份儿全揣兜里容易翻船。咱们拆开誊抄两份，半页压在老哈罗德灶砖底下，半页我带去白厅周旋。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_B3",
+      "text": "「万一明早我没按时下楼开锁，您自个儿摸出那半页去跟外头做买卖，也算我不曾拖累您。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N032",
+      "text": "「这法子稳妥。不过药铺灶砖底下的湿气重，外面记得再多裹一层防潮的油纸。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_C2",
+      "text": "「那就这么定了。天亮要是顺利过了关，我提壶热姜茶和几块干炭下来陪您接着算账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_C2_C3",
+      "text": "「倘若白厅真不讲半点体面，那就劳烦教授按这组素数，把那几份贴着内阁暗章的缺口数全漏给泰晤士街的报馆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N032",
+      "text": "「你尽管放心去谈。只要我这双手还能写字，没人能让我们空着口袋离开伦敦。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N032",
+      "type": "action",
+      "next_node_id": "V05_S29_N033",
+      "text": "我起身端起木桌上那半盏残茶倒进墙角灰桶，重新斟了半杯温水放回原处，再把那颗散落铅弹收拢进大衣内袋，指尖隔着黑羊皮按过三号瑞士铜匙的棱角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S29_N033",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N034",
+      "text": "「一点二十五分了，我该动身了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N034",
+      "type": "dialogue",
+      "next_node_id": "V05_S29_N035",
+      "text": "「去吧。铁门记得反锁，天亮后回来开锁。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S29_N035",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我取下铁钉上的黑丝绒面纱女帽重新扣稳，把暗赤铜长发全拢进帽檐底下，拉开铁门退出暗室反手落锁。门外夜雾顺着冰凉的石阶往下灌，暗道里只剩靴跟踩过湿砖的轻响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}
