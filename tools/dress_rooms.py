@@ -1867,6 +1867,37 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
         block(f"shop_hearth_finial_{side}", (0.05, 0.03, 0.05), (cx + dx, 0.42, front - 0.06), metal, 1.2)
     for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
         block(f"shop_hearth_bar_{i}", (0.014, 0.10, 0.014), (cx + dx, 0.20, front - 0.05), metal, 1.2)
+    # The firebox floor front reads as a dark brick panel. An iron face and bars
+    # sit in front of that brick so the grate reads as iron. Posts and finials stay.
+    grate_iron = scene.material_pbr(
+        "hearth_grate_iron",
+        (0.07, 0.07, 0.075),
+        metallic=0.82,
+        roughness=0.42,
+        double_sided=True,
+    )
+    grate_bar = scene.material_pbr(
+        "hearth_grate_bar",
+        (0.26, 0.26, 0.28),
+        metallic=0.86,
+        roughness=0.28,
+        double_sided=True,
+    )
+    # Behind the cut log ends and the iron posts, and far enough in front of the
+    # floor brick that the openings read as iron instead of the brick behind them.
+    grate_z = front - 0.055
+    grate_y = 0.222
+    grate_h = 0.164
+    block("shop_hearth_grate_face", (0.80, grate_h, 0.008), (cx, grate_y, grate_z), grate_iron, 0.4)
+    block("shop_hearth_grate_rail_b", (0.82, 0.014, 0.010), (cx, grate_y - grate_h / 2.0 + 0.008, grate_z + 0.006), grate_bar, 0.3)
+    block("shop_hearth_grate_rail_t", (0.82, 0.014, 0.010), (cx, grate_y + grate_h / 2.0 - 0.008, grate_z + 0.006), grate_bar, 0.3)
+    block("shop_hearth_grate_rail_m", (0.82, 0.010, 0.010), (cx, grate_y, grate_z + 0.006), grate_bar, 0.3)
+    for i in range(15):
+        bar_x = cx - 0.37 + i * 0.0528
+        block(f"shop_hearth_grate_bar_{i}", (0.014, grate_h - 0.010, 0.008), (bar_x, grate_y, grate_z + 0.007), grate_bar, 0.3)
+    # The older grate bars sit in front of the iron face and read as brown strips.
+    for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
+        block(f"shop_hearth_grate_cover_{i}", (0.018, grate_h - 0.012, 0.004), (cx + dx, grate_y, front - 0.041), grate_bar, 0.3)
 
     # Separate round logs, crossed in the firebox, with the cut ends toward the shop.
     logs = (
