@@ -1,0 +1,342 @@
+"""Route location catalog for converted R1–R6 scenes.
+
+Each place is either a new blockout or a reuse of an opening map.
+Staging uses the scene list; the builder writes spawn and stand ids.
+"""
+
+# speaker_id / speaker -> placeholder character id
+SPEAKERS = {
+    "MEG": "char_mc",
+    "meg": "char_mc",
+    "char_mc": "char_mc",
+    "JUDITH": "char_judith",
+    "char_judith": "char_judith",
+    "CHARLOTTE": "char_charlotte",
+    "char_charlotte": "char_charlotte",
+    "JOAN": "char_joan",
+    "joan": "char_joan",
+    "char_joan": "char_joan",
+    "IRENE": "char_irene",
+    "irene": "char_irene",
+    "char_irene": "char_irene",
+    "CLARA": "char_clara",
+    "char_clara": "char_clara",
+    "LESTRADE": "char_lestrade",
+    "MYCROFT": "char_mycroft",
+    "mycroft": "char_mycroft",
+    "char_mycroft": "char_mycroft",
+    "MORAN": "char_moran",
+    "moran": "char_moran",
+    "EVELYN": "char_npc_vance",
+    "VANCE": "char_npc_vance",
+    "OLD_HAROLD": "char_npc_harold",
+    "harold": "char_npc_harold",
+    "char_harold": "char_npc_harold",
+    "hudson": "char_npc_hudson",
+}
+
+NPC_BY_HINT = (
+    (("COACH", "CAB", "CARRIAGE", "driver"), "char_npc_coachman"),
+    (("DOCK", "BARGE", "BOAT", "PILOT", "FERRY", "WHARF", "TUG", "LOCK", "SLUICE", "PORT", "PIER"), "char_npc_dockhand"),
+    (("GUARD", "WATCH", "CONSTABLE", "INSPECTOR", "POLICE", "SENTRY", "GENDARME", "PATROL"), "char_npc_guard"),
+    (("SHOP", "PAWN", "BOOK", "STALL", "WATCHMAKER", "LAUNDRESS"), "char_npc_shopkeeper"),
+    (("PRINT", "TYPESET"), "char_npc_printer"),
+    (("OFFICER", "CUSTOMS", "AUDIT", "HOME_OFFICE", "CLERK", "SECRETARY", "COURIER", "REGISTRAR"), "char_npc_clerk"),
+)
+
+
+def character_for(speaker: str | None) -> str:
+    if not speaker:
+        return "char_npc_clerk"
+    if speaker in SPEAKERS:
+        return SPEAKERS[speaker]
+    upper = speaker.upper()
+    for hints, char_id in NPC_BY_HINT:
+        if any(h.upper() in upper for h in hints):
+            return char_id
+    if upper.startswith("NPC_") or upper.startswith("CHAR_"):
+        return "char_npc_clerk"
+    return "char_npc_clerk"
+
+
+# New placeholder figures. Named opening cast is reused, not rebuilt.
+NEW_CHARACTERS = {
+    "char_npc_hudson": {
+        "name": "Mrs Hudson placeholder",
+        "height": 1.62,
+        "shoulder": 0.34,
+        "hip": 0.32,
+        "stoop": 0.08,
+        "skin": "#cbb49a",
+        "cloth": "#3a342c",
+        "hair": "#5a5048",
+        "accent": "#d8cfc2",
+        "hair_height": 0.10,
+        "notes": "Housekeeper silhouette. Original mannequin, not a portrait.",
+    },
+    "char_npc_clerk": {
+        "name": "Clerk placeholder",
+        "height": 1.70,
+        "shoulder": 0.36,
+        "hip": 0.32,
+        "skin": "#c4a890",
+        "cloth": "#2c3034",
+        "hair": "#2a2420",
+        "accent": "#1c2024",
+        "hat": {"brim": 0.14, "crown": 0.10, "height": 0.08, "color": "#2a2c30"},
+        "notes": "Generic office clerk for route scenes.",
+    },
+    "char_npc_dockhand": {
+        "name": "Dockhand placeholder",
+        "height": 1.74,
+        "shoulder": 0.42,
+        "hip": 0.36,
+        "skin": "#b89578",
+        "cloth": "#3a3428",
+        "hair": "#2a221c",
+        "accent": "#2a241c",
+        "hat": {"brim": 0.15, "crown": 0.11, "height": 0.07, "color": "#3a3028"},
+        "notes": "Generic dock and boat worker.",
+    },
+    "char_npc_coachman": {
+        "name": "Coachman placeholder",
+        "height": 1.72,
+        "shoulder": 0.40,
+        "hip": 0.34,
+        "skin": "#c4a488",
+        "cloth": "#2a2824",
+        "hair": "#1c1814",
+        "accent": "#1a1814",
+        "hat": {"brim": 0.16, "crown": 0.11, "height": 0.12, "color": "#1a1814"},
+        "cape": True,
+        "notes": "Generic driver in a long coat.",
+    },
+    "char_npc_guard": {
+        "name": "Guard placeholder",
+        "height": 1.76,
+        "shoulder": 0.42,
+        "hip": 0.36,
+        "skin": "#c4a890",
+        "cloth": "#243038",
+        "hair": "#2a2420",
+        "accent": "#1a2024",
+        "hat": {"brim": 0.15, "crown": 0.11, "height": 0.11, "color": "#1a1c20"},
+        "notes": "Generic watch or constable.",
+    },
+    "char_npc_shopkeeper": {
+        "name": "Shopkeeper placeholder",
+        "height": 1.66,
+        "shoulder": 0.36,
+        "hip": 0.32,
+        "stoop": 0.06,
+        "skin": "#cbb49a",
+        "cloth": "#3a3028",
+        "hair": "#3a2c24",
+        "accent": "#2a221c",
+        "notes": "Generic shop or stall keeper.",
+    },
+    "char_npc_printer": {
+        "name": "Printer placeholder",
+        "height": 1.68,
+        "shoulder": 0.38,
+        "hip": 0.34,
+        "skin": "#c4a488",
+        "cloth": "#2e2a26",
+        "hair": "#2a221c",
+        "accent": "#1c1814",
+        "notes": "Generic print-shop worker.",
+    },
+}
+
+REUSED_CAST = [
+    {"id": "char_mc", "name": "Meg Kane placeholder"},
+    {"id": "char_mc_hatless", "name": "Meg Kane hatless placeholder"},
+    {"id": "char_npc_harold", "name": "Old Harold placeholder"},
+    {"id": "char_joan", "name": "Joan Watson placeholder"},
+    {"id": "char_charlotte", "name": "Charlotte Holmes placeholder"},
+    {"id": "char_clara", "name": "Clara Lestrade placeholder"},
+    {"id": "char_irene", "name": "Irene Adler placeholder"},
+    {"id": "char_npc_vance", "name": "Evelyn Vance placeholder"},
+    {"id": "char_moran", "name": "Colonel Moran placeholder"},
+    {"id": "char_lestrade", "name": "Inspector Lestrade placeholder"},
+    {"id": "char_judith", "name": "Judith Moriarty placeholder"},
+    {"id": "char_mycroft", "name": "Mycroft Holmes placeholder"},
+]
+
+# Existing opening maps reused when a route scene is the same place.
+REUSED_MAPS = {
+    "whitechapel_apothecary": {
+        "id": "LOC_whitechapel_apothecary",
+        "title": "Whitechapel back-alley apothecary and wet brick lane",
+        "spawn": "spawn_v01_s09_player_door",
+        "stands": [
+            ("stand_v01_s09_harold_counter", "char_npc_harold"),
+            ("stand_v01_s01_player_counter", "char_mc"),
+        ],
+        "why": "Same Harold Whitechapel shop, counter, and back alley as the opening pharmacy map.",
+    },
+    "baker_street_221b": {
+        "id": "LOC_baker_street_221b",
+        "title": "221B Baker Street porch, stair, and sitting room",
+        "spawn": "spawn_v01_s15_player_mat",
+        "stands": [
+            ("stand_v01_s15_joan_hearth", "char_joan"),
+            ("stand_v01_s15_charlotte_chair", "char_charlotte"),
+        ],
+        "why": "Same 221B sitting room and stair as the opening Baker Street map.",
+    },
+    "royal_opera_dressing_room": {
+        "id": "LOC_royal_opera_dressing_room",
+        "title": "Royal Opera principal dressing room",
+        "spawn": "spawn_v01_s17_player_door",
+        "stands": [
+            ("stand_v01_s17_irene_mirror", "char_irene"),
+            ("stand_v01_s17_player_table", "char_mc"),
+        ],
+        "why": "Same Royal Opera dressing room. Route id loc_royal_opera_dressing_room is that room.",
+    },
+    "royal_opera_backstage": {
+        "id": "LOC_royal_opera_backstage",
+        "title": "Royal Opera backstage corridor and Adler dressing room",
+        "spawn": "spawn_v01_s04_player_side_door",
+        "stands": [
+            ("stand_v01_s04_irene_dressing", "char_irene"),
+            ("stand_v01_s11_player_door", "char_mc"),
+        ],
+        "why": "Same opera backstage corridor and dressing approach as the opening map.",
+    },
+    "scotland_yard": {
+        "id": "LOC_scotland_yard_lestrade_backyard",
+        "title": "Scotland Yard gate, copy shop, and Lestrade backyard",
+        "spawn": "spawn_v01_s03_player_yard_gate",
+        "stands": [
+            ("stand_v01_s03_clara_door", "char_clara"),
+            ("stand_v01_s03_lestrade_hall", "char_lestrade"),
+        ],
+        "why": "Same Yard gate and backyard. Later archive rooms stay on their own maps.",
+    },
+}
+
+# New places. kind drives the blockout template.
+# scenes: converted route scene ids staged on this map.
+PLACES = [
+    {"slug": "whitechapel_apothecary_cellar", "id": "loc_whitechapel_apothecary_cellar", "title": "Whitechapel apothecary locked cellar", "kind": "cellar", "scenes": ["R1_S01", "R1_S06"]},
+    {"slug": "shadwell_tea_shed", "id": "route_shadwell_tea_shed", "title": "Shadwell dock tea shed and west transfer yard", "kind": "dock", "scenes": ["R1_S04"]},
+    {"slug": "st_pancras_coal_shed", "id": "route_st_pancras_coal_shed", "title": "St Pancras goods station east coal shed", "kind": "dock", "scenes": ["R1_S07"]},
+    {"slug": "baker_alley_tea_shed", "id": "route_baker_alley_tea_shed", "title": "Alley tea shed and old telegraph agency porch", "kind": "alley", "scenes": ["R1_S08"]},
+    {"slug": "black_anchor_yard", "id": "route_black_anchor_yard", "title": "Black Anchor yard, brick kiln, and warehouse lane", "kind": "dock", "scenes": ["R1_S09", "R1_S10", "R1_S11"]},
+    {"slug": "chandler_boat_shop", "id": "route_chandler_boat_shop", "title": "Southbank chandler lane and old boat shed", "kind": "interior", "scenes": ["R1_S13"]},
+    {"slug": "clocktower_street_countinghouse", "id": "route_clocktower_street_countinghouse", "title": "Clocktower Street counting-house counter and gallery", "kind": "interior", "scenes": ["R1_S14"]},
+    {"slug": "whitehall_south_telegraph", "id": "route_whitehall_south_telegraph", "title": "Whitehall south telegraph office", "kind": "interior", "scenes": ["R1_S17", "R5_S19"]},
+    {"slug": "pall_mall_watchmaker", "id": "route_pall_mall_watchmaker", "title": "Pall Mall watchmaker shop and pendulum cellar", "kind": "interior", "scenes": ["R1_S18"]},
+    {"slug": "victoria_marshalling_yard", "id": "route_victoria_marshalling_yard", "title": "Victoria south marshalling yard and mail van", "kind": "dock", "scenes": ["R1_S22"]},
+    {"slug": "st_martin_clinic_cellar", "id": "route_st_martin_clinic_cellar", "title": "St Martin poor clinic drug cellar", "kind": "cellar", "scenes": ["R1_S24"]},
+    {"slug": "east_dock_lock", "id": "route_east_dock_lock", "title": "East Dock lock hut, iron bridge, and coal barge hatch", "kind": "dock", "scenes": ["R1_S27", "R1_S28"]},
+    {"slug": "north_bank_coal_shed_7", "id": "route_north_bank_coal_shed_7", "title": "North bank coal shed 7 scale platform", "kind": "dock", "scenes": ["R1_S29"]},
+    {"slug": "postal_barge_wharf", "id": "route_postal_barge_wharf", "title": "Old postal barge wharf and steam barge deck", "kind": "dock", "scenes": ["R1_S30"]},
+    {"slug": "st_bartholomew_bell_tower", "id": "route_st_bartholomew_bell_tower", "title": "St Bartholomew bell tower stair and loft", "kind": "tower", "scenes": ["R1_S32", "R1_S33"]},
+    {"slug": "north_bank_gas_meter", "id": "route_north_bank_gas_meter", "title": "North bank gas meter house", "kind": "interior", "scenes": ["R1_S37"]},
+    {"slug": "limehouse_drydock_office", "id": "route_limehouse_drydock_office", "title": "Limehouse dry dock warehouse office", "kind": "interior", "scenes": ["R1_S38"]},
+    {"slug": "four_wheeler_south_bank", "id": "loc_four_wheeler_to_south_bank", "title": "Closed four-wheeler from Whitehall to the south bank", "kind": "vehicle", "scenes": ["R2_S01"]},
+    {"slug": "london_bridge_cold_store", "id": "route_london_bridge_cold_store", "title": "London Bridge south yard and cold store 3", "kind": "dock", "scenes": ["R2_S03"]},
+    {"slug": "city_transfer_yard", "id": "route_city_transfer_yard", "title": "City transfer warehouse street and side yard", "kind": "alley", "scenes": ["R2_S04"]},
+    {"slug": "salt_warehouse_loft", "id": "route_salt_warehouse_loft", "title": "Thames south salt warehouse loft study", "kind": "interior", "scenes": ["R2_S06", "R2_S07"]},
+    {"slug": "borough_print_shop", "id": "route_borough_print_shop", "title": "Borough market print shop back room", "kind": "interior", "scenes": ["R2_S08"]},
+    {"slug": "waterloo_laundry_yard", "id": "route_waterloo_laundry_yard", "title": "Waterloo laundry yard and Charing Cross goods canopy", "kind": "alley", "scenes": ["R2_S09"]},
+    {"slug": "charing_cross_goods_shed", "id": "route_charing_cross_goods_shed", "title": "Charing Cross goods shed and bookstall gate", "kind": "alley", "scenes": ["R2_S10"]},
+    {"slug": "charing_cross_rail_tunnel", "id": "route_charing_cross_rail_tunnel", "title": "Abandoned Charing Cross rail tunnel", "kind": "tunnel", "scenes": ["R2_S11"]},
+    {"slug": "bridge_pier_freight_gate", "id": "route_bridge_pier_freight_gate", "title": "Bridge pier freight platform and river gate", "kind": "dock", "scenes": ["R2_S13"]},
+    {"slug": "sugar_factory_cellar", "id": "route_sugar_factory_cellar", "title": "Old sugar factory underground room", "kind": "cellar", "scenes": ["R2_S14"]},
+    {"slug": "southbank_pawn_backroom", "id": "route_southbank_pawn_backroom", "title": "Southbank pawnshop engraving back room", "kind": "interior", "scenes": ["R2_S17"]},
+    {"slug": "blackfriars_north_skiff", "id": "route_blackfriars_north_skiff", "title": "Blackfriars north bank unlit skiff landing", "kind": "dock", "scenes": ["R2_S18"]},
+    {"slug": "north_bank_coal_culvert", "id": "route_north_bank_coal_culvert", "title": "Iron barge deck and north bank coal culvert", "kind": "dock", "scenes": ["R2_S20"]},
+    {"slug": "drydock_ferry_hut", "id": "route_drydock_ferry_hut", "title": "Abandoned dry dock walk and ferryman hut", "kind": "dock", "scenes": ["R2_S22"]},
+    {"slug": "math_society_side_hall", "id": "route_math_society_side_hall", "title": "North bank mathematical society side hall", "kind": "interior", "scenes": ["R2_S24"]},
+    {"slug": "red_lamp_pier", "id": "route_red_lamp_pier", "title": "Red lamp buoy pier and Black Heron boat", "kind": "dock", "scenes": ["R2_S27"]},
+    {"slug": "rope_store_east", "id": "route_rope_store_east", "title": "Abandoned rope store and night punt stage", "kind": "dock", "scenes": ["R2_S28"]},
+    {"slug": "greenwich_flatboat", "id": "route_greenwich_flatboat", "title": "Greenwich channel flatboat and slipway", "kind": "vehicle", "scenes": ["R2_S29"]},
+    {"slug": "greenwich_winch_shed", "id": "route_greenwich_winch_shed", "title": "Greenwich winch shed and ledger table", "kind": "interior", "scenes": ["R2_S30"]},
+    {"slug": "greenwich_drain_culvert", "id": "route_greenwich_drain_culvert", "title": "Half-flooded gate well and Greenwich coal quay", "kind": "tunnel", "scenes": ["R2_S32"]},
+    {"slug": "greenwich_coal_yard", "id": "route_greenwich_coal_yard", "title": "Greenwich old coal yard and berth 3", "kind": "dock", "scenes": ["R2_S33", "R3_S38"]},
+    {"slug": "saviour_culvert", "id": "route_saviour_culvert", "title": "St Saviour lane culvert and S-14 water grate", "kind": "tunnel", "scenes": ["R2_S37"]},
+    {"slug": "east_india_dock", "id": "route_east_india_dock", "title": "East India Dock outer gate, quay, and weigh house", "kind": "dock", "scenes": ["R2_S38", "R3_S04"]},
+    {"slug": "home_office_vault_anteroom", "id": "loc_home_office_vault_3_anteroom", "title": "Home Office vault 3 anteroom", "kind": "interior", "scenes": ["R3_S01"]},
+    {"slug": "north_bank_customs_archive", "id": "route_north_bank_customs_archive", "title": "London Bridge north telegraph side hall and shipping archive", "kind": "interior", "scenes": ["R3_S03"]},
+    {"slug": "side_street_clinic", "id": "route_side_street_clinic", "title": "Side-street clinic medicine back room", "kind": "interior", "scenes": ["R3_S08"]},
+    {"slug": "pall_mall_medical_carriage", "id": "route_pall_mall_medical_carriage", "title": "Pall Mall west fog lane and medical bureau carriage", "kind": "alley", "scenes": ["R3_S09"]},
+    {"slug": "diogenes_visitor_room", "id": "route_diogenes_visitor_room", "title": "Diogenes Club gatehouse and visitor room", "kind": "interior", "scenes": ["R3_S07", "R6_S08"]},
+    {"slug": "diogenes_cold_hall", "id": "route_diogenes_cold_hall", "title": "Diogenes Club side door and cold hall", "kind": "interior", "scenes": ["R3_S10", "R6_S11", "R6_S13"]},
+    {"slug": "whitehall_mail_sorting", "id": "route_whitehall_mail_sorting", "title": "Whitehall mail transfer stair and sorting corridor", "kind": "interior", "scenes": ["R3_S11"]},
+    {"slug": "dover_mail_train", "id": "route_dover_mail_train", "title": "South-eastern mail train compartment", "kind": "vehicle", "scenes": ["R3_S13"]},
+    {"slug": "dover_pier_3", "id": "route_dover_pier_3", "title": "Dover pier 3 shed, customs store, and telegraph window", "kind": "dock", "scenes": ["R3_S14", "R3_S33"]},
+    {"slug": "folkestone_harbor", "id": "route_folkestone_harbor", "title": "Folkestone harbor platform, ticket porch, and boat", "kind": "dock", "scenes": ["R3_S17", "R3_S18", "R3_S21"]},
+    {"slug": "channel_packet_steerage", "id": "route_channel_packet_steerage", "title": "Night packet steerage passage and boiler gallery", "kind": "vehicle", "scenes": ["R3_S22"]},
+    {"slug": "calais_quarantine_shed", "id": "route_calais_quarantine_shed", "title": "Calais north pier old quarantine shed", "kind": "interior", "scenes": ["R3_S24"]},
+    {"slug": "dunkirk_pier_3", "id": "route_dunkirk_pier_3", "title": "Dunkirk east harbor pier 3 and barge gangway", "kind": "dock", "scenes": ["R3_S27"]},
+    {"slug": "dunkirk_customs_yard", "id": "route_dunkirk_customs_yard", "title": "Dunkirk customs yard scale shed", "kind": "dock", "scenes": ["R3_S29"]},
+    {"slug": "south_dock_water_tower", "id": "route_south_dock_water_tower", "title": "South dock brick water tower cistern hall", "kind": "tower", "scenes": ["R3_S37"]},
+    {"slug": "city_bookshop", "id": "route_city_bookshop", "title": "City bookshop front room and inner stacks", "kind": "interior", "scenes": ["R4_S03"]},
+    {"slug": "opera_carriage_shed", "id": "route_opera_carriage_shed", "title": "Royal Opera side-alley carriage shed and prop store", "kind": "alley", "scenes": ["R4_S06"]},
+    {"slug": "east_pier_gangway", "id": "route_east_pier_gangway", "title": "East pier waiting shed and passenger gangway", "kind": "dock", "scenes": ["R4_S07"]},
+    {"slug": "channel_ferry", "id": "route_channel_ferry", "title": "Channel ferry cabin, corridor, and captain room", "kind": "vehicle", "scenes": ["R4_S08", "R4_S09", "R4_S10"]},
+    {"slug": "calais_breakwater", "id": "route_calais_breakwater", "title": "Calais breakwater and customs inspection porch", "kind": "dock", "scenes": ["R4_S11"]},
+    {"slug": "calais_station", "id": "route_calais_station", "title": "Calais station freight siding and Paris gate", "kind": "dock", "scenes": ["R4_S13"]},
+    {"slug": "paris_express", "id": "route_paris_express", "title": "Calais–Paris express compartment and dining car", "kind": "vehicle", "scenes": ["R4_S14"]},
+    {"slug": "paris_opera_cellar_box", "id": "route_paris_opera_cellar_box", "title": "Paris opera cellar box 7", "kind": "cellar", "scenes": ["R4_S17"]},
+    {"slug": "seine_culvert_barge", "id": "route_seine_culvert_barge", "title": "Seine culvert, warehouse steps, and coal barge", "kind": "dock", "scenes": ["R4_S18"]},
+    {"slug": "whitehall_colonnade_box", "id": "route_whitehall_colonnade_box", "title": "Whitehall colonnade box 17 and west hall", "kind": "interior", "scenes": ["R4_S24"]},
+    {"slug": "blackfriars_arch", "id": "route_blackfriars_arch", "title": "Blackfriars bridge arch and wet steps", "kind": "tunnel", "scenes": ["R4_S27"]},
+    {"slug": "blackfriars_coal_ferry", "id": "route_blackfriars_coal_ferry", "title": "Blackfriars coal wharf and green-lamp ferry cabin", "kind": "dock", "scenes": ["R4_S29"]},
+    {"slug": "fleet_street_press_cellar", "id": "route_fleet_street_press_cellar", "title": "Fleet Street press cellar and coal vault", "kind": "cellar", "scenes": ["R4_S33"]},
+    {"slug": "east_end_print_shop", "id": "route_east_end_print_shop", "title": "East End underground type shop", "kind": "interior", "scenes": ["R4_S37"]},
+    {"slug": "river_gate_paper_shed", "id": "route_river_gate_paper_shed", "title": "River gate coal wharf paper-forme shed", "kind": "dock", "scenes": ["R4_S38"]},
+    {"slug": "yard_herb_stall", "id": "loc_yard_side_alley_herb_stall", "title": "Scotland Yard side-alley herb stall", "kind": "alley", "scenes": ["R5_S03"]},
+    {"slug": "yard_archive_tea_room", "id": "route_yard_archive_tea_room", "title": "Scotland Yard second-floor review corridor and archive tea room", "kind": "interior", "scenes": ["R5_S06"]},
+    {"slug": "yard_evidence_room", "id": "route_yard_evidence_room", "title": "Scotland Yard evidence store", "kind": "interior", "scenes": ["R5_S07"]},
+    {"slug": "southbank_bonded_store", "id": "route_southbank_bonded_store", "title": "Southbank bonded store and drain passage", "kind": "interior", "scenes": ["R5_S08", "R5_S09"]},
+    {"slug": "southbank_ferry_slip", "id": "route_southbank_ferry_slip", "title": "Southbank ferry slip 3 and unlit barge", "kind": "dock", "scenes": ["R5_S10"]},
+    {"slug": "rotherhithe_dock_gate", "id": "route_rotherhithe_dock_gate", "title": "Rotherhithe dock gate, weigh shed, and caisson ladder", "kind": "dock", "scenes": ["R5_S11", "R5_S33"]},
+    {"slug": "whitehall_audit_archive", "id": "route_whitehall_audit_archive", "title": "Whitehall north block audit corridor and sealed archive", "kind": "interior", "scenes": ["R5_S13", "R5_S14"]},
+    {"slug": "clara_lodgings", "id": "route_clara_lodgings", "title": "Clara Lestrade lodgings porch and curtained sitting room", "kind": "interior", "scenes": ["R5_S18"]},
+    {"slug": "southbank_contract_pawn", "id": "route_southbank_contract_pawn", "title": "Southbank contract pawnshop upstairs office", "kind": "interior", "scenes": ["R5_S21"]},
+    {"slug": "yard_north_archive", "id": "route_yard_north_archive", "title": "Scotland Yard north block third-floor archive", "kind": "interior", "scenes": ["R5_S24"]},
+    {"slug": "yard_west_copy_room", "id": "route_yard_west_copy_room", "title": "Scotland Yard west wing copy room and iron cabinet", "kind": "interior", "scenes": ["R5_S27"]},
+    {"slug": "customs_seal_hall", "id": "route_customs_seal_hall", "title": "Old customs house seal hall", "kind": "interior", "scenes": ["R5_S29"]},
+    {"slug": "black_goose_berth", "id": "route_black_goose_berth", "title": "Black Goose berth north pier and low-tide bollards", "kind": "dock", "scenes": ["R5_S36"]},
+    {"slug": "st_thomas_drug_store", "id": "route_st_thomas_drug_store", "title": "St Thomas back-street abandoned drug store", "kind": "interior", "scenes": ["R5_S37"]},
+    {"slug": "st_thomas_boiler_shed", "id": "route_st_thomas_boiler_shed", "title": "St Thomas west boiler unloading shed", "kind": "dock", "scenes": ["R5_S38"]},
+    {"slug": "palmer_street_alley", "id": "route_palmer_street_alley", "title": "Palmer Street fog alley and south gas-lamp pier", "kind": "alley", "scenes": ["R6_S06"]},
+    {"slug": "palmer_street_culvert", "id": "route_palmer_street_culvert", "title": "Palmer Street grocery back alley and north culvert", "kind": "alley", "scenes": ["R6_S07"]},
+    {"slug": "upstream_coal_shed_3", "id": "route_upstream_coal_shed_3", "title": "Upstream coal shed 3 and timber berth", "kind": "dock", "scenes": ["R6_S09"]},
+    {"slug": "black_sparrow_berth", "id": "route_black_sparrow_berth", "title": "Black Sparrow berth and cold stove shed", "kind": "dock", "scenes": ["R6_S10"]},
+    {"slug": "rotherhithe_salt_lane", "id": "route_rotherhithe_salt_lane", "title": "Rotherhithe salt lane 7 furnace and timber stage", "kind": "dock", "scenes": ["R6_S14"]},
+    {"slug": "royal_medical_society", "id": "route_royal_medical_society", "title": "Royal Medical Society steps, reading room, and waiting carriage", "kind": "interior", "scenes": ["R6_S17", "R6_S18", "R6_S19"]},
+    {"slug": "unregistered_brick_warehouse", "id": "route_unregistered_brick_warehouse", "title": "Unregistered brick warehouse and cellar drain", "kind": "cellar", "scenes": ["R6_S21", "R6_S22"]},
+    {"slug": "pall_mall_club_tea_room", "id": "route_pall_mall_club_tea_room", "title": "Pall Mall club east tea room", "kind": "interior", "scenes": ["R6_S24"]},
+    {"slug": "abandoned_coal_works", "id": "route_abandoned_coal_works", "title": "Abandoned south coal works berth and river steps", "kind": "dock", "scenes": ["R6_S27", "R6_S29"]},
+    {"slug": "treasury_warehouse_13", "id": "route_treasury_warehouse_13", "title": "Treasury warehouse iron door 13 and lead furnace porch", "kind": "dock", "scenes": ["R6_S33"]},
+    {"slug": "treasury_north_alley", "id": "route_treasury_north_alley", "title": "Treasury warehouse north alley to Whitehall postern", "kind": "alley", "scenes": ["R6_S36"]},
+    {"slug": "whitehall_courtyard", "id": "route_whitehall_courtyard", "title": "Whitehall inner courtyard and duty archive", "kind": "interior", "scenes": ["R6_S37"]},
+    {"slug": "whitehall_stationery_vault", "id": "route_whitehall_stationery_vault", "title": "Whitehall basement stationery vault", "kind": "cellar", "scenes": ["R6_S38"]},
+]
+
+# Scenes that stay on an opening map.
+REUSE_SCENES = {
+    "R1_S03": "whitechapel_apothecary",
+    "R6_S03": "whitechapel_apothecary",
+    "R6_S04": "whitechapel_apothecary",
+    "R1_S20": "baker_street_221b",
+    "R3_S06": "baker_street_221b",
+    "R4_S01": "royal_opera_dressing_room",
+    "R4_S04": "royal_opera_backstage",
+    "R5_S17": "scotland_yard",
+}
+
+REUSE_NOTES = {
+    "R1_S03": "Shop front and counter reuse the Whitechapel pharmacy map. The locked cellar is the separate cellar map used by R1_S01.",
+    "R1_S06": "Opens in the old pharmacy dark room, staged on the cellar map. St Pancras is the later stop.",
+    "R1_S20": "Same 221B house. The rear gas well is the approach to that house map.",
+    "R5_S17": "Opens at the Yard backyard gate on the existing Scotland Yard map. Archive floors used later have their own maps.",
+    "R6_S03": "Same Harold Whitechapel shop as the opening pharmacy.",
+    "R6_S04": "Same Harold shop front, coal shed, and side passage.",
+}

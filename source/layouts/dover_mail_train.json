@@ -1,0 +1,194 @@
+{
+  "id": "route_dover_mail_train",
+  "slug": "dover_mail_train",
+  "title": "South-eastern mail train compartment",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R3_S13.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.08,
+        4.6
+      ],
+      "position": [
+        0,
+        -0.04,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        4.6
+      ],
+      "position": [
+        -1.2,
+        0.9,
+        0
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        4.6
+      ],
+      "position": [
+        1.2,
+        0.9,
+        0
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "wall_f",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.8,
+        0.08
+      ],
+      "position": [
+        0,
+        0.9,
+        -2.3
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "wall_b",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0,
+        0.55,
+        2.3
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "seat_l",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        -0.55,
+        0.28,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "seat_r",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        0.55,
+        0.28,
+        0.8
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.12,
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "position": [
+        0,
+        1.6,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r3_s13_player",
+      "kind": "spawn",
+      "scene_id": "R3_S13",
+      "character_id": "char_mc",
+      "label": "Player spawn for R3_S13",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r3_s13_char_joan",
+      "kind": "stand",
+      "scene_id": "R3_S13",
+      "character_id": "char_joan",
+      "label": "char_joan stand for R3_S13",
+      "position": [
+        -0.55,
+        0,
+        -0.4
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r3_s13_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R3_S13",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R3_S13",
+      "position": [
+        0.55,
+        0,
+        0.8
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r3_s13_char_npc_dockhand",
+      "kind": "stand",
+      "scene_id": "R3_S13",
+      "character_id": "char_npc_dockhand",
+      "label": "char_npc_dockhand stand for R3_S13",
+      "position": [
+        0,
+        0,
+        -1.5
+      ],
+      "yaw": 180
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+#!/usr/bin/env python3
+"""Build route blockout maps, new placeholder figures, and staging.
+
+Reused opening maps stay as copied meshes. New places are original geometry.
+MIT. No majo-no-tabitabi models and no 2D portraits as 3D.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, os.path.dirname(__file__))
+
+from gltf_export import (  # noqa: E402
+    GltfScene,
+    box_mesh,
+    cylinder_mesh,
+    transform_mesh,
+    write_obj,
+)
+from route_places import (  # noqa: E402
+    NEW_CHARACTERS,
+    PLACES,
+    REUSE_NOTES,
+    REUSE_SCENES,
+    REUSED_CAST,
+    REUSED_MAPS,
+    character_for,
+)
+
+PALETTE = {
+    "brick": (0.42, 0.24, 0.20),
+    "plaster": (0.62, 0.56, 0.48),
+    "floor": (0.28, 0.22, 0.18),
+    "wood": (0.36, 0.24, 0.14),
+    "stone": (0.45, 0.44, 0.42),
+    "wet": (0.30, 0.32, 0.34),
+    "iron": (0.18, 0.18, 0.20),
+    "lamp": (0.78, 0.62, 0.28),
+    "water": (0.18, 0.24, 0.28),
+    "marker_spawn": (0.20, 0.70, 0.35),
+    "marker_stand": (0.85, 0.55, 0.15),
+}
+
+
+def color_of(entry):
+    if isinstance(entry, str) and entry.startswith("#"):
+        value = entry.lstrip("#")
+        return tuple(int(value[i : i + 2], 16) / 255 for i in (0, 2, 4))
+    if isinstance(entry, str) and entry in PALETTE:
+        return PALETTE[entry]
+    if isinstance(entry, (list, tuple)):
+        return tuple(entry)
+    return PALETTE["plaster"]
+
+
+def mesh_for(module):
+    kind = module.get("kind", "box")
+    size = module.get("size", [1, 1, 1])
+    if kind == "box":
+        return box_mesh(*size)
+    if kind == "cylinder":
+        return cylinder_mesh(module.get("radius", size[0] / 2), module.get("height", size[1]), module.get("segments", 12))
+    raise ValueError(kind)
+
+
+def add_marker_gizmo(scene, marker):
+    kind = marker.get("kind", "stand")
+    color = PALETTE["marker_spawn"] if kind == "spawn" else PALETTE["marker_stand"]
+    mat = scene.material(color, f"gizmo_{kind}")
+    pos = marker["position"]
+    post = transform_mesh(cylinder_mesh(0.06, 0.08, 8), (pos[0], pos[1] + 0.04, pos[2]))
+    scene.add_mesh_node(f"gizmo_{marker['id']}", post, mat, {"marker_id": marker["id"], "gizmo": True})
+
+
+def build_map(layout, out_glb, out_obj):
+    scene = GltfScene(layout["id"])
+    named = []
+    for module in layout["modules"]:
+        mesh = transform_mesh(mesh_for(module), module["position"], module.get("yaw", 0))
+        mat = scene.material(color_of(module.get("color", "plaster")), module["id"])
+        scene.add_mesh_node(
+            module["id"],
+            mesh,
+            mat,
+            {"module_id": module["id"], "editable": True, "role": module.get("role", "blockout")},
+        )
+        named.append((module["id"], mesh))
+    marker_ids = []
+    for marker in layout["markers"]:
+        scene.add_empty(
+            marker["id"],
+            marker["position"],
+            {
+                "marker_id": marker["id"],
+                "kind": marker["kind"],
+                "scene_id": marker.get("scene_id"),
+                "character_id": marker.get("character_id"),
+                "label": marker.get("label", marker["id"]),
+            },
+            marker.get("yaw", 0),
+        )
+        add_marker_gizmo(scene, marker)
+        marker_ids.append(marker["id"])
+    os.makedirs(os.path.dirname(out_glb), exist_ok=True)
+    with open(out_glb, "wb") as fh:
+        fh.write(scene.to_glb())
+    write_obj(out_obj, named)
+    return marker_ids
+
+
+def box(mid, size, pos, color, role="blockout"):
+    return {"id": mid, "kind": "box", "size": size, "position": pos, "color": color, "role": role}
+
+
+def cylinder(mid, radius, height, pos, color, role="prop"):
+    return {
+        "id": mid,
+        "kind": "cylinder",
+        "radius": radius,
+        "height": height,
+        "size": [radius * 2, height, radius * 2],
+        "position": pos,
+        "color": color,
+        "role": role,
+    }
+
+
+def template(kind):
+    """Return modules and named anchors: spawn, table, left, right, far."""
+    if kind == "vehicle":
+        modules = [
+            box("floor", [2.4, 0.08, 4.6], [0, -0.04, 0], "wood", "floor"),
+            box("wall_l", [0.08, 1.8, 4.6], [-1.2, 0.9, 0], "wood", "wall"),
+            box("wall_r", [0.08, 1.8, 4.6], [1.2, 0.9, 0], "wood", "wall"),
+            box("wall_f", [2.4, 1.8, 0.08], [0, 0.9, -2.3], "wood", "wall"),
+            box("wall_b", [2.4, 1.1, 0.08], [0, 0.55, 2.3], "wood", "wall"),
+            box("seat_l", [0.7, 0.4, 1.2], [-0.55, 0.28, -0.4], "wood", "prop"),
+            box("seat_r", [0.7, 0.4, 1.2], [0.55, 0.28, 0.8], "wood", "prop"),
+            cylinder("lamp", 0.06, 0.12, [0, 1.6, 0], "lamp"),
+        ]
+        anchors = {"spawn": [0, 0, 1.6], "table": [0, 0, 0.2], "left": [-0.55, 0, -0.4], "right": [0.55, 0, 0.8], "far": [0, 0, -1.5]}
+        return modules, anchors
+    if kind == "alley":
+        modules = [
+            box("floor", [4.2, 0.1, 12.0], [0, -0.05, 0], "wet", "floor"),
+            box("wall_l", [0.2, 3.2, 12.0], [-2.1, 1.6, 0], "brick", "wall"),
+            box("wall_r", [0.2, 3.2, 12.0], [2.1, 1.6, 0], "brick", "wall"),
+            box("stall", [1.4, 1.1, 0.8], [-1.1, 0.55, -2.2], "wood", "prop"),
+            box("canopy", [1.8, 0.08, 1.4], [-1.0, 2.2, -2.2], "wood", "prop"),
+            cylinder("lamp", 0.07, 2.4, [1.4, 1.2, 1.5], "iron"),
+            box("lamp_head", [0.18, 0.18, 0.18], [1.4, 2.4, 1.5], "lamp", "prop"),
+        ]
+        anchors = {"spawn": [0, 0, 4.2], "table": [-0.4, 0, -1.6], "left": [-1.0, 0, -2.0], "right": [1.1, 0, -1.4], "far": [0.2, 0, -4.6]}
+        return modules, anchors
+    if kind == "dock":
+        modules = [
+            box("quay", [8.0, 0.16, 6.0], [0, -0.08, 1.2], "stone", "floor"),
+            box("water", [10.0, 0.08, 4.0], [0, -0.2, -3.6], "water", "water"),
+            box("pier", [2.2, 0.12, 4.4], [0, 0.02, -2.4], "wood", "floor"),
+            box("shed", [3.2, 2.4, 2.6], [-2.2, 1.2, 2.2], "brick", "wall"),
+            box("shed_floor", [3.0, 0.08, 2.4], [-2.2, 0.04, 2.2], "wood", "floor"),
+            box("crate", [0.8, 0.7, 0.8], [1.6, 0.4, 1.4], "wood", "prop"),
+            cylinder("bollard", 0.12, 0.7, [1.1, 0.35, -1.2], "iron"),
+            cylinder("lamp", 0.07, 2.6, [2.6, 1.3, 2.4], "iron"),
+            box("lamp_head", [0.18, 0.18, 0.18], [2.6, 2.6, 2.4], "lamp", "prop"),
+        ]
+        anchors = {"spawn": [0.2, 0, 3.4], "table": [1.4, 0, 1.2], "left": [-1.6, 0, 2.0], "right": [0.1, 0, -1.6], "far": [0, 0, -3.4]}
+        return modules, anchors
+    if kind == "tunnel":
+        modules = [
+            box("floor", [3.2, 0.1, 10.0], [0, -0.05, 0], "wet", "floor"),
+            box("wall_l", [0.2, 2.4, 10.0], [-1.6, 1.2, 0], "brick", "wall"),
+            box("wall_r", [0.2, 2.4, 10.0], [1.6, 1.2, 0], "brick", "wall"),
+            box("arch", [3.2, 0.2, 10.0], [0, 2.4, 0], "brick", "wall"),
+            box("grate", [2.4, 1.6, 0.08], [0, 0.8, -4.6], "iron", "prop"),
+            cylinder("lamp", 0.06, 0.2, [0.8, 2.0, 1.0], "lamp"),
+        ]
+        anchors = {"spawn": [0, 0, 3.6], "table": [0, 0, 0.4], "left": [-0.7, 0, 0.2], "right": [0.7, 0, -0.6], "far": [0, 0, -3.6]}
+        return modules, anchors
+    if kind == "tower":
+        modules = [
+            box("floor", [5.0, 0.12, 5.0], [0, -0.06, 0], "stone", "floor"),
+            box("wall_n", [5.0, 4.2, 0.2], [0, 2.1, -2.5], "brick", "wall"),
+            box("wall_s", [5.0, 4.2, 0.2], [0, 2.1, 2.5], "brick", "wall"),
+            box("wall_e", [0.2, 4.2, 5.0], [2.5, 2.1, 0], "brick", "wall"),
+            box("wall_w", [0.2, 4.2, 5.0], [-2.5, 2.1, 0], "brick", "wall"),
+            box("stair", [1.2, 1.6, 2.4], [-1.4, 0.8, 0.2], "wood", "prop"),
+            box("loft", [2.4, 0.1, 2.0], [1.0, 2.2, -0.8], "wood", "floor"),
+            cylinder("bell", 0.35, 0.5, [1.0, 2.6, -0.8], "iron"),
+        ]
+        anchors = {"spawn": [0, 0, 1.6], "table": [0.8, 0, 0.4], "left": [-0.6, 0, 0.2], "right": [1.0, 0, -0.6], "far": [0.2, 0, -1.6]}
+        return modules, anchors
+    # interior and cellar
+    wall = "brick" if kind == "cellar" else "plaster"
+    floor = "stone" if kind == "cellar" else "wood"
+    h = 2.4 if kind == "cellar" else 3.0
+    modules = [
+        box("floor", [6.0, 0.1, 5.2], [0, -0.05, 0], floor, "floor"),
+        box("wall_n", [6.0, h, 0.16], [0, h / 2, -2.6], wall, "wall"),
+        box("wall_s", [6.0, h, 0.16], [0, h / 2, 2.6], wall, "wall"),
+        box("wall_e", [0.16, h, 5.2], [3.0, h / 2, 0], wall, "wall"),
+        box("wall_w", [0.16, h, 5.2], [-3.0, h / 2, 0], wall, "wall"),
+        box("table", [1.6, 0.72, 0.8], [0, 0.36, -0.4], "wood", "prop"),
+        box("shelf", [1.8, 1.6, 0.3], [-2.4, 0.8, -1.6], "wood", "prop"),
+        cylinder("lamp", 0.06, 0.16, [0.2, h - 0.3, 0], "lamp"),
+    ]
+    if kind == "cellar":
+        modules.append(box("iron_door", [1.1, 2.0, 0.08], [0, 1.0, 2.5], "iron", "prop"))
+        modules.append(cylinder("brazier", 0.22, 0.4, [1.6, 0.2, -1.4], "iron"))
+    anchors = {"spawn": [0, 0, 1.7], "table": [0, 0, 0.4], "left": [-1.1, 0, -0.3], "right": [1.1, 0, -0.3], "far": [0.2, 0, -1.7]}
+    return modules, anchors
+
+
+def figure_parts(spec):
+    h = spec["height"]
+    shoulder = spec["shoulder"]
+    hip = spec["hip"]
+    head_r = spec.get("head_radius", 0.11)
+    stoop = spec.get("stoop", 0.0)
+    parts = []
+    skin = color_of(spec.get("skin", "#c4a48a"))
+    cloth = color_of(spec["cloth"])
+    hair = color_of(spec["hair"])
+    accent = color_of(spec.get("accent", spec["cloth"]))
+    boot = color_of(spec.get("boot", "#2a221c"))
+    leg_h = h * 0.46
+    for side, x in (("l", -hip * 0.28), ("r", hip * 0.28)):
+        parts.append((f"leg_{side}", transform_mesh(cylinder_mesh(0.055, leg_h, 8), (x, leg_h / 2, 0)), cloth))
+        parts.append((f"boot_{side}", transform_mesh(box_mesh(0.10, 0.08, 0.22), (x, 0.04, 0.03)), boot))
+    parts.append(("pelvis", transform_mesh(box_mesh(hip, 0.16, 0.18), (0, leg_h + 0.06, 0)), cloth))
+    torso_h = h * 0.28
+    torso_y = leg_h + 0.14 + torso_h / 2
+    parts.append(("torso", transform_mesh(box_mesh(shoulder, torso_h, 0.20), (0, torso_y - stoop * 0.15, stoop * 0.08)), cloth))
+    arm_h = h * 0.32
+    for side, x in (("l", -shoulder * 0.58), ("r", shoulder * 0.58)):
+        parts.append((f"arm_{side}", transform_mesh(cylinder_mesh(0.04, arm_h, 8), (x, torso_y - 0.02, stoop * 0.05)), cloth))
+        parts.append((f"hand_{side}", transform_mesh(box_mesh(0.07, 0.08, 0.05), (x, torso_y - arm_h / 2 - 0.02, 0.02)), skin))
+    neck_y = torso_y + torso_h / 2 + 0.04
+    head_y = neck_y + head_r + 0.02 - stoop * 0.2
+    parts.append(("head", transform_mesh(cylinder_mesh(head_r, head_r * 1.7, 10), (0, head_y, stoop * 0.12)), skin))
+    parts.append((
+        "hair",
+        transform_mesh(
+            cylinder_mesh(head_r * 1.05, spec.get("hair_height", 0.12), 10),
+            (0, head_y + head_r * 0.7, stoop * 0.1 - spec.get("hair_back", 0.0)),
+        ),
+        hair,
+    ))
+    if spec.get("hat"):
+        hat = spec["hat"]
+        parts.append(("hat_brim", transform_mesh(cylinder_mesh(hat.get("brim", 0.16), 0.02, 12), (0, head_y + head_r * 0.85, stoop * 0.12)), color_of(hat.get("color", "#3a3028"))))
+        parts.append(("hat_crown", transform_mesh(cylinder_mesh(hat.get("crown", 0.10), hat.get("height", 0.10), 12), (0, head_y + head_r * 0.85 + hat.get("height", 0.10) / 2, stoop * 0.12)), color_of(hat.get("color", "#3a3028"))))
+    if spec.get("cape"):
+        parts.append(("coat_back", transform_mesh(box_mesh(shoulder * 1.05, h * 0.38, 0.04), (0, torso_y - 0.05, -0.12)), cloth))
+    return parts
+
+
+def build_character(char_id, spec):
+    scene = GltfScene(char_id)
+    named = []
+    for name, mesh, color in figure_parts(spec):
+        mat = scene.material(color, f"{char_id}_{name}")
+        scene.add_mesh_node(name, mesh, mat, {"character_id": char_id, "part": name})
+        named.append((name, mesh))
+    scene.add_empty(f"root_{char_id}", (0, 0, 0), {"character_id": char_id, "kind": "character_root", "height_m": spec["height"]})
+    glb = os.path.join(ROOT, "assets", "characters", f"{char_id}.glb")
+    obj = os.path.join(ROOT, "source", "obj", f"{char_id}.obj")
+    os.makedirs(os.path.dirname(glb), exist_ok=True)
+    os.makedirs(os.path.dirname(obj), exist_ok=True)
+    with open(glb, "wb") as fh:
+        fh.write(scene.to_glb())
+    write_obj(obj, named)
+
+
+def write_json(path, data):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, indent=2, ensure_ascii=False)
+        fh.write("\n")
+
+
+def scene_speakers(scene_id):
+    # Story JSON is not on this branch. Speakers are resolved at build time
+    # from a sidecar written by the catalog step if present.
+    path = os.path.join(ROOT, "data", "route_speakers.json")
+    if os.path.exists(path):
+        data = json.load(open(path, encoding="utf-8"))
+        return data.get(scene_id, [])
+    return []
+
+
+def slug_scene(scene_id):
+    return scene_id.lower()
+
+
+def main():
+    speakers = {}
+    story_dir = os.environ.get("ROUTE_STORY_SCENES")
+    if story_dir and os.path.isdir(story_dir):
+        for name in os.listdir(story_dir):
+            if not name.startswith("R") or not name.endswith(".json"):
+                continue
+            scene = json.load(open(os.path.join(story_dir, name), encoding="utf-8"))
+            ids = []
+            for node in scene.get("nodes") or []:
+                sid = node.get("speaker_id")
+                if sid and sid not in ids and sid not in ("NARRATOR", "narrator"):
+                    ids.append(sid)
+            speakers[scene.get("scene_id") or name[:-5]] = ids
+        write_json(os.path.join(ROOT, "data", "route_speakers.json"), speakers)
+
+    place_by_scene = {}
+    for place in PLACES:
+        for scene_id in place["scenes"]:
+            if scene_id in place_by_scene:
+                raise SystemExit(f"duplicate scene {scene_id}")
+            place_by_scene[scene_id] = ("new", place)
+    for scene_id, slug in REUSE_SCENES.items():
+        if scene_id in place_by_scene:
+            raise SystemExit(f"reuse overlaps new map: {scene_id}")
+        place_by_scene[scene_id] = ("reuse", slug)
+
+    expected = [f"R{r}_S{s:02d}" for r in range(1, 7) for s in range(1, 40)]
+    # Only converted scenes are required; caller checks coverage against story data.
+
+    layouts = []
+    for place in PLACES:
+        modules, anchors = template(place["kind"])
+        markers = []
+        for scene_id in place["scenes"]:
+            sid = slug_scene(scene_id)
+            spawn_id = f"spawn_{sid}_player"
+            markers.append({
+                "id": spawn_id,
+                "kind": "spawn",
+                "scene_id": scene_id,
+                "character_id": "char_mc",
+                "label": f"Player spawn for {scene_id}",
+                "position": anchors["spawn"],
+                "yaw": 180,
+            })
+            cast = [s for s in speakers.get(scene_id, []) if character_for(s) != "char_mc"]
+            slots = [("left", anchors["left"], 20), ("right", anchors["right"], 200), ("far", anchors["far"], 180)]
+            used = set()
+            for i, speaker in enumerate(cast[:3]):
+                char_id = character_for(speaker)
+                if char_id in used:
+                    continue
+                used.add(char_id)
+                slot, pos, yaw = slots[min(i, 2)]
+                markers.append({
+                    "id": f"stand_{sid}_{char_id}",
+                    "kind": "stand",
+                    "scene_id": scene_id,
+                    "character_id": char_id,
+                    "label": f"{char_id} stand for {scene_id}",
+                    "position": pos,
+                    "yaw": yaw,
+                })
+            if not used:
+                markers.append({
+                    "id": f"stand_{sid}_char_mc_table",
+                    "kind": "stand",
+                    "scene_id": scene_id,
+                    "character_id": "char_mc",
+                    "label": f"Player stand for {scene_id}",
+                    "position": anchors["table"],
+                    "yaw": 0,
+                })
+        layout = {
+            "id": place["id"],
+            "slug": place["slug"],
+            "title": place["title"],
+            "units": "meters",
+            "up": "Y",
+            "notes": f"Route blockout. Scenes: {', '.join(place['scenes'])}.",
+            "modules": modules,
+            "markers": markers,
+        }
+        write_json(os.path.join(ROOT, "source", "layouts", f"{place['slug']}.json"), layout)
+        layouts.append(layout)
+
+    map_markers = {}
+    for layout in layouts:
+        slug = layout["slug"]
+        markers = build_map(
+            layout,
+            os.path.join(ROOT, "assets", "maps", f"{slug}.glb"),
+            os.path.join(ROOT, "source", "obj", f"{slug}.obj"),
+        )
+        map_markers[slug] = markers
+
+    for char_id, spec in NEW_CHARACTERS.items():
+        build_character(char_id, spec)
+
+    staging_dir = os.path.join(ROOT, "data", "staging")
+    os.makedirs(staging_dir, exist_ok=True)
+    scenes_out = []
+    coverage = []
+    for scene_id in sorted(place_by_scene):
+        kind, ref = place_by_scene[scene_id]
+        sid = slug_scene(scene_id)
+        cast_speakers = speakers.get(scene_id, ["MEG"])
+        cast = []
+        for speaker in cast_speakers:
+            cid = character_for(speaker)
+            if cid not in cast:
+                cast.append(cid)
+        if "char_mc" not in cast:
+            cast.insert(0, "char_mc")
+        if kind == "new":
+            slug = ref["slug"]
+            location_id = ref["id"]
+            spawn = f"spawn_{sid}_player"
+            stands = [{"id": f"stand_{sid}_player_spawn", "marker": spawn, "character": "char_mc"}]
+            for marker in next(p for p in layouts if p["slug"] == slug)["markers"]:
+                if marker["scene_id"] == scene_id and marker["kind"] == "stand":
+                    stands.append({"id": marker["id"], "marker": marker["id"], "character": marker["character_id"]})
+            reuse = False
+            note = REUSE_NOTES.get(scene_id)
+        else:
+            slug = ref
+            info = REUSED_MAPS[slug]
+            location_id = info["id"]
+            spawn = info["spawn"]
+            stands = [{"id": f"stand_{sid}_player_spawn", "marker": spawn, "character": "char_mc"}]
+            for marker_id, default_char in info["stands"]:
+                stands.append({"id": f"stand_{sid}_{default_char}", "marker": marker_id, "character": default_char})
+            reuse = True
+            note = REUSE_NOTES.get(scene_id) or info["why"]
+        staging = {
+            "scene_id": scene_id,
+            "location_id": location_id,
+            "map": f"assets/maps/{slug}.glb",
+            "reused_opening_map": reuse,
+            "player_character": "char_mc",
+            "player_spawn": spawn,
+            "cast": cast,
+            "stands": stands,
+            "source_note": "Staging only. Script text is not copied into this repository.",
+        }
+        if note:
+            staging["reuse_note"] = note
+        write_json(os.path.join(staging_dir, f"{scene_id}.json"), staging)
+        scenes_out.append(staging)
+        coverage.append({
+            "scene_id": scene_id,
+            "map": staging["map"],
+            "reused_opening_map": reuse,
+            "location_id": location_id,
+            "note": note,
+        })
+
+    catalog = {
+        "maps": [],
+        "characters": [],
+        "scenes": scenes_out,
+    }
+    for slug, info in REUSED_MAPS.items():
+        catalog["maps"].append({
+            "id": info["id"],
+            "slug": slug,
+            "title": info["title"],
+            "glb": f"assets/maps/{slug}.glb",
+            "spawn": info["spawn"],
+            "reused_from": "cursor/opening-blockout-maps-5ebf",
+            "reuse": info["why"],
+        })
+    for place in PLACES:
+        catalog["maps"].append({
+            "id": place["id"],
+            "slug": place["slug"],
+            "title": place["title"],
+            "glb": f"assets/maps/{place['slug']}.glb",
+            "spawn": f"spawn_{slug_scene(place['scenes'][0])}_player",
+            "scenes": place["scenes"],
+        })
+    for item in REUSED_CAST:
+        catalog["characters"].append({
+            "id": item["id"],
+            "glb": f"assets/characters/{item['id']}.glb",
+            "name": item["name"],
+            "reused_from": "cursor/opening-blockout-maps-5ebf",
+        })
+    for char_id, spec in NEW_CHARACTERS.items():
+        catalog["characters"].append({
+            "id": char_id,
+            "glb": f"assets/characters/{char_id}.glb",
+            "name": spec["name"],
+        })
+    write_json(os.path.join(ROOT, "data", "catalog.json"), catalog)
+    write_json(os.path.join(ROOT, "data", "route_coverage.json"), {
+        "converted_route_scenes": len(coverage),
+        "scenes": coverage,
+    })
+
+    assets = []
+    for slug, info in REUSED_MAPS.items():
+        assets.append({
+            "id": info["id"],
+            "kind": "map",
+            "files": [f"assets/maps/{slug}.glb", f"source/obj/{slug}.obj", f"source/layouts/{slug}.json"],
+            "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+            "license": "MIT",
+            "license_file": "LICENSE",
+            "editable": True,
+            "reused": True,
+        })
+    for layout in layouts:
+        assets.append({
+            "id": layout["id"],
+            "kind": "map",
+            "files": [
+                f"assets/maps/{layout['slug']}.glb",
+                f"source/obj/{layout['slug']}.obj",
+                f"source/layouts/{layout['slug']}.json",
+            ],
+            "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+            "license": "MIT",
+            "license_file": "LICENSE",
+            "editable": True,
+            "markers": map_markers[layout["slug"]],
+        })
+    for item in REUSED_CAST:
+        assets.append({
+            "id": item["id"],
+            "kind": "character_placeholder",
+            "files": [f"assets/characters/{item['id']}.glb", f"source/obj/{item['id']}.obj"],
+            "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+            "license": "MIT",
+            "license_file": "LICENSE",
+            "editable": True,
+            "reused": True,
+        })
+    for char_id, spec in NEW_CHARACTERS.items():
+        assets.append({
+            "id": char_id,
+            "kind": "character_placeholder",
+            "files": [f"assets/characters/{char_id}.glb", f"source/obj/{char_id}.obj"],
+            "source": "original mannequin geometry in tools/build_route_maps.py",
+            "license": "MIT",
+            "license_file": "LICENSE",
+            "editable": True,
+            "notes": spec["notes"],
+        })
+    assets.append({
+        "id": "viewer_three",
+        "kind": "runtime_library",
+        "files": [
+            "viewer/vendor/three.module.js",
+            "viewer/vendor/loaders/GLTFLoader.js",
+            "viewer/vendor/utils/BufferGeometryUtils.js",
+        ],
+        "source": "three.js",
+        "license": "MIT",
+        "license_file": "assets/licenses/three-LICENSE.txt",
+        "editable": False,
+    })
+    write_json(os.path.join(ROOT, "assets", "manifest.json"), {
+        "project": "FOG_SCARLET_V22 route blockouts",
+        "units": "meters",
+        "up": "Y",
+        "format": "glTF 2.0 binary (.glb)",
+        "policy": [
+            "Original geometry generated in this repository.",
+            "No majo-no-tabitabi fan models.",
+            "No 2D portraits used as 3D models.",
+            "Opening maps and named-cast placeholders are reused when the route scene is the same place or person.",
+        ],
+        "assets": assets,
+    })
+    print(f"built {len(layouts)} new maps, reused {len(REUSED_MAPS)} opening maps, staged {len(scenes_out)} scenes")
+
+
+if __name__ == "__main__":
+    main()

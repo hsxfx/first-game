@@ -1,0 +1,136 @@
+{
+  "id": "route_blackfriars_arch",
+  "slug": "blackfriars_arch",
+  "title": "Blackfriars bridge arch and wet steps",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R4_S27.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "arch",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.2,
+        10.0
+      ],
+      "position": [
+        0,
+        2.4,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "grate",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.6,
+        0.08
+      ],
+      "position": [
+        0,
+        0.8,
+        -4.6
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r4_s27_player",
+      "kind": "spawn",
+      "scene_id": "R4_S27",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S27",
+      "position": [
+        0,
+        0,
+        3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s27_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R4_S27",
+      "character_id": "char_mc",
+      "label": "Player stand for R4_S27",
+      "position": [
+        0,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    }
+  ]
+}

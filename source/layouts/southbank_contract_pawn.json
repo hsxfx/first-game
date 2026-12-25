@@ -1,0 +1,194 @@
+{
+  "id": "route_southbank_contract_pawn",
+  "slug": "southbank_contract_pawn",
+  "title": "Southbank contract pawnshop upstairs office",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R5_S21.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0,
+        0.36,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r5_s21_player",
+      "kind": "spawn",
+      "scene_id": "R5_S21",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S21",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s21_char_lestrade",
+      "kind": "stand",
+      "scene_id": "R5_S21",
+      "character_id": "char_lestrade",
+      "label": "char_lestrade stand for R5_S21",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r5_s21_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S21",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S21",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r5_s21_char_npc_shopkeeper",
+      "kind": "stand",
+      "scene_id": "R5_S21",
+      "character_id": "char_npc_shopkeeper",
+      "label": "char_npc_shopkeeper stand for R5_S21",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    }
+  ]
+}

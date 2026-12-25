@@ -1,0 +1,194 @@
+{
+  "id": "route_whitehall_courtyard",
+  "slug": "whitehall_courtyard",
+  "title": "Whitehall inner courtyard and duty archive",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R6_S37.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0,
+        0.36,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r6_s37_player",
+      "kind": "spawn",
+      "scene_id": "R6_S37",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S37",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s37_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R6_S37",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R6_S37",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s37_char_npc_coachman",
+      "kind": "stand",
+      "scene_id": "R6_S37",
+      "character_id": "char_npc_coachman",
+      "label": "char_npc_coachman stand for R6_S37",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r6_s37_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R6_S37",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R6_S37",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    }
+  ]
+}

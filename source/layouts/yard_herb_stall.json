@@ -1,0 +1,165 @@
+{
+  "id": "loc_yard_side_alley_herb_stall",
+  "slug": "yard_herb_stall",
+  "title": "Scotland Yard side-alley herb stall",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R5_S03.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r5_s03_player",
+      "kind": "spawn",
+      "scene_id": "R5_S03",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S03",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s03_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R5_S03",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R5_S03",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r5_s03_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S03",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S03",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "route_palmer_street_culvert",
+  "slug": "palmer_street_culvert",
+  "title": "Palmer Street grocery back alley and north culvert",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R6_S07.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r6_s07_player",
+      "kind": "spawn",
+      "scene_id": "R6_S07",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S07",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s07_char_npc_harold",
+      "kind": "stand",
+      "scene_id": "R6_S07",
+      "character_id": "char_npc_harold",
+      "label": "char_npc_harold stand for R6_S07",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s07_char_moran",
+      "kind": "stand",
+      "scene_id": "R6_S07",
+      "character_id": "char_moran",
+      "label": "char_moran stand for R6_S07",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    }
+  ]
+}

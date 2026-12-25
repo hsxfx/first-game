@@ -1,0 +1,194 @@
+{
+  "id": "route_st_bartholomew_bell_tower",
+  "slug": "st_bartholomew_bell_tower",
+  "title": "St Bartholomew bell tower stair and loft",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R1_S32, R1_S33.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        5.0,
+        0.12,
+        5.0
+      ],
+      "position": [
+        0,
+        -0.06,
+        0
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        5.0,
+        4.2,
+        0.2
+      ],
+      "position": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s",
+      "kind": "box",
+      "size": [
+        5.0,
+        4.2,
+        0.2
+      ],
+      "position": [
+        0,
+        2.1,
+        2.5
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.2,
+        4.2,
+        5.0
+      ],
+      "position": [
+        2.5,
+        2.1,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.2,
+        4.2,
+        5.0
+      ],
+      "position": [
+        -2.5,
+        2.1,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "stair",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.6,
+        2.4
+      ],
+      "position": [
+        -1.4,
+        0.8,
+        0.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "loft",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.1,
+        2.0
+      ],
+      "position": [
+        1.0,
+        2.2,
+        -0.8
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "bell",
+      "kind": "cylinder",
+      "radius": 0.35,
+      "height": 0.5,
+      "size": [
+        0.7,
+        0.5,
+        0.7
+      ],
+      "position": [
+        1.0,
+        2.6,
+        -0.8
+      ],
+      "color": "iron",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r1_s32_player",
+      "kind": "spawn",
+      "scene_id": "R1_S32",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S32",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s32_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R1_S32",
+      "character_id": "char_mc",
+      "label": "Player stand for R1_S32",
+      "position": [
+        0.8,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_r1_s33_player",
+      "kind": "spawn",
+      "scene_id": "R1_S33",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S33",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s33_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R1_S33",
+      "character_id": "char_mc",
+      "label": "Player stand for R1_S33",
+      "position": [
+        0.8,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    }
+  ]
+}

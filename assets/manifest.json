@@ -1,0 +1,2189 @@
+{
+  "project": "FOG_SCARLET_V22 route blockouts",
+  "units": "meters",
+  "up": "Y",
+  "format": "glTF 2.0 binary (.glb)",
+  "policy": [
+    "Original geometry generated in this repository.",
+    "No majo-no-tabitabi fan models.",
+    "No 2D portraits used as 3D models.",
+    "Opening maps and named-cast placeholders are reused when the route scene is the same place or person."
+  ],
+  "assets": [
+    {
+      "id": "LOC_whitechapel_apothecary",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitechapel_apothecary.glb",
+        "source/obj/whitechapel_apothecary.obj",
+        "source/layouts/whitechapel_apothecary.json"
+      ],
+      "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "LOC_baker_street_221b",
+      "kind": "map",
+      "files": [
+        "assets/maps/baker_street_221b.glb",
+        "source/obj/baker_street_221b.obj",
+        "source/layouts/baker_street_221b.json"
+      ],
+      "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "LOC_royal_opera_dressing_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/royal_opera_dressing_room.glb",
+        "source/obj/royal_opera_dressing_room.obj",
+        "source/layouts/royal_opera_dressing_room.json"
+      ],
+      "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "LOC_royal_opera_backstage",
+      "kind": "map",
+      "files": [
+        "assets/maps/royal_opera_backstage.glb",
+        "source/obj/royal_opera_backstage.obj",
+        "source/layouts/royal_opera_backstage.json"
+      ],
+      "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "LOC_scotland_yard_lestrade_backyard",
+      "kind": "map",
+      "files": [
+        "assets/maps/scotland_yard.glb",
+        "source/obj/scotland_yard.obj",
+        "source/layouts/scotland_yard.json"
+      ],
+      "source": "Same opening blockout mesh from cursor/opening-blockout-maps-5ebf, reused for route scenes at this place",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "loc_whitechapel_apothecary_cellar",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitechapel_apothecary_cellar.glb",
+        "source/obj/whitechapel_apothecary_cellar.obj",
+        "source/layouts/whitechapel_apothecary_cellar.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s01_player",
+        "stand_r1_s01_char_judith",
+        "spawn_r1_s06_player",
+        "stand_r1_s06_char_npc_harold",
+        "stand_r1_s06_char_charlotte",
+        "stand_r1_s06_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_shadwell_tea_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/shadwell_tea_shed.glb",
+        "source/obj/shadwell_tea_shed.obj",
+        "source/layouts/shadwell_tea_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s04_player",
+        "stand_r1_s04_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_st_pancras_coal_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/st_pancras_coal_shed.glb",
+        "source/obj/st_pancras_coal_shed.obj",
+        "source/layouts/st_pancras_coal_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s07_player",
+        "stand_r1_s07_char_charlotte",
+        "stand_r1_s07_char_joan"
+      ]
+    },
+    {
+      "id": "route_baker_alley_tea_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/baker_alley_tea_shed.glb",
+        "source/obj/baker_alley_tea_shed.obj",
+        "source/layouts/baker_alley_tea_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s08_player",
+        "stand_r1_s08_char_charlotte",
+        "stand_r1_s08_char_joan"
+      ]
+    },
+    {
+      "id": "route_black_anchor_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/black_anchor_yard.glb",
+        "source/obj/black_anchor_yard.obj",
+        "source/layouts/black_anchor_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s09_player",
+        "stand_r1_s09_char_charlotte",
+        "stand_r1_s09_char_joan",
+        "stand_r1_s09_char_npc_clerk",
+        "spawn_r1_s10_player",
+        "stand_r1_s10_char_charlotte",
+        "stand_r1_s10_char_joan",
+        "stand_r1_s10_char_npc_clerk",
+        "spawn_r1_s11_player",
+        "stand_r1_s11_char_charlotte",
+        "stand_r1_s11_char_joan",
+        "stand_r1_s11_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_chandler_boat_shop",
+      "kind": "map",
+      "files": [
+        "assets/maps/chandler_boat_shop.glb",
+        "source/obj/chandler_boat_shop.obj",
+        "source/layouts/chandler_boat_shop.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s13_player",
+        "stand_r1_s13_char_charlotte",
+        "stand_r1_s13_char_joan",
+        "stand_r1_s13_char_npc_shopkeeper"
+      ]
+    },
+    {
+      "id": "route_clocktower_street_countinghouse",
+      "kind": "map",
+      "files": [
+        "assets/maps/clocktower_street_countinghouse.glb",
+        "source/obj/clocktower_street_countinghouse.obj",
+        "source/layouts/clocktower_street_countinghouse.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s14_player",
+        "stand_r1_s14_char_charlotte",
+        "stand_r1_s14_char_joan",
+        "stand_r1_s14_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_whitehall_south_telegraph",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_south_telegraph.glb",
+        "source/obj/whitehall_south_telegraph.obj",
+        "source/layouts/whitehall_south_telegraph.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s17_player",
+        "stand_r1_s17_char_charlotte",
+        "stand_r1_s17_char_joan",
+        "stand_r1_s17_char_npc_clerk",
+        "spawn_r5_s19_player",
+        "stand_r5_s19_char_lestrade",
+        "stand_r5_s19_char_clara",
+        "stand_r5_s19_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_pall_mall_watchmaker",
+      "kind": "map",
+      "files": [
+        "assets/maps/pall_mall_watchmaker.glb",
+        "source/obj/pall_mall_watchmaker.obj",
+        "source/layouts/pall_mall_watchmaker.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s18_player",
+        "stand_r1_s18_char_charlotte",
+        "stand_r1_s18_char_joan",
+        "stand_r1_s18_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_victoria_marshalling_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/victoria_marshalling_yard.glb",
+        "source/obj/victoria_marshalling_yard.obj",
+        "source/layouts/victoria_marshalling_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s22_player",
+        "stand_r1_s22_char_charlotte",
+        "stand_r1_s22_char_joan",
+        "stand_r1_s22_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_st_martin_clinic_cellar",
+      "kind": "map",
+      "files": [
+        "assets/maps/st_martin_clinic_cellar.glb",
+        "source/obj/st_martin_clinic_cellar.obj",
+        "source/layouts/st_martin_clinic_cellar.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s24_player",
+        "stand_r1_s24_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_east_dock_lock",
+      "kind": "map",
+      "files": [
+        "assets/maps/east_dock_lock.glb",
+        "source/obj/east_dock_lock.obj",
+        "source/layouts/east_dock_lock.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s27_player",
+        "stand_r1_s27_char_mc_table",
+        "spawn_r1_s28_player",
+        "stand_r1_s28_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_north_bank_coal_shed_7",
+      "kind": "map",
+      "files": [
+        "assets/maps/north_bank_coal_shed_7.glb",
+        "source/obj/north_bank_coal_shed_7.obj",
+        "source/layouts/north_bank_coal_shed_7.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s29_player",
+        "stand_r1_s29_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_postal_barge_wharf",
+      "kind": "map",
+      "files": [
+        "assets/maps/postal_barge_wharf.glb",
+        "source/obj/postal_barge_wharf.obj",
+        "source/layouts/postal_barge_wharf.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s30_player",
+        "stand_r1_s30_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_st_bartholomew_bell_tower",
+      "kind": "map",
+      "files": [
+        "assets/maps/st_bartholomew_bell_tower.glb",
+        "source/obj/st_bartholomew_bell_tower.obj",
+        "source/layouts/st_bartholomew_bell_tower.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s32_player",
+        "stand_r1_s32_char_mc_table",
+        "spawn_r1_s33_player",
+        "stand_r1_s33_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_north_bank_gas_meter",
+      "kind": "map",
+      "files": [
+        "assets/maps/north_bank_gas_meter.glb",
+        "source/obj/north_bank_gas_meter.obj",
+        "source/layouts/north_bank_gas_meter.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s37_player",
+        "stand_r1_s37_char_charlotte",
+        "stand_r1_s37_char_npc_guard",
+        "stand_r1_s37_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_limehouse_drydock_office",
+      "kind": "map",
+      "files": [
+        "assets/maps/limehouse_drydock_office.glb",
+        "source/obj/limehouse_drydock_office.obj",
+        "source/layouts/limehouse_drydock_office.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r1_s38_player",
+        "stand_r1_s38_char_charlotte",
+        "stand_r1_s38_char_npc_clerk",
+        "stand_r1_s38_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "loc_four_wheeler_to_south_bank",
+      "kind": "map",
+      "files": [
+        "assets/maps/four_wheeler_south_bank.glb",
+        "source/obj/four_wheeler_south_bank.obj",
+        "source/layouts/four_wheeler_south_bank.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s01_player",
+        "stand_r2_s01_char_charlotte"
+      ]
+    },
+    {
+      "id": "route_london_bridge_cold_store",
+      "kind": "map",
+      "files": [
+        "assets/maps/london_bridge_cold_store.glb",
+        "source/obj/london_bridge_cold_store.obj",
+        "source/layouts/london_bridge_cold_store.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s03_player",
+        "stand_r2_s03_char_charlotte",
+        "stand_r2_s03_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_city_transfer_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/city_transfer_yard.glb",
+        "source/obj/city_transfer_yard.obj",
+        "source/layouts/city_transfer_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s04_player",
+        "stand_r2_s04_char_charlotte",
+        "stand_r2_s04_char_npc_clerk",
+        "stand_r2_s04_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_salt_warehouse_loft",
+      "kind": "map",
+      "files": [
+        "assets/maps/salt_warehouse_loft.glb",
+        "source/obj/salt_warehouse_loft.obj",
+        "source/layouts/salt_warehouse_loft.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s06_player",
+        "stand_r2_s06_char_npc_vance",
+        "stand_r2_s06_char_judith",
+        "spawn_r2_s07_player",
+        "stand_r2_s07_char_npc_vance",
+        "stand_r2_s07_char_judith"
+      ]
+    },
+    {
+      "id": "route_borough_print_shop",
+      "kind": "map",
+      "files": [
+        "assets/maps/borough_print_shop.glb",
+        "source/obj/borough_print_shop.obj",
+        "source/layouts/borough_print_shop.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s08_player",
+        "stand_r2_s08_char_npc_vance",
+        "stand_r2_s08_char_judith"
+      ]
+    },
+    {
+      "id": "route_waterloo_laundry_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/waterloo_laundry_yard.glb",
+        "source/obj/waterloo_laundry_yard.obj",
+        "source/layouts/waterloo_laundry_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s09_player",
+        "stand_r2_s09_char_npc_shopkeeper",
+        "stand_r2_s09_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_charing_cross_goods_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/charing_cross_goods_shed.glb",
+        "source/obj/charing_cross_goods_shed.obj",
+        "source/layouts/charing_cross_goods_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s10_player",
+        "stand_r2_s10_char_judith",
+        "stand_r2_s10_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_charing_cross_rail_tunnel",
+      "kind": "map",
+      "files": [
+        "assets/maps/charing_cross_rail_tunnel.glb",
+        "source/obj/charing_cross_rail_tunnel.obj",
+        "source/layouts/charing_cross_rail_tunnel.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s11_player",
+        "stand_r2_s11_char_judith",
+        "stand_r2_s11_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_bridge_pier_freight_gate",
+      "kind": "map",
+      "files": [
+        "assets/maps/bridge_pier_freight_gate.glb",
+        "source/obj/bridge_pier_freight_gate.obj",
+        "source/layouts/bridge_pier_freight_gate.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s13_player",
+        "stand_r2_s13_char_judith",
+        "stand_r2_s13_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_sugar_factory_cellar",
+      "kind": "map",
+      "files": [
+        "assets/maps/sugar_factory_cellar.glb",
+        "source/obj/sugar_factory_cellar.obj",
+        "source/layouts/sugar_factory_cellar.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s14_player",
+        "stand_r2_s14_char_npc_clerk",
+        "stand_r2_s14_char_judith"
+      ]
+    },
+    {
+      "id": "route_southbank_pawn_backroom",
+      "kind": "map",
+      "files": [
+        "assets/maps/southbank_pawn_backroom.glb",
+        "source/obj/southbank_pawn_backroom.obj",
+        "source/layouts/southbank_pawn_backroom.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s17_player",
+        "stand_r2_s17_char_judith",
+        "stand_r2_s17_char_npc_shopkeeper",
+        "stand_r2_s17_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_blackfriars_north_skiff",
+      "kind": "map",
+      "files": [
+        "assets/maps/blackfriars_north_skiff.glb",
+        "source/obj/blackfriars_north_skiff.obj",
+        "source/layouts/blackfriars_north_skiff.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s18_player",
+        "stand_r2_s18_char_judith",
+        "stand_r2_s18_char_npc_dockhand",
+        "stand_r2_s18_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_north_bank_coal_culvert",
+      "kind": "map",
+      "files": [
+        "assets/maps/north_bank_coal_culvert.glb",
+        "source/obj/north_bank_coal_culvert.obj",
+        "source/layouts/north_bank_coal_culvert.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s20_player",
+        "stand_r2_s20_char_judith",
+        "stand_r2_s20_char_npc_dockhand",
+        "stand_r2_s20_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_drydock_ferry_hut",
+      "kind": "map",
+      "files": [
+        "assets/maps/drydock_ferry_hut.glb",
+        "source/obj/drydock_ferry_hut.obj",
+        "source/layouts/drydock_ferry_hut.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s22_player",
+        "stand_r2_s22_char_judith",
+        "stand_r2_s22_char_npc_clerk",
+        "stand_r2_s22_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_math_society_side_hall",
+      "kind": "map",
+      "files": [
+        "assets/maps/math_society_side_hall.glb",
+        "source/obj/math_society_side_hall.obj",
+        "source/layouts/math_society_side_hall.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s24_player",
+        "stand_r2_s24_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_red_lamp_pier",
+      "kind": "map",
+      "files": [
+        "assets/maps/red_lamp_pier.glb",
+        "source/obj/red_lamp_pier.obj",
+        "source/layouts/red_lamp_pier.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s27_player",
+        "stand_r2_s27_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_rope_store_east",
+      "kind": "map",
+      "files": [
+        "assets/maps/rope_store_east.glb",
+        "source/obj/rope_store_east.obj",
+        "source/layouts/rope_store_east.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s28_player",
+        "stand_r2_s28_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_greenwich_flatboat",
+      "kind": "map",
+      "files": [
+        "assets/maps/greenwich_flatboat.glb",
+        "source/obj/greenwich_flatboat.obj",
+        "source/layouts/greenwich_flatboat.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s29_player",
+        "stand_r2_s29_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_greenwich_winch_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/greenwich_winch_shed.glb",
+        "source/obj/greenwich_winch_shed.obj",
+        "source/layouts/greenwich_winch_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s30_player",
+        "stand_r2_s30_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_greenwich_drain_culvert",
+      "kind": "map",
+      "files": [
+        "assets/maps/greenwich_drain_culvert.glb",
+        "source/obj/greenwich_drain_culvert.obj",
+        "source/layouts/greenwich_drain_culvert.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s32_player",
+        "stand_r2_s32_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_greenwich_coal_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/greenwich_coal_yard.glb",
+        "source/obj/greenwich_coal_yard.obj",
+        "source/layouts/greenwich_coal_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s33_player",
+        "stand_r2_s33_char_judith",
+        "stand_r2_s33_char_npc_clerk",
+        "stand_r2_s33_char_npc_dockhand",
+        "spawn_r3_s38_player",
+        "stand_r3_s38_char_joan",
+        "stand_r3_s38_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_saviour_culvert",
+      "kind": "map",
+      "files": [
+        "assets/maps/saviour_culvert.glb",
+        "source/obj/saviour_culvert.obj",
+        "source/layouts/saviour_culvert.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s37_player",
+        "stand_r2_s37_char_npc_vance",
+        "stand_r2_s37_char_judith",
+        "stand_r2_s37_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_east_india_dock",
+      "kind": "map",
+      "files": [
+        "assets/maps/east_india_dock.glb",
+        "source/obj/east_india_dock.obj",
+        "source/layouts/east_india_dock.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r2_s38_player",
+        "stand_r2_s38_char_npc_vance",
+        "stand_r2_s38_char_judith",
+        "stand_r2_s38_char_npc_dockhand",
+        "spawn_r3_s04_player",
+        "stand_r3_s04_char_npc_clerk",
+        "stand_r3_s04_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "loc_home_office_vault_3_anteroom",
+      "kind": "map",
+      "files": [
+        "assets/maps/home_office_vault_anteroom.glb",
+        "source/obj/home_office_vault_anteroom.obj",
+        "source/layouts/home_office_vault_anteroom.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s01_player",
+        "stand_r3_s01_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_north_bank_customs_archive",
+      "kind": "map",
+      "files": [
+        "assets/maps/north_bank_customs_archive.glb",
+        "source/obj/north_bank_customs_archive.obj",
+        "source/layouts/north_bank_customs_archive.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s03_player",
+        "stand_r3_s03_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_side_street_clinic",
+      "kind": "map",
+      "files": [
+        "assets/maps/side_street_clinic.glb",
+        "source/obj/side_street_clinic.obj",
+        "source/layouts/side_street_clinic.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s08_player",
+        "stand_r3_s08_char_joan"
+      ]
+    },
+    {
+      "id": "route_pall_mall_medical_carriage",
+      "kind": "map",
+      "files": [
+        "assets/maps/pall_mall_medical_carriage.glb",
+        "source/obj/pall_mall_medical_carriage.obj",
+        "source/layouts/pall_mall_medical_carriage.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s09_player",
+        "stand_r3_s09_char_joan",
+        "stand_r3_s09_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_diogenes_visitor_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/diogenes_visitor_room.glb",
+        "source/obj/diogenes_visitor_room.obj",
+        "source/layouts/diogenes_visitor_room.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s07_player",
+        "stand_r3_s07_char_mycroft",
+        "spawn_r6_s08_player",
+        "stand_r6_s08_char_npc_dockhand",
+        "stand_r6_s08_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_diogenes_cold_hall",
+      "kind": "map",
+      "files": [
+        "assets/maps/diogenes_cold_hall.glb",
+        "source/obj/diogenes_cold_hall.obj",
+        "source/layouts/diogenes_cold_hall.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s10_player",
+        "stand_r3_s10_char_joan",
+        "stand_r3_s10_char_npc_guard",
+        "stand_r3_s10_char_mycroft",
+        "spawn_r6_s11_player",
+        "stand_r6_s11_char_npc_coachman",
+        "stand_r6_s11_char_mycroft",
+        "spawn_r6_s13_player",
+        "stand_r6_s13_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_whitehall_mail_sorting",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_mail_sorting.glb",
+        "source/obj/whitehall_mail_sorting.obj",
+        "source/layouts/whitehall_mail_sorting.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s11_player",
+        "stand_r3_s11_char_joan",
+        "stand_r3_s11_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_dover_mail_train",
+      "kind": "map",
+      "files": [
+        "assets/maps/dover_mail_train.glb",
+        "source/obj/dover_mail_train.obj",
+        "source/layouts/dover_mail_train.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s13_player",
+        "stand_r3_s13_char_joan",
+        "stand_r3_s13_char_npc_clerk",
+        "stand_r3_s13_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_dover_pier_3",
+      "kind": "map",
+      "files": [
+        "assets/maps/dover_pier_3.glb",
+        "source/obj/dover_pier_3.obj",
+        "source/layouts/dover_pier_3.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s14_player",
+        "stand_r3_s14_char_joan",
+        "stand_r3_s14_char_npc_clerk",
+        "stand_r3_s14_char_npc_dockhand",
+        "spawn_r3_s33_player",
+        "stand_r3_s33_char_joan",
+        "stand_r3_s33_char_npc_guard",
+        "stand_r3_s33_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_folkestone_harbor",
+      "kind": "map",
+      "files": [
+        "assets/maps/folkestone_harbor.glb",
+        "source/obj/folkestone_harbor.obj",
+        "source/layouts/folkestone_harbor.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s17_player",
+        "stand_r3_s17_char_joan",
+        "stand_r3_s17_char_npc_clerk",
+        "stand_r3_s17_char_npc_guard",
+        "spawn_r3_s18_player",
+        "stand_r3_s18_char_npc_dockhand",
+        "stand_r3_s18_char_joan",
+        "stand_r3_s18_char_npc_guard",
+        "spawn_r3_s21_player",
+        "stand_r3_s21_char_joan",
+        "stand_r3_s21_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_channel_packet_steerage",
+      "kind": "map",
+      "files": [
+        "assets/maps/channel_packet_steerage.glb",
+        "source/obj/channel_packet_steerage.obj",
+        "source/layouts/channel_packet_steerage.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s22_player",
+        "stand_r3_s22_char_joan",
+        "stand_r3_s22_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_calais_quarantine_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/calais_quarantine_shed.glb",
+        "source/obj/calais_quarantine_shed.obj",
+        "source/layouts/calais_quarantine_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s24_player",
+        "stand_r3_s24_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_dunkirk_pier_3",
+      "kind": "map",
+      "files": [
+        "assets/maps/dunkirk_pier_3.glb",
+        "source/obj/dunkirk_pier_3.obj",
+        "source/layouts/dunkirk_pier_3.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s27_player",
+        "stand_r3_s27_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_dunkirk_customs_yard",
+      "kind": "map",
+      "files": [
+        "assets/maps/dunkirk_customs_yard.glb",
+        "source/obj/dunkirk_customs_yard.obj",
+        "source/layouts/dunkirk_customs_yard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s29_player",
+        "stand_r3_s29_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_south_dock_water_tower",
+      "kind": "map",
+      "files": [
+        "assets/maps/south_dock_water_tower.glb",
+        "source/obj/south_dock_water_tower.obj",
+        "source/layouts/south_dock_water_tower.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r3_s37_player",
+        "stand_r3_s37_char_joan",
+        "stand_r3_s37_char_npc_dockhand",
+        "stand_r3_s37_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_city_bookshop",
+      "kind": "map",
+      "files": [
+        "assets/maps/city_bookshop.glb",
+        "source/obj/city_bookshop.obj",
+        "source/layouts/city_bookshop.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s03_player",
+        "stand_r4_s03_char_irene",
+        "stand_r4_s03_char_npc_shopkeeper"
+      ]
+    },
+    {
+      "id": "route_opera_carriage_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/opera_carriage_shed.glb",
+        "source/obj/opera_carriage_shed.obj",
+        "source/layouts/opera_carriage_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s06_player",
+        "stand_r4_s06_char_irene",
+        "stand_r4_s06_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_east_pier_gangway",
+      "kind": "map",
+      "files": [
+        "assets/maps/east_pier_gangway.glb",
+        "source/obj/east_pier_gangway.obj",
+        "source/layouts/east_pier_gangway.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s07_player",
+        "stand_r4_s07_char_irene",
+        "stand_r4_s07_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_channel_ferry",
+      "kind": "map",
+      "files": [
+        "assets/maps/channel_ferry.glb",
+        "source/obj/channel_ferry.obj",
+        "source/layouts/channel_ferry.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s08_player",
+        "stand_r4_s08_char_irene",
+        "spawn_r4_s09_player",
+        "stand_r4_s09_char_irene",
+        "stand_r4_s09_char_npc_clerk",
+        "spawn_r4_s10_player",
+        "stand_r4_s10_char_irene",
+        "stand_r4_s10_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_calais_breakwater",
+      "kind": "map",
+      "files": [
+        "assets/maps/calais_breakwater.glb",
+        "source/obj/calais_breakwater.obj",
+        "source/layouts/calais_breakwater.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s11_player",
+        "stand_r4_s11_char_irene",
+        "stand_r4_s11_char_npc_dockhand",
+        "stand_r4_s11_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_calais_station",
+      "kind": "map",
+      "files": [
+        "assets/maps/calais_station.glb",
+        "source/obj/calais_station.obj",
+        "source/layouts/calais_station.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s13_player",
+        "stand_r4_s13_char_irene",
+        "stand_r4_s13_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_paris_express",
+      "kind": "map",
+      "files": [
+        "assets/maps/paris_express.glb",
+        "source/obj/paris_express.obj",
+        "source/layouts/paris_express.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s14_player",
+        "stand_r4_s14_char_irene",
+        "stand_r4_s14_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_paris_opera_cellar_box",
+      "kind": "map",
+      "files": [
+        "assets/maps/paris_opera_cellar_box.glb",
+        "source/obj/paris_opera_cellar_box.obj",
+        "source/layouts/paris_opera_cellar_box.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s17_player",
+        "stand_r4_s17_char_irene",
+        "stand_r4_s17_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_seine_culvert_barge",
+      "kind": "map",
+      "files": [
+        "assets/maps/seine_culvert_barge.glb",
+        "source/obj/seine_culvert_barge.obj",
+        "source/layouts/seine_culvert_barge.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s18_player",
+        "stand_r4_s18_char_irene",
+        "stand_r4_s18_char_npc_guard",
+        "stand_r4_s18_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_whitehall_colonnade_box",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_colonnade_box.glb",
+        "source/obj/whitehall_colonnade_box.obj",
+        "source/layouts/whitehall_colonnade_box.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s24_player",
+        "stand_r4_s24_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_blackfriars_arch",
+      "kind": "map",
+      "files": [
+        "assets/maps/blackfriars_arch.glb",
+        "source/obj/blackfriars_arch.obj",
+        "source/layouts/blackfriars_arch.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s27_player",
+        "stand_r4_s27_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_blackfriars_coal_ferry",
+      "kind": "map",
+      "files": [
+        "assets/maps/blackfriars_coal_ferry.glb",
+        "source/obj/blackfriars_coal_ferry.obj",
+        "source/layouts/blackfriars_coal_ferry.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s29_player",
+        "stand_r4_s29_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_fleet_street_press_cellar",
+      "kind": "map",
+      "files": [
+        "assets/maps/fleet_street_press_cellar.glb",
+        "source/obj/fleet_street_press_cellar.obj",
+        "source/layouts/fleet_street_press_cellar.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s33_player",
+        "stand_r4_s33_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_east_end_print_shop",
+      "kind": "map",
+      "files": [
+        "assets/maps/east_end_print_shop.glb",
+        "source/obj/east_end_print_shop.obj",
+        "source/layouts/east_end_print_shop.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s37_player",
+        "stand_r4_s37_char_moran",
+        "stand_r4_s37_char_npc_printer"
+      ]
+    },
+    {
+      "id": "route_river_gate_paper_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/river_gate_paper_shed.glb",
+        "source/obj/river_gate_paper_shed.obj",
+        "source/layouts/river_gate_paper_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r4_s38_player",
+        "stand_r4_s38_char_moran",
+        "stand_r4_s38_char_npc_guard",
+        "stand_r4_s38_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "loc_yard_side_alley_herb_stall",
+      "kind": "map",
+      "files": [
+        "assets/maps/yard_herb_stall.glb",
+        "source/obj/yard_herb_stall.obj",
+        "source/layouts/yard_herb_stall.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s03_player",
+        "stand_r5_s03_char_npc_clerk",
+        "stand_r5_s03_char_clara"
+      ]
+    },
+    {
+      "id": "route_yard_archive_tea_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/yard_archive_tea_room.glb",
+        "source/obj/yard_archive_tea_room.obj",
+        "source/layouts/yard_archive_tea_room.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s06_player",
+        "stand_r5_s06_char_clara",
+        "stand_r5_s06_char_npc_clerk",
+        "stand_r5_s06_char_lestrade"
+      ]
+    },
+    {
+      "id": "route_yard_evidence_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/yard_evidence_room.glb",
+        "source/obj/yard_evidence_room.obj",
+        "source/layouts/yard_evidence_room.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s07_player",
+        "stand_r5_s07_char_clara",
+        "stand_r5_s07_char_lestrade"
+      ]
+    },
+    {
+      "id": "route_southbank_bonded_store",
+      "kind": "map",
+      "files": [
+        "assets/maps/southbank_bonded_store.glb",
+        "source/obj/southbank_bonded_store.obj",
+        "source/layouts/southbank_bonded_store.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s08_player",
+        "stand_r5_s08_char_clara",
+        "spawn_r5_s09_player",
+        "stand_r5_s09_char_npc_guard",
+        "stand_r5_s09_char_clara"
+      ]
+    },
+    {
+      "id": "route_southbank_ferry_slip",
+      "kind": "map",
+      "files": [
+        "assets/maps/southbank_ferry_slip.glb",
+        "source/obj/southbank_ferry_slip.obj",
+        "source/layouts/southbank_ferry_slip.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s10_player",
+        "stand_r5_s10_char_npc_clerk",
+        "stand_r5_s10_char_clara",
+        "stand_r5_s10_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_rotherhithe_dock_gate",
+      "kind": "map",
+      "files": [
+        "assets/maps/rotherhithe_dock_gate.glb",
+        "source/obj/rotherhithe_dock_gate.obj",
+        "source/layouts/rotherhithe_dock_gate.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s11_player",
+        "stand_r5_s11_char_clara",
+        "stand_r5_s11_char_npc_clerk",
+        "spawn_r5_s33_player",
+        "stand_r5_s33_char_lestrade",
+        "stand_r5_s33_char_clara",
+        "stand_r5_s33_char_npc_dockhand"
+      ]
+    },
+    {
+      "id": "route_whitehall_audit_archive",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_audit_archive.glb",
+        "source/obj/whitehall_audit_archive.obj",
+        "source/layouts/whitehall_audit_archive.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s13_player",
+        "stand_r5_s13_char_clara",
+        "stand_r5_s13_char_npc_clerk",
+        "spawn_r5_s14_player",
+        "stand_r5_s14_char_clara",
+        "stand_r5_s14_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_clara_lodgings",
+      "kind": "map",
+      "files": [
+        "assets/maps/clara_lodgings.glb",
+        "source/obj/clara_lodgings.obj",
+        "source/layouts/clara_lodgings.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s18_player",
+        "stand_r5_s18_char_clara",
+        "stand_r5_s18_char_npc_guard",
+        "stand_r5_s18_char_lestrade"
+      ]
+    },
+    {
+      "id": "route_southbank_contract_pawn",
+      "kind": "map",
+      "files": [
+        "assets/maps/southbank_contract_pawn.glb",
+        "source/obj/southbank_contract_pawn.obj",
+        "source/layouts/southbank_contract_pawn.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s21_player",
+        "stand_r5_s21_char_lestrade",
+        "stand_r5_s21_char_clara",
+        "stand_r5_s21_char_npc_shopkeeper"
+      ]
+    },
+    {
+      "id": "route_yard_north_archive",
+      "kind": "map",
+      "files": [
+        "assets/maps/yard_north_archive.glb",
+        "source/obj/yard_north_archive.obj",
+        "source/layouts/yard_north_archive.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s24_player",
+        "stand_r5_s24_char_lestrade",
+        "stand_r5_s24_char_clara"
+      ]
+    },
+    {
+      "id": "route_yard_west_copy_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/yard_west_copy_room.glb",
+        "source/obj/yard_west_copy_room.obj",
+        "source/layouts/yard_west_copy_room.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s27_player",
+        "stand_r5_s27_char_lestrade",
+        "stand_r5_s27_char_npc_clerk",
+        "stand_r5_s27_char_clara"
+      ]
+    },
+    {
+      "id": "route_customs_seal_hall",
+      "kind": "map",
+      "files": [
+        "assets/maps/customs_seal_hall.glb",
+        "source/obj/customs_seal_hall.obj",
+        "source/layouts/customs_seal_hall.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s29_player",
+        "stand_r5_s29_char_lestrade",
+        "stand_r5_s29_char_clara",
+        "stand_r5_s29_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_black_goose_berth",
+      "kind": "map",
+      "files": [
+        "assets/maps/black_goose_berth.glb",
+        "source/obj/black_goose_berth.obj",
+        "source/layouts/black_goose_berth.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s36_player",
+        "stand_r5_s36_char_lestrade",
+        "stand_r5_s36_char_clara",
+        "stand_r5_s36_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_st_thomas_drug_store",
+      "kind": "map",
+      "files": [
+        "assets/maps/st_thomas_drug_store.glb",
+        "source/obj/st_thomas_drug_store.obj",
+        "source/layouts/st_thomas_drug_store.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s37_player",
+        "stand_r5_s37_char_lestrade",
+        "stand_r5_s37_char_clara",
+        "stand_r5_s37_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_st_thomas_boiler_shed",
+      "kind": "map",
+      "files": [
+        "assets/maps/st_thomas_boiler_shed.glb",
+        "source/obj/st_thomas_boiler_shed.obj",
+        "source/layouts/st_thomas_boiler_shed.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r5_s38_player",
+        "stand_r5_s38_char_lestrade",
+        "stand_r5_s38_char_clara",
+        "stand_r5_s38_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_palmer_street_alley",
+      "kind": "map",
+      "files": [
+        "assets/maps/palmer_street_alley.glb",
+        "source/obj/palmer_street_alley.obj",
+        "source/layouts/palmer_street_alley.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s06_player",
+        "stand_r6_s06_char_moran",
+        "stand_r6_s06_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_palmer_street_culvert",
+      "kind": "map",
+      "files": [
+        "assets/maps/palmer_street_culvert.glb",
+        "source/obj/palmer_street_culvert.obj",
+        "source/layouts/palmer_street_culvert.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s07_player",
+        "stand_r6_s07_char_npc_harold",
+        "stand_r6_s07_char_moran"
+      ]
+    },
+    {
+      "id": "route_upstream_coal_shed_3",
+      "kind": "map",
+      "files": [
+        "assets/maps/upstream_coal_shed_3.glb",
+        "source/obj/upstream_coal_shed_3.obj",
+        "source/layouts/upstream_coal_shed_3.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s09_player",
+        "stand_r6_s09_char_npc_coachman",
+        "stand_r6_s09_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_black_sparrow_berth",
+      "kind": "map",
+      "files": [
+        "assets/maps/black_sparrow_berth.glb",
+        "source/obj/black_sparrow_berth.obj",
+        "source/layouts/black_sparrow_berth.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s10_player",
+        "stand_r6_s10_char_npc_coachman",
+        "stand_r6_s10_char_npc_dockhand",
+        "stand_r6_s10_char_npc_shopkeeper"
+      ]
+    },
+    {
+      "id": "route_rotherhithe_salt_lane",
+      "kind": "map",
+      "files": [
+        "assets/maps/rotherhithe_salt_lane.glb",
+        "source/obj/rotherhithe_salt_lane.obj",
+        "source/layouts/rotherhithe_salt_lane.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s14_player",
+        "stand_r6_s14_char_npc_clerk",
+        "stand_r6_s14_char_npc_guard"
+      ]
+    },
+    {
+      "id": "route_royal_medical_society",
+      "kind": "map",
+      "files": [
+        "assets/maps/royal_medical_society.glb",
+        "source/obj/royal_medical_society.obj",
+        "source/layouts/royal_medical_society.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s17_player",
+        "stand_r6_s17_char_npc_clerk",
+        "spawn_r6_s18_player",
+        "stand_r6_s18_char_npc_clerk",
+        "spawn_r6_s19_player",
+        "stand_r6_s19_char_npc_clerk",
+        "stand_r6_s19_char_npc_coachman",
+        "stand_r6_s19_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_unregistered_brick_warehouse",
+      "kind": "map",
+      "files": [
+        "assets/maps/unregistered_brick_warehouse.glb",
+        "source/obj/unregistered_brick_warehouse.obj",
+        "source/layouts/unregistered_brick_warehouse.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s21_player",
+        "stand_r6_s21_char_mycroft",
+        "stand_r6_s21_char_npc_guard",
+        "spawn_r6_s22_player",
+        "stand_r6_s22_char_mycroft"
+      ]
+    },
+    {
+      "id": "route_pall_mall_club_tea_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/pall_mall_club_tea_room.glb",
+        "source/obj/pall_mall_club_tea_room.obj",
+        "source/layouts/pall_mall_club_tea_room.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s24_player",
+        "stand_r6_s24_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_abandoned_coal_works",
+      "kind": "map",
+      "files": [
+        "assets/maps/abandoned_coal_works.glb",
+        "source/obj/abandoned_coal_works.obj",
+        "source/layouts/abandoned_coal_works.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s27_player",
+        "stand_r6_s27_char_mc_table",
+        "spawn_r6_s29_player",
+        "stand_r6_s29_char_mc_table"
+      ]
+    },
+    {
+      "id": "route_treasury_warehouse_13",
+      "kind": "map",
+      "files": [
+        "assets/maps/treasury_warehouse_13.glb",
+        "source/obj/treasury_warehouse_13.obj",
+        "source/layouts/treasury_warehouse_13.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s33_player",
+        "stand_r6_s33_char_mycroft",
+        "stand_r6_s33_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_treasury_north_alley",
+      "kind": "map",
+      "files": [
+        "assets/maps/treasury_north_alley.glb",
+        "source/obj/treasury_north_alley.obj",
+        "source/layouts/treasury_north_alley.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s36_player",
+        "stand_r6_s36_char_mycroft",
+        "stand_r6_s36_char_npc_guard",
+        "stand_r6_s36_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_whitehall_courtyard",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_courtyard.glb",
+        "source/obj/whitehall_courtyard.obj",
+        "source/layouts/whitehall_courtyard.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s37_player",
+        "stand_r6_s37_char_mycroft",
+        "stand_r6_s37_char_npc_coachman",
+        "stand_r6_s37_char_npc_clerk"
+      ]
+    },
+    {
+      "id": "route_whitehall_stationery_vault",
+      "kind": "map",
+      "files": [
+        "assets/maps/whitehall_stationery_vault.glb",
+        "source/obj/whitehall_stationery_vault.obj",
+        "source/layouts/whitehall_stationery_vault.json"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_r6_s38_player",
+        "stand_r6_s38_char_mycroft",
+        "stand_r6_s38_char_npc_clerk",
+        "stand_r6_s38_char_npc_guard"
+      ]
+    },
+    {
+      "id": "char_mc",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mc.glb",
+        "source/obj/char_mc.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_mc_hatless",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mc_hatless.glb",
+        "source/obj/char_mc_hatless.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_npc_harold",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_harold.glb",
+        "source/obj/char_npc_harold.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_joan",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_joan.glb",
+        "source/obj/char_joan.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_charlotte",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_charlotte.glb",
+        "source/obj/char_charlotte.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_clara",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_clara.glb",
+        "source/obj/char_clara.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_irene",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_irene.glb",
+        "source/obj/char_irene.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_npc_vance",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_vance.glb",
+        "source/obj/char_npc_vance.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_moran",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_moran.glb",
+        "source/obj/char_moran.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_lestrade",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_lestrade.glb",
+        "source/obj/char_lestrade.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_judith",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_judith.glb",
+        "source/obj/char_judith.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_mycroft",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mycroft.glb",
+        "source/obj/char_mycroft.obj"
+      ],
+      "source": "Same opening placeholder from cursor/opening-blockout-maps-5ebf",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "reused": true
+    },
+    {
+      "id": "char_npc_hudson",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_hudson.glb",
+        "source/obj/char_npc_hudson.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Housekeeper silhouette. Original mannequin, not a portrait."
+    },
+    {
+      "id": "char_npc_clerk",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_clerk.glb",
+        "source/obj/char_npc_clerk.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic office clerk for route scenes."
+    },
+    {
+      "id": "char_npc_dockhand",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_dockhand.glb",
+        "source/obj/char_npc_dockhand.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic dock and boat worker."
+    },
+    {
+      "id": "char_npc_coachman",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_coachman.glb",
+        "source/obj/char_npc_coachman.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic driver in a long coat."
+    },
+    {
+      "id": "char_npc_guard",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_guard.glb",
+        "source/obj/char_npc_guard.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic watch or constable."
+    },
+    {
+      "id": "char_npc_shopkeeper",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_shopkeeper.glb",
+        "source/obj/char_npc_shopkeeper.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic shop or stall keeper."
+    },
+    {
+      "id": "char_npc_printer",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_npc_printer.glb",
+        "source/obj/char_npc_printer.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_route_maps.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Generic print-shop worker."
+    },
+    {
+      "id": "viewer_three",
+      "kind": "runtime_library",
+      "files": [
+        "viewer/vendor/three.module.js",
+        "viewer/vendor/loaders/GLTFLoader.js",
+        "viewer/vendor/utils/BufferGeometryUtils.js"
+      ],
+      "source": "three.js",
+      "license": "MIT",
+      "license_file": "assets/licenses/three-LICENSE.txt",
+      "editable": false
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "route_diogenes_cold_hall",
+  "slug": "diogenes_cold_hall",
+  "title": "Diogenes Club side door and cold hall",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R3_S10, R6_S11, R6_S13.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0,
+        0.36,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r3_s10_player",
+      "kind": "spawn",
+      "scene_id": "R3_S10",
+      "character_id": "char_mc",
+      "label": "Player spawn for R3_S10",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r3_s10_char_joan",
+      "kind": "stand",
+      "scene_id": "R3_S10",
+      "character_id": "char_joan",
+      "label": "char_joan stand for R3_S10",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r3_s10_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R3_S10",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R3_S10",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r3_s10_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R3_S10",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R3_S10",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "spawn_r6_s11_player",
+      "kind": "spawn",
+      "scene_id": "R6_S11",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S11",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s11_char_npc_coachman",
+      "kind": "stand",
+      "scene_id": "R6_S11",
+      "character_id": "char_npc_coachman",
+      "label": "char_npc_coachman stand for R6_S11",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s11_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R6_S11",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R6_S11",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_r6_s13_player",
+      "kind": "spawn",
+      "scene_id": "R6_S13",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S13",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s13_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R6_S13",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R6_S13",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    }
+  ]
+}

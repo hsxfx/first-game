@@ -1,0 +1,149 @@
+{
+  "id": "route_charing_cross_rail_tunnel",
+  "slug": "charing_cross_rail_tunnel",
+  "title": "Abandoned Charing Cross rail tunnel",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S11.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "arch",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.2,
+        10.0
+      ],
+      "position": [
+        0,
+        2.4,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "grate",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.6,
+        0.08
+      ],
+      "position": [
+        0,
+        0.8,
+        -4.6
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s11_player",
+      "kind": "spawn",
+      "scene_id": "R2_S11",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S11",
+      "position": [
+        0,
+        0,
+        3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s11_char_judith",
+      "kind": "stand",
+      "scene_id": "R2_S11",
+      "character_id": "char_judith",
+      "label": "char_judith stand for R2_S11",
+      "position": [
+        -0.7,
+        0,
+        0.2
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r2_s11_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R2_S11",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R2_S11",
+      "position": [
+        0.7,
+        0,
+        -0.6
+      ],
+      "yaw": 200
+    }
+  ]
+}

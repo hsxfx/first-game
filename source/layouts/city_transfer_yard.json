@@ -1,0 +1,178 @@
+{
+  "id": "route_city_transfer_yard",
+  "slug": "city_transfer_yard",
+  "title": "City transfer warehouse street and side yard",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S04.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s04_player",
+      "kind": "spawn",
+      "scene_id": "R2_S04",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S04",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s04_char_charlotte",
+      "kind": "stand",
+      "scene_id": "R2_S04",
+      "character_id": "char_charlotte",
+      "label": "char_charlotte stand for R2_S04",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r2_s04_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R2_S04",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R2_S04",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r2_s04_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R2_S04",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R2_S04",
+      "position": [
+        0.2,
+        0,
+        -4.6
+      ],
+      "yaw": 180
+    }
+  ]
+}
