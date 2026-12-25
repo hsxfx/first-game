@@ -1566,6 +1566,8 @@ def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     panel("wall_backroom_south_upper", (6.40, 2.08, 0.18), (0.0, 2.085, -2.60), mats["brick"], 1.6)
     # West dado tops out at y=1.145 and the head starts at y=2.40. Leave the window opening.
     panel("wall_backroom_west_window_south", (0.18, 1.30, 1.30), (-3.20, 1.77, -1.95), mats["plaster"], 0.7)
+    # The west return left of the hearth reads as a plain beige panel. Face only that corner with shop brick.
+    panel("wall_backroom_west_hearth_brick", (0.024, 2.42, 1.28), (-3.098, 1.21, -1.94), mats["brick"], 1.6)
     panel("wall_backroom_west_window_north", (0.18, 1.30, 2.50), (-3.20, 1.77, 1.35), mats["plaster"], 0.7)
     panel("wall_backroom_west_window_sill", (0.18, 0.12, 1.40), (-3.20, 1.175, -0.60), mats["plaster"], 0.7)
     panel("wall_backroom_west_window_header", (0.18, 0.08, 1.40), (-3.20, 2.38, -0.60), mats["plaster"], 0.7)
