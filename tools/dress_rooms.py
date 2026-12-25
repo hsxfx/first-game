@@ -1339,6 +1339,33 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
+    """Close the shop faces the blockout leaves open above the dado and beside the window.
+
+    The south wall stops at the brick dado, and the west wall is open around the window.
+    Those gaps show the black background, so the upper shop reads as an untextured panel.
+    Collision stays in the layout. These panels are visual only.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_closure": True}
+    street_extras = {"part": "mass", "dressed_trim": True, "whitechapel_closure": True}
+
+    def panel(name, size, position, material, tile, panel_extras=extras):
+        arrays = box_arrays(*size, tile=tile)
+        positions, normals = transform(arrays[0], arrays[1], position, 0)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, panel_extras)
+
+    # South dado tops out at y=1.045. Carry the same brick up to the ceiling.
+    panel("wall_backroom_south_upper", (6.40, 2.08, 0.18), (0.0, 2.085, -2.60), mats["brick"], 1.6)
+    # West dado tops out at y=1.145 and the head starts at y=2.40. Leave the window opening.
+    panel("wall_backroom_west_window_south", (0.18, 1.30, 1.30), (-3.20, 1.77, -1.95), mats["plaster"], 0.7)
+    panel("wall_backroom_west_window_north", (0.18, 1.30, 2.50), (-3.20, 1.77, 1.35), mats["plaster"], 0.7)
+    panel("wall_backroom_west_window_sill", (0.18, 0.12, 1.40), (-3.20, 1.175, -0.60), mats["plaster"], 0.7)
+    panel("wall_backroom_west_window_header", (0.18, 0.08, 1.40), (-3.20, 2.38, -0.60), mats["plaster"], 0.7)
+    # The alley mouth looks through to the far side of the street. Without a wall there the
+    # opening reads as a black untextured panel. This sits past the street floor and the carriage.
+    panel("street_back_wall", (14.0, 6.5, 0.28), (0.0, 3.25, 24.86), mats["brick"], 1.6, street_extras)
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
@@ -1380,6 +1407,7 @@ def dress(slug: str) -> None:
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
+        add_whitechapel_wall_closures(scene, mats)
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
