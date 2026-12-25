@@ -1277,6 +1277,38 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
     add_box(scene, f"{name}_side_r", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx + half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, brick, extras)
     add_box(scene, f"{name}_floor", (half_w * 1.85, 0.025, depth * 0.85), (cx, y0 + 0.02, mid_z), yaw, brick, extras)
     add_box(scene, f"{name}_lintel_soot", (half_w * 1.70, 0.05, 0.02), (cx, y1 - 0.05, back + 0.05), yaw, soot, extras)
+    if name == "parlor_hearth":
+        # The marble ceiling sits above the dressing opening and reads as a black band.
+        # Close that throat with brick, stopping behind the stone lintel lip.
+        throat_y = floor_y + 1.879492 * scale
+        back_top = y1 - 0.02
+        rise = max(0.02, throat_y - back_top)
+        add_box(scene, f"{name}_throat_back", (half_w * 1.85, rise + 0.012, 0.03), (cx, back_top + rise / 2.0, back + 0.03), yaw, brick, extras)
+        add_box(scene, f"{name}_throat_side_l", (0.03, rise + 0.012, depth * 0.85), (cx - half_w * 0.92, back_top + rise / 2.0, mid_z), yaw, brick, extras)
+        add_box(scene, f"{name}_throat_side_r", (0.03, rise + 0.012, depth * 0.85), (cx + half_w * 0.92, back_top + rise / 2.0, mid_z), yaw, brick, extras)
+        soffit_h = 0.02
+        soffit_back = back + 0.015
+        soffit_front = cz + 0.145 * scale
+        add_box(
+            scene,
+            f"{name}_throat",
+            (half_w * 1.78, soffit_h, soffit_front - soffit_back),
+            (cx, throat_y - soffit_h / 2.0 - 0.003, (soffit_back + soffit_front) / 2.0),
+            yaw,
+            brick,
+            extras,
+        )
+        # The soot strip reads as a black band above the back brick. Cover it with brick.
+        face_h = (throat_y - soffit_h - 0.003) - (y1 - 0.08)
+        add_box(
+            scene,
+            f"{name}_throat_face",
+            (half_w * 1.74, face_h, 0.012),
+            (cx, (y1 - 0.08 + throat_y - soffit_h - 0.003) / 2.0, back + 0.068),
+            yaw,
+            brick,
+            extras,
+        )
     bed_y = y0 + 0.055
     add_box(scene, f"{name}_ash", (half_w * 1.45, 0.02, depth * 0.55), (cx, bed_y, mid_z), yaw, ash, extras)
     add_box(scene, f"{name}_coals", (half_w * 1.35, 0.04, depth * 0.48), (cx, bed_y + 0.02, mid_z + 0.01), yaw, coal, extras)
