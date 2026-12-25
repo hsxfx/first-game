@@ -1,0 +1,36 @@
+{
+  "id": "LOC_clerkenwell_brick_arch_teashed",
+  "slug": "clerkenwell_teashed",
+  "title": "Clerkenwell brick-arch cordon and riverside tea shed",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S05. Meg watches the cordon from the street, then sits in the tea shed. Moran is at the corner table. Harold meets her at the lane mouth.",
+  "modules": [
+    {"id": "floor_street", "kind": "box", "size": [16.0, 0.1, 8.0], "position": [0, -0.05, 6.0], "color": "stone", "role": "floor"},
+    {"id": "arch_left", "kind": "box", "size": [1.2, 4.2, 1.2], "position": [-2.2, 2.1, 2.2], "color": "brick", "role": "wall"},
+    {"id": "arch_right", "kind": "box", "size": [1.2, 4.2, 1.2], "position": [2.2, 2.1, 2.2], "color": "brick", "role": "wall"},
+    {"id": "arch_lintel", "kind": "box", "size": [5.6, 0.8, 1.2], "position": [0, 4.2, 2.2], "color": "brick_dark", "role": "wall"},
+    {"id": "cordon_rope", "kind": "box", "size": [4.2, 0.06, 0.06], "position": [0, 0.9, 3.3], "color": "#8a7a4a", "role": "prop"},
+    {"id": "chalk_mark", "kind": "box", "size": [0.7, 0.02, 0.5], "position": [-0.4, 0.02, 3.6], "color": "paper", "role": "prop"},
+    {"id": "floor_lane", "kind": "box", "size": [3.4, 0.1, 8.0], "position": [0, -0.05, -2.4], "color": "wet", "role": "floor"},
+    {"id": "lane_west", "kind": "box", "size": [0.22, 3.6, 8.0], "position": [-1.8, 1.8, -2.4], "color": "brick", "role": "wall"},
+    {"id": "lane_east", "kind": "box", "size": [0.22, 3.6, 8.0], "position": [1.8, 1.8, -2.4], "color": "brick", "role": "wall"},
+    {"id": "floor_river", "kind": "box", "size": [10.0, 0.1, 6.0], "position": [6.5, -0.08, 8.5], "color": "wet", "role": "floor"},
+    {"id": "river_rail", "kind": "box", "size": [0.08, 1.0, 6.0], "position": [11.2, 0.5, 8.5], "color": "iron", "role": "prop"},
+    {"id": "shed_floor", "kind": "box", "size": [4.6, 0.1, 3.6], "position": [6.4, -0.02, 7.6], "color": "wood", "role": "floor"},
+    {"id": "shed_post_a", "kind": "box", "size": [0.12, 2.3, 0.12], "position": [4.3, 1.15, 6.0], "color": "wood_dark", "role": "prop"},
+    {"id": "shed_post_b", "kind": "box", "size": [0.12, 2.3, 0.12], "position": [8.5, 1.15, 6.0], "color": "wood_dark", "role": "prop"},
+    {"id": "shed_post_c", "kind": "box", "size": [0.12, 2.3, 0.12], "position": [4.3, 1.15, 9.2], "color": "wood_dark", "role": "prop"},
+    {"id": "shed_post_d", "kind": "box", "size": [0.12, 2.3, 0.12], "position": [8.5, 1.15, 9.2], "color": "wood_dark", "role": "prop"},
+    {"id": "ceiling_shed_roof", "kind": "box", "size": [4.8, 0.08, 3.8], "position": [6.4, 2.35, 7.6], "color": "cloth", "role": "ceiling"},
+    {"id": "shed_stove", "kind": "box", "size": [0.7, 0.8, 0.55], "position": [4.8, 0.4, 8.6], "color": "iron", "role": "prop"},
+    {"id": "corner_table", "kind": "box", "size": [0.9, 0.72, 0.7], "position": [7.8, 0.36, 8.5], "color": "wood", "role": "prop"},
+    {"id": "side_table", "kind": "box", "size": [0.8, 0.72, 0.6], "position": [6.0, 0.36, 7.0], "color": "wood", "role": "prop"}
+  ],
+  "markers": [
+    {"id": "spawn_v01_s05_player_cordon", "kind": "spawn", "scene_id": "V01_S05", "character_id": "char_mc", "label": "Meg watches the brick-arch cordon", "position": [-0.4, 0.0, 5.2], "yaw": 180},
+    {"id": "stand_v01_s05_player_shed", "kind": "stand", "scene_id": "V01_S05", "character_id": "char_mc", "label": "Meg at the tea-shed side table", "position": [5.7, 0.0, 7.0], "yaw": 70},
+    {"id": "stand_v01_s05_moran_table", "kind": "stand", "scene_id": "V01_S05", "character_id": "char_moran", "label": "Moran alone at the corner table", "position": [7.8, 0.0, 8.9], "yaw": 200},
+    {"id": "stand_v01_s05_harold_lane", "kind": "stand", "scene_id": "V01_S05", "character_id": "char_npc_harold", "label": "Harold meets Meg at the lane mouth", "position": [0.2, 0.0, 4.4], "yaw": 10}
+  ]
+}

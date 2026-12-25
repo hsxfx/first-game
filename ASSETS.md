@@ -8,7 +8,10 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | --- | --- | --- |
 | Whitechapel apothecary map | Original geometry from `source/layouts/whitechapel_apothecary.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | 221B Baker Street map | Original geometry from `source/layouts/baker_street_221b.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
-| Opening character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Lestrade backyard map | Original geometry from `source/layouts/lestrade_backyard.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Royal Opera backstage map | Original geometry from `source/layouts/royal_opera_backstage.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Clerkenwell tea shed map | Original geometry from `source/layouts/clerkenwell_teashed.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Opening and early-scene character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 

@@ -8,6 +8,27 @@
       "spawn": "spawn_v01_s02_player_carriage"
     },
     {
+      "id": "LOC_clerkenwell_brick_arch_teashed",
+      "slug": "clerkenwell_teashed",
+      "title": "Clerkenwell brick-arch cordon and riverside tea shed",
+      "glb": "assets/maps/clerkenwell_teashed.glb",
+      "spawn": "spawn_v01_s05_player_cordon"
+    },
+    {
+      "id": "LOC_scotland_yard_lestrade_backyard",
+      "slug": "lestrade_backyard",
+      "title": "Scotland Yard copy shop and Lestrade backyard passage",
+      "glb": "assets/maps/lestrade_backyard.glb",
+      "spawn": "spawn_v01_s03_player_copy_shop"
+    },
+    {
+      "id": "LOC_royal_opera_backstage",
+      "slug": "royal_opera_backstage",
+      "title": "Royal Opera backstage corridor and Adler dressing room",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v01_s04_player_side_door"
+    },
+    {
       "id": "LOC_whitechapel_apothecary",
       "slug": "whitechapel_apothecary",
       "title": "Whitechapel back-alley apothecary and wet brick lane",
@@ -40,6 +61,26 @@
       "id": "char_charlotte",
       "glb": "assets/characters/char_charlotte.glb",
       "name": "Charlotte Holmes placeholder"
+    },
+    {
+      "id": "char_clara",
+      "glb": "assets/characters/char_clara.glb",
+      "name": "Clara Lestrade placeholder"
+    },
+    {
+      "id": "char_irene",
+      "glb": "assets/characters/char_irene.glb",
+      "name": "Irene Adler placeholder"
+    },
+    {
+      "id": "char_npc_vance",
+      "glb": "assets/characters/char_npc_vance.glb",
+      "name": "Evelyn Vance placeholder"
+    },
+    {
+      "id": "char_moran",
+      "glb": "assets/characters/char_moran.glb",
+      "name": "Colonel Moran placeholder"
     },
     {
       "id": "char_lestrade",
@@ -134,6 +175,136 @@
           "id": "stand_v01_s02_lestrade_carriage",
           "marker": "stand_v01_s02_lestrade_carriage",
           "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S03",
+      "location_id": "LOC_scotland_yard_lestrade_backyard",
+      "map": "assets/maps/lestrade_backyard.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s03_player_copy_shop",
+      "cast": [
+        "char_mc",
+        "char_clara",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s03_player_back_door",
+          "marker": "stand_v01_s03_player_back_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s03_clara_door",
+          "marker": "stand_v01_s03_clara_door",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_v01_s03_lestrade_hall",
+          "marker": "stand_v01_s03_lestrade_hall",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_v01_s03_player_exit_alley",
+          "marker": "stand_v01_s03_player_exit_alley",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S04",
+      "location_id": "LOC_royal_opera_backstage",
+      "map": "assets/maps/royal_opera_backstage.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s04_player_side_door",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_vance"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s04_player_corridor",
+          "marker": "stand_v01_s04_player_corridor",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s04_vance_door",
+          "marker": "stand_v01_s04_vance_door",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_v01_s04_irene_dressing",
+          "marker": "stand_v01_s04_irene_dressing",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_v01_s04_player_dressing",
+          "marker": "stand_v01_s04_player_dressing",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S05",
+      "location_id": "LOC_clerkenwell_brick_arch_teashed",
+      "map": "assets/maps/clerkenwell_teashed.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s05_player_cordon",
+      "cast": [
+        "char_mc",
+        "char_moran",
+        "char_npc_harold"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s05_player_shed",
+          "marker": "stand_v01_s05_player_shed",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s05_moran_table",
+          "marker": "stand_v01_s05_moran_table",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_v01_s05_harold_lane",
+          "marker": "stand_v01_s05_harold_lane",
+          "character": "char_npc_harold"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S06",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s06_player_parlor",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_charlotte"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s06_player_parlor",
+          "marker": "spawn_v01_s06_player_parlor",
+          "character": "char_mc_hatless"
+        },
+        {
+          "id": "stand_v01_s06_joan_parlor",
+          "marker": "stand_v01_s06_joan_parlor",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s06_charlotte_parlor",
+          "marker": "stand_v01_s06_charlotte_parlor",
+          "character": "char_charlotte"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."

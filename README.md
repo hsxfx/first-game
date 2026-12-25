@@ -8,7 +8,10 @@ This repository holds original blockout geometry only. It does not include majo-
 
 - `assets/maps/whitechapel_apothecary.glb` — pharmacy back room, wet brick alley, alley mouth
 - `assets/maps/baker_street_221b.glb` — Baker Street front, hall, stair, sitting room
-- `assets/characters/*.glb` — opening cast placeholders
+- `assets/maps/lestrade_backyard.glb` — copy shop, narrow alley, Lestrade back door
+- `assets/maps/royal_opera_backstage.glb` — opera corridor and dressing room
+- `assets/maps/clerkenwell_teashed.glb` — brick-arch cordon and riverside tea shed
+- `assets/characters/*.glb` — opening and early-scene cast placeholders
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
