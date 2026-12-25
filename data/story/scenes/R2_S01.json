@@ -1,0 +1,1655 @@
+{
+  "scene_id": "R2_S01",
+  "title": "后门马车与两箱铅锭单：驶往多佛驳船码头的明暗契约",
+  "volume_id": "R2",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "R2_S01_N001",
+  "next_scene_id": null,
+  "ending_anchor": "R2_S01_N031：1882年5月10日07:10，四轮马车停稳在泰晤士南岸驳船码头外鹅卵石巷口。梅格与夏洛蒂立下明暗分工铁规，守住白教堂药房地窖暗门，并决断由谁先踏入布莱克本河运栈的账房。",
+  "location_id": "loc_four_wheeler_to_south_bank",
+  "meta": {
+    "time": "1882-05-10 06:15-07:10",
+    "location": "伦敦·白厅后门至泰晤士南岸驳船码头的四轮马车车厢（密闭移动空间）",
+    "location_id": "loc_four_wheeler_to_south_bank",
+    "bg_asset_id": "BG_VICTORIAN_CAB_DAWN_FOG_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte"
+    ],
+    "bgm_id": "bgm_thames_fog_covenant",
+    "hat_state_log": {
+      "char_mc": "全程佩戴黑丝绒面纱女帽严遮暗赤铜长发、黑羊皮长手套遮右腕旧疤，行驶途中未摘帽亦未脱手套",
+      "char_charlotte": "全程佩戴宽檐毡帽与旧灰斗篷，行驶途中未摘帽"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R2_S01_01",
+      "glossary_id": "GL_R2_DOVER_FERRY_COPY",
+      "term": "多佛渡口货单副本",
+      "category": "关键证物",
+      "unlock_node_id": "R2_S01_N009",
+      "short_def": "夏洛蒂于五月八日夜在多佛港务署账柜锁门前手工抄录的渡口过磅单副本，记录西堤灯房失窃两箱铅锭未赴汉堡而改转回伦敦内河驳船的蓝印线索。",
+      "protagonist_note": "薄棉纸边角全是煤灰味，福尔摩斯小姐连夜抄得这么细，难怪迈克罗夫特拿她没辙。"
+    },
+    {
+      "tooltip_id": "TT_R2_S01_02",
+      "glossary_id": "GL_R2_BLACKBURN_WHARF",
+      "term": "布莱克本河运栈",
+      "category": "核心场所",
+      "unlock_node_id": "R2_S01_N014",
+      "short_def": "位于泰晤士南岸萨瑟克区驳船码头的私人河运船行，专营内河驳船转运与压舱货栈，账房清晨七点开灯结算水单。",
+      "protagonist_note": "招牌黑漆都快剥光了，偏偏接的是最沉的铅锭单子，里头的水肯定浅不了。"
+    },
+    {
+      "tooltip_id": "TT_R2_S01_03",
+      "glossary_id": "GL_R2_WEST_PIER_LEAD",
+      "term": "西堤灯房两箱铅锭",
+      "category": "核心线索",
+      "unlock_node_id": "R2_S01_N011",
+      "short_def": "多佛西堤灯房失窃的两箱压舱铅锭，账面虚报发往汉堡，实则于凌晨一点四十分在多佛港转装内河驳船运回伦敦南岸。",
+      "protagonist_note": "重铅压舱免检，这法子听着笨，偏偏最能瞒过海关那帮只爱闻茶香的老爷。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "R2_S01_N001",
+      "type": "narration",
+      "text": "一八八二年五月十日，星期三清晨六点十五分。白厅后门巷道笼在浓雾里，四轮马车轧过湿漉漉的石板路，车灯只在马蹄前晃出两团发黄的昏光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "R2_S01_N002"
+    },
+    {
+      "node_id": "R2_S01_N002",
+      "type": "action",
+      "text": "我拉紧膝上裙摆，按正黑丝绒面纱女帽，把暗赤铜长发严实拢进纱网后头。两只黑羊皮长手套扣到手肘，右腕那道旧疤捂得严严实实。对面坐着的夏洛蒂扣着宽檐毡帽，旧灰斗篷兜住冷湿的水汽，正隔着小窗往后望。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N003"
+    },
+    {
+      "node_id": "R2_S01_N003",
+      "type": "dialogue",
+      "text": "「没跟上来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N004"
+    },
+    {
+      "node_id": "R2_S01_N004",
+      "type": "dialogue",
+      "text": "「哟，阁下舍得放咱们走？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N005"
+    },
+    {
+      "node_id": "R2_S01_N005",
+      "type": "dialogue",
+      "text": "「他派的人换了灰呢外套，卡在议会街口等巡警抬手放行。车夫拐进煤气灯暗巷，把他甩在后头了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N006"
+    },
+    {
+      "node_id": "R2_S01_N006",
+      "type": "dialogue",
+      "text": "「可真够费心的。他那把长柄黑伞往街角一立，半条街的报童都得绕道走呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N007"
+    },
+    {
+      "node_id": "R2_S01_N007",
+      "type": "dialogue",
+      "text": "「省点力气拌嘴。看这个。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N008"
+    },
+    {
+      "node_id": "R2_S01_N008",
+      "type": "action",
+      "text": "她从旧灰斗篷内袋摸出一卷折角起毛的薄棉纸，抖开来平铺在两人之间的木凳上。纸面用细尖钢笔抄满船号、吨位和过磅印戳，右下角还沾着一点海港特有的煤灰油渍。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N009"
+    },
+    {
+      "node_id": "R2_S01_N009",
+      "type": "dialogue",
+      "text": "「前晚在多佛港抄的渡口货单副本。原册锁在港务署账柜里，这页是我赶在夜班书记官吹灯前誊下来的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N010"
+    },
+    {
+      "node_id": "R2_S01_N010",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐连夜班书记官的灯油都算计进去了，真敬业呀。上头写着啥？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N011"
+    },
+    {
+      "node_id": "R2_S01_N011",
+      "type": "dialogue",
+      "text": "「西堤灯房丢了两箱铅锭。账面报称连夜装上往汉堡的货轮，其实压根没出海峡。凌晨一点四十分，过磅秤重少了整整两箱的分量，卸货单上却盖了内河驳船的蓝印。那两箱货绕了个圈，转进了回伦敦的驳船。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N011B"
+    },
+    {
+      "node_id": "R2_S01_N011B",
+      "type": "dialogue",
+      "text": "「凌晨一点四十……多佛西堤那阵子刚退潮呢。把两箱死沉的铅锭挪进内河驳船，少说得四个壮劳力连扛带拽。港务署的夜班巡丁就睁着眼看他们搬？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N011C"
+    },
+    {
+      "node_id": "R2_S01_N011C",
+      "type": "dialogue",
+      "text": "「巡丁账上记的是补修防波堤的石料压舱。签字用的蓝黑墨水，跟我从西堤灯房窗台上刮下来的印泥干得一样慢。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N012"
+    },
+    {
+      "node_id": "R2_S01_N012",
+      "type": "dialogue",
+      "text": "「铅锭又不是金条，绕这么大弯子运回伦敦，图什么呀？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N013"
+    },
+    {
+      "node_id": "R2_S01_N013",
+      "type": "dialogue",
+      "text": "「铅皮里头能夹东西。压舱免检，最稳当。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N014"
+    },
+    {
+      "node_id": "R2_S01_N014",
+      "type": "dialogue",
+      "text": "「接货的那家船行写在这里，泰晤士南岸萨瑟克区的布莱克本河运栈。早上七点开账房，我们趁迈克罗夫特的人没摸到南岸，先去翻他的进港水单。真等内务部的封条贴上去，里头夹的那页名字就永远见不着光了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N015"
+    },
+    {
+      "node_id": "R2_S01_N015",
+      "type": "thought",
+      "text": "（布莱克本河运栈……我上个月替东区药行催一批石炭酸，似乎在南岸码头见过这家的黑漆招牌。好在朱迪丝人不在船上，她这会儿正缩在白教堂药房地窖的木箱后头呢。这事半个字也不能往外漏。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R2_S01_N016"
+    },
+    {
+      "node_id": "R2_S01_N016",
+      "type": "dialogue",
+      "text": "「等等。你刚听见布莱克本这个名字，右手食指往掌心缩了一下。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N017"
+    },
+    {
+      "node_id": "R2_S01_N017",
+      "type": "dialogue",
+      "text": "「大清早车厢里冻手嘛，隔着羊皮手套您也能瞧见？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N018"
+    },
+    {
+      "node_id": "R2_S01_N018",
+      "type": "dialogue",
+      "text": "「别拿冷搪塞我。我问你另一件事。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N018B"
+    },
+    {
+      "node_id": "R2_S01_N018B",
+      "type": "dialogue",
+      "text": "「您只管问，知无不言。当然啦，我一个东区卖药的，知道的也就那么点儿边角料。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N019"
+    },
+    {
+      "node_id": "R2_S01_N019",
+      "type": "action",
+      "text": "车轮轧过滑铁卢桥头的石缝，厢体晃了一下。夏洛蒂按住膝上的货单副本，抬起眼帘穿过薄雾般的昏光，直直盯住我的黑丝绒面纱。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N020"
+    },
+    {
+      "node_id": "R2_S01_N020",
+      "type": "dialogue",
+      "text": "「莫兰昨晚落了网，朱迪丝·莫里亚蒂却没上往汉堡的船。她压根没离境。她费劲把两箱铅锭转回伦敦南岸，说明人还窝在泰晤士河边。依你对那帮人的了解，她眼下最可能缩在伦敦哪一块？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N021"
+    },
+    {
+      "node_id": "R2_S01_N021",
+      "type": "thought",
+      "text": "（糟糕，她真把朱迪丝留在伦敦这层意思摸透了。还好她没往白教堂老哈罗德的地窖里猜。我得把这口风挡得严实些，别让她顺藤摸瓜撞破我那扇暗门。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R2_S01_C1"
+    },
+    {
+      "node_id": "R2_S01_C1_A1",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐，您问错人啦。那种讲究喝伯爵茶的体面学者，哪会往泥巴堆里钻？要我说，西区公使馆后头那些常年拉窗帘的空宅子最安全，巡警连敲门都不敢大声呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_A2"
+    },
+    {
+      "node_id": "R2_S01_C1_A2",
+      "type": "dialogue",
+      "text": "「西区巡警密度太高。她嫌吵。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_A3"
+    },
+    {
+      "node_id": "R2_S01_C1_A3",
+      "type": "dialogue",
+      "text": "「哟，那我可猜不着啦。人精的心思哪有这么好摸，您要不直接问南岸那家船行掌柜？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_A4"
+    },
+    {
+      "node_id": "R2_S01_C1_A4",
+      "type": "dialogue",
+      "text": "「你话太滑了，梅格。等会别掉链子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N022"
+    },
+    {
+      "node_id": "R2_S01_C1_B1",
+      "type": "dialogue",
+      "text": "「我一个倒腾药材的，哪配过问教授住哪间体面屋子呀。南岸船行那些账本上写的全是货号和回扣，人名儿连半个都没有。您问我，还不如问问岸边的雾散不散呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_B2"
+    },
+    {
+      "node_id": "R2_S01_C1_B2",
+      "type": "dialogue",
+      "text": "「少装糊涂。你能摸清回扣，就摸得到人影。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_B3"
+    },
+    {
+      "node_id": "R2_S01_C1_B3",
+      "type": "dialogue",
+      "text": "「那可难说了，我只管收钱跑腿，不管替您捉迷藏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_B4"
+    },
+    {
+      "node_id": "R2_S01_C1_B4",
+      "type": "dialogue",
+      "text": "「行。账归账，人归人。我早晚找得出来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N022"
+    },
+    {
+      "node_id": "R2_S01_C1_C1",
+      "type": "dialogue",
+      "text": "「哎哟，第欧根尼冷厅里头，阁下不是吹牛说内阁有筛子嘛？您连自家兄长都没全信，反倒来套我这么个东区丫头的空口话。要真知道教授躲哪儿，我干嘛大清早跟着您吹河风？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_C2"
+    },
+    {
+      "node_id": "R2_S01_C1_C2",
+      "type": "dialogue",
+      "text": "「少提迈克罗夫特。他的筛子只筛体面人。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_C3"
+    },
+    {
+      "node_id": "R2_S01_C1_C3",
+      "type": "dialogue",
+      "text": "「那就更对不上我了呀，我连鞋底都沾着东区泥呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C1_C4"
+    },
+    {
+      "node_id": "R2_S01_C1_C4",
+      "type": "dialogue",
+      "text": "「嘴挺硬。先过河再跟你算这笔。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N022"
+    },
+    {
+      "node_id": "R2_S01_N022",
+      "type": "action",
+      "text": "马车驶下桥坡，车厢外的雾气沉得发湿，夹着一股泰晤士河特有的咸腥与煤焦油味。夏洛蒂把多佛货单折整齐，塞回旧灰斗篷内袋，身子往前倾了倾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N023"
+    },
+    {
+      "node_id": "R2_S01_N023",
+      "type": "dialogue",
+      "text": "「刚才在白厅，算咱们临时甩开红带。下了这辆车，不能各撞各的，得把界线划死。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N024"
+    },
+    {
+      "node_id": "R2_S01_N024",
+      "type": "dialogue",
+      "text": "「哦？福尔摩斯小姐打算立规矩啦？说来听听，只要不克扣我的跑腿费就行。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N025"
+    },
+    {
+      "node_id": "R2_S01_N025",
+      "type": "dialogue",
+      "text": "「先说头一条，明面上的事全归我。去港务署调档、比渡口货单、盘问船行掌柜，连苏格兰场的通行证也由我出面递。你别乱露底，惊跑了官面上的人。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N026"
+    },
+    {
+      "node_id": "R2_S01_N026",
+      "type": "dialogue",
+      "text": "「听着倒挺省事。那第二条呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N027"
+    },
+    {
+      "node_id": "R2_S01_N027",
+      "type": "dialogue",
+      "text": "「见不得光的脏活归你。南岸私仓、码头上那帮黑道脚力、东区黑市药账，还有账上不署名的跑腿人，全由你去摸。我懒得跟那帮人绕弯子，你也比我熟路。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N028"
+    },
+    {
+      "node_id": "R2_S01_N028",
+      "type": "dialogue",
+      "text": "「明面归您，脏活归我。第三条我替您补上吧，互不越界，谁也别乱翻对方袖子里藏的那截旧账。真要踩过线，咱们当场散伙，各走各的独木桥。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N029"
+    },
+    {
+      "node_id": "R2_S01_N029",
+      "type": "dialogue",
+      "text": "「成交。别把我的证人吓哑。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N029B"
+    },
+    {
+      "node_id": "R2_S01_N029B",
+      "type": "dialogue",
+      "text": "「您也别叫苏格兰场堵我的暗门。对了，真要是遇上迈克罗夫特派人来南岸抢货单呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N029B2"
+    },
+    {
+      "node_id": "R2_S01_N029B2",
+      "type": "dialogue",
+      "text": "「官差归我挡。黑手归你收拾。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N029B3"
+    },
+    {
+      "node_id": "R2_S01_N029B3",
+      "type": "dialogue",
+      "text": "「痛快！跟福尔摩斯小姐做买卖，总比看您兄长那张冷脸强多啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N029C"
+    },
+    {
+      "node_id": "R2_S01_N029C",
+      "type": "action",
+      "text": "车夫在顶棚轻轻叩了两下木板，马车慢了下来。窗外昏黄的雾气里渐渐浮出一排低矮黑漆木棚，河面驳船的桅杆斜插在灰白水汽中。前头那间挂着煤油风灯的矮屋，正是布莱克本河运栈的账房。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N029D"
+    },
+    {
+      "node_id": "R2_S01_N029D",
+      "type": "dialogue",
+      "text": "「到了。灯刚亮，账房先生还没收摊。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2"
+    },
+    {
+      "node_id": "R2_S01_C2_A1",
+      "type": "dialogue",
+      "text": "「规矩刚立完，就拿这间账房开张吧。您揣着贝克街的名片先从正门进去，把掌柜的视线钉死在柜台上。我绕去后巷木梯那边盯着，他要是想往水闸里丢残页，正好落我怀里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_A2"
+    },
+    {
+      "node_id": "R2_S01_C2_A2",
+      "type": "dialogue",
+      "text": "「可以。后巷木板滑，别摔进河里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_A3"
+    },
+    {
+      "node_id": "R2_S01_C2_A3",
+      "type": "dialogue",
+      "text": "「放心啦，我爬屋顶都比这稳。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N030"
+    },
+    {
+      "node_id": "R2_S01_C2_B1",
+      "type": "dialogue",
+      "text": "「您这身旧灰斗篷往南岸一杵，掌柜隔着半条街就把真账本塞进火炉啦。让我先去，就说替东区药行催石炭酸货单，先摸清哪位伙计夜里跑过驳船。您躲马车帘子后头看靴泥。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_B2"
+    },
+    {
+      "node_id": "R2_S01_C2_B2",
+      "type": "dialogue",
+      "text": "「五分钟。见不到你出来，我就踹门。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_B3"
+    },
+    {
+      "node_id": "R2_S01_C2_B3",
+      "type": "dialogue",
+      "text": "「行呀，门板坏了别算我头上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N030"
+    },
+    {
+      "node_id": "R2_S01_C2_C1",
+      "type": "dialogue",
+      "text": "「干脆别一块露面啦。我先下车买份热面包在斜对面站着，过三分钟您再敲账房门。装作谁也不认谁，掌柜防备心一松，嘴里倒容易漏出点真货来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_C2"
+    },
+    {
+      "node_id": "R2_S01_C2_C2",
+      "type": "dialogue",
+      "text": "「聪明。别看我，也别替我接话。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_C2_C3"
+    },
+    {
+      "node_id": "R2_S01_C2_C3",
+      "type": "dialogue",
+      "text": "「晓得了，就当路人呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R2_S01_N030"
+    },
+    {
+      "node_id": "R2_S01_N030",
+      "type": "action",
+      "text": "马车在湿滑的鹅卵石上刹住。夏洛蒂扶了扶宽檐毡帽，拉紧旧灰斗篷领口，伸手搭上黄铜车门把手。我最后压正黑丝绒面纱女帽，隔着黑羊皮手套按紧腰侧暗袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R2_S01_N031"
+    },
+    {
+      "node_id": "R2_S01_N031",
+      "type": "narration",
+      "text": "清晨七点十分，泰晤士南岸驳船码头的晨雾散开半尺。车门吱呀推开，冷湿的河风裹着煤焦油味灌了进来，布莱克本河运栈账房那盏煤油风灯隔着石板路晃动。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "R2_S01_C1",
+      "prompt": "马车正驶过浓雾弥漫的泰晤士桥面。夏洛蒂隔着货单追问朱迪丝在伦敦的藏身去向，我该怎么避重就轻接招？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R2_S01_C1_A",
+          "text": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_deflect_west_end",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_A1",
+          "label": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。",
+          "source_text": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。"
+        },
+        {
+          "choice_id": "R2_S01_C1_B",
+          "text": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_claim_mere_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_B1",
+          "label": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。",
+          "source_text": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。"
+        },
+        {
+          "choice_id": "R2_S01_C1_C",
+          "text": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_counter_tease_brother",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_C1",
+          "label": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。",
+          "source_text": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。"
+        }
+      ],
+      "choice_group": "R2_S01_C1"
+    },
+    {
+      "node_id": "R2_S01_C2",
+      "prompt": "四轮马车即将停稳在南岸驳船码头鹅卵石巷口，布莱克本河运栈的账房煤油灯就在前头。谁先下车踏进去？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R2_S01_C2_A",
+          "text": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_charlotte_front_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_A1",
+          "label": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。",
+          "source_text": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。"
+        },
+        {
+          "choice_id": "R2_S01_C2_B",
+          "text": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_mc_counter_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_B1",
+          "label": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。",
+          "source_text": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。"
+        },
+        {
+          "choice_id": "R2_S01_C2_C",
+          "text": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_staggered_entry",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_C1",
+          "label": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。",
+          "source_text": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。"
+        }
+      ],
+      "choice_group": "R2_S01_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "R2_S01_N001",
+      "type": "narration",
+      "next_node_id": "R2_S01_N002",
+      "text": "一八八二年五月十日，星期三清晨六点十五分。白厅后门巷道笼在浓雾里，四轮马车轧过湿漉漉的石板路，车灯只在马蹄前晃出两团发黄的昏光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "R2_S01_N002",
+      "type": "action",
+      "next_node_id": "R2_S01_N003",
+      "text": "我拉紧膝上裙摆，按正黑丝绒面纱女帽，把暗赤铜长发严实拢进纱网后头。两只黑羊皮长手套扣到手肘，右腕那道旧疤捂得严严实实。对面坐着的夏洛蒂扣着宽檐毡帽，旧灰斗篷兜住冷湿的水汽，正隔着小窗往后望。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N003",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N004",
+      "text": "「没跟上来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N004",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N005",
+      "text": "「哟，阁下舍得放咱们走？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N005",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N006",
+      "text": "「他派的人换了灰呢外套，卡在议会街口等巡警抬手放行。车夫拐进煤气灯暗巷，把他甩在后头了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N006",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N007",
+      "text": "「可真够费心的。他那把长柄黑伞往街角一立，半条街的报童都得绕道走呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N007",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N008",
+      "text": "「省点力气拌嘴。看这个。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N008",
+      "type": "action",
+      "next_node_id": "R2_S01_N009",
+      "text": "她从旧灰斗篷内袋摸出一卷折角起毛的薄棉纸，抖开来平铺在两人之间的木凳上。纸面用细尖钢笔抄满船号、吨位和过磅印戳，右下角还沾着一点海港特有的煤灰油渍。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N009",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N010",
+      "text": "「前晚在多佛港抄的渡口货单副本。原册锁在港务署账柜里，这页是我赶在夜班书记官吹灯前誊下来的。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N010",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N011",
+      "text": "「福尔摩斯小姐连夜班书记官的灯油都算计进去了，真敬业呀。上头写着啥？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N011",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N011B",
+      "text": "「西堤灯房丢了两箱铅锭。账面报称连夜装上往汉堡的货轮，其实压根没出海峡。凌晨一点四十分，过磅秤重少了整整两箱的分量，卸货单上却盖了内河驳船的蓝印。那两箱货绕了个圈，转进了回伦敦的驳船。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N011B",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N011C",
+      "text": "「凌晨一点四十……多佛西堤那阵子刚退潮呢。把两箱死沉的铅锭挪进内河驳船，少说得四个壮劳力连扛带拽。港务署的夜班巡丁就睁着眼看他们搬？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N011C",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N012",
+      "text": "「巡丁账上记的是补修防波堤的石料压舱。签字用的蓝黑墨水，跟我从西堤灯房窗台上刮下来的印泥干得一样慢。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N012",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N013",
+      "text": "「铅锭又不是金条，绕这么大弯子运回伦敦，图什么呀？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N013",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N014",
+      "text": "「铅皮里头能夹东西。压舱免检，最稳当。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N014",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N015",
+      "text": "「接货的那家船行写在这里，泰晤士南岸萨瑟克区的布莱克本河运栈。早上七点开账房，我们趁迈克罗夫特的人没摸到南岸，先去翻他的进港水单。真等内务部的封条贴上去，里头夹的那页名字就永远见不着光了。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N015",
+      "type": "thought",
+      "next_node_id": "R2_S01_N016",
+      "text": "（布莱克本河运栈……我上个月替东区药行催一批石炭酸，似乎在南岸码头见过这家的黑漆招牌。好在朱迪丝人不在船上，她这会儿正缩在白教堂药房地窖的木箱后头呢。这事半个字也不能往外漏。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R2_S01_N016",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N017",
+      "text": "「等等。你刚听见布莱克本这个名字，右手食指往掌心缩了一下。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N017",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N018",
+      "text": "「大清早车厢里冻手嘛，隔着羊皮手套您也能瞧见？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N018",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N018B",
+      "text": "「别拿冷搪塞我。我问你另一件事。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N018B",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N019",
+      "text": "「您只管问，知无不言。当然啦，我一个东区卖药的，知道的也就那么点儿边角料。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N019",
+      "type": "action",
+      "next_node_id": "R2_S01_N020",
+      "text": "车轮轧过滑铁卢桥头的石缝，厢体晃了一下。夏洛蒂按住膝上的货单副本，抬起眼帘穿过薄雾般的昏光，直直盯住我的黑丝绒面纱。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N020",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N021",
+      "text": "「莫兰昨晚落了网，朱迪丝·莫里亚蒂却没上往汉堡的船。她压根没离境。她费劲把两箱铅锭转回伦敦南岸，说明人还窝在泰晤士河边。依你对那帮人的了解，她眼下最可能缩在伦敦哪一块？」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N021",
+      "type": "thought",
+      "next_node_id": "R2_S01_C1",
+      "text": "（糟糕，她真把朱迪丝留在伦敦这层意思摸透了。还好她没往白教堂老哈罗德的地窖里猜。我得把这口风挡得严实些，别让她顺藤摸瓜撞破我那扇暗门。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R2_S01_C1",
+      "type": "choice",
+      "prompt": "马车正驶过浓雾弥漫的泰晤士桥面。夏洛蒂隔着货单追问朱迪丝在伦敦的藏身去向，我该怎么避重就轻接招？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R2_S01_C1_A",
+          "text": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_deflect_west_end",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_A1",
+          "label": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。",
+          "source_text": "把她的视线往西区公使馆旁的闲置洋房引，顺着体面人的避难习惯敷衍过去。"
+        },
+        {
+          "choice_id": "R2_S01_C1_B",
+          "text": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_claim_mere_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_B1",
+          "label": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。",
+          "source_text": "推说自己只摸过南岸的药材回扣与船单，教授的行踪压根轮不到一个跑腿的操心。"
+        },
+        {
+          "choice_id": "R2_S01_C1_C",
+          "text": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c1_counter_tease_brother",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C1_C1",
+          "label": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。",
+          "source_text": "反将一军，嘲笑她连自家兄长都没全信，反倒来套一个东区丫头的空口话。"
+        }
+      ],
+      "choice_group": "R2_S01_C1"
+    },
+    {
+      "node_id": "R2_S01_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_A2",
+      "text": "「福尔摩斯小姐，您问错人啦。那种讲究喝伯爵茶的体面学者，哪会往泥巴堆里钻？要我说，西区公使馆后头那些常年拉窗帘的空宅子最安全，巡警连敲门都不敢大声呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_A3",
+      "text": "「西区巡警密度太高。她嫌吵。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_A4",
+      "text": "「哟，那我可猜不着啦。人精的心思哪有这么好摸，您要不直接问南岸那家船行掌柜？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N022",
+      "text": "「你话太滑了，梅格。等会别掉链子。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_B2",
+      "text": "「我一个倒腾药材的，哪配过问教授住哪间体面屋子呀。南岸船行那些账本上写的全是货号和回扣，人名儿连半个都没有。您问我，还不如问问岸边的雾散不散呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_B3",
+      "text": "「少装糊涂。你能摸清回扣，就摸得到人影。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_B4",
+      "text": "「那可难说了，我只管收钱跑腿，不管替您捉迷藏。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N022",
+      "text": "「行。账归账，人归人。我早晚找得出来。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_C2",
+      "text": "「哎哟，第欧根尼冷厅里头，阁下不是吹牛说内阁有筛子嘛？您连自家兄长都没全信，反倒来套我这么个东区丫头的空口话。要真知道教授躲哪儿，我干嘛大清早跟着您吹河风？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_C3",
+      "text": "「少提迈克罗夫特。他的筛子只筛体面人。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C1_C4",
+      "text": "「那就更对不上我了呀，我连鞋底都沾着东区泥呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N022",
+      "text": "「嘴挺硬。先过河再跟你算这笔。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N022",
+      "type": "action",
+      "next_node_id": "R2_S01_N023",
+      "text": "马车驶下桥坡，车厢外的雾气沉得发湿，夹着一股泰晤士河特有的咸腥与煤焦油味。夏洛蒂把多佛货单折整齐，塞回旧灰斗篷内袋，身子往前倾了倾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N023",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N024",
+      "text": "「刚才在白厅，算咱们临时甩开红带。下了这辆车，不能各撞各的，得把界线划死。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N024",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N025",
+      "text": "「哦？福尔摩斯小姐打算立规矩啦？说来听听，只要不克扣我的跑腿费就行。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N025",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N026",
+      "text": "「先说头一条，明面上的事全归我。去港务署调档、比渡口货单、盘问船行掌柜，连苏格兰场的通行证也由我出面递。你别乱露底，惊跑了官面上的人。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N026",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N027",
+      "text": "「听着倒挺省事。那第二条呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N027",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N028",
+      "text": "「见不得光的脏活归你。南岸私仓、码头上那帮黑道脚力、东区黑市药账，还有账上不署名的跑腿人，全由你去摸。我懒得跟那帮人绕弯子，你也比我熟路。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N028",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N029",
+      "text": "「明面归您，脏活归我。第三条我替您补上吧，互不越界，谁也别乱翻对方袖子里藏的那截旧账。真要踩过线，咱们当场散伙，各走各的独木桥。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N029",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N029B",
+      "text": "「成交。别把我的证人吓哑。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N029B",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N029B2",
+      "text": "「您也别叫苏格兰场堵我的暗门。对了，真要是遇上迈克罗夫特派人来南岸抢货单呢？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N029B2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N029B3",
+      "text": "「官差归我挡。黑手归你收拾。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N029B3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N029C",
+      "text": "「痛快！跟福尔摩斯小姐做买卖，总比看您兄长那张冷脸强多啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N029C",
+      "type": "action",
+      "next_node_id": "R2_S01_N029D",
+      "text": "车夫在顶棚轻轻叩了两下木板，马车慢了下来。窗外昏黄的雾气里渐渐浮出一排低矮黑漆木棚，河面驳船的桅杆斜插在灰白水汽中。前头那间挂着煤油风灯的矮屋，正是布莱克本河运栈的账房。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N029D",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2",
+      "text": "「到了。灯刚亮，账房先生还没收摊。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2",
+      "type": "choice",
+      "prompt": "四轮马车即将停稳在南岸驳船码头鹅卵石巷口，布莱克本河运栈的账房煤油灯就在前头。谁先下车踏进去？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R2_S01_C2_A",
+          "text": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_charlotte_front_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_A1",
+          "label": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。",
+          "source_text": "让夏洛蒂持名片正门先入，我绕去后巷木梯盯住账房后门和水闸。"
+        },
+        {
+          "choice_id": "R2_S01_C2_B",
+          "text": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_mc_counter_first",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_B1",
+          "label": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。",
+          "source_text": "由我借东区药行催货由头先敲柜台探口风，夏洛蒂留在马车暗影里盯进出伙计。"
+        },
+        {
+          "choice_id": "R2_S01_C2_C",
+          "text": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r2_s01_c2_staggered_entry",
+              "value": true
+            }
+          ],
+          "next_node_id": "R2_S01_C2_C1",
+          "label": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。",
+          "source_text": "两人前后错开三分钟各自进门，装作互不相识，免得掌柜一眼起疑。"
+        }
+      ],
+      "choice_group": "R2_S01_C2"
+    },
+    {
+      "node_id": "R2_S01_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_A2",
+      "text": "「规矩刚立完，就拿这间账房开张吧。您揣着贝克街的名片先从正门进去，把掌柜的视线钉死在柜台上。我绕去后巷木梯那边盯着，他要是想往水闸里丢残页，正好落我怀里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_A3",
+      "text": "「可以。后巷木板滑，别摔进河里。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N030",
+      "text": "「放心啦，我爬屋顶都比这稳。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_B2",
+      "text": "「您这身旧灰斗篷往南岸一杵，掌柜隔着半条街就把真账本塞进火炉啦。让我先去，就说替东区药行催石炭酸货单，先摸清哪位伙计夜里跑过驳船。您躲马车帘子后头看靴泥。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_B3",
+      "text": "「五分钟。见不到你出来，我就踹门。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N030",
+      "text": "「行呀，门板坏了别算我头上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_C2",
+      "text": "「干脆别一块露面啦。我先下车买份热面包在斜对面站着，过三分钟您再敲账房门。装作谁也不认谁，掌柜防备心一松，嘴里倒容易漏出点真货来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_C2_C3",
+      "text": "「聪明。别看我，也别替我接话。」",
+      "speaker_label": "夏洛蒂·福尔摩斯",
+      "speaker_id": "char_charlotte",
+      "speaker_name": "夏洛蒂·福尔摩斯",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "R2_S01_N030",
+      "text": "「晓得了，就当路人呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R2_S01_N030",
+      "type": "action",
+      "next_node_id": "R2_S01_N031",
+      "text": "马车在湿滑的鹅卵石上刹住。夏洛蒂扶了扶宽檐毡帽，拉紧旧灰斗篷领口，伸手搭上黄铜车门把手。我最后压正黑丝绒面纱女帽，隔着黑羊皮手套按紧腰侧暗袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R2_S01_N031",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "清晨七点十分，泰晤士南岸驳船码头的晨雾散开半尺。车门吱呀推开，冷湿的河风裹着煤焦油味灌了进来，布莱克本河运栈账房那盏煤油风灯隔着石板路晃动。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

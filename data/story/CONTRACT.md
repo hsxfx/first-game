@@ -2,6 +2,8 @@
 
 Runtime files for 《雾都暗蚀：绯烬共犯》 v2.2. Load `manifest.json` first.
 
+A scene is converted only when its release JSON `status` is `RELEASED`. The file `status` is the release gate. A missing `status`, or any other `status`, is listed in `gaps.json` and is not converted. When `status` is absent, `gaps.json` also records `qa_status` if the file has one.
+
 ## Files
 
 - `manifest.json` — entry scene, converted scene paths, location aliases
@@ -59,7 +61,7 @@ Use the script ids:
 - Whitechapel opening: `LOC_whitechapel_apothecary` (alias `whitechapel`)
 - 221B opening: `LOC_baker_street_221b` (alias `221b`)
 
-`LOC_baker_street_221b_night` and `LOC_BAKER_ST_221B` are different script ids. They are not the `221b` alias.
+`LOC_baker_street_221b_night` and `LOC_BAKER_ST_221B` are different script ids. They are not the `221b` alias. Route scenes keep the script location id as written, including lowercase ids such as `loc_whitechapel_apothecary_cellar`. Those ids are not the `whitechapel` alias.
 
 Some released scenes store `location_id` on the scene object instead of `meta`. `locations.json` still uses that script id. Those scenes are listed in `gaps.json`.
 
