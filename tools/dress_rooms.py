@@ -1312,6 +1312,26 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
     bed_y = y0 + 0.055
     add_box(scene, f"{name}_ash", (half_w * 1.45, 0.02, depth * 0.55), (cx, bed_y, mid_z), yaw, ash, extras)
     add_box(scene, f"{name}_coals", (half_w * 1.35, 0.04, depth * 0.48), (cx, bed_y + 0.02, mid_z + 0.01), yaw, coal, extras)
+    if name == "parlor_hearth":
+        # Ash, coal, and the thin firebox floor read as flat tan. Lay brick with courses that show.
+        def add_brick_floor(part, size, position):
+            arrays = box_arrays(*size, tile=0.22)
+            positions, normals = transform(arrays[0], arrays[1], position, yaw)
+            scene.add_mesh(part, positions, normals, arrays[2], arrays[3], brick, extras)
+
+        add_brick_floor(
+            f"{name}_hearth_floor",
+            (half_w * 1.72, 0.034, depth * 0.56),
+            (cx, bed_y + 0.026, mid_z),
+        )
+        # Front lip under the grate, kept below the grate and short of the stone surround.
+        lip_back = mid_z + depth * 0.27
+        lip_front = front - 0.012
+        add_brick_floor(
+            f"{name}_hearth_lip",
+            (half_w * 1.78, 0.006, lip_front - lip_back),
+            (cx, y0 + 0.033, (lip_back + lip_front) / 2.0),
+        )
     # Iron basket and andirons sit in front of the logs.
     add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
     for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
