@@ -4,13 +4,14 @@
   "source": {
     "order": "data/story/order.json",
     "links": "data/story/links.json",
+    "locations": "data/story/locations.json",
     "effects": "data/story/effects.json",
     "conditions": "data/story/conditions.json",
     "play_stops": "data/story/play_stops.json"
   },
   "rules": {
     "start": "Each volume and route walk starts at the first scene_order id.",
-    "links": "The walk follows links.json node, choice, and scene links.",
+    "links": "Inside a scene the walk follows links.json. When the scene ends it continues through the next pointer in order.json and locations.json, and through a scene_file link.",
     "flags": "Choosing an option applies that option's effects.json flag writes.",
     "conditions": "A flag condition is honored when that flag is set. fallback_visible keeps the option available when the flag is unset.",
     "stops": "The walk stops at play_stops.json missing scenes, unwritten flag reads it reaches, and group ends.",
@@ -21,15 +22,13 @@
       "group": "V01",
       "kind": "volume",
       "start_scene_id": "V01_S01",
-      "scenes_reached": 3,
-      "scenes_unreached": 23,
-      "stops_hit": 0,
+      "scenes_reached": 26,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
         "V01_S01",
         "V01_S02",
-        "V01_S03"
-      ],
-      "unreached_scene_ids": [
+        "V01_S03",
         "V01_S04",
         "V01_S05",
         "V01_S06",
@@ -54,20 +53,26 @@
         "V01_S25",
         "V01_S26"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "V01_S26",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "V02",
       "kind": "volume",
       "start_scene_id": "V02_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 35,
-      "stops_hit": 0,
+      "scenes_reached": 36,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "V02_S01"
-      ],
-      "unreached_scene_ids": [
+        "V02_S01",
         "V02_S02",
         "V02_S03",
         "V02_S04",
@@ -104,20 +109,26 @@
         "V02_S35",
         "V02_S36"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "V02_S36",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "V03",
       "kind": "volume",
       "start_scene_id": "V03_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 31,
-      "stops_hit": 0,
+      "scenes_reached": 32,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "V03_S01"
-      ],
-      "unreached_scene_ids": [
+        "V03_S01",
         "V03_S02",
         "V03_S03",
         "V03_S04",
@@ -150,20 +161,26 @@
         "V03_S35",
         "V03_S36"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "V03_S36",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "V04",
       "kind": "volume",
       "start_scene_id": "V04_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 27,
-      "stops_hit": 0,
+      "scenes_reached": 28,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "V04_S01"
-      ],
-      "unreached_scene_ids": [
+        "V04_S01",
         "V04_S02",
         "V04_S03",
         "V04_S04",
@@ -192,20 +209,26 @@
         "V04_S27",
         "V04_S28"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "V04_S28",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "V05",
       "kind": "volume",
       "start_scene_id": "V05_S03",
-      "scenes_reached": 1,
-      "scenes_unreached": 23,
-      "stops_hit": 0,
+      "scenes_reached": 24,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "V05_S03"
-      ],
-      "unreached_scene_ids": [
+        "V05_S03",
         "V05_S04",
         "V05_S05",
         "V05_S06",
@@ -230,20 +253,26 @@
         "V05_S29",
         "V05_S30"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "V05_S30",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "R1",
       "kind": "route",
       "start_scene_id": "R1_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 23,
-      "stops_hit": 0,
+      "scenes_reached": 24,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "R1_S01"
-      ],
-      "unreached_scene_ids": [
+        "R1_S01",
         "R1_S03",
         "R1_S04",
         "R1_S06",
@@ -268,20 +297,26 @@
         "R1_S37",
         "R1_S38"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "R1_S38",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "R2",
       "kind": "route",
       "start_scene_id": "R2_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 23,
-      "stops_hit": 0,
+      "scenes_reached": 24,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "R2_S01"
-      ],
-      "unreached_scene_ids": [
+        "R2_S01",
         "R2_S03",
         "R2_S04",
         "R2_S06",
@@ -306,20 +341,26 @@
         "R2_S37",
         "R2_S38"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "R2_S38",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "R3",
       "kind": "route",
       "start_scene_id": "R3_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 20,
-      "stops_hit": 0,
+      "scenes_reached": 21,
+      "scenes_unreached": 0,
+      "stops_hit": 4,
       "reached_scene_ids": [
-        "R3_S01"
-      ],
-      "unreached_scene_ids": [
+        "R3_S01",
         "R3_S03",
         "R3_S04",
         "R3_S06",
@@ -341,20 +382,44 @@
         "R3_S37",
         "R3_S38"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "unwritten_flag_read",
+          "scene_id": "R3_S09",
+          "flag_id": "r3_s08_fold_clue_found",
+          "choice_id": "c1_a"
+        },
+        {
+          "kind": "unwritten_flag_read",
+          "scene_id": "R3_S09",
+          "flag_id": "r3_s08_grey_wax_note",
+          "choice_id": "c1_b"
+        },
+        {
+          "kind": "unwritten_flag_read",
+          "scene_id": "R3_S10",
+          "flag_id": "r3_s09_hijack_confirmed",
+          "choice_id": "c1_a"
+        },
+        {
+          "kind": "group_end",
+          "scene_id": "R3_S38",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "R4",
       "kind": "route",
       "start_scene_id": "R4_S01",
-      "scenes_reached": 1,
-      "scenes_unreached": 18,
-      "stops_hit": 0,
+      "scenes_reached": 19,
+      "scenes_unreached": 0,
+      "stops_hit": 1,
       "reached_scene_ids": [
-        "R4_S01"
-      ],
-      "unreached_scene_ids": [
+        "R4_S01",
         "R4_S03",
         "R4_S04",
         "R4_S06",
@@ -374,20 +439,26 @@
         "R4_S37",
         "R4_S38"
       ],
-      "stops": [],
+      "unreached_scene_ids": [],
+      "stops": [
+        {
+          "kind": "group_end",
+          "scene_id": "R4_S38",
+          "flag_id": null,
+          "choice_id": null
+        }
+      ],
       "reached_outside_group": []
     },
     {
       "group": "R5",
       "kind": "route",
       "start_scene_id": "R5_S03",
-      "scenes_reached": 1,
-      "scenes_unreached": 19,
-      "stops_hit": 1,
+      "scenes_reached": 20,
+      "scenes_unreached": 0,
+      "stops_hit": 2,
       "reached_scene_ids": [
-        "R5_S03"
-      ],
-      "unreached_scene_ids": [
+        "R5_S03",
         "R5_S06",
         "R5_S07",
         "R5_S08",
@@ -408,10 +479,17 @@
         "R5_S37",
         "R5_S38"
       ],
+      "unreached_scene_ids": [],
       "stops": [
         {
           "kind": "missing_scene",
           "scene_id": "R5_S04",
+          "flag_id": null,
+          "choice_id": null
+        },
+        {
+          "kind": "group_end",
+          "scene_id": "R5_S38",
           "flag_id": null,
           "choice_id": null
         }
@@ -422,14 +500,12 @@
       "group": "R6",
       "kind": "route",
       "start_scene_id": "R6_S03",
-      "scenes_reached": 2,
-      "scenes_unreached": 20,
-      "stops_hit": 1,
+      "scenes_reached": 22,
+      "scenes_unreached": 0,
+      "stops_hit": 2,
       "reached_scene_ids": [
         "R6_S03",
-        "R6_S04"
-      ],
-      "unreached_scene_ids": [
+        "R6_S04",
         "R6_S06",
         "R6_S07",
         "R6_S08",
@@ -451,10 +527,17 @@
         "R6_S37",
         "R6_S38"
       ],
+      "unreached_scene_ids": [],
       "stops": [
         {
           "kind": "missing_scene",
           "scene_id": "R6_S05",
+          "flag_id": null,
+          "choice_id": null
+        },
+        {
+          "kind": "group_end",
+          "scene_id": "R6_S38",
           "flag_id": null,
           "choice_id": null
         }
@@ -464,8 +547,8 @@
   ],
   "counts": {
     "groups": 11,
-    "scenes_reached": 14,
-    "scenes_unreached": 262,
-    "stops_hit": 2
+    "scenes_reached": 276,
+    "scenes_unreached": 0,
+    "stops_hit": 16
   }
 }

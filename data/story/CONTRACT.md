@@ -23,7 +23,7 @@ The playable client reads these files in this order. Paths are under `data/story
 
 Run `python3 data/story/load_story.py`. It loads the files above in that order, opens each scene file named by `runtime.json`, and fails if a required file or scene is missing. It treats `R5_S04` and `R6_S05` as stops from `play_stops.json`. It does not print dialogue.
 
-Run `python3 data/story/walk_story.py`. Each volume and route starts at the first scene in `order.json`. The walk follows `links.json`, applies flag writes from `effects.json`, honors `conditions.json` when a flag is set, and stops at `play_stops.json`. It writes `walk_report.json` with scenes reached, scenes in `order.json` that the walk never reaches, and stops hit. It does not print dialogue.
+Run `python3 data/story/walk_story.py`. Each volume and route starts at the first scene in `order.json`. Inside a scene the walk follows `links.json`. When the scene ends it continues through the next pointer in `order.json` and `locations.json`, and through a `scene_file` link. It applies flag writes from `effects.json`, honors `conditions.json` when a flag is set, and stops at `play_stops.json`. It writes `walk_report.json` with scenes reached, scenes in `order.json` that the walk never reaches, and stops hit. It does not print dialogue.
 
 A volume scene is converted only when its release JSON `status` is `RELEASED`.
 

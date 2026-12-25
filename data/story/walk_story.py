@@ -2,8 +2,10 @@
 """Walk converted story links and write reachability counts.
 
 Starts at the first scene of each volume and route in order.json, follows
-links.json, applies flag writes from effects.json, honors conditions.json
-when a flag is set, and stops at play_stops.json. Does not print dialogue.
+links.json inside a scene, continues through order.json and locations.json
+next pointers and through a scene_file link when the scene ends, applies
+flag writes from effects.json, honors conditions.json when a flag is set,
+and stops at play_stops.json. Does not print dialogue.
 """
 
 from __future__ import annotations
@@ -162,11 +164,17 @@ def walk_group(
     group: dict,
     links_by_scene: dict,
     scene_next: dict,
+    location_next: dict,
+    order_next: dict,
+    scene_file_next: dict,
     choices_by_node: dict,
     conditions: dict,
     effects_by_choice: dict,
     stops: list[dict],
     written_flags: set[str],
+    relevant_flags: set[str],
+    relevant_items: set[str],
+    relevant_clues: set[str],
     converted: set[str],
 ) -> dict:
     scene_order = list(group.get("scene_order") or [])
@@ -220,9 +228,9 @@ def walk_group(
         state_key = (
             scene_id,
             node_id,
-            tuple(sorted(flags.items())),
-            tuple(sorted(items)),
-            tuple(sorted(clues)),
+            tuple(sorted((key, flags[key]) for key in relevant_flags if key in flags)),
+            tuple(sorted(item for item in items if item in relevant_items or item.removeprefix("item:") in relevant_items)),
+            tuple(sorted(clue for clue in clues if clue in relevant_clues or clue.removeprefix("clue:") in relevant_clues)),
         )
         if state_key in seen:
             continue
@@ -235,14 +243,49 @@ def walk_group(
 
         node_links = links_by_scene.get(scene_id, {}).get(node_id) or {}
         choice_rows = choices_by_node.get((scene_id, node_id)) or []
-        progressed = False
+
+        def end_scene(end_flags: dict, end_items: set[str], end_clues: set[str]) -> None:
+            continuations = []
+            for source in (
+                scene_next.get(scene_id),
+                location_next.get(scene_id),
+                order_next.get(scene_id),
+                scene_file_next.get(scene_id),
+            ):
+                if isinstance(source, str) and source not in continuations:
+                    continuations.append(source)
+            if not continuations:
+                if scene_id in group_ends:
+                    record_stop(group_ends[scene_id])
+                return
+            for nxt_scene in continuations:
+                if nxt_scene in missing_stops or nxt_scene not in converted:
+                    if nxt_scene in missing_stops:
+                        record_stop(missing_stops[nxt_scene])
+                    continue
+                queue.append((nxt_scene, entry_node_id(nxt_scene), end_flags, end_items, end_clues))
+
+        def follow_node(nxt: str, next_flags: dict, next_items: set[str], next_clues: set[str]) -> bool:
+            dest_scene = scene_of_node(nxt)
+            if dest_scene and dest_scene != scene_id:
+                if dest_scene in missing_stops or dest_scene not in converted:
+                    if dest_scene in missing_stops:
+                        record_stop(missing_stops[dest_scene])
+                else:
+                    queue.append((dest_scene, nxt, next_flags, next_items, next_clues))
+                return False
+            queue.append((scene_id, nxt, next_flags, next_items, next_clues))
+            return True
 
         if choice_rows:
+            stayed = False
+            allowed = False
             for choice in choice_rows:
                 choice_id = choice.get("choice_id")
                 condition = conditions.get((scene_id, node_id, choice_id))
                 if not condition_allows(condition, flags, items, clues, written_flags):
                     continue
+                allowed = True
                 next_flags = dict(flags)
                 next_items = set(items)
                 next_clues = set(clues)
@@ -253,42 +296,24 @@ def walk_group(
                     next_clues,
                 )
                 nxt = choice.get("next_node_id")
-                if not isinstance(nxt, str):
-                    continue
-                progressed = True
-                dest_scene = scene_of_node(nxt)
-                if dest_scene and dest_scene != scene_id:
-                    if dest_scene in missing_stops or dest_scene not in converted:
-                        if dest_scene in missing_stops:
-                            record_stop(missing_stops[dest_scene])
-                        continue
-                    queue.append((dest_scene, nxt, next_flags, next_items, next_clues))
+                if isinstance(nxt, str) and follow_node(nxt, next_flags, next_items, next_clues):
+                    stayed = True
                 else:
-                    queue.append((scene_id, nxt, next_flags, next_items, next_clues))
+                    end_scene(next_flags, next_items, next_clues)
+            if not allowed:
+                end_scene(flags, items, clues)
+            elif not stayed:
+                pass
         else:
             nxt = node_links.get("next_node_id")
-            if isinstance(nxt, str):
-                progressed = True
-                dest_scene = scene_of_node(nxt)
-                if dest_scene and dest_scene != scene_id:
-                    if dest_scene in missing_stops or dest_scene not in converted:
-                        if dest_scene in missing_stops:
-                            record_stop(missing_stops[dest_scene])
-                    else:
-                        queue.append((dest_scene, nxt, flags, items, clues))
-                else:
-                    queue.append((scene_id, nxt, flags, items, clues))
-
-        if not progressed:
-            nxt_scene = scene_next.get(scene_id)
-            if isinstance(nxt_scene, str):
-                if nxt_scene in missing_stops or nxt_scene not in converted:
-                    if nxt_scene in missing_stops:
-                        record_stop(missing_stops[nxt_scene])
-                else:
-                    queue.append((nxt_scene, entry_node_id(nxt_scene), flags, items, clues))
-            elif scene_id in group_ends:
-                record_stop(group_ends[scene_id])
+            if isinstance(nxt, str) and follow_node(nxt, flags, items, clues):
+                pass
+            else:
+                if isinstance(nxt, str):
+                    dest_scene = scene_of_node(nxt)
+                    if dest_scene in missing_stops:
+                        record_stop(missing_stops[dest_scene])
+                end_scene(flags, items, clues)
 
     ordered = set(scene_order)
     reached_in_group = [scene_id for scene_id in scene_order if scene_id in reached]
@@ -310,11 +335,29 @@ def walk_group(
 
 def main() -> int:
     order = load_json(STORY / "order.json")
+    locations = load_json(STORY / "locations.json")
     links_doc = load_json(STORY / "links.json")
     effects_doc = load_json(STORY / "effects.json")
     conditions_doc = load_json(STORY / "conditions.json")
     play_stops = load_json(STORY / "play_stops.json")
     runtime = load_json(STORY / "runtime.json")
+
+    location_next = {}
+    for row in locations.get("scenes") or []:
+        if isinstance(row.get("next_scene_id"), str):
+            location_next[row["scene_id"]] = row["next_scene_id"]
+
+    order_next = {}
+    scene_file_next = {}
+    for bucket in (order.get("volumes") or {}, order.get("routes") or {}):
+        for group in bucket.values():
+            for link in group.get("links") or []:
+                src = link.get("from")
+                dest = link.get("to")
+                if isinstance(src, str) and isinstance(dest, str):
+                    order_next[src] = dest
+                    if link.get("basis") == "scene_file":
+                        scene_file_next[src] = dest
 
     converted = {row["scene_id"] for row in runtime.get("scenes") or []}
     stops = list(play_stops.get("stops") or [])
@@ -344,6 +387,32 @@ def main() -> int:
             if isinstance(flag_id, str) and flag_id:
                 written_flags.add(canon_flag_id(flag_id))
 
+    relevant_flags: set[str] = set()
+    relevant_items: set[str] = set()
+    relevant_clues: set[str] = set()
+    skip = {"flag", "all", "location", "has_item", "has_clue", "fallback_visible"}
+    for condition in conditions.values():
+        if not isinstance(condition, dict):
+            continue
+        if isinstance(condition.get("flag"), str):
+            relevant_flags.add(canon_flag_id(condition["flag"]))
+        for clause in condition.get("all") or []:
+            if isinstance(clause, dict) and isinstance(clause.get("flag"), str):
+                relevant_flags.add(canon_flag_id(clause["flag"]))
+        if isinstance(condition.get("has_item"), str):
+            relevant_items.add(condition["has_item"])
+            relevant_items.add(condition["has_item"].removeprefix("item:"))
+        if isinstance(condition.get("has_clue"), str):
+            relevant_clues.add(condition["has_clue"])
+            relevant_clues.add(condition["has_clue"].removeprefix("clue:"))
+        for key, value in condition.items():
+            if key in skip:
+                continue
+            if isinstance(value, str) and value.startswith(">="):
+                continue
+            if key in written_flags:
+                relevant_flags.add(canon_flag_id(key))
+
     groups = []
     for group_id, kind, group in group_rows(order):
         groups.append(
@@ -353,11 +422,17 @@ def main() -> int:
                 group,
                 links_by_scene,
                 scene_next,
+                location_next,
+                order_next,
+                scene_file_next,
                 choices_by_node,
                 conditions,
                 effects_by_choice,
                 stops,
                 written_flags,
+                relevant_flags,
+                relevant_items,
+                relevant_clues,
                 converted,
             )
         )
@@ -368,13 +443,14 @@ def main() -> int:
         "source": {
             "order": "data/story/order.json",
             "links": "data/story/links.json",
+            "locations": "data/story/locations.json",
             "effects": "data/story/effects.json",
             "conditions": "data/story/conditions.json",
             "play_stops": "data/story/play_stops.json",
         },
         "rules": {
             "start": "Each volume and route walk starts at the first scene_order id.",
-            "links": "The walk follows links.json node, choice, and scene links.",
+            "links": "Inside a scene the walk follows links.json. When the scene ends it continues through the next pointer in order.json and locations.json, and through a scene_file link.",
             "flags": "Choosing an option applies that option's effects.json flag writes.",
             "conditions": "A flag condition is honored when that flag is set. fallback_visible keeps the option available when the flag is unset.",
             "stops": "The walk stops at play_stops.json missing scenes, unwritten flag reads it reaches, and group ends.",
