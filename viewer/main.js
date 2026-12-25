@@ -95,17 +95,17 @@ function applyRoomLights(mapScene, night, dressed, mapUrl) {
       fill.intensity = night ? 0.18 : 0.32;
       fill.color.set(0xd8ddd8);
       attachMapLights(mapScene, night, true);
-      const lamp = new THREE.PointLight(0xffb15a, night ? 0.36 : 0.48, 4.2, 2);
-      lamp.position.set(0.36, 1.14, 0.38);
+      const lamp = new THREE.PointLight(0xffb15a, night ? 0.28 : 0.36, 3.4, 2);
+      lamp.position.set(0.16, 1.32, 0.50);
       mapScene.add(lamp);
       const windowLight = new THREE.PointLight(0xd5dee0, night ? 0.28 : 0.42, 4.0, 2);
       windowLight.position.set(-2.42, 1.74, -0.60);
       mapScene.add(windowLight);
-      const stoveLight = new THREE.PointLight(0xff6a28, night ? 0.18 : 0.28, 1.35, 2);
-      stoveLight.position.set(-2.22, 0.46, -1.78);
+      const stoveLight = new THREE.PointLight(0xff6a28, night ? 0.08 : 0.10, 0.48, 2);
+      stoveLight.position.set(-2.22, 0.46, -1.74);
       mapScene.add(stoveLight);
-      const stoveBody = new THREE.PointLight(0xd8c8b4, night ? 0.16 : 0.28, 1.8, 2);
-      stoveBody.position.set(-1.72, 0.92, -1.55);
+      const stoveBody = new THREE.PointLight(0xc5ced2, night ? 0.22 : 0.34, 2.2, 2);
+      stoveBody.position.set(-1.58, 1.02, -1.38);
       mapScene.add(stoveBody);
       const leftShelf = new THREE.PointLight(0xf0d0a4, night ? 0.56 : 0.92, 3.6, 2);
       leftShelf.position.set(-2.05, 1.78, 1.32);
@@ -134,8 +134,8 @@ function applyRoomLights(mapScene, night, dressed, mapUrl) {
       const northWall = new THREE.PointLight(0xe0d4c4, night ? 0.18 : 0.32, 3.4, 2);
       northWall.position.set(0.10, 1.70, 1.70);
       mapScene.add(northWall);
-      const mortarLight = new THREE.PointLight(0xffd2a0, night ? 0.16 : 0.28, 1.2, 2);
-      mortarLight.position.set(0.40, 1.18, 0.28);
+      const mortarLight = new THREE.PointLight(0xffd2a0, night ? 0.04 : 0.06, 0.7, 2);
+      mortarLight.position.set(0.76, 1.18, 0.30);
       mapScene.add(mortarLight);
       return;
     }

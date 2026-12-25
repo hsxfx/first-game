@@ -75,8 +75,8 @@ def soot_iron() -> np.ndarray:
     rng = np.random.default_rng(5)
     h = w = 768
     n = 0.45 * _noise(h, w, 70, rng) + 0.35 * _noise(h, w, 18, rng) + 0.20 * _noise(h, w, 5, rng)
-    base = 58 + 26 * n
-    rgb = np.dstack((base * 0.96, base * 0.97, base * 1.02))
+    base = 36 + 18 * n
+    rgb = np.dstack((base * 0.94, base * 0.96, base * 1.04))
     scratch = _noise(h, w, 3, rng)
     rgb += ((scratch > 0.82) * 10)[..., None]
     pit = _noise(h, w, 9, rng)
@@ -99,9 +99,9 @@ def fogged_glass() -> np.ndarray:
     mist = 0.34 * _noise(h, w, 92, rng) + 0.36 * _noise(h, w, 26, rng) + 0.30 * _noise(h, w, 8, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
     # Uneven fogged glass: cloudy milk over a cooler grey, bright enough to read as the window.
-    rgb[..., 0] = 142 + 70 * mist
-    rgb[..., 1] = 146 + 68 * mist
-    rgb[..., 2] = 148 + 64 * mist
+    rgb[..., 0] = 118 + 62 * mist
+    rgb[..., 1] = 124 + 60 * mist
+    rgb[..., 2] = 128 + 58 * mist
     yy, xx = np.mgrid[0:h, 0:w]
     for _ in range(240):
         cx, cy = rng.integers(12, w - 12), rng.integers(12, h - 12)
@@ -156,9 +156,9 @@ def aged_paper(seed: int, lines: int = 16) -> np.ndarray:
     rgb *= (0.78 + 0.22 * np.clip(edge / 26.0, 0, 1))[..., None]
     blot = _noise(h, w, 90, rng)
     rgb -= ((blot > 0.78) * 18)[..., None]
-    ink = np.array([42, 30, 20], dtype=np.float32)
-    _stroke(rgb, 54, 58, w - 78, 56, ink, 3.2)
-    _stroke(rgb, 54, 70, w - 140, 71, ink * 0.85, 1.6)
+    ink = np.array([28, 18, 12], dtype=np.float32)
+    _stroke(rgb, 54, 58, w - 78, 56, ink, 4.0)
+    _stroke(rgb, 54, 70, w - 140, 71, ink * 0.9, 2.2)
     for i in range(lines):
         y = 102 + i * ((h - 150) / max(1, lines - 1))
         x = 52 + rng.integers(0, 16)
@@ -172,8 +172,8 @@ def aged_paper(seed: int, lines: int = 16) -> np.ndarray:
                 mid = (x + x1) / 2
                 amp = rng.uniform(3.2, 8.4)
                 rise = rng.choice((-1.0, 1.0))
-                _stroke(rgb, x, y + rng.uniform(-1.0, 1.0), mid, y + rise * amp, ink * rng.uniform(0.82, 1.05), 1.35)
-                _stroke(rgb, mid, y + rise * amp, x1, y + rng.uniform(-1.2, 1.6), ink * rng.uniform(0.82, 1.05), 1.45)
+                _stroke(rgb, x, y + rng.uniform(-1.0, 1.0), mid, y + rise * amp, ink * rng.uniform(0.82, 1.05), 1.9)
+                _stroke(rgb, mid, y + rise * amp, x1, y + rng.uniform(-1.2, 1.6), ink * rng.uniform(0.82, 1.05), 2.0)
                 if rng.random() > 0.62:
                     _stroke(rgb, mid, y, mid + 1.5, y + rng.uniform(5, 12), ink, 1.15)
                 x = x1 + float(rng.integers(1, 4))
@@ -246,49 +246,52 @@ def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
     rgba[8:46, cx - 22 : cx + 22] = (112, 84, 44, 255)
     rgba[40:78, cx - 12 : cx + 12] = (86, 62, 34, 255)
     rgba[28:40, cx - 28 : cx + 28] = (96, 70, 38, 255)
-    stems = 22 if not seed_heads else 17
+    stems = 28 if not seed_heads else 22
     for i in range(stems):
-        spread = (i - (stems - 1) / 2) * rng.uniform(16.0, 24.0)
-        x = cx + spread * 0.55 + rng.normal(0, 8)
-        length = rng.uniform(520, 860)
-        lean = spread * 0.62 + rng.uniform(-16, 16)
+        spread = (i - (stems - 1) / 2) * rng.uniform(12.0, 18.0)
+        x = cx + spread * 0.48 + rng.normal(0, 6)
+        length = rng.uniform(560, 880)
+        lean = spread * 0.55 + rng.uniform(-12, 12)
         steps = int(length)
         for s in range(steps):
             t = s / steps
-            px = int(x + math.sin(t * 2.4 + i) * 9 + lean * t)
+            px = int(x + math.sin(t * 2.4 + i) * 8 + lean * t)
             py = int(62 + s)
             if 0 <= px < w - 2 and 0 <= py < h:
-                tone = 92 + int(28 * t)
-                rgba[py, px : px + 2] = (tone, tone - 22, 48, 255)
-        leaves = 16 if not seed_heads else 8
+                tone = 78 + int(22 * t)
+                rgba[py, px : px + 2] = (tone - 8, tone + 6, 42, 255)
+        leaves = 22 if not seed_heads else 12
         for k in range(leaves):
-            t = 0.10 + 0.84 * (k / max(1, leaves - 1)) + rng.uniform(-0.03, 0.03)
-            px = x + math.sin(t * 2.4 + i) * 9 + lean * t
+            t = 0.08 + 0.86 * (k / max(1, leaves - 1)) + rng.uniform(-0.03, 0.03)
+            px = x + math.sin(t * 2.4 + i) * 8 + lean * t
             py = 62 + t * length
             side = -1 if k % 2 == 0 else 1
-            angle = 96 + side * rng.uniform(22, 64) + lean * 0.15
+            angle = 96 + side * rng.uniform(18, 58) + lean * 0.15
             if seed_heads:
-                if k < 4:
-                    dried = (int(rng.integers(132, 162)), int(rng.integers(114, 140)), int(rng.integers(68, 90)))
-                    _stamp_leaf(rgba, px, py, rng.uniform(30, 54), rng.uniform(8, 15), angle, dried, rng)
-                for b in range(16):
-                    bx = int(px + rng.normal(0, 8))
-                    by = int(py + 12 + rng.normal(0, 10))
+                dried = (
+                    int(rng.integers(86, 118)),
+                    int(rng.integers(92, 124)),
+                    int(rng.integers(42, 64)),
+                )
+                _stamp_leaf(rgba, px, py, rng.uniform(36, 68), rng.uniform(10, 18), angle, dried, rng)
+                for b in range(22):
+                    bx = int(px + rng.normal(0, 10))
+                    by = int(py + 8 + rng.normal(0, 12))
                     if 1 <= bx < w - 3 and 1 <= by < h - 3:
-                        col = (148 + int(rng.integers(0, 24)), 128 + int(rng.integers(0, 18)), 68, 255)
+                        col = (118 + int(rng.integers(0, 22)), 108 + int(rng.integers(0, 16)), 52, 255)
                         rgba[by : by + 3, bx : bx + 3] = col
             else:
                 dried = (
-                    int(rng.integers(108, 142)),
-                    int(rng.integers(92, 122)),
-                    int(rng.integers(48, 72)),
+                    int(rng.integers(72, 112)),
+                    int(rng.integers(86, 124)),
+                    int(rng.integers(38, 62)),
                 )
                 _stamp_leaf(
                     rgba,
                     px,
                     py,
-                    rng.uniform(48, 98),
-                    rng.uniform(14, 28),
+                    rng.uniform(52, 108),
+                    rng.uniform(16, 32),
                     angle,
                     dried,
                     rng,
