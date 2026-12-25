@@ -549,8 +549,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
-    mats["hearth_log"] = scene.material_pbr("hearth_log", (0.78, 0.62, 0.46), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.06, 0.03, 0.012), emissive_texture=bark[0], double_sided=True)
-    mats["hearth_log_end"] = scene.material_pbr("hearth_log_end", (1.18, 0.98, 0.70), texture=wood[0], normal=wood[1], roughness=0.7, emissive=(0.05, 0.025, 0.01), emissive_texture=wood[0], double_sided=True)
+    mats["hearth_log"] = scene.material_pbr("hearth_log", (0.92, 0.74, 0.54), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.10, 0.05, 0.02), emissive_texture=bark[0], double_sided=True)
+    # Pale cut wood, without the plank grain that made the ends read as boards.
+    mats["hearth_log_end"] = scene.material_pbr("hearth_log_end", (0.90, 0.76, 0.54), roughness=0.72, emissive=(0.08, 0.05, 0.025), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -1568,12 +1569,12 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
     for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
         block(f"shop_hearth_bar_{i}", (0.014, 0.10, 0.014), (cx + dx, 0.20, front - 0.05), metal, 1.2)
 
-    # Thick round logs, set so the cut ends face the shop.
+    # Separate round logs, crossed in the firebox, with the cut ends toward the shop.
     logs = (
-        ("shop_hearth_log_0", 0.090, 0.74, (cx - 0.02, 0.26, mid_z - 0.05), 68.0, 88.0),
-        ("shop_hearth_log_1", 0.082, 0.62, (cx + 0.04, 0.38, mid_z - 0.01), 112.0, 84.0),
-        ("shop_hearth_log_2", 0.074, 0.50, (cx - 0.06, 0.36, mid_z + 0.04), 18.0, 86.0),
-        ("shop_hearth_log_3", 0.068, 0.42, (cx + 0.12, 0.34, mid_z + 0.02), -16.0, 82.0),
+        ("shop_hearth_log_0", 0.070, 0.68, (cx - 0.01, 0.25, mid_z - 0.03), 94.0, 90.0),
+        ("shop_hearth_log_1", 0.062, 0.40, (cx - 0.10, 0.37, mid_z + 0.01), 6.0, 88.0),
+        ("shop_hearth_log_2", 0.058, 0.38, (cx + 0.11, 0.36, mid_z + 0.00), -12.0, 86.0),
+        ("shop_hearth_log_3", 0.054, 0.56, (cx + 0.01, 0.47, mid_z - 0.02), 62.0, 82.0),
     )
     for name, radius, length, position, yaw, pitch in logs:
         add_round_log(scene, name, radius, length, position, bark, wood, extras, yaw, pitch)
