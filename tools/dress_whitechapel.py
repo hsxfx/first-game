@@ -17,12 +17,34 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
-# Counter work surface. Harold stands behind it; Meg's counter stand stays in front.
-COUNTER = {"x": 0.72, "z": 0.58, "w": 3.15, "d": 0.62, "top": 0.93}
-LAMP_POS = (0.18, COUNTER["top"], 0.52)
-STOVE = {"x": -2.22, "z": -2.08, "yaw": 0.0}
+ART = ROOT / "assets" / "original" / "whitechapel"
+SCALES = ROOT / "assets" / "third_party" / "3dassets" / "witch_cottage_apothecary" / "brass_scales" / "brass_scales.glb"
+CHEM = ROOT / "assets" / "third_party" / "polyhaven" / "models" / "chemistry_set"
+LAMP = ROOT / "assets" / "third_party" / "polyhaven" / "models" / "vintage_oil_lamp"
 
-_MESH_CACHE: dict[tuple, dict] = {}
+CHEM_BOTTLES = (
+    ("chemistry_set_bottle_dark_c", "chemistry_set_bottle_dark_c_lid", "chemistry_set_bottle_label_c", 2.05),
+    ("chemistry_set_bottle_dark_d", "chemistry_set_bottle_dark_d_cork", "chemistry_set_bottle_label_d", 2.00),
+    ("chemistry_set_bottle_dark_a", "chemistry_set_bottle_dark_a_lid", "chemistry_set_bottle_label_a", 2.15),
+    ("chemistry_set_bottle_dark_b", "chemistry_set_bottle_dark_b_cork", "chemistry_set_bottle_label_b", 2.20),
+    ("chemistry_set_bottle_clear_c", "chemistry_set_bottle_clear_c_lid", "chemistry_set_bottle_label_e", 2.05),
+    ("chemistry_set_bottle_clear_d", "chemistry_set_bottle_clear_d_cork", "chemistry_set_bottle_label_f", 2.00),
+    ("chemistry_set_bottle_clear_b", "chemistry_set_bottle_clear_b_cork", "chemistry_set_bottle_label_g", 2.10),
+)
+WINE = MODELS / "wine_bottles_01"
+WINE_BOTTLES = (
+    "wine_bottles_01_bordeaux",
+    "wine_bottles_01_alsace",
+    "wine_bottles_01_burgundy",
+    "wine_bottles_01_champagne",
+)
+STOCK = None
+
+COUNTER = {"x": 0.72, "z": 0.58, "w": 3.15, "d": 0.62, "top": 0.93}
+LAMP_POS = (0.18, COUNTER["top"], 0.48)
+SCALE_POS = (0.62, COUNTER["top"], 0.50)
+STOVE = {"x": -2.22, "z": -2.08}
+WINDOW = {"x": -3.14, "y": 1.78, "z": -0.60, "h": 1.08, "w": 1.26}
 
 
 def add_apothecary_materials(scene, mats: dict) -> None:
@@ -30,49 +52,165 @@ def add_apothecary_materials(scene, mats: dict) -> None:
         base = TEX / folder
         return scene.texture(base / "diff.jpg"), scene.texture(base / "nor.jpg"), scene.texture(base / "rough.jpg")
 
-    plaster = maps("grey_plaster_02")
+    plaster = maps("worn_mossy_plasterwall")
     worn = maps("wood_table_worn")
+    leaves = maps("dry_decay_leaves")
+    iron = maps("metal_plate")
     mats["stained_plaster"] = scene.material_pbr(
         "stained_plaster", (0.62, 0.64, 0.58), texture=plaster[0], normal=plaster[1], rough_tex=plaster[2], roughness=1, double_sided=True
     )
     mats["worn_floor"] = scene.material_pbr(
-        "worn_floor", (0.58, 0.54, 0.46), texture=mats_floor_diff(scene), normal=mats_floor_nor(scene), roughness=0.95, double_sided=True
+        "worn_floor",
+        (0.88, 0.80, 0.66),
+        texture=scene.texture(TEX / "dark_wooden_planks" / "diff.jpg"),
+        normal=scene.texture(TEX / "dark_wooden_planks" / "nor.jpg"),
+        roughness=0.94,
+        double_sided=True,
     )
     mats["beam_wood"] = scene.material_pbr(
-        "beam_wood", (0.36, 0.28, 0.20), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=1, double_sided=True
+        "beam_wood", (0.42, 0.30, 0.20), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=1, double_sided=True
     )
     mats["shop_wood"] = scene.material_pbr(
-        "shop_wood", (0.62, 0.48, 0.34), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=0.92, double_sided=True
+        "shop_wood", (0.46, 0.32, 0.20), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=0.88, double_sided=True
     )
     mats["counter_top"] = scene.material_pbr(
-        "counter_top", (0.86, 0.72, 0.52), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=0.78, double_sided=True
+        "counter_top", (0.58, 0.44, 0.30), texture=worn[0], normal=worn[1], rough_tex=worn[2], roughness=0.78, double_sided=True
     )
-    mats["cast_iron"] = scene.material_pbr("cast_iron", (0.028, 0.028, 0.030), metallic=0.08, roughness=0.86, double_sided=True)
-    mats["fog_glass"] = scene.material_pbr("fog_glass", (0.36, 0.38, 0.38), metallic=0.0, roughness=0.96, alpha=1.0)
-    mats["fog_blank"] = scene.material_pbr("fog_blank", (0.34, 0.36, 0.37), roughness=1, emissive=(0.012, 0.013, 0.014), double_sided=True)
-    mats["lead_came"] = scene.material_pbr("lead_came", (0.10, 0.10, 0.11), metallic=0.25, roughness=0.62, double_sided=True)
-    mats["dried_leaf"] = scene.material_pbr("dried_leaf", (0.18, 0.20, 0.10), roughness=0.95, double_sided=True)
-    mats["dried_seed"] = scene.material_pbr("dried_seed", (0.28, 0.24, 0.14), roughness=0.92, double_sided=True)
-    mats["aged_paper"] = scene.material_pbr("aged_paper", (0.58, 0.53, 0.42), roughness=0.9, double_sided=True)
-    mats["curtain"] = scene.material_pbr("curtain", (0.24, 0.18, 0.14), roughness=0.95, double_sided=True)
-    mats["stove_fire"] = scene.material_pbr("stove_fire", (0.72, 0.26, 0.05), roughness=0.55, emissive=(0.42, 0.12, 0.02), double_sided=True)
-    mats["herb_scrap"] = scene.material_pbr("herb_scrap", (0.24, 0.26, 0.12), roughness=0.94, double_sided=True)
-    mats["stone_mortar"] = scene.material_pbr("stone_mortar", (0.62, 0.60, 0.54), roughness=0.78, double_sided=True)
+    mats["cast_iron"] = scene.material_pbr(
+        "cast_iron",
+        (0.22, 0.22, 0.23),
+        texture=scene.texture(ART / "soot_iron.jpg"),
+        metallic=0.46,
+        roughness=0.70,
+        double_sided=True,
+    )
+    mats["apothecary_brass"] = scene.material_pbr(
+        "apothecary_brass",
+        (0.78, 0.58, 0.24),
+        texture=scene.texture(ART / "worn_brass.jpg"),
+        metallic=0.74,
+        roughness=0.32,
+        emissive=(0.03, 0.018, 0.006),
+        double_sided=True,
+    )
+    mats["mortar_brass"] = scene.material_pbr(
+        "mortar_brass",
+        (0.70, 0.50, 0.20),
+        texture=scene.texture(ART / "worn_brass.jpg"),
+        metallic=0.62,
+        roughness=0.34,
+        emissive=(0.06, 0.035, 0.010),
+        double_sided=True,
+    )
+    mats["mortar_inside"] = scene.material_pbr(
+        "mortar_inside",
+        (0.28, 0.20, 0.08),
+        metallic=0.70,
+        roughness=0.38,
+        emissive=(0.03, 0.018, 0.006),
+        double_sided=True,
+    )
+    mats["fog_glass"] = scene.material_pbr(
+        "fog_glass",
+        (0.90, 0.93, 0.96),
+        texture=scene.texture(ART / "fogged_glass.jpg"),
+        metallic=0.08,
+        roughness=0.32,
+        emissive=(0.010, 0.012, 0.014),
+        double_sided=True,
+    )
+    mats["fog_glass_b"] = scene.material_pbr(
+        "fog_glass_b",
+        (0.82, 0.86, 0.90),
+        texture=scene.texture(ART / "fogged_glass.jpg"),
+        metallic=0.10,
+        roughness=0.28,
+        emissive=(0.008, 0.010, 0.013),
+        double_sided=True,
+    )
+    mats["fog_glass_c"] = scene.material_pbr(
+        "fog_glass_c",
+        (0.96, 0.95, 0.92),
+        texture=scene.texture(ART / "fogged_glass.jpg"),
+        metallic=0.06,
+        roughness=0.38,
+        emissive=(0.012, 0.013, 0.014),
+        double_sided=True,
+    )
+    mats["fog_blank"] = scene.material_pbr(
+        "fog_blank", (0.62, 0.64, 0.66), texture=scene.texture(ART / "fog_pane.jpg"), roughness=1, emissive=(0.040, 0.042, 0.046), double_sided=True
+    )
+    mats["lead_came"] = scene.material_pbr("lead_came", (0.07, 0.068, 0.064), metallic=0.62, roughness=0.42, double_sided=True)
+    mats["aged_paper"] = scene.material_pbr(
+        "aged_paper", (0.98, 0.94, 0.84), texture=scene.texture(ART / "aged_paper.jpg"), roughness=0.88, double_sided=True
+    )
+    mats["wall_paper_a"] = scene.material_pbr(
+        "wall_paper_a", (1, 1, 1), texture=scene.texture(ART / "wall_paper_a.jpg"), roughness=0.88, double_sided=True
+    )
+    mats["wall_paper_b"] = scene.material_pbr(
+        "wall_paper_b", (1, 1, 1), texture=scene.texture(ART / "wall_paper_b.jpg"), roughness=0.88, double_sided=True
+    )
+    mats["wall_paper_c"] = scene.material_pbr(
+        "wall_paper_c", (1, 1, 1), texture=scene.texture(ART / "wall_paper_c.jpg"), roughness=0.88, double_sided=True
+    )
+    mats["curtain"] = scene.material_pbr(
+        "curtain",
+        (0.34, 0.26, 0.18),
+        texture=scene.texture(TEX / "brown_leather" / "diff.jpg"),
+        normal=scene.texture(TEX / "brown_leather" / "nor.jpg"),
+        roughness=0.94,
+        double_sided=True,
+    )
+    mats["stove_fire"] = scene.material_pbr("stove_fire", (0.72, 0.24, 0.05), roughness=0.42, emissive=(0.55, 0.16, 0.03), double_sided=True)
+    mats["lamp_flame"] = scene.material_pbr("lamp_flame", (0.98, 0.72, 0.22), roughness=0.40, emissive=(0.42, 0.22, 0.04), double_sided=True)
+    mats["chimney_glass"] = scene.material_pbr(
+        "chimney_glass", (0.78, 0.82, 0.74), metallic=0.08, roughness=0.05, alpha=0.22, emissive=(0.03, 0.022, 0.008), double_sided=True
+    )
+    scene.materials[mats["chimney_glass"]]["doubleSided"] = False
+    mats["stone_mortar"] = scene.material_pbr("stone_mortar", (0.72, 0.70, 0.64), roughness=0.78, double_sided=True)
+    mats["book_red"] = scene.material_pbr(
+        "book_red", (0.52, 0.18, 0.13), texture=scene.texture(TEX / "brown_leather" / "diff.jpg"), roughness=0.68, double_sided=True
+    )
+    mats["page_block"] = scene.material_pbr("page_block", (0.80, 0.74, 0.60), roughness=0.86, double_sided=True)
+    mats["amber_glass"] = scene.material_pbr("amber_glass", (0.46, 0.22, 0.06), metallic=0.08, roughness=0.16, emissive=(0.03, 0.012, 0.003))
+    mats["amber_fill"] = scene.material_pbr("amber_fill", (0.36, 0.14, 0.04), roughness=0.42, emissive=(0.018, 0.007, 0.002), double_sided=True)
+    mats["clear_glass"] = scene.material_pbr("clear_glass", (0.62, 0.66, 0.60), metallic=0.06, roughness=0.14, emissive=(0.02, 0.022, 0.02))
+    mats["blue_glass"] = scene.material_pbr("blue_glass", (0.28, 0.46, 0.42), metallic=0.06, roughness=0.14, emissive=(0.016, 0.028, 0.026))
+    mats["brown_glass"] = scene.material_pbr("brown_glass", (0.28, 0.12, 0.05), metallic=0.06, roughness=0.16, emissive=(0.022, 0.01, 0.004))
+    mats["cork"] = scene.material_pbr("cork", (0.54, 0.40, 0.22), roughness=0.9, double_sided=True)
+    mats["bottle_label"] = scene.material_pbr(
+        "bottle_label", (0.86, 0.78, 0.60), texture=scene.texture(ART / "bottle_label.jpg"), roughness=0.86, double_sided=True
+    )
+    mats["dull_tin"] = scene.material_pbr("dull_tin", (0.42, 0.40, 0.36), metallic=0.34, roughness=0.50, double_sided=True)
+    mats["root_wood"] = scene.material_pbr("root_wood", (0.42, 0.28, 0.14), roughness=0.92, emissive=(0.03, 0.018, 0.008), double_sided=True)
+    mats["dried_goods"] = scene.material_pbr("dried_goods", (0.46, 0.36, 0.18), texture=leaves[0], roughness=0.94, double_sided=True)
+    mats["herb_leaf"] = _mask_material(scene, "herb_leaf", scene.texture(ART / "herb_bunch.png"), (0.78, 0.74, 0.52))
+    mats["herb_seed"] = _mask_material(scene, "herb_seed", scene.texture(ART / "herb_seed.png"), (0.86, 0.80, 0.56))
 
 
-def mats_floor_diff(scene):
-    return scene.texture(TEX / "dark_wooden_planks" / "diff.jpg")
-
-
-def mats_floor_nor(scene):
-    return scene.texture(TEX / "dark_wooden_planks" / "nor.jpg")
+def _mask_material(scene, name: str, mask_tex: int, color) -> int:
+    scene.materials.append(
+        {
+            "name": name,
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [color[0], color[1], color[2], 1.0],
+                "baseColorTexture": {"index": mask_tex},
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.94,
+            },
+            "alphaMode": "MASK",
+            "alphaCutoff": 0.22,
+            "doubleSided": True,
+        }
+    )
+    return len(scene.materials) - 1
 
 
 def dress_apothecary(scene, layout: dict, mats: dict) -> None:
-    from dress_rooms import MODELS as MODEL_ROOT
-    from dress_rooms import add_box, add_cylinder, append_gltf, place_books
-
+    global STOCK
     extras = {"part": "apothecary", "dressed_trim": True}
+    STOCK = StockLibrary(scene, mats)
+    _plaster_linings(scene, mats, extras)
     _beams_and_soffit(scene, mats, extras)
     _shop_units(scene, mats, extras)
     _counter(scene, mats, extras)
@@ -81,459 +219,294 @@ def dress_apothecary(scene, layout: dict, mats: dict) -> None:
     _hanging_herbs(scene, mats, extras)
     _papers_and_curtain(scene, mats, extras)
     _play_furniture(scene, mats)
-
-    append_gltf(scene, MODEL_ROOT / "vintage_oil_lamp", "counter_lamp", LAMP_POS, 18, (0.88, 0.88, 0.88))
-    _brass_scale(scene, mats, extras, (0.64, COUNTER["top"], 0.50))
-    _place_bottle_row(scene, mats)
-    place_books(scene, {"books": (18,), "name": "counter_ledger", "pos": (-0.42, COUNTER["top"], 0.46), "yaw": 188, "gap": 0.0, "lean": 0, "scale": 1.15, "flat": True})
-    place_books(scene, {"books": (4, 11), "name": "counter_books", "pos": (1.28, COUNTER["top"], 0.48), "yaw": 96, "gap": 0.004, "lean": 0, "scale": 1.05})
-    add_box(scene, "counter_paper", (0.28, 0.004, 0.20), (1.05, COUNTER["top"] + 0.004, 0.62), 12, mats["aged_paper"], extras)
-    add_box(scene, "counter_roots", (0.16, 0.05, 0.08), (0.92, COUNTER["top"] + 0.03, 0.64), 28, mats["dried_leaf"], extras)
-    add_box(scene, "counter_root_scrap_a", (0.05, 0.012, 0.03), (1.04, COUNTER["top"] + 0.008, 0.70), 40, mats["herb_scrap"], extras)
-    add_box(scene, "counter_root_scrap_b", (0.04, 0.010, 0.025), (0.84, COUNTER["top"] + 0.007, 0.72), -20, mats["herb_scrap"], extras)
-    _metal_mortar(scene, mats, extras, (1.08, COUNTER["top"], 0.46))
-    append_gltf(scene, MODEL_ROOT / "wicker_basket_01", "floor_basket", (2.55, 0.0, 1.85), 90, (0.85, 0.85, 0.85))
-    add_box(scene, "basket_paper", (0.16, 0.02, 0.12), (2.55, 0.22, 1.85), 20, mats["aged_paper"], extras)
-
-
-def _beams_and_soffit(scene, mats, extras) -> None:
-    from dress_rooms import add_box
-
-    add_box(scene, "backroom_soffit", (6.15, 0.04, 4.95), (0.0, 3.06, 0.0), 0, mats["beam_wood"], extras)
-    for i, z in enumerate((-1.85, -0.55, 0.75, 1.95)):
-        add_box(scene, f"beam_x_{i}", (6.05, 0.16, 0.14), (0.0, 2.96, z), 0, mats["beam_wood"], extras)
-    for i, x in enumerate((-2.15, -0.35, 1.45)):
-        add_box(scene, f"beam_z_{i}", (0.14, 0.16, 4.85), (x, 2.96, 0.0), 0, mats["beam_wood"], extras)
-
-
-def _shop_units(scene, mats, extras) -> None:
-    # Left unit sits on the west wall, north of the window, facing the room.
-    _shelf_unit(scene, mats, extras, "left_unit", origin=(-2.92, 0.0, 1.35), yaw=90, width=1.85, depth=0.38, height=2.42, drawers=True)
-    # Right unit sits on the east wall, north of the stair, facing the room.
-    _shelf_unit(scene, mats, extras, "right_unit", origin=(2.92, 0.0, 1.55), yaw=-90, width=1.70, depth=0.38, height=2.42, drawers=True)
-    # Small bracket shelves on the plaster between the window and the stove corner.
-    for i, y in enumerate((1.42, 1.82)):
-        _bracket_shelf(scene, mats, extras, f"wall_shelf_{i}", (-3.02, y, -1.55), 90, 0.72)
-    _pack_unit(scene, "left_unit", origin=(-2.78, 0.0, 1.35), yaw=90, width=1.70)
-    _pack_unit(scene, "right_unit", origin=(2.78, 0.0, 1.55), yaw=-90, width=1.55)
-    _pack_brackets(scene)
-
-
-def _shelf_unit(scene, mats, extras, name, origin, yaw, width, depth, height, drawers: bool) -> None:
-    from dress_rooms import add_box
-
-    ox, oy, oz = origin
-    wood = mats["shop_wood"]
-    add_box(scene, f"{name}_back", (width, height, 0.03), _yaw_point(origin, yaw, (0, height / 2, -depth / 2 + 0.02)), yaw, wood, extras)
-    add_box(scene, f"{name}_side_l", (0.04, height, depth), _yaw_point(origin, yaw, (-width / 2, height / 2, 0)), yaw, wood, extras)
-    add_box(scene, f"{name}_side_r", (0.04, height, depth), _yaw_point(origin, yaw, (width / 2, height / 2, 0)), yaw, wood, extras)
-    add_box(scene, f"{name}_base", (width, 0.78, depth), _yaw_point(origin, yaw, (0, 0.39, 0)), yaw, wood, extras)
-    add_box(scene, f"{name}_top", (width + 0.04, 0.04, depth + 0.02), _yaw_point(origin, yaw, (0, height, 0)), yaw, wood, extras)
-    for i, y in enumerate((0.86, 1.22, 1.58, 1.94, 2.28)):
-        add_box(scene, f"{name}_shelf_{i}", (width - 0.06, 0.025, depth - 0.04), _yaw_point(origin, yaw, (0, y, 0.01)), yaw, wood, extras)
-    if drawers:
-        for row, y in enumerate((0.18, 0.40, 0.62)):
-            for col, x in enumerate((-width * 0.24, width * 0.24)):
-                add_box(scene, f"{name}_drawer_{row}_{col}", (width * 0.42, 0.18, 0.02), _yaw_point(origin, yaw, (x, y, depth / 2 - 0.01)), yaw, wood, extras)
-                add_box(scene, f"{name}_pull_{row}_{col}", (0.06, 0.015, 0.02), _yaw_point(origin, yaw, (x, y, depth / 2 + 0.01)), yaw, mats["brass"], extras)
-        add_box(scene, f"{name}_door", (width * 0.42, 0.62, 0.02), _yaw_point(origin, yaw, (width * 0.24, 0.40, depth / 2 - 0.01)), yaw, wood, extras)
-
-
-def _bracket_shelf(scene, mats, extras, name, origin, yaw, width) -> None:
-    from dress_rooms import add_box
-
-    add_box(scene, f"{name}_board", (width, 0.025, 0.18), origin, yaw, mats["shop_wood"], extras)
-    add_box(scene, f"{name}_bracket_l", (0.02, 0.10, 0.14), _yaw_point((origin[0], origin[1] - 0.06, origin[2]), yaw, (-width * 0.38, 0, -0.02)), yaw, mats["shop_wood"], extras)
-    add_box(scene, f"{name}_bracket_r", (0.02, 0.10, 0.14), _yaw_point((origin[0], origin[1] - 0.06, origin[2]), yaw, (width * 0.38, 0, -0.02)), yaw, mats["shop_wood"], extras)
-
-
-def _pack_unit(scene, name: str, origin, yaw, width: float) -> None:
-    bottles = _bottle_library(scene)
-    wines = _wine_library(scene)
-    rows = (
-        (0.875, 3.45, bottles, 0.100),
-        (1.235, 3.55, bottles, 0.096),
-        (1.595, 0.98, wines, 0.12),
-        (1.955, 3.50, bottles, 0.098),
-        (2.295, 3.15, bottles, 0.092),
-    )
-    count = 0
-    for y, scale, library, step in rows:
-        span = width - 0.16
-        n = max(4, int(span / step))
-        start = -((n - 1) * step) / 2
-        for i in range(n):
-            local_x = start + i * step
-            kind = library[(i + int(y * 10)) % len(library)]
-            pos = _yaw_point((origin[0], y, origin[2]), yaw, (local_x, 0, 0.02))
-            _place_cached(scene, kind, f"{name}_stock_{count}", pos, yaw, scale)
-            count += 1
-    from dress_rooms import place_books
-
-    place_books(
-        scene,
-        {
-            "books": (1, 4, 8, 12, 15, 3, 7),
-            "name": f"{name}_books",
-            "pos": _yaw_point((origin[0], 1.595, origin[2]), yaw, (width * 0.22, 0, 0.04)),
-            "yaw": yaw,
-            "gap": 0.003,
-            "lean": 4,
-            "scale": 0.92,
-        },
-    )
-
-
-def _pack_brackets(scene) -> None:
-    bottles = _bottle_library(scene)
-    for shelf, y in enumerate((1.435, 1.835)):
-        for i in range(5):
-            kind = bottles[(i + shelf) % len(bottles)]
-            _place_cached(scene, kind, f"wall_shelf_{shelf}_bottle_{i}", (-2.92, y, -1.78 + i * 0.11), 90, 3.2)
-
-
-def _counter(scene, mats, extras) -> None:
-    from dress_rooms import add_box
-
-    c = COUNTER
-    add_box(scene, "apothecary_counter_top", (c["w"], 0.045, c["d"]), (c["x"], c["top"] - 0.02, c["z"]), 0, mats["counter_top"], extras)
-    add_box(scene, "apothecary_counter_front", (c["w"], c["top"] - 0.06, 0.04), (c["x"], (c["top"] - 0.06) / 2, c["z"] - c["d"] / 2 + 0.02), 0, mats["shop_wood"], extras)
-    add_box(scene, "apothecary_counter_back", (c["w"], c["top"] - 0.06, 0.04), (c["x"], (c["top"] - 0.06) / 2, c["z"] + c["d"] / 2 - 0.02), 0, mats["shop_wood"], extras)
-    add_box(scene, "apothecary_counter_side_l", (0.04, c["top"] - 0.06, c["d"]), (c["x"] - c["w"] / 2, (c["top"] - 0.06) / 2, c["z"]), 0, mats["shop_wood"], extras)
-    add_box(scene, "apothecary_counter_side_r", (0.04, c["top"] - 0.06, c["d"]), (c["x"] + c["w"] / 2, (c["top"] - 0.06) / 2, c["z"]), 0, mats["shop_wood"], extras)
-    for i, x in enumerate((-0.7, 0.15, 1.0)):
-        add_box(scene, f"apothecary_counter_panel_{i}", (0.72, 0.42, 0.015), (c["x"] + x, 0.42, c["z"] - c["d"] / 2 - 0.005), 0, mats["shop_wood"], extras)
-    add_box(scene, "hidden_drawer_front", (0.46, 0.14, 0.02), (0.55, 0.28, c["z"] - c["d"] / 2 - 0.01), 0, mats["shop_wood"], extras)
-    add_box(scene, "hidden_drawer_pull", (0.07, 0.015, 0.02), (0.55, 0.28, c["z"] - c["d"] / 2 - 0.025), 0, mats["brass"], extras)
-
-
-def _place_bottle_row(scene, mats) -> None:
-    bottles = _bottle_library(scene)
-    wines = _wine_library(scene)
-    for i in range(10):
-        if i % 3 == 1 and wines:
-            kind = wines[i % len(wines)]
-            scale = 0.92
-        else:
-            kind = bottles[i % len(bottles)]
-            scale = 3.35
-        _place_cached(scene, kind, f"counter_bottle_{i}", (-0.95 + i * 0.115, COUNTER["top"], 0.34), 8 if i % 2 else -6, scale)
-
-
-def _brass_scale(scene, mats, extras, pos) -> None:
-    """Readable counter balance: wood base, brass column, beam, chains, and pans."""
-    from dress_rooms import add_box, add_cylinder
-
-    x, y, z = pos
-    brass = mats["brass"]
-    add_box(scene, "scale_base", (0.22, 0.025, 0.12), (x, y + 0.012, z), 0, mats["shop_wood"], extras)
-    add_cylinder(scene, "scale_column", 0.012, 0.28, (x, y + 0.16, z), brass, extras)
-    add_box(scene, "scale_beam", (0.34, 0.012, 0.018), (x, y + 0.31, z), 0, brass, extras)
-    add_box(scene, "scale_pivot", (0.03, 0.03, 0.03), (x, y + 0.30, z), 0, brass, extras)
-    for side, dx in (("l", -0.15), ("r", 0.15)):
-        add_cylinder(scene, f"scale_chain_{side}_a", 0.003, 0.10, (x + dx - 0.02, y + 0.25, z), brass, extras)
-        add_cylinder(scene, f"scale_chain_{side}_b", 0.003, 0.10, (x + dx + 0.02, y + 0.25, z), brass, extras)
-        add_cylinder(scene, f"scale_pan_{side}", 0.055, 0.012, (x + dx, y + 0.195, z), brass, extras)
-    add_box(scene, "scale_weight_a", (0.018, 0.016, 0.018), (x + 0.06, y + 0.033, z + 0.03), 0, brass, extras)
-    add_box(scene, "scale_weight_b", (0.014, 0.012, 0.014), (x + 0.085, y + 0.031, z + 0.02), 0, brass, extras)
-
-
-def _metal_mortar(scene, mats, extras, pos) -> None:
-    from dress_rooms import add_box, add_cylinder
-
-    x, y, z = pos
-    add_cylinder(scene, "counter_mortar", 0.075, 0.09, (x, y + 0.045, z), mats["cast_iron"], extras)
-    add_cylinder(scene, "counter_pestle", 0.016, 0.16, (x + 0.04, y + 0.09, z), mats["cast_iron"], extras, pitch=22)
-
-
-def _stove(scene, mats, extras) -> None:
-    from dress_rooms import add_box, add_cylinder
-
-    x, z = STOVE["x"], STOVE["z"]
-    iron = mats["cast_iron"]
-    add_cylinder(scene, "stove_foot_l", 0.04, 0.10, (x - 0.16, 0.05, z + 0.12), iron, extras)
-    add_cylinder(scene, "stove_foot_r", 0.04, 0.10, (x + 0.16, 0.05, z + 0.12), iron, extras)
-    add_cylinder(scene, "stove_foot_b", 0.04, 0.10, (x, 0.05, z - 0.14), iron, extras)
-    add_cylinder(scene, "stove_body", 0.28, 0.78, (x, 0.49, z), iron, extras)
-    add_cylinder(scene, "stove_shoulder", 0.30, 0.06, (x, 0.90, z), iron, extras)
-    add_box(scene, "stove_door_l", (0.04, 0.34, 0.03), (x - 0.13, 0.48, z + 0.275), 0, iron, extras)
-    add_box(scene, "stove_door_r", (0.04, 0.34, 0.03), (x + 0.13, 0.48, z + 0.275), 0, iron, extras)
-    add_box(scene, "stove_door_t", (0.30, 0.04, 0.03), (x, 0.64, z + 0.275), 0, iron, extras)
-    add_box(scene, "stove_door_b", (0.30, 0.04, 0.03), (x, 0.32, z + 0.275), 0, iron, extras)
-    for i, dx in enumerate((-0.08, 0.0, 0.08)):
-        add_box(scene, f"stove_bar_{i}", (0.016, 0.26, 0.018), (x + dx, 0.48, z + 0.292), 0, iron, extras)
-    add_box(scene, "stove_fire", (0.20, 0.20, 0.02), (x, 0.47, z + 0.255), 0, mats["stove_fire"], extras)
-    add_cylinder(scene, "stove_flue", 0.055, 1.55, (x, 1.72, z - 0.04), iron, extras)
-    add_cylinder(scene, "stove_flue_joint", 0.07, 0.08, (x, 1.05, z - 0.02), iron, extras)
-    add_box(scene, "stove_flue_elbow", (0.12, 0.12, 0.22), (x, 2.52, z - 0.12), 0, iron, extras)
-    add_cylinder(scene, "stove_rod", 0.012, 1.15, (x - 0.42, 0.58, z - 0.18), mats["beam_wood"], extras, pitch=12)
-
-
-def _window_dress(scene, mats, extras) -> None:
-    from dress_rooms import add_box
-
-    # Shop window is on the west wall. Diamond cames, fogged glass, blank fog beyond.
-    px, py, pz = -3.18, 1.80, -0.60
-    add_box(scene, "window_backroom_fogged", (0.025, 1.08, 1.26), (px + 0.02, py, pz), 0, mats["fog_glass"], extras)
-    add_box(scene, "window_backroom_fog_blank", (0.04, 1.16, 1.36), (px - 0.16, py, pz), 0, mats["fog_blank"], extras)
-    add_box(scene, "window_backroom_case_l", (0.12, 1.32, 0.09), (px + 0.03, py, pz - 0.70), 0, mats["beam_wood"], extras)
-    add_box(scene, "window_backroom_case_r", (0.12, 1.32, 0.09), (px + 0.03, py, pz + 0.70), 0, mats["beam_wood"], extras)
-    add_box(scene, "window_backroom_sill", (0.18, 0.07, 1.50), (px + 0.05, py - 0.60, pz), 0, mats["beam_wood"], extras)
-    add_box(scene, "window_backroom_head", (0.14, 0.09, 1.50), (px + 0.03, py + 0.62, pz), 0, mats["beam_wood"], extras)
-    # Diamond lead cames across the two sash lights.
-    for i, t in enumerate((-0.48, -0.32, -0.16, 0.0, 0.16, 0.32, 0.48)):
-        add_box(scene, f"window_came_a_{i}", (0.022, 1.08, 0.018), (px + 0.04, py, pz + t), 0, mats["lead_came"], extras, pitch=32)
-        add_box(scene, f"window_came_b_{i}", (0.022, 1.08, 0.018), (px + 0.04, py, pz + t), 0, mats["lead_came"], extras, pitch=-32)
-    add_box(scene, "window_meeting_rail", (0.035, 0.035, 1.26), (px + 0.045, py, pz), 0, mats["lead_came"], extras)
-
-
-def _hanging_herbs(scene, mats, extras) -> None:
-    spots = (
-        (-2.55, 2.78, 1.15, 0.42, False),
-        (-2.35, 2.78, 1.55, 0.36, True),
-        (-2.70, 2.78, 0.85, 0.38, False),
-        (-2.85, 2.72, -0.15, 0.40, True),
-        (-2.55, 2.74, -1.35, 0.34, False),
-        (2.45, 2.78, 1.25, 0.44, False),
-        (2.65, 2.78, 1.70, 0.38, True),
-        (2.30, 2.78, 1.95, 0.36, False),
-        (0.15, 2.78, 1.85, 0.32, True),
-        (-1.15, 2.78, -1.75, 0.30, False),
-    )
-    for i, (x, y, z, length, seed) in enumerate(spots):
-        _herb_bunch(scene, mats, extras, f"herb_{i}", (x, y, z), length, seed)
-
-
-def _herb_bunch(scene, mats, extras, name, pos, length, seed: bool) -> None:
-    from dress_rooms import add_box, add_cylinder
-
-    x, y, z = pos
-    mat = mats["dried_seed"] if seed else mats["dried_leaf"]
-    add_cylinder(scene, f"{name}_tie", 0.012, 0.05, (x, y, z), mats["beam_wood"], extras)
-    leaves = (
-        (0.00, 0.00, 8, 0.16, length),
-        (0.045, 0.025, -16, 0.12, length * 0.86),
-        (-0.04, 0.03, 22, 0.11, length * 0.78),
-        (0.03, -0.035, -28, 0.10, length * 0.70),
-        (-0.02, -0.03, 34, 0.09, length * 0.62),
-        (0.01, 0.04, -8, 0.08, length * 0.54),
-    )
-    for i, (dx, dz, yaw, width, drop) in enumerate(leaves):
-        # Crossed cards so a bunch keeps its width from both the counter view and the window view.
-        add_box(scene, f"{name}_leaf_{i}", (width, drop, 0.02), (x + dx, y - drop / 2 - 0.03, z + dz), yaw, mat, extras)
-        add_box(scene, f"{name}_cross_{i}", (0.02, drop * 0.92, width), (x + dx, y - drop / 2 - 0.03, z + dz), yaw + 18, mat, extras)
-
-
-def _papers_and_curtain(scene, mats, extras) -> None:
-    from dress_rooms import add_box
-
-    add_box(scene, "wall_paper_a", (0.012, 0.22, 0.16), (-3.07, 1.85, 0.22), 4, mats["aged_paper"], extras)
-    add_box(scene, "wall_paper_b", (0.012, 0.18, 0.14), (-3.07, 1.62, 0.38), -6, mats["aged_paper"], extras)
-    add_box(scene, "wall_paper_c", (0.012, 0.20, 0.15), (-3.07, 2.02, 0.34), 3, mats["aged_paper"], extras)
-    # South wall is the curtain side toward the front shop. The cloth hangs in the room.
-    add_box(scene, "shop_curtain", (1.35, 2.15, 0.04), (0.15, 1.15, -2.42), 0, mats["curtain"], extras)
-    add_box(scene, "shop_curtain_fold", (0.18, 2.15, 0.05), (-0.52, 1.15, -2.40), 0, mats["curtain"], extras)
-
-
-def _play_furniture(scene, mats) -> None:
+    _counter_goods(scene, mats, extras)
+    _place_lamp_and_scale(scene)
     from dress_rooms import MODELS as MODEL_ROOT
-    from dress_rooms import add_cylinder, append_gltf
+    from dress_rooms import add_box, append_gltf
 
-    append_gltf(scene, MODEL_ROOT / "wooden_stool_01", "hearth_stool", (-2.05, 0.0, -0.85), 15, (1, 1, 1))
-    append_gltf(scene, MODEL_ROOT / "dining_chair_02", "hearth_chair", (-0.70, 0.0, -1.85), 20, (1, 1, 1))
-    append_gltf(scene, MODEL_ROOT / "fishermans_hat", "chair_hat", (-0.70, 0.48, -1.85), 20, (1, 1, 1))
-    add_cylinder(scene, "left_shelf_mortar", 0.07, 0.08, (-2.72, 0.915, 0.72), mats["stone_mortar"], {"part": "apothecary", "dressed_trim": True})
+    append_gltf(scene, MODEL_ROOT / "wicker_basket_01", "floor_basket", (2.48, 0.0, 1.95), 80, (0.9, 0.9, 0.9))
+    add_box(scene, "basket_paper", (0.16, 0.02, 0.12), (2.48, 0.22, 1.95), 18, mats["aged_paper"], extras)
 
 
-def _yaw_point(origin, yaw, local):
-    yaw_r = math.radians(yaw or 0)
-    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
-    lx, ly, lz = local
-    return (origin[0] + lx * cy + lz * sy, origin[1] + ly, origin[2] - lx * sy + lz * cy)
-
-
-def _bottle_library(scene) -> list[dict]:
-    names = (
-        "chemistry_set_bottle_dark_a",
-        "chemistry_set_bottle_dark_b",
-        "chemistry_set_bottle_dark_c",
-        "chemistry_set_bottle_dark_d",
-        "chemistry_set_bottle_clear_a",
-        "chemistry_set_bottle_clear_c",
-        "chemistry_set_bottle_clear_d",
+def _oil_lamp(scene, mats, extras, pos) -> None:
+    x, y, z = pos
+    brass = mats["apothecary_brass"]
+    _lathe(
+        scene,
+        "lamp_foot",
+        (
+            (0.0, 0.0),
+            (0.078, 0.0),
+            (0.084, 0.010),
+            (0.072, 0.026),
+            (0.030, 0.038),
+            (0.0, 0.038),
+        ),
+        (x, y, z),
+        brass,
+        extras,
+        20,
     )
-    extras = {
-        "chemistry_set_bottle_dark_a": ("chemistry_set_bottle_dark_a_lid",),
-        "chemistry_set_bottle_dark_b": ("chemistry_set_bottle_dark_b_cork",),
-        "chemistry_set_bottle_dark_c": ("chemistry_set_bottle_dark_c_lid",),
-        "chemistry_set_bottle_dark_d": ("chemistry_set_bottle_dark_d_cork",),
-        "chemistry_set_bottle_clear_a": (),
-        "chemistry_set_bottle_clear_c": ("chemistry_set_bottle_clear_c_lid",),
-        "chemistry_set_bottle_clear_d": ("chemistry_set_bottle_clear_d_cork",),
-    }
-    cache = _cache_gltf(scene, MODELS / "chemistry_set")
-    library = []
-    for name in names:
-        parts = [name, *extras[name]]
-        library.append({"cache": cache, "parts": parts, "origin": cache["nodes"][name]["translation"]})
-    return library
-
-
-def _wine_library(scene) -> list[dict]:
-    cache = _cache_gltf(scene, MODELS / "wine_bottles_01")
-    library = []
-    groups = {
-        "wine_bottles_01_bordeaux": ("wine_bottles_01_bordeaux",),
-        "wine_bottles_01_alsace": ("wine_bottles_01_alsace",),
-        "wine_bottles_01_burgundy": ("wine_bottles_01_burgundy",),
-        "wine_bottles_01_champagne": ("wine_bottles_01_champagne",),
-    }
-    # Each wine bottle is a parent node; the mesh children keep the glass readable.
-    raw = json.loads(next((MODELS / "wine_bottles_01").glob("*.gltf")).read_text())
-    by_index = {i: node for i, node in enumerate(raw.get("nodes", []))}
-    for i, node in by_index.items():
-        name = node.get("name", "")
-        if name not in groups:
-            continue
-        parts = []
-        stack = [i]
-        while stack:
-            current = by_index[stack.pop()]
-            if "mesh" in current:
-                parts.append(current.get("name"))
-            stack.extend(current.get("children") or [])
-        library.append({"cache": cache, "parts": parts, "origin": node.get("translation", [0, 0, 0]), "absolute": True})
-    return library
-
-
-def _place_cached(scene, item: dict, name: str, pos, yaw: float, scale: float) -> None:
-    cache = item["cache"]
-    ox, oy, oz = item["origin"]
-    children = []
-    for part in item["parts"]:
-        node = cache["nodes"][part]
-        tx, ty, tz = node.get("translation", [0, 0, 0])
-        child = {
-            "name": f"{name}_{part}",
-            "mesh": cache["meshes"][node["mesh"]],
-            "translation": [tx - ox, ty - oy, tz - oz],
-        }
-        scene.nodes.append(child)
-        children.append(len(scene.nodes) - 1)
-    yaw_r = math.radians(yaw or 0)
-    scene.nodes.append(
-        {
-            "name": name,
-            "translation": [float(pos[0]), float(pos[1]), float(pos[2])],
-            "rotation": [0.0, math.sin(yaw_r / 2), 0.0, math.cos(yaw_r / 2)],
-            "scale": [scale, scale, scale],
-            "children": children,
-            "extras": {"dressed_prop": True, "source_model": cache["source"]},
-        }
+    _cyl(scene, "lamp_stem", 0.012, 0.052, (x, y + 0.060, z), brass, extras, segments=14)
+    _lathe(
+        scene,
+        "lamp_font",
+        (
+            (0.0, 0.0),
+            (0.034, 0.0),
+            (0.058, 0.014),
+            (0.074, 0.038),
+            (0.062, 0.064),
+            (0.028, 0.078),
+            (0.0, 0.078),
+        ),
+        (x, y + 0.082, z),
+        brass,
+        extras,
+        20,
     )
+    _cyl(scene, "lamp_burner", 0.026, 0.026, (x, y + 0.170, z), brass, extras, segments=16)
+    _cyl(scene, "lamp_collar", 0.033, 0.012, (x, y + 0.186, z), brass, extras, segments=16)
+    _lathe(
+        scene,
+        "lamp_chimney",
+        (
+            (0.018, 0.0),
+            (0.028, 0.012),
+            (0.032, 0.070),
+            (0.026, 0.148),
+            (0.030, 0.198),
+            (0.024, 0.222),
+        ),
+        (x, y + 0.190, z),
+        mats["chimney_glass"],
+        extras,
+        18,
+    )
+    _lathe(
+        scene,
+        "lamp_flame",
+        (
+            (0.0, 0.0),
+            (0.008, 0.006),
+            (0.011, 0.022),
+            (0.005, 0.044),
+            (0.0, 0.056),
+        ),
+        (x, y + 0.198, z),
+        mats["lamp_flame"],
+        extras,
+        10,
+    )
+    _cyl(scene, "lamp_key", 0.006, 0.034, (x + 0.040, y + 0.170, z), brass, extras, pitch=90, segments=10)
+    _cyl(scene, "lamp_key_knob", 0.012, 0.010, (x + 0.060, y + 0.170, z), brass, extras, segments=10)
 
 
-def _cache_gltf(scene, folder: Path) -> dict:
-    key = (id(scene), str(folder))
-    if key in _MESH_CACHE:
-        return _MESH_CACHE[key]
+def _place_lamp_and_scale(scene) -> None:
+    from dress_rooms import append_gltf
+
+    append_gltf(scene, LAMP, "counter_oil_lamp", LAMP_POS, 18, (0.56, 0.56, 0.56))
+    append_glb(scene, SCALES, "counter_balance", SCALE_POS, 12, (0.58, 0.58, 0.58))
+
+
+def _load_gltf_library(scene, folder: Path, prefix: str):
     gltf_path = next(folder.glob("*.gltf"))
     gltf = json.loads(gltf_path.read_text())
-    gltf["_image_root"] = str(gltf_path.parent)
     blob = (gltf_path.parent / gltf["buffers"][0]["uri"]).read_bytes()
-    maps = _ingest_gltf(scene, gltf, blob)
-    nodes = {node.get("name", f"node_{i}"): node for i, node in enumerate(gltf.get("nodes", []))}
-    cached = {"meshes": maps["meshes"], "nodes": nodes, "source": folder.name}
-    _MESH_CACHE[key] = cached
-    return cached
-
-
-def append_glb(scene, path: Path, name: str, translation, yaw_deg: float, scale) -> None:
-    data = path.read_bytes()
-    json_len = struct.unpack_from("<I", data, 12)[0]
-    gltf = json.loads(data[20 : 20 + json_len])
-    bin_header = 20 + json_len
-    bin_len = struct.unpack_from("<I", data, bin_header)[0]
-    blob = data[bin_header + 8 : bin_header + 8 + bin_len]
-    maps = _ingest_gltf(scene, gltf, blob)
-    node_base = len(scene.nodes)
-    for node in gltf.get("nodes", []):
-        copied = {k: v for k, v in node.items() if k not in ("mesh", "children", "camera")}
-        if "mesh" in node:
-            copied["mesh"] = maps["meshes"][node["mesh"]]
-        scene.nodes.append(copied)
-    for i, node in enumerate(gltf.get("nodes", [])):
-        if "children" in node:
-            scene.nodes[node_base + i]["children"] = [node_base + c for c in node["children"]]
-    roots = gltf["scenes"][gltf.get("scene", 0)]["nodes"]
-    yaw = math.radians(yaw_deg or 0)
-    scene.nodes.append(
-        {
-            "name": name,
-            "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
-            "rotation": [0.0, math.sin(yaw / 2), 0.0, math.cos(yaw / 2)],
-            "scale": [float(scale[0]), float(scale[1]), float(scale[2])],
-            "children": [node_base + r for r in roots],
-            "extras": {"dressed_prop": True, "source_model": path.stem},
-        }
-    )
-
-
-def _ingest_gltf(scene, gltf: dict, blob: bytes) -> dict:
-    for ext in gltf.get("extensionsUsed") or []:
-        if ext not in scene.extensions_used:
-            scene.extensions_used.append(ext)
-    for ext in gltf.get("extensionsRequired") or []:
-        if ext not in scene.extensions_required:
-            scene.extensions_required.append(ext)
     view_map = []
-    for view in gltf.get("bufferViews", []):
+    for view in gltf["bufferViews"]:
         start = view.get("byteOffset", 0)
         data = blob[start : start + view["byteLength"]]
         view_map.append(scene.add_bytes(data, view.get("target")))
     acc_map = []
-    for acc in gltf.get("accessors", []):
+    for acc in gltf["accessors"]:
         copied = dict(acc)
         if "bufferView" in copied:
             copied["bufferView"] = view_map[copied["bufferView"]]
         scene.accessors.append(copied)
         acc_map.append(len(scene.accessors) - 1)
     image_map = []
-    image_root = Path(gltf.get("_image_root", ""))
     for image in gltf.get("images", []):
-        if "bufferView" in image:
-            view = gltf["bufferViews"][image["bufferView"]]
-            start = view.get("byteOffset", 0)
-            data = blob[start : start + view["byteLength"]]
-            mime = image.get("mimeType") or "image/png"
-        elif image.get("uri"):
-            path = (image_root / image["uri"]).resolve()
-            data = path.read_bytes()
-            mime = image.get("mimeType") or ("image/png" if path.suffix.lower() == ".png" else "image/jpeg")
-        else:
-            raise RuntimeError("glTF image has neither a buffer view nor a file uri")
+        path = (gltf_path.parent / image["uri"]).resolve()
+        data = path.read_bytes()
         if data in scene.image_index:
-            image_map.append(scene.textures[scene.image_index[data]]["source"])
+            existing_tex = scene.image_index[data]
+            image_map.append(scene.textures[existing_tex]["source"])
             continue
-        buf = scene.add_bytes(data)
-        scene.images.append({"mimeType": mime, "bufferView": buf, "name": image.get("name", "image")})
+        view = scene.add_bytes(data)
+        mime = image.get("mimeType") or ("image/png" if path.suffix.lower() == ".png" else "image/jpeg")
+        scene.images.append({"mimeType": mime, "bufferView": view, "name": image.get("name", path.stem)})
         image_map.append(len(scene.images) - 1)
         scene.textures.append({"sampler": 0, "source": image_map[-1]})
         scene.image_index[data] = len(scene.textures) - 1
     tex_map = []
     for tex in gltf.get("textures", []):
-        source_index = tex.get("source")
-        if source_index is None and "extensions" in tex and "EXT_texture_webp" in tex["extensions"]:
-            source_index = tex["extensions"]["EXT_texture_webp"]["source"]
-        source = image_map[source_index]
+        source = image_map[tex["source"]]
         found = next((i for i, item in enumerate(scene.textures) if item["source"] == source), None)
         if found is None:
-            copied_tex = {"sampler": 0, "source": source}
-            if "extensions" in tex:
-                copied_tex["extensions"] = tex["extensions"]
-                if "EXT_texture_webp" in copied_tex["extensions"]:
-                    copied_tex["extensions"] = {"EXT_texture_webp": {"source": source}}
-            scene.textures.append(copied_tex)
+            scene.textures.append({"sampler": 0, "source": source})
+            found = len(scene.textures) - 1
+        tex_map.append(found)
+
+    def remap_tex(info):
+        if not info:
+            return None
+        copied = dict(info)
+        copied["index"] = tex_map[info["index"]]
+        return copied
+
+    mat_map = []
+    mat_names = []
+    for mat in gltf.get("materials", []):
+        copied = json.loads(json.dumps(mat))
+        pbr = copied.get("pbrMetallicRoughness") or {}
+        copied["pbrMetallicRoughness"] = pbr
+        if "baseColorTexture" in pbr:
+            pbr["baseColorTexture"] = remap_tex(pbr["baseColorTexture"])
+        if "metallicRoughnessTexture" in pbr:
+            pbr["metallicRoughnessTexture"] = remap_tex(pbr["metallicRoughnessTexture"])
+        if "normalTexture" in copied:
+            copied["normalTexture"] = remap_tex(copied["normalTexture"])
+        if "occlusionTexture" in copied:
+            copied["occlusionTexture"] = remap_tex(copied["occlusionTexture"])
+        scene.materials.append(copied)
+        mat_map.append(len(scene.materials) - 1)
+        mat_names.append(copied.get("name", ""))
+    mesh_map = []
+    for mesh in gltf.get("meshes", []):
+        copied = {"name": f"{prefix}_{mesh.get('name', 'mesh')}", "primitives": []}
+        for prim in mesh["primitives"]:
+            attrs = {key: acc_map[idx] for key, idx in prim["attributes"].items()}
+            item = {"attributes": attrs, "material": mat_map[prim["material"]] if "material" in prim else 0}
+            if "indices" in prim:
+                item["indices"] = acc_map[prim["indices"]]
+            copied["primitives"].append(item)
+        scene.meshes.append(copied)
+        mesh_map.append(len(scene.meshes) - 1)
+    parts = {}
+    mesh_nodes = {}
+    for node in gltf.get("nodes", []):
+        if "mesh" not in node:
+            continue
+        mesh_index = mesh_map[node["mesh"]]
+        parts[node.get("name", "")] = mesh_index
+        mesh_nodes[node.get("name", "")] = mesh_index
+    return {"parts": parts, "mesh_nodes": mesh_nodes, "mat_map": mat_map, "mat_names": mat_names}
+
+
+def _opaque_material(scene, index: int, color, roughness: float, metallic: float = 0.06) -> None:
+    mat = scene.materials[index]
+    mat.pop("extensions", None)
+    mat.pop("alphaMode", None)
+    mat.pop("alphaCutoff", None)
+    pbr = mat.setdefault("pbrMetallicRoughness", {})
+    pbr["baseColorFactor"] = [color[0], color[1], color[2], 1.0]
+    pbr["metallicFactor"] = metallic
+    pbr["roughnessFactor"] = roughness
+    pbr.pop("baseColorTexture", None)
+    mat.pop("normalTexture", None)
+
+
+class StockLibrary:
+    """Instance chemistry-set and wine-bottle meshes as packed shop stock."""
+
+    def __init__(self, scene, mats: dict) -> None:
+        self.chem = _load_gltf_library(scene, CHEM, "chem")
+        self.wine = _load_gltf_library(scene, WINE, "wine")
+        for index, name in zip(self.chem["mat_map"], self.chem["mat_names"]):
+            if name == "chemistry_set_glass":
+                _opaque_material(scene, index, (0.34, 0.16, 0.06), 0.18)
+        wine_colors = {
+            "wine_bottles_01_glass_orange": (0.48, 0.22, 0.06),
+            "wine_bottles_01_glass_yellow": (0.52, 0.30, 0.08),
+            "wine_bottles_01_glass_clear": (0.70, 0.74, 0.68),
+            "wine_bottles_01_glass_green": (0.30, 0.46, 0.40),
+            "wine_bottles_01_wine_red": (0.38, 0.16, 0.05),
+            "wine_bottles_01_wine_clear": (0.42, 0.28, 0.10),
+            "wine_bottles_01_wine_light_red": (0.40, 0.18, 0.06),
+        }
+        for index, name in zip(self.wine["mat_map"], self.wine["mat_names"]):
+            if name in wine_colors:
+                _opaque_material(scene, index, wine_colors[name], 0.16)
+            elif "label" in name or name.endswith(("ftero_vinea_01", "ftero_vinea_02", "clearwater", "intertwine")) or "ftero" in name or "clearwater" in name or "intertwine" in name:
+                scene.materials[index] = json.loads(json.dumps(scene.materials[mats["bottle_label"]]))
+                scene.materials[index]["name"] = name
+
+    def place_chem(self, scene, name: str, pos, yaw: float, kind_index: int, scale_mul: float = 1.0) -> None:
+        body, cap, label, scale = CHEM_BOTTLES[kind_index % len(CHEM_BOTTLES)]
+        self._place_parts(scene, name, pos, yaw, scale * scale_mul, self.chem["parts"], (body, cap, label), "chemistry_set")
+
+    def place_wine(self, scene, name: str, pos, yaw: float, kind_index: int, scale: float = 0.70) -> None:
+        bottle = WINE_BOTTLES[kind_index % len(WINE_BOTTLES)]
+        self._place_parts(scene, name, pos, yaw, scale, self.wine["parts"], (bottle,), "wine_bottles_01")
+
+    def place_beaker(self, scene, name: str, pos, yaw: float, scale: float = 1.15) -> None:
+        self._place_parts(scene, name, pos, yaw, scale, self.chem["parts"], ("chemistry_set_beaker_med",), "chemistry_set")
+
+    def _place_parts(self, scene, name, pos, yaw, scale, parts, part_names, source) -> None:
+        yaw_r = math.radians(yaw or 0)
+        children = []
+        for part in part_names:
+            mesh = parts.get(part)
+            if mesh is None:
+                continue
+            scene.nodes.append({"name": f"{name}_{part}", "mesh": mesh})
+            children.append(len(scene.nodes) - 1)
+        scene.nodes.append(
+            {
+                "name": name,
+                "translation": [float(pos[0]), float(pos[1]), float(pos[2])],
+                "rotation": [0.0, math.sin(yaw_r / 2), 0.0, math.cos(yaw_r / 2)],
+                "scale": [float(scale), float(scale), float(scale)],
+                "children": children,
+                "extras": {"dressed_prop": True, "source_model": source},
+            }
+        )
+
+
+def append_glb(scene, path: Path, name: str, translation, yaw_deg: float, scale) -> None:
+    data = path.read_bytes()
+    json_len = struct.unpack_from("<I", data, 12)[0]
+    gltf = json.loads(data[20 : 20 + json_len])
+    bin_start = 20 + json_len
+    bin_len = struct.unpack_from("<I", data, bin_start)[0]
+    blob = data[bin_start + 8 : bin_start + 8 + bin_len]
+    view_map = []
+    for view in gltf["bufferViews"]:
+        start = view.get("byteOffset", 0)
+        chunk = blob[start : start + view["byteLength"]]
+        view_map.append(scene.add_bytes(chunk, view.get("target")))
+    acc_map = []
+    for acc in gltf["accessors"]:
+        copied = dict(acc)
+        if "bufferView" in copied:
+            copied["bufferView"] = view_map[copied["bufferView"]]
+        scene.accessors.append(copied)
+        acc_map.append(len(scene.accessors) - 1)
+    image_map = []
+    for image in gltf.get("images", []):
+        if "bufferView" in image:
+            view = gltf["bufferViews"][image["bufferView"]]
+            start = view.get("byteOffset", 0)
+            raw = blob[start : start + view["byteLength"]]
+        else:
+            raw = (path.parent / image["uri"]).read_bytes()
+        if raw in scene.image_index:
+            existing_tex = scene.image_index[raw]
+            image_map.append(scene.textures[existing_tex]["source"])
+            continue
+        view = scene.add_bytes(raw)
+        mime = image.get("mimeType") or "image/jpeg"
+        scene.images.append({"mimeType": mime, "bufferView": view, "name": image.get("name", name)})
+        image_map.append(len(scene.images) - 1)
+        scene.textures.append({"sampler": 0, "source": image_map[-1]})
+        scene.image_index[raw] = len(scene.textures) - 1
+    tex_map = []
+    for tex in gltf.get("textures", []):
+        source = image_map[tex["source"]]
+        found = next((i for i, item in enumerate(scene.textures) if item["source"] == source), None)
+        if found is None:
+            scene.textures.append({"sampler": 0, "source": source})
             found = len(scene.textures) - 1
         tex_map.append(found)
 
@@ -554,15 +527,11 @@ def _ingest_gltf(scene, gltf: dict, blob: bytes) -> dict:
             pbr["metallicRoughnessTexture"] = remap_tex(pbr["metallicRoughnessTexture"])
         if "normalTexture" in copied:
             copied["normalTexture"] = remap_tex(copied["normalTexture"])
-        if "occlusionTexture" in copied:
-            copied["occlusionTexture"] = remap_tex(copied["occlusionTexture"])
-        if "emissiveTexture" in copied:
-            copied["emissiveTexture"] = remap_tex(copied["emissiveTexture"])
         scene.materials.append(copied)
         mat_map.append(len(scene.materials) - 1)
     mesh_map = []
     for mesh in gltf.get("meshes", []):
-        copied = {"name": mesh.get("name", "mesh"), "primitives": []}
+        copied = {"name": f"{name}_{mesh.get('name', 'mesh')}", "primitives": []}
         for prim in mesh["primitives"]:
             attrs = {key: acc_map[idx] for key, idx in prim["attributes"].items()}
             item = {"attributes": attrs, "material": mat_map[prim["material"]] if "material" in prim else 0}
@@ -571,4 +540,784 @@ def _ingest_gltf(scene, gltf: dict, blob: bytes) -> dict:
             copied["primitives"].append(item)
         scene.meshes.append(copied)
         mesh_map.append(len(scene.meshes) - 1)
-    return {"meshes": mesh_map}
+    node_base = len(scene.nodes)
+    for node in gltf.get("nodes", []):
+        copied = {k: v for k, v in node.items() if k not in ("mesh", "children", "camera")}
+        if "mesh" in node:
+            copied["mesh"] = mesh_map[node["mesh"]]
+        scene.nodes.append(copied)
+    for i, node in enumerate(gltf.get("nodes", [])):
+        if "children" in node:
+            scene.nodes[node_base + i]["children"] = [node_base + c for c in node["children"]]
+    roots = gltf["scenes"][gltf.get("scene", 0)]["nodes"]
+    yaw = math.radians(yaw_deg or 0)
+    holder = {
+        "name": name,
+        "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
+        "rotation": [0.0, math.sin(yaw / 2), 0.0, math.cos(yaw / 2)],
+        "scale": [float(scale[0]), float(scale[1]), float(scale[2])],
+        "children": [node_base + r for r in roots],
+        "extras": {"dressed_prop": True, "source_model": path.stem},
+    }
+    scene.nodes.append(holder)
+
+
+def _beams_and_soffit(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    add_box(scene, "backroom_soffit", (6.15, 0.04, 4.95), (0.0, 3.06, 0.0), 0, mats["beam_wood"], extras)
+    for i, z in enumerate((-1.85, -0.55, 0.75, 1.95)):
+        add_box(scene, f"beam_x_{i}", (6.05, 0.18, 0.16), (0.0, 2.95, z), 0, mats["beam_wood"], extras)
+    for i, x in enumerate((-2.15, -0.35, 1.45)):
+        add_box(scene, f"beam_z_{i}", (0.16, 0.18, 4.85), (x, 2.95, 0.0), 0, mats["beam_wood"], extras)
+
+
+def _plaster_linings(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    plaster = mats["stained_plaster"]
+    add_box(scene, "lining_south", (6.10, 3.00, 0.03), (0.0, 1.52, -2.48), 0, plaster, extras)
+    add_box(scene, "lining_north_l", (2.46, 3.00, 0.03), (-1.87, 1.52, 2.48), 0, plaster, extras)
+    add_box(scene, "lining_north_r", (2.46, 3.00, 0.03), (1.87, 1.52, 2.48), 0, plaster, extras)
+    add_box(scene, "lining_north_door_l", (0.10, 2.16, 0.04), (-0.62, 1.08, 2.47), 0, plaster, extras)
+    add_box(scene, "lining_north_door_r", (0.10, 2.16, 0.04), (0.62, 1.08, 2.47), 0, plaster, extras)
+    add_box(scene, "lining_north_door_head", (1.34, 0.86, 0.04), (0.0, 2.62, 2.47), 0, plaster, extras)
+    # Fog just outside the back door so the alley reads as fog, not a brick wall.
+    add_box(scene, "door_fog_near", (1.18, 2.12, 0.03), (0.0, 1.08, 2.86), 0, mats["fog_blank"], extras)
+    from dress_rooms import add_box as add_door_box
+
+    add_door_box(scene, "back_door_leaf", (1.08, 2.08, 0.06), (0.0, 1.04, 2.54), 0, mats["shop_wood"], extras)
+    add_door_box(scene, "back_door_panel_tl", (0.40, 0.78, 0.018), (-0.24, 1.52, 2.50), 0, mats["beam_wood"], extras)
+    add_door_box(scene, "back_door_panel_tr", (0.40, 0.78, 0.018), (0.24, 1.52, 2.50), 0, mats["beam_wood"], extras)
+    add_door_box(scene, "back_door_panel_bl", (0.40, 0.78, 0.018), (-0.24, 0.56, 2.50), 0, mats["beam_wood"], extras)
+    add_door_box(scene, "back_door_panel_br", (0.40, 0.78, 0.018), (0.24, 0.56, 2.50), 0, mats["beam_wood"], extras)
+    add_door_box(scene, "back_door_knob", (0.04, 0.04, 0.04), (0.40, 1.02, 2.48), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "back_door_frame_l", (0.10, 2.22, 0.12), (-0.62, 1.08, 2.52), 0, mats["shop_wood"], extras)
+    add_box(scene, "back_door_frame_r", (0.10, 2.22, 0.12), (0.62, 1.08, 2.52), 0, mats["shop_wood"], extras)
+    add_box(scene, "back_door_frame_head", (1.34, 0.10, 0.12), (0.0, 2.16, 2.52), 0, mats["shop_wood"], extras)
+    add_box(scene, "lining_west_s", (0.03, 3.00, 1.16), (-3.08, 1.52, -1.90), 0, plaster, extras)
+    add_box(scene, "lining_west_n", (0.03, 3.00, 2.30), (-3.08, 1.52, 1.30), 0, plaster, extras)
+    add_box(scene, "lining_west_head", (0.03, 0.70, 1.40), (-3.08, 2.70, -0.60), 0, plaster, extras)
+    add_box(scene, "lining_west_sill", (0.03, 1.16, 1.40), (-3.08, 0.60, -0.60), 0, plaster, extras)
+    add_box(scene, "lining_east", (0.03, 3.00, 5.00), (3.08, 1.52, 0.0), 0, plaster, extras)
+
+
+def _shop_units(scene, mats, extras) -> None:
+    _shelf_unit(scene, mats, extras, "left_unit", origin=(-2.92, 0.0, 1.35), yaw=90, width=1.90, depth=0.40, height=2.46)
+    _shelf_unit(scene, mats, extras, "right_unit", origin=(2.92, 0.0, 1.55), yaw=-90, width=1.78, depth=0.40, height=2.46)
+    for i, y in enumerate((1.38, 1.80)):
+        _bracket_shelf(scene, mats, extras, f"wall_shelf_{i}", (-3.00, y, -1.52), 90, 0.74)
+    _pack_unit(scene, mats, extras, "left_unit", origin=(-2.72, 0.0, 1.35), yaw=90, width=1.74)
+    _pack_unit(scene, mats, extras, "right_unit", origin=(2.72, 0.0, 1.55), yaw=-90, width=1.62)
+    _pack_brackets(scene, mats, extras)
+    _left_counter_row(scene, mats, extras)
+
+
+def _shelf_unit(scene, mats, extras, name, origin, yaw, width, depth, height) -> None:
+    from dress_rooms import add_box
+
+    wood = mats["shop_wood"]
+    add_box(scene, f"{name}_back", (width, height, 0.03), _yaw_point(origin, yaw, (0, height / 2, -depth / 2 + 0.02)), yaw, wood, extras)
+    add_box(scene, f"{name}_side_l", (0.045, height, depth), _yaw_point(origin, yaw, (-width / 2, height / 2, 0)), yaw, wood, extras)
+    add_box(scene, f"{name}_side_r", (0.045, height, depth), _yaw_point(origin, yaw, (width / 2, height / 2, 0)), yaw, wood, extras)
+    add_box(scene, f"{name}_base", (width, 0.82, depth), _yaw_point(origin, yaw, (0, 0.41, 0)), yaw, wood, extras)
+    add_box(scene, f"{name}_counter", (width + 0.02, 0.04, depth + 0.04), _yaw_point(origin, yaw, (0, 0.84, 0.01)), yaw, mats["counter_top"], extras)
+    add_box(scene, f"{name}_top", (width + 0.04, 0.05, depth + 0.02), _yaw_point(origin, yaw, (0, height, 0)), yaw, wood, extras)
+    add_box(scene, f"{name}_cornice", (width + 0.08, 0.06, depth + 0.06), _yaw_point(origin, yaw, (0, height + 0.04, 0)), yaw, wood, extras)
+    for i, y in enumerate((0.88, 1.26, 1.64, 2.02, 2.36)):
+        add_box(scene, f"{name}_shelf_{i}", (width - 0.06, 0.028, depth - 0.04), _yaw_point(origin, yaw, (0, y, 0.01)), yaw, wood, extras)
+    for row, y in enumerate((0.18, 0.40, 0.62)):
+        for col, x in enumerate((-width * 0.24, width * 0.24)):
+            add_box(scene, f"{name}_drawer_{row}_{col}", (width * 0.42, 0.18, 0.02), _yaw_point(origin, yaw, (x, y, depth / 2 - 0.01)), yaw, wood, extras)
+            add_box(scene, f"{name}_pull_{row}_{col}", (0.055, 0.014, 0.018), _yaw_point(origin, yaw, (x, y, depth / 2 + 0.012)), yaw, mats["apothecary_brass"], extras)
+    add_box(scene, f"{name}_door", (width * 0.42, 0.52, 0.02), _yaw_point(origin, yaw, (width * 0.24, 0.40, depth / 2 - 0.008)), yaw, wood, extras)
+
+
+def _bracket_shelf(scene, mats, extras, name, origin, yaw, width) -> None:
+    from dress_rooms import add_box
+
+    add_box(scene, f"{name}_board", (width, 0.028, 0.18), origin, yaw, mats["shop_wood"], extras)
+    add_box(scene, f"{name}_bracket_l", (0.022, 0.12, 0.14), _yaw_point((origin[0], origin[1] - 0.07, origin[2]), yaw, (-width * 0.38, 0, -0.02)), yaw, mats["shop_wood"], extras)
+    add_box(scene, f"{name}_bracket_r", (0.022, 0.12, 0.14), _yaw_point((origin[0], origin[1] - 0.07, origin[2]), yaw, (width * 0.38, 0, -0.02)), yaw, mats["shop_wood"], extras)
+
+
+def _pack_unit(scene, mats, extras, name: str, origin, yaw, width: float) -> None:
+    rows = (
+        (0.898, 0.15, "jars"),
+        (1.278, 0.23, "bottles"),
+        (1.658, 0.20, "mixed"),
+        (2.038, 0.23, "bottles"),
+        (2.378, 0.13, "small"),
+    )
+    count = 0
+    glasses = ("amber_glass", "amber_glass", "amber_glass", "brown_glass", "clear_glass", "blue_glass", "amber_glass")
+    for y, height, kind in rows:
+        step = 0.078 if kind != "small" else 0.068
+        span = width - 0.18
+        n = max(14, int(span / step))
+        start = -((n - 1) * step) / 2
+        for i in range(n):
+            local_x = start + i * step
+            pos = _yaw_point((origin[0], y, origin[2]), yaw, (local_x, 0, 0.03))
+            facing = yaw + ((i * 17) % 11) - 5
+            if kind == "mixed" and i % 5 == 4:
+                _book_upright(scene, mats, extras, f"{name}_book_{count}", pos, yaw, red=(i % 2 == 0))
+            elif kind == "jars" and i % 3 == 1:
+                STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 1.05 + 0.08 * (i % 3))
+            elif kind == "jars" and i % 4 == 0:
+                _tin(scene, mats, extras, f"{name}_tin_{count}", pos)
+            elif kind == "jars":
+                _jar(scene, mats, extras, f"{name}_jar_{count}", pos, 0.046, 0.132, glasses[i % len(glasses)])
+            elif kind == "small" and i % 4 == 0:
+                STOCK.place_chem(scene, f"{name}_chem_{count}", pos, facing, i, 0.82)
+            elif kind == "small":
+                STOCK.place_wine(scene, f"{name}_wine_{count}", pos, facing, i, 0.52)
+            elif i % 3 == 0:
+                STOCK.place_chem(scene, f"{name}_chem_{count}", pos, facing, i + int(y * 10), 1.0)
+            else:
+                STOCK.place_wine(scene, f"{name}_wine_{count}", pos, facing, i + int(y * 7), 0.68 + 0.04 * (i % 3))
+            count += 1
+    book_x = width * 0.32
+    _book_stack_upright(scene, mats, extras, f"{name}_books_low", _yaw_point((origin[0], 0.898, origin[2]), yaw, (book_x, 0, 0.05)), yaw, red=False)
+    _book_stack_upright(scene, mats, extras, f"{name}_books_mid", _yaw_point((origin[0], 1.658, origin[2]), yaw, (-book_x, 0, 0.05)), yaw, red=True)
+    _tin(scene, mats, extras, f"{name}_tin_top", _yaw_point((origin[0], 2.378, origin[2]), yaw, (width * 0.36, 0.0, 0.03)))
+    from dress_rooms import add_box
+
+    add_box(
+        scene,
+        f"{name}_box_top",
+        (0.16, 0.08, 0.10),
+        _yaw_point((origin[0], 2.418, origin[2]), yaw, (width * 0.18, 0.0, 0.03)),
+        yaw,
+        mats["aged_paper"],
+        extras,
+    )
+    if name == "left_unit":
+        _stone_mortar(scene, mats, extras, _yaw_point((origin[0], 0.898, origin[2]), yaw, (-width * 0.34, 0, 0.06)))
+    if name == "right_unit":
+        _cyl(scene, f"{name}_canister", 0.058, 0.17, _yaw_point((origin[0], 0.898, origin[2]), yaw, (-width * 0.34, 0.085, 0.05)), mats["dull_tin"], extras)
+
+
+def _pack_brackets(scene, mats, extras) -> None:
+    for shelf, y in enumerate((1.398, 1.818)):
+        for i in range(7):
+            pos = (-2.90, y, -1.82 + i * 0.088)
+            if i % 2 == 0:
+                STOCK.place_chem(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 0.92)
+            else:
+                STOCK.place_wine(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 0.48)
+    _tin(scene, mats, extras, "wall_shelf_tin", (-2.90, 1.398, -1.16))
+    STOCK.place_beaker(scene, "wall_shelf_jar", (-2.90, 1.818, -1.16), 90, 0.78)
+    from dress_rooms import add_box
+
+    add_box(scene, "wall_shelf_box", (0.12, 0.07, 0.09), (-2.90, 1.433, -1.08), 90, mats["aged_paper"], extras)
+
+
+def _left_counter_row(scene, mats, extras) -> None:
+    for i in range(10):
+        pos = (-2.54, 0.86, 0.52 + i * 0.128)
+        if i % 3 == 0:
+            STOCK.place_chem(scene, f"left_counter_bottle_{i}", pos, 90, i, 1.05)
+        else:
+            STOCK.place_wine(scene, f"left_counter_bottle_{i}", pos, 90, i, 0.72)
+    _card(scene, "left_counter_paper", (0.20, 0.15), (-2.48, 0.868, 1.98), 8, mats["aged_paper"], extras, upright=False)
+
+
+def _counter(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    c = COUNTER
+    add_box(scene, "apothecary_counter_top", (c["w"], 0.055, c["d"]), (c["x"], c["top"] - 0.022, c["z"]), 0, mats["counter_top"], extras)
+    add_box(scene, "apothecary_counter_lip", (c["w"] + 0.03, 0.02, c["d"] + 0.03), (c["x"], c["top"] + 0.002, c["z"]), 0, mats["counter_top"], extras)
+    add_box(scene, "apothecary_counter_front", (c["w"], c["top"] - 0.06, 0.045), (c["x"], (c["top"] - 0.06) / 2, c["z"] - c["d"] / 2 + 0.02), 0, mats["shop_wood"], extras)
+    add_box(scene, "apothecary_counter_back", (c["w"], c["top"] - 0.06, 0.04), (c["x"], (c["top"] - 0.06) / 2, c["z"] + c["d"] / 2 - 0.02), 0, mats["shop_wood"], extras)
+    add_box(scene, "apothecary_counter_side_l", (0.04, c["top"] - 0.06, c["d"]), (c["x"] - c["w"] / 2, (c["top"] - 0.06) / 2, c["z"]), 0, mats["shop_wood"], extras)
+    add_box(scene, "apothecary_counter_side_r", (0.04, c["top"] - 0.06, c["d"]), (c["x"] + c["w"] / 2, (c["top"] - 0.06) / 2, c["z"]), 0, mats["shop_wood"], extras)
+    for i, x in enumerate((-1.05, -0.15, 0.75)):
+        add_box(scene, f"apothecary_counter_panel_{i}", (0.78, 0.50, 0.018), (c["x"] + x, 0.42, c["z"] - c["d"] / 2 - 0.008), 0, mats["shop_wood"], extras)
+        add_box(scene, f"apothecary_counter_rail_{i}", (0.80, 0.03, 0.02), (c["x"] + x, 0.68, c["z"] - c["d"] / 2 - 0.01), 0, mats["shop_wood"], extras)
+    add_box(scene, "hidden_drawer_front", (0.50, 0.15, 0.02), (0.42, 0.28, c["z"] - c["d"] / 2 - 0.014), 0, mats["shop_wood"], extras)
+    add_box(scene, "hidden_drawer_pull", (0.08, 0.016, 0.02), (0.42, 0.28, c["z"] - c["d"] / 2 - 0.030), 0, mats["apothecary_brass"], extras)
+
+
+def _counter_goods(scene, mats, extras) -> None:
+    # Keep the plate goods on the span the wide-counter camera actually frames.
+    _flat_book(scene, mats, extras, "counter_book_lower", (-0.72, COUNTER["top"] + 0.024, 0.46), 6, mats["leather"], 0.32, 0.22)
+    _flat_book(scene, mats, extras, "counter_book_upper", (-0.70, COUNTER["top"] + 0.068, 0.46), -4, mats["book_red"], 0.30, 0.20)
+    _card(scene, "counter_sheet", (0.32, 0.24), (-0.70, COUNTER["top"] + 0.006, 0.30), -12, mats["wall_paper_c"], extras, upright=False)
+    _root_bundle(scene, mats, extras, (-0.02, COUNTER["top"], 0.32))
+    _card(scene, "counter_ledger_paper", (0.42, 0.30), (-0.28, COUNTER["top"] + 0.006, 0.40), 8, mats["wall_paper_a"], extras, upright=False)
+    _flat_book(scene, mats, extras, "counter_ledger", (-0.24, COUNTER["top"] + 0.022, 0.42), 8, mats["leather"], 0.38, 0.26)
+    _card(scene, "counter_ledger_label", (0.20, 0.10), (-0.24, COUNTER["top"] + 0.070, 0.42), 8, mats["aged_paper"], extras, upright=False)
+    _metal_mortar(scene, mats, extras, (0.40, COUNTER["top"], 0.38))
+
+
+def _flat_book(scene, mats, extras, name, pos, yaw, cover, length, width) -> None:
+    from dress_rooms import add_box
+
+    x, y, z = pos
+    add_box(scene, f"{name}_pages", (length * 0.92, 0.052, width * 0.90), (x, y, z), yaw, mats["page_block"], extras)
+    add_box(scene, f"{name}_cover", (length, 0.016, width), (x, y + 0.034, z), yaw, cover, extras)
+    add_box(scene, f"{name}_back", (length, 0.016, width), (x, y - 0.032, z), yaw, cover, extras)
+    add_box(scene, f"{name}_spine", (0.026, 0.072, width), (x - length * 0.46, y, z), yaw, cover, extras)
+
+
+def _book_upright(scene, mats, extras, name, pos, yaw, red: bool) -> None:
+    from dress_rooms import add_box
+
+    cover = mats["book_red"] if red else mats["leather"]
+    add_box(scene, name, (0.038, 0.21, 0.145), (pos[0], pos[1] + 0.105, pos[2]), yaw, cover, extras)
+    add_box(scene, f"{name}_pages", (0.028, 0.19, 0.125), (pos[0], pos[1] + 0.105, pos[2]), yaw, mats["page_block"], extras)
+
+
+def _book_stack_upright(scene, mats, extras, name, pos, yaw, red: bool) -> None:
+    for i in range(4):
+        _book_upright(scene, mats, extras, f"{name}_{i}", _yaw_point(pos, yaw, (i * 0.040, 0, 0)), yaw + (5 if i == 3 else 0), red=red and i != 1)
+
+
+def _tin(scene, mats, extras, name, pos) -> None:
+    _cyl(scene, name, 0.040, 0.068, (pos[0], pos[1] + 0.034, pos[2]), mats["dull_tin"], extras, segments=14)
+    _cyl(scene, f"{name}_lid", 0.043, 0.012, (pos[0], pos[1] + 0.072, pos[2]), mats["dull_tin"], extras, segments=14)
+
+
+def _bottle(scene, mats, extras, name, pos, height: float, glass: str) -> None:
+    radius = 0.032 if height > 0.16 else 0.027
+    _lathe(
+        scene,
+        name,
+        (
+            (0.0, 0.0),
+            (radius * 0.92, 0.0),
+            (radius, height * 0.08),
+            (radius, height * 0.62),
+            (radius * 0.96, height * 0.70),
+            (radius * 0.62, height * 0.80),
+            (radius * 0.34, height * 0.88),
+            (radius * 0.30, height * 0.96),
+            (radius * 0.36, height),
+            (0.0, height),
+        ),
+        pos,
+        mats[glass],
+        extras,
+        16,
+    )
+    if glass in ("amber_glass", "brown_glass"):
+        _cyl(scene, f"{name}_fill", radius * 0.68, height * 0.46, (pos[0], pos[1] + height * 0.28, pos[2]), mats["amber_fill"] if glass == "amber_glass" else mats["brown_glass"], extras, segments=12)
+    _cyl(scene, f"{name}_label", radius * 1.04, height * 0.22, (pos[0], pos[1] + height * 0.32, pos[2]), mats["bottle_label"], extras, segments=14)
+    _cyl(scene, f"{name}_cork", radius * 0.32, height * 0.10, (pos[0], pos[1] + height + height * 0.03, pos[2]), mats["cork"], extras, segments=10)
+
+
+def _jar(scene, mats, extras, name, pos, radius, height, glass: str) -> None:
+    _lathe(
+        scene,
+        name,
+        (
+            (0.0, 0.0),
+            (radius * 0.92, 0.0),
+            (radius, height * 0.10),
+            (radius, height * 0.82),
+            (radius * 0.88, height * 0.92),
+            (radius * 0.70, height),
+            (0.0, height),
+        ),
+        pos,
+        mats[glass],
+        extras,
+        14,
+    )
+    _cyl(scene, f"{name}_contents", radius * 0.72, height * 0.52, (pos[0], pos[1] + height * 0.30, pos[2]), mats["dried_goods"], extras, segments=12)
+    _cyl(scene, f"{name}_lid", radius * 0.78, 0.012, (pos[0], pos[1] + height + 0.006, pos[2]), mats["cork"], extras, segments=12)
+
+
+def _stone_mortar(scene, mats, extras, pos) -> None:
+    _lathe(
+        scene,
+        "left_shelf_mortar",
+        (
+            (0.0, 0.0),
+            (0.048, 0.0),
+            (0.058, 0.012),
+            (0.070, 0.055),
+            (0.074, 0.078),
+            (0.062, 0.078),
+            (0.054, 0.050),
+            (0.040, 0.024),
+            (0.0, 0.020),
+        ),
+        pos,
+        mats["stone_mortar"],
+        extras,
+        16,
+    )
+    _cyl(scene, "left_shelf_pestle", 0.012, 0.13, (pos[0] + 0.018, pos[1] + 0.07, pos[2]), mats["stone_mortar"], extras, pitch=34)
+
+
+def _metal_mortar(scene, mats, extras, pos) -> None:
+    _lathe(
+        scene,
+        "counter_mortar",
+        (
+            (0.0, 0.0),
+            (0.086, 0.0),
+            (0.104, 0.020),
+            (0.124, 0.086),
+            (0.132, 0.124),
+            (0.108, 0.124),
+            (0.090, 0.078),
+            (0.064, 0.034),
+            (0.0, 0.030),
+        ),
+        pos,
+        mats["mortar_brass"],
+        extras,
+        20,
+    )
+    _lathe(
+        scene,
+        "counter_mortar_inside",
+        (
+            (0.0, 0.034),
+            (0.070, 0.038),
+            (0.096, 0.078),
+            (0.104, 0.112),
+            (0.0, 0.112),
+        ),
+        pos,
+        mats["mortar_inside"],
+        extras,
+        18,
+    )
+    _cyl(scene, "counter_mortar_rim", 0.128, 0.012, (pos[0], pos[1] + 0.122, pos[2]), mats["mortar_brass"], extras, segments=20)
+    _cyl(scene, "counter_pestle", 0.016, 0.24, (pos[0] + 0.028, pos[1] + 0.15, pos[2] + 0.010), mats["mortar_brass"], extras, pitch=22, yaw=18)
+    _cyl(scene, "counter_pestle_head", 0.030, 0.050, (pos[0] + 0.028, pos[1] + 0.055, pos[2] + 0.010), mats["mortar_brass"], extras, pitch=22, yaw=18)
+    _cyl(scene, "counter_mortar_foot", 0.078, 0.016, (pos[0], pos[1] + 0.008, pos[2]), mats["mortar_brass"], extras, segments=18)
+
+
+def _root_bundle(scene, mats, extras, pos) -> None:
+    from dress_rooms import add_box
+
+    x, y, z = pos
+    _cyl(scene, "counter_root_tie", 0.010, 0.030, (x, y + 0.030, z), mats["beam_wood"], extras, pitch=90)
+    roots = (
+        (-0.058, 0.010, 18, 0.30, 0.016),
+        (-0.022, 0.028, -12, 0.33, 0.014),
+        (0.024, -0.016, 24, 0.28, 0.017),
+        (0.054, 0.014, -20, 0.31, 0.013),
+        (0.008, -0.036, 8, 0.26, 0.015),
+        (-0.036, 0.034, 30, 0.29, 0.012),
+        (0.034, 0.030, -28, 0.27, 0.013),
+        (-0.012, -0.010, 6, 0.25, 0.012),
+        (0.014, 0.006, 14, 0.24, 0.011),
+        (-0.044, -0.022, -8, 0.22, 0.012),
+        (0.040, -0.028, 10, 0.23, 0.011),
+    )
+    for i, (dx, dz, yaw, length, radius) in enumerate(roots):
+        _cyl(scene, f"counter_root_{i}", radius, length, (x + dx, y + 0.026, z + dz), mats["root_wood"], extras, yaw=yaw, pitch=84)
+        _cyl(scene, f"counter_root_tip_{i}", radius * 0.45, length * 0.28, (x + dx * 1.4, y + 0.022, z + dz * 1.3), mats["root_wood"], extras, yaw=yaw + 8, pitch=78)
+    _card(scene, "counter_root_leaf_a", (0.12, 0.10), (x + 0.05, y + 0.06, z + 0.02), 18, mats["herb_leaf"], extras)
+    _card(scene, "counter_root_leaf_b", (0.11, 0.09), (x - 0.04, y + 0.055, z - 0.02), 70, mats["herb_leaf"], extras)
+    _card(scene, "counter_root_leaf_c", (0.10, 0.08), (x + 0.01, y + 0.05, z + 0.01), 128, mats["herb_seed"], extras)
+    _card(scene, "counter_root_leaf_d", (0.14, 0.08), (x + 0.03, y + 0.016, z + 0.02), 12, mats["herb_leaf"], extras, upright=False)
+    add_box(scene, "counter_root_scrap_a", (0.05, 0.006, 0.03), (x + 0.10, y + 0.005, z + 0.05), 28, mats["dried_goods"], extras)
+    add_box(scene, "counter_root_scrap_b", (0.04, 0.006, 0.024), (x - 0.08, y + 0.005, z + 0.04), -18, mats["dried_goods"], extras)
+    add_box(scene, "counter_root_scrap_c", (0.034, 0.005, 0.02), (x + 0.02, y + 0.005, z - 0.06), 12, mats["root_wood"], extras)
+
+
+def _stove(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    x, z = STOVE["x"], STOVE["z"]
+    iron = mats["cast_iron"]
+    for i, (dx, dz) in enumerate(((-0.15, 0.13), (0.15, 0.13), (-0.15, -0.13), (0.15, -0.13))):
+        _cyl(scene, f"stove_foot_{i}", 0.026, 0.11, (x + dx, 0.055, z + dz), iron, extras, segments=10)
+    _lathe(
+        scene,
+        "stove_body",
+        (
+            (0.0, 0.10),
+            (0.17, 0.10),
+            (0.23, 0.16),
+            (0.30, 0.30),
+            (0.328, 0.48),
+            (0.310, 0.64),
+            (0.26, 0.76),
+            (0.18, 0.88),
+            (0.0, 0.88),
+        ),
+        (x, 0.0, z),
+        iron,
+        extras,
+        24,
+    )
+    _cyl(scene, "stove_band_low", 0.330, 0.024, (x, 0.32, z), iron, extras, segments=24)
+    _cyl(scene, "stove_band_high", 0.312, 0.024, (x, 0.64, z), iron, extras, segments=24)
+    _cyl(scene, "stove_ash", 0.22, 0.08, (x, 0.150, z), iron, extras, segments=18)
+    add_box(scene, "stove_ash_drawer", (0.24, 0.07, 0.05), (x, 0.20, z + 0.27), 0, iron, extras)
+    add_box(scene, "stove_door_frame", (0.36, 0.42, 0.040), (x, 0.48, z + 0.300), 0, iron, extras)
+    add_box(scene, "stove_firebox", (0.26, 0.30, 0.02), (x, 0.48, z + 0.268), 0, mats["cast_iron"], extras)
+    add_box(scene, "stove_fire", (0.16, 0.18, 0.014), (x, 0.46, z + 0.286), 0, mats["stove_fire"], extras)
+    add_box(scene, "stove_door_l", (0.036, 0.36, 0.024), (x - 0.148, 0.48, z + 0.328), 0, iron, extras)
+    add_box(scene, "stove_door_r", (0.036, 0.36, 0.024), (x + 0.148, 0.48, z + 0.328), 0, iron, extras)
+    add_box(scene, "stove_door_t", (0.30, 0.036, 0.024), (x, 0.642, z + 0.328), 0, iron, extras)
+    add_box(scene, "stove_door_b", (0.30, 0.036, 0.024), (x, 0.318, z + 0.328), 0, iron, extras)
+    for i, dx in enumerate((-0.090, -0.045, 0.0, 0.045, 0.090)):
+        add_box(scene, f"stove_bar_{i}", (0.018, 0.30, 0.020), (x + dx, 0.48, z + 0.342), 0, iron, extras)
+    add_box(scene, "stove_handle", (0.066, 0.020, 0.034), (x + 0.17, 0.48, z + 0.334), 0, iron, extras)
+    _cyl(scene, "stove_lid", 0.176, 0.028, (x, 0.892, z), iron, extras, segments=20)
+    _cyl(scene, "stove_collar", 0.096, 0.070, (x, 0.935, z - 0.02), iron, extras, segments=16)
+    _cyl(scene, "stove_flue", 0.088, 1.02, (x, 1.46, z - 0.04), iron, extras, segments=18)
+    _cyl(scene, "stove_flue_joint", 0.108, 0.10, (x, 1.98, z - 0.04), iron, extras, segments=18)
+    _cyl(scene, "stove_flue_elbow", 0.092, 0.22, (x, 2.12, z - 0.14), iron, extras, pitch=90, segments=16)
+    _cyl(scene, "stove_flue_rise", 0.088, 0.86, (x, 2.54, z - 0.26), iron, extras, segments=18)
+    _cyl(scene, "stove_rod", 0.014, 1.22, (x - 0.48, 0.62, z - 0.08), mats["beam_wood"], extras, pitch=12)
+
+
+def _window_dress(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    wx, wy, wz = WINDOW["x"], WINDOW["y"], WINDOW["z"]
+    half_h, half_w = WINDOW["h"] / 2, WINDOW["w"] / 2
+    _yz_panel(scene, "window_fog_far", (1.90, 1.64), (wx - 0.62, wy, wz), mats["fog_blank"], extras)
+    _yz_panel(scene, "window_fog_near", (1.64, 1.40), (wx - 0.28, wy, wz), mats["fog_blank"], extras)
+    # Continuous fogged lights sit behind raised lead cames, so the window reads as glass.
+    lights = (
+        ("bl", wy - half_h + 0.028, wy - 0.026, wz - half_w + 0.028, wz - 0.030),
+        ("br", wy - half_h + 0.028, wy - 0.026, wz + 0.030, wz + half_w - 0.028),
+        ("tl", wy + 0.026, wy + half_h - 0.028, wz - half_w + 0.028, wz - 0.030),
+        ("tr", wy + 0.026, wy + half_h - 0.028, wz + 0.030, wz + half_w - 0.028),
+    )
+    for name, y0, y1, z0, z1 in lights:
+        _yz_panel(scene, f"window_light_{name}", (z1 - z0, y1 - y0), (wx + 0.006, (y0 + y1) / 2, (z0 + z1) / 2), mats["fog_glass"], extras)
+    add_box(scene, "window_backroom_case_l", (0.20, 1.48, 0.16), (wx + 0.06, wy, wz - half_w - 0.09), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_backroom_case_r", (0.20, 1.48, 0.16), (wx + 0.06, wy, wz + half_w + 0.09), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_backroom_sill", (0.28, 0.10, 1.66), (wx + 0.11, wy - half_h - 0.06, wz), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_backroom_head", (0.22, 0.12, 1.66), (wx + 0.06, wy + half_h + 0.08, wz), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_reveal_l", (0.12, 1.22, 0.05), (wx + 0.02, wy, wz - half_w + 0.01), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_reveal_r", (0.12, 1.22, 0.05), (wx + 0.02, wy, wz + half_w - 0.01), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_mullion", (0.062, WINDOW["h"] + 0.02, 0.052), (wx + 0.036, wy, wz), 0, mats["beam_wood"], extras)
+    add_box(scene, "window_meeting_rail", (0.058, 0.048, WINDOW["w"]), (wx + 0.036, wy, wz), 0, mats["beam_wood"], extras)
+    _diamond_cames(scene, mats, extras, wx + 0.018, wy - half_h + 0.028, wy - 0.026, wz - half_w + 0.028, wz - 0.030)
+    _diamond_cames(scene, mats, extras, wx + 0.018, wy - half_h + 0.028, wy - 0.026, wz + 0.030, wz + half_w - 0.028)
+    _diamond_cames(scene, mats, extras, wx + 0.018, wy + 0.026, wy + half_h - 0.028, wz - half_w + 0.028, wz - 0.030)
+    _diamond_cames(scene, mats, extras, wx + 0.018, wy + 0.026, wy + half_h - 0.028, wz + 0.030, wz + half_w - 0.028)
+
+
+def _clip_poly_rect(poly, y0, y1, z0, z1):
+    def clip(pts, inside, intersect):
+        if not pts:
+            return []
+        out = []
+        prev = pts[-1]
+        prev_in = inside(prev)
+        for cur in pts:
+            cur_in = inside(cur)
+            if cur_in:
+                if not prev_in:
+                    out.append(intersect(prev, cur))
+                out.append(cur)
+            elif prev_in:
+                out.append(intersect(prev, cur))
+            prev, prev_in = cur, cur_in
+        return out
+
+    def hit_y(a, b, y):
+        t = 0.0 if abs(b[0] - a[0]) < 1e-9 else (y - a[0]) / (b[0] - a[0])
+        return (y, a[1] + (b[1] - a[1]) * t)
+
+    def hit_z(a, b, z):
+        t = 0.0 if abs(b[1] - a[1]) < 1e-9 else (z - a[1]) / (b[1] - a[1])
+        return (a[0] + (b[0] - a[0]) * t, z)
+
+    pts = clip(poly, lambda p: p[0] >= y0 - 1e-6, lambda a, b: hit_y(a, b, y0))
+    pts = clip(pts, lambda p: p[0] <= y1 + 1e-6, lambda a, b: hit_y(a, b, y1))
+    pts = clip(pts, lambda p: p[1] >= z0 - 1e-6, lambda a, b: hit_z(a, b, z0))
+    pts = clip(pts, lambda p: p[1] <= z1 + 1e-6, lambda a, b: hit_z(a, b, z1))
+    return pts
+
+
+def _diamond_panes(scene, mats, extras, x, y0, y1, z0, z1) -> None:
+    spacing = 0.118
+    c0 = math.floor((z0 - y1) / spacing) * spacing
+    d0 = math.floor((z0 + y0) / spacing) * spacing
+    n = 0
+    c = c0
+    while c <= z1 - y0 + spacing:
+        d = d0
+        while d <= z1 + y1 + spacing:
+            raw = []
+            for cc, dd in ((c, d), (c + spacing, d), (c + spacing, d + spacing), (c, d + spacing)):
+                raw.append(((dd - cc) / 2.0, (dd + cc) / 2.0))
+            clipped = _clip_poly_rect(raw, y0, y1, z0, z1)
+            if len(clipped) >= 3:
+                positions, normals, uvs, indices = [], [], [], []
+                cy = sum(p[0] for p in clipped) / len(clipped)
+                cz = sum(p[1] for p in clipped) / len(clipped)
+                positions.extend((x, cy, cz))
+                normals.extend((1.0, 0.0, 0.0))
+                uvs.extend(((cz - z0) / max(1e-4, z1 - z0), (cy - y0) / max(1e-4, y1 - y0)))
+                ring = []
+                for py, pz in clipped:
+                    ring.append(len(positions) // 3)
+                    positions.extend((x, py, pz))
+                    normals.extend((1.0, 0.0, 0.0))
+                    uvs.extend(((pz - z0) / max(1e-4, z1 - z0), (py - y0) / max(1e-4, y1 - y0)))
+                for i in range(len(ring)):
+                    indices.extend((0, ring[i], ring[(i + 1) % len(ring)]))
+                scene.add_mesh(
+                    f"window_diamond_{int(y0 * 100)}_{int(z0 * 100)}_{n}",
+                    positions,
+                    normals,
+                    uvs,
+                    indices,
+                    mats[("fog_glass", "fog_glass_b", "fog_glass_c")[n % 3]],
+                    extras,
+                )
+                n += 1
+            d += spacing
+        c += spacing
+
+
+def _diamond_cames(scene, mats, extras, x, y0, y1, z0, z1) -> None:
+    spacing = 0.118
+    for family, sign in (("a", 1.0), ("b", -1.0)):
+        c = math.floor((z0 - sign * y1) / spacing) * spacing
+        limit = z1 - sign * y0 + spacing
+        n = 0
+        while c <= limit:
+            seg = _clip_diagonal(y0, y1, z0, z1, sign, c)
+            if seg:
+                (ya, za), (yb, zb) = seg
+                length = math.hypot(yb - ya, zb - za)
+                if length > 0.04:
+                    cy, cz = (ya + yb) / 2, (za + zb) / 2
+                    pitch = math.degrees(math.atan2(zb - za, yb - ya))
+                    from dress_rooms import add_box
+
+                    add_box(
+                        scene,
+                        f"window_came_{family}_{int(y0 * 100)}_{int(z0 * 100)}_{n}",
+                        (0.022, length, 0.018),
+                        (x, cy, cz),
+                        0,
+                        mats["lead_came"],
+                        extras,
+                        pitch=pitch,
+                    )
+                    n += 1
+            c += spacing
+
+
+def _clip_diagonal(y0, y1, z0, z1, sign, c):
+    pts = []
+    for y in (y0, y1):
+        z = sign * y + c
+        if z0 - 1e-6 <= z <= z1 + 1e-6:
+            pts.append((y, min(z1, max(z0, z))))
+    for z in (z0, z1):
+        y = (z - c) / sign
+        if y0 - 1e-6 <= y <= y1 + 1e-6:
+            pts.append((min(y1, max(y0, y)), z))
+    uniq = []
+    for p in pts:
+        if not any(abs(p[0] - q[0]) < 1e-4 and abs(p[1] - q[1]) < 1e-4 for q in uniq):
+            uniq.append(p)
+    if len(uniq) < 2:
+        return None
+    return uniq[0], uniq[1]
+
+
+def _hanging_herbs(scene, mats, extras) -> None:
+    spots = (
+        (-2.46, 2.76, 0.96, 0.72, False),
+        (-2.32, 2.76, 1.42, 0.66, True),
+        (-2.62, 2.74, 0.70, 0.68, False),
+        (-2.80, 2.72, -0.06, 0.70, True),
+        (-2.52, 2.72, -1.22, 0.62, False),
+        (-2.70, 2.70, -1.62, 0.58, True),
+        (2.38, 2.76, 1.16, 0.72, False),
+        (2.58, 2.76, 1.60, 0.66, True),
+        (2.24, 2.74, 1.94, 0.60, False),
+        (0.12, 2.76, 1.72, 0.54, True),
+        (-1.08, 2.74, 1.58, 0.52, False),
+        (-1.72, 2.72, -0.18, 0.58, False),
+        (-2.18, 2.74, 1.88, 0.62, True),
+        (1.85, 2.74, 1.70, 0.56, False),
+        (-2.40, 2.74, 0.40, 0.64, True),
+        (-2.76, 2.72, -0.86, 0.62, False),
+        (2.46, 2.74, 1.38, 0.66, False),
+        (-0.42, 2.76, 1.64, 0.52, True),
+        (-2.58, 2.74, 1.22, 0.64, False),
+        (-2.68, 2.72, -0.42, 0.60, True),
+        (2.32, 2.74, 1.78, 0.58, True),
+        (-1.40, 2.74, -0.55, 0.54, False),
+    )
+    for i, (x, y, z, length, seed) in enumerate(spots):
+        _herb_bunch(scene, mats, extras, f"herb_{i}", (x, y, z), length, seed)
+
+
+def _herb_bunch(scene, mats, extras, name, pos, length, seed: bool) -> None:
+    x, y, z = pos
+    mat = mats["herb_seed"] if seed else mats["herb_leaf"]
+    _cyl(scene, f"{name}_tie", 0.014, 0.055, (x, y, z), mats["beam_wood"], extras)
+    width = 0.40 if not seed else 0.32
+    hang = max(length, 0.74)
+    _card(scene, f"{name}_a", (width, hang), (x, y - hang / 2 - 0.02, z), 8, mat, extras)
+    _card(scene, f"{name}_b", (width * 0.96, hang * 0.97), (x, y - hang / 2 - 0.02, z), 46, mat, extras)
+    _card(scene, f"{name}_c", (width * 0.92, hang * 0.94), (x, y - hang / 2 - 0.02, z), 88, mat, extras)
+    _card(scene, f"{name}_d", (width * 0.88, hang * 0.91), (x, y - hang / 2 - 0.02, z), 132, mat, extras)
+    _card(scene, f"{name}_e", (width * 0.78, hang * 0.86), (x, y - hang / 2 - 0.03, z), 24, mat, extras)
+    _card(scene, f"{name}_f", (width * 0.70, hang * 0.80), (x + 0.02, y - hang / 2 - 0.04, z + 0.015), 64, mat, extras)
+    _card(scene, f"{name}_g", (width * 0.66, hang * 0.76), (x - 0.018, y - hang / 2 - 0.05, z - 0.012), 110, mat, extras)
+
+
+def _papers_and_curtain(scene, mats, extras) -> None:
+    from dress_rooms import add_box
+
+    # Papers sit on the plaster between the window and the stove, readable from the room.
+    _yz_panel(scene, "wall_paper_a", (0.38, 0.52), (-3.012, 1.86, -1.38), mats["wall_paper_a"], extras, yaw=3)
+    _yz_panel(scene, "wall_paper_b", (0.34, 0.46), (-3.012, 1.36, -1.48), mats["wall_paper_b"], extras, yaw=-5)
+    _yz_panel(scene, "wall_paper_c", (0.36, 0.48), (-3.012, 2.32, -1.32), mats["wall_paper_c"], extras, yaw=4)
+    _yz_panel(scene, "wall_paper_d", (0.32, 0.42), (-3.012, 1.70, 0.22), mats["wall_paper_b"], extras, yaw=-4)
+    _yz_panel(scene, "wall_paper_e", (0.30, 0.40), (-2.55, 1.78, -2.455), mats["wall_paper_a"], extras, yaw=90)
+    add_box(scene, "wall_paper_pin_a", (0.018, 0.018, 0.018), (-2.985, 2.07, -1.38), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_b", (0.018, 0.018, 0.018), (-2.985, 1.57, -1.46), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_c", (0.018, 0.018, 0.018), (-2.985, 2.50, -1.34), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_d", (0.018, 0.018, 0.018), (-2.985, 1.89, 0.22), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "shop_curtain", (1.35, 2.15, 0.04), (0.15, 1.15, -2.42), 0, mats["curtain"], extras)
+    add_box(scene, "shop_curtain_fold", (0.18, 2.15, 0.06), (-0.52, 1.15, -2.40), 0, mats["curtain"], extras)
+    add_box(scene, "shop_curtain_fold_b", (0.14, 2.15, 0.05), (-0.28, 1.15, -2.39), 8, mats["curtain"], extras)
+    add_box(scene, "shop_curtain_fold_c", (0.12, 2.15, 0.05), (0.42, 1.15, -2.39), -10, mats["curtain"], extras)
+
+
+def _play_furniture(scene, mats) -> None:
+    from dress_rooms import MODELS as MODEL_ROOT
+    from dress_rooms import append_gltf
+
+    append_gltf(scene, MODEL_ROOT / "wooden_stool_01", "hearth_stool", (-2.05, 0.0, -0.85), 15, (1, 1, 1))
+    append_gltf(scene, MODEL_ROOT / "dining_chair_02", "hearth_chair", (-0.70, 0.0, -1.85), 20, (1, 1, 1))
+    append_gltf(scene, MODEL_ROOT / "fishermans_hat", "chair_hat", (-0.70, 0.48, -1.85), 20, (1, 1, 1))
+
+
+def _yaw_point(origin, yaw, local):
+    yaw_r = math.radians(yaw or 0)
+    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
+    lx, ly, lz = local
+    return (origin[0] + lx * cy + lz * sy, origin[1] + ly, origin[2] - lx * sy + lz * cy)
+
+
+def _lathe(scene, name, profile, pos, material, extras, segments=14) -> None:
+    positions, normals, uvs, indices = [], [], [], []
+    rings = len(profile)
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        for r in range(rings - 1):
+            r0, y0 = profile[r]
+            r1, y1 = profile[r + 1]
+            pts = (
+                (math.cos(a0) * r0, y0, math.sin(a0) * r0),
+                (math.cos(a1) * r0, y0, math.sin(a1) * r0),
+                (math.cos(a1) * r1, y1, math.sin(a1) * r1),
+                (math.cos(a0) * r1, y1, math.sin(a0) * r1),
+            )
+            dy, dr = y1 - y0, r1 - r0
+            nx, ny = dy, -dr
+            length = math.hypot(nx, ny) or 1.0
+            nx, ny = -nx / length, -ny / length
+            base = len(positions) // 3
+            for p, uv, ang in (
+                (pts[0], (i / segments, r / rings), a0),
+                (pts[3], (i / segments, (r + 1) / rings), a0),
+                (pts[2], ((i + 1) / segments, (r + 1) / rings), a1),
+                (pts[1], ((i + 1) / segments, r / rings), a1),
+            ):
+                positions.extend((p[0] + pos[0], p[1] + pos[1], p[2] + pos[2]))
+                normals.extend((math.cos(ang) * nx, ny, math.sin(ang) * nx))
+                uvs.extend(uv)
+            indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def _cyl(scene, name, radius, height, position, material, extras, yaw=0.0, pitch=0.0, segments=16, caps=True) -> None:
+    from dress_rooms import transform
+
+    positions, normals, uvs, indices = [], [], [], []
+    hy = height / 2
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        pts = (
+            (math.cos(a0) * radius, -hy, math.sin(a0) * radius),
+            (math.cos(a1) * radius, -hy, math.sin(a1) * radius),
+            (math.cos(a1) * radius, hy, math.sin(a1) * radius),
+            (math.cos(a0) * radius, hy, math.sin(a0) * radius),
+        )
+        n = (math.cos((a0 + a1) / 2), 0.0, math.sin((a0 + a1) / 2))
+        base = len(positions) // 3
+        for p, uv in zip(pts, ((i / segments, 0), ((i + 1) / segments, 0), ((i + 1) / segments, 1), (i / segments, 1))):
+            positions.extend(p)
+            normals.extend(n)
+            uvs.extend(uv)
+        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    if caps:
+        for y, ny, flip in ((hy, 1.0, False), (-hy, -1.0, True)):
+            centre = len(positions) // 3
+            positions.extend((0.0, y, 0.0))
+            normals.extend((0.0, ny, 0.0))
+            uvs.extend((0.5, 0.5))
+            ring = []
+            for i in range(segments):
+                a = (i / segments) * math.tau
+                ring.append(len(positions) // 3)
+                positions.extend((math.cos(a) * radius, y, math.sin(a) * radius))
+                normals.extend((0.0, ny, 0.0))
+                uvs.extend((0.5 + 0.5 * math.cos(a), 0.5 + 0.5 * math.sin(a)))
+            for i in range(segments):
+                a = ring[i]
+                b = ring[(i + 1) % segments]
+                if flip:
+                    indices.extend((centre, b, a))
+                else:
+                    indices.extend((centre, a, b))
+    positions, normals = transform(positions, normals, position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def _yz_panel(scene, name, size, pos, material, extras, yaw=0.0) -> None:
+    w, h = size
+    corners = ((0.0, -h / 2, -w / 2), (0.0, -h / 2, w / 2), (0.0, h / 2, w / 2), (0.0, h / 2, -w / 2))
+    yaw_r = math.radians(yaw or 0)
+    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
+    positions, normals, uvs = [], [], []
+    uv = ((0, 0), (1, 0), (1, 1), (0, 1))
+    for (x, y, z), tex in zip(corners, uv):
+        rx = x * cy + z * sy
+        rz = -x * sy + z * cy
+        positions.extend((rx + pos[0], y + pos[1], rz + pos[2]))
+        normals.extend((cy, 0.0, -sy))
+        uvs.extend(tex)
+    scene.add_mesh(name, positions, normals, uvs, [0, 1, 2, 0, 2, 3], material, extras)
+
+
+def _card(scene, name, size, pos, yaw, material, extras, upright=True) -> None:
+    w, h = size
+    if upright:
+        corners = [(-w / 2, -h / 2, 0), (w / 2, -h / 2, 0), (w / 2, h / 2, 0), (-w / 2, h / 2, 0)]
+        normal = (0, 0, 1)
+    else:
+        corners = [(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)]
+        normal = (0, 1, 0)
+    yaw_r = math.radians(yaw or 0)
+    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
+    positions, normals, uvs = [], [], []
+    uv = ((0, 0), (1, 0), (1, 1), (0, 1))
+    for (x, y, z), tex in zip(corners, uv):
+        rx = x * cy + z * sy
+        rz = -x * sy + z * cy
+        positions.extend((rx + pos[0], y + pos[1], rz + pos[2]))
+        nx = normal[0] * cy + normal[2] * sy
+        nz = -normal[0] * sy + normal[2] * cy
+        normals.extend((nx, normal[1], nz))
+        uvs.extend(tex)
+    scene.add_mesh(name, positions, normals, uvs, [0, 1, 2, 0, 2, 3], material, extras)

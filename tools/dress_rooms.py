@@ -2441,10 +2441,12 @@ def add_whitechapel_light_anchors(scene: Scene, layout: dict) -> None:
         pos = module["position"]
         if module["id"] == "light_ceiling_backroom":
             # The plate's only room lamp is the low-wick oil lamp on the counter.
+            # Keep the light beside the chimney so the glass does not clip to white.
             extras["light_kind"] = "window"
-            extras["intensity"] = 0.72
+            extras["intensity"] = 0.48
+            extras["distance"] = 4.2
             extras["color"] = [1.0, 0.72, 0.38]
-            scene.add_empty(module["id"], (0.18, 1.28, 0.52), extras)
+            scene.add_empty(module["id"], (0.18, 1.22, 0.48), extras)
             continue
         # Keep the accepted dressed lamp height: ceiling fixtures previously sat
         # 0.72 m below the cube centre, other fixtures 0.12 m below it.
@@ -2500,6 +2502,8 @@ def dress(slug: str) -> None:
             add_window_frame(scene, module, mats["wood"])
     by_id = {module["id"]: module for module in layout["modules"]}
     for door_id in DOOR_LEAVES[slug]:
+        if slug == "whitechapel_apothecary":
+            continue
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":

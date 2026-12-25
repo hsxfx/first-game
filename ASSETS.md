@@ -6,7 +6,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 
 | Asset | Source | License |
 | --- | --- | --- |
-| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` and `tools/dress_whitechapel.py` with the Poly Haven assets below. Beams, shop shelves, counter, cast-iron stove, hanging herbs, diamond window joinery, and the counter balance are original geometry | MIT layout (`LICENSE`); Poly Haven assets CC0 |
+| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` and `tools/dress_whitechapel.py` with the Poly Haven and 3DAssets files below. Beams, shop shelves, counter, cast-iron stove, hanging herbs, diamond window joinery, fogged glass, handwritten papers, and herb sprites are original work from this repository | MIT layout (`LICENSE`); Poly Haven and 3DAssets CC0 |
 | 221B Baker Street map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
 | Scotland Yard map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
 | Royal Opera backstage map | Original geometry from `source/layouts/royal_opera_backstage.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
@@ -61,7 +61,9 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls |
 | [Oak Wood Planks](https://polyhaven.com/a/oak_wood_planks) | Dimitrios Savva | Wood trim, doors, and frames |
 | [Dark Wooden Planks](https://polyhaven.com/a/dark_wooden_planks) | Amal Kumar | Wood floors |
-| [Grey Plaster 02](https://polyhaven.com/a/grey_plaster_02) | Rob Tuytel | Whitechapel stained plaster |
+| [Grey Plaster 02](https://polyhaven.com/a/grey_plaster_02) | Rob Tuytel | Shared plaster walls |
+| [Worn Mossy Plasterwall](https://polyhaven.com/a/worn_mossy_plasterwall) | Amal Kumar | Whitechapel stained plaster |
+| [Dry Decay Leaves](https://polyhaven.com/a/dry_decay_leaves) | Amal Kumar | Whitechapel jar contents and root scraps |
 | [Wood Table Worn](https://polyhaven.com/a/wood_table_worn) | Dimitrios Savva, Rico Cilliers | Whitechapel beams, shop wood, and counter |
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |
 | [Metal Plate](https://polyhaven.com/a/metal_plate) | Rob Tuytel | Iron and lamps |
@@ -71,7 +73,8 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Wooden Stool 01](https://polyhaven.com/a/wooden_stool_01) | Kuutti Siitonen | Whitechapel stool |
 | [Wooden Bookshelf Worn](https://polyhaven.com/a/wooden_bookshelf_worn) | Ulan Cabanilla | Shop and parlor shelves |
 | [Vintage Oil Lamp](https://polyhaven.com/a/vintage_oil_lamp) | Monsta3D | Counter and parlor lamps |
-| [Wine Bottles 01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | Counter bottles |
+| [Wicker Basket 01](https://polyhaven.com/a/wicker_basket_01) | Kuutti Siitonen | Whitechapel floor basket |
+| [Wine Bottles 01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | Whitechapel shelf and counter bottles |
 | [Book Encyclopedia Set 01](https://polyhaven.com/a/book_encyclopedia_set_01) | John Malcolm | Ledgers and tea-table books |
 | [Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | Kirill Sannikov | 221B armchair |
 | [Sofa 01](https://polyhaven.com/a/Sofa_01) | Kirill Sannikov | 221B sofa |
@@ -79,7 +82,7 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [School Desk 01](https://polyhaven.com/a/SchoolDesk_01) | Ethan Place | 221B desk |
 | [Mantel Clock 01](https://polyhaven.com/a/mantel_clock_01) | Yann Kervran, Rico Cilliers | 221B mantel |
 | [Street Lamp 01](https://polyhaven.com/a/street_lamp_01) | Josh Dean | Scotland Yard lamp |
-| [Chemistry Set](https://polyhaven.com/a/chemistry_set) | Jiří Ptáček | Whitechapel counter |
+| [Chemistry Set](https://polyhaven.com/a/chemistry_set) | Jiří Ptáček | Whitechapel shelf bottles and jars |
 | [Painted Wooden Cabinet](https://polyhaven.com/a/painted_wooden_cabinet) | Kirill Sannikov | Cabinets in the three rooms |
 | [Clipboard](https://polyhaven.com/a/clipboard) | ProgrammerOnCoffee | Yard duty desk |
 | [Binder Notebook](https://polyhaven.com/a/binder_notebook) | DaDrood | Yard duty desk |
@@ -87,6 +90,12 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Marble 01](https://polyhaven.com/a/marble_01) | Rob Tuytel | Fireplace surrounds |
 | [Sandstone Blocks 08](https://polyhaven.com/a/sandstone_blocks_08) | Rob Tuytel | Yard piers, lintel, and ashlar dado |
 | [Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001) | Dimitrios Savva, Rico Cilliers | Yard stone courses and pier caps |
+
+3DAssets.dev files are CC0 1.0 (`assets/licenses/3dassets-CC0.txt`).
+
+| Asset | Author | Used for |
+| --- | --- | --- |
+| [Witch Cottage and Apothecary brass scales](https://3dassets.dev/assets/witch-cottage-and-apothecary-brass-scales-7295edbc) | 3DAssets.dev | Whitechapel counter balance |
 
 Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack author is Quaternius.
 
