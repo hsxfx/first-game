@@ -8,18 +8,27 @@
 
 | 路径 | 谁写 | 作用 |
 | --- | --- | --- |
-| `data/story/index.json` | 剧本 | 开场从哪一场开始，以及场次文件 |
-| `data/story/scenes/<scene_id>.json` | 剧本 | 已放行场次，保持 Drive 上的 schema 4.4，正文不改 |
+| `data/story/manifest.json` | 剧本 | 入口场次和已转换场次路径。运行时优先读这份 |
+| `data/story/scenes/<scene_id>.json` | 剧本 | 已放行场次。可以是转换后的运行时 JSON，也可以是 Drive 上的 schema 4.4。正文不改 |
+| `data/story/index.json` | 运行时 | 没有 `manifest.json` 时的后备清单 |
 | `data/world/play.json` | 运行时先放一版，场景可改站位 | 地图、出生点、可交谈的人、出口 |
 | `assets/maps/<map_id>.glb` | 场景 | 可选。有文件就加载，没有就用程序白盒 |
 | `assets/chars/<char_id>.glb` | 场景 | 可选。有文件就加载，没有就用胶囊占位 |
-| `assets/manifest.json` | 场景 | 每个提交进仓库的模型：路径、许可、来源 |
+| `assets/manifest.json` | 场景 | 每个提交进仓库的模型：`path`、许可、来源。运行时只加载这里列出的 GLB |
 
 `<scene_id>` 用剧本里的 id，例如 `V01_S01`。`<map_id>` 目前是 `whitechapel`、`baker_221b`。`<char_id>` 用剧本人物 id：`char_mc`、`char_npc_harold`、`char_joan`、`char_charlotte`。
 
+`assets/manifest.json` 的每一项至少包含：
+
+```json
+{ "id": "map_whitechapel", "path": "assets/maps/whitechapel.glb", "license": "CC0-1.0", "source": "作者或来源页" }
+```
+
 ## 场次 JSON
 
-直接放入已放行的 `V01_Sxx.json`。运行时读取：
+优先读剧本同事写下的转换结果，说明在 `data/story/CONTRACT.md`。转换文件把节点放在顶层 `nodes`，说话人用 `speaker_label`，并带 `next_scene_id`。
+
+若文件仍是已放行的 schema 4.4，运行时从 `scenes[0].nodes` 读取。两种文件都认这些字段：
 
 - `scene_id`、`entry_node_id`、`scenes[0].nodes`
 - 节点 `type`：`narration`、`action`、`inner_thought`、`dialogue`、`choice`

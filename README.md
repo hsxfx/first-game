@@ -2,7 +2,7 @@
 
 浏览器里的第三人称开场：在白教堂药房走动，靠近老哈罗德交谈，选择写入旗标，再存档、读档。白教堂一场结束后，可以前往贝克街 221B。
 
-对白来自已放行的 `V01_S01`、`V01_S02`，正文不改写。数据路径见 [docs/CONTRACT.md](docs/CONTRACT.md)。
+对白来自已放行的 `V01_S01`、`V01_S02` 转换数据，正文不改写。数据路径见 [docs/CONTRACT.md](docs/CONTRACT.md) 和 [data/story/CONTRACT.md](data/story/CONTRACT.md)。
 
 ## 运行
 
