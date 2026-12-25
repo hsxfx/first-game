@@ -94,7 +94,7 @@ Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack au
 | [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Whitechapel and 221B hearth surrounds |
 | [Column Square Big](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Scotland Yard gate piers |
 
-Kenney Particle Pack flames are CC0 1.0 (`assets/licenses/kenney-CC0.txt`). The pack author is Kenney Vleugels (Kenney.nl). Source: [Particle Pack](https://kenney.nl/assets/particle-pack). The vendored files are the transparent `flame_01` through `flame_04` sprites.
+Kenney Particle Pack flames are CC0 1.0 (`assets/licenses/kenney-CC0.txt`). The pack author is Kenney Vleugels (Kenney.nl). Source: [Particle Pack](https://kenney.nl/assets/particle-pack). The vendored files are the transparent `flame_01` through `flame_06` sprites.
 
 | Asset | Author | Used for |
 | --- | --- | --- |

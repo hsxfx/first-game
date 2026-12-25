@@ -1072,12 +1072,13 @@ def add_fire_log(scene: Scene, name: str, radius: float, length: float, position
         add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
 
 
-def add_flame_card(scene: Scene, name: str, width: float, height: float, position, yaw: float, material: int, extras) -> None:
+def add_flame_card(scene: Scene, name: str, width: float, height: float, position, yaw: float, material: int, extras, flip: bool = False) -> None:
     """Upright flame sprite. The card base sits on position and faces local +Z."""
     hw = width / 2.0
     positions = [-hw, 0.0, 0.0, hw, 0.0, 0.0, hw, height, 0.0, -hw, height, 0.0]
     normals = [0.0, 0.0, 1.0] * 4
-    uvs = [0.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0]
+    # glTF v=0 is the top of the image, so the flame base samples the bottom row.
+    uvs = [1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0] if flip else [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
     indices = [0, 1, 2, 0, 2, 3]
     positions, normals = transform(positions, normals, position, yaw)
     scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
@@ -1109,22 +1110,73 @@ def encode_png_rgba(width: int, height: int, rgba: bytes) -> bytes:
 
 
 def tint_kenney_flame(path: Path) -> bytes:
-    """Keep the Kenney flame shape and alpha, and color the gray sprite as fire."""
+    """Crop the Kenney sprite to the flame and color it as a bright, opaque tongue."""
     raw, width, height = png_rgba(path)
-    tinted = bytearray(len(raw))
-    for i in range(0, len(raw), 4):
-        lum = max(raw[i], raw[i + 1], raw[i + 2]) / 255.0
-        # Hotter cores go yellow. The soft edge stays orange.
-        tinted[i] = min(255, int(255 * min(1.0, lum * 1.35)))
-        tinted[i + 1] = min(255, int(168 * lum + 70 * lum * lum))
-        tinted[i + 2] = min(255, int(28 * lum))
-        tinted[i + 3] = min(255, int(raw[i + 3] * 1.45))
-    return encode_png_rgba(width, height, bytes(tinted))
+    # Keep the main tongue. A few Kenney sprites include a detached spark.
+    seen = bytearray(width * height)
+    best = []
+    for y in range(height):
+        for x in range(width):
+            start = y * width + x
+            if seen[start] or raw[start * 4 + 3] <= 16:
+                continue
+            stack = [(x, y)]
+            seen[start] = 1
+            cells = []
+            while stack:
+                cx0, cy0 = stack.pop()
+                cells.append((cx0, cy0))
+                for nx, ny in ((cx0 - 1, cy0), (cx0 + 1, cy0), (cx0, cy0 - 1), (cx0, cy0 + 1)):
+                    if nx < 0 or ny < 0 or nx >= width or ny >= height:
+                        continue
+                    idx = ny * width + nx
+                    if seen[idx] or raw[idx * 4 + 3] <= 16:
+                        continue
+                    seen[idx] = 1
+                    stack.append((nx, ny))
+            if len(cells) > len(best):
+                best = cells
+    if not best:
+        raise RuntimeError(f"empty flame sprite {path}")
+    keep = bytearray(width * height)
+    for x, y in best:
+        for ny in range(max(0, y - 2), min(height, y + 3)):
+            row = ny * width
+            for nx in range(max(0, x - 2), min(width, x + 3)):
+                keep[row + nx] = 1
+    xs = [cell[0] for cell in best]
+    ys = [cell[1] for cell in best]
+    margin = 6
+    x0 = max(0, min(xs) - margin)
+    y0 = max(0, min(ys) - margin)
+    x1 = min(width - 1, max(xs) + margin)
+    y1 = min(height - 1, max(ys) + margin)
+    crop_w = x1 - x0 + 1
+    crop_h = y1 - y0 + 1
+    tinted = bytearray(crop_w * crop_h * 4)
+    for y in range(crop_h):
+        for x in range(crop_w):
+            src = ((y0 + y) * width + (x0 + x)) * 4
+            dst = (y * crop_w + x) * 4
+            if not keep[(y0 + y) * width + (x0 + x)]:
+                continue
+            lum = max(raw[src], raw[src + 1], raw[src + 2]) / 255.0
+            alpha = raw[src + 3] / 255.0
+            if alpha < 0.04:
+                continue
+            # Opaque orange body, with a yellow-white core. The fringe stays soft.
+            body = min(1.0, alpha ** 0.42)
+            core = lum ** 1.35
+            tinted[dst] = 255
+            tinted[dst + 1] = min(255, int(46 + 200 * core))
+            tinted[dst + 2] = min(255, int(2 + 170 * core * core))
+            tinted[dst + 3] = min(255, int(255 * body))
+    return encode_png_rgba(crop_w, crop_h, bytes(tinted))
 
 
 def parlor_flame_materials(scene: Scene) -> list[int]:
     materials = []
-    for flame in ("flame_01", "flame_02", "flame_03", "flame_04"):
+    for flame in ("flame_01", "flame_02", "flame_03", "flame_04", "flame_05", "flame_06"):
         texture = scene.texture_bytes(
             f"kenney-flame-{flame}",
             flame,
@@ -1133,14 +1185,14 @@ def parlor_flame_materials(scene: Scene) -> list[int]:
         )
         material = scene.material_pbr(
             flame,
-            (1.0, 1.0, 1.0),
+            (0.22, 0.08, 0.02),
             texture=texture,
             roughness=1.0,
-            emissive=(1.0, 0.55, 0.12),
+            emissive=(1.20, 0.50, 0.06),
             emissive_texture=texture,
             double_sided=True,
         )
-        # The Kenney flame PNGs carry a transparent background.
+        # The cropped Kenney sprites keep a soft edge, but the flame body stays opaque.
         scene.materials[material]["alphaMode"] = "BLEND"
         materials.append(material)
     return materials
@@ -1199,41 +1251,49 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             pitch,
         )
     if name == "parlor_hearth":
-        # The ember boxes read as flat orange bars through the grate.
+        # Flame tongues rise from the top of the log pile, not as a sheet across the logs.
         flames = parlor_flame_materials(scene)
+        def log_seat(x: float) -> tuple[float, float]:
+            crest = bed_y
+            face = mid_z
+            for dx, lift, dz, log_yaw, pitch, length, radius_scale in logs:
+                axis = log_axis(log_yaw, pitch)
+                radius = log_r * radius_scale
+                t = 0.0 if abs(axis[0]) < 1e-4 else (x - (cx + dx)) / axis[0]
+                t = max(-length / 2.0, min(length / 2.0, t))
+                axis_y = bed_y + 0.03 + lift + axis[1] * t
+                axis_z = mid_z + dz + axis[2] * t
+                top = axis_y + radius
+                if top > crest:
+                    crest = top
+                    face = axis_z + radius * 0.78
+            return crest, face
+
+        # dx, width, height, sprite, yaw offset, mirrored
+        # Each tongue sits on the local log crest and rises into the opening.
         cards = (
-            (-0.28, 0.00, 0.30, 0.50, 0),
-            (-0.14, 0.02, 0.28, 0.46, 1),
-            (0.00, -0.01, 0.32, 0.54, 2),
-            (0.14, 0.02, 0.28, 0.44, 3),
-            (0.28, 0.00, 0.30, 0.48, 0),
-            (-0.20, 0.03, 0.24, 0.38, 2),
-            (0.18, 0.03, 0.24, 0.36, 1),
+            (-0.20, 0.11, 0.28, 4, 7.0, False),
+            (-0.09, 0.12, 0.32, 5, -4.0, True),
+            (0.02, 0.12, 0.30, 4, 3.0, False),
+            (0.13, 0.11, 0.26, 5, -6.0, True),
+            (-0.01, 0.10, 0.22, 4, 9.0, True),
+            (0.21, 0.10, 0.24, 5, -8.0, False),
         )
-        # Sit just behind the grate bars and in front of the logs, so the flames read through the opening.
-        flame_z = front - 0.07
-        flame_base = bed_y + 0.04
-        for i, (dx, dz, card_w, card_h, flame) in enumerate(cards):
+        for i, (dx, card_w, card_h, flame, yaw_off, flip) in enumerate(cards):
+            crest, face = log_seat(cx + dx)
+            base = crest - 0.13
+            # Keep the pointed tips below the surround lintel.
+            card_h = min(card_h, max(0.12, 3.90 - base))
             add_flame_card(
                 scene,
                 f"{name}_flame_{i}",
                 card_w,
                 card_h,
-                (cx + dx, flame_base, flame_z + dz),
-                yaw,
+                (cx + dx, base, min(front - 0.07, face + 0.02)),
+                yaw + yaw_off,
                 flames[flame],
                 extras,
-            )
-            # A crossed card keeps the flame readable when the hearth is seen off-axis.
-            add_flame_card(
-                scene,
-                f"{name}_flame_{i}_cross",
-                card_w * 0.82,
-                card_h,
-                (cx + dx, flame_base, flame_z + dz),
-                yaw + 90.0,
-                flames[flame],
-                extras,
+                flip,
             )
         return
     # Small ember lumps sit under the logs, behind the grate, not as a front bar.
