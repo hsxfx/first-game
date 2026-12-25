@@ -36,19 +36,26 @@ function attachMapLights(mapScene, night, dressed) {
     const extras = obj.userData || {};
     if (extras.kind !== "light") return;
     const color = extras.color || [1, 0.84, 0.48];
-    const intensity = (extras.intensity || 1.6) * (night ? 0.45 : 1);
+    const base = extras.intensity || 1.6;
+    // Dressed fixtures sit inside their own mesh, centimetres from the ceiling.
+    // Hang the lamp into the room and lower the candela so the fixture and the
+    // plaster around it stay short of clipping.
+    const ceiling = extras.light_kind === "ceiling";
+    const intensity = dressed
+      ? Math.min(base, ceiling ? 0.55 : 0.85) * (night ? 0.45 : 1)
+      : base * (night ? 0.45 : 1);
     const distance = extras.distance || 8;
     const lamp = new THREE.PointLight(
       new THREE.Color(color[0], color[1], color[2]),
       intensity,
       distance,
-      1.6
+      dressed ? 2 : 1.6
     );
-    // Dressed meshes are baked in world space, so the fixture center is the lamp.
     const local = new THREE.Vector3(0, -0.05, 0);
     if (dressed && obj.isMesh && obj.geometry) {
       obj.geometry.computeBoundingBox();
       obj.geometry.boundingBox.getCenter(local);
+      local.y -= ceiling ? 0.72 : 0.12;
     }
     lamp.position.copy(local);
     obj.add(lamp);
@@ -57,15 +64,23 @@ function attachMapLights(mapScene, night, dressed) {
 
 function applyRoomLights(mapScene, night, dressed) {
   hemi.intensity = night ? 0.14 : 0.42;
+  hemi.color.set(0xc9d2dc);
+  hemi.groundColor.set(0x3a2a20);
   if (dressed) {
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = night ? 1.05 : 1.18;
+    renderer.toneMappingExposure = night ? 1.0 : 1.08;
     scene.fog.near = 40;
     scene.fog.far = 80;
-    key.intensity = night ? 1.2 : 1.55;
+    // Downward faces miss the key and the camera fill. The hemisphere ground
+    // term is the only shared light that reaches a ceiling underside, so keep
+    // that bounce bright enough for plaster, wood, and stone.
+    hemi.color.set(0xdce4ec);
+    hemi.groundColor.set(0xf2e6d4);
+    hemi.intensity = night ? 0.42 : 1.35;
+    key.intensity = night ? 0.95 : 1.35;
     key.color.set(night ? 0xb7c4d6 : 0xffe1c2);
     key.position.set(4.5, 7.5, 3.2);
-    fill.intensity = night ? 0.7 : 1.05;
+    fill.intensity = night ? 0.55 : 0.88;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
     attachMapLights(mapScene, night, true);
     return;
