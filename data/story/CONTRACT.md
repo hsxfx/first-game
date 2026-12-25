@@ -125,6 +125,6 @@ Each speaker with an id records whether a placeholder mesh already exists. If it
 
 ## Play gaps
 
-`gaps.json` also records play-graph gaps: a next pointer that names a scene with no scene file, a scene file that play order does not reach, a next pointer that leaves a volume or route with no continuation, a volume or route whose play order ends with no next pointer, and a speaker or location id in `runtime.json` that has no cast or location row.
+`gaps.json` also records play-graph gaps: a next pointer that names a scene with no scene file, a scene file that play order does not reach, a next pointer that leaves a volume or route with no continuation, a volume or route whose play order ends with no next pointer, and a speaker or location id in `runtime.json` that has no cast or location row. A missing named scene is converted only when the source file is released under the rules above. A volume or route end stays an end unless the source script names a continuation.
 
 `check_story.py` fails when one of those gaps is present and `gaps.json` does not record it, or when `runtime.json` disagrees with the scene files, locations, or manifest.
