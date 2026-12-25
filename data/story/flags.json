@@ -1,5 +1,150 @@
 {
   "flags": {
+    "HK_C01_POISONED_LEDGER": {
+      "flag_id": "HK_C01_POISONED_LEDGER",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C1",
+          "choice_id": "V01_S04_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "HK_C01_POISONED_LEDGER",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "HK_C01_POISONED_LEDGER",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "HK_F01_SCARLET_DISGUISE": {
+      "flag_id": "HK_F01_SCARLET_DISGUISE",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "HK_F01_SCARLET_DISGUISE",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "HK_F01_SCARLET_DISGUISE",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "hk_e01_watson_manuscript_seen": {
+      "flag_id": "hk_e01_watson_manuscript_seen",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_e01_watson_manuscript_seen",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_e01_watson_manuscript_seen",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_e01_watson_manuscript_seen",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "hk_e01_watson_manuscript_seen",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "hk_f01_scarlet_disguise_seen": {
+      "flag_id": "hk_f01_scarlet_disguise_seen",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_f01_scarlet_disguise_seen",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_f01_scarlet_disguise_seen",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "hk_f01_scarlet_disguise_seen",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "hk_f01_scarlet_disguise_seen",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "item_brass_pin_left_clara": {
+      "flag_id": "item_brass_pin_left_clara",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C2",
+          "choice_id": "V01_S03_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "item_brass_pin_left_clara",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "item_brass_pin_left_clara",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
     "item_stash_pure_half_vial_held": {
       "flag_id": "item_stash_pure_half_vial_held",
       "writes": [
@@ -18,6 +163,48 @@
         "flag_id": "item_stash_pure_half_vial_held",
         "type": "boolean",
         "source_scene": "V01_S01",
+        "status": "RELEASED"
+      }
+    },
+    "item_v01_s07_margin_scrap_held": {
+      "flag_id": "item_v01_s07_margin_scrap_held",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C2",
+          "choice_id": "V01_S07_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "item_v01_s07_margin_scrap_held",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "item_v01_s07_margin_scrap_held",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "item_v01_s07_vance_cipher_note_held": {
+      "flag_id": "item_v01_s07_vance_cipher_note_held",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C2",
+          "choice_id": "V01_S07_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "item_v01_s07_vance_cipher_note_held",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "item_v01_s07_vance_cipher_note_held",
+        "type": "boolean",
+        "source_scene": "V01_S07",
         "status": "RELEASED"
       }
     },
@@ -210,6 +397,2850 @@
         "status": "RELEASED"
       }
     },
+    "v01_s03_badge_play_dumb": {
+      "flag_id": "v01_s03_badge_play_dumb",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C2",
+          "choice_id": "V01_S03_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_badge_play_dumb",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_badge_play_dumb",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s03_clara_probe_archive": {
+      "flag_id": "v01_s03_clara_probe_archive",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C1",
+          "choice_id": "V01_S03_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_clara_probe_archive",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_clara_probe_archive",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s03_clara_soft_flatter": {
+      "flag_id": "v01_s03_clara_soft_flatter",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C1",
+          "choice_id": "V01_S03_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_clara_soft_flatter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_clara_soft_flatter",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s03_clara_tease_debt": {
+      "flag_id": "v01_s03_clara_tease_debt",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C1",
+          "choice_id": "V01_S03_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_clara_tease_debt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_clara_tease_debt",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s03_ledger_swap_offer": {
+      "flag_id": "v01_s03_ledger_swap_offer",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C2",
+          "choice_id": "V01_S03_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_ledger_swap_offer",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_ledger_swap_offer",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s03_pin_leave_seed": {
+      "flag_id": "v01_s03_pin_leave_seed",
+      "writes": [
+        {
+          "scene_id": "V01_S03",
+          "choice_node_id": "V01_S03_C2",
+          "choice_id": "V01_S03_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s03_pin_leave_seed",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s03_pin_leave_seed",
+        "type": "boolean",
+        "source_scene": "V01_S03",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_irene_baker_hint": {
+      "flag_id": "v01_s04_irene_baker_hint",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_irene_baker_hint",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_irene_baker_hint",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_irene_favor_pass": {
+      "flag_id": "v01_s04_irene_favor_pass",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_irene_favor_pass",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_irene_favor_pass",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_irene_trade_disguise": {
+      "flag_id": "v01_s04_irene_trade_disguise",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_irene_trade_disguise",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_irene_trade_disguise",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_vance_peek_ledger": {
+      "flag_id": "v01_s04_vance_peek_ledger",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C1",
+          "choice_id": "V01_S04_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_vance_peek_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_vance_peek_ledger",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_vance_press_opera": {
+      "flag_id": "v01_s04_vance_press_opera",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C1",
+          "choice_id": "V01_S04_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_vance_press_opera",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_vance_press_opera",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s04_vance_soft_ledger": {
+      "flag_id": "v01_s04_vance_soft_ledger",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C1",
+          "choice_id": "V01_S04_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s04_vance_soft_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s04_vance_soft_ledger",
+        "type": "boolean",
+        "source_scene": "V01_S04",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c1_play_dumb_errand": {
+      "flag_id": "v01_s05_c1_play_dumb_errand",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C1",
+          "choice_id": "V01_S05_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c1_play_dumb_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c1_play_dumb_errand",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c1_pretend_gossip": {
+      "flag_id": "v01_s05_c1_pretend_gossip",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C1",
+          "choice_id": "V01_S05_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c1_pretend_gossip",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c1_pretend_gossip",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c1_use_harold_cover": {
+      "flag_id": "v01_s05_c1_use_harold_cover",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C1",
+          "choice_id": "V01_S05_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c1_use_harold_cover",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c1_use_harold_cover",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c2_leave_false_trail": {
+      "flag_id": "v01_s05_c2_leave_false_trail",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C2",
+          "choice_id": "V01_S05_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c2_leave_false_trail",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c2_leave_false_trail",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c2_soft_sting_exit": {
+      "flag_id": "v01_s05_c2_soft_sting_exit",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C2",
+          "choice_id": "V01_S05_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c2_soft_sting_exit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c2_soft_sting_exit",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s05_c2_spill_tea_distract": {
+      "flag_id": "v01_s05_c2_spill_tea_distract",
+      "writes": [
+        {
+          "scene_id": "V01_S05",
+          "choice_node_id": "V01_S05_C2",
+          "choice_id": "V01_S05_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s05_c2_spill_tea_distract",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s05_c2_spill_tea_distract",
+        "type": "boolean",
+        "source_scene": "V01_S05",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_joan_counter_probe": {
+      "flag_id": "v01_s06_joan_counter_probe",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C1",
+          "choice_id": "V01_S06_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_joan_counter_probe",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_joan_counter_probe",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_joan_half_truth": {
+      "flag_id": "v01_s06_joan_half_truth",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C1",
+          "choice_id": "V01_S06_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_joan_half_truth",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_joan_half_truth",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_joan_soft_cover": {
+      "flag_id": "v01_s06_joan_soft_cover",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C1",
+          "choice_id": "V01_S06_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_joan_soft_cover",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_joan_soft_cover",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_manuscript_flatter": {
+      "flag_id": "v01_s06_manuscript_flatter",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_manuscript_flatter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_manuscript_flatter",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_manuscript_offer_trade": {
+      "flag_id": "v01_s06_manuscript_offer_trade",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_manuscript_offer_trade",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_manuscript_offer_trade",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s06_manuscript_poke_guilt": {
+      "flag_id": "v01_s06_manuscript_poke_guilt",
+      "writes": [
+        {
+          "scene_id": "V01_S06",
+          "choice_node_id": "V01_S06_C2",
+          "choice_id": "V01_S06_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s06_manuscript_poke_guilt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s06_manuscript_poke_guilt",
+        "type": "boolean",
+        "source_scene": "V01_S06",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c1_play_dumb": {
+      "flag_id": "v01_s07_c1_play_dumb",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C1",
+          "choice_id": "V01_S07_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c1_play_dumb",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c1_play_dumb",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c1_play_greedy": {
+      "flag_id": "v01_s07_c1_play_greedy",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C1",
+          "choice_id": "V01_S07_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c1_play_greedy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c1_play_greedy",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c1_tease_math": {
+      "flag_id": "v01_s07_c1_tease_math",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C1",
+          "choice_id": "V01_S07_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c1_tease_math",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c1_tease_math",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c2_ask_contact": {
+      "flag_id": "v01_s07_c2_ask_contact",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C2",
+          "choice_id": "V01_S07_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c2_ask_contact",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c2_ask_contact",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c2_copy_margin": {
+      "flag_id": "v01_s07_c2_copy_margin",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C2",
+          "choice_id": "V01_S07_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c2_copy_margin",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c2_copy_margin",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s07_c2_test_vance": {
+      "flag_id": "v01_s07_c2_test_vance",
+      "writes": [
+        {
+          "scene_id": "V01_S07",
+          "choice_node_id": "V01_S07_C2",
+          "choice_id": "V01_S07_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s07_c2_test_vance",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s07_c2_test_vance",
+        "type": "boolean",
+        "source_scene": "V01_S07",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_cold_probe_mycroft": {
+      "flag_id": "v01_s08_cold_probe_mycroft",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C1",
+          "choice_id": "V01_S08_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_cold_probe_mycroft",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_cold_probe_mycroft",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_excuse_relative": {
+      "flag_id": "v01_s08_excuse_relative",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C1",
+          "choice_id": "V01_S08_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_excuse_relative",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_excuse_relative",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_hide_behind_charlotte": {
+      "flag_id": "v01_s08_hide_behind_charlotte",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C1",
+          "choice_id": "V01_S08_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_hide_behind_charlotte",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_hide_behind_charlotte",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_probe_baker_watch": {
+      "flag_id": "v01_s08_probe_baker_watch",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C2",
+          "choice_id": "V01_S08_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_probe_baker_watch",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_probe_baker_watch",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_tease_charlotte_bye": {
+      "flag_id": "v01_s08_tease_charlotte_bye",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C2",
+          "choice_id": "V01_S08_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_tease_charlotte_bye",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_tease_charlotte_bye",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s08_torn_receipt": {
+      "flag_id": "v01_s08_torn_receipt",
+      "writes": [
+        {
+          "scene_id": "V01_S08",
+          "choice_node_id": "V01_S08_C2",
+          "choice_id": "V01_S08_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s08_torn_receipt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s08_torn_receipt",
+        "type": "boolean",
+        "source_scene": "V01_S08",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s09_c1_baker_name": {
+      "flag_id": "v01_s09_c1_baker_name",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C1",
+          "choice_id": "V01_S09_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c1_baker_name",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s09_c1_ledger_sting": {
+      "flag_id": "v01_s09_c1_ledger_sting",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C1",
+          "choice_id": "V01_S09_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c1_ledger_sting",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s09_c1_soft_play": {
+      "flag_id": "v01_s09_c1_soft_play",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C1",
+          "choice_id": "V01_S09_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c1_soft_play",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s09_c2_loft_key": {
+      "flag_id": "v01_s09_c2_loft_key",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C2",
+          "choice_id": "V01_S09_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c2_loft_key",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s09_c2_soft_leash": {
+      "flag_id": "v01_s09_c2_soft_leash",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C2",
+          "choice_id": "V01_S09_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c2_soft_leash",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s09_c2_split_terms": {
+      "flag_id": "v01_s09_c2_split_terms",
+      "writes": [
+        {
+          "scene_id": "V01_S09",
+          "choice_node_id": "V01_S09_C2",
+          "choice_id": "V01_S09_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s09_c2_split_terms",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_compliment_clara_needlework": {
+      "flag_id": "v01_s10_compliment_clara_needlework",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C1",
+          "choice_id": "V01_S10_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_compliment_clara_needlework",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_flatter_lestrade_promotion": {
+      "flag_id": "v01_s10_flatter_lestrade_promotion",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C1",
+          "choice_id": "V01_S10_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_flatter_lestrade_promotion",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_offer_quiet_shelter": {
+      "flag_id": "v01_s10_offer_quiet_shelter",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C2",
+          "choice_id": "V01_S10_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_offer_quiet_shelter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_probe_graham_debt": {
+      "flag_id": "v01_s10_probe_graham_debt",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C1",
+          "choice_id": "V01_S10_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_probe_graham_debt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_twist_blade_cold_father": {
+      "flag_id": "v01_s10_twist_blade_cold_father",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C2",
+          "choice_id": "V01_S10_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_twist_blade_cold_father",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s10_warn_pawnbroker_trap": {
+      "flag_id": "v01_s10_warn_pawnbroker_trap",
+      "writes": [
+        {
+          "scene_id": "V01_S10",
+          "choice_node_id": "V01_S10_C2",
+          "choice_id": "V01_S10_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s10_warn_pawnbroker_trap",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c1_blunt_name_tail": {
+      "flag_id": "v01_s11_c1_blunt_name_tail",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C1",
+          "choice_id": "V01_S11_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c1_blunt_name_tail",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c1_haggle_price": {
+      "flag_id": "v01_s11_c1_haggle_price",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C1",
+          "choice_id": "V01_S11_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c1_haggle_price",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c1_mirror_flatter": {
+      "flag_id": "v01_s11_c1_mirror_flatter",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C1",
+          "choice_id": "V01_S11_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c1_mirror_flatter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c2_probe_envelope": {
+      "flag_id": "v01_s11_c2_probe_envelope",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C2",
+          "choice_id": "V01_S11_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c2_probe_envelope",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c2_reserve_favor": {
+      "flag_id": "v01_s11_c2_reserve_favor",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C2",
+          "choice_id": "V01_S11_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c2_reserve_favor",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s11_c2_strict_piecework": {
+      "flag_id": "v01_s11_c2_strict_piecework",
+      "writes": [
+        {
+          "scene_id": "V01_S11",
+          "choice_node_id": "V01_S11_C2",
+          "choice_id": "V01_S11_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s11_c2_strict_piecework",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_vial_blame_harold": {
+      "flag_id": "v01_s12_vial_blame_harold",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C2",
+          "choice_id": "V01_S12_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_vial_blame_harold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_vial_half_truth_press": {
+      "flag_id": "v01_s12_vial_half_truth_press",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C2",
+          "choice_id": "V01_S12_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_vial_half_truth_press",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_vial_hint_countersign": {
+      "flag_id": "v01_s12_vial_hint_countersign",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C2",
+          "choice_id": "V01_S12_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_vial_hint_countersign",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_wrist_comply_peek": {
+      "flag_id": "v01_s12_wrist_comply_peek",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C1",
+          "choice_id": "V01_S12_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_wrist_comply_peek",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_wrist_dodge_banter": {
+      "flag_id": "v01_s12_wrist_dodge_banter",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C1",
+          "choice_id": "V01_S12_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_wrist_dodge_banter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s12_wrist_probe_shoulder": {
+      "flag_id": "v01_s12_wrist_probe_shoulder",
+      "writes": [
+        {
+          "scene_id": "V01_S12",
+          "choice_node_id": "V01_S12_C1",
+          "choice_id": "V01_S12_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s12_wrist_probe_shoulder",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_act_timid_errand": {
+      "flag_id": "v01_s13_act_timid_errand",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C1",
+          "choice_id": "V01_S13_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_act_timid_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_admit_wrist_frost": {
+      "flag_id": "v01_s13_admit_wrist_frost",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C1",
+          "choice_id": "V01_S13_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_admit_wrist_frost",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_ask_supply_term": {
+      "flag_id": "v01_s13_ask_supply_term",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C2",
+          "choice_id": "V01_S13_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_ask_supply_term",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_divert_to_foreman": {
+      "flag_id": "v01_s13_divert_to_foreman",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C2",
+          "choice_id": "V01_S13_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_divert_to_foreman",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_peek_wax_early": {
+      "flag_id": "v01_s13_peek_wax_early",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C1",
+          "choice_id": "V01_S13_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_peek_wax_early",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s13_swear_silence": {
+      "flag_id": "v01_s13_swear_silence",
+      "writes": [
+        {
+          "scene_id": "V01_S13",
+          "choice_node_id": "V01_S13_C2",
+          "choice_id": "V01_S13_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s13_swear_silence",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_keep_lestrade_seal": {
+      "flag_id": "v01_s14_keep_lestrade_seal",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C1",
+          "choice_id": "V01_S14_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_keep_lestrade_seal",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_mock_yard_deadline": {
+      "flag_id": "v01_s14_mock_yard_deadline",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C1",
+          "choice_id": "V01_S14_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_mock_yard_deadline",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_press_lestrade_timing": {
+      "flag_id": "v01_s14_press_lestrade_timing",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C1",
+          "choice_id": "V01_S14_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_press_lestrade_timing",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_pry_wax_seal_now": {
+      "flag_id": "v01_s14_pry_wax_seal_now",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C2",
+          "choice_id": "V01_S14_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_pry_wax_seal_now",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_send_irregulars_east": {
+      "flag_id": "v01_s14_send_irregulars_east",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C2",
+          "choice_id": "V01_S14_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_send_irregulars_east",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s14_spare_third_phial": {
+      "flag_id": "v01_s14_spare_third_phial",
+      "writes": [
+        {
+          "scene_id": "V01_S14",
+          "choice_node_id": "V01_S14_C2",
+          "choice_id": "V01_S14_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s14_spare_third_phial",
+            "value": true
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v01_s15_c1_blame_moisture": {
+      "flag_id": "v01_s15_c1_blame_moisture",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C1",
+          "choice_id": "V01_S15_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c1_blame_moisture",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c1_blame_moisture",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s15_c1_feint_ignorance": {
+      "flag_id": "v01_s15_c1_feint_ignorance",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C1",
+          "choice_id": "V01_S15_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c1_feint_ignorance",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c1_feint_ignorance",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s15_c1_turn_to_joan": {
+      "flag_id": "v01_s15_c1_turn_to_joan",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C1",
+          "choice_id": "V01_S15_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c1_turn_to_joan",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c1_turn_to_joan",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s15_c2_glance_and_drop": {
+      "flag_id": "v01_s15_c2_glance_and_drop",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C2",
+          "choice_id": "V01_S15_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c2_glance_and_drop",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c2_glance_and_drop",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s15_c2_hint_dock_seal": {
+      "flag_id": "v01_s15_c2_hint_dock_seal",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C2",
+          "choice_id": "V01_S15_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c2_hint_dock_seal",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c2_hint_dock_seal",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s15_c2_play_dumb_joke": {
+      "flag_id": "v01_s15_c2_play_dumb_joke",
+      "writes": [
+        {
+          "scene_id": "V01_S15",
+          "choice_node_id": "V01_S15_C2",
+          "choice_id": "V01_S15_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s15_c2_play_dumb_joke",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s15_c2_play_dumb_joke",
+        "type": "boolean",
+        "source_scene": "V01_S15",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c1_graham_sting": {
+      "flag_id": "v01_s16_c1_graham_sting",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C1",
+          "choice_id": "V01_S16_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c1_graham_sting",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c1_graham_sting",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c1_gregson_bait": {
+      "flag_id": "v01_s16_c1_gregson_bait",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C1",
+          "choice_id": "V01_S16_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c1_gregson_bait",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c1_gregson_bait",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c1_soft_comfort": {
+      "flag_id": "v01_s16_c1_soft_comfort",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C1",
+          "choice_id": "V01_S16_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c1_soft_comfort",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c1_soft_comfort",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c2_clock_excuse": {
+      "flag_id": "v01_s16_c2_clock_excuse",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C2",
+          "choice_id": "V01_S16_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c2_clock_excuse",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c2_clock_excuse",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c2_ribbon_cover": {
+      "flag_id": "v01_s16_c2_ribbon_cover",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C2",
+          "choice_id": "V01_S16_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c2_ribbon_cover",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c2_ribbon_cover",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s16_c2_sugar_distract": {
+      "flag_id": "v01_s16_c2_sugar_distract",
+      "writes": [
+        {
+          "scene_id": "V01_S16",
+          "choice_node_id": "V01_S16_C2",
+          "choice_id": "V01_S16_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s16_c2_sugar_distract",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s16_c2_sugar_distract",
+        "type": "boolean",
+        "source_scene": "V01_S16",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c1_coin_upfront": {
+      "flag_id": "v01_s17_c1_coin_upfront",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C1",
+          "choice_id": "V01_S17_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c1_coin_upfront",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c1_coin_upfront",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c1_favor_leverage": {
+      "flag_id": "v01_s17_c1_favor_leverage",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C1",
+          "choice_id": "V01_S17_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c1_favor_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c1_favor_leverage",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c1_shared_watch": {
+      "flag_id": "v01_s17_c1_shared_watch",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C1",
+          "choice_id": "V01_S17_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c1_shared_watch",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c1_shared_watch",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c2_bohemia_warning": {
+      "flag_id": "v01_s17_c2_bohemia_warning",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C2",
+          "choice_id": "V01_S17_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c2_bohemia_warning",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c2_bohemia_warning",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c2_feigned_innocence": {
+      "flag_id": "v01_s17_c2_feigned_innocence",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C2",
+          "choice_id": "V01_S17_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c2_feigned_innocence",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c2_feigned_innocence",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s17_c2_pact_boundary": {
+      "flag_id": "v01_s17_c2_pact_boundary",
+      "writes": [
+        {
+          "scene_id": "V01_S17",
+          "choice_node_id": "V01_S17_C2",
+          "choice_id": "V01_S17_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s17_c2_pact_boundary",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s17_c2_pact_boundary",
+        "type": "boolean",
+        "source_scene": "V01_S17",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c1_blame_soot": {
+      "flag_id": "v01_s18_c1_blame_soot",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C1",
+          "choice_id": "V01_S18_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c1_blame_soot",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c1_blame_soot",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c1_feint_clerk": {
+      "flag_id": "v01_s18_c1_feint_clerk",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C1",
+          "choice_id": "V01_S18_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c1_feint_clerk",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c1_feint_clerk",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c1_half_truth_157": {
+      "flag_id": "v01_s18_c1_half_truth_157",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C1",
+          "choice_id": "V01_S18_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c1_half_truth_157",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c1_half_truth_157",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c2_defer_coldly": {
+      "flag_id": "v01_s18_c2_defer_coldly",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C2",
+          "choice_id": "V01_S18_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c2_defer_coldly",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c2_defer_coldly",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c2_probe_deficit": {
+      "flag_id": "v01_s18_c2_probe_deficit",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C2",
+          "choice_id": "V01_S18_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c2_probe_deficit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c2_probe_deficit",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s18_c2_sell_ears": {
+      "flag_id": "v01_s18_c2_sell_ears",
+      "writes": [
+        {
+          "scene_id": "V01_S18",
+          "choice_node_id": "V01_S18_C2",
+          "choice_id": "V01_S18_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s18_c2_sell_ears",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s18_c2_sell_ears",
+        "type": "boolean",
+        "source_scene": "V01_S18",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c1_ask_alkaloid": {
+      "flag_id": "v01_s19_c1_ask_alkaloid",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C1",
+          "choice_id": "V01_S19_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c1_ask_alkaloid",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c1_ask_alkaloid",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c1_play_shy": {
+      "flag_id": "v01_s19_c1_play_shy",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C1",
+          "choice_id": "V01_S19_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c1_play_shy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c1_play_shy",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c1_poke_shoulder": {
+      "flag_id": "v01_s19_c1_poke_shoulder",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C1",
+          "choice_id": "V01_S19_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c1_poke_shoulder",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c1_poke_shoulder",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c2_pay_coin": {
+      "flag_id": "v01_s19_c2_pay_coin",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C2",
+          "choice_id": "V01_S19_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c2_pay_coin",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c2_pay_coin",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c2_take_and_probe": {
+      "flag_id": "v01_s19_c2_take_and_probe",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C2",
+          "choice_id": "V01_S19_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c2_take_and_probe",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c2_take_and_probe",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s19_c2_tease_and_care": {
+      "flag_id": "v01_s19_c2_tease_and_care",
+      "writes": [
+        {
+          "scene_id": "V01_S19",
+          "choice_node_id": "V01_S19_C2",
+          "choice_id": "V01_S19_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s19_c2_tease_and_care",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s19_c2_tease_and_care",
+        "type": "boolean",
+        "source_scene": "V01_S19",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_audit_southbank_ledger": {
+      "flag_id": "v01_s20_audit_southbank_ledger",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C1",
+          "choice_id": "V01_S20_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_audit_southbank_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_audit_southbank_ledger",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_moran_observe_only": {
+      "flag_id": "v01_s20_moran_observe_only",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C2",
+          "choice_id": "V01_S20_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_moran_observe_only",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_moran_observe_only",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_restrain_vance_clearance": {
+      "flag_id": "v01_s20_restrain_vance_clearance",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C1",
+          "choice_id": "V01_S20_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_restrain_vance_clearance",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_restrain_vance_clearance",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_seed_altered_copy": {
+      "flag_id": "v01_s20_seed_altered_copy",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C2",
+          "choice_id": "V01_S20_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_seed_altered_copy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_seed_altered_copy",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_test_baker_street_reaction": {
+      "flag_id": "v01_s20_test_baker_street_reaction",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C1",
+          "choice_id": "V01_S20_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_test_baker_street_reaction",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_test_baker_street_reaction",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s20_watch_diogenes_dispatches": {
+      "flag_id": "v01_s20_watch_diogenes_dispatches",
+      "writes": [
+        {
+          "scene_id": "V01_S20",
+          "choice_node_id": "V01_S20_C2",
+          "choice_id": "V01_S20_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s20_watch_diogenes_dispatches",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s20_watch_diogenes_dispatches",
+        "type": "boolean",
+        "source_scene": "V01_S20",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c1_glove_cold_excuse": {
+      "flag_id": "v01_s21_c1_glove_cold_excuse",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C1",
+          "choice_id": "V01_S21_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c1_glove_cold_excuse",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c1_glove_cold_excuse",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c1_glove_ring_tease": {
+      "flag_id": "v01_s21_c1_glove_ring_tease",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C1",
+          "choice_id": "V01_S21_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c1_glove_ring_tease",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c1_glove_ring_tease",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c1_glove_rough_hands": {
+      "flag_id": "v01_s21_c1_glove_rough_hands",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C1",
+          "choice_id": "V01_S21_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c1_glove_rough_hands",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c1_glove_rough_hands",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c2_voice_aloof_lady": {
+      "flag_id": "v01_s21_c2_voice_aloof_lady",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C2",
+          "choice_id": "V01_S21_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c2_voice_aloof_lady",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c2_voice_aloof_lady",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c2_voice_irene_mimic": {
+      "flag_id": "v01_s21_c2_voice_irene_mimic",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C2",
+          "choice_id": "V01_S21_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c2_voice_irene_mimic",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c2_voice_irene_mimic",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s21_c2_voice_meek_orphan": {
+      "flag_id": "v01_s21_c2_voice_meek_orphan",
+      "writes": [
+        {
+          "scene_id": "V01_S21",
+          "choice_node_id": "V01_S21_C2",
+          "choice_id": "V01_S21_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s21_c2_voice_meek_orphan",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s21_c2_voice_meek_orphan",
+        "type": "boolean",
+        "source_scene": "V01_S21",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c1_graham_reminder": {
+      "flag_id": "v01_s22_c1_graham_reminder",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C1",
+          "choice_id": "V01_S22_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c1_graham_reminder",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c1_graham_reminder",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c1_pin_and_key": {
+      "flag_id": "v01_s22_c1_pin_and_key",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C1",
+          "choice_id": "V01_S22_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c1_pin_and_key",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c1_pin_and_key",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c1_steady_candle": {
+      "flag_id": "v01_s22_c1_steady_candle",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C1",
+          "choice_id": "V01_S22_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c1_steady_candle",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c1_steady_candle",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c2_draft_excuse": {
+      "flag_id": "v01_s22_c2_draft_excuse",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C2",
+          "choice_id": "V01_S22_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c2_draft_excuse",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c2_draft_excuse",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c2_scent_mask": {
+      "flag_id": "v01_s22_c2_scent_mask",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C2",
+          "choice_id": "V01_S22_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c2_scent_mask",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c2_scent_mask",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s22_c2_tea_intercept": {
+      "flag_id": "v01_s22_c2_tea_intercept",
+      "writes": [
+        {
+          "scene_id": "V01_S22",
+          "choice_node_id": "V01_S22_C2",
+          "choice_id": "V01_S22_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s22_c2_tea_intercept",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s22_c2_tea_intercept",
+        "type": "boolean",
+        "source_scene": "V01_S22",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_blame_old_harold": {
+      "flag_id": "v01_s23_blame_old_harold",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C1",
+          "choice_id": "V01_S23_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_blame_old_harold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_blame_old_harold",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_cite_charlotte_errand": {
+      "flag_id": "v01_s23_cite_charlotte_errand",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C2",
+          "choice_id": "V01_S23_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_cite_charlotte_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_cite_charlotte_errand",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_cold_boundary_reply": {
+      "flag_id": "v01_s23_cold_boundary_reply",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C2",
+          "choice_id": "V01_S23_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_cold_boundary_reply",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_cold_boundary_reply",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_feign_mourning_errand": {
+      "flag_id": "v01_s23_feign_mourning_errand",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C1",
+          "choice_id": "V01_S23_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_feign_mourning_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_feign_mourning_errand",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_plead_opera_southbank_business": {
+      "flag_id": "v01_s23_plead_opera_southbank_business",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C2",
+          "choice_id": "V01_S23_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_plead_opera_southbank_business",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_plead_opera_southbank_business",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s23_poke_diogenes_tax_ledger": {
+      "flag_id": "v01_s23_poke_diogenes_tax_ledger",
+      "writes": [
+        {
+          "scene_id": "V01_S23",
+          "choice_node_id": "V01_S23_C1",
+          "choice_id": "V01_S23_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s23_poke_diogenes_tax_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s23_poke_diogenes_tax_ledger",
+        "type": "boolean",
+        "source_scene": "V01_S23",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c1_blame_harold_debt": {
+      "flag_id": "v01_s24_c1_blame_harold_debt",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C1",
+          "choice_id": "V01_S24_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c1_blame_harold_debt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c1_blame_harold_debt",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c1_cue_harold_distract": {
+      "flag_id": "v01_s24_c1_cue_harold_distract",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C1",
+          "choice_id": "V01_S24_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c1_cue_harold_distract",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c1_cue_harold_distract",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c1_probe_157_crate": {
+      "flag_id": "v01_s24_c1_probe_157_crate",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C1",
+          "choice_id": "V01_S24_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c1_probe_157_crate",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c1_probe_157_crate",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c2_play_tame_retreat": {
+      "flag_id": "v01_s24_c2_play_tame_retreat",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C2",
+          "choice_id": "V01_S24_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c2_play_tame_retreat",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c2_play_tame_retreat",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c2_slip_into_fog": {
+      "flag_id": "v01_s24_c2_slip_into_fog",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C2",
+          "choice_id": "V01_S24_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c2_slip_into_fog",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c2_slip_into_fog",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s24_c2_warn_chloroform_risk": {
+      "flag_id": "v01_s24_c2_warn_chloroform_risk",
+      "writes": [
+        {
+          "scene_id": "V01_S24",
+          "choice_node_id": "V01_S24_C2",
+          "choice_id": "V01_S24_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s24_c2_warn_chloroform_risk",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s24_c2_warn_chloroform_risk",
+        "type": "boolean",
+        "source_scene": "V01_S24",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c1_act_shy_errand": {
+      "flag_id": "v01_s25_c1_act_shy_errand",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C1",
+          "choice_id": "V01_S25_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c1_act_shy_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c1_act_shy_errand",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c1_flatter_lestrade": {
+      "flag_id": "v01_s25_c1_flatter_lestrade",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C1",
+          "choice_id": "V01_S25_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c1_flatter_lestrade",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c1_flatter_lestrade",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c1_tease_charlotte": {
+      "flag_id": "v01_s25_c1_tease_charlotte",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C1",
+          "choice_id": "V01_S25_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c1_tease_charlotte",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c1_tease_charlotte",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c2_blame_dock_tanning": {
+      "flag_id": "v01_s25_c2_blame_dock_tanning",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C2",
+          "choice_id": "V01_S25_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c2_blame_dock_tanning",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c2_blame_dock_tanning",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c2_deflect_to_clara_case": {
+      "flag_id": "v01_s25_c2_deflect_to_clara_case",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C2",
+          "choice_id": "V01_S25_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c2_deflect_to_clara_case",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c2_deflect_to_clara_case",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s25_c2_guess_cheap_lamp": {
+      "flag_id": "v01_s25_c2_guess_cheap_lamp",
+      "writes": [
+        {
+          "scene_id": "V01_S25",
+          "choice_node_id": "V01_S25_C2",
+          "choice_id": "V01_S25_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s25_c2_guess_cheap_lamp",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s25_c2_guess_cheap_lamp",
+        "type": "boolean",
+        "source_scene": "V01_S25",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_hold_manuscript_seal_letter": {
+      "flag_id": "v01_s26_hold_manuscript_seal_letter",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C2",
+          "choice_id": "V01_S26_C2_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_hold_manuscript_seal_letter",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_hold_manuscript_seal_letter",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_keep_sample_for_clinic": {
+      "flag_id": "v01_s26_keep_sample_for_clinic",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C1",
+          "choice_id": "V01_S26_C1_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_keep_sample_for_clinic",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_keep_sample_for_clinic",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_leave_badge_hint_in_draft": {
+      "flag_id": "v01_s26_leave_badge_hint_in_draft",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C2",
+          "choice_id": "V01_S26_C2_OPT2",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_leave_badge_hint_in_draft",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_leave_badge_hint_in_draft",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_lock_quinine_vials": {
+      "flag_id": "v01_s26_lock_quinine_vials",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C1",
+          "choice_id": "V01_S26_C1_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_lock_quinine_vials",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_lock_quinine_vials",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_sanitize_manuscript_alley": {
+      "flag_id": "v01_s26_sanitize_manuscript_alley",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C2",
+          "choice_id": "V01_S26_C2_OPT1",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_sanitize_manuscript_alley",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_sanitize_manuscript_alley",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
+    "v01_s26_warn_police_about_harold": {
+      "flag_id": "v01_s26_warn_police_about_harold",
+      "writes": [
+        {
+          "scene_id": "V01_S26",
+          "choice_node_id": "V01_S26_C1",
+          "choice_id": "V01_S26_C1_OPT3",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v01_s26_warn_police_about_harold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v01_s26_warn_police_about_harold",
+        "type": "boolean",
+        "source_scene": "V01_S26",
+        "status": "RELEASED"
+      }
+    },
     "v01_vial3_licorice_skim": {
       "flag_id": "v01_vial3_licorice_skim",
       "writes": [
@@ -274,5 +3305,67 @@
       }
     }
   },
-  "items": {}
+  "items": {
+    "prop_bohemian_wax_shard": {
+      "item_id": "prop_bohemian_wax_shard",
+      "writes": [
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT1",
+          "effect": {
+            "type": "item",
+            "item_id": "prop_bohemian_wax_shard",
+            "action": "deliver_to_irene"
+          }
+        },
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT2",
+          "effect": {
+            "type": "item",
+            "item_id": "prop_bohemian_wax_shard",
+            "action": "deliver_to_irene"
+          }
+        },
+        {
+          "scene_id": "V01_S04",
+          "choice_node_id": "V01_S04_C2",
+          "choice_id": "V01_S04_C2_OPT3",
+          "effect": {
+            "type": "item",
+            "item_id": "prop_bohemian_wax_shard",
+            "action": "deliver_to_irene"
+          }
+        }
+      ],
+      "ledger": {
+        "item_id": "prop_bohemian_wax_shard",
+        "events": [
+          {
+            "scene_id": "V01_S04",
+            "stage": "WORKBENCH_R1_PENDING_GLM",
+            "choice_id": "V01_S04_C2_OPT1",
+            "choice_summary": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。",
+            "action": "deliver_to_irene"
+          },
+          {
+            "scene_id": "V01_S04",
+            "stage": "WORKBENCH_R1_PENDING_GLM",
+            "choice_id": "V01_S04_C2_OPT2",
+            "choice_summary": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。",
+            "action": "deliver_to_irene"
+          },
+          {
+            "scene_id": "V01_S04",
+            "stage": "WORKBENCH_R1_PENDING_GLM",
+            "choice_id": "V01_S04_C2_OPT3",
+            "choice_summary": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。",
+            "action": "deliver_to_irene"
+          }
+        ]
+      }
+    }
+  }
 }

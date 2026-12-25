@@ -1,0 +1,1426 @@
+{
+  "scene_id": "V01_S09",
+  "title": "V01_S09｜酸锅、旧账与阁楼暗梯：白教堂后巷的第一次反客为主",
+  "volume_id": "V01",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V01_S09_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年11月5日（星期六）22:00，梅格·凯恩在白教堂后巷药房借“夏洛蒂点名传话”与“私核奎宁缓释配比及阁楼暗梯私账”两张底牌彻底反制老哈罗德，迫使其顺从退让并推进 HK_B01_CUSTOM_OPIUM 供货控制权；梅格重新戴帽压住赤铜长发，携足秤金镑步入东区夜雾，准备迎接贝克街下一步传话。",
+  "location_id": "LOC_whitechapel_apothecary",
+  "meta": {
+    "time": "1881-11-05 21:10–22:00",
+    "location": "白教堂老哈罗德后巷药房（室内）",
+    "location_id": "LOC_whitechapel_apothecary",
+    "bg_asset_id": "BG_whitechapel_apothecary_interior",
+    "cast": [
+      "char_mc",
+      "char_npc_harold"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格进门在药炉暖意前摘下旧毛呢帽露出暗赤铜长发，离开前重新戴帽压发，全程右腕黑羊皮手套遮酸蚀旧疤；老哈罗德在药炉前摘下旧深褐鸭舌帽擦汗，干咳、敲黄铜小天平、咬硬币。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_09",
+      "term": "奎宁缓释配比",
+      "unlock_node_id": "V01_S09_M7",
+      "status": "unlocked",
+      "protagonist_note": "老哈罗德往七成定制生物碱里偷偷掺进奎宁压成本，改过火候后既能吊着瘾头又能拖慢发作。这一手攥在手里，谁断谁的供还不一定呢。",
+      "category": "item"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V01_S09_N001",
+      "type": "narration",
+      "text": "一八八一年十一月五日，晚九点十分。白教堂后巷刚下过雨，药房门缝里漏出一股热气，煤炭烟、苦艾渣、酸液蒸汽全搅在一块儿。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S09_N002"
+    },
+    {
+      "node_id": "V01_S09_N002",
+      "type": "action",
+      "text": "我挤进木门反手插上门闩。药炉暖意扑脸，我松开帽檐，摘下旧毛呢帽挂在门后铁钉上，露出暗赤铜色长发。右腕黑羊皮手套扣得严实，遮住酸蚀旧疤。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S09_N003"
+    },
+    {
+      "node_id": "V01_S09_N003",
+      "type": "action",
+      "text": "老哈罗德蹲在炉边搅陶锅，摘下旧深褐鸭舌帽搁在灶沿，拿袖口擦汗。他干咳两声，拎起黄铜小天平，指节在秤盘上敲了两下。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning",
+      "next_node_id": "V01_S09_N004"
+    },
+    {
+      "node_id": "V01_S09_N004",
+      "type": "dialogue",
+      "text": "“舍得回来了？我当你在西区喝上了热红茶，把这间破铺子给忘干净了。”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy",
+      "next_node_id": "V01_S09_N005"
+    },
+    {
+      "node_id": "V01_S09_N005",
+      "type": "dialogue",
+      "text": "“瞧您说的，外头冷得连耗子都缩回下水道了，我哪儿还有地方去呀。这不，刚把账理清就赶回来给您暖炉子。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S09_N006"
+    },
+    {
+      "node_id": "V01_S09_N006",
+      "type": "action",
+      "text": "老哈罗德没搭腔，起身从柜台底抽出一张揉得发皱的晚报号外，啪地拍在桌面上，又伸出两根枯黄的手指把我放下的那枚贝克街金镑拈起来，塞进缺了牙的嘴里咬了一下。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "suspicious",
+      "next_node_id": "V01_S09_N007"
+    },
+    {
+      "node_id": "V01_S09_N007",
+      "type": "dialogue",
+      "text": "“金倒是足秤。可惜啊，克勒肯维尔那边死了个巡警，号外上悬赏都印到头版了。这两天苏格兰场的老爷们鼻子尖着呢，巷子里多了几张生面孔。”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning",
+      "next_node_id": "V01_S09_N008"
+    },
+    {
+      "node_id": "V01_S09_N008",
+      "type": "dialogue",
+      "text": "“你跑这一趟西区，担的可是掉脑袋的风险。当年你缩在煤堆边上快饿死，是我一口热汤把你捡回来的。往后贝克街给的钱，你得多吐两成出来，算给铺子里压惊。”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy",
+      "next_node_id": "V01_S09_N009"
+    },
+    {
+      "node_id": "V01_S09_N009",
+      "type": "thought",
+      "text": "昨晚我在窗缝边瞧见他那双三角眼发亮，我就知道他憋着这手。两成回扣？他倒是真敢开口，也不怕把胃撑破。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_C1"
+    },
+    {
+      "node_id": "V01_S09_C1_A1",
+      "type": "dialogue",
+      "text": "“哎哟，哈罗德伯伯，您可别吓唬我呀。您当年赏的那碗热汤我一直记着呢，哪天没给您添煤烧锅了？可两成也太多啦，扣完这笔，我连补靴底的钱都没剩。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S09_C1_A2"
+    },
+    {
+      "node_id": "V01_S09_C1_A2",
+      "type": "dialogue",
+      "text": "“少跟我哭穷！前儿个你鞋底沾着红砖灰回来，我可没问你半夜跑哪儿野去了。巡警找上门来，替你挡灾的是我这扇门板！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy",
+      "next_node_id": "V01_S09_C1_A3"
+    },
+    {
+      "node_id": "V01_S09_C1_A3",
+      "type": "dialogue",
+      "text": "“哦，原来伯伯是在替我挡灾呢。那我倒想问问，万一巡警真来搜铺子，您是先关我的屋门，还是先藏您柜台底下那本账呀？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_M1"
+    },
+    {
+      "node_id": "V01_S09_C1_B1",
+      "type": "dialogue",
+      "text": "“伯伯您记性真好，连五年前一碗稀汤都算得清清楚楚。那去年冬天码头那批没贴印花税的粗原浆，您是不是也还记着收货人的名字呀？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_C1_B2"
+    },
+    {
+      "node_id": "V01_S09_C1_B2",
+      "type": "action",
+      "text": "老哈罗德敲着天平盘的指节顿了一下，喉咙里咕噜一声，又硬生生挤出两声干咳。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "alarmed",
+      "next_node_id": "V01_S09_C1_B3"
+    },
+    {
+      "node_id": "V01_S09_C1_B3",
+      "type": "dialogue",
+      "text": "“你这死丫头胡沁什么！那是东区行会的旧买卖，跟你个跑腿的有什么相干？收起你那点小算盘，先把回扣吐出来！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry",
+      "next_node_id": "V01_S09_M1"
+    },
+    {
+      "node_id": "V01_S09_C1_C1",
+      "type": "dialogue",
+      "text": "“旧账待会儿再翻吧，伯伯。您先听件新鲜事——昨天上午在贝克街二百二十一号，福尔摩斯小姐亲口交代我了，往后要紧的口信，她只认我这张脸。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S09_C1_C2"
+    },
+    {
+      "node_id": "V01_S09_C1_C2",
+      "type": "dialogue",
+      "text": "“哼，西区老爷小姐的客套话，你也当真？她抽上瘾了见谁都给个好脸色，换我亲自上门送，照样把金镑拍我手里！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning",
+      "next_node_id": "V01_S09_C1_C3"
+    },
+    {
+      "node_id": "V01_S09_C1_C3",
+      "type": "dialogue",
+      "text": "“那您明早不妨洗把脸去叩叩门呀，顺便问问她家那位脾气硬邦邦的华生医生，会不会连人带天平把您轰下台阶。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_M1"
+    },
+    {
+      "node_id": "V01_S09_M1",
+      "type": "action",
+      "text": "老哈罗德把黄铜小天平往木台上一墩，秤盘叮铃晃了两圈，混浊的眼珠盯着我门后那顶旧毛呢帽。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry",
+      "next_node_id": "V01_S09_M2"
+    },
+    {
+      "node_id": "V01_S09_M2",
+      "type": "dialogue",
+      "text": "“梅格，别仗着长了点本事就想爬到我头上！你那头红发整条白教堂找不出第二个。今晚这两成你要是不吐，明早这巷口贴的告示，可就多半张熟脸了！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry",
+      "next_node_id": "V01_S09_M3"
+    },
+    {
+      "node_id": "V01_S09_M3",
+      "type": "narration",
+      "text": "炉火噼啪爆出一粒火星。热浪烘着阁楼陡窄的木梯，梯缝里渗出樟脑和罂粟壳干味。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S09_M4"
+    },
+    {
+      "node_id": "V01_S09_M4",
+      "type": "action",
+      "text": "我没退半步，走近药炉，借火光把戴着黑羊皮手套的右手按住秤盘。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_M5"
+    },
+    {
+      "node_id": "V01_S09_M5",
+      "type": "dialogue",
+      "text": "“您尽管去报官呀，伯伯。出门前先掂量两笔账。第一，夏洛蒂·福尔摩斯昨天当着华生医生的面点名要我传话。我要是进了监牢，您猜她会顺着蜡封摸到谁的炉灶边？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_M6"
+    },
+    {
+      "node_id": "V01_S09_M6",
+      "type": "action",
+      "text": "老哈罗德张了张嘴，干咳卡在嗓子眼，没咳出来。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "alarmed",
+      "next_node_id": "V01_S09_M7"
+    },
+    {
+      "node_id": "V01_S09_M7",
+      "type": "dialogue",
+      "text": "“第二，您那套七成定制生物碱里掺了多少奎宁缓释粉，什么时候补酸，我早就在本子上核过一遍。阁楼暗梯第三块松板底下压着您的私账，里头扣了多少西区定金，我也能背出三页。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_M8"
+    },
+    {
+      "node_id": "V01_S09_M8",
+      "type": "dialogue",
+      "text": "“巡警真来砸门，掀开那块松板，两箱没税的原浆摆在台面上，您怕是连纽盖特监狱的冬风都挨不过去。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_M9"
+    },
+    {
+      "node_id": "V01_S09_M9",
+      "type": "action",
+      "text": "他膝盖一软，扶住灶沿才没坐倒，刚才那点横劲散了个精光。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared",
+      "next_node_id": "V01_S09_M10"
+    },
+    {
+      "node_id": "V01_S09_M10",
+      "type": "dialogue",
+      "text": "“你……你什么时候翻过我的暗梯？！好丫头，算我老眼昏花！有话关起门好好商量，千万别叫穿蓝制服的知道！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared",
+      "next_node_id": "V01_S09_C2"
+    },
+    {
+      "node_id": "V01_S09_C2_A1",
+      "type": "dialogue",
+      "text": "“行呀。明早起，贝克街的进账我七您三。每支药管掺多少奎宁、封什么蜡，全得经我的手核对，账本也归我收着。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S09_C2_A2"
+    },
+    {
+      "node_id": "V01_S09_C2_A2",
+      "type": "dialogue",
+      "text": "“七三……你这是抽干我老头子的血啊！六四成不成？”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared",
+      "next_node_id": "V01_S09_C2_A3"
+    },
+    {
+      "node_id": "V01_S09_C2_A3",
+      "type": "dialogue",
+      "text": "“您听岔了，伯伯。七三是给您留着买煤熬药的体面。嫌少的话，明早我自己去西区找新炉子，反正配比单都在我脑子里。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_C2_A4"
+    },
+    {
+      "node_id": "V01_S09_C2_A4",
+      "type": "dialogue",
+      "text": "“成、成！七三就七三！我这就把账册给您拿出来！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive",
+      "next_node_id": "V01_S09_M2_END"
+    },
+    {
+      "node_id": "V01_S09_C2_B1",
+      "type": "dialogue",
+      "text": "“口头商量哪顶用呀。把阁楼暗梯锁匣的铜钥匙交出来吧。往后熬好的七成原浆归我封存，提货先跟我打招呼。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S09_C2_B2"
+    },
+    {
+      "node_id": "V01_S09_C2_B2",
+      "type": "action",
+      "text": "老哈罗德手往裤袋上一按，随即想起松板那回事，又讪讪垂下来，摸出把沾着油泥的黄铜小钥匙。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared",
+      "next_node_id": "V01_S09_C2_B3"
+    },
+    {
+      "node_id": "V01_S09_C2_B3",
+      "type": "dialogue",
+      "text": "“钥匙给您……可那两箱货金贵着呢，您可得藏严实了，万一潮了霉了，咱俩都得赔个底朝天。”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive",
+      "next_node_id": "V01_S09_C2_B4"
+    },
+    {
+      "node_id": "V01_S09_C2_B4",
+      "type": "dialogue",
+      "text": "“这就不用您操心啦。东西在我手里，比放在您这漏风的阁楼安全十倍。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_M2_END"
+    },
+    {
+      "node_id": "V01_S09_C2_C1",
+      "type": "dialogue",
+      "text": "“看在当年那碗热汤的份上，分成我照旧不改您的。不过有两条死规矩：往后不许私下往贝克街递一句话，也不许再借口克扣我应得的那份。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S09_C2_C2"
+    },
+    {
+      "node_id": "V01_S09_C2_C2",
+      "type": "dialogue",
+      "text": "“真的？不改分成？梅格，还是你懂事！我发誓，往后绝不越雷池半步，谁来打听我都装聋作哑！”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "relieved",
+      "next_node_id": "V01_S09_C2_C3"
+    },
+    {
+      "node_id": "V01_S09_C2_C3",
+      "type": "dialogue",
+      "text": "“您记性要是不好，我可以隔三岔五提醒您一回。记住啦，您能安稳守着这口锅，是我点头给您的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S09_M2_END"
+    },
+    {
+      "node_id": "V01_S09_M2_END",
+      "type": "action",
+      "text": "老哈罗德缩着肩膀，把灶沿上那顶旧深褐鸭舌帽重新攥回手里，搓着帽檐连连点头哈腰，连刚才那股抠门凶狠的架子也收得一干二净。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive",
+      "next_node_id": "V01_S09_N010"
+    },
+    {
+      "node_id": "V01_S09_N010",
+      "type": "dialogue",
+      "text": "“夜里风大，您刚回来……要不要我给您再温半碗姜汤暖暖身子？这枚金镑您先揣稳，铺子里的账我明儿一早就给您理利索。”",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive",
+      "next_node_id": "V01_S09_N011"
+    },
+    {
+      "node_id": "V01_S09_N011",
+      "type": "dialogue",
+      "text": "“姜汤免了吧，您留着自个儿压压惊。今晚把锅看好了，明早该怎么干，我自然会来交代。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S09_N012"
+    },
+    {
+      "node_id": "V01_S09_N012",
+      "type": "action",
+      "text": "我把桌上的金镑收进贴身衣袋，转身取下门后铁钉上的旧毛呢帽，稳稳扣回头上压住暗赤铜长发，拔开木门栓。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S09_N013"
+    },
+    {
+      "node_id": "V01_S09_N013",
+      "type": "narration",
+      "text": "晚九点五十八分，白教堂后巷的雾气又浓了一层。炉火隔着半掩的门缝闪了两下，很快被湿冷的夜风压了回去。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S09_N014"
+    },
+    {
+      "node_id": "V01_S09_N014",
+      "type": "thought",
+      "text": "这间破药房以前是老哈罗德的，从今夜起，总算轮到我说了算。贝克街那边的烟味还没散，下一步，得看看夏洛蒂要拿我传什么话。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V01_S09_C1",
+      "prompt": "老哈罗德拿死警号外和收留旧账双管齐下，摆明了要多吃两成回扣。先怎么接他的招：",
+      "options": [
+        {
+          "choice_id": "V01_S09_C1_OPT1",
+          "text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_soft_play",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_A1"
+        },
+        {
+          "choice_id": "V01_S09_C1_OPT2",
+          "text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_ledger_sting",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_B1"
+        },
+        {
+          "choice_id": "V01_S09_C1_OPT3",
+          "text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_baker_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S09_C2",
+      "prompt": "老哈罗德软了骨头，药房规矩今晚该由我来写了。怎么捏住他的命脉：",
+      "options": [
+        {
+          "choice_id": "V01_S09_C2_OPT1",
+          "text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_split_terms",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_A1"
+        },
+        {
+          "choice_id": "V01_S09_C2_OPT2",
+          "text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_loft_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_B1"
+        },
+        {
+          "choice_id": "V01_S09_C2_OPT3",
+          "text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_soft_leash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V01_S09_N001",
+      "type": "narration",
+      "next_node_id": "V01_S09_N002",
+      "text": "一八八一年十一月五日，晚九点十分。白教堂后巷刚下过雨，药房门缝里漏出一股热气，煤炭烟、苦艾渣、酸液蒸汽全搅在一块儿。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S09_N002",
+      "type": "action",
+      "next_node_id": "V01_S09_N003",
+      "text": "我挤进木门反手插上门闩。药炉暖意扑脸，我松开帽檐，摘下旧毛呢帽挂在门后铁钉上，露出暗赤铜色长发。右腕黑羊皮手套扣得严实，遮住酸蚀旧疤。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S09_N003",
+      "type": "action",
+      "next_node_id": "V01_S09_N004",
+      "text": "老哈罗德蹲在炉边搅陶锅，摘下旧深褐鸭舌帽搁在灶沿，拿袖口擦汗。他干咳两声，拎起黄铜小天平，指节在秤盘上敲了两下。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning"
+    },
+    {
+      "node_id": "V01_S09_N004",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N005",
+      "text": "“舍得回来了？我当你在西区喝上了热红茶，把这间破铺子给忘干净了。”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy"
+    },
+    {
+      "node_id": "V01_S09_N005",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N006",
+      "text": "“瞧您说的，外头冷得连耗子都缩回下水道了，我哪儿还有地方去呀。这不，刚把账理清就赶回来给您暖炉子。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S09_N006",
+      "type": "action",
+      "next_node_id": "V01_S09_N007",
+      "text": "老哈罗德没搭腔，起身从柜台底抽出一张揉得发皱的晚报号外，啪地拍在桌面上，又伸出两根枯黄的手指把我放下的那枚贝克街金镑拈起来，塞进缺了牙的嘴里咬了一下。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V01_S09_N007",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N008",
+      "text": "“金倒是足秤。可惜啊，克勒肯维尔那边死了个巡警，号外上悬赏都印到头版了。这两天苏格兰场的老爷们鼻子尖着呢，巷子里多了几张生面孔。”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning"
+    },
+    {
+      "node_id": "V01_S09_N008",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N009",
+      "text": "“你跑这一趟西区，担的可是掉脑袋的风险。当年你缩在煤堆边上快饿死，是我一口热汤把你捡回来的。往后贝克街给的钱，你得多吐两成出来，算给铺子里压惊。”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy"
+    },
+    {
+      "node_id": "V01_S09_N009",
+      "type": "thought",
+      "next_node_id": "V01_S09_C1",
+      "text": "昨晚我在窗缝边瞧见他那双三角眼发亮，我就知道他憋着这手。两成回扣？他倒是真敢开口，也不怕把胃撑破。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_C1",
+      "type": "choice",
+      "prompt": "老哈罗德拿死警号外和收留旧账双管齐下，摆明了要多吃两成回扣。先怎么接他的招：",
+      "options": [
+        {
+          "choice_id": "V01_S09_C1_OPT1",
+          "text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_soft_play",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_A1"
+        },
+        {
+          "choice_id": "V01_S09_C1_OPT2",
+          "text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_ledger_sting",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_B1"
+        },
+        {
+          "choice_id": "V01_S09_C1_OPT3",
+          "text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c1_baker_name",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S09_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C1_A2",
+      "text": "“哎哟，哈罗德伯伯，您可别吓唬我呀。您当年赏的那碗热汤我一直记着呢，哪天没给您添煤烧锅了？可两成也太多啦，扣完这笔，我连补靴底的钱都没剩。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S09_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C1_A3",
+      "text": "“少跟我哭穷！前儿个你鞋底沾着红砖灰回来，我可没问你半夜跑哪儿野去了。巡警找上门来，替你挡灾的是我这扇门板！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "greedy"
+    },
+    {
+      "node_id": "V01_S09_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M1",
+      "text": "“哦，原来伯伯是在替我挡灾呢。那我倒想问问，万一巡警真来搜铺子，您是先关我的屋门，还是先藏您柜台底下那本账呀？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C1_B2",
+      "text": "“伯伯您记性真好，连五年前一碗稀汤都算得清清楚楚。那去年冬天码头那批没贴印花税的粗原浆，您是不是也还记着收货人的名字呀？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_C1_B2",
+      "type": "action",
+      "next_node_id": "V01_S09_C1_B3",
+      "text": "老哈罗德敲着天平盘的指节顿了一下，喉咙里咕噜一声，又硬生生挤出两声干咳。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "alarmed"
+    },
+    {
+      "node_id": "V01_S09_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M1",
+      "text": "“你这死丫头胡沁什么！那是东区行会的旧买卖，跟你个跑腿的有什么相干？收起你那点小算盘，先把回扣吐出来！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V01_S09_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C1_C2",
+      "text": "“旧账待会儿再翻吧，伯伯。您先听件新鲜事——昨天上午在贝克街二百二十一号，福尔摩斯小姐亲口交代我了，往后要紧的口信，她只认我这张脸。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S09_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C1_C3",
+      "text": "“哼，西区老爷小姐的客套话，你也当真？她抽上瘾了见谁都给个好脸色，换我亲自上门送，照样把金镑拍我手里！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "cunning"
+    },
+    {
+      "node_id": "V01_S09_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M1",
+      "text": "“那您明早不妨洗把脸去叩叩门呀，顺便问问她家那位脾气硬邦邦的华生医生，会不会连人带天平把您轰下台阶。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_M1",
+      "type": "action",
+      "next_node_id": "V01_S09_M2",
+      "text": "老哈罗德把黄铜小天平往木台上一墩，秤盘叮铃晃了两圈，混浊的眼珠盯着我门后那顶旧毛呢帽。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V01_S09_M2",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M3",
+      "text": "“梅格，别仗着长了点本事就想爬到我头上！你那头红发整条白教堂找不出第二个。今晚这两成你要是不吐，明早这巷口贴的告示，可就多半张熟脸了！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V01_S09_M3",
+      "type": "narration",
+      "next_node_id": "V01_S09_M4",
+      "text": "炉火噼啪爆出一粒火星。热浪烘着阁楼陡窄的木梯，梯缝里渗出樟脑和罂粟壳干味。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S09_M4",
+      "type": "action",
+      "next_node_id": "V01_S09_M5",
+      "text": "我没退半步，走近药炉，借火光把戴着黑羊皮手套的右手按住秤盘。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_M5",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M6",
+      "text": "“您尽管去报官呀，伯伯。出门前先掂量两笔账。第一，夏洛蒂·福尔摩斯昨天当着华生医生的面点名要我传话。我要是进了监牢，您猜她会顺着蜡封摸到谁的炉灶边？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_M6",
+      "type": "action",
+      "next_node_id": "V01_S09_M7",
+      "text": "老哈罗德张了张嘴，干咳卡在嗓子眼，没咳出来。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "alarmed"
+    },
+    {
+      "node_id": "V01_S09_M7",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M8",
+      "text": "“第二，您那套七成定制生物碱里掺了多少奎宁缓释粉，什么时候补酸，我早就在本子上核过一遍。阁楼暗梯第三块松板底下压着您的私账，里头扣了多少西区定金，我也能背出三页。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_M8",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M9",
+      "text": "“巡警真来砸门，掀开那块松板，两箱没税的原浆摆在台面上，您怕是连纽盖特监狱的冬风都挨不过去。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_M9",
+      "type": "action",
+      "next_node_id": "V01_S09_M10",
+      "text": "他膝盖一软，扶住灶沿才没坐倒，刚才那点横劲散了个精光。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared"
+    },
+    {
+      "node_id": "V01_S09_M10",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2",
+      "text": "“你……你什么时候翻过我的暗梯？！好丫头，算我老眼昏花！有话关起门好好商量，千万别叫穿蓝制服的知道！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared"
+    },
+    {
+      "node_id": "V01_S09_C2",
+      "type": "choice",
+      "prompt": "老哈罗德软了骨头，药房规矩今晚该由我来写了。怎么捏住他的命脉：",
+      "options": [
+        {
+          "choice_id": "V01_S09_C2_OPT1",
+          "text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_split_terms",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_A1"
+        },
+        {
+          "choice_id": "V01_S09_C2_OPT2",
+          "text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_loft_key",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_B1"
+        },
+        {
+          "choice_id": "V01_S09_C2_OPT3",
+          "text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s09_c2_soft_leash",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S09_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S09_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_A2",
+      "text": "“行呀。明早起，贝克街的进账我七您三。每支药管掺多少奎宁、封什么蜡，全得经我的手核对，账本也归我收着。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S09_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_A3",
+      "text": "“七三……你这是抽干我老头子的血啊！六四成不成？”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared"
+    },
+    {
+      "node_id": "V01_S09_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_A4",
+      "text": "“您听岔了，伯伯。七三是给您留着买煤熬药的体面。嫌少的话，明早我自己去西区找新炉子，反正配比单都在我脑子里。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M2_END",
+      "text": "“成、成！七三就七三！我这就把账册给您拿出来！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive"
+    },
+    {
+      "node_id": "V01_S09_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_B2",
+      "text": "“口头商量哪顶用呀。把阁楼暗梯锁匣的铜钥匙交出来吧。往后熬好的七成原浆归我封存，提货先跟我打招呼。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S09_C2_B2",
+      "type": "action",
+      "next_node_id": "V01_S09_C2_B3",
+      "text": "老哈罗德手往裤袋上一按，随即想起松板那回事，又讪讪垂下来，摸出把沾着油泥的黄铜小钥匙。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "scared"
+    },
+    {
+      "node_id": "V01_S09_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_B4",
+      "text": "“钥匙给您……可那两箱货金贵着呢，您可得藏严实了，万一潮了霉了，咱俩都得赔个底朝天。”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive"
+    },
+    {
+      "node_id": "V01_S09_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M2_END",
+      "text": "“这就不用您操心啦。东西在我手里，比放在您这漏风的阁楼安全十倍。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_C2",
+      "text": "“看在当年那碗热汤的份上，分成我照旧不改您的。不过有两条死规矩：往后不许私下往贝克街递一句话，也不许再借口克扣我应得的那份。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S09_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_C2_C3",
+      "text": "“真的？不改分成？梅格，还是你懂事！我发誓，往后绝不越雷池半步，谁来打听我都装聋作哑！”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "relieved"
+    },
+    {
+      "node_id": "V01_S09_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_M2_END",
+      "text": "“您记性要是不好，我可以隔三岔五提醒您一回。记住啦，您能安稳守着这口锅，是我点头给您的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S09_M2_END",
+      "type": "action",
+      "next_node_id": "V01_S09_N010",
+      "text": "老哈罗德缩着肩膀，把灶沿上那顶旧深褐鸭舌帽重新攥回手里，搓着帽檐连连点头哈腰，连刚才那股抠门凶狠的架子也收得一干二净。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive"
+    },
+    {
+      "node_id": "V01_S09_N010",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N011",
+      "text": "“夜里风大，您刚回来……要不要我给您再温半碗姜汤暖暖身子？这枚金镑您先揣稳，铺子里的账我明儿一早就给您理利索。”",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "apothecary_master",
+      "expression_id": "submissive"
+    },
+    {
+      "node_id": "V01_S09_N011",
+      "type": "dialogue",
+      "next_node_id": "V01_S09_N012",
+      "text": "“姜汤免了吧，您留着自个儿压压惊。今晚把锅看好了，明早该怎么干，我自然会来交代。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "apothecary_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S09_N012",
+      "type": "action",
+      "next_node_id": "V01_S09_N013",
+      "text": "我把桌上的金镑收进贴身衣袋，转身取下门后铁钉上的旧毛呢帽，稳稳扣回头上压住暗赤铜长发，拔开木门栓。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S09_N013",
+      "type": "narration",
+      "next_node_id": "V01_S09_N014",
+      "text": "晚九点五十八分，白教堂后巷的雾气又浓了一层。炉火隔着半掩的门缝闪了两下，很快被湿冷的夜风压了回去。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S09_N014",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "这间破药房以前是老哈罗德的，从今夜起，总算轮到我说了算。贝克街那边的烟味还没散，下一步，得看看夏洛蒂要拿我传什么话。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    }
+  ]
+}

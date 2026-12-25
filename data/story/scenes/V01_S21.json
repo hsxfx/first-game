@@ -1,0 +1,1330 @@
+{
+  "scene_id": "V01_S21",
+  "title": "V01_S21｜黑丝绒面纱与口音试炼：西区假面的第一次定装",
+  "volume_id": "V01",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V01_S21_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年11月19日（星期六）17:20，梅格·凯恩在皇家歌剧院东侧缝衣间完成黑呢女装与黑丝绒面纱帽定装，经艾琳·艾德勒亲自校准仪态、手套与西区口音；艾琳同时提醒帕尔迈尔大街拐角的灰呢大衣波西米亚客尚未撤净。梅格压低面纱遮严赤铜长发，携半截黄铜衣扣与剪角旧戏票离开缝衣间。",
+  "location_id": "LOC_royal_opera_seamstress_room",
+  "meta": {
+    "time": "1881年11月19日（星期六）16:30–17:20",
+    "location": "皇家歌剧院东侧缝衣间（室内）",
+    "location_id": "LOC_royal_opera_seamstress_room",
+    "bg_asset_id": "BG_royal_opera_seamstress_room",
+    "cast": [
+      "char_mc",
+      "char_irene"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格进屋试装前摘下深灰旧羊毛圆帽，露暗赤铜长发；右腕全程扣严黑羊皮长手套遮酸蚀旧疤；出门前首次戴上黑丝绒面纱女帽压严赤铜长发。艾琳在室内未戴礼帽，黑羽酒红宽檐礼帽搁在木架上。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_21_01",
+      "term": "黑丝绒面纱帽",
+      "unlock_node_id": "V01_S21_N003",
+      "status": "unlocked",
+      "protagonist_note": "领头裁缝玛莎照艾琳的吩咐连夜赶改的体面帽样，厚丝绒压住发顶，密网面纱垂到下巴尖。往西区茶馆和帕尔迈尔大街走一遭，外头人连我头发颜色都瞅不清。",
+      "category": "item"
+    },
+    {
+      "glossary_id": "GLOSS_V01_21_02",
+      "term": "灰呢大衣波西米亚客",
+      "unlock_node_id": "V01_S21_M2",
+      "status": "unlocked",
+      "protagonist_note": "艾琳说这批人打上礼拜起就蹲在帕尔迈尔拐角没挪窝，多半还在替某位外国大主顾盯着歌剧院进出的人。戴着新面纱出门，可得绕着他们的眼皮走。",
+      "category": "group"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V01_S21_N001",
+      "type": "narration",
+      "text": "一八八一年十一月十九日，星期六，下午四点半。皇家歌剧院东侧缝衣间炭火正旺，木架上挂满戏服，空气里飘着烫焦羊绒与浆糊味。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S21_N002"
+    },
+    {
+      "node_id": "V01_S21_N002",
+      "type": "action",
+      "text": "缝衣间领头裁缝玛莎刚拎着熨斗避去前廊，我反手插上门栓，把那顶深灰旧羊毛圆帽摘下来扔上凳子，暗赤铜色长发顺着颈后散开。试衣镜前已换好素净黑呢束腰女装，我抬手理平袖口，右腕黑羊皮长手套扣得严严实实。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_N003"
+    },
+    {
+      "node_id": "V01_S21_N003",
+      "type": "action",
+      "text": "侧门轻响两声，艾琳闪身进来。她将黑羽酒红宽檐礼帽搁在裁剪台木架上，双手抱胸靠着堆满布卷的墙角打量我，左手无名指外侧那枚空心银戒在煤气灯下闪过一道亮光。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_N004"
+    },
+    {
+      "node_id": "V01_S21_N004",
+      "type": "dialogue",
+      "text": "“呦，我当哪家落魄乡绅的千金走错了门呢。玛莎的手艺果真没让我失望，总算把你从白教堂送药丫头的壳子里剥出来了。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_N005"
+    },
+    {
+      "node_id": "V01_S21_N005",
+      "type": "dialogue",
+      "text": "“您可别拿我打趣了，艾德勒小姐。这领口勒得紧绷绷的，腰里又垫了鱼骨衬，我连喘口气都觉得肩膀发僵，真不知道西区小姐们怎么整天这么坐着喝茶。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S21_N006"
+    },
+    {
+      "node_id": "V01_S21_N006",
+      "type": "dialogue",
+      "text": "“僵就对了。这身衣裳就是要把你的背脊撑直，免得你见了管事就往门垫边缩。转半圈我瞧瞧，别光对着镜子噘嘴。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_N007"
+    },
+    {
+      "node_id": "V01_S21_N007",
+      "type": "dialogue",
+      "text": "“遵命，我的大老师。您瞧这裙摆利不利索？我专门叮嘱玛莎裁短了点，万一哪天街角不对劲，提着裙边也能翻过砖墙。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S21_N008"
+    },
+    {
+      "node_id": "V01_S21_N008",
+      "type": "dialogue",
+      "text": "“亏你还想着翻墙！穿成这样还翻墙，帕尔迈尔大街的车夫不得连夜给你编个新曲子？过来，我把你这副领结和袖扣挑拣一遍。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_N009"
+    },
+    {
+      "node_id": "V01_S21_N009",
+      "type": "action",
+      "text": "她绕到我身前，指尖替我抚平高领褶子，目光一垂，落在我的右手腕上。黑羊皮长手套紧扣腕骨，扣眼连一丝缝隙都没留。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V01_S21_N010"
+    },
+    {
+      "node_id": "V01_S21_N010",
+      "type": "dialogue",
+      "text": "“屋里炭火这么旺，你怎么还捂着这双黑羊皮手套？玛莎没给你配一副灰丝手套吗？穿素黑呢裙配皮手套，太硬气了。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V01_S21_C1"
+    },
+    {
+      "node_id": "V01_S21_C1_A1",
+      "type": "dialogue",
+      "text": "“灰丝手套薄得透风，我这手打小在白教堂受了冷，一到阴雨天就发僵，冻疮印子难看得很。还是这双黑羊皮实在，戴着暖和，握伞柄也稳当。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S21_C1_A2"
+    },
+    {
+      "node_id": "V01_S21_C1_A2",
+      "type": "dialogue",
+      "text": "“哦？冻疮倒是个体面的借口。往后若有西区太太夸你手套别致，记得垂着眼回一句‘家母留下的老羊皮’，省得人家多问你打哪家铺子买的。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_C1_A3"
+    },
+    {
+      "node_id": "V01_S21_C1_A3",
+      "type": "dialogue",
+      "text": "“这话听着就伤感又体面，我先记在心里啦。您瞧，我连眼神都学会垂下来了呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_M1"
+    },
+    {
+      "node_id": "V01_S21_C1_B1",
+      "type": "dialogue",
+      "text": "“您看我以前天天碰药钵和封蜡，指甲缝和虎口早磨糙了。灰丝薄料子挂不住，贴在皮肉上反倒显出干粗活的底子。换上厚羊皮遮严实，外头人哪猜得出我切过甘草根？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_C1_B2"
+    },
+    {
+      "node_id": "V01_S21_C1_B2",
+      "type": "dialogue",
+      "text": "“这倒算你细心。手是女人的第二张脸，西区贵人最爱盯着人指尖挑刺。黑羊皮虽硬朗，衬上你这副单薄身段，倒像个家道中落还硬撑体面的倔姑娘。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V01_S21_C1_B3"
+    },
+    {
+      "node_id": "V01_S21_C1_B3",
+      "type": "dialogue",
+      "text": "“硬撑体面这四个字，配我再合适不过了。那手套就照旧留着咯？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S21_M1"
+    },
+    {
+      "node_id": "V01_S21_C1_C1",
+      "type": "dialogue",
+      "text": "“艾德勒小姐，您这双眼睛真毒。不过呢，我也不问您左手那枚空心银戒里头藏了什么好东西，您也就别揭我黑羊皮手套的底牌，咱俩各自留点体面，不好吗？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S21_C1_C2"
+    },
+    {
+      "node_id": "V01_S21_C1_C2",
+      "type": "dialogue",
+      "text": "“好个小滑头，学会拿话堵我的嘴了！行，谁身上没几道不想给外人瞧见的旧印子呢？我不管你皮料底下藏着什么，别让手套边角沾上什么怪味儿就行。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_C1_C3"
+    },
+    {
+      "node_id": "V01_S21_C1_C3",
+      "type": "thought",
+      "text": "好险，她鼻子灵得跟猎犬没两样。出门前我还特意拿雪松香皂搓过手套边沿，总算没露马脚。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_M1"
+    },
+    {
+      "node_id": "V01_S21_M1",
+      "type": "dialogue",
+      "text": "“行头勉强过关了，接下来该考你这张嘴。站到裁剪台那头去，冲我走三步，再拿西区小姐的腔调叫一声老汤姆的车。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V01_S21_M2"
+    },
+    {
+      "node_id": "V01_S21_M2",
+      "type": "dialogue",
+      "text": "“别掉以轻心。老汤姆昨夜托小徒弟带话来，帕尔迈尔拐角那批穿灰呢大衣的波西米亚客还没撤干净。你在街口稍微一露怯，他们的眼珠子就能黏你背上。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S21_M3"
+    },
+    {
+      "node_id": "V01_S21_M3",
+      "type": "action",
+      "text": "我抿紧嘴唇走到裁剪台另一端，收起平日迈大步的习惯，放慢步子走回来。裙摆贴着靴帮轻晃，我停在艾琳面前两步远的地方，试着把嗓音压低。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_M4"
+    },
+    {
+      "node_id": "V01_S21_M4",
+      "type": "dialogue",
+      "text": "“车夫，劳驾停一下。前廊灯几点熄？我急着往西头去呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S21_M5"
+    },
+    {
+      "node_id": "V01_S21_M5",
+      "type": "dialogue",
+      "text": "“停！全错！‘急着往西头去呢’那句尾巴一翘，满街人都晓得你刚从东区市场跑出来。西区小姐从不赶路，哪怕兜里只剩两便士，也要装出马车迟到了才委屈坐上它的样子。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "angry",
+      "next_node_id": "V01_S21_M6"
+    },
+    {
+      "node_id": "V01_S21_M6",
+      "type": "dialogue",
+      "text": "“还有，下巴别老往胸口收！眼皮抬高一点，看人从眼尾斜着扫过去，话越少越好。重来，这回带个西区常用的假名，试一遍。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V01_S21_C2"
+    },
+    {
+      "node_id": "V01_S21_C2_A1",
+      "type": "dialogue",
+      "text": "“车夫。前廊灯几点熄？告诉管家，阿什沃斯小姐到了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cold",
+      "next_node_id": "V01_S21_C2_A2"
+    },
+    {
+      "node_id": "V01_S21_C2_A2",
+      "type": "dialogue",
+      "text": "“啧，这回倒有几分冷架子了！‘阿什沃斯’这个姓挑得好，听着像乡下祖产卖光了，却还端着祖父辈体面的旧门户。别笑，一松嘴就破功。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_C2_A3"
+    },
+    {
+      "node_id": "V01_S21_C2_A3",
+      "type": "dialogue",
+      "text": "“艾德勒小姐过奖了。往后见了帕尔迈尔大街的管家，我就照这副臭脸端着，保证他们连茶都得双手奉上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_N011"
+    },
+    {
+      "node_id": "V01_S21_C2_B1",
+      "type": "dialogue",
+      "text": "“劳驾……请问前廊灯几点熄？家里长辈叮嘱过，天黑前一定要回去的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S21_C2_B2"
+    },
+    {
+      "node_id": "V01_S21_C2_B2",
+      "type": "dialogue",
+      "text": "“呀，连我都差点心软了。你这副单薄身板配上这声细嗓子，别说老汤姆，就连拐角那些灰呢大衣也只会把你当成迷路的小羊羔。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused",
+      "next_node_id": "V01_S21_C2_B3"
+    },
+    {
+      "node_id": "V01_S21_C2_B3",
+      "type": "thought",
+      "text": "迷路的小羊羔最合我心意。借这副乖巧怯生生的假面，把西区马车门和体面先生们的盘问轻轻滑过去，省事又稳妥。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_N011"
+    },
+    {
+      "node_id": "V01_S21_C2_C1",
+      "type": "dialogue",
+      "text": "“前廊灯几点熄呀，亲爱的车夫先生？若是雾太重，我可不想踩脏这双新鞋。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S21_C2_C2"
+    },
+    {
+      "node_id": "V01_S21_C2_C2",
+      "type": "dialogue",
+      "text": "“好啊，偷师偷到我头上来了！这股轻挑劲儿学了七分像，偏偏欠了三分火候。拿去唬车夫够用。唬贵妇人，还得练。记住，拐角邮筒边常站着两个灰呢大衣，别往那边凑。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_C2_C3"
+    },
+    {
+      "node_id": "V01_S21_C2_C3",
+      "type": "dialogue",
+      "text": "“邮筒边两个，记下啦。回头要是顺路绕过去，我保证连眼风都不往他们领子上扫。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_N011"
+    },
+    {
+      "node_id": "V01_S21_N011",
+      "type": "action",
+      "text": "艾琳从裁缝桌上抱起一只黑漆帽盒，掀开盖子，里头躺着一顶缀着黑丝绒密网面纱的窄檐女帽。她顺手替我端正扣在头顶，又将垂落的面纱一直拉到我下巴尖。转身理袖口时，她又从妆台边的小铁盒里拣出半截黄铜衣扣和一张剪去一角的旧戏票，随手按进我掌心。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_N012"
+    },
+    {
+      "node_id": "V01_S21_N012",
+      "type": "dialogue",
+      "text": "“帽沿压低，把你的赤铜长发一缕不漏全塞进去。你那头红发太招眼，白教堂巡警认得，西区车夫也忘不掉。戴稳这顶黑丝绒面纱，才算真正换了张脸。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious",
+      "next_node_id": "V01_S21_N013"
+    },
+    {
+      "node_id": "V01_S21_N013",
+      "type": "action",
+      "text": "我抬手扶稳帽檐，低头把散在颈侧的长发卷进黑丝绒帽冠里，隔着细密网纱朝穿衣镜瞥去。镜子里那个瘦小却端庄的姑娘陌生得连我都想发笑。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_N014"
+    },
+    {
+      "node_id": "V01_S21_N014",
+      "type": "dialogue",
+      "text": "“对了，玛莎把你那套旧呢大衣和深灰羊毛圆帽裹在油纸包里搁门后了，待会儿走后巷带上。方才按进你掌心的那半截黄铜衣扣和剪角旧戏票收好。我晚点还要排练，下周若要借帕尔迈尔拐角老汤姆的线，先递剪角戏票，黄铜衣扣留作对口信。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "calm",
+      "next_node_id": "V01_S21_N015"
+    },
+    {
+      "node_id": "V01_S21_N015",
+      "type": "dialogue",
+      "text": "“谢啦，艾德勒小姐。等我顶着这副新皮囊去西区溜达一圈，头一份好玩的消息一定先孝敬您。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "smug",
+      "next_node_id": "V01_S21_N016"
+    },
+    {
+      "node_id": "V01_S21_N016",
+      "type": "narration",
+      "text": "五点二十分，后台走廊传来换景工人的木槌声。梅格提着旧衣油纸包，拔开门栓，侧身走入渐沉的暮雾。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none",
+      "next_node_id": "V01_S21_N017"
+    },
+    {
+      "node_id": "V01_S21_N017",
+      "type": "thought",
+      "text": "黑丝绒面纱遮住了红发，黑羊皮长手套挡住了酸蚀旧疤，口袋里躺着半截黄铜衣扣和剪角旧戏票。下回再踏进西区，谁还会防备一个端庄的玛格丽特·阿什沃斯小姐呢？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V01_S21_C1",
+      "prompt": "艾琳盯上了我的黑羊皮长手套，我可不能让酸蚀旧疤露出来。怎么打发她的疑心：",
+      "options": [
+        {
+          "choice_id": "V01_S21_C1_OPT1",
+          "text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_cold_excuse",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_A1"
+        },
+        {
+          "choice_id": "V01_S21_C1_OPT2",
+          "text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_rough_hands",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_B1"
+        },
+        {
+          "choice_id": "V01_S21_C1_OPT3",
+          "text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_ring_tease",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S21_C2",
+      "prompt": "艾琳板起脸拿名伶的架势磨我的口音和步态。第二遍试炼，我该端出哪一副西区派头：",
+      "options": [
+        {
+          "choice_id": "V01_S21_C2_OPT1",
+          "text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_aloof_lady",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_A1"
+        },
+        {
+          "choice_id": "V01_S21_C2_OPT2",
+          "text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_meek_orphan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_B1"
+        },
+        {
+          "choice_id": "V01_S21_C2_OPT3",
+          "text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_irene_mimic",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V01_S21_N001",
+      "type": "narration",
+      "next_node_id": "V01_S21_N002",
+      "text": "一八八一年十一月十九日，星期六，下午四点半。皇家歌剧院东侧缝衣间炭火正旺，木架上挂满戏服，空气里飘着烫焦羊绒与浆糊味。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S21_N002",
+      "type": "action",
+      "next_node_id": "V01_S21_N003",
+      "text": "缝衣间领头裁缝玛莎刚拎着熨斗避去前廊，我反手插上门栓，把那顶深灰旧羊毛圆帽摘下来扔上凳子，暗赤铜色长发顺着颈后散开。试衣镜前已换好素净黑呢束腰女装，我抬手理平袖口，右腕黑羊皮长手套扣得严严实实。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_N003",
+      "type": "action",
+      "next_node_id": "V01_S21_N004",
+      "text": "侧门轻响两声，艾琳闪身进来。她将黑羽酒红宽檐礼帽搁在裁剪台木架上，双手抱胸靠着堆满布卷的墙角打量我，左手无名指外侧那枚空心银戒在煤气灯下闪过一道亮光。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_N004",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N005",
+      "text": "“呦，我当哪家落魄乡绅的千金走错了门呢。玛莎的手艺果真没让我失望，总算把你从白教堂送药丫头的壳子里剥出来了。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_N005",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N006",
+      "text": "“您可别拿我打趣了，艾德勒小姐。这领口勒得紧绷绷的，腰里又垫了鱼骨衬，我连喘口气都觉得肩膀发僵，真不知道西区小姐们怎么整天这么坐着喝茶。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S21_N006",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N007",
+      "text": "“僵就对了。这身衣裳就是要把你的背脊撑直，免得你见了管事就往门垫边缩。转半圈我瞧瞧，别光对着镜子噘嘴。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_N007",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N008",
+      "text": "“遵命，我的大老师。您瞧这裙摆利不利索？我专门叮嘱玛莎裁短了点，万一哪天街角不对劲，提着裙边也能翻过砖墙。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S21_N008",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N009",
+      "text": "“亏你还想着翻墙！穿成这样还翻墙，帕尔迈尔大街的车夫不得连夜给你编个新曲子？过来，我把你这副领结和袖扣挑拣一遍。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_N009",
+      "type": "action",
+      "next_node_id": "V01_S21_N010",
+      "text": "她绕到我身前，指尖替我抚平高领褶子，目光一垂，落在我的右手腕上。黑羊皮长手套紧扣腕骨，扣眼连一丝缝隙都没留。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V01_S21_N010",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1",
+      "text": "“屋里炭火这么旺，你怎么还捂着这双黑羊皮手套？玛莎没给你配一副灰丝手套吗？穿素黑呢裙配皮手套，太硬气了。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V01_S21_C1",
+      "type": "choice",
+      "prompt": "艾琳盯上了我的黑羊皮长手套，我可不能让酸蚀旧疤露出来。怎么打发她的疑心：",
+      "options": [
+        {
+          "choice_id": "V01_S21_C1_OPT1",
+          "text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_cold_excuse",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_A1"
+        },
+        {
+          "choice_id": "V01_S21_C1_OPT2",
+          "text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_rough_hands",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_B1"
+        },
+        {
+          "choice_id": "V01_S21_C1_OPT3",
+          "text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c1_glove_ring_tease",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S21_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_A2",
+      "text": "“灰丝手套薄得透风，我这手打小在白教堂受了冷，一到阴雨天就发僵，冻疮印子难看得很。还是这双黑羊皮实在，戴着暖和，握伞柄也稳当。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S21_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_A3",
+      "text": "“哦？冻疮倒是个体面的借口。往后若有西区太太夸你手套别致，记得垂着眼回一句‘家母留下的老羊皮’，省得人家多问你打哪家铺子买的。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M1",
+      "text": "“这话听着就伤感又体面，我先记在心里啦。您瞧，我连眼神都学会垂下来了呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_B2",
+      "text": "“您看我以前天天碰药钵和封蜡，指甲缝和虎口早磨糙了。灰丝薄料子挂不住，贴在皮肉上反倒显出干粗活的底子。换上厚羊皮遮严实，外头人哪猜得出我切过甘草根？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_B3",
+      "text": "“这倒算你细心。手是女人的第二张脸，西区贵人最爱盯着人指尖挑刺。黑羊皮虽硬朗，衬上你这副单薄身段，倒像个家道中落还硬撑体面的倔姑娘。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V01_S21_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M1",
+      "text": "“硬撑体面这四个字，配我再合适不过了。那手套就照旧留着咯？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S21_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_C2",
+      "text": "“艾德勒小姐，您这双眼睛真毒。不过呢，我也不问您左手那枚空心银戒里头藏了什么好东西，您也就别揭我黑羊皮手套的底牌，咱俩各自留点体面，不好吗？”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S21_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C1_C3",
+      "text": "“好个小滑头，学会拿话堵我的嘴了！行，谁身上没几道不想给外人瞧见的旧印子呢？我不管你皮料底下藏着什么，别让手套边角沾上什么怪味儿就行。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_C1_C3",
+      "type": "thought",
+      "next_node_id": "V01_S21_M1",
+      "text": "好险，她鼻子灵得跟猎犬没两样。出门前我还特意拿雪松香皂搓过手套边沿，总算没露马脚。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_M1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M2",
+      "text": "“行头勉强过关了，接下来该考你这张嘴。站到裁剪台那头去，冲我走三步，再拿西区小姐的腔调叫一声老汤姆的车。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V01_S21_M2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M3",
+      "text": "“别掉以轻心。老汤姆昨夜托小徒弟带话来，帕尔迈尔拐角那批穿灰呢大衣的波西米亚客还没撤干净。你在街口稍微一露怯，他们的眼珠子就能黏你背上。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S21_M3",
+      "type": "action",
+      "next_node_id": "V01_S21_M4",
+      "text": "我抿紧嘴唇走到裁剪台另一端，收起平日迈大步的习惯，放慢步子走回来。裙摆贴着靴帮轻晃，我停在艾琳面前两步远的地方，试着把嗓音压低。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_M4",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M5",
+      "text": "“车夫，劳驾停一下。前廊灯几点熄？我急着往西头去呢。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S21_M5",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_M6",
+      "text": "“停！全错！‘急着往西头去呢’那句尾巴一翘，满街人都晓得你刚从东区市场跑出来。西区小姐从不赶路，哪怕兜里只剩两便士，也要装出马车迟到了才委屈坐上它的样子。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V01_S21_M6",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2",
+      "text": "“还有，下巴别老往胸口收！眼皮抬高一点，看人从眼尾斜着扫过去，话越少越好。重来，这回带个西区常用的假名，试一遍。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V01_S21_C2",
+      "type": "choice",
+      "prompt": "艾琳板起脸拿名伶的架势磨我的口音和步态。第二遍试炼，我该端出哪一副西区派头：",
+      "options": [
+        {
+          "choice_id": "V01_S21_C2_OPT1",
+          "text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_aloof_lady",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_A1"
+        },
+        {
+          "choice_id": "V01_S21_C2_OPT2",
+          "text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_meek_orphan",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_B1"
+        },
+        {
+          "choice_id": "V01_S21_C2_OPT3",
+          "text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s21_c2_voice_irene_mimic",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S21_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S21_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_A2",
+      "text": "“车夫。前廊灯几点熄？告诉管家，阿什沃斯小姐到了。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S21_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_A3",
+      "text": "“啧，这回倒有几分冷架子了！‘阿什沃斯’这个姓挑得好，听着像乡下祖产卖光了，却还端着祖父辈体面的旧门户。别笑，一松嘴就破功。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N011",
+      "text": "“艾德勒小姐过奖了。往后见了帕尔迈尔大街的管家，我就照这副臭脸端着，保证他们连茶都得双手奉上。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_B2",
+      "text": "“劳驾……请问前廊灯几点熄？家里长辈叮嘱过，天黑前一定要回去的。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S21_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_B3",
+      "text": "“呀，连我都差点心软了。你这副单薄身板配上这声细嗓子，别说老汤姆，就连拐角那些灰呢大衣也只会把你当成迷路的小羊羔。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "amused"
+    },
+    {
+      "node_id": "V01_S21_C2_B3",
+      "type": "thought",
+      "next_node_id": "V01_S21_N011",
+      "text": "迷路的小羊羔最合我心意。借这副乖巧怯生生的假面，把西区马车门和体面先生们的盘问轻轻滑过去，省事又稳妥。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_C2",
+      "text": "“前廊灯几点熄呀，亲爱的车夫先生？若是雾太重，我可不想踩脏这双新鞋。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S21_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_C2_C3",
+      "text": "“好啊，偷师偷到我头上来了！这股轻挑劲儿学了七分像，偏偏欠了三分火候。拿去唬车夫够用。唬贵妇人，还得练。记住，拐角邮筒边常站着两个灰呢大衣，别往那边凑。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N011",
+      "text": "“邮筒边两个，记下啦。回头要是顺路绕过去，我保证连眼风都不往他们领子上扫。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_unhatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_N011",
+      "type": "action",
+      "next_node_id": "V01_S21_N012",
+      "text": "艾琳从裁缝桌上抱起一只黑漆帽盒，掀开盖子，里头躺着一顶缀着黑丝绒密网面纱的窄檐女帽。她顺手替我端正扣在头顶，又将垂落的面纱一直拉到我下巴尖。转身理袖口时，她又从妆台边的小铁盒里拣出半截黄铜衣扣和一张剪去一角的旧戏票，随手按进我掌心。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "action",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_N012",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N013",
+      "text": "“帽沿压低，把你的赤铜长发一缕不漏全塞进去。你那头红发太招眼，白教堂巡警认得，西区车夫也忘不掉。戴稳这顶黑丝绒面纱，才算真正换了张脸。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "serious"
+    },
+    {
+      "node_id": "V01_S21_N013",
+      "type": "action",
+      "next_node_id": "V01_S21_N014",
+      "text": "我抬手扶稳帽檐，低头把散在颈侧的长发卷进黑丝绒帽冠里，隔着细密网纱朝穿衣镜瞥去。镜子里那个瘦小却端庄的姑娘陌生得连我都想发笑。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "action",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_N014",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N015",
+      "text": "“对了，玛莎把你那套旧呢大衣和深灰羊毛圆帽裹在油纸包里搁门后了，待会儿走后巷带上。方才按进你掌心的那半截黄铜衣扣和剪角旧戏票收好。我晚点还要排练，下周若要借帕尔迈尔拐角老汤姆的线，先递剪角戏票，黄铜衣扣留作对口信。”",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker": "艾琳·艾德勒",
+      "box_type": "dialogue",
+      "slot": "right",
+      "form_id": "opera_dressing_unhatted",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S21_N015",
+      "type": "dialogue",
+      "next_node_id": "V01_S21_N016",
+      "text": "“谢啦，艾德勒小姐。等我顶着这副新皮囊去西区溜达一圈，头一份好玩的消息一定先孝敬您。”",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "smug"
+    },
+    {
+      "node_id": "V01_S21_N016",
+      "type": "narration",
+      "next_node_id": "V01_S21_N017",
+      "text": "五点二十分，后台走廊传来换景工人的木槌声。梅格提着旧衣油纸包，拔开门栓，侧身走入渐沉的暮雾。",
+      "speaker_label": "旁白",
+      "speaker_id": "narrator",
+      "speaker": "旁白",
+      "box_type": "narration",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S21_N017",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "黑丝绒面纱遮住了红发，黑羊皮长手套挡住了酸蚀旧疤，口袋里躺着半截黄铜衣扣和剪角旧戏票。下回再踏进西区，谁还会防备一个端庄的玛格丽特·阿什沃斯小姐呢？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "slot": "left",
+      "form_id": "west_end_veil_petite",
+      "expression_id": "calm"
+    }
+  ]
+}

@@ -1,0 +1,1634 @@
+{
+  "scene_id": "V01_S04",
+  "title": "V01_S04｜主线门户丙 A02c｜皇家歌剧院后台与波西米亚碎印",
+  "volume_id": "V01",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V01_S04_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1881年11月4日（星期五）15:00，梅格·凯恩在皇家歌剧院后台稳住管账的伊芙琳·万斯，凭沾有松香与异国徽记的波西米亚碎蜡片打动刚卸妆的艾琳·艾德勒，获赠旧衣坊地址与剧院暗纹铜牌（埋下身份伪装跃迁 HK_F01_SCARLET_DISGUISE 与万斯异常账册暗线 HK_C01_POISONED_LEDGER），全程严守帽礼退场。",
+  "location_id": "LOC_royal_opera_backstage",
+  "meta": {
+    "time": "1881年11月4日（星期五）14:15–15:00",
+    "location": "皇家歌剧院后台杂物廊 → 艾琳·艾德勒化妆间外间",
+    "location_id": "LOC_royal_opera_backstage",
+    "bg_asset_id": "BG_royal_opera_backstage",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_npc_vance"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "梅格全程压低深灰旧毛呢帽严遮红发（apothecary_hatted_petite），0 摘帽穿帮；伊芙琳·万斯戴素净深灰硬檐小礼帽（clerk_hatted）；艾琳·艾德勒后台卸妆摘帽（opera_backstage_hatless）。"
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_V01_06",
+      "term": "波西米亚碎蜡片",
+      "unlock_node_id": "V01_S04_N017",
+      "status": "unlocked",
+      "protagonist_note": "侧门花槽边捡的暗红碎蜡，混着松香味，印着半道异国盾徽。",
+      "category": "item"
+    },
+    {
+      "glossary_id": "GLOSS_V01_07",
+      "term": "异常采买暗账",
+      "unlock_node_id": "V01_S04_N009",
+      "status": "unlocked",
+      "protagonist_note": "万斯账册封皮沾着红蜡，里头夹着南岸驳船的私账。",
+      "category": "clue"
+    },
+    {
+      "glossary_id": "GLOSS_V01_08",
+      "term": "剧院暗纹铜牌",
+      "unlock_node_id": "V01_S04_N020",
+      "status": "unlocked",
+      "protagonist_note": "艾琳给的旧衣坊门牌，提她名字能裁套西区体面衣裳。",
+      "category": "item"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V01_S04_N001",
+      "type": "narration",
+      "text": "一八八一年十一月四日，星期五。下午两点十五分，皇家歌剧院后台杂物廊的煤气灯只开了一半，廊道里漂着松香、旧绒布和脂粉味。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "旁白",
+      "box_type": "narrator",
+      "slot": "none",
+      "next_node_id": "V01_S04_N002"
+    },
+    {
+      "node_id": "V01_S04_N002",
+      "type": "action",
+      "text": "我把深灰旧毛呢帽压低了些，确保红头发一缕也没漏出来，怀里抱着麻绳捆好的润喉草药包往更衣室外挪。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S04_N003"
+    },
+    {
+      "node_id": "V01_S04_N003",
+      "type": "inner_thought",
+      "text": "早上刚从贝克街那边出来，这趟顺手借着给名伶送润喉方的由头摸进后台，正赶上彩排刚散。兜里那块刚在侧门花槽边捡着的红蜡碎屑还硌着指肚呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S04_N004"
+    },
+    {
+      "node_id": "V01_S04_N004",
+      "type": "action",
+      "text": "更衣室门口那张窄木桌后坐着个穿灰黑套裙的女人，素净深灰硬檐小礼帽压得很端正，领口别着一枚磨去徽记的旧铜针。听见脚步声，她没抬头，左手先将手边的账册边角对齐桌面木纹。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_N005"
+    },
+    {
+      "node_id": "V01_S04_N005",
+      "type": "dialogue",
+      "text": "站住。后台重地，没拿通行条别往里走。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_N006"
+    },
+    {
+      "node_id": "V01_S04_N006",
+      "type": "dialogue",
+      "text": "小姐，劳驾通融一下呀。我是白教堂药房跑腿的，给艾德勒小姐送润喉草药来了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_N007"
+    },
+    {
+      "node_id": "V01_S04_N007",
+      "type": "dialogue",
+      "text": "白教堂？剧院的药材账单上没写过这个地址。单子拿来。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V01_S04_N008"
+    },
+    {
+      "node_id": "V01_S04_N008",
+      "type": "dialogue",
+      "text": "老哈罗德说了，这副方子走的是私账，不入大公房的册子。您瞧，纸包上还有他家的旧蜡印呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_N009"
+    },
+    {
+      "node_id": "V01_S04_N009",
+      "type": "action",
+      "text": "她抬眼扫过我的帽檐，目光又落到我沾着湿泥的靴跟上，指尖轻轻点在摊开的账册边缘。那本册子的封皮角沾着半点暗红松香蜡。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_N010"
+    },
+    {
+      "node_id": "V01_S04_N010",
+      "type": "dialogue",
+      "text": "私账也得过我的手。上个月多了两笔不明不白的药材支款，还没平账。你一个送药的，倒比平时那几个杂役胆子大，直接摸到化妆间外头来了。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_C1"
+    },
+    {
+      "node_id": "V01_S04_C1_A1",
+      "type": "dialogue",
+      "text": "哎哟，小姐您别生气嘛。账目不对哪能怪我们跑腿的呀，老哈罗德昨天还念叨，说是西区收药费的价钱又涨了，差的那两笔是不是给别人先截了去。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C1_A2"
+    },
+    {
+      "node_id": "V01_S04_C1_A2",
+      "type": "dialogue",
+      "text": "嘴倒是巧。不过收款的是哪家，轮不到你打听。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_C1_A3"
+    },
+    {
+      "node_id": "V01_S04_C1_A3",
+      "type": "dialogue",
+      "text": "我哪敢乱打听呀，就怕回去交不了差，老头子又扣我跑腿费。您把东西收着，我这就退到门垫边等回话。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C1_A4"
+    },
+    {
+      "node_id": "V01_S04_C1_A4",
+      "type": "dialogue",
+      "text": "药搁桌上，人站原地别乱动。上个月南岸那批货还没对清，你最好真只是来送药的。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "suspicious",
+      "next_node_id": "V01_S04_M1"
+    },
+    {
+      "node_id": "V01_S04_C1_B1",
+      "type": "dialogue",
+      "text": "小姐，这副润喉药得趁热泡开呢。今晚要是耽误了艾德勒小姐登台，台底下那些贵族老爷掀了桌子，怕是没人替您算这两笔账吧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_C1_B2"
+    },
+    {
+      "node_id": "V01_S04_C1_B2",
+      "type": "dialogue",
+      "text": "拿剧院的规矩压我，你还是头一个。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_C1_B3"
+    },
+    {
+      "node_id": "V01_S04_C1_B3",
+      "type": "dialogue",
+      "text": "哪敢压您呀，我这不是替小姐急着嘛。要不您进去问一声？她要是真不要，我抱回去煮茶喝总成吧。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C1_B4"
+    },
+    {
+      "node_id": "V01_S04_C1_B4",
+      "type": "dialogue",
+      "text": "油嘴滑舌。站在这儿别碰任何东西，我叫她出来认货。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_M1"
+    },
+    {
+      "node_id": "V01_S04_C1_C1",
+      "type": "action",
+      "text": "我脚跟故意往湿砖缝上一蹭，身子顺势歪了半步，左手掌心虚虚搭在窄木桌沿上，借着扶稳的空当飞快扫了一眼摊开的账页。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C1_C2"
+    },
+    {
+      "node_id": "V01_S04_C1_C2",
+      "type": "inner_thought",
+      "text": "页角夹着张炭笔批注，记的是泰晤士南岸驳船和两箱不明药材，旁边的红蜡印带着股松香甜腥味。这哪是什么歌剧院采买账，里头掺着脏东西呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S04_C1_C3"
+    },
+    {
+      "node_id": "V01_S04_C1_C3",
+      "type": "dialogue",
+      "text": "手拿开！你眼睛往哪儿瞄呢？",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "angry",
+      "next_node_id": "V01_S04_C1_C4"
+    },
+    {
+      "node_id": "V01_S04_C1_C4",
+      "type": "dialogue",
+      "text": "对不起、对不起！这廊道石板太滑了，差点摔着。您的本子金贵，我连碰都没敢碰脏。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_M1"
+    },
+    {
+      "node_id": "V01_S04_M1",
+      "type": "action",
+      "text": "内间的绒布帘子晃了一下，艾琳·艾德勒走出来。她刚卸了戏妆，黑羽酒红宽檐礼帽搁在里头架子上，手里还捏着一把银柄小剪刀，刃口一开一合修着假花茎。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N011"
+    },
+    {
+      "node_id": "V01_S04_N011",
+      "type": "dialogue",
+      "text": "外头吵什么呢，这么热闹？门带严实点，外头那帮人耳朵尖得很。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N012"
+    },
+    {
+      "node_id": "V01_S04_N012",
+      "type": "dialogue",
+      "text": "艾德勒小姐，白教堂来送药的，没有通行条。我看她眼神太活，一直在打量门锁和账本，不建议放进内间。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_N013"
+    },
+    {
+      "node_id": "V01_S04_N013",
+      "type": "dialogue",
+      "text": "哟，眼睛活才好呢，呆头呆脑的我反倒嫌闷。万斯小姐，二楼灯油单子还没核完吧？先去把那头清了，这儿我看着就行。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N014"
+    },
+    {
+      "node_id": "V01_S04_N014",
+      "type": "action",
+      "text": "万斯没有多嘴，合上账册时又冷冷瞪了我一眼，把领口那枚旧铜针按平，踩着几乎没声响的步子退出了廊道。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold",
+      "next_node_id": "V01_S04_N015"
+    },
+    {
+      "node_id": "V01_S04_N015",
+      "type": "dialogue",
+      "text": "行了，别低着头装小女工了。刚才万斯呵斥你那一下，你脚后跟连半步都没退，白教堂教不出这稳当劲儿。药搁边上，说吧，小姑娘，你到底想干嘛。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N016"
+    },
+    {
+      "node_id": "V01_S04_N016",
+      "type": "dialogue",
+      "text": "哎哟，艾德勒小姐眼神真毒。我就是个跑腿的，顺路多瞄了两眼嘛。不过在进廊子前头，我在侧门花槽边踩着了点有意思的东西。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_N017"
+    },
+    {
+      "node_id": "V01_S04_N017",
+      "type": "action",
+      "text": "我从大衣内兜里捏出那块暗红碎蜡片，轻轻搁在化妆台边。上面还粘着一丝没干透的松香，蜡纹角上压着半道异国盾徽的印痕。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S04_N018"
+    },
+    {
+      "node_id": "V01_S04_N018",
+      "type": "action",
+      "text": "艾琳修剪花茎的剪刀停了一下，左手无名指外侧那枚空心银戒贴着桌面敲出一声轻响。她脸上笑意还挂着，眼底却冷了下来。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp",
+      "next_node_id": "V01_S04_N019"
+    },
+    {
+      "node_id": "V01_S04_N019",
+      "type": "dialogue",
+      "text": "小红雀，你胆子不小呀。知道这碎蜡是从哪儿掉下来的，还敢往我面前送？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp",
+      "next_node_id": "V01_S04_C2"
+    },
+    {
+      "node_id": "V01_S04_C2_A1",
+      "type": "dialogue",
+      "text": "我哪晓得是什么金贵印子呀。就是闻着跟普通信封蜡味儿不一样，怕小姐丢了重要东西，顺手替您捡回来罢了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C2_A2"
+    },
+    {
+      "node_id": "V01_S04_C2_A2",
+      "type": "dialogue",
+      "text": "少跟我装糊涂。真不认识波西米亚的松香蜡，你会特意包在手帕角里送进来？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_C2_A3"
+    },
+    {
+      "node_id": "V01_S04_C2_A3",
+      "type": "dialogue",
+      "text": "嘿嘿，这不是看小姐脾气好、好说话嘛。东西物归原主，下回我再送药来，您吩咐外头那位冷脸管事别拦我成不？",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_C2_A4"
+    },
+    {
+      "node_id": "V01_S04_C2_A4",
+      "type": "dialogue",
+      "text": "机灵鬼，讨个便宜还拐着弯儿。行，算我领你这份情。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_M2"
+    },
+    {
+      "node_id": "V01_S04_C2_B1",
+      "type": "dialogue",
+      "text": "小姐，欧陆那边的公爵老爷们用松香封密信，味儿冲得很，我隔着三条街都闻得出。今天侧门可不只我一个生面孔在晃悠呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_C2_B2"
+    },
+    {
+      "node_id": "V01_S04_C2_B2",
+      "type": "dialogue",
+      "text": "哦？连波西米亚的味儿都辨得出来，你这药房学徒当得挺不老实嘛。说吧，开什么价？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp",
+      "next_node_id": "V01_S04_C2_B3"
+    },
+    {
+      "node_id": "V01_S04_C2_B3",
+      "type": "dialogue",
+      "text": "我不要英镑，就要您后台压箱底的一顶黑丝绒女帽，再加件束腰长呢大衣。老戴着这顶旧毛呢帽，西区那些门房瞧见就赶我走，多亏啊。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_C2_B4"
+    },
+    {
+      "node_id": "V01_S04_C2_B4",
+      "type": "dialogue",
+      "text": "胃口不大，心思倒野。想借我的皮囊混进西区，你就不怕穿上去脱不下来？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_M2"
+    },
+    {
+      "node_id": "V01_S04_C2_C1",
+      "type": "dialogue",
+      "text": "我也不怕跟您说实话，我上午才刚跑过一趟贝克街。那位住二楼的福尔摩斯小姐，眼睛可比外头巡警毒多了，正四处找这种带着异国松香味儿的旧纸片呢。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_C2_C2"
+    },
+    {
+      "node_id": "V01_S04_C2_C2",
+      "type": "dialogue",
+      "text": "你认得贝克街那位？……难怪。这蜡片你要是转手递给她，能换不少银子吧，干嘛偏偏拿到我这儿来。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp",
+      "next_node_id": "V01_S04_C2_C3"
+    },
+    {
+      "node_id": "V01_S04_C2_C3",
+      "type": "dialogue",
+      "text": "那位大侦探脾气冷得很，哪有艾德勒小姐爽快呀。您要是愿意把消息买断，我这嘴闭得比保险箱还严实。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent",
+      "next_node_id": "V01_S04_C2_C4"
+    },
+    {
+      "node_id": "V01_S04_C2_C4",
+      "type": "dialogue",
+      "text": "两头通吃的小丫头。好，这笔买卖我接了，不过你得先证明自己值这个价。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_M2"
+    },
+    {
+      "node_id": "V01_S04_M2",
+      "type": "action",
+      "text": "艾琳用剪刀尖把碎蜡片拨进铜托盘，拉开抽屉摸出张灰纸单子和一枚暗纹铜牌，一块儿推到我手边。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N020"
+    },
+    {
+      "node_id": "V01_S04_N020",
+      "type": "dialogue",
+      "text": "单子上写了西区一家旧衣坊的后门地址，提我的名字，老板娘会替你量身裁套像样的衣裳。光靠你头上那顶破毛呢帽，可敲不开体面人家的门。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful",
+      "next_node_id": "V01_S04_N021"
+    },
+    {
+      "node_id": "V01_S04_N021",
+      "type": "dialogue",
+      "text": "不过规矩先说清楚：外头那位管账的万斯小姐可不是我这儿的人，她替谁盯着账本，你最好装作没看见。真把火引到我后台，我这把剪子可不认熟人。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp",
+      "next_node_id": "V01_S04_N022"
+    },
+    {
+      "node_id": "V01_S04_N022",
+      "type": "action",
+      "text": "我伸手把铜牌和纸单收进内兜，顺手按了按压住红发的旧帽檐，抬头冲她弯了弯嘴角。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "next_node_id": "V01_S04_N023"
+    },
+    {
+      "node_id": "V01_S04_N023",
+      "type": "dialogue",
+      "text": "记牢啦，艾德勒小姐。下次再来，保准您认不出我是东区跑腿的。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease",
+      "next_node_id": "V01_S04_N024"
+    },
+    {
+      "node_id": "V01_S04_N024",
+      "type": "action",
+      "text": "她没再接话，只晃了晃手里的银剪刀示意慢走。三点整的报时钟刚敲响，我带严化妆间木门，贴着墙根快步退出了皇家歌剧院后廊。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker_name",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V01_S04_C1",
+      "prompt": "这位管账的小姐盯得死紧，话里还带出了一笔没平的旧账。我该怎么应付她：",
+      "options": [
+        {
+          "choice_id": "V01_S04_C1_OPT1",
+          "text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_soft_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_A1"
+        },
+        {
+          "choice_id": "V01_S04_C1_OPT2",
+          "text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_press_opera",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_B1"
+        },
+        {
+          "choice_id": "V01_S04_C1_OPT3",
+          "text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_peek_ledger",
+              "value": true
+            },
+            {
+              "type": "flag",
+              "flag_id": "HK_C01_POISONED_LEDGER",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S04_C2",
+      "prompt": "她嘴上叫着小红雀，剪刀尖却不声不响对准了我手背。这会儿该怎么接她的话：",
+      "options": [
+        {
+          "choice_id": "V01_S04_C2_OPT1",
+          "text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_favor_pass",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_A1"
+        },
+        {
+          "choice_id": "V01_S04_C2_OPT2",
+          "text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_trade_disguise",
+              "value": true
+            },
+            {
+              "type": "flag",
+              "flag_id": "HK_F01_SCARLET_DISGUISE",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_B1"
+        },
+        {
+          "choice_id": "V01_S04_C2_OPT3",
+          "text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_baker_hint",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_C1"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V01_S04_N001",
+      "type": "narration",
+      "next_node_id": "V01_S04_N002",
+      "text": "一八八一年十一月四日，星期五。下午两点十五分，皇家歌剧院后台杂物廊的煤气灯只开了一半，廊道里漂着松香、旧绒布和脂粉味。",
+      "speaker_label": "旁白",
+      "speaker_name": "旁白",
+      "box_type": "narrator",
+      "slot": "none"
+    },
+    {
+      "node_id": "V01_S04_N002",
+      "type": "action",
+      "next_node_id": "V01_S04_N003",
+      "text": "我把深灰旧毛呢帽压低了些，确保红头发一缕也没漏出来，怀里抱着麻绳捆好的润喉草药包往更衣室外挪。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S04_N003",
+      "type": "inner_thought",
+      "next_node_id": "V01_S04_N004",
+      "text": "早上刚从贝克街那边出来，这趟顺手借着给名伶送润喉方的由头摸进后台，正赶上彩排刚散。兜里那块刚在侧门花槽边捡着的红蜡碎屑还硌着指肚呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S04_N004",
+      "type": "action",
+      "next_node_id": "V01_S04_N005",
+      "text": "更衣室门口那张窄木桌后坐着个穿灰黑套裙的女人，素净深灰硬檐小礼帽压得很端正，领口别着一枚磨去徽记的旧铜针。听见脚步声，她没抬头，左手先将手边的账册边角对齐桌面木纹。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_N005",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N006",
+      "text": "站住。后台重地，没拿通行条别往里走。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_N006",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N007",
+      "text": "小姐，劳驾通融一下呀。我是白教堂药房跑腿的，给艾德勒小姐送润喉草药来了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_N007",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N008",
+      "text": "白教堂？剧院的药材账单上没写过这个地址。单子拿来。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V01_S04_N008",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N009",
+      "text": "老哈罗德说了，这副方子走的是私账，不入大公房的册子。您瞧，纸包上还有他家的旧蜡印呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_N009",
+      "type": "action",
+      "next_node_id": "V01_S04_N010",
+      "text": "她抬眼扫过我的帽檐，目光又落到我沾着湿泥的靴跟上，指尖轻轻点在摊开的账册边缘。那本册子的封皮角沾着半点暗红松香蜡。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_N010",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1",
+      "text": "私账也得过我的手。上个月多了两笔不明不白的药材支款，还没平账。你一个送药的，倒比平时那几个杂役胆子大，直接摸到化妆间外头来了。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_C1",
+      "type": "choice",
+      "prompt": "这位管账的小姐盯得死紧，话里还带出了一笔没平的旧账。我该怎么应付她：",
+      "options": [
+        {
+          "choice_id": "V01_S04_C1_OPT1",
+          "text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_soft_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_A1"
+        },
+        {
+          "choice_id": "V01_S04_C1_OPT2",
+          "text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_press_opera",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_B1"
+        },
+        {
+          "choice_id": "V01_S04_C1_OPT3",
+          "text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_vance_peek_ledger",
+              "value": true
+            },
+            {
+              "type": "flag",
+              "flag_id": "HK_C01_POISONED_LEDGER",
+              "value": true
+            }
+          ],
+          "next_node_id": "V01_S04_C1_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S04_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_A2",
+      "text": "哎哟，小姐您别生气嘛。账目不对哪能怪我们跑腿的呀，老哈罗德昨天还念叨，说是西区收药费的价钱又涨了，差的那两笔是不是给别人先截了去。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_A3",
+      "text": "嘴倒是巧。不过收款的是哪家，轮不到你打听。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_A4",
+      "text": "我哪敢乱打听呀，就怕回去交不了差，老头子又扣我跑腿费。您把东西收着，我这就退到门垫边等回话。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M1",
+      "text": "药搁桌上，人站原地别乱动。上个月南岸那批货还没对清，你最好真只是来送药的。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "suspicious"
+    },
+    {
+      "node_id": "V01_S04_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_B2",
+      "text": "小姐，这副润喉药得趁热泡开呢。今晚要是耽误了艾德勒小姐登台，台底下那些贵族老爷掀了桌子，怕是没人替您算这两笔账吧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_B3",
+      "text": "拿剧院的规矩压我，你还是头一个。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_B4",
+      "text": "哪敢压您呀，我这不是替小姐急着嘛。要不您进去问一声？她要是真不要，我抱回去煮茶喝总成吧。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M1",
+      "text": "油嘴滑舌。站在这儿别碰任何东西，我叫她出来认货。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_C1_C1",
+      "type": "action",
+      "next_node_id": "V01_S04_C1_C2",
+      "text": "我脚跟故意往湿砖缝上一蹭，身子顺势歪了半步，左手掌心虚虚搭在窄木桌沿上，借着扶稳的空当飞快扫了一眼摊开的账页。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C1_C2",
+      "type": "inner_thought",
+      "next_node_id": "V01_S04_C1_C3",
+      "text": "页角夹着张炭笔批注，记的是泰晤士南岸驳船和两箱不明药材，旁边的红蜡印带着股松香甜腥味。这哪是什么歌剧院采买账，里头掺着脏东西呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S04_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C1_C4",
+      "text": "手拿开！你眼睛往哪儿瞄呢？",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "angry"
+    },
+    {
+      "node_id": "V01_S04_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M1",
+      "text": "对不起、对不起！这廊道石板太滑了，差点摔着。您的本子金贵，我连碰都没敢碰脏。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_M1",
+      "type": "action",
+      "next_node_id": "V01_S04_N011",
+      "text": "内间的绒布帘子晃了一下，艾琳·艾德勒走出来。她刚卸了戏妆，黑羽酒红宽檐礼帽搁在里头架子上，手里还捏着一把银柄小剪刀，刃口一开一合修着假花茎。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N011",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N012",
+      "text": "外头吵什么呢，这么热闹？门带严实点，外头那帮人耳朵尖得很。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N012",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N013",
+      "text": "艾德勒小姐，白教堂来送药的，没有通行条。我看她眼神太活，一直在打量门锁和账本，不建议放进内间。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_N013",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N014",
+      "text": "哟，眼睛活才好呢，呆头呆脑的我反倒嫌闷。万斯小姐，二楼灯油单子还没核完吧？先去把那头清了，这儿我看着就行。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N014",
+      "type": "action",
+      "next_node_id": "V01_S04_N015",
+      "text": "万斯没有多嘴，合上账册时又冷冷瞪了我一眼，把领口那枚旧铜针按平，踩着几乎没声响的步子退出了廊道。",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_name": "伊芙琳·万斯",
+      "actor_id": "char_npc_vance",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "clerk_hatted",
+      "expression_id": "cold"
+    },
+    {
+      "node_id": "V01_S04_N015",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N016",
+      "text": "行了，别低着头装小女工了。刚才万斯呵斥你那一下，你脚后跟连半步都没退，白教堂教不出这稳当劲儿。药搁边上，说吧，小姑娘，你到底想干嘛。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N016",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N017",
+      "text": "哎哟，艾德勒小姐眼神真毒。我就是个跑腿的，顺路多瞄了两眼嘛。不过在进廊子前头，我在侧门花槽边踩着了点有意思的东西。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_N017",
+      "type": "action",
+      "next_node_id": "V01_S04_N018",
+      "text": "我从大衣内兜里捏出那块暗红碎蜡片，轻轻搁在化妆台边。上面还粘着一丝没干透的松香，蜡纹角上压着半道异国盾徽的印痕。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S04_N018",
+      "type": "action",
+      "next_node_id": "V01_S04_N019",
+      "text": "艾琳修剪花茎的剪刀停了一下，左手无名指外侧那枚空心银戒贴着桌面敲出一声轻响。她脸上笑意还挂着，眼底却冷了下来。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V01_S04_N019",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2",
+      "text": "小红雀，你胆子不小呀。知道这碎蜡是从哪儿掉下来的，还敢往我面前送？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V01_S04_C2",
+      "type": "choice",
+      "prompt": "她嘴上叫着小红雀，剪刀尖却不声不响对准了我手背。这会儿该怎么接她的话：",
+      "options": [
+        {
+          "choice_id": "V01_S04_C2_OPT1",
+          "text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_favor_pass",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_A1"
+        },
+        {
+          "choice_id": "V01_S04_C2_OPT2",
+          "text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_trade_disguise",
+              "value": true
+            },
+            {
+              "type": "flag",
+              "flag_id": "HK_F01_SCARLET_DISGUISE",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_B1"
+        },
+        {
+          "choice_id": "V01_S04_C2_OPT3",
+          "text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v01_s04_irene_baker_hint",
+              "value": true
+            },
+            {
+              "type": "item",
+              "item_id": "prop_bohemian_wax_shard",
+              "action": "deliver_to_irene"
+            }
+          ],
+          "next_node_id": "V01_S04_C2_C1"
+        }
+      ]
+    },
+    {
+      "node_id": "V01_S04_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_A2",
+      "text": "我哪晓得是什么金贵印子呀。就是闻着跟普通信封蜡味儿不一样，怕小姐丢了重要东西，顺手替您捡回来罢了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_A3",
+      "text": "少跟我装糊涂。真不认识波西米亚的松香蜡，你会特意包在手帕角里送进来？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_A4",
+      "text": "嘿嘿，这不是看小姐脾气好、好说话嘛。东西物归原主，下回我再送药来，您吩咐外头那位冷脸管事别拦我成不？",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M2",
+      "text": "机灵鬼，讨个便宜还拐着弯儿。行，算我领你这份情。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_B2",
+      "text": "小姐，欧陆那边的公爵老爷们用松香封密信，味儿冲得很，我隔着三条街都闻得出。今天侧门可不只我一个生面孔在晃悠呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_B3",
+      "text": "哦？连波西米亚的味儿都辨得出来，你这药房学徒当得挺不老实嘛。说吧，开什么价？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V01_S04_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_B4",
+      "text": "我不要英镑，就要您后台压箱底的一顶黑丝绒女帽，再加件束腰长呢大衣。老戴着这顶旧毛呢帽，西区那些门房瞧见就赶我走，多亏啊。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M2",
+      "text": "胃口不大，心思倒野。想借我的皮囊混进西区，你就不怕穿上去脱不下来？",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_C2",
+      "text": "我也不怕跟您说实话，我上午才刚跑过一趟贝克街。那位住二楼的福尔摩斯小姐，眼睛可比外头巡警毒多了，正四处找这种带着异国松香味儿的旧纸片呢。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_C3",
+      "text": "你认得贝克街那位？……难怪。这蜡片你要是转手递给她，能换不少银子吧，干嘛偏偏拿到我这儿来。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V01_S04_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_C2_C4",
+      "text": "那位大侦探脾气冷得很，哪有艾德勒小姐爽快呀。您要是愿意把消息买断，我这嘴闭得比保险箱还严实。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "cute_innocent"
+    },
+    {
+      "node_id": "V01_S04_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_M2",
+      "text": "两头通吃的小丫头。好，这笔买卖我接了，不过你得先证明自己值这个价。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_M2",
+      "type": "action",
+      "next_node_id": "V01_S04_N020",
+      "text": "艾琳用剪刀尖把碎蜡片拨进铜托盘，拉开抽屉摸出张灰纸单子和一枚暗纹铜牌，一块儿推到我手边。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_name": "艾琳·艾德勒",
+      "actor_id": "char_irene",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N020",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N021",
+      "text": "单子上写了西区一家旧衣坊的后门地址，提我的名字，老板娘会替你量身裁套像样的衣裳。光靠你头上那顶破毛呢帽，可敲不开体面人家的门。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "playful"
+    },
+    {
+      "node_id": "V01_S04_N021",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N022",
+      "text": "不过规矩先说清楚：外头那位管账的万斯小姐可不是我这儿的人，她替谁盯着账本，你最好装作没看见。真把火引到我后台，我这把剪子可不认熟人。",
+      "speaker_label": "艾琳·艾德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·艾德勒",
+      "box_type": "character",
+      "slot": "right",
+      "form_id": "opera_backstage_hatless",
+      "expression_id": "sharp"
+    },
+    {
+      "node_id": "V01_S04_N022",
+      "type": "action",
+      "next_node_id": "V01_S04_N023",
+      "text": "我伸手把铜牌和纸单收进内兜，顺手按了按压住红发的旧帽檐，抬头冲她弯了弯嘴角。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    },
+    {
+      "node_id": "V01_S04_N023",
+      "type": "dialogue",
+      "next_node_id": "V01_S04_N024",
+      "text": "记牢啦，艾德勒小姐。下次再来，保准您认不出我是东区跑腿的。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker_name": "我",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "mesugaki_tease"
+    },
+    {
+      "node_id": "V01_S04_N024",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "她没再接话，只晃了晃手里的银剪刀示意慢走。三点整的报时钟刚敲响，我带严化妆间木门，贴着墙根快步退出了皇家歌剧院后廊。",
+      "speaker_label": "我",
+      "speaker_name": "我",
+      "actor_id": "char_mc",
+      "box_type": "character",
+      "slot": "left",
+      "form_id": "apothecary_hatted_petite",
+      "expression_id": "calm"
+    }
+  ]
+}
