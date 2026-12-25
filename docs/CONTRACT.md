@@ -47,7 +47,9 @@
   "entry_scene": "V01_S01",
   "scenes": {
     "V01_S01": "data/story/scenes/V01_S01.json",
-    "V01_S02": "data/story/scenes/V01_S02.json"
+    "V01_S02": "data/story/scenes/V01_S02.json",
+    "V01_S09": "data/story/scenes/V01_S09.json",
+    "V01_S15": "data/story/scenes/V01_S15.json"
   }
 }
 ```
@@ -86,7 +88,7 @@
 }
 ```
 
-- `talk[].scene_id` 必须能在 `data/story/index.json` 里找到。
+- `talk[].scene_id` 或 `talk[].scenes[].id` 必须能在已放入的场次文件里找到。同一个人可以按顺序列出多场：先播尚未完成、且 `requires_scene` 已完成的那一场。
 - 靠近 `radius` 内按交谈键，播放该场。一场只在尚未完成时开新对白；完成后仍可再读，不再改已写下的旗标，除非玩家重新选了另一项。
 - `exits[].requires_scene` 表示该场已经走到 `scene_end` 才能过去。
 - 场景同事改坐标时，只改 `play.json` 里的数字，并保持 `char_id`、`scene_id`、`map` id 不变。若提交了 GLB，模型原点与这些坐标同一套米制。

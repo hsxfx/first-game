@@ -12,7 +12,9 @@ export async function buildMap(mapId, scene) {
   const root = new THREE.Group();
   root.name = mapId;
   const colliders = [];
-  const glb = await tryLoad(`/assets/maps/${mapId}.glb`);
+  const glb = await tryLoad(`/assets/maps/${mapId}.glb`)
+    || (mapId === "baker_221b" ? await tryLoad("/assets/maps/221b.glb") : null)
+    || (mapId === "221b" ? await tryLoad("/assets/maps/baker_221b.glb") : null);
   if (glb) {
     root.add(glb);
     colliders.push(...collidersFromObject(glb));

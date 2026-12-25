@@ -24,6 +24,10 @@ export async function loadGameData() {
     if (map.title_from_scene) paths.add(`data/story/scenes/${map.title_from_scene}.json`);
     for (const talk of map.talk || []) {
       if (talk.scene_id) paths.add(`data/story/scenes/${talk.scene_id}.json`);
+      for (const step of talk.scenes || []) {
+        const sceneId = typeof step === "string" ? step : step?.id;
+        if (sceneId) paths.add(`data/story/scenes/${sceneId}.json`);
+      }
     }
   }
   if (storyManifest?.entry_scene_id) {
@@ -97,17 +101,32 @@ export function conditionsPass(conditions, flags) {
   });
 }
 
+export function choicePrompt(node) {
+  if (!node) return "";
+  return node.prompt || node.text || "";
+}
+
+export function optionText(option) {
+  if (!option) return "";
+  return option.text || option.label || "";
+}
+
 export function applyEffects(effects, flags, items) {
   if (!effects) return;
   if (!Array.isArray(effects) && typeof effects === "object") {
-    for (const [flagId, value] of Object.entries(effects)) flags[flagId] = value;
+    const nested = effects.flags && typeof effects.flags === "object" ? effects.flags : effects;
+    for (const [flagId, value] of Object.entries(nested)) {
+      if (flagId === "flags") continue;
+      flags[flagId] = value;
+    }
     return;
   }
   if (!Array.isArray(effects)) return;
   for (const effect of effects) {
     if (!effect || typeof effect !== "object") continue;
-    if (effect.type === "flag" && effect.flag_id) {
-      flags[effect.flag_id] = effect.value;
+    const flagId = effect.flag_id || effect.key;
+    if ((effect.type === "flag" || effect.type === "set_flag" || (!effect.type && flagId)) && flagId) {
+      flags[flagId] = Object.prototype.hasOwnProperty.call(effect, "value") ? effect.value : true;
     } else if (effect.item_id && items) {
       items[effect.item_id] = effect.state ?? effect.action ?? effect.value ?? true;
     }

@@ -7,7 +7,10 @@
       "talk": [
         {
           "char_id": "char_npc_harold",
-          "scene_id": "V01_S01",
+          "scenes": [
+            { "id": "V01_S01" },
+            { "id": "V01_S09", "requires_scene": "V01_S02" }
+          ],
           "position": [0, 0, -1.15],
           "yaw": 3.1416,
           "radius": 2.4
@@ -29,20 +32,34 @@
       "talk": [
         {
           "char_id": "char_joan",
-          "scene_id": "V01_S02",
+          "scenes": [
+            { "id": "V01_S02" },
+            { "id": "V01_S15", "requires_scene": "V01_S09" }
+          ],
           "position": [-0.7, 0, 1.6],
           "yaw": 3.1416,
           "radius": 2.3
         },
         {
           "char_id": "char_charlotte",
-          "scene_id": "V01_S02",
+          "scenes": [
+            { "id": "V01_S02" },
+            { "id": "V01_S15", "requires_scene": "V01_S09" }
+          ],
           "position": [1.1, 0, -1.4],
           "yaw": 3.4,
           "radius": 2.3
         }
       ],
-      "exits": []
+      "exits": [
+        {
+          "id": "to_whitechapel",
+          "position": [0, 0, 9.6],
+          "radius": 1.7,
+          "to_map": "whitechapel",
+          "requires_scene": "V01_S02"
+        }
+      ]
     }
   }
 }

@@ -44,7 +44,7 @@ Some V03 nodes have no `type`. Runtime `type` is then taken from `box_type`, or 
 
 `conditions` is copied as written. It is usually a list, and in `V02_S03` it is an empty object.
 
-`effects` is copied as written. Most effects are a list of objects: a flag effect sets `flag_id` to `value`, and an item effect keeps the script `item_id` plus `action` or `state`. `V02_S03` stores effects as an object of flag ids to values. Apply each key as that flag write. Do not rewrite that object into a list.
+`effects` is copied as written. Most effects are a list of objects: a flag effect sets `flag_id` to `value`, and an item effect keeps the script `item_id` plus `action` or `state`. Some effects use `type` `set_flag`, or `type` `flag`, with the flag id in `key` instead of `flag_id`. Some scenes store effects as an object: either `{flag_id: value}` or `{flags: {flag_id: value}}`. Apply the flag ids inside that object. Do not rewrite the object into a list.
 
 ## Scene end
 

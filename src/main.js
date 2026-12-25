@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import { applyEffects, conditionsPass, lineSpeaker, loadGameData, speakerName } from "./data.js";
+import { applyEffects, choicePrompt, conditionsPass, lineSpeaker, loadGameData, optionText, speakerName } from "./data.js";
 import { readSave, writeSave } from "./save.js";
 import { blocked, buildMap, makeActor, setKnownAssets } from "./world.js";
 
@@ -206,11 +206,11 @@ async function enterMap(mapId, position, yaw) {
   game.camYaw = yaw;
   threeScene.add(game.player);
 
-  const story = game.data.scenes[mapDef.title_from_scene];
-  els.place.textContent = story?.location || mapId;
+  refreshPlace();
 
   for (const talk of mapDef.talk || []) {
-    const scene = game.data.scenes[talk.scene_id];
+    const sceneId = talkSceneId(talk) || talk.scene_id;
+    const scene = sceneId ? game.data.scenes[sceneId] : null;
     const mesh = await makeActor(talk.char_id, colorsFor(talk.char_id));
     mesh.position.set(talk.position[0], 0, talk.position[2]);
     mesh.rotation.y = talk.yaw || 0;
@@ -222,6 +222,32 @@ async function enterMap(mapId, position, yaw) {
     });
   }
   refreshFlags();
+}
+
+function talkSteps(talk) {
+  if (Array.isArray(talk.scenes) && talk.scenes.length) {
+    return talk.scenes.map((step) => (typeof step === "string" ? { id: step } : step));
+  }
+  return talk.scene_id ? [{ id: talk.scene_id }] : [];
+}
+
+function talkSceneId(talk) {
+  const steps = talkSteps(talk).filter((step) => game.data.scenes[step.id]);
+  const open = steps.find((step) => {
+    if (game.completed.has(step.id)) return false;
+    return !step.requires_scene || game.completed.has(step.requires_scene);
+  });
+  if (open) return open.id;
+  const done = [...steps].reverse().find((step) => game.completed.has(step.id));
+  return done?.id || steps[0]?.id || null;
+}
+
+function refreshPlace() {
+  const mapDef = game.data.play.maps[game.mapId];
+  const talk = (mapDef?.talk || [])[0];
+  const sceneId = talk ? talkSceneId(talk) : mapDef?.title_from_scene;
+  const story = sceneId ? game.data.scenes[sceneId] : null;
+  els.place.textContent = story?.location || mapDef?.title_from_scene || game.mapId;
 }
 
 function colorsFor(charId) {
@@ -338,7 +364,9 @@ async function maybeExit() {
 
 function tryInteract() {
   if (!game.focus) return;
-  openTalk(game.focus.scene_id, null, game.focus);
+  const sceneId = talkSceneId(game.focus);
+  if (!sceneId) return;
+  openTalk(sceneId, null, game.focus);
 }
 
 function openTalk(sceneId, nodeId, actor) {
@@ -365,13 +393,13 @@ function renderTalk() {
   }
   if (node.type === "choice") {
     els.who.textContent = "";
-    els.text.textContent = node.prompt || "";
+    els.text.textContent = choicePrompt(node);
     els.hint.hidden = true;
     const options = (node.options || []).filter((opt) => conditionsPass(opt.conditions, game.flags));
     options.forEach((opt, index) => {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = `${index + 1}. ${opt.text}`;
+      button.textContent = `${index + 1}. ${optionText(opt)}`;
       button.addEventListener("click", (event) => {
         event.stopPropagation();
         choose(index);
@@ -419,6 +447,7 @@ function closeTalk(completed) {
   els.talk.hidden = true;
   writeSave(snapshot());
   refreshFlags();
+  refreshPlace();
 }
 
 function refreshFlags() {
