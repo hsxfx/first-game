@@ -1678,6 +1678,40 @@ def add_whitechapel_hearth_right_wall(scene: Scene, mats: dict) -> None:
     )
 
 
+def add_whitechapel_hearth_back_wall(scene: Scene, mats: dict) -> None:
+    """Face only the chimney breast behind and above the Whitechapel hearth with shop brick.
+
+    That breast is the back wall of the hearth in the hearth view, and it still reads as
+    tan stone blocks. The left and right hearth walls now read as red shop brick.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_hearth_back_wall": True}
+    # Same brick maps and tint as the right hearth wall, so this front-lit face matches.
+    diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    brick = scene.material_pbr(
+        "hearth_back_brick",
+        (0.40, 0.24, 0.20),
+        texture=diff,
+        normal=nor,
+        rough_tex=rough,
+        roughness=1,
+        double_sided=True,
+    )
+    # Cover the breast face above the mantel. The stone surround stays in front of this panel.
+    arrays = box_arrays(1.44, 0.36, 0.016, tile=1.6)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.55, -2.248), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+
+
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     """Close the shop faces the blockout leaves open above the dado and beside the window.
 
@@ -1829,6 +1863,7 @@ def dress(slug: str) -> None:
         add_whitechapel_hearth(scene, mats)
         add_whitechapel_hearth_floor(scene, mats)
         add_whitechapel_hearth_right_wall(scene, mats)
+        add_whitechapel_hearth_back_wall(scene, mats)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
