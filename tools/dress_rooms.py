@@ -448,6 +448,56 @@ def grain_sandstone_diff(src: Path, dest: Path, contrast: float = 3.4) -> Path:
     return dest
 
 
+def log_end_grain(diff_dest: Path, nor_dest: Path) -> tuple[Path, Path]:
+    """Cut-wood face with growth rings and a bark rim. Plank grain read as boards."""
+    import numpy as np
+    from PIL import Image
+
+    size = 512
+    bark = np.asarray(Image.open(TEX / "bark_brown_01" / "diff.jpg").convert("RGB").resize((size, size)), dtype=np.float32)
+    yy, xx = np.mgrid[0:size, 0:size]
+    nx = (xx + 0.5) / size * 2.0 - 1.0
+    ny = (yy + 0.5) / size * 2.0 - 1.0
+    radius = np.sqrt(nx * nx + ny * ny)
+    angle = np.arctan2(ny, nx)
+    wobble = 0.035 * np.sin(angle * 3.0) + 0.02 * np.sin(angle * 7.0 + 0.8)
+    rings = radius * 16.0 + wobble * 8.0
+    late = 0.5 + 0.5 * np.sin(rings * math.tau)
+    late = late ** 1.6
+    grain = 0.5 + 0.5 * np.sin(angle * 28.0 + radius * 18.0)
+    wood = np.zeros((size, size, 3), dtype=np.float32)
+    wood[..., 0] = 168 - late * 46 - grain * 8
+    wood[..., 1] = 128 - late * 40 - grain * 6
+    wood[..., 2] = 78 - late * 26 - grain * 4
+    pith = np.clip(1.0 - radius / 0.08, 0.0, 1.0)
+    wood[..., 0] -= pith * 28
+    wood[..., 1] -= pith * 22
+    wood[..., 2] -= pith * 12
+    crack = np.exp(-((np.abs(((angle + 0.4) % (math.pi / 2.0)) - math.pi / 4.0) * radius) ** 2) / 0.0008)
+    crack *= (radius > 0.06) & (radius < 0.84)
+    wood -= crack[..., None] * np.array([38, 32, 18], dtype=np.float32)
+    rim = np.clip((radius - 0.82) / 0.08, 0.0, 1.0)
+    rim = rim * rim * (3.0 - 2.0 * rim)
+    wood = wood * (1.0 - rim[..., None]) + bark * rim[..., None]
+    wood = np.clip(wood, 0, 255).astype(np.uint8)
+    Image.fromarray(wood, "RGB").save(diff_dest, quality=92)
+
+    height = late * 0.55 + grain * 0.08 + rim * 0.35
+    dx = np.zeros_like(height)
+    dy = np.zeros_like(height)
+    dx[:, 1:-1] = height[:, 2:] - height[:, :-2]
+    dy[1:-1, :] = height[2:, :] - height[:-2, :]
+    normal = np.zeros((size, size, 3), dtype=np.float32)
+    normal[..., 0] = -dx * 2.4
+    normal[..., 1] = dy * 2.4
+    normal[..., 2] = 1.0
+    length = np.sqrt((normal ** 2).sum(axis=2, keepdims=True))
+    normal = normal / np.maximum(length, 1e-5)
+    packed = np.clip(normal * 0.5 + 0.5, 0, 1)
+    Image.fromarray((packed * 255).astype(np.uint8), "RGB").save(nor_dest)
+    return diff_dest, nor_dest
+
+
 def colorize_flame_mask(src: Path, dest: Path) -> float:
     """Turn a Kenney black-background flame mask into a cropped fire sprite.
 
@@ -579,8 +629,20 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
     mats["hearth_log"] = scene.material_pbr("hearth_log", (0.92, 0.74, 0.54), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.10, 0.05, 0.02), emissive_texture=bark[0], double_sided=True)
-    # Pale cut wood, without the plank grain that made the ends read as boards.
-    mats["hearth_log_end"] = scene.material_pbr("hearth_log_end", (0.90, 0.76, 0.54), roughness=0.72, emissive=(0.08, 0.05, 0.025), double_sided=True)
+    # Cut ends need rings and a bark rim. A flat pale disk does not read as wood.
+    end_diff, end_nor = log_end_grain(
+        Path("/tmp/hearth_log_end_grain.jpg"),
+        Path("/tmp/hearth_log_end_grain_nor.png"),
+    )
+    mats["hearth_log_end"] = scene.material_pbr(
+        "hearth_log_end",
+        (1.0, 0.94, 0.82),
+        texture=scene.texture(end_diff),
+        normal=scene.texture(end_nor),
+        roughness=0.86,
+        emissive=(0.04, 0.025, 0.012),
+        double_sided=True,
+    )
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -775,9 +837,18 @@ def add_round_log(scene: Scene, name: str, radius: float, length: float, positio
             position[1] + sign * axis[1] * (length * 0.5 + 0.004),
             position[2] + sign * axis[2] * (length * 0.5 + 0.004),
         )
-        cap = capped_cylinder_arrays(radius * 0.96, 0.012, 20)
-        cap_pos, cap_nrm = transform(cap[0], cap[1], end, yaw, pitch)
-        scene.add_mesh(f"{name}_end_{suffix}", cap_pos, cap_nrm, cap[2], cap[3], wood, extras)
+        # Bark collar matches the log body. The grain face sits inside that rim.
+        collar = capped_cylinder_arrays(radius * 0.96, 0.012, 20)
+        collar_pos, collar_nrm = transform(collar[0], collar[1], end, yaw, pitch)
+        scene.add_mesh(f"{name}_end_{suffix}_bark", collar_pos, collar_nrm, collar[2], collar[3], bark, extras)
+        face_at = (
+            end[0] + sign * axis[0] * 0.0085,
+            end[1] + sign * axis[1] * 0.0085,
+            end[2] + sign * axis[2] * 0.0085,
+        )
+        face = capped_cylinder_arrays(radius * 0.80, 0.004, 20)
+        face_pos, face_nrm = transform(face[0], face[1], face_at, yaw, pitch)
+        scene.add_mesh(f"{name}_end_{suffix}", face_pos, face_nrm, face[2], face[3], wood, extras)
 
 
 def add_fire_card(scene: Scene, name: str, width: float, height: float, position, material: int, extras, yaw: float = 0.0) -> None:
