@@ -11221,6 +11221,19 @@
       "destination": "R6_S05_N001",
       "named_scene_id": "R6_S05",
       "detail": "A choice or goto destination names a scene that has no scene file."
+    },
+    {
+      "kind": "destination_source_recheck",
+      "scene_id": "R6_S05",
+      "from_scene_id": "R6_S04",
+      "node_id": "R6_S04_N032",
+      "choice_id": null,
+      "destination": "R6_S05_N001",
+      "converted": false,
+      "source_present": true,
+      "source_status": null,
+      "index_listed": false,
+      "detail": "Drive source for R6_S05 is present and is not PENDING_QA, but the file has no RELEASED status and the project index does not list it as released. Conversion rules leave it unconverted. No choice in R6_S04 names this scene; node R6_S04_N032 does."
     }
   ]
 }
