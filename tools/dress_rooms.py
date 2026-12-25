@@ -377,6 +377,75 @@ def cylinder_arrays(radius, height, segments=14, tile=1.2):
     return positions, normals, uvs, indices
 
 
+def capped_cylinder_arrays(radius, height, segments=20, tile=1.2):
+    positions, normals, uvs, indices = cylinder_arrays(radius, height, segments, tile)
+    hy = height / 2
+    for sign, ny in ((-1.0, -1.0), (1.0, 1.0)):
+        center = len(positions) // 3
+        positions.extend((0.0, sign * hy, 0.0))
+        normals.extend((0.0, ny, 0.0))
+        uvs.extend((0.5, 0.5))
+        ring = []
+        for i in range(segments):
+            a = (i / segments) * math.tau
+            ring.append(len(positions) // 3)
+            positions.extend((math.cos(a) * radius, sign * hy, math.sin(a) * radius))
+            normals.extend((0.0, ny, 0.0))
+            uvs.extend((0.5 + 0.5 * math.cos(a), 0.5 + 0.5 * math.sin(a)))
+        for i in range(segments):
+            a = ring[i]
+            b = ring[(i + 1) % segments]
+            if sign < 0:
+                indices.extend((center, b, a))
+            else:
+                indices.extend((center, a, b))
+    return positions, normals, uvs, indices
+
+
+def flame_card_arrays(width, height):
+    """Crossed flame silhouettes. A cone reads as a spike; this outline reads as a tongue."""
+    outline = (
+        (-0.42, 0.00),
+        (-0.52, 0.14),
+        (-0.36, 0.32),
+        (-0.20, 0.50),
+        (-0.06, 0.72),
+        (0.18, 1.00),
+        (0.08, 0.68),
+        (0.26, 0.46),
+        (0.42, 0.26),
+        (0.48, 0.10),
+        (0.32, 0.00),
+    )
+    positions, normals, uvs, indices = [], [], [], []
+
+    def add_plane(swap):
+        base = len(positions) // 3
+        cx = sum(p[0] for p in outline) / len(outline)
+        cy = sum(p[1] for p in outline) / len(outline)
+        if swap:
+            positions.extend((0.0, cy * height, 0.0))
+            normals.extend((1.0, 0.0, 0.0))
+        else:
+            positions.extend((cx * width, cy * height, 0.0))
+            normals.extend((0.0, 0.0, 1.0))
+        uvs.extend((0.5, cy))
+        for x, y in outline:
+            if swap:
+                positions.extend((0.0, y * height, x * width))
+                normals.extend((1.0, 0.0, 0.0))
+            else:
+                positions.extend((x * width, y * height, 0.0))
+                normals.extend((0.0, 0.0, 1.0))
+            uvs.extend((x + 0.5, y))
+        for i in range(len(outline)):
+            indices.extend((base, base + 1 + i, base + 1 + ((i + 1) % len(outline))))
+
+    add_plane(False)
+    add_plane(True)
+    return positions, normals, uvs, indices
+
+
 def transform(positions, normals, pos, yaw_deg, pitch_deg=0.0):
     yaw = math.radians(yaw_deg or 0)
     pitch = math.radians(pitch_deg or 0)
@@ -463,6 +532,10 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
+    mats["hearth_log"] = scene.material_pbr("hearth_log", (0.78, 0.62, 0.46), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.06, 0.03, 0.012), emissive_texture=bark[0], double_sided=True)
+    mats["hearth_log_end"] = scene.material_pbr("hearth_log_end", (1.18, 0.98, 0.70), texture=wood[0], normal=wood[1], roughness=0.7, emissive=(0.05, 0.025, 0.01), emissive_texture=wood[0], double_sided=True)
+    mats["flame"] = scene.material_pbr("flame", (0.92, 0.22, 0.03), roughness=0.48, emissive=(0.95, 0.22, 0.02), double_sided=True)
+    mats["flame_core"] = scene.material_pbr("flame_core", (1.0, 0.62, 0.10), roughness=0.36, emissive=(1.0, 0.48, 0.06), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -642,6 +715,28 @@ def stair_runs(modules: list[dict]) -> list[list[dict]]:
 
 def add_cylinder(scene: Scene, name: str, radius: float, height: float, position, material: int, extras=None, yaw=0.0, pitch=0.0) -> None:
     arrays = cylinder_arrays(radius, height, 12)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def add_round_log(scene: Scene, name: str, radius: float, length: float, position, bark: int, wood: int, extras, yaw: float, pitch: float) -> None:
+    arrays = capped_cylinder_arrays(radius, length, 20)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], bark, extras)
+    axis = log_axis(yaw, pitch)
+    for sign, suffix in ((-1.0, "a"), (1.0, "b")):
+        end = (
+            position[0] + sign * axis[0] * (length * 0.5 + 0.004),
+            position[1] + sign * axis[1] * (length * 0.5 + 0.004),
+            position[2] + sign * axis[2] * (length * 0.5 + 0.004),
+        )
+        cap = capped_cylinder_arrays(radius * 0.96, 0.012, 20)
+        cap_pos, cap_nrm = transform(cap[0], cap[1], end, yaw, pitch)
+        scene.add_mesh(f"{name}_end_{suffix}", cap_pos, cap_nrm, cap[2], cap[3], wood, extras)
+
+
+def add_flame(scene: Scene, name: str, radius: float, height: float, position, material: int, extras, yaw: float = 0.0, pitch: float = 0.0) -> None:
+    arrays = flame_card_arrays(radius * 2.2, height)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
@@ -1340,6 +1435,72 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
+    """Stone surround, round logs, and flame tongues for the Whitechapel shop hearth only."""
+    extras = {"part": "fireplace", "dressed_trim": True, "whitechapel_hearth": True}
+    stone = mats["stone_brick"]
+    brick, ash, coal = mats["firebrick"], mats["ash"], mats["coal"]
+    metal, soot = mats["metal"], mats["soot"]
+    bark, wood = mats["hearth_log"], mats["hearth_log_end"]
+    flame, core = mats["flame"], mats["flame_core"]
+    cx = -2.20
+    back = -2.49
+    depth = 0.50
+    front = back + depth
+    mid_z = (back + front) / 2.0
+
+    def block(name, size, position, material, tile=0.62):
+        arrays = box_arrays(*size, tile=tile)
+        positions, normals = transform(arrays[0], arrays[1], position, 0.0)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+    # Coursed stone surround. The pale marble mesh is left off this room.
+    block("shop_hearth_slab", (1.62, 0.10, 0.58), (cx, 0.05, back + 0.31), stone, 0.55)
+    block("shop_hearth_jamb_l", (0.28, 1.00, 0.48), (cx - 0.62, 0.60, mid_z), stone)
+    block("shop_hearth_jamb_r", (0.28, 1.00, 0.48), (cx + 0.62, 0.60, mid_z), stone)
+    block("shop_hearth_lintel", (0.98, 0.16, 0.44), (cx, 1.18, mid_z - 0.01), stone)
+    block("shop_hearth_mantel", (1.70, 0.12, 0.56), (cx, 1.32, mid_z + 0.02), stone, 0.55)
+    block("shop_hearth_breast", (1.42, 0.34, 0.22), (cx, 1.55, back + 0.12), stone)
+    # Brick firebox so the opening reads as a hearth.
+    block("shop_hearth_back", (0.92, 0.86, 0.04), (cx, 0.58, back + 0.04), brick, 0.7)
+    block("shop_hearth_side_l", (0.04, 0.86, 0.36), (cx - 0.46, 0.58, mid_z), brick, 0.7)
+    block("shop_hearth_side_r", (0.04, 0.86, 0.36), (cx + 0.46, 0.58, mid_z), brick, 0.7)
+    block("shop_hearth_floor", (0.92, 0.03, 0.36), (cx, 0.125, mid_z), brick, 0.7)
+    block("shop_hearth_lintel_soot", (0.88, 0.04, 0.03), (cx, 1.06, back + 0.07), soot, 1.2)
+    block("shop_hearth_ash", (0.78, 0.02, 0.28), (cx, 0.15, mid_z), ash, 1.2)
+    block("shop_hearth_coals", (0.70, 0.03, 0.24), (cx, 0.17, mid_z), coal, 1.2)
+    block("shop_hearth_grate", (0.78, 0.016, 0.30), (cx, 0.145, mid_z + 0.02), metal, 1.2)
+    for side, dx in (("l", -0.34), ("r", 0.34)):
+        block(f"shop_hearth_andiron_{side}", (0.03, 0.26, 0.03), (cx + dx, 0.28, front - 0.06), metal, 1.2)
+        block(f"shop_hearth_finial_{side}", (0.05, 0.03, 0.05), (cx + dx, 0.42, front - 0.06), metal, 1.2)
+    for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
+        block(f"shop_hearth_bar_{i}", (0.014, 0.10, 0.014), (cx + dx, 0.20, front - 0.05), metal, 1.2)
+
+    # Thick round logs, set so the cut ends face the shop.
+    logs = (
+        ("shop_hearth_log_0", 0.090, 0.74, (cx - 0.02, 0.26, mid_z - 0.05), 68.0, 88.0),
+        ("shop_hearth_log_1", 0.082, 0.62, (cx + 0.04, 0.38, mid_z - 0.01), 112.0, 84.0),
+        ("shop_hearth_log_2", 0.074, 0.50, (cx - 0.06, 0.36, mid_z + 0.04), 18.0, 86.0),
+        ("shop_hearth_log_3", 0.068, 0.42, (cx + 0.12, 0.34, mid_z + 0.02), -16.0, 82.0),
+    )
+    for name, radius, length, position, yaw, pitch in logs:
+        add_round_log(scene, name, radius, length, position, bark, wood, extras, yaw, pitch)
+
+    # Flame tongues rise through the logs. Orange bodies with shorter cores.
+    flames = (
+        ("shop_hearth_flame_0", 0.070, 0.38, (cx - 0.12, 0.28, mid_z + 0.01), flame, -16.0, 4.0),
+        ("shop_hearth_flame_1", 0.064, 0.48, (cx + 0.00, 0.29, mid_z - 0.02), flame, 10.0, -3.0),
+        ("shop_hearth_flame_2", 0.056, 0.32, (cx + 0.14, 0.27, mid_z + 0.03), flame, 24.0, 5.0),
+        ("shop_hearth_flame_3", 0.048, 0.28, (cx - 0.20, 0.26, mid_z + 0.04), flame, -30.0, 6.0),
+        ("shop_hearth_flame_4", 0.042, 0.24, (cx + 0.07, 0.28, mid_z + 0.05), flame, 18.0, -4.0),
+        ("shop_hearth_core_0", 0.032, 0.22, (cx - 0.10, 0.30, mid_z + 0.02), core, -12.0, 2.0),
+        ("shop_hearth_core_1", 0.028, 0.28, (cx + 0.01, 0.31, mid_z - 0.01), core, 8.0, -2.0),
+        ("shop_hearth_core_2", 0.022, 0.18, (cx + 0.13, 0.29, mid_z + 0.03), core, 20.0, 3.0),
+    )
+    for name, radius, height, position, material, yaw, pitch in flames:
+        add_flame(scene, name, radius, height, position, material, extras, yaw, pitch)
+
+
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     """Close the shop faces the blockout leaves open above the dado and beside the window.
 
@@ -1486,7 +1647,7 @@ def dress(slug: str) -> None:
     if slug == "whitechapel_apothecary":
         add_whitechapel_wall_closures(scene, mats)
         add_whitechapel_lanterns(scene, mats)
-        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
+        add_whitechapel_hearth(scene, mats)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
