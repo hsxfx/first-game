@@ -565,7 +565,16 @@ def build_materials(scene: Scene) -> dict[str, int]:
     return mats
 
 
-def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: float, scale) -> None:
+_GLTF_IMPORTS: dict[tuple[int, str], dict] = {}
+BAKER_IMPORT = False
+
+
+def _import_gltf(scene: Scene, folder: Path) -> dict:
+    """Copy one glTF into the scene once. Later placements reuse its meshes."""
+    key = (id(scene), str(folder.resolve()))
+    cached = _GLTF_IMPORTS.get(key)
+    if cached is not None:
+        return cached
     gltf_path = next(folder.glob("*.gltf"))
     gltf = json.loads(gltf_path.read_text())
     blob = (gltf_path.parent / gltf["buffers"][0]["uri"]).read_bytes()
@@ -573,7 +582,12 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     for view in gltf["bufferViews"]:
         start = view.get("byteOffset", 0)
         data = blob[start : start + view["byteLength"]]
-        view_map.append(scene.add_bytes(data, view.get("target")))
+        index = scene.add_bytes(data, view.get("target"))
+        # Interleaved Mint buffers store position, normal, and uv in one stride.
+        # Dropping byteStride makes the viewer read those records as loose floats.
+        if view.get("byteStride"):
+            scene.views[index]["byteStride"] = view["byteStride"]
+        view_map.append(index)
     acc_map = []
     for acc in gltf["accessors"]:
         copied = dict(acc)
@@ -626,11 +640,107 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
             copied["occlusionTexture"] = remap_tex(copied["occlusionTexture"])
         if "emissiveTexture" in copied:
             copied["emissiveTexture"] = remap_tex(copied["emissiveTexture"])
+        # Several Mint furniture maps mark leather and wood as fully metallic.
+        if folder.name in {"leather_armchair", "wingback_armchair", "writing_desk"}:
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            if folder.name == "wingback_armchair":
+                # Brown leather grain, not the glossy vinyl the metallic atlas produced.
+                pbr["roughnessFactor"] = 0.70
+                pbr["baseColorFactor"] = [1.06, 0.96, 0.86, 1.0]
+                pbr.pop("metallicRoughnessTexture", None)
+                if "normalTexture" in copied:
+                    copied["normalTexture"]["scale"] = 1.35
+            elif pbr.get("roughnessFactor", 1) > 0.85:
+                pbr["roughnessFactor"] = 0.58
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "tufted_leather_sofa":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.66
+            pbr["baseColorFactor"] = [1.02, 0.90, 0.76, 1.0]
+            pbr.pop("metallicRoughnessTexture", None)
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "window_curtains":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.92
+            copied["pbrMetallicRoughness"] = pbr
+        # Baker-only: Poly Haven maps omit metallicFactor, which defaults to metal
+        # and turns the worn cases and round tables black under room lights.
+        if BAKER_IMPORT and folder.name == "wooden_bookshelf_worn":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.72
+            pbr["baseColorFactor"] = [0.72, 0.54, 0.38, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "sofa_02":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            pbr["baseColorFactor"] = [1.28, 1.16, 1.04, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "round_wooden_table_02":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            pbr["baseColorFactor"] = [1.55, 1.28, 1.02, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "book_encyclopedia_set_01":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            # Keep the encyclopedia leather dark. A heavy lift turns every spine into the same tan strip.
+            pbr["baseColorFactor"] = [1.22, 1.10, 0.96, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "vintage_oil_lamp":
+            # The shade atlas is a floral print. The plate lamp is brass, cream glass, and a flame.
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            name = copied.get("name") or ""
+            pbr.pop("baseColorTexture", None)
+            pbr["metallicFactor"] = 0.0
+            if "glass" in name:
+                pbr["baseColorFactor"] = [0.92, 0.86, 0.68, 0.38]
+                pbr["roughnessFactor"] = 0.08
+                copied["alphaMode"] = "BLEND"
+                copied["doubleSided"] = True
+                copied["emissiveFactor"] = [0.28, 0.16, 0.05]
+            elif "flame" in name:
+                pbr["baseColorFactor"] = [1.0, 0.72, 0.28, 0.9]
+                pbr["roughnessFactor"] = 0.4
+                copied["emissiveFactor"] = [0.95, 0.48, 0.10]
+                copied["alphaMode"] = "BLEND"
+            else:
+                pbr["baseColorFactor"] = [0.62, 0.44, 0.18, 1.0]
+                pbr["metallicFactor"] = 0.78
+                pbr["roughnessFactor"] = 0.32
+            copied["pbrMetallicRoughness"] = pbr
+        # Mint tube glass is an opaque pale atlas, which hides the amber dose.
+        if BAKER_IMPORT and folder.name == "glass_test_tube":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr.pop("baseColorTexture", None)
+            pbr["baseColorFactor"] = [0.78, 0.86, 0.84, 0.16]
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.04
+            pbr.pop("metallicRoughnessTexture", None)
+            copied["pbrMetallicRoughness"] = pbr
+            copied["alphaMode"] = "BLEND"
+            copied["doubleSided"] = True
+        if BAKER_IMPORT and folder.name == "coal_ore_rock":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.94
+            pbr.pop("metallicRoughnessTexture", None)
+            # Dark coal. The roughness atlas otherwise leaves the lumps glossy
+            # enough to read as pale chips under the fire.
+            pbr["baseColorFactor"] = [0.34, 0.18, 0.10, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+            copied["emissiveFactor"] = [0.28, 0.08, 0.015]
         scene.materials.append(copied)
         mat_map.append(len(scene.materials) - 1)
     mesh_map = []
     for mesh in gltf.get("meshes", []):
-        copied = {"name": f"{name}_{mesh.get('name', 'mesh')}", "primitives": []}
+        copied = {"name": f"{folder.name}_{mesh.get('name', 'mesh')}", "primitives": []}
         for prim in mesh["primitives"]:
             attrs = {key: acc_map[idx] for key, idx in prim["attributes"].items()}
             item = {"attributes": attrs, "material": mat_map[prim["material"]] if "material" in prim else 0}
@@ -639,24 +749,38 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
             copied["primitives"].append(item)
         scene.meshes.append(copied)
         mesh_map.append(len(scene.meshes) - 1)
+    cached = {
+        "nodes": gltf.get("nodes", []),
+        "mesh_map": mesh_map,
+        "roots": gltf["scenes"][gltf.get("scene", 0)]["nodes"],
+    }
+    _GLTF_IMPORTS[key] = cached
+    return cached
+
+
+def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: float, scale, pitch_deg: float = 0.0) -> None:
+    imported = _import_gltf(scene, folder)
+    mesh_map = imported["mesh_map"]
     node_base = len(scene.nodes)
-    child_nodes = []
-    for node in gltf.get("nodes", []):
+    for node in imported["nodes"]:
         copied = {k: v for k, v in node.items() if k not in ("mesh", "children", "camera")}
         if "mesh" in node:
             copied["mesh"] = mesh_map[node["mesh"]]
         scene.nodes.append(copied)
-        child_nodes.append(node_base + len(child_nodes))
     # Remap children after all nodes exist.
-    for i, node in enumerate(gltf.get("nodes", [])):
+    for i, node in enumerate(imported["nodes"]):
         if "children" in node:
             scene.nodes[node_base + i]["children"] = [node_base + c for c in node["children"]]
-    roots = gltf["scenes"][gltf.get("scene", 0)]["nodes"]
+    roots = imported["roots"]
     yaw = math.radians(yaw_deg or 0)
+    pitch = math.radians(pitch_deg or 0)
+    # Pitch around X, then yaw around Y, matching transform().
+    cy, sy = math.cos(yaw / 2), math.sin(yaw / 2)
+    cp, sp = math.cos(pitch / 2), math.sin(pitch / 2)
     holder = {
         "name": name,
         "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
-        "rotation": [0.0, math.sin(yaw / 2), 0.0, math.cos(yaw / 2)],
+        "rotation": [cy * sp, sy * cp, -sy * sp, cy * cp],
         "scale": [float(scale[0]), float(scale[1]), float(scale[2])],
         "children": [node_base + r for r in roots],
         "extras": {"dressed_prop": True, "source_model": folder.name},

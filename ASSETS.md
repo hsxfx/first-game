@@ -70,7 +70,7 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Wooden Bookshelf Worn](https://polyhaven.com/a/wooden_bookshelf_worn) | Ulan Cabanilla | Shop and parlor shelves |
 | [Vintage Oil Lamp](https://polyhaven.com/a/vintage_oil_lamp) | Monsta3D | Counter and parlor lamps |
 | [Wine Bottles 01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | Counter bottles |
-| [Book Encyclopedia Set 01](https://polyhaven.com/a/book_encyclopedia_set_01) | John Malcolm | Ledgers and tea-table books |
+| [Book Encyclopedia Set 01](https://polyhaven.com/a/book_encyclopedia_set_01) | John Malcolm | Ledgers, tea-table books, and 221B shelf volumes |
 | [Mantel Clock 01](https://polyhaven.com/a/mantel_clock_01) | Yann Kervran, Rico Cilliers | 221B mantel |
 | [Street Lamp 01](https://polyhaven.com/a/street_lamp_01) | Josh Dean | Scotland Yard lamp |
 | [Chemistry Set](https://polyhaven.com/a/chemistry_set) | Jiří Ptáček | Whitechapel counter |
@@ -81,10 +81,10 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Marble 01](https://polyhaven.com/a/marble_01) | Rob Tuytel | Fireplace surrounds |
 | [Sandstone Blocks 08](https://polyhaven.com/a/sandstone_blocks_08) | Rob Tuytel | Yard piers, lintel, and ashlar dado |
 | [Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001) | Dimitrios Savva, Rico Cilliers | Yard stone courses and pier caps |
-| [Sofa 02](https://polyhaven.com/a/sofa_02) | Kirill Sannikov | 221B scene sofa |
+| [Sofa 02](https://polyhaven.com/a/sofa_02) | Kirill Sannikov | Kept in the asset library; the 221B scene sofa is the Mint tufted leather sofa |
 | [Round Wooden Table 02](https://polyhaven.com/a/round_wooden_table_02) | Ulan Cabanilla | 221B violin table and delivery table |
 | [Magnifying Glass 01](https://polyhaven.com/a/magnifying_glass_01) | Nazar Borodavka | 221B mantel lens |
-| [Tea Set 01](https://polyhaven.com/a/tea_set_01) | Rico Cilliers, James Ray Cock, Jurita Burger | 221B cold tea cup |
+| [Tea Set 01](https://polyhaven.com/a/tea_set_01) | Rico Cilliers, James Ray Cock, Jurita Burger | Kept in the asset library; 221B cold tea uses the Mint cup and saucer |
 | [Floral Jacquard](https://polyhaven.com/a/floral_jacquard) | colormass, processing by Rico Cilliers | Source for the olive-beige 221B wallpaper |
 | [Velour Velvet](https://polyhaven.com/a/velour_velvet) | colormass, processing by Rico Cilliers | Source for the dark 221B curtains |
 
@@ -100,9 +100,29 @@ Mint models are CC0 1.0 (`assets/licenses/mint-CC0.txt`). The publisher is Mint.
 
 | Asset | Author | Used for |
 | --- | --- | --- |
-| [Leather Armchair](https://mint.gg/free-3d-models/leather-armchair) | Mint | 221B center armchair |
-| [Wingback Armchair](https://mint.gg/free-3d-models/wingback-armchair) | Mint | 221B hearth wing chair, upholstery recolored to brown leather |
-| [Writing Desk with Drawers](https://mint.gg/free-3d-models/writing-desk-with-drawers) | Mint | 221B writing desk, base color darkened to brown wood |
+| [Leather Armchair](https://mint.gg/free-3d-models/leather-armchair) | Mint | Kept in the asset library; both 221B plate chairs use the Mint wingback |
+| [Wingback Armchair](https://mint.gg/free-3d-models/wingback-armchair) | Mint | 221B hearth wing chair and center armchair, upholstery recolored to brown leather |
+| [Writing Desk](https://mint.gg/free-3d-models/writing-desk) | Mint | 221B writing desk, base color lifted so the wood reads under the desk lamp |
+| [Tufted Leather Sofa](https://mint.gg/free-3d-models/tufted-leather-sofa) | Mint | 221B scene sofa |
+| [Wooden Bookshelf](https://mint.gg/free-3d-models/wooden-bookshelf) | Mint | Kept in the asset library; the 221B cases use the worn Poly Haven bookshelf |
+| [Window Curtains](https://mint.gg/free-3d-models/window-curtains) | Mint | 221B sash curtains, recolored to dark cloth |
+| [Brass Wall Sconce](https://mint.gg/free-3d-models/brass-wall-sconce) | Mint | Kept in the asset library; the 221B sconces are original brass plates with glass chimneys |
+| [Glass Test Tube](https://mint.gg/free-3d-models/glass-test-tube) | Mint | 221B desk tubes and the three delivery tubes |
+| [Ladder Back Chair](https://mint.gg/free-3d-models/ladder-back-chair) | Mint | 221B desk chair |
+| [Glass Ink Bottle](https://mint.gg/free-3d-models/glass-ink-bottle) | Mint | 221B desk ink bottle |
+| [Open Hardcover Book](https://mint.gg/free-3d-models/open-hardcover-book) | Mint | 221B desk notebook |
+| [Quill Pen and Inkwell](https://mint.gg/free-3d-models/quill-pen-and-inkwell) | Mint | 221B desk quill |
+| [Amber Reagent Bottle](https://mint.gg/free-3d-models/amber-reagent-bottle) | Mint | 221B desk corked bottle |
+| [Glass Whiskey Bottle](https://mint.gg/free-3d-models/glass-whiskey-bottle) | Mint | 221B desk inkwell and mantel bottle |
+| [Victorian Oil Lamp](https://mint.gg/free-3d-models/victorian-oil-lamp) | Mint | Kept in the asset library; the 221B desk lamp is the Poly Haven vintage oil lamp, recolored to brass and cream glass |
+| [Paper Envelope](https://mint.gg/free-3d-models/paper-envelope) | Mint | 221B mantel letter |
+| [Gold Coin](https://mint.gg/free-3d-models/gold-coin) | Mint | 221B mantel sovereign |
+| [Tea Cup and Saucer](https://mint.gg/free-3d-models/tea-cup-and-saucer) | Mint | 221B cold tea |
+| [Coal Ore Rock](https://mint.gg/free-3d-models/coal-ore-rock) | Mint | 221B hearth coal |
+| [Campfire Grill Grate](https://mint.gg/free-3d-models/campfire-grill-grate) | Mint | Not placed; the 221B coal grate is an original iron basket |
+| [Brick Chimney](https://mint.gg/free-3d-models/brick-chimney) | Mint | 221B fog-window chimneys |
+| [Victorian Street Lamp](https://mint.gg/free-3d-models/victorian-street-lamp) | Mint | 221B fog-window street lamp |
+| [Oval Picture Frame](https://mint.gg/free-3d-models/oval-picture-frame) | Mint | 221B back-wall picture |
 
 Grab3D models are CC0 1.0 (`assets/licenses/grab3d-CC0.txt`).
 
@@ -110,7 +130,7 @@ Grab3D models are CC0 1.0 (`assets/licenses/grab3d-CC0.txt`).
 | --- | --- | --- |
 | [Violin](https://grab3d.com/models/music/violin/) | Grab3D | 221B violin and bow |
 
-Original 221B finishes in `assets/generated/baker_street/` are the patterned rug, plaid throw, and a one-cup cold-tea subset of Tea Set 01. The wallpaper and curtains are recolors of the Poly Haven textures above.
+Original 221B finishes in `assets/generated/baker_street/` are the woven rug, plaid throw, curtain cloth, olive wallpaper, dark walnut, fog street view, marked paper, and the book-spine atlas. The wallpaper starts from Poly Haven Floral Jacquard. Desk amber tubes, delivery tubes, the coal grate, and the coal flame are original meshes in the 221B dress. Packed shelves also use Poly Haven Book Encyclopedia Set 01.
 
 Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), author Microsoft, license MIT.
 
