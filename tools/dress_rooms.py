@@ -1493,6 +1493,28 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
         brick,
         {"part": "wall", "dressed_trim": True, "module_id": "wall_yard_back_r"},
     )
+    # Bed, rail, and course sides beside that brick face the hall edge-on and read black.
+    # A lit wood return covers those sides so the jamb meets the brick. The swung leaf stays in front.
+    ret_z = -7.296
+    ret_y0, ret_y1 = -0.02, 2.20
+    ret_l0, ret_l1 = 0.7940, 0.7760
+    ret_r0, ret_r1 = 0.8685, 0.8605
+    ret_h = ret_y1 - ret_y0
+    ret_w = max(ret_r0 - ret_l0, ret_r1 - ret_l1)
+    scene.add_mesh(
+        "back_door_jamb_r_return",
+        [
+            ret_l0, ret_y0, ret_z,
+            ret_r0, ret_y0, ret_z,
+            ret_r1, ret_y1, ret_z,
+            ret_l1, ret_y1, ret_z,
+        ],
+        [0, 0, 1] * 4,
+        [0, 0, ret_w / 0.55, 0, ret_w / 0.55, ret_h / 0.55, 0, ret_h / 0.55],
+        [0, 1, 2, 0, 2, 3],
+        mats["hall_wood"],
+        {"part": "door_frame", "dressed_trim": True, "module_id": "back_door"},
+    )
     # The right jamb's inner face is the black strip beside the frame. Light only that return
     # so the wood frame and the brick beside it read. The swung leaf stays where it is.
     add_box(
