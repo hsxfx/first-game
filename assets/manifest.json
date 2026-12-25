@@ -5,7 +5,7 @@
   "format": "glTF 2.0 binary (.glb)",
   "policy": [
     "Original layout geometry generated in this repository.",
-    "Whitechapel apothecary, 221B Baker Street, and Scotland Yard are dressed with Poly Haven CC0 textures and models.",
+    "Whitechapel apothecary, 221B Baker Street, and Scotland Yard are dressed with Poly Haven CC0 textures and models and Quaternius CC0 meshes.",
     "The player and the characters who stand in those three rooms are Microsoft Rocketbox avatars, MIT.",
     "No majo-no-tabitabi fan models.",
     "No official Sherlock Holmes assets.",
@@ -19,7 +19,7 @@
         "assets/maps/baker_street_221b.glb",
         "source/obj/baker_street_221b.obj"
       ],
-      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -459,7 +459,7 @@
         "assets/maps/scotland_yard.glb",
         "source/obj/scotland_yard.obj"
       ],
-      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -597,7 +597,7 @@
         "assets/maps/whitechapel_apothecary.glb",
         "source/obj/whitechapel_apothecary.obj"
       ],
-      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -1216,6 +1216,128 @@
       "author": "Kuutti Siitonen",
       "license": "CC0-1.0",
       "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_binder_notebook",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/binder_notebook/binder_notebook.bin",
+        "assets/third_party/polyhaven/models/binder_notebook/binder_notebook_1k.gltf",
+        "assets/third_party/polyhaven/models/binder_notebook/info.json",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/binder_notebook",
+      "author": "DaDrood",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_bark_brown_01",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/bark_brown_01/diff.jpg",
+        "assets/third_party/polyhaven/textures/bark_brown_01/info.json",
+        "assets/third_party/polyhaven/textures/bark_brown_01/nor.jpg",
+        "assets/third_party/polyhaven/textures/bark_brown_01/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/bark_brown_01",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_marble_01",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/marble_01/diff.jpg",
+        "assets/third_party/polyhaven/textures/marble_01/info.json",
+        "assets/third_party/polyhaven/textures/marble_01/nor.jpg",
+        "assets/third_party/polyhaven/textures/marble_01/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/marble_01",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_sandstone_blocks_08",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/diff.jpg",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/info.json",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/nor.jpg",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/sandstone_blocks_08",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_stone_brick_wall_001",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/diff.jpg",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/info.json",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/nor.jpg",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/stone_brick_wall_001",
+      "author": "Dimitrios Savva, Rico Cilliers",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_door_paneled",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/door_paneled/diff.jpg",
+        "assets/third_party/quaternius/house_interior/door_paneled/door_paneled.bin",
+        "assets/third_party/quaternius/house_interior/door_paneled/door_paneled.gltf",
+        "assets/third_party/quaternius/house_interior/door_paneled/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_fireplace",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/fireplace/diff.jpg",
+        "assets/third_party/quaternius/house_interior/fireplace/fireplace.bin",
+        "assets/third_party/quaternius/house_interior/fireplace/fireplace.gltf",
+        "assets/third_party/quaternius/house_interior/fireplace/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_gate_pier",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/gate_pier/diff.jpg",
+        "assets/third_party/quaternius/house_interior/gate_pier/gate_pier.bin",
+        "assets/third_party/quaternius/house_interior/gate_pier/gate_pier.gltf",
+        "assets/third_party/quaternius/house_interior/gate_pier/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
       "editable": false
     }
   ]

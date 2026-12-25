@@ -16,6 +16,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
+QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+# Native sizes of the exported dressing meshes, in metres, Y-up.
+# Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
+DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
+FIREPLACE_NATIVE = (3.2498, 2.5612, 1.1578)
+PIER_NATIVE = (0.9073, 4.1586, 0.9073)
+# Fireplace opening in the native mesh, Y-up, origin on the floor.
+FIREPLACE_OPENING = {"y0": 0.74, "y1": 1.84, "half_w": 0.86, "back_z": -0.48, "front_z": 0.28}
 
 FINISHED = ("whitechapel_apothecary", "baker_street_221b", "scotland_yard")
 
@@ -50,6 +58,10 @@ HIDE = {
         "vial_row",
         "prop_jar_a",
         "prop_jar_b",
+        "hearth",
+        "hearth_ember",
+        "door_back",
+        "prop_ledger_open",
     },
     "baker_street_221b": {
         "armchair",
@@ -58,13 +70,55 @@ HIDE = {
         "tea_table",
         "prop_teapot",
         "vials_delivered",
+        "fireplace",
+        "fire",
+        "mantel",
+        "door_leaf",
     },
     "scotland_yard": {
         "duty_desk",
         "yard_lamp_post",
         "yard_lamp_head",
         "prop_duty_ledger",
+        "copy_shop_door",
+        "back_door",
+        "study_door",
+        "ledger_stack",
+        "yard_gate_pier_l",
+        "yard_gate_pier_r",
+        "yard_gate_lintel",
     },
+}
+
+DOOR_LEAVES = {
+    "whitechapel_apothecary": ("door_back",),
+    "baker_street_221b": ("door_leaf",),
+    "scotland_yard": ("copy_shop_door", "back_door", "study_door"),
+}
+
+ASHLAR_IDS = {
+    "yard_gate_pier_l",
+    "yard_gate_pier_r",
+    "yard_gate_lintel",
+    "yard_name_block",
+    "prop_yard_sign",
+}
+
+DADO_WALLS = {
+    "wall_duty_west",
+    "wall_duty_east",
+    "wall_duty_back_l",
+    "wall_duty_back_r",
+    "passage_west",
+    "passage_east",
+    "wall_yard_west",
+    "wall_yard_east",
+    "wall_yard_back_l",
+    "wall_yard_back_r",
+    "yard_facade_west",
+    "yard_facade_east",
+    "wall_alley_west",
+    "wall_alley_east",
 }
 
 # Furniture sits on the walking surface. Scale is metres / native size, applied in model space.
@@ -77,7 +131,9 @@ PLACEMENTS = {
         {"model": "vintage_oil_lamp", "name": "counter_lamp", "pos": (0.15, 0.95, 0.62), "yaw": 0, "scale": (0.55, 0.55, 0.55)},
         {"model": "wine_bottles_01", "name": "counter_bottle_a", "pos": (0.42, 0.95, 0.62), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "wine_bottles_01", "name": "counter_bottle_b", "pos": (0.55, 0.95, 0.70), "yaw": 40, "scale": (1, 1, 1)},
-        {"model": "book_encyclopedia_set_01", "name": "counter_ledger", "pos": (0.95, 0.95, 0.58), "yaw": 90, "scale": (1, 1, 1)},
+        {"books": (0, 3, 6, 9, 12), "name": "counter_books", "pos": (0.70, 0.95, 0.58), "yaw": 188, "gap": 0.008, "lean": 0, "scale": 1.22},
+        {"books": (14,), "name": "counter_open_book", "pos": (1.08, 0.95, 0.62), "yaw": 100, "gap": 0.0, "lean": 0, "scale": 1.05, "flat": True},
+        {"books": (2, 5, 8, 11, 15, 17), "name": "shelf_books", "pos": (-2.28, 0.78, 1.18), "yaw": 90, "gap": 0.007, "lean": 4, "scale": 1.05},
         {"model": "chemistry_set", "name": "counter_chemistry", "pos": (1.18, 0.95, 0.86), "yaw": 20, "scale": (1, 1, 1)},
         {"model": "painted_wooden_cabinet", "name": "shop_cabinet", "pos": (-2.72, 0.38, -0.15), "yaw": 90, "scale": (1, 1, 1)},
     ],
@@ -87,7 +143,9 @@ PLACEMENTS = {
         {"model": "CoffeeTable_01", "name": "parlor_tea_table", "pos": (-0.20, 2.90, -8.45), "yaw": 0, "scale": (0.72, 0.92, 0.72)},
         {"model": "SchoolDesk_01", "name": "parlor_desk", "pos": (2.45, 2.90, -7.85), "yaw": 90, "scale": (1.15, 0.86, 1)},
         {"model": "wooden_bookshelf_worn", "name": "parlor_shelf", "pos": (2.85, 2.90, -6.35), "yaw": -90, "scale": (1, 1, 1)},
-        {"model": "book_encyclopedia_set_01", "name": "tea_books", "pos": (-0.05, 3.36, -8.40), "yaw": 15, "scale": (1, 1, 1)},
+        {"books": (1, 4, 8, 13, 16), "name": "tea_books", "pos": (-0.34, 3.36, -8.42), "yaw": 198, "gap": 0.008, "lean": 6, "scale": 1.18},
+        {"books": (2, 7, 11, 15, 19), "name": "parlor_shelf_books", "pos": (2.58, 3.62, -6.52), "yaw": -90, "gap": 0.007, "lean": -5, "scale": 1.08},
+        {"books": (18,), "name": "tea_flat_book", "pos": (0.02, 3.36, -8.58), "yaw": 80, "gap": 0.0, "lean": 0, "scale": 1.0, "flat": True},
         {"model": "mantel_clock_01", "name": "mantel_clock", "pos": (-2.30, 4.52, -9.85), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "vintage_oil_lamp", "name": "parlor_lamp", "pos": (2.55, 3.55, -6.5), "yaw": 0, "scale": (0.7, 0.7, 0.7)},
         {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
@@ -95,7 +153,8 @@ PLACEMENTS = {
     "scotland_yard": [
         {"model": "painted_wooden_table", "name": "duty_desk_mesh", "pos": (1.32, 0.0, 6.15), "yaw": 0, "scale": (0.70, 0.82, 0.78)},
         {"model": "street_lamp_01", "name": "yard_street_lamp", "pos": (2.60, 0.0, 9.40), "yaw": 0, "scale": (0.72, 0.72, 0.72)},
-        {"model": "book_encyclopedia_set_01", "name": "duty_ledger_mesh", "pos": (1.42, 0.79, 6.15), "yaw": 10, "scale": (1, 1, 1)},
+        {"books": (2, 5, 10, 15, 19), "name": "duty_books", "pos": (1.08, 0.79, 6.08), "yaw": 12, "gap": 0.008, "lean": -4, "scale": 1.16},
+        {"model": "binder_notebook", "name": "duty_binder", "pos": (1.52, 0.79, 6.22), "yaw": 18, "scale": (1, 1, 1)},
         {"model": "dining_chair_02", "name": "duty_chair", "pos": (1.32, 0.0, 5.45), "yaw": 180, "scale": (1, 1, 1)},
         {"model": "clipboard", "name": "duty_clipboard", "pos": (1.05, 0.79, 6.28), "yaw": 15, "scale": (1, 1, 1)},
         {"model": "painted_wooden_cabinet", "name": "duty_cabinet", "pos": (-1.55, 0.38, 7.35), "yaw": 90, "scale": (1, 1, 1)},
@@ -288,23 +347,37 @@ def cylinder_arrays(radius, height, segments=14, tile=1.2):
     return positions, normals, uvs, indices
 
 
-def transform(positions, normals, pos, yaw_deg):
+def transform(positions, normals, pos, yaw_deg, pitch_deg=0.0):
     yaw = math.radians(yaw_deg or 0)
+    pitch = math.radians(pitch_deg or 0)
     cy, sy = math.cos(yaw), math.sin(yaw)
+    cp, sp = math.cos(pitch), math.sin(pitch)
     out_p, out_n = [], []
     px, py, pz = pos
+
+    def rotate(x, y, z):
+        # Pitch around X, then yaw around Y.
+        y2 = y * cp - z * sp
+        z2 = y * sp + z * cp
+        return (x * cy + z2 * sy, y2, -x * sy + z2 * cy)
+
     for i in range(0, len(positions), 3):
-        x, y, z = positions[i : i + 3]
-        out_p.extend((x * cy + z * sy + px, y + py, -x * sy + z * cy + pz))
-        nx, ny, nz = normals[i : i + 3]
-        out_n.extend((nx * cy + nz * sy, ny, -nx * sy + nz * cy))
+        rx, ry, rz = rotate(positions[i], positions[i + 1], positions[i + 2])
+        out_p.extend((rx + px, ry + py, rz + pz))
+        nx, ny, nz = rotate(normals[i], normals[i + 1], normals[i + 2])
+        out_n.extend((nx, ny, nz))
     return out_p, out_n
 
 
 def material_key(module: dict) -> str:
     color = module.get("color", "plaster")
-    if module.get("id") == "floor_duty":
+    module_id = module.get("id")
+    if module_id == "floor_duty":
         return "wood_floor"
+    if module_id in ASHLAR_IDS:
+        return "ashlar"
+    if module_id in ("wall_duty_back_l", "wall_duty_back_r", "wall_duty_west", "wall_duty_east"):
+        return "stone_brick"
     if isinstance(color, str) and color.startswith("#"):
         return "leather"
     if isinstance(color, str) and color in MATERIAL_FOR_COLOR:
@@ -330,13 +403,27 @@ def build_materials(scene: Scene) -> dict[str, int]:
     wood = maps("oak_wood_planks")
     floor = maps("dark_wooden_planks")
     stone = maps("cobblestone_floor_04")
+    ashlar = maps("sandstone_blocks_08")
+    stone_brick = maps("stone_brick_wall_001")
     metal = maps("metal_plate")
     leather = maps("brown_leather")
+    bark = maps("bark_brown_01")
+    marble = maps("marble_01")
     mats["brick"] = scene.material_pbr("brick", (1, 1, 1), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
     mats["wood"] = scene.material_pbr("wood", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, double_sided=True)
     mats["wood_floor"] = scene.material_pbr("wood_floor", (1, 1, 1), texture=floor[0], normal=floor[1], rough_tex=floor[2], roughness=1, double_sided=True)
     mats["stone"] = scene.material_pbr("stone", (1, 1, 1), texture=stone[0], normal=stone[1], rough_tex=stone[2], roughness=1, double_sided=True)
+    mats["ashlar"] = scene.material_pbr("ashlar", (1, 1, 1), texture=ashlar[0], normal=ashlar[1], rough_tex=ashlar[2], roughness=1, double_sided=True)
+    mats["stone_brick"] = scene.material_pbr("stone_brick", (1, 1, 1), texture=stone_brick[0], normal=stone_brick[1], rough_tex=stone_brick[2], roughness=1, double_sided=True)
+    mats["ashlar_joint"] = scene.material_pbr("ashlar_joint", (0.28, 0.25, 0.21), roughness=0.98, double_sided=True)
+    mats["marble"] = scene.material_pbr("marble", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, double_sided=True)
+    mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
+    mats["mortar"] = scene.material_pbr("mortar", (0.33, 0.30, 0.26), roughness=0.96, double_sided=True)
+    mats["panel"] = scene.material_pbr("panel", (0.55, 0.40, 0.26), texture=wood[0], normal=wood[1], roughness=0.72, double_sided=True)
+    mats["coal"] = scene.material_pbr("coal", (0.08, 0.06, 0.05), roughness=0.85, double_sided=True)
+    mats["soot"] = scene.material_pbr("soot", (0.04, 0.035, 0.03), roughness=0.95, double_sided=True)
+    mats["brass"] = scene.material_pbr("brass", (0.72, 0.55, 0.22), metallic=0.7, roughness=0.35, double_sided=True)
     mats["metal"] = scene.material_pbr("metal", (0.55, 0.55, 0.57), texture=metal[0], normal=metal[1], metallic=0.35, roughness=0.48, double_sided=True)
     mats["lamp"] = scene.material_pbr("lamp", (0.85, 0.72, 0.42), texture=metal[0], normal=metal[1], metallic=0.2, roughness=0.4, emissive=(0.55, 0.38, 0.12), double_sided=True)
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
@@ -448,10 +535,20 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     scene.nodes.append(holder)
 
 
-def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None) -> None:
+def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
     arrays = box_arrays(*size, tile=1.2)
-    positions, normals = transform(arrays[0], arrays[1], position, yaw)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def model_folder(item: dict) -> Path:
+    if item.get("model_path") == "door":
+        return QUATERNIUS / "door_paneled"
+    if item.get("model_path") == "fireplace":
+        return QUATERNIUS / "fireplace"
+    if item.get("model_path") == "gate_pier":
+        return QUATERNIUS / "gate_pier"
+    return MODELS / item["model"]
 
 
 def module_point(module: dict, local) -> tuple[float, float, float]:
@@ -509,39 +606,408 @@ def stair_runs(modules: list[dict]) -> list[list[dict]]:
     return runs
 
 
-def add_stair_stringers(scene: Scene, modules: list[dict], material: int) -> None:
+def add_cylinder(scene: Scene, name: str, radius: float, height: float, position, material: int, extras=None, yaw=0.0, pitch=0.0) -> None:
+    arrays = cylinder_arrays(radius, height, 12)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
+    sx, sy, sz = module["size"]
+    yaw = module.get("yaw", 0) or 0
+    px, py, pz = module["position"]
+    # Keep the molded Door_8 leaf near real thickness so the raised panels still read.
+    thickness = 0.10
+    scale = (sx / DOOR_NATIVE[0], sy / DOOR_NATIVE[1], thickness / 0.220)
+    append_gltf(
+        scene,
+        QUATERNIUS / "door_paneled",
+        module["id"],
+        (px, py - sy / 2.0, pz),
+        yaw,
+        scale,
+    )
+    extras = {"module_id": module["id"], "part": "door_frame", "dressed_trim": True}
+    frame_z = max(0.14, sz * 2.2)
+    for side, x in (("l", -sx / 2 - 0.055), ("r", sx / 2 + 0.055)):
+        add_box(scene, f"{module['id']}_jamb_{side}", (0.10, sy + 0.14, frame_z), module_point(module, (x, 0.03, 0)), yaw, wood, extras)
+    add_box(scene, f"{module['id']}_head", (sx + 0.22, 0.11, frame_z), module_point(module, (0, sy / 2 + 0.055, 0)), yaw, wood, extras)
+    add_box(scene, f"{module['id']}_threshold", (sx + 0.16, 0.04, frame_z * 0.7), module_point(module, (0, -sy / 2 + 0.01, 0)), yaw, wood, extras)
+    del brass
+
+
+def add_closed_stairs(scene: Scene, modules: list[dict], wood: int, stone: int) -> None:
+    extras = {"part": "stair_trim", "dressed_trim": True}
     for index, steps in enumerate(stair_runs(modules)):
         first, last = steps[0], steps[-1]
         x = first["position"][0]
-        z0 = first["position"][2]
-        z1 = last["position"][2]
         width = first["size"][0]
-        length = abs(z1 - z0) + first["size"][2]
-        height = last["position"][1] + last["size"][1] / 2
-        zmid = (z0 + z1) / 2
-        for side, dx in (("l", -width / 2 - 0.04), ("r", width / 2 + 0.04)):
-            add_box(
-                scene,
-                f"stair_stringer_{index}_{side}",
-                (0.06, height, length),
-                (x + dx, height / 2, zmid),
-                0,
-                material,
-                {"part": "stair_trim", "dressed_trim": True},
-            )
-        for step_i, (lower, upper) in enumerate(zip(steps, steps[1:])):
-            riser_h = max(0.04, upper["position"][1] - lower["position"][1] - lower["size"][1] / 2)
-            z = (lower["position"][2] + upper["position"][2]) / 2
-            y = lower["position"][1] + lower["size"][1] / 2 + riser_h / 2
+        depth = first["size"][2]
+        direction = 1.0 if last["position"][2] > first["position"][2] else -1.0
+        floor_y = first["position"][1] - first["size"][1] / 2.0
+        prev_top = floor_y
+        for step_i, step in enumerate(steps):
+            top = step["position"][1] + step["size"][1] / 2.0
+            z = step["position"][2]
+            # Closed riser fills the vertical face; the tread oversails it.
+            riser_h = max(0.08, top - prev_top)
+            z_face = z - direction * (depth / 2.0 - 0.015)
             add_box(
                 scene,
                 f"stair_riser_{index}_{step_i}",
-                (width - 0.02, riser_h, 0.04),
-                (x, y, z),
+                (width - 0.06, riser_h, 0.04),
+                (x, prev_top + riser_h / 2.0, z_face),
                 0,
-                material,
-                {"part": "stair_trim", "dressed_trim": True},
+                wood,
+                extras,
             )
+            add_box(
+                scene,
+                f"stair_tread_{index}_{step_i}",
+                (width - 0.02, 0.045, depth + 0.04),
+                (x, top + 0.012, z + direction * 0.01),
+                0,
+                wood,
+                extras,
+            )
+            prev_top = top
+        z0 = first["position"][2] - direction * depth / 2.0
+        z1 = last["position"][2] + direction * depth / 2.0
+        y0 = floor_y
+        y1 = last["position"][1] + last["size"][1] / 2.0
+        run = abs(z1 - z0)
+        rise = y1 - y0
+        slope = math.degrees(math.atan2(rise, run))
+        length = math.hypot(run, rise)
+        pitch = -slope if direction > 0 else slope
+        # Outer cheeks sit outside the treads and cover every step end.
+        cheek_h = 0.78
+        cheek_t = 0.12
+        for side, dx in (("l", -width / 2.0 - cheek_t / 2.0), ("r", width / 2.0 + cheek_t / 2.0)):
+            add_box(
+                scene,
+                f"stair_stringer_{index}_{side}",
+                (cheek_t, cheek_h, length + 0.08),
+                (x + dx, (y0 + y1) / 2.0 - 0.02, (z0 + z1) / 2.0),
+                0,
+                wood,
+                extras,
+                pitch=pitch,
+            )
+            # Lower skirt closes the triangle under the stair so the side is a board, not a sawtooth.
+            add_box(
+                scene,
+                f"stair_skirt_{index}_{side}",
+                (cheek_t * 0.85, 0.22, length + 0.02),
+                (x + dx, (y0 + y1) / 2.0 - 0.28, (z0 + z1) / 2.0),
+                0,
+                wood,
+                extras,
+                pitch=pitch,
+            )
+        add_box(
+            scene,
+            f"stair_soffit_{index}",
+            (width - 0.02, 0.05, length - 0.02),
+            (x, (y0 + y1) / 2.0 - 0.20, (z0 + z1) / 2.0),
+            0,
+            wood,
+            extras,
+            pitch=pitch,
+        )
+        rail_x = x - width / 2.0 - 0.16
+        for post_i, step in enumerate(steps):
+            if post_i % 2:
+                continue
+            top = step["position"][1] + step["size"][1] / 2.0
+            add_cylinder(
+                scene,
+                f"stair_baluster_{index}_{post_i}",
+                0.018,
+                0.86,
+                (rail_x, top + 0.43, step["position"][2]),
+                wood,
+                extras,
+            )
+        add_box(
+            scene,
+            f"stair_handrail_{index}",
+            (0.055, 0.04, length),
+            (rail_x, (y0 + y1) / 2.0 + 0.90, (z0 + z1) / 2.0),
+            0,
+            wood,
+            extras,
+            pitch=pitch,
+        )
+        add_box(scene, f"stair_newel_bottom_{index}", (0.08, 1.02, 0.08), (rail_x, floor_y + 0.51, z0), 0, wood, extras)
+        add_box(scene, f"stair_newel_top_{index}", (0.08, 1.02, 0.08), (rail_x, y1 + 0.51, z1), 0, wood, extras)
+    porch = [m for m in modules if m["id"] in ("step_1", "step_2")]
+    porch.sort(key=lambda m: m["position"][1])
+    prev = 0.0
+    for step in porch:
+        top = step["position"][1] + step["size"][1] / 2
+        z = step["position"][2] + step["size"][2] / 2
+        add_box(
+            scene,
+            f"{step['id']}_riser",
+            (step["size"][0], max(0.04, top - prev), 0.04),
+            (step["position"][0], prev + (top - prev) / 2, z),
+            0,
+            stone,
+            extras,
+        )
+        prev = top
+
+
+def hearth_center_z(wall_front_z: float, width: float) -> float:
+    scale = width / FIREPLACE_NATIVE[0]
+    half_depth = FIREPLACE_NATIVE[2] * scale / 2.0
+    return wall_front_z + half_depth + 0.04
+
+
+def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
+    extras = {"part": "fireplace", "dressed_trim": True}
+    cx, cz = center
+    scale = width / FIREPLACE_NATIVE[0]
+    append_gltf(scene, QUATERNIUS / "fireplace", name, (cx, floor_y, cz), yaw, (scale, scale, scale))
+    wood, metal, coal, ember, soot, bark = mats["wood"], mats["metal"], mats["coal"], mats["ember"], mats["soot"], mats["bark"]
+    opening = FIREPLACE_OPENING
+    y0 = floor_y + opening["y0"] * scale
+    y1 = floor_y + opening["y1"] * scale
+    half_w = opening["half_w"] * scale
+    back = cz + opening["back_z"] * scale
+    front = cz + opening["front_z"] * scale
+    mid_z = (back + front) / 2.0
+    depth = max(0.12, front - back)
+    # Dark firebox so the opening reads as a hearth, not a filled panel.
+    add_box(scene, f"{name}_back", (half_w * 1.85, y1 - y0 - 0.04, 0.03), (cx, (y0 + y1) / 2.0, back + 0.03), yaw, soot, extras)
+    add_box(scene, f"{name}_side_l", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx - half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, soot, extras)
+    add_box(scene, f"{name}_side_r", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx + half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, soot, extras)
+    add_box(scene, f"{name}_floor", (half_w * 1.85, 0.025, depth * 0.85), (cx, y0 + 0.02, mid_z), yaw, soot, extras)
+    bed_y = y0 + 0.06
+    add_box(scene, f"{name}_coals", (half_w * 1.15, 0.035, depth * 0.42), (cx, bed_y, mid_z), yaw, coal, extras)
+    add_box(scene, f"{name}_ember", (half_w * 0.55, 0.025, depth * 0.22), (cx, bed_y + 0.025, mid_z + 0.01), yaw, ember, extras)
+    # Bark logs lie across the grate. Pitch 90 lays the cylinder along Z, yaw 90 turns it across the opening.
+    for i, (dz, lift, length) in enumerate(((-0.03, 0.00, 0.92), (0.04, 0.045, 0.78), (0.00, 0.09, 0.64))):
+        add_cylinder(
+            scene,
+            f"{name}_log_{i}",
+            0.028,
+            half_w * length,
+            (cx, bed_y + 0.04 + lift, mid_z + dz),
+            bark,
+            extras,
+            yaw=90,
+            pitch=90,
+        )
+    add_box(scene, f"{name}_grate", (half_w * 1.35, 0.018, depth * 0.62), (cx, y0 + 0.04, mid_z + 0.01), yaw, metal, extras)
+    for i, dx in enumerate((-0.14, -0.05, 0.05, 0.14)):
+        add_box(scene, f"{name}_bar_{i}", (0.012, 0.10, 0.012), (cx + dx * scale, y0 + 0.09, front - 0.05), yaw, metal, extras)
+    del wood
+
+
+def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
+    extras = {"part": "masonry", "dressed_trim": True}
+    ashlar, stone = mats["ashlar"], mats["stone_brick"]
+    by_id = {m["id"]: m for m in modules}
+    for pier_id in ("yard_gate_pier_l", "yard_gate_pier_r"):
+        pier = by_id[pier_id]
+        x, _, z = pier["position"]
+        scale = (0.78 / PIER_NATIVE[0], 4.05 / PIER_NATIVE[1], 0.78 / PIER_NATIVE[2])
+        append_gltf(scene, QUATERNIUS / "gate_pier", pier_id, (x, 0.16, z), 0, scale)
+        # Leave the molded column visible. Only the plinth and cap are added around it.
+        add_box(scene, f"{pier_id}_plinth", (0.98, 0.18, 0.98), (x, 0.09, z), 0, ashlar, extras)
+        add_box(scene, f"{pier_id}_plinth_cap", (0.90, 0.06, 0.90), (x, 0.21, z), 0, stone, extras)
+        add_box(scene, f"{pier_id}_cap", (0.98, 0.12, 0.98), (x, 4.28, z), 0, ashlar, extras)
+    lintel = by_id["yard_gate_lintel"]
+    lx, ly, lz = lintel["position"]
+    sx, sy, sz = lintel["size"]
+    add_box(scene, "yard_gate_lintel_mass", (sx, sy, sz), (lx, ly, lz), 0, ashlar, extras)
+    block_w = 0.48
+    count = int(sx / block_w)
+    start = lx - (count * block_w) / 2.0 + block_w / 2.0
+    for i in range(count):
+        add_box(scene, f"yard_gate_lintel_block_{i}", (block_w - 0.03, sy - 0.04, sz + 0.04), (start + i * block_w, ly, lz), 0, stone if i % 2 else ashlar, extras)
+    add_box(scene, "yard_gate_cornice", (sx + 0.24, 0.12, sz + 0.16), (lx, ly + sy / 2.0 + 0.08, lz), 0, ashlar, extras)
+    add_box(scene, "yard_gate_hood", (sx + 0.08, 0.06, sz + 0.08), (lx, ly - sy / 2.0 - 0.02, lz), 0, stone, extras)
+    for wall_id in DADO_WALLS:
+        wall = by_id[wall_id]
+        sx, sy, sz = wall["size"]
+        px, py, pz = wall["position"]
+        dado_h = min(1.28, sy)
+        mortar = mats["mortar"]
+        # Separate ashlar blocks with recessed joints, so the lower wall is masonry rather than one panel.
+        if sx < sz:
+            length = sz
+            along_z = True
+        else:
+            length = sx
+            along_z = False
+        for side, sign in (("a", 1), ("b", -1)):
+            if along_z:
+                face = px + sign * (sx / 2.0 + 0.045)
+            else:
+                face = pz + sign * (sz / 2.0 + 0.045)
+            block_l = 0.46
+            count = max(1, int(length / block_l))
+            block_l = length / count
+            start = (pz if along_z else px) - length / 2.0 + block_l / 2.0
+            # Mortar bed behind the blocks.
+            if along_z:
+                add_box(scene, f"{wall_id}_bed_{side}", (0.03, dado_h + 0.16, length - 0.02), (face - sign * 0.02, (dado_h + 0.16) / 2.0, pz), 0, mortar, extras)
+            else:
+                add_box(scene, f"{wall_id}_bed_{side}", (length - 0.02, dado_h + 0.16, 0.03), (px, (dado_h + 0.16) / 2.0, face - sign * 0.02), 0, mortar, extras)
+            y = 0.12
+            row = 0
+            while y < dado_h:
+                shift = 0.0 if row % 2 == 0 else block_l * 0.5
+                for i in range(count + (1 if shift else 0)):
+                    along = start - shift + i * block_l
+                    edge0 = (pz if along_z else px) - length / 2.0
+                    edge1 = (pz if along_z else px) + length / 2.0
+                    half = block_l * 0.46
+                    if along - half < edge0 - 0.01 or along + half > edge1 + 0.01:
+                        continue
+                    mat = ashlar if (i + row) % 2 == 0 else stone
+                    if along_z:
+                        add_box(scene, f"{wall_id}_blk_{side}_{row}_{i}", (0.08, 0.18, block_l - 0.035), (face, y, along), 0, mat, extras)
+                    else:
+                        add_box(scene, f"{wall_id}_blk_{side}_{row}_{i}", (block_l - 0.035, 0.18, 0.08), (along, y, face), 0, mat, extras)
+                y += 0.21
+                row += 1
+            if along_z:
+                add_box(scene, f"{wall_id}_rail_{side}", (0.10, 0.07, length - 0.02), (face + sign * 0.01, dado_h + 0.04, pz), 0, ashlar, extras)
+            else:
+                add_box(scene, f"{wall_id}_rail_{side}", (length - 0.02, 0.07, 0.10), (px, dado_h + 0.04, face + sign * 0.01), 0, ashlar, extras)
+        if sy < 1.4:
+            add_box(scene, f"{wall_id}_coping", (sx + 0.08, 0.09, sz + 0.12), (px, py + sy / 2 + 0.03, pz), 0, ashlar, extras)
+
+
+_BOOK_MESHES: dict[int, list[int]] = {}
+
+
+def book_meshes(scene: Scene) -> list[int]:
+    key = id(scene)
+    if key in _BOOK_MESHES:
+        return _BOOK_MESHES[key]
+    folder = MODELS / "book_encyclopedia_set_01"
+    gltf_path = next(folder.glob("*.gltf"))
+    gltf = json.loads(gltf_path.read_text())
+    blob = (gltf_path.parent / gltf["buffers"][0]["uri"]).read_bytes()
+    view_map = []
+    for view in gltf["bufferViews"]:
+        start = view.get("byteOffset", 0)
+        data = blob[start : start + view["byteLength"]]
+        view_map.append(scene.add_bytes(data, view.get("target")))
+    acc_map = []
+    for acc in gltf["accessors"]:
+        copied = dict(acc)
+        if "bufferView" in copied:
+            copied["bufferView"] = view_map[copied["bufferView"]]
+        scene.accessors.append(copied)
+        acc_map.append(len(scene.accessors) - 1)
+    image_map = []
+    for image in gltf.get("images", []):
+        path = (gltf_path.parent / image["uri"]).resolve()
+        data = path.read_bytes()
+        if data in scene.image_index:
+            image_map.append(scene.textures[scene.image_index[data]]["source"])
+            continue
+        view = scene.add_bytes(data)
+        mime = image.get("mimeType") or ("image/png" if path.suffix.lower() == ".png" else "image/jpeg")
+        scene.images.append({"mimeType": mime, "bufferView": view, "name": image.get("name", path.stem)})
+        image_map.append(len(scene.images) - 1)
+        scene.textures.append({"sampler": 0, "source": image_map[-1]})
+        scene.image_index[data] = len(scene.textures) - 1
+    tex_map = []
+    for tex in gltf.get("textures", []):
+        source = image_map[tex["source"]]
+        found = next((i for i, item in enumerate(scene.textures) if item["source"] == source), None)
+        if found is None:
+            scene.textures.append({"sampler": 0, "source": source})
+            found = len(scene.textures) - 1
+        tex_map.append(found)
+
+    def remap_tex(info):
+        if not info:
+            return None
+        copied = dict(info)
+        copied["index"] = tex_map[info["index"]]
+        return copied
+
+    mat_map = []
+    for mat in gltf.get("materials", []):
+        copied = json.loads(json.dumps(mat))
+        pbr = copied.get("pbrMetallicRoughness") or {}
+        if "baseColorTexture" in pbr:
+            pbr["baseColorTexture"] = remap_tex(pbr["baseColorTexture"])
+        if "metallicRoughnessTexture" in pbr:
+            pbr["metallicRoughnessTexture"] = remap_tex(pbr["metallicRoughnessTexture"])
+        if "normalTexture" in copied:
+            copied["normalTexture"] = remap_tex(copied["normalTexture"])
+        scene.materials.append(copied)
+        mat_map.append(len(scene.materials) - 1)
+    mesh_ids = []
+    for mesh in gltf.get("meshes", []):
+        copied = {"name": mesh.get("name", "book"), "primitives": []}
+        for prim in mesh["primitives"]:
+            attrs = {k: acc_map[idx] for k, idx in prim["attributes"].items()}
+            item = {"attributes": attrs, "material": mat_map[prim["material"]] if "material" in prim else 0}
+            if "indices" in prim:
+                item["indices"] = acc_map[prim["indices"]]
+            copied["primitives"].append(item)
+        scene.meshes.append(copied)
+        mesh_ids.append(len(scene.meshes) - 1)
+    node_mesh = []
+    for node in gltf["nodes"]:
+        node_mesh.append(mesh_ids[node["mesh"]])
+    _BOOK_MESHES[key] = node_mesh
+    return node_mesh
+
+
+def place_books(scene: Scene, item: dict) -> None:
+    meshes = book_meshes(scene)
+    yaw = math.radians(item.get("yaw", 0) or 0)
+    lean = math.radians(item.get("lean", 0) or 0)
+    scale = item.get("scale", 1.0)
+    cy, sy = math.cos(yaw), math.sin(yaw)
+    gap = item.get("gap", 0.006)
+    origin = item["pos"]
+    cursor = 0.0
+    # Mesh origin sits on the spine edge, depth runs back along local -Z.
+    depth = 0.163 * scale
+    for n, index in enumerate(item["books"]):
+        local_x = cursor
+        px = origin[0] + local_x * cy + (depth / 2.0) * sy
+        pz = origin[2] - local_x * sy + (depth / 2.0) * cy
+        if item.get("flat"):
+            # Lay the volume on its cover so the page block and boards read separately.
+            node = {
+                "name": f"{item['name']}_{n}",
+                "mesh": meshes[index],
+                "translation": [px, origin[1] + 0.02 * scale, pz],
+                "rotation": [0.7071067811865476, 0.0, 0.0, 0.7071067811865476],
+                "scale": [scale, scale, scale],
+                "extras": {"dressed_prop": True, "source_model": "book_encyclopedia_set_01"},
+            }
+        else:
+            half = yaw / 2
+            lean_half = lean / 2
+            node = {
+                "name": f"{item['name']}_{n}",
+                "mesh": meshes[index],
+                "translation": [px, origin[1], pz],
+                "rotation": [
+                    math.sin(lean_half),
+                    math.sin(half) * math.cos(lean_half),
+                    0.0,
+                    math.cos(half) * math.cos(lean_half),
+                ],
+                "scale": [scale * (0.92 + 0.04 * (n % 3)), scale * (0.88 + 0.05 * (index % 4)), scale],
+                "extras": {"dressed_prop": True, "source_model": "book_encyclopedia_set_01"},
+            }
+        scene.nodes.append(node)
+        cursor += 0.036 * scale + gap
 
 
 def dress(slug: str) -> None:
@@ -552,12 +1018,15 @@ def dress(slug: str) -> None:
     for module in layout["modules"]:
         if module["id"] in hidden:
             continue
+        if module.get("part") == "step" and str(module["id"]).startswith("stair"):
+            continue
         kind = module.get("kind", "box")
         size = module.get("size", [1, 1, 1])
         if kind == "cylinder":
             arrays = cylinder_arrays(module.get("radius", size[0] / 2), module.get("height", size[1]))
         else:
-            tile = 0.7 if material_key(module) == "plaster" else 1.6
+            key_now = material_key(module)
+            tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
             arrays = box_arrays(*size, tile=tile)
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
@@ -577,9 +1046,21 @@ def dress(slug: str) -> None:
         scene.add_mesh(module["id"], positions, normals, arrays[2], arrays[3], mats[key], extras)
         if module.get("part") == "window":
             add_window_frame(scene, module, mats["wood"])
-    add_stair_stringers(scene, layout["modules"], mats["wood"])
+    by_id = {module["id"]: module for module in layout["modules"]}
+    for door_id in DOOR_LEAVES[slug]:
+        add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
+    add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"])
+    if slug == "whitechapel_apothecary":
+        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
+    elif slug == "baker_street_221b":
+        add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
+    elif slug == "scotland_yard":
+        add_yard_masonry(scene, layout["modules"], mats)
     for item in PLACEMENTS[slug]:
-        append_gltf(scene, MODELS / item["model"], item["name"], item["pos"], item["yaw"], item["scale"])
+        if "books" in item:
+            place_books(scene, item)
+        else:
+            append_gltf(scene, model_folder(item), item["name"], item["pos"], item["yaw"], item["scale"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],

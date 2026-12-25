@@ -270,11 +270,19 @@ async function boot() {
   gizmoToggle.addEventListener("change", () => showScene(sceneSelect.value, beatSelect.value));
   resize();
   const params = new URLSearchParams(location.search);
+  if (params.get("gizmos") === "0") gizmoToggle.checked = false;
   const startScene = params.get("scene") || catalog.scenes[0].scene_id;
   if ([...sceneSelect.options].some((o) => o.value === startScene)) {
     sceneSelect.value = startScene;
   }
   await showScene(sceneSelect.value, params.get("beat") || undefined);
+  if (params.get("cam")) {
+    const [tx, ty, tz, theta, phi, radius] = params.get("cam").split(",").map(Number);
+    orbit.target.set(tx, ty, tz);
+    orbit.theta = theta;
+    orbit.phi = phi;
+    orbit.radius = radius;
+  }
   applyCamera();
   renderer.render(scene, camera);
   document.body.dataset.ready = "1";

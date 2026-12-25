@@ -6,9 +6,9 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 
 | Asset | Source | License |
 | --- | --- | --- |
-| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven assets below | MIT layout (`LICENSE`); Poly Haven assets CC0 |
-| 221B Baker Street map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven assets below | MIT layout (`LICENSE`); Poly Haven assets CC0 |
-| Scotland Yard map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven assets below | MIT layout (`LICENSE`); Poly Haven assets CC0 |
+| Whitechapel apothecary map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
+| 221B Baker Street map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
+| Scotland Yard map | Original layout geometry, dressed by `tools/dress_rooms.py` with the Poly Haven and Quaternius assets below | MIT layout (`LICENSE`); Poly Haven and Quaternius assets CC0 |
 | Royal Opera backstage map | Original geometry from `source/layouts/royal_opera_backstage.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Clerkenwell tea shed map | Original geometry from `source/layouts/clerkenwell_teashed.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | King's Cross bookstall map | Original geometry from `source/layouts/kings_cross_bookstall.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
@@ -80,6 +80,19 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Chemistry Set](https://polyhaven.com/a/chemistry_set) | Jiří Ptáček | Whitechapel counter |
 | [Painted Wooden Cabinet](https://polyhaven.com/a/painted_wooden_cabinet) | Kirill Sannikov | Cabinets in the three rooms |
 | [Clipboard](https://polyhaven.com/a/clipboard) | ProgrammerOnCoffee | Yard duty desk |
+| [Binder Notebook](https://polyhaven.com/a/binder_notebook) | DaDrood | Yard duty desk |
+| [Bark Brown 01](https://polyhaven.com/a/bark_brown_01) | Rob Tuytel | Hearth logs |
+| [Marble 01](https://polyhaven.com/a/marble_01) | Rob Tuytel | Fireplace surrounds |
+| [Sandstone Blocks 08](https://polyhaven.com/a/sandstone_blocks_08) | Rob Tuytel | Yard piers, lintel, and ashlar dado |
+| [Stone Brick Wall 001](https://polyhaven.com/a/stone_brick_wall_001) | Dimitrios Savva, Rico Cilliers | Yard stone courses and pier caps |
+
+Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack author is Quaternius.
+
+| Asset | Author | Used for |
+| --- | --- | --- |
+| [Door 8](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Paneled door leaves in the three rooms |
+| [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Whitechapel and 221B hearth surrounds |
+| [Column Square Big](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Scotland Yard gate piers |
 
 Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), author Microsoft, license MIT.
 
@@ -94,7 +107,7 @@ Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/m
 
 ## Not used
 
-- No Kenney, KayKit, MakeHuman, or Quaternius meshes are vendored in this pass.
+- No Kenney, KayKit, or MakeHuman meshes are vendored in this pass.
 - No majo-no-tabitabi fan models.
 - No official Sherlock Holmes assets.
 - No script 2D portraits converted into 3D models. Martha's placeholder is original mannequin geometry, not the portrait file.
