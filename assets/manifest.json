@@ -4,10 +4,12 @@
   "up": "Y",
   "format": "glTF 2.0 binary (.glb)",
   "policy": [
-    "Original geometry generated in this repository.",
+    "Original layout geometry generated in this repository.",
+    "Whitechapel apothecary, 221B Baker Street, and Scotland Yard are dressed with Poly Haven CC0 textures and models and Quaternius CC0 meshes.",
+    "The player and the characters who stand in those three rooms are Microsoft Rocketbox avatars, MIT.",
     "No majo-no-tabitabi fan models.",
-    "No 2D portraits used as 3D models.",
-    "No Kenney, KayKit, or MakeHuman meshes in this pass; placeholders are original and editable."
+    "No official Sherlock Holmes assets.",
+    "No 2D portraits used as 3D models."
   ],
   "assets": [
     {
@@ -17,7 +19,7 @@
         "assets/maps/baker_street_221b.glb",
         "source/obj/baker_street_221b.obj"
       ],
-      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -73,7 +75,8 @@
         "spawn_v02_s36_charlotte_parlor",
         "stand_v02_s36_joan_desk",
         "stand_v02_s36_charlotte_hearth"
-      ]
+      ],
+      "notes": "Finished opening room. Marker ids and walk collision stay in the layout JSON."
     },
     {
       "id": "LOC_briony_lodge_parlor",
@@ -456,7 +459,7 @@
         "assets/maps/scotland_yard.glb",
         "source/obj/scotland_yard.obj"
       ],
-      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -469,7 +472,8 @@
         "stand_v01_s03_lestrade_hall",
         "stand_v01_s03_player_exit_alley",
         "exit_scotland_yard_gate"
-      ]
+      ],
+      "notes": "Finished opening room. Marker ids and walk collision stay in the layout JSON."
     },
     {
       "id": "LOC_southbank_clinic",
@@ -593,7 +597,7 @@
         "assets/maps/whitechapel_apothecary.glb",
         "source/obj/whitechapel_apothecary.obj"
       ],
-      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "source": "original layout geometry dressed by tools/dress_rooms.py with Poly Haven CC0 textures and models and Quaternius CC0 meshes",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
@@ -609,7 +613,8 @@
         "stand_v01_s09_harold_counter",
         "stand_v01_s09_player_scale",
         "exit_whitechapel_alley_mouth"
-      ]
+      ],
+      "notes": "Finished opening room. Marker ids and walk collision stay in the layout JSON."
     },
     {
       "id": "LOC_whitechapel_apothecary_backroom",
@@ -632,81 +637,87 @@
     },
     {
       "id": "char_mc",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_mc.glb",
         "source/obj/char_mc.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Female_Adult_04, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Petite adult silhouette, dark coat, copper hair, wool hat and gloves."
+      "notes": "Meg Kane, Microsoft Rocketbox Female Adult 04, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_mc_hatless",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_mc_hatless.glb",
         "source/obj/char_mc_hatless.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Female_Adult_04, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Same figure without the street hat, for the pharmacy hearth beat."
+      "notes": "Meg Kane without the outdoor hat, same Rocketbox avatar, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_npc_harold",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_npc_harold.glb",
         "source/obj/char_npc_harold.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Business_Male_07, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Older, stooped apothecary with a flat cap."
+      "notes": "Harold, Microsoft Rocketbox Business Male 07, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_joan",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_joan.glb",
         "source/obj/char_joan.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Business_Female_03, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Upright adult silhouette in a dark house cardigan."
+      "notes": "Joan Watson, Microsoft Rocketbox Business Female 03, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_charlotte",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_charlotte.glb",
         "source/obj/char_charlotte.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Business_Female_02, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Tall indoor silhouette, long dark hair, no outdoor hat."
+      "notes": "Charlotte Holmes, Microsoft Rocketbox Business Female 02, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_clara",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_clara.glb",
         "source/obj/char_clara.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Female_Adult_02, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Young adult house silhouette with a lace bonnet."
+      "notes": "Clara, Microsoft Rocketbox Female Adult 02, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_irene",
@@ -749,16 +760,17 @@
     },
     {
       "id": "char_lestrade",
-      "kind": "character_placeholder",
+      "kind": "character",
       "files": [
         "assets/characters/char_lestrade.glb",
         "source/obj/char_lestrade.obj"
       ],
-      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "source": "Microsoft Rocketbox Police_Male_03, https://github.com/microsoft/Microsoft-Rocketbox, converted by tools/convert_characters.py",
       "license": "MIT",
-      "license_file": "LICENSE",
+      "license_file": "assets/licenses/microsoft-rocketbox-LICENSE.txt",
       "editable": true,
-      "notes": "Inspector coat and hard-brim bowler."
+      "notes": "Inspector Lestrade, Microsoft Rocketbox Police Male 03, scaled to 1.70 m.",
+      "author": "Microsoft"
     },
     {
       "id": "char_judith",
@@ -805,11 +817,527 @@
       "files": [
         "viewer/vendor/three.module.js",
         "viewer/vendor/loaders/GLTFLoader.js",
-        "viewer/vendor/utils/BufferGeometryUtils.js"
+        "viewer/vendor/utils/BufferGeometryUtils.js",
+        "viewer/vendor/utils/SkeletonUtils.js"
       ],
       "source": "three.js",
       "license": "MIT",
       "license_file": "assets/licenses/three-LICENSE.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_brown_leather",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/brown_leather/diff.jpg",
+        "assets/third_party/polyhaven/textures/brown_leather/info.json",
+        "assets/third_party/polyhaven/textures/brown_leather/nor.jpg",
+        "assets/third_party/polyhaven/textures/brown_leather/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/brown_leather",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_cobblestone_floor_04",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/cobblestone_floor_04/diff.jpg",
+        "assets/third_party/polyhaven/textures/cobblestone_floor_04/info.json",
+        "assets/third_party/polyhaven/textures/cobblestone_floor_04/nor.jpg",
+        "assets/third_party/polyhaven/textures/cobblestone_floor_04/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/cobblestone_floor_04",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_dark_wooden_planks",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/dark_wooden_planks/diff.jpg",
+        "assets/third_party/polyhaven/textures/dark_wooden_planks/info.json",
+        "assets/third_party/polyhaven/textures/dark_wooden_planks/nor.jpg",
+        "assets/third_party/polyhaven/textures/dark_wooden_planks/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/dark_wooden_planks",
+      "author": "Amal Kumar",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_metal_plate",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/metal_plate/diff.jpg",
+        "assets/third_party/polyhaven/textures/metal_plate/info.json",
+        "assets/third_party/polyhaven/textures/metal_plate/nor.jpg",
+        "assets/third_party/polyhaven/textures/metal_plate/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/metal_plate",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_oak_wood_planks",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/oak_wood_planks/diff.jpg",
+        "assets/third_party/polyhaven/textures/oak_wood_planks/info.json",
+        "assets/third_party/polyhaven/textures/oak_wood_planks/nor.jpg",
+        "assets/third_party/polyhaven/textures/oak_wood_planks/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/oak_wood_planks",
+      "author": "Dimitrios Savva",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_plastered_wall_02",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/plastered_wall_02/diff.jpg",
+        "assets/third_party/polyhaven/textures/plastered_wall_02/info.json",
+        "assets/third_party/polyhaven/textures/plastered_wall_02/nor.jpg",
+        "assets/third_party/polyhaven/textures/plastered_wall_02/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/plastered_wall_02",
+      "author": "Charlotte Baglioni",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_red_brick_03",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/red_brick_03/diff.jpg",
+        "assets/third_party/polyhaven/textures/red_brick_03/info.json",
+        "assets/third_party/polyhaven/textures/red_brick_03/nor.jpg",
+        "assets/third_party/polyhaven/textures/red_brick_03/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/red_brick_03",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_ArmChair_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/ArmChair_01/ArmChair_01.bin",
+        "assets/third_party/polyhaven/models/ArmChair_01/ArmChair_01_1k.gltf",
+        "assets/third_party/polyhaven/models/ArmChair_01/info.json",
+        "assets/third_party/polyhaven/models/ArmChair_01/textures/Armchair_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/ArmChair_01/textures/Armchair_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/ArmChair_01/textures/Armchair_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/ArmChair_01",
+      "author": "Kirill Sannikov",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_CoffeeTable_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/CoffeeTable_01/CoffeeTable_01.bin",
+        "assets/third_party/polyhaven/models/CoffeeTable_01/CoffeeTable_01_1k.gltf",
+        "assets/third_party/polyhaven/models/CoffeeTable_01/info.json",
+        "assets/third_party/polyhaven/models/CoffeeTable_01/textures/CoffeeTable_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/CoffeeTable_01/textures/CoffeeTable_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/CoffeeTable_01/textures/CoffeeTable_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/CoffeeTable_01",
+      "author": "Fernando Quinn",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_SchoolDesk_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/SchoolDesk_01/SchoolDesk_01.bin",
+        "assets/third_party/polyhaven/models/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+        "assets/third_party/polyhaven/models/SchoolDesk_01/info.json",
+        "assets/third_party/polyhaven/models/SchoolDesk_01/textures/SchoolDesk_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/SchoolDesk_01/textures/SchoolDesk_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/SchoolDesk_01/textures/SchoolDesk_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/SchoolDesk_01",
+      "author": "Ethan Place",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_Sofa_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/Sofa_01/Sofa_01.bin",
+        "assets/third_party/polyhaven/models/Sofa_01/Sofa_01_1k.gltf",
+        "assets/third_party/polyhaven/models/Sofa_01/info.json",
+        "assets/third_party/polyhaven/models/Sofa_01/textures/Sofa_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/Sofa_01/textures/Sofa_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/Sofa_01/textures/Sofa_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/Sofa_01",
+      "author": "Kirill Sannikov",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_book_encyclopedia_set_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/info.json",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/book_encyclopedia_set_01/textures/book_encyclopedia_set_01_paper_roughness_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+      "author": "John Malcolm",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_chemistry_set",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/chemistry_set/chemistry_set.bin",
+        "assets/third_party/polyhaven/models/chemistry_set/chemistry_set_1k.gltf",
+        "assets/third_party/polyhaven/models/chemistry_set/info.json",
+        "assets/third_party/polyhaven/models/chemistry_set/textures/chemistry_set_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/chemistry_set/textures/chemistry_set_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/chemistry_set/textures/chemistry_set_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/chemistry_set",
+      "author": "Ji\u0159\u00ed Pt\u00e1\u010dek",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_clipboard",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/clipboard/clipboard.bin",
+        "assets/third_party/polyhaven/models/clipboard/clipboard_1k.gltf",
+        "assets/third_party/polyhaven/models/clipboard/info.json",
+        "assets/third_party/polyhaven/models/clipboard/textures/clipboard_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/clipboard/textures/clipboard_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/clipboard/textures/clipboard_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/clipboard",
+      "author": "ProgrammerOnCoffee",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_dining_chair_02",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/dining_chair_02/dining_chair_02.bin",
+        "assets/third_party/polyhaven/models/dining_chair_02/dining_chair_02_1k.gltf",
+        "assets/third_party/polyhaven/models/dining_chair_02/info.json",
+        "assets/third_party/polyhaven/models/dining_chair_02/textures/dining_chair_02_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/dining_chair_02/textures/dining_chair_02_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/dining_chair_02/textures/dining_chair_02_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/dining_chair_02",
+      "author": "James Ray Cock",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_mantel_clock_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/mantel_clock_01/info.json",
+        "assets/third_party/polyhaven/models/mantel_clock_01/mantel_clock_01.bin",
+        "assets/third_party/polyhaven/models/mantel_clock_01/mantel_clock_01_1k.gltf",
+        "assets/third_party/polyhaven/models/mantel_clock_01/textures/mantel_clock_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/mantel_clock_01/textures/mantel_clock_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/mantel_clock_01/textures/mantel_clock_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/mantel_clock_01",
+      "author": "Yann Kervran, Rico Cilliers",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_painted_wooden_cabinet",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/info.json",
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/painted_wooden_cabinet.bin",
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/painted_wooden_cabinet_1k.gltf",
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/textures/painted_wooden_cabinet_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/textures/painted_wooden_cabinet_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/painted_wooden_cabinet/textures/painted_wooden_cabinet_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+      "author": "Kirill Sannikov",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_painted_wooden_table",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/painted_wooden_table/info.json",
+        "assets/third_party/polyhaven/models/painted_wooden_table/painted_wooden_table.bin",
+        "assets/third_party/polyhaven/models/painted_wooden_table/painted_wooden_table_1k.gltf",
+        "assets/third_party/polyhaven/models/painted_wooden_table/textures/painted_wooden_table_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/painted_wooden_table/textures/painted_wooden_table_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/painted_wooden_table/textures/painted_wooden_table_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/painted_wooden_table",
+      "author": "Kirill Sannikov",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_street_lamp_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/street_lamp_01/info.json",
+        "assets/third_party/polyhaven/models/street_lamp_01/street_lamp_01.bin",
+        "assets/third_party/polyhaven/models/street_lamp_01/street_lamp_01_1k.gltf",
+        "assets/third_party/polyhaven/models/street_lamp_01/textures/street_lamp_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/street_lamp_01/textures/street_lamp_01_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/street_lamp_01",
+      "author": "Josh Dean",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_vintage_oil_lamp",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/info.json",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_flame_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_glass_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_glass_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_glass_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/textures/vintage_oil_lamp_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/vintage_oil_lamp.bin",
+        "assets/third_party/polyhaven/models/vintage_oil_lamp/vintage_oil_lamp_1k.gltf"
+      ],
+      "source": "https://polyhaven.com/a/vintage_oil_lamp",
+      "author": "Monsta3D",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_wine_bottles_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/wine_bottles_01/info.json",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_clearwater_crystals_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_ftero_vinea_02_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_label_intertwine_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/textures/wine_bottles_01_paper_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/wine_bottles_01/wine_bottles_01.bin",
+        "assets/third_party/polyhaven/models/wine_bottles_01/wine_bottles_01_1k.gltf"
+      ],
+      "source": "https://polyhaven.com/a/wine_bottles_01",
+      "author": "Rico Cilliers, Jurita Burger",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_wooden_bookshelf_worn",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/info.json",
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/textures/wooden_bookshelf_worn_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/wooden_bookshelf_worn.bin",
+        "assets/third_party/polyhaven/models/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf"
+      ],
+      "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+      "author": "Ulan Cabanilla",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_wooden_stool_01",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/wooden_stool_01/info.json",
+        "assets/third_party/polyhaven/models/wooden_stool_01/textures/wooden_stool_01_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_stool_01/textures/wooden_stool_01_nor_gl_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_stool_01/textures/wooden_stool_01_rough_1k.jpg",
+        "assets/third_party/polyhaven/models/wooden_stool_01/wooden_stool_01.bin",
+        "assets/third_party/polyhaven/models/wooden_stool_01/wooden_stool_01_1k.gltf"
+      ],
+      "source": "https://polyhaven.com/a/wooden_stool_01",
+      "author": "Kuutti Siitonen",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_model_binder_notebook",
+      "kind": "model",
+      "files": [
+        "assets/third_party/polyhaven/models/binder_notebook/binder_notebook.bin",
+        "assets/third_party/polyhaven/models/binder_notebook/binder_notebook_1k.gltf",
+        "assets/third_party/polyhaven/models/binder_notebook/info.json",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_arm_1k.jpg",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_diff_1k.jpg",
+        "assets/third_party/polyhaven/models/binder_notebook/textures/binder_notebook_nor_gl_1k.jpg"
+      ],
+      "source": "https://polyhaven.com/a/binder_notebook",
+      "author": "DaDrood",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_bark_brown_01",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/bark_brown_01/diff.jpg",
+        "assets/third_party/polyhaven/textures/bark_brown_01/info.json",
+        "assets/third_party/polyhaven/textures/bark_brown_01/nor.jpg",
+        "assets/third_party/polyhaven/textures/bark_brown_01/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/bark_brown_01",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_marble_01",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/marble_01/diff.jpg",
+        "assets/third_party/polyhaven/textures/marble_01/info.json",
+        "assets/third_party/polyhaven/textures/marble_01/nor.jpg",
+        "assets/third_party/polyhaven/textures/marble_01/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/marble_01",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_sandstone_blocks_08",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/diff.jpg",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/info.json",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/nor.jpg",
+        "assets/third_party/polyhaven/textures/sandstone_blocks_08/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/sandstone_blocks_08",
+      "author": "Rob Tuytel",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "polyhaven_texture_stone_brick_wall_001",
+      "kind": "texture",
+      "files": [
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/diff.jpg",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/info.json",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/nor.jpg",
+        "assets/third_party/polyhaven/textures/stone_brick_wall_001/rough.jpg"
+      ],
+      "source": "https://polyhaven.com/a/stone_brick_wall_001",
+      "author": "Dimitrios Savva, Rico Cilliers",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/polyhaven-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_door_paneled",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/door_paneled/diff.jpg",
+        "assets/third_party/quaternius/house_interior/door_paneled/door_paneled.bin",
+        "assets/third_party/quaternius/house_interior/door_paneled/door_paneled.gltf",
+        "assets/third_party/quaternius/house_interior/door_paneled/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_fireplace",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/fireplace/diff.jpg",
+        "assets/third_party/quaternius/house_interior/fireplace/fireplace.bin",
+        "assets/third_party/quaternius/house_interior/fireplace/fireplace.gltf",
+        "assets/third_party/quaternius/house_interior/fireplace/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
+      "editable": false
+    },
+    {
+      "id": "quaternius_gate_pier",
+      "kind": "model",
+      "files": [
+        "assets/third_party/quaternius/house_interior/gate_pier/diff.jpg",
+        "assets/third_party/quaternius/house_interior/gate_pier/gate_pier.bin",
+        "assets/third_party/quaternius/house_interior/gate_pier/gate_pier.gltf",
+        "assets/third_party/quaternius/house_interior/gate_pier/info.json"
+      ],
+      "source": "https://quaternius.com/packs/ultimatehomeinterior.html",
+      "author": "Quaternius",
+      "license": "CC0-1.0",
+      "license_file": "assets/licenses/quaternius-CC0.txt",
       "editable": false
     }
   ]

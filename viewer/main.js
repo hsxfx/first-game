@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { GLTFLoader } from "./vendor/loaders/GLTFLoader.js";
+import { clone as cloneSkinned } from "./vendor/utils/SkeletonUtils.js";
 
 const canvas = document.getElementById("view");
 const sceneSelect = document.getElementById("scene");
@@ -19,12 +20,41 @@ const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 120);
 const hemi = new THREE.HemisphereLight(0xc9d2dc, 0x3a2a20, 0.42);
 const key = new THREE.DirectionalLight(0xffe2b8, 0.48);
 key.position.set(6, 10, 4);
-scene.add(hemi, key);
+scene.add(hemi, key, key.target);
 
-function applyRoomLights(mapScene, night) {
+const DRESSED_MAPS = new Set([
+  "assets/maps/whitechapel_apothecary.glb",
+  "assets/maps/baker_street_221b.glb",
+  "assets/maps/scotland_yard.glb",
+]);
+const fill = new THREE.DirectionalLight(0xd5deea, 0.0);
+fill.position.set(-5, 4, -3);
+scene.add(fill, fill.target);
+
+function applyRoomLights(mapScene, night, dressed) {
+  if (dressed) {
+    // One key and one fill. Point lamps stay in the mesh but do not add light.
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = night ? 1.05 : 1.18;
+    scene.fog.near = 40;
+    scene.fog.far = 80;
+    hemi.intensity = 0;
+    key.intensity = night ? 1.2 : 1.55;
+    key.color.set(night ? 0xb7c4d6 : 0xffe1c2);
+    key.position.set(4.5, 7.5, 3.2);
+    fill.intensity = night ? 0.7 : 1.05;
+    fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    return;
+  }
+  renderer.toneMapping = THREE.NoToneMapping;
+  renderer.toneMappingExposure = 1;
+  scene.fog.near = 18;
+  scene.fog.far = 42;
+  fill.intensity = 0;
   hemi.intensity = night ? 0.14 : 0.42;
   key.intensity = night ? 0.16 : 0.48;
   key.color.set(night ? 0x8ea0b8 : 0xffe2b8);
+  key.position.set(6, 10, 4);
   mapScene.traverse((obj) => {
     const extras = obj.userData || {};
     if (extras.kind !== "light") return;
@@ -56,14 +86,38 @@ const orbit = {
   lastY: 0,
 };
 
-function applyCamera() {
-  const { radius, theta, phi, target } = orbit;
-  camera.position.set(
+function orbitPosition(theta) {
+  const { radius, phi, target } = orbit;
+  return new THREE.Vector3(
     target.x + radius * Math.sin(phi) * Math.sin(theta),
     target.y + radius * Math.cos(phi),
     target.z + radius * Math.sin(phi) * Math.cos(theta)
   );
-  camera.lookAt(target);
+}
+
+function applyCamera() {
+  camera.position.copy(orbitPosition(orbit.theta));
+  camera.lookAt(orbit.target);
+}
+
+function clearDressedCamera(mapScene) {
+  const meshes = [];
+  mapScene.traverse((obj) => {
+    if (obj.isMesh && !(obj.userData && obj.userData.gizmo)) meshes.push(obj);
+  });
+  const ray = new THREE.Raycaster();
+  for (let i = 0; i < 24; i++) {
+    const theta = 0.15 + i * (Math.PI / 12);
+    const pos = orbitPosition(theta);
+    const offset = pos.clone().sub(orbit.target);
+    const dist = offset.length();
+    ray.set(orbit.target, offset.normalize());
+    const hits = ray.intersectObjects(meshes, false);
+    if (!hits.length || hits[0].distance > dist - 0.35) {
+      orbit.theta = theta;
+      return;
+    }
+  }
 }
 
 canvas.addEventListener("pointerdown", (e) => {
@@ -148,7 +202,8 @@ async function showScene(sceneId, beatId) {
   const mapGltf = await loadGltf("../" + currentScene.map);
   root.add(mapGltf.scene);
   const night = String(currentScene.location_id || "").includes("night");
-  applyRoomLights(mapGltf.scene, night);
+  const dressed = DRESSED_MAPS.has(currentScene.map);
+  applyRoomLights(mapGltf.scene, night, dressed);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers
@@ -168,8 +223,24 @@ async function showScene(sceneId, beatId) {
   orbit.radius = Math.max(size.x, size.y, size.z) * 0.85;
   orbit.phi = 0.72;
   orbit.theta = 0.95;
+  if (dressed) {
+    const focus = [];
+    for (const stand of beat.stands) {
+      const marker = markers.find((m) => m.userData.marker_id === stand.marker);
+      if (marker) focus.push(marker.getWorldPosition(new THREE.Vector3()));
+    }
+    if (focus.length) {
+      // Frame the first stand. Averaging street and upstairs stands lands the camera in a stairwell.
+      orbit.target.copy(focus[0]);
+      orbit.target.y = focus[0].y + 1.2;
+      orbit.radius = 3.1;
+      orbit.phi = 1.22;
+      orbit.theta = 0.7;
+      clearDressedCamera(mapGltf.scene);
+    }
+  }
   mapGltf.scene.traverse((obj) => {
-    if (obj.name && obj.name.startsWith("ceiling_")) obj.visible = false;
+    if (obj.name && obj.name.startsWith("ceiling_")) obj.visible = dressed;
   });
 
   const cache = {};
@@ -179,7 +250,7 @@ async function showScene(sceneId, beatId) {
     if (!cache[stand.character]) {
       cache[stand.character] = await loadGltf("../assets/characters/" + stand.character + ".glb");
     }
-    const figure = cache[stand.character].scene.clone(true);
+    const figure = cloneSkinned(cache[stand.character].scene);
     figure.position.copy(marker.getWorldPosition(new THREE.Vector3()));
     figure.quaternion.copy(marker.getWorldQuaternion(new THREE.Quaternion()));
     root.add(figure);
@@ -199,16 +270,31 @@ async function boot() {
   gizmoToggle.addEventListener("change", () => showScene(sceneSelect.value, beatSelect.value));
   resize();
   const params = new URLSearchParams(location.search);
+  if (params.get("gizmos") === "0") gizmoToggle.checked = false;
   const startScene = params.get("scene") || catalog.scenes[0].scene_id;
   if ([...sceneSelect.options].some((o) => o.value === startScene)) {
     sceneSelect.value = startScene;
   }
   await showScene(sceneSelect.value, params.get("beat") || undefined);
+  if (params.get("cam")) {
+    const [tx, ty, tz, theta, phi, radius] = params.get("cam").split(",").map(Number);
+    orbit.target.set(tx, ty, tz);
+    orbit.theta = theta;
+    orbit.phi = phi;
+    orbit.radius = radius;
+  }
   applyCamera();
   renderer.render(scene, camera);
   document.body.dataset.ready = "1";
   renderer.setAnimationLoop(() => {
     applyCamera();
+    key.target.position.copy(orbit.target);
+    key.target.updateMatrixWorld();
+    if (fill.intensity > 0) {
+      fill.position.copy(camera.position);
+      fill.target.position.copy(orbit.target);
+      fill.target.updateMatrixWorld();
+    }
     renderer.render(scene, camera);
   });
 }
