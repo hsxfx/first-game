@@ -444,6 +444,42 @@ def material_key(module: dict) -> str:
     return "plaster"
 
 
+def log_end_grain_png(size: int = 256) -> bytes:
+    """Cut-log face with growth rings, radial grain, and a bark rim."""
+    rgba = bytearray(size * size * 4)
+    cx = cy = (size - 1) * 0.5
+    radius = size * 0.49
+    for y in range(size):
+        for x in range(size):
+            dx = x - cx
+            dy = y - cy
+            dist = math.hypot(dx, dy)
+            angle = math.atan2(dy, dx)
+            wobble = 1.6 * math.sin(angle * 3.0) + 0.7 * math.sin(angle * 7.0 + 0.8)
+            ring = dist + wobble
+            band = 0.5 + 0.5 * math.sin(ring * 0.42)
+            fine = 0.5 + 0.5 * math.sin(ring * 1.15 + 0.4)
+            grain = 0.5 + 0.5 * math.sin(angle * 22.0 + dist * 0.08)
+            crack = abs(math.sin(angle * 2.0 + 0.3))
+            if dist > radius:
+                rgb = (42, 28, 16)
+            elif dist > radius * 0.90:
+                shade = 0.72 + 0.18 * grain
+                rgb = (int(78 * shade), int(52 * shade), int(30 * shade))
+            else:
+                tone = 0.62 + 0.22 * band + 0.10 * fine + 0.08 * grain
+                if crack > 0.985 and dist > radius * 0.18:
+                    tone *= 0.72
+                rgb = (
+                    min(255, int(168 * tone + 28)),
+                    min(255, int(118 * tone + 16)),
+                    min(255, int(68 * tone + 8)),
+                )
+            i = (y * size + x) * 4
+            rgba[i : i + 4] = bytes((rgb[0], rgb[1], rgb[2], 255))
+    return encode_png_rgba(size, size, bytes(rgba))
+
+
 def build_materials(scene: Scene) -> dict[str, int]:
     def maps(folder):
         base = TEX / folder
@@ -478,7 +514,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["lintel_course_joint"] = scene.material_pbr("lintel_course_joint", (0.095, 0.078, 0.055), roughness=0.96, emissive=(0.020, 0.016, 0.010), double_sided=True)
     mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
     mats["log"] = scene.material_pbr("log", (1.20, 1.08, 0.92), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.92, emissive=(0.38, 0.24, 0.12), emissive_texture=bark[0], double_sided=True)
-    mats["log_end"] = scene.material_pbr("log_end", (1.15, 1.02, 0.82), texture=wood[0], normal=wood[1], roughness=0.78, emissive=(0.22, 0.14, 0.07), emissive_texture=wood[0], double_sided=True)
+    # Cut ends were a flat oak disk. Rings and radial grain make them read as wood from the hearth camera.
+    log_end_tex = scene.texture_bytes("parlor-log-end-grain", "log_end_grain", log_end_grain_png(), "image/png")
+    mats["log_end"] = scene.material_pbr("log_end", (1, 1, 1), texture=log_end_tex, roughness=0.82, emissive=(0.18, 0.12, 0.06), emissive_texture=log_end_tex, double_sided=True)
     mats["firebrick"] = scene.material_pbr("firebrick", (0.86, 0.70, 0.58), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.16, 0.08, 0.04), emissive_texture=brick[0], double_sided=True)
     mats["mortar"] = scene.material_pbr("mortar", (0.33, 0.30, 0.26), roughness=0.96, double_sided=True)
     mats["panel"] = scene.material_pbr("panel", (0.55, 0.40, 0.26), texture=wood[0], normal=wood[1], roughness=0.72, double_sided=True)
@@ -1102,7 +1140,7 @@ def parlor_log_side_arrays(radius: float, length: float, segments: int = 20, til
 
 
 def parlor_log_cap_arrays(radius: float, length: float, segments: int = 20):
-    """Pale cut faces on both ends, so each log reads as a round billet."""
+    """Cut faces on both ends, mapped so the growth rings read from the hearth camera."""
     positions, normals, uvs, indices = [], [], [], []
     hy = length / 2.0
     for sign, ny in ((-1.0, -1.0), (1.0, 1.0)):
