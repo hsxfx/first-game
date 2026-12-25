@@ -34,7 +34,21 @@
         "stand_v01_s02_lestrade_steps",
         "spawn_v01_s06_player_parlor",
         "stand_v01_s06_joan_parlor",
-        "stand_v01_s06_charlotte_parlor"
+        "stand_v01_s06_charlotte_parlor",
+        "spawn_v01_s14_charlotte_parlor",
+        "stand_v01_s14_joan_table",
+        "stand_v01_s14_lestrade_door",
+        "spawn_v01_s15_player_mat",
+        "stand_v01_s15_joan_hearth",
+        "stand_v01_s15_charlotte_chair",
+        "stand_v01_s15_player_table",
+        "spawn_v01_s25_player_mat",
+        "stand_v01_s25_joan_desk",
+        "stand_v01_s25_lestrade_hearth",
+        "stand_v01_s25_charlotte_sofa",
+        "stand_v01_s25_player_table",
+        "spawn_v01_s26_joan_desk",
+        "stand_v01_s26_charlotte_hearth"
       ]
     },
     {
@@ -56,22 +70,151 @@
       ]
     },
     {
-      "id": "LOC_scotland_yard_lestrade_backyard",
+      "id": "LOC_diogenes_annex_parlor",
       "kind": "map",
       "files": [
-        "assets/maps/lestrade_backyard.glb",
-        "source/obj/lestrade_backyard.obj"
+        "assets/maps/diogenes_annex_parlor.glb",
+        "source/obj/diogenes_annex_parlor.obj"
       ],
       "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
       "license": "MIT",
       "license_file": "LICENSE",
       "editable": true,
       "markers": [
-        "spawn_v01_s03_player_copy_shop",
-        "stand_v01_s03_player_back_door",
-        "stand_v01_s03_clara_door",
-        "stand_v01_s03_lestrade_hall",
-        "stand_v01_s03_player_exit_alley"
+        "spawn_v01_s23_player_door",
+        "stand_v01_s23_mycroft_chair",
+        "stand_v01_s23_player_rack",
+        "stand_v01_s23_player_leave"
+      ]
+    },
+    {
+      "id": "LOC_kings_cross_bookstall",
+      "kind": "map",
+      "files": [
+        "assets/maps/kings_cross_bookstall.glb",
+        "source/obj/kings_cross_bookstall.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s07_player_stall",
+        "stand_v01_s07_judith_shelf",
+        "stand_v01_s07_player_journal",
+        "stand_v01_s07_vance_stove",
+        "stand_v01_s07_judith_carriage",
+        "stand_v01_s07_vance_follow"
+      ]
+    },
+    {
+      "id": "LOC_lestrade_parlor",
+      "kind": "map",
+      "files": [
+        "assets/maps/lestrade_parlor.glb",
+        "source/obj/lestrade_parlor.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s10_player_chair",
+        "stand_v01_s10_lestrade_hearth",
+        "stand_v01_s10_clara_tea",
+        "stand_v01_s10_player_leave"
+      ]
+    },
+    {
+      "id": "LOC_lestrade_study",
+      "kind": "map",
+      "files": [
+        "assets/maps/lestrade_study.glb",
+        "source/obj/lestrade_study.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s22_player_stair",
+        "stand_v01_s22_clara_door",
+        "stand_v01_s22_player_desk",
+        "stand_v01_s22_clara_stair"
+      ]
+    },
+    {
+      "id": "LOC_lestrade_study_corridor",
+      "kind": "map",
+      "files": [
+        "assets/maps/lestrade_study_corridor.glb",
+        "source/obj/lestrade_study_corridor.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s16_player_corridor",
+        "stand_v01_s16_clara_window",
+        "stand_v01_s16_player_aside",
+        "stand_v01_s16_lestrade_hall"
+      ]
+    },
+    {
+      "id": "LOC_moriarty_salon_anteroom",
+      "kind": "map",
+      "files": [
+        "assets/maps/moriarty_salon_anteroom.glb",
+        "source/obj/moriarty_salon_anteroom.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s18_player_mat",
+        "stand_v01_s18_vance_tray",
+        "stand_v01_s18_judith_door",
+        "stand_v01_s18_player_table"
+      ]
+    },
+    {
+      "id": "LOC_moriarty_salon_inner",
+      "kind": "map",
+      "files": [
+        "assets/maps/moriarty_salon_inner.glb",
+        "source/obj/moriarty_salon_inner.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s20_judith_desk",
+        "stand_v01_s20_vance_desk",
+        "stand_v01_s20_moran_side",
+        "stand_v01_s20_moran_leave"
+      ]
+    },
+    {
+      "id": "LOC_pall_mall_telegraph",
+      "kind": "map",
+      "files": [
+        "assets/maps/pall_mall_telegraph.glb",
+        "source/obj/pall_mall_telegraph.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s08_player_telegraph_door",
+        "stand_v01_s08_mycroft_column",
+        "stand_v01_s08_charlotte_colonnade",
+        "stand_v01_s08_player_canopy",
+        "stand_v01_s08_mycroft_canopy",
+        "stand_v01_s08_charlotte_canopy"
       ]
     },
     {
@@ -90,7 +233,125 @@
         "stand_v01_s04_player_corridor",
         "stand_v01_s04_vance_door",
         "stand_v01_s04_irene_dressing",
-        "stand_v01_s04_player_dressing"
+        "stand_v01_s04_player_dressing",
+        "spawn_v01_s11_player_corridor",
+        "stand_v01_s11_irene_mirror",
+        "stand_v01_s11_player_door"
+      ]
+    },
+    {
+      "id": "LOC_royal_opera_dressing_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/royal_opera_dressing_room.glb",
+        "source/obj/royal_opera_dressing_room.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s17_player_door",
+        "stand_v01_s17_irene_mirror",
+        "stand_v01_s17_player_table"
+      ]
+    },
+    {
+      "id": "LOC_royal_opera_seamstress_room",
+      "kind": "map",
+      "files": [
+        "assets/maps/royal_opera_seamstress_room.glb",
+        "source/obj/royal_opera_seamstress_room.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s21_player_table",
+        "stand_v01_s21_irene_side",
+        "stand_v01_s21_player_fitting"
+      ]
+    },
+    {
+      "id": "LOC_scotland_yard_lestrade_backyard",
+      "kind": "map",
+      "files": [
+        "assets/maps/scotland_yard.glb",
+        "source/obj/scotland_yard.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s03_player_yard_gate",
+        "stand_v01_s03_player_duty_desk",
+        "spawn_v01_s03_player_copy_shop",
+        "stand_v01_s03_player_back_door",
+        "stand_v01_s03_clara_door",
+        "stand_v01_s03_lestrade_hall",
+        "stand_v01_s03_player_exit_alley"
+      ]
+    },
+    {
+      "id": "LOC_southbank_clinic",
+      "kind": "map",
+      "files": [
+        "assets/maps/southbank_clinic.glb",
+        "source/obj/southbank_clinic.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s12_player_porch",
+        "stand_v01_s12_joan_door",
+        "stand_v01_s12_player_desk",
+        "stand_v01_s12_joan_desk",
+        "spawn_v01_s19_player_alley",
+        "stand_v01_s19_harold_alley",
+        "stand_v01_s19_player_door",
+        "stand_v01_s19_joan_desk",
+        "stand_v01_s19_player_room"
+      ]
+    },
+    {
+      "id": "LOC_thames_south_dock_alley",
+      "kind": "map",
+      "files": [
+        "assets/maps/thames_south_dock_alley.glb",
+        "source/obj/thames_south_dock_alley.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s24_player_shed",
+        "stand_v01_s24_moran_bollard",
+        "stand_v01_s24_harold_shed",
+        "stand_v01_s24_player_alley",
+        "stand_v01_s24_harold_steps"
+      ]
+    },
+    {
+      "id": "LOC_thames_south_warehouse",
+      "kind": "map",
+      "files": [
+        "assets/maps/thames_south_warehouse.glb",
+        "source/obj/thames_south_warehouse.obj"
+      ],
+      "source": "original geometry authored in source/layouts and tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "markers": [
+        "spawn_v01_s13_player_crate",
+        "stand_v01_s13_vance_table",
+        "stand_v01_s13_moran_gallery",
+        "stand_v01_s13_player_table"
       ]
     },
     {
@@ -111,7 +372,10 @@
         "stand_v01_s01_player_back_door",
         "stand_v01_s01_player_alley_corner",
         "stand_v01_s01_harold_upstairs_window",
-        "spawn_v01_s01_exit_carriage"
+        "spawn_v01_s01_exit_carriage",
+        "spawn_v01_s09_player_door",
+        "stand_v01_s09_harold_counter",
+        "stand_v01_s09_player_scale"
       ]
     },
     {
@@ -243,6 +507,32 @@
       "license_file": "LICENSE",
       "editable": true,
       "notes": "Inspector coat and hard-brim bowler."
+    },
+    {
+      "id": "char_judith",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_judith.glb",
+        "source/obj/char_judith.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Adult silhouette with a wide dark hat and long skirt line."
+    },
+    {
+      "id": "char_mycroft",
+      "kind": "character_placeholder",
+      "files": [
+        "assets/characters/char_mycroft.glb",
+        "source/obj/char_mycroft.obj"
+      ],
+      "source": "original mannequin geometry in tools/build_blockouts.py",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "editable": true,
+      "notes": "Tall broad silhouette, dark coat, grey top hat."
     },
     {
       "id": "viewer_three",

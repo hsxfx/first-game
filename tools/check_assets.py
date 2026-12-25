@@ -47,6 +47,9 @@ def main():
         for stand in staging["stands"]:
             if stand["marker"] not in seen:
                 missing.append(f"missing stand {stand['marker']}")
+            char_glb = os.path.join(ROOT, "assets", "characters", f"{stand['character']}.glb")
+            if not os.path.exists(char_glb):
+                missing.append(f"missing character {stand['character']}")
     if missing:
         print("FAIL")
         for item in missing:

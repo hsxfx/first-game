@@ -324,6 +324,32 @@ CHARACTERS = {
         "cape": True,
         "notes": "Inspector coat and hard-brim bowler.",
     },
+    "char_judith": {
+        "name": "Judith Moriarty placeholder",
+        "height": 1.70,
+        "shoulder": 0.34,
+        "hip": 0.32,
+        "skin": "#d2c0b0",
+        "cloth": "#2a2030",
+        "hair": "#1a1418",
+        "accent": "#3a3040",
+        "hair_height": 0.14,
+        "hat": {"brim": 0.18, "crown": 0.10, "height": 0.11, "color": "#2a2030"},
+        "notes": "Adult silhouette with a wide dark hat and long skirt line.",
+    },
+    "char_mycroft": {
+        "name": "Mycroft Holmes placeholder",
+        "height": 1.80,
+        "shoulder": 0.46,
+        "hip": 0.40,
+        "skin": "#cbb49a",
+        "cloth": "#2c3034",
+        "hair": "#2a2420",
+        "accent": "#1c2024",
+        "hat": {"brim": 0.16, "crown": 0.11, "height": 0.12, "color": "#3a3c40"},
+        "cape": True,
+        "notes": "Tall broad silhouette, dark coat, grey top hat.",
+    },
 }
 
 
@@ -451,13 +477,14 @@ def main() -> None:
     catalog = {
         "maps": [
             {
-                "id": layout["id"],
+                "id": loc_id,
                 "slug": layout["slug"],
                 "title": layout["title"],
                 "glb": f"assets/maps/{layout['slug']}.glb",
                 "spawn": next(m["id"] for m in layout["markers"] if m["kind"] == "spawn"),
             }
             for layout in layouts
+            for loc_id in [layout["id"], *layout.get("also_ids", [])]
         ],
         "characters": [
             {"id": cid, "glb": f"assets/characters/{cid}.glb", "name": spec["name"]}

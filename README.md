@@ -8,19 +8,35 @@ This repository holds original blockout geometry only. It does not include majo-
 
 - `assets/maps/whitechapel_apothecary.glb` — pharmacy back room, wet brick alley, alley mouth
 - `assets/maps/baker_street_221b.glb` — Baker Street front, hall, stair, sitting room
-- `assets/maps/lestrade_backyard.glb` — copy shop, narrow alley, Lestrade back door
+- `assets/maps/scotland_yard.glb` — Scotland Yard gate, duty desk, copy shop, and Lestrade backyard
 - `assets/maps/royal_opera_backstage.glb` — opera corridor and dressing room
 - `assets/maps/clerkenwell_teashed.glb` — brick-arch cordon and riverside tea shed
-- `assets/characters/*.glb` — opening and early-scene cast placeholders
+- `assets/maps/kings_cross_bookstall.glb` — station bookstall and fog coffee shed
+- `assets/maps/pall_mall_telegraph.glb` — telegraph colonnade and club-side rain canopy
+- `assets/maps/lestrade_parlor.glb` — Lestrade house tea parlor
+- `assets/maps/southbank_clinic.glb` — clinic porch and back room
+- `assets/maps/thames_south_warehouse.glb` — warehouse gallery and iron table
+- `assets/maps/lestrade_study_corridor.glb` — study corridor and side hall
+- `assets/maps/royal_opera_dressing_room.glb` — principal dressing room
+- `assets/maps/moriarty_salon_anteroom.glb` — salon anteroom
+- `assets/maps/moriarty_salon_inner.glb` — salon inner room
+- `assets/maps/royal_opera_seamstress_room.glb` — east seamstress room
+- `assets/maps/lestrade_study.glb` — study and back stair
+- `assets/maps/diogenes_annex_parlor.glb` — Diogenes annex sitting room
+- `assets/maps/thames_south_dock_alley.glb` — pier, shed, and dock alley
+- `assets/characters/*.glb` — placeholder figures for the V01 cast
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
 - `assets/manifest.json` and `ASSETS.md` — source and license for every asset
 
+Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_night`.
+
 ## Rebuild
 
 ```sh
 python3 tools/build_blockouts.py
+python3 tools/check_assets.py
 ```
 
 Edit a layout JSON, then rebuild. Marker ids are the contract with the runtime; keep them stable.
@@ -31,6 +47,6 @@ Edit a layout JSON, then rebuild. Marker ids are the contract with the runtime; 
 python3 -m http.server 8765
 ```
 
-Open `http://127.0.0.1:8765/viewer/`.
+Open `http://127.0.0.1:8765/viewer/`. Add `?scene=V01_S07` to open a later scene.
 
 Units are meters, Y-up. Maps export as glTF 2.0 binary.

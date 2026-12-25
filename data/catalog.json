@@ -8,6 +8,13 @@
       "spawn": "spawn_v01_s02_player_carriage"
     },
     {
+      "id": "LOC_baker_street_221b_night",
+      "slug": "baker_street_221b",
+      "title": "221B Baker Street porch, stair, and sitting room",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s02_player_carriage"
+    },
+    {
       "id": "LOC_clerkenwell_brick_arch_teashed",
       "slug": "clerkenwell_teashed",
       "title": "Clerkenwell brick-arch cordon and riverside tea shed",
@@ -15,11 +22,60 @@
       "spawn": "spawn_v01_s05_player_cordon"
     },
     {
-      "id": "LOC_scotland_yard_lestrade_backyard",
-      "slug": "lestrade_backyard",
-      "title": "Scotland Yard copy shop and Lestrade backyard passage",
-      "glb": "assets/maps/lestrade_backyard.glb",
-      "spawn": "spawn_v01_s03_player_copy_shop"
+      "id": "LOC_diogenes_annex_parlor",
+      "slug": "diogenes_annex_parlor",
+      "title": "Diogenes Club annex sitting room",
+      "glb": "assets/maps/diogenes_annex_parlor.glb",
+      "spawn": "spawn_v01_s23_player_door"
+    },
+    {
+      "id": "LOC_kings_cross_bookstall",
+      "slug": "kings_cross_bookstall",
+      "title": "King's Cross bookstall and fog coffee shed",
+      "glb": "assets/maps/kings_cross_bookstall.glb",
+      "spawn": "spawn_v01_s07_player_stall"
+    },
+    {
+      "id": "LOC_lestrade_parlor",
+      "slug": "lestrade_parlor",
+      "title": "Lestrade house tea parlor",
+      "glb": "assets/maps/lestrade_parlor.glb",
+      "spawn": "spawn_v01_s10_player_chair"
+    },
+    {
+      "id": "LOC_lestrade_study",
+      "slug": "lestrade_study",
+      "title": "Lestrade study and back stair",
+      "glb": "assets/maps/lestrade_study.glb",
+      "spawn": "spawn_v01_s22_player_stair"
+    },
+    {
+      "id": "LOC_lestrade_study_corridor",
+      "slug": "lestrade_study_corridor",
+      "title": "Lestrade study corridor and side hall",
+      "glb": "assets/maps/lestrade_study_corridor.glb",
+      "spawn": "spawn_v01_s16_player_corridor"
+    },
+    {
+      "id": "LOC_moriarty_salon_anteroom",
+      "slug": "moriarty_salon_anteroom",
+      "title": "Moriarty salon anteroom",
+      "glb": "assets/maps/moriarty_salon_anteroom.glb",
+      "spawn": "spawn_v01_s18_player_mat"
+    },
+    {
+      "id": "LOC_moriarty_salon_inner",
+      "slug": "moriarty_salon_inner",
+      "title": "Moriarty salon inner room",
+      "glb": "assets/maps/moriarty_salon_inner.glb",
+      "spawn": "spawn_v01_s20_judith_desk"
+    },
+    {
+      "id": "LOC_pall_mall_telegraph",
+      "slug": "pall_mall_telegraph",
+      "title": "Pall Mall telegraph colonnade and club-side rain canopy",
+      "glb": "assets/maps/pall_mall_telegraph.glb",
+      "spawn": "spawn_v01_s08_player_telegraph_door"
     },
     {
       "id": "LOC_royal_opera_backstage",
@@ -27,6 +83,48 @@
       "title": "Royal Opera backstage corridor and Adler dressing room",
       "glb": "assets/maps/royal_opera_backstage.glb",
       "spawn": "spawn_v01_s04_player_side_door"
+    },
+    {
+      "id": "LOC_royal_opera_dressing_room",
+      "slug": "royal_opera_dressing_room",
+      "title": "Royal Opera principal dressing room",
+      "glb": "assets/maps/royal_opera_dressing_room.glb",
+      "spawn": "spawn_v01_s17_player_door"
+    },
+    {
+      "id": "LOC_royal_opera_seamstress_room",
+      "slug": "royal_opera_seamstress_room",
+      "title": "Royal Opera east seamstress room",
+      "glb": "assets/maps/royal_opera_seamstress_room.glb",
+      "spawn": "spawn_v01_s21_player_table"
+    },
+    {
+      "id": "LOC_scotland_yard_lestrade_backyard",
+      "slug": "scotland_yard",
+      "title": "Scotland Yard gate, copy shop, and Lestrade backyard",
+      "glb": "assets/maps/scotland_yard.glb",
+      "spawn": "spawn_v01_s03_player_yard_gate"
+    },
+    {
+      "id": "LOC_southbank_clinic",
+      "slug": "southbank_clinic",
+      "title": "Southbank clinic porch and back room",
+      "glb": "assets/maps/southbank_clinic.glb",
+      "spawn": "spawn_v01_s12_player_porch"
+    },
+    {
+      "id": "LOC_thames_south_dock_alley",
+      "slug": "thames_south_dock_alley",
+      "title": "Thames south pier and shed alley",
+      "glb": "assets/maps/thames_south_dock_alley.glb",
+      "spawn": "spawn_v01_s24_player_shed"
+    },
+    {
+      "id": "LOC_thames_south_warehouse",
+      "slug": "thames_south_warehouse",
+      "title": "Thames south warehouse gallery",
+      "glb": "assets/maps/thames_south_warehouse.glb",
+      "spawn": "spawn_v01_s13_player_crate"
     },
     {
       "id": "LOC_whitechapel_apothecary",
@@ -86,6 +184,16 @@
       "id": "char_lestrade",
       "glb": "assets/characters/char_lestrade.glb",
       "name": "Inspector Lestrade placeholder"
+    },
+    {
+      "id": "char_judith",
+      "glb": "assets/characters/char_judith.glb",
+      "name": "Judith Moriarty placeholder"
+    },
+    {
+      "id": "char_mycroft",
+      "glb": "assets/characters/char_mycroft.glb",
+      "name": "Mycroft Holmes placeholder"
     }
   ],
   "scenes": [
@@ -182,15 +290,25 @@
     {
       "scene_id": "V01_S03",
       "location_id": "LOC_scotland_yard_lestrade_backyard",
-      "map": "assets/maps/lestrade_backyard.glb",
+      "map": "assets/maps/scotland_yard.glb",
       "player_character": "char_mc",
-      "player_spawn": "spawn_v01_s03_player_copy_shop",
+      "player_spawn": "spawn_v01_s03_player_yard_gate",
       "cast": [
         "char_mc",
         "char_clara",
         "char_lestrade"
       ],
       "stands": [
+        {
+          "id": "stand_v01_s03_player_duty_desk",
+          "marker": "stand_v01_s03_player_duty_desk",
+          "character": "char_mc"
+        },
+        {
+          "id": "spawn_v01_s03_player_copy_shop",
+          "marker": "spawn_v01_s03_player_copy_shop",
+          "character": "char_mc"
+        },
         {
           "id": "stand_v01_s03_player_back_door",
           "marker": "stand_v01_s03_player_back_door",
@@ -281,7 +399,7 @@
     },
     {
       "scene_id": "V01_S06",
-      "location_id": "LOC_baker_street_221b",
+      "location_id": "LOC_baker_street_221b_night",
       "map": "assets/maps/baker_street_221b.glb",
       "player_character": "char_mc_hatless",
       "player_spawn": "spawn_v01_s06_player_parlor",
@@ -304,6 +422,610 @@
         {
           "id": "stand_v01_s06_charlotte_parlor",
           "marker": "stand_v01_s06_charlotte_parlor",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S07",
+      "location_id": "LOC_kings_cross_bookstall",
+      "map": "assets/maps/kings_cross_bookstall.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s07_player_stall",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_vance"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s07_judith_shelf",
+          "marker": "stand_v01_s07_judith_shelf",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_v01_s07_player_journal",
+          "marker": "stand_v01_s07_player_journal",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s07_vance_stove",
+          "marker": "stand_v01_s07_vance_stove",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_v01_s07_judith_carriage",
+          "marker": "stand_v01_s07_judith_carriage",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_v01_s07_vance_follow",
+          "marker": "stand_v01_s07_vance_follow",
+          "character": "char_npc_vance"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S08",
+      "location_id": "LOC_pall_mall_telegraph",
+      "map": "assets/maps/pall_mall_telegraph.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s08_player_telegraph_door",
+      "cast": [
+        "char_mc",
+        "char_mycroft",
+        "char_charlotte"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s08_mycroft_column",
+          "marker": "stand_v01_s08_mycroft_column",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_v01_s08_charlotte_colonnade",
+          "marker": "stand_v01_s08_charlotte_colonnade",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_v01_s08_player_canopy",
+          "marker": "stand_v01_s08_player_canopy",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s08_mycroft_canopy",
+          "marker": "stand_v01_s08_mycroft_canopy",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_v01_s08_charlotte_canopy",
+          "marker": "stand_v01_s08_charlotte_canopy",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S09",
+      "location_id": "LOC_whitechapel_apothecary",
+      "map": "assets/maps/whitechapel_apothecary.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s09_player_door",
+      "cast": [
+        "char_mc",
+        "char_npc_harold"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s09_harold_counter",
+          "marker": "stand_v01_s09_harold_counter",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_v01_s09_player_scale",
+          "marker": "stand_v01_s09_player_scale",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S10",
+      "location_id": "LOC_lestrade_parlor",
+      "map": "assets/maps/lestrade_parlor.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s10_player_chair",
+      "cast": [
+        "char_mc",
+        "char_clara",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s10_lestrade_hearth",
+          "marker": "stand_v01_s10_lestrade_hearth",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_v01_s10_clara_tea",
+          "marker": "stand_v01_s10_clara_tea",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_v01_s10_player_leave",
+          "marker": "stand_v01_s10_player_leave",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S11",
+      "location_id": "LOC_royal_opera_backstage",
+      "map": "assets/maps/royal_opera_backstage.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s11_player_corridor",
+      "cast": [
+        "char_mc",
+        "char_irene"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s11_irene_mirror",
+          "marker": "stand_v01_s11_irene_mirror",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_v01_s11_player_door",
+          "marker": "stand_v01_s11_player_door",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S12",
+      "location_id": "LOC_southbank_clinic",
+      "map": "assets/maps/southbank_clinic.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s12_player_porch",
+      "cast": [
+        "char_mc",
+        "char_joan"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s12_joan_door",
+          "marker": "stand_v01_s12_joan_door",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s12_player_desk",
+          "marker": "stand_v01_s12_player_desk",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s12_joan_desk",
+          "marker": "stand_v01_s12_joan_desk",
+          "character": "char_joan"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S13",
+      "location_id": "LOC_thames_south_warehouse",
+      "map": "assets/maps/thames_south_warehouse.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s13_player_crate",
+      "cast": [
+        "char_mc",
+        "char_npc_vance",
+        "char_moran"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s13_vance_table",
+          "marker": "stand_v01_s13_vance_table",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_v01_s13_moran_gallery",
+          "marker": "stand_v01_s13_moran_gallery",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_v01_s13_player_table",
+          "marker": "stand_v01_s13_player_table",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S14",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_charlotte",
+      "player_spawn": "spawn_v01_s14_charlotte_parlor",
+      "cast": [
+        "char_charlotte",
+        "char_joan",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s14_joan_table",
+          "marker": "stand_v01_s14_joan_table",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s14_lestrade_door",
+          "marker": "stand_v01_s14_lestrade_door",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "spawn_v01_s14_charlotte_parlor",
+          "marker": "spawn_v01_s14_charlotte_parlor",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S15",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s15_player_mat",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s15_joan_hearth",
+          "marker": "stand_v01_s15_joan_hearth",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s15_charlotte_chair",
+          "marker": "stand_v01_s15_charlotte_chair",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_v01_s15_player_table",
+          "marker": "stand_v01_s15_player_table",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S16",
+      "location_id": "LOC_lestrade_study_corridor",
+      "map": "assets/maps/lestrade_study_corridor.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s16_player_corridor",
+      "cast": [
+        "char_mc",
+        "char_clara",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s16_clara_window",
+          "marker": "stand_v01_s16_clara_window",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_v01_s16_player_aside",
+          "marker": "stand_v01_s16_player_aside",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s16_lestrade_hall",
+          "marker": "stand_v01_s16_lestrade_hall",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S17",
+      "location_id": "LOC_royal_opera_dressing_room",
+      "map": "assets/maps/royal_opera_dressing_room.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s17_player_door",
+      "cast": [
+        "char_mc",
+        "char_irene"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s17_irene_mirror",
+          "marker": "stand_v01_s17_irene_mirror",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_v01_s17_player_table",
+          "marker": "stand_v01_s17_player_table",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S18",
+      "location_id": "LOC_moriarty_salon_anteroom",
+      "map": "assets/maps/moriarty_salon_anteroom.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s18_player_mat",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_vance"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s18_vance_tray",
+          "marker": "stand_v01_s18_vance_tray",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_v01_s18_judith_door",
+          "marker": "stand_v01_s18_judith_door",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_v01_s18_player_table",
+          "marker": "stand_v01_s18_player_table",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S19",
+      "location_id": "LOC_southbank_clinic",
+      "map": "assets/maps/southbank_clinic.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s19_player_alley",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_harold"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s19_harold_alley",
+          "marker": "stand_v01_s19_harold_alley",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_v01_s19_player_door",
+          "marker": "stand_v01_s19_player_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s19_joan_desk",
+          "marker": "stand_v01_s19_joan_desk",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s19_player_room",
+          "marker": "stand_v01_s19_player_room",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S20",
+      "location_id": "LOC_moriarty_salon_inner",
+      "map": "assets/maps/moriarty_salon_inner.glb",
+      "player_character": "char_judith",
+      "player_spawn": "spawn_v01_s20_judith_desk",
+      "cast": [
+        "char_judith",
+        "char_moran",
+        "char_npc_vance"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s20_vance_desk",
+          "marker": "stand_v01_s20_vance_desk",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_v01_s20_moran_side",
+          "marker": "stand_v01_s20_moran_side",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_v01_s20_moran_leave",
+          "marker": "stand_v01_s20_moran_leave",
+          "character": "char_moran"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S21",
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "map": "assets/maps/royal_opera_seamstress_room.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s21_player_table",
+      "cast": [
+        "char_mc",
+        "char_irene"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s21_irene_side",
+          "marker": "stand_v01_s21_irene_side",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_v01_s21_player_fitting",
+          "marker": "stand_v01_s21_player_fitting",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S22",
+      "location_id": "LOC_lestrade_study",
+      "map": "assets/maps/lestrade_study.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s22_player_stair",
+      "cast": [
+        "char_mc",
+        "char_clara",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s22_clara_door",
+          "marker": "stand_v01_s22_clara_door",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_v01_s22_player_desk",
+          "marker": "stand_v01_s22_player_desk",
+          "character": "char_mc_hatless"
+        },
+        {
+          "id": "stand_v01_s22_clara_stair",
+          "marker": "stand_v01_s22_clara_stair",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S23",
+      "location_id": "LOC_diogenes_annex_parlor",
+      "map": "assets/maps/diogenes_annex_parlor.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s23_player_door",
+      "cast": [
+        "char_mc",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s23_mycroft_chair",
+          "marker": "stand_v01_s23_mycroft_chair",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_v01_s23_player_rack",
+          "marker": "stand_v01_s23_player_rack",
+          "character": "char_mc_hatless"
+        },
+        {
+          "id": "stand_v01_s23_player_leave",
+          "marker": "stand_v01_s23_player_leave",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S24",
+      "location_id": "LOC_thames_south_dock_alley",
+      "map": "assets/maps/thames_south_dock_alley.glb",
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s24_player_shed",
+      "cast": [
+        "char_mc",
+        "char_moran",
+        "char_npc_harold"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s24_moran_bollard",
+          "marker": "stand_v01_s24_moran_bollard",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_v01_s24_harold_shed",
+          "marker": "stand_v01_s24_harold_shed",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_v01_s24_player_alley",
+          "marker": "stand_v01_s24_player_alley",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_v01_s24_harold_steps",
+          "marker": "stand_v01_s24_harold_steps",
+          "character": "char_npc_harold"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S25",
+      "location_id": "LOC_baker_street_221b_night",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_mc_hatless",
+      "player_spawn": "spawn_v01_s25_player_mat",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_v01_s25_joan_desk",
+          "marker": "stand_v01_s25_joan_desk",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s25_lestrade_hearth",
+          "marker": "stand_v01_s25_lestrade_hearth",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_v01_s25_charlotte_sofa",
+          "marker": "stand_v01_s25_charlotte_sofa",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_v01_s25_player_table",
+          "marker": "stand_v01_s25_player_table",
+          "character": "char_mc_hatless"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "V01_S26",
+      "location_id": "LOC_baker_street_221b_night",
+      "map": "assets/maps/baker_street_221b.glb",
+      "player_character": "char_joan",
+      "player_spawn": "spawn_v01_s26_joan_desk",
+      "cast": [
+        "char_joan",
+        "char_charlotte"
+      ],
+      "stands": [
+        {
+          "id": "spawn_v01_s26_joan_desk",
+          "marker": "spawn_v01_s26_joan_desk",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_v01_s26_charlotte_hearth",
+          "marker": "stand_v01_s26_charlotte_hearth",
           "character": "char_charlotte"
         }
       ],
