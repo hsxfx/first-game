@@ -1,0 +1,1690 @@
+{
+  "scene_id": "R5_S03",
+  "title": "侧巷口的藤篮盘问与午后三点倒计时：双签前的暗摊碰头",
+  "volume_id": "R5",
+  "status": "QA_FIXED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "R5_S03_N001",
+  "next_scene_id": null,
+  "ending_anchor": "R5_S03_N035：1882年5月10日10:15，梅格甩开白厅文书官后在街角药草摊遮雨棚下与克拉拉完成短促碰头，得知格雷格森警长已被内务部打招呼、午后三点双签时极可能当场拆验C字十七号证物箱。两人敲定破局之策，克拉拉跨出守规矩的旧界限主动担责，分头赶赴部署（指向 R5_S04）。",
+  "location_id": "loc_yard_side_alley_herb_stall",
+  "meta": {
+    "time": "1882-05-10 09:15-10:15",
+    "location": "苏格兰场侧巷石阶口至街角药草摊遮雨棚下",
+    "location_id": "loc_yard_side_alley_herb_stall",
+    "bg_asset_id": "BG_YARD_SIDE_ALLEY_HERB_STALL_MORNING_V1",
+    "cast": [
+      "char_mc",
+      "char_clerk_whitehall",
+      "char_clara"
+    ],
+    "bgm_id": "bgm_alley_countdown_fog",
+    "hat_state_log": {
+      "char_mc": "全程佩戴黑丝绒面纱女帽藏暗赤铜长发、黑羊皮长手套遮右腕旧疤，未摘帽或脱手套",
+      "char_clerk_whitehall": "室外佩戴黑礼帽与灰皮手套，拦路盘问时未摘帽",
+      "char_clara": "室外佩戴浅鸽灰蕾丝束带软帽与浅灰细皮手套，怀揣旧报纸包裹的墨水瓶"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_R5_S03_01",
+      "glossary_id": "GL_R5_BOX_C17_DOUBLE_SIGN",
+      "term": "C字十七号证物箱双签复核",
+      "category": "关键节点",
+      "unlock_node_id": "R5_S03_N023",
+      "short_def": "定于1882年5月10日午后三点进行的苏格兰场双签复核。格雷格森警长已被内务部提前示意，极可能当场拆封检查外封条与压缝印。",
+      "protagonist_note": "距离三点只剩不到五个钟头，这一关要是挡不住，早上的辛苦就全打水漂。"
+    },
+    {
+      "tooltip_id": "TT_R5_S03_02",
+      "glossary_id": "GL_R5_DOUBLE_WAX_RULE",
+      "term": "双层火漆旧例",
+      "category": "警署规则",
+      "unlock_node_id": "R5_S03_C2",
+      "short_def": "苏格兰场文书科沿用的封存旧例：证物箱一旦申请加封双层火漆，须两名高级警司在场并延至次日清晨方可启封。",
+      "protagonist_note": "规矩是死板的，用好了也能替咱们争出一整夜的喘息工夫。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "R5_S03_N001",
+      "type": "narration",
+      "text": "一八八二年五月十日，星期三上午九点十五分。我拎着藤篮刚拐过苏格兰场侧门外墙，雾气还没散尽，前头青石台阶口却横出了一道深灰呢大衣的人影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "R5_S03_N002"
+    },
+    {
+      "node_id": "R5_S03_N002",
+      "type": "action",
+      "text": "方才在前廊要强封证物箱的那名白厅内务部文书官竟然没登马车。他戴着硬挺的黑礼帽和灰皮手套，胳膊下夹着一只窄皮公文夹，正冷眼盯着我臂弯里的藤篮。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_N003"
+    },
+    {
+      "node_id": "R5_S03_N003",
+      "type": "dialogue",
+      "text": "「站住。你方才是从证物库侧门出来的？」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N004"
+    },
+    {
+      "node_id": "R5_S03_N004",
+      "type": "thought",
+      "text": "（坏了，这人没走远，专挑侧巷口堵我。朱迪丝还在白教堂药房地窖里待着，这回若被他缠到前厅问话，后头准没完。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R5_S03_N005"
+    },
+    {
+      "node_id": "R5_S03_N005",
+      "type": "dialogue",
+      "text": "「先生叫住我？我走这侧门送几包止咳药粉，腿脚慢了点，挡您道了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N006"
+    },
+    {
+      "node_id": "R5_S03_N006",
+      "type": "dialogue",
+      "text": "「少装糊涂。内务部新下了规矩，凡从证物库侧门出入的外人，均须核验随身篮袋。把你手里那只藤篮掀开，药包和单据一并摊出来。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N007"
+    },
+    {
+      "node_id": "R5_S03_N007",
+      "type": "action",
+      "text": "我按稳黑丝绒面纱女帽，黑羊皮长手套攥紧藤篮提手。雾珠落在我手套背上，凉得发硬，我把篮口侧了半边，没叫他伸手来掏。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_N008"
+    },
+    {
+      "node_id": "R5_S03_N008",
+      "type": "dialogue",
+      "text": "「哟，内务部的规矩管到白教堂两便士的润喉粉头上啦？里头只有草药粉和几张药铺账单，可没藏您要找的手枪和火漆印。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N009"
+    },
+    {
+      "node_id": "R5_S03_N009",
+      "type": "dialogue",
+      "text": "「账单？我方才在廊缝里听得真切，你在里面念过编号。一个东区送药的小丫头，凭什么替雷斯垂德小姐抄录单据？」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N010"
+    },
+    {
+      "node_id": "R5_S03_N010",
+      "type": "dialogue",
+      "text": "「那叫念清单，可算不上什么抄录。再说了，您既认得红带稽查官的章，怎么不在大厅里跟雷斯垂德警长讲理，倒守在湿漉漉的墙根底下查一个药铺跑腿的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N011"
+    },
+    {
+      "node_id": "R5_S03_N011",
+      "type": "dialogue",
+      "text": "「我问话，你答话。篮盖再不掀，我便叫外间的巡警过来替你清点。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N012"
+    },
+    {
+      "node_id": "R5_S03_N012",
+      "type": "thought",
+      "text": "（这人眼尖心冷，硬顶着不动手反而招巡警。不管今早那页真副页怎么处置的，篮子里的药包与药单都在明面上，我得挑个利索法子打发他。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R5_S03_C1"
+    },
+    {
+      "node_id": "R5_S03_C1_A1",
+      "type": "action",
+      "text": "我干脆利落掀开篮面那块灰布，抓起最上层两包润喉粉和一叠药单往他眼前一送，碎末子随风飘了他袖口一点。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_C1_A2"
+    },
+    {
+      "node_id": "R5_S03_C1_A2",
+      "type": "dialogue",
+      "text": "「您自己看清楚吧！六便士的润喉粉，两便士的薄荷糖，哪一包里写着您白厅的秘密？您要是怕我私藏，干脆连纸带粉买回去泡茶喝呀！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_A3"
+    },
+    {
+      "node_id": "R5_S03_C1_A3",
+      "type": "dialogue",
+      "text": "「粗鄙！拿开，别弄脏了公文。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_A4"
+    },
+    {
+      "node_id": "R5_S03_C1_A4",
+      "type": "dialogue",
+      "text": "「嫌脏就让道呗。我赶着回药铺交差呢，耽误了主顾抓药，您给赔铜板？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N013"
+    },
+    {
+      "node_id": "R5_S03_C1_B1",
+      "type": "dialogue",
+      "text": "「喊巡警？您尽管喊呀！雷斯垂德警长这会儿还在侧廊里核回执呢，刚才嫌您催得急，火气还没消。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_B2"
+    },
+    {
+      "node_id": "R5_S03_C1_B2",
+      "type": "dialogue",
+      "text": "「他要是听见内务部的书记官守在后巷翻女客的药篮，保准又得拉着您进茶水间重新对一遍规矩。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_B3"
+    },
+    {
+      "node_id": "R5_S03_C1_B3",
+      "type": "dialogue",
+      "text": "「少拿雷斯垂德压我。……不过今天双签还没落定，我没工夫在巷口跟一个跑腿丫头拌嘴。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_B4"
+    },
+    {
+      "node_id": "R5_S03_C1_B4",
+      "type": "dialogue",
+      "text": "「这就对了嘛。前厅暖和，您还是趁早进去候着吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N013"
+    },
+    {
+      "node_id": "R5_S03_C1_C1",
+      "type": "action",
+      "text": "我假意退了半步，从篮面抽出几张无关的东区止咳药账单递过去，纸角折得齐整，只露出一串杂乱的先令与便士账目。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_C1_C2"
+    },
+    {
+      "node_id": "R5_S03_C1_C2",
+      "type": "dialogue",
+      "text": "「先生别生气，账单全在这儿。您要连东区谁家肺弱咳嗽也归内务部管，尽管拿去记进账册。怎么，待会儿格雷格森警长来双签复核，还要顺带查我药铺里几盎司甘草的份量吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_C3"
+    },
+    {
+      "node_id": "R5_S03_C1_C3",
+      "type": "dialogue",
+      "text": "「午后三点以前，我没空理你这些烂账。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_C4"
+    },
+    {
+      "node_id": "R5_S03_C1_C4",
+      "type": "dialogue",
+      "text": "「既然只是药账，收回去吧。到时候格雷格森警长自有章程，轮不到你打听。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C1_C5"
+    },
+    {
+      "node_id": "R5_S03_C1_C5",
+      "type": "thought",
+      "text": "（他刚才顿了一下，眼神立刻往东边主楼飘。看来午后三点这趟复核，格雷格森早跟白厅通过气了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R5_S03_N013"
+    },
+    {
+      "node_id": "R5_S03_N013",
+      "type": "dialogue",
+      "text": "「下回再让我撞见你在证物库侧门晃悠，可没这么容易过关。走吧！」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N014"
+    },
+    {
+      "node_id": "R5_S03_N014",
+      "type": "action",
+      "text": "我没多回嘴，顺着石阶快步拐进横街。穿过两道煤车挤满的石板弄堂，我停在报摊后头回头望了一阵，确认那件深灰呢大衣没跟上来，这才绕向街角的药草摊遮雨棚。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_N015"
+    },
+    {
+      "node_id": "R5_S03_N015",
+      "type": "narration",
+      "text": "上午九点四十五分，细雨还没落下来，湿冷的雾气贴着褪色帆布棚顶打转。摊主缩在炭盆后打盹，满棚子都是干薄荷和迷迭香的苦涩味道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "R5_S03_N016"
+    },
+    {
+      "node_id": "R5_S03_N016",
+      "type": "action",
+      "text": "不多时，一顶浅鸽灰蕾丝束带软帽从雾里匆匆露了出来。克拉拉戴着浅灰细皮手套，怀里揣着只刚用旧报纸包好的小玻璃瓶，快步钻进遮雨棚最里侧的木凳旁。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_N017"
+    },
+    {
+      "node_id": "R5_S03_N017",
+      "type": "dialogue",
+      "text": "「等久了吧？我跟文书科同事说旧墨水瓶见了底，绕了两条街才脱身。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N018"
+    },
+    {
+      "node_id": "R5_S03_N018",
+      "type": "dialogue",
+      "text": "「没等多久。倒是侧巷口那位白厅文书官，刚才差点把我的藤篮扣在石阶上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N019"
+    },
+    {
+      "node_id": "R5_S03_N019",
+      "type": "dialogue",
+      "text": "「他竟没走？篮子里的药包与药单没露馅吧？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N020"
+    },
+    {
+      "node_id": "R5_S03_N020",
+      "type": "dialogue",
+      "text": "「哪能让他翻出花来，我趁着门房还没起疑，三言两语就把人打发走了。今早咱们定下的事没出岔子。倒是您匆忙赶出来，可是局里有坏消息？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N021"
+    },
+    {
+      "node_id": "R5_S03_N021",
+      "type": "dialogue",
+      "text": "「极坏的消息。你刚走没一刻钟，我下楼去茶水间倒水，撞见格雷格森警长在廊角收了一封内务部火漆密信。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N022"
+    },
+    {
+      "node_id": "R5_S03_N022",
+      "type": "dialogue",
+      "text": "「密信？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N023"
+    },
+    {
+      "node_id": "R5_S03_N023",
+      "type": "dialogue",
+      "text": "「送信的杂役是我父亲手底下的老人，私下透了句口风：内务部提前给格雷格森打了招呼。今天午后三点双签复核，他极可能当场拆开C字十七号证物箱，亲自查验外封条与压缝印！」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N024"
+    },
+    {
+      "node_id": "R5_S03_N024",
+      "type": "thought",
+      "text": "（好一招釜底抽薪。今早咱们抢回那十五分钟，不过是把明面上的清点单补齐了。午后三点格雷格森只要当场拆封，里头那页重誊的假副页十有八九要穿帮！）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "R5_S03_N025"
+    },
+    {
+      "node_id": "R5_S03_N025",
+      "type": "dialogue",
+      "text": "「您父亲晓得这事吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N026"
+    },
+    {
+      "node_id": "R5_S03_N026",
+      "type": "dialogue",
+      "text": "「还不知道。他九点出头离开证物库去盯茶水间回执后，听说是被叫去前厅说话了。梅格，格雷格森向来爱抢功，他要是趁双签时当众发难，咱们今早所有的工夫都白费了。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N027"
+    },
+    {
+      "node_id": "R5_S03_N027",
+      "type": "dialogue",
+      "text": "「现在快十点了，离午后三点满打满算不到五个钟头。坐这儿干急没用，得想个法子绊住他那双手。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N028"
+    },
+    {
+      "node_id": "R5_S03_N028",
+      "type": "dialogue",
+      "text": "「我原先总盼着，只要把清点簿一笔一笔填妥帖，局里就还能留出几分讲理的余地。如今才算看清，白厅那边若存心插手，光靠纸面上的章程未必护得住这口箱子。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N029"
+    },
+    {
+      "node_id": "R5_S03_N029",
+      "type": "dialogue",
+      "text": "「能看明白这点，您比苏格兰场大半个文书科强多了。说说吧，这不到五个钟头，您敢不敢陪我赌一把偏门？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2"
+    },
+    {
+      "node_id": "R5_S03_C2_A1",
+      "type": "dialogue",
+      "text": "「咱们把真副页上那句『帕廷顿缺页』的风声剪成匿名条子，赶在午后排印前塞给舰队街晚报馆。格雷格森最怕丢面子，他不敢在记者眼皮底下乱拆箱子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_A2"
+    },
+    {
+      "node_id": "R5_S03_C2_A2",
+      "type": "dialogue",
+      "text": "「这法子太险了！万一报馆不查证便印出标题，连我父亲都会跟着背泄密罪名。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_A3"
+    },
+    {
+      "node_id": "R5_S03_C2_A3",
+      "type": "dialogue",
+      "text": "「不写全案，只点出『内务部逼迫苏格兰场拆封缺页旧卷』。风声一响，最急的是白厅那帮老爷，哪轮得到他格雷格森动刀子？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_A4"
+    },
+    {
+      "node_id": "R5_S03_C2_A4",
+      "type": "dialogue",
+      "text": "「……行。我去文书科替你换张不显眼的厚信纸写字，落款就仿外区报童的铅笔字迹。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_A5"
+    },
+    {
+      "node_id": "R5_S03_C2_A5",
+      "type": "dialogue",
+      "text": "「这就对了，手稳着点，别沾上警局那瓶蓝黑墨水。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N030"
+    },
+    {
+      "node_id": "R5_S03_C2_B1",
+      "type": "dialogue",
+      "text": "「您比我懂警署的陈年规矩。午后三点前，您能不能借文书科旧例递张条子，要求对C字十七号箱加封双层火漆？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_B2"
+    },
+    {
+      "node_id": "R5_S03_C2_B2",
+      "type": "dialogue",
+      "text": "「双层火漆……一旦盖上，按老章程得由两名高级警司在场、次日清晨方可启封。可是签条子的是我，事后白厅一定会追查到我头上。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_B3"
+    },
+    {
+      "node_id": "R5_S03_C2_B3",
+      "type": "dialogue",
+      "text": "「追查也得拖过今夜。明早天一亮，咱们腾得出整整十几个钟头另做打算，总比三点钟让人当场拆箱强。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_B4"
+    },
+    {
+      "node_id": "R5_S03_C2_B4",
+      "type": "dialogue",
+      "text": "「我明白。这回我不等父亲点头了，双层火漆的申请单我亲自填好递上去。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N030"
+    },
+    {
+      "node_id": "R5_S03_C2_C1",
+      "type": "dialogue",
+      "text": "「咱们别光顾着护箱子。方才拦我的那个白厅文书，提早半个钟头来强封证物，连您父亲都嫌他没规矩。我去摸清他今天午前的去向，捏住他私下调卷的把柄！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_C2"
+    },
+    {
+      "node_id": "R5_S03_C2_C2",
+      "type": "dialogue",
+      "text": "「你一个人去盯白厅的人？太危险了，他刚见过你的衣帽和藤篮。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_C3"
+    },
+    {
+      "node_id": "R5_S03_C2_C3",
+      "type": "dialogue",
+      "text": "「他见过黑面纱，可认不全东区换了披肩的药铺丫头。他只要在中午十二点前私下接触过哪位不该见的人，三点钟我就拿这张底牌呛得他不敢开口。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_C4"
+    },
+    {
+      "node_id": "R5_S03_C2_C4",
+      "type": "dialogue",
+      "text": "「那我回局里帮你查一下他今早填的进出门登记簿。只要记下了马车号牌，你去查就省力得多。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_C2_C5"
+    },
+    {
+      "node_id": "R5_S03_C2_C5",
+      "type": "dialogue",
+      "text": "「妙呀，大小姐终于肯动真格帮我放风啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N030"
+    },
+    {
+      "node_id": "R5_S03_N030",
+      "type": "action",
+      "text": "克拉拉将那只裹着旧报纸的墨水瓶攥紧，浅灰细皮手套的指背沾上一层潮冷的雾气。她抬手理了理浅鸽灰软帽的蕾丝束带，指尖已经不再发抖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "R5_S03_N031"
+    },
+    {
+      "node_id": "R5_S03_N031",
+      "type": "dialogue",
+      "text": "「这回我不等父亲先开口了。档案室那边需要谁去签字、谁去周旋，交给我来办，我不会把你一个人留在前头。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N032"
+    },
+    {
+      "node_id": "R5_S03_N032",
+      "type": "dialogue",
+      "text": "「话先别说得太满。记住我的话，外头真乱起来时别把自己贴得太近，您父亲还经不起再挨一次盘查。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N033"
+    },
+    {
+      "node_id": "R5_S03_N033",
+      "type": "dialogue",
+      "text": "「我知道分寸。十一点半前，我把回信塞进白教堂那家老药铺的门缝，还是老暗号。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N034"
+    },
+    {
+      "node_id": "R5_S03_N034",
+      "type": "dialogue",
+      "text": "「好，那咱们各自去办。午后三点之前，谁也别叫格雷格森先动那张火漆封条。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "R5_S03_N035"
+    },
+    {
+      "node_id": "R5_S03_N035",
+      "type": "narration",
+      "text": "上午十点十五分，街角帆布棚外的白雾终于散开了一角，露出几缕发灰的天光。距午后三点的双签复核只剩不到五个钟头，克拉拉转身快步汇入通往苏格兰场的行人，我也拎紧藤篮扎进了东去的巷道。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "R5_S03_C1",
+      "prompt": "白厅文书官堵在侧巷石阶口，冷眼盯着藤篮与药单，逼我交代为何替克拉拉抄录单据。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R5_S03_C1_A",
+          "text": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_bluff_with_licorice",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_A1",
+          "label": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。",
+          "source_text": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。"
+        },
+        {
+          "choice_id": "R5_S03_C1_B",
+          "text": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_invoke_lestrade",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_B1",
+          "label": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。",
+          "source_text": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。"
+        },
+        {
+          "choice_id": "R5_S03_C1_C",
+          "text": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_fish_gregson_intent",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_C1",
+          "label": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。",
+          "source_text": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。"
+        }
+      ],
+      "choice_group": "R5_S03_C1"
+    },
+    {
+      "node_id": "R5_S03_C2",
+      "prompt": "距午后三点双签复核不到五小时，格雷格森极可能当场拆验C字十七号证物箱。必须立刻定下破局之策。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R5_S03_C2_A",
+          "text": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_leak_to_evening_paper",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_A1",
+          "label": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。",
+          "source_text": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。"
+        },
+        {
+          "choice_id": "R5_S03_C2_B",
+          "text": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_double_wax_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_B1",
+          "label": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。",
+          "source_text": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。"
+        },
+        {
+          "choice_id": "R5_S03_C2_C",
+          "text": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_trace_clerk_errand",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_C1",
+          "label": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。",
+          "source_text": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。"
+        }
+      ],
+      "choice_group": "R5_S03_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "R5_S03_N001",
+      "type": "narration",
+      "next_node_id": "R5_S03_N002",
+      "text": "一八八二年五月十日，星期三上午九点十五分。我拎着藤篮刚拐过苏格兰场侧门外墙，雾气还没散尽，前头青石台阶口却横出了一道深灰呢大衣的人影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "R5_S03_N002",
+      "type": "action",
+      "next_node_id": "R5_S03_N003",
+      "text": "方才在前廊要强封证物箱的那名白厅内务部文书官竟然没登马车。他戴着硬挺的黑礼帽和灰皮手套，胳膊下夹着一只窄皮公文夹，正冷眼盯着我臂弯里的藤篮。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_N003",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N004",
+      "text": "「站住。你方才是从证物库侧门出来的？」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N004",
+      "type": "thought",
+      "next_node_id": "R5_S03_N005",
+      "text": "（坏了，这人没走远，专挑侧巷口堵我。朱迪丝还在白教堂药房地窖里待着，这回若被他缠到前厅问话，后头准没完。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R5_S03_N005",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N006",
+      "text": "「先生叫住我？我走这侧门送几包止咳药粉，腿脚慢了点，挡您道了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N006",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N007",
+      "text": "「少装糊涂。内务部新下了规矩，凡从证物库侧门出入的外人，均须核验随身篮袋。把你手里那只藤篮掀开，药包和单据一并摊出来。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N007",
+      "type": "action",
+      "next_node_id": "R5_S03_N008",
+      "text": "我按稳黑丝绒面纱女帽，黑羊皮长手套攥紧藤篮提手。雾珠落在我手套背上，凉得发硬，我把篮口侧了半边，没叫他伸手来掏。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_N008",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N009",
+      "text": "「哟，内务部的规矩管到白教堂两便士的润喉粉头上啦？里头只有草药粉和几张药铺账单，可没藏您要找的手枪和火漆印。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N009",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N010",
+      "text": "「账单？我方才在廊缝里听得真切，你在里面念过编号。一个东区送药的小丫头，凭什么替雷斯垂德小姐抄录单据？」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N010",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N011",
+      "text": "「那叫念清单，可算不上什么抄录。再说了，您既认得红带稽查官的章，怎么不在大厅里跟雷斯垂德警长讲理，倒守在湿漉漉的墙根底下查一个药铺跑腿的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N011",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N012",
+      "text": "「我问话，你答话。篮盖再不掀，我便叫外间的巡警过来替你清点。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N012",
+      "type": "thought",
+      "next_node_id": "R5_S03_C1",
+      "text": "（这人眼尖心冷，硬顶着不动手反而招巡警。不管今早那页真副页怎么处置的，篮子里的药包与药单都在明面上，我得挑个利索法子打发他。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R5_S03_C1",
+      "type": "choice",
+      "prompt": "白厅文书官堵在侧巷石阶口，冷眼盯着藤篮与药单，逼我交代为何替克拉拉抄录单据。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R5_S03_C1_A",
+          "text": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_bluff_with_licorice",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_A1",
+          "label": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。",
+          "source_text": "坦然掀开最上层润喉粉与药单，凭东区市井机灵劲逼退对方。"
+        },
+        {
+          "choice_id": "R5_S03_C1_B",
+          "text": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_invoke_lestrade",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_B1",
+          "label": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。",
+          "source_text": "抬出雷斯垂德警长仍在侧廊盯梢的余威，把人呛回前厅。"
+        },
+        {
+          "choice_id": "R5_S03_C1_C",
+          "text": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c1_fish_gregson_intent",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C1_C1",
+          "label": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。",
+          "source_text": "故意露出几张无关的东区止咳药账单，顺手套出他陪格雷格森复核的意图。"
+        }
+      ],
+      "choice_group": "R5_S03_C1"
+    },
+    {
+      "node_id": "R5_S03_C1_A1",
+      "type": "action",
+      "next_node_id": "R5_S03_C1_A2",
+      "text": "我干脆利落掀开篮面那块灰布，抓起最上层两包润喉粉和一叠药单往他眼前一送，碎末子随风飘了他袖口一点。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_A3",
+      "text": "「您自己看清楚吧！六便士的润喉粉，两便士的薄荷糖，哪一包里写着您白厅的秘密？您要是怕我私藏，干脆连纸带粉买回去泡茶喝呀！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_A4",
+      "text": "「粗鄙！拿开，别弄脏了公文。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N013",
+      "text": "「嫌脏就让道呗。我赶着回药铺交差呢，耽误了主顾抓药，您给赔铜板？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_B2",
+      "text": "「喊巡警？您尽管喊呀！雷斯垂德警长这会儿还在侧廊里核回执呢，刚才嫌您催得急，火气还没消。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_B3",
+      "text": "「他要是听见内务部的书记官守在后巷翻女客的药篮，保准又得拉着您进茶水间重新对一遍规矩。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_B4",
+      "text": "「少拿雷斯垂德压我。……不过今天双签还没落定，我没工夫在巷口跟一个跑腿丫头拌嘴。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N013",
+      "text": "「这就对了嘛。前厅暖和，您还是趁早进去候着吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_C1",
+      "type": "action",
+      "next_node_id": "R5_S03_C1_C2",
+      "text": "我假意退了半步，从篮面抽出几张无关的东区止咳药账单递过去，纸角折得齐整，只露出一串杂乱的先令与便士账目。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_C3",
+      "text": "「先生别生气，账单全在这儿。您要连东区谁家肺弱咳嗽也归内务部管，尽管拿去记进账册。怎么，待会儿格雷格森警长来双签复核，还要顺带查我药铺里几盎司甘草的份量吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_C4",
+      "text": "「午后三点以前，我没空理你这些烂账。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C1_C5",
+      "text": "「既然只是药账，收回去吧。到时候格雷格森警长自有章程，轮不到你打听。」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C1_C5",
+      "type": "thought",
+      "next_node_id": "R5_S03_N013",
+      "text": "（他刚才顿了一下，眼神立刻往东边主楼飘。看来午后三点这趟复核，格雷格森早跟白厅通过气了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R5_S03_N013",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N014",
+      "text": "「下回再让我撞见你在证物库侧门晃悠，可没这么容易过关。走吧！」",
+      "speaker_label": "白厅内务部文书官",
+      "speaker_id": "char_clerk_whitehall",
+      "speaker_name": "白厅内务部文书官",
+      "speaker": "char_clerk_whitehall",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N014",
+      "type": "action",
+      "next_node_id": "R5_S03_N015",
+      "text": "我没多回嘴，顺着石阶快步拐进横街。穿过两道煤车挤满的石板弄堂，我停在报摊后头回头望了一阵，确认那件深灰呢大衣没跟上来，这才绕向街角的药草摊遮雨棚。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_N015",
+      "type": "narration",
+      "next_node_id": "R5_S03_N016",
+      "text": "上午九点四十五分，细雨还没落下来，湿冷的雾气贴着褪色帆布棚顶打转。摊主缩在炭盆后打盹，满棚子都是干薄荷和迷迭香的苦涩味道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "R5_S03_N016",
+      "type": "action",
+      "next_node_id": "R5_S03_N017",
+      "text": "不多时，一顶浅鸽灰蕾丝束带软帽从雾里匆匆露了出来。克拉拉戴着浅灰细皮手套，怀里揣着只刚用旧报纸包好的小玻璃瓶，快步钻进遮雨棚最里侧的木凳旁。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_N017",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N018",
+      "text": "「等久了吧？我跟文书科同事说旧墨水瓶见了底，绕了两条街才脱身。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N018",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N019",
+      "text": "「没等多久。倒是侧巷口那位白厅文书官，刚才差点把我的藤篮扣在石阶上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N019",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N020",
+      "text": "「他竟没走？篮子里的药包与药单没露馅吧？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N020",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N021",
+      "text": "「哪能让他翻出花来，我趁着门房还没起疑，三言两语就把人打发走了。今早咱们定下的事没出岔子。倒是您匆忙赶出来，可是局里有坏消息？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N021",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N022",
+      "text": "「极坏的消息。你刚走没一刻钟，我下楼去茶水间倒水，撞见格雷格森警长在廊角收了一封内务部火漆密信。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N022",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N023",
+      "text": "「密信？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N023",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N024",
+      "text": "「送信的杂役是我父亲手底下的老人，私下透了句口风：内务部提前给格雷格森打了招呼。今天午后三点双签复核，他极可能当场拆开C字十七号证物箱，亲自查验外封条与压缝印！」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N024",
+      "type": "thought",
+      "next_node_id": "R5_S03_N025",
+      "text": "（好一招釜底抽薪。今早咱们抢回那十五分钟，不过是把明面上的清点单补齐了。午后三点格雷格森只要当场拆封，里头那页重誊的假副页十有八九要穿帮！）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "R5_S03_N025",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N026",
+      "text": "「您父亲晓得这事吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N026",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N027",
+      "text": "「还不知道。他九点出头离开证物库去盯茶水间回执后，听说是被叫去前厅说话了。梅格，格雷格森向来爱抢功，他要是趁双签时当众发难，咱们今早所有的工夫都白费了。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N027",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N028",
+      "text": "「现在快十点了，离午后三点满打满算不到五个钟头。坐这儿干急没用，得想个法子绊住他那双手。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N028",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N029",
+      "text": "「我原先总盼着，只要把清点簿一笔一笔填妥帖，局里就还能留出几分讲理的余地。如今才算看清，白厅那边若存心插手，光靠纸面上的章程未必护得住这口箱子。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N029",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2",
+      "text": "「能看明白这点，您比苏格兰场大半个文书科强多了。说说吧，这不到五个钟头，您敢不敢陪我赌一把偏门？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2",
+      "type": "choice",
+      "prompt": "距午后三点双签复核不到五小时，格雷格森极可能当场拆验C字十七号证物箱。必须立刻定下破局之策。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "R5_S03_C2_A",
+          "text": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_leak_to_evening_paper",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_A1",
+          "label": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。",
+          "source_text": "提前把「帕廷顿缺页」风声匿名递给晚报馆，用舆论牵制格雷格森。"
+        },
+        {
+          "choice_id": "R5_S03_C2_B",
+          "text": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_double_wax_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_B1",
+          "label": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。",
+          "source_text": "由克拉拉借文书科旧例在午后复核前申请加封双层火漆，拖延至明早。"
+        },
+        {
+          "choice_id": "R5_S03_C2_C",
+          "text": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "r5_s03_c2_trace_clerk_errand",
+              "value": true
+            }
+          ],
+          "next_node_id": "R5_S03_C2_C1",
+          "label": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。",
+          "source_text": "由梅格查明那名白厅文书午前的去向，捏住对方私下调卷的把柄。"
+        }
+      ],
+      "choice_group": "R5_S03_C2"
+    },
+    {
+      "node_id": "R5_S03_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_A2",
+      "text": "「咱们把真副页上那句『帕廷顿缺页』的风声剪成匿名条子，赶在午后排印前塞给舰队街晚报馆。格雷格森最怕丢面子，他不敢在记者眼皮底下乱拆箱子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_A3",
+      "text": "「这法子太险了！万一报馆不查证便印出标题，连我父亲都会跟着背泄密罪名。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_A4",
+      "text": "「不写全案，只点出『内务部逼迫苏格兰场拆封缺页旧卷』。风声一响，最急的是白厅那帮老爷，哪轮得到他格雷格森动刀子？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_A5",
+      "text": "「……行。我去文书科替你换张不显眼的厚信纸写字，落款就仿外区报童的铅笔字迹。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_A5",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N030",
+      "text": "「这就对了，手稳着点，别沾上警局那瓶蓝黑墨水。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_B2",
+      "text": "「您比我懂警署的陈年规矩。午后三点前，您能不能借文书科旧例递张条子，要求对C字十七号箱加封双层火漆？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_B3",
+      "text": "「双层火漆……一旦盖上，按老章程得由两名高级警司在场、次日清晨方可启封。可是签条子的是我，事后白厅一定会追查到我头上。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_B4",
+      "text": "「追查也得拖过今夜。明早天一亮，咱们腾得出整整十几个钟头另做打算，总比三点钟让人当场拆箱强。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N030",
+      "text": "「我明白。这回我不等父亲点头了，双层火漆的申请单我亲自填好递上去。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_C2",
+      "text": "「咱们别光顾着护箱子。方才拦我的那个白厅文书，提早半个钟头来强封证物，连您父亲都嫌他没规矩。我去摸清他今天午前的去向，捏住他私下调卷的把柄！」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_C3",
+      "text": "「你一个人去盯白厅的人？太危险了，他刚见过你的衣帽和藤篮。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_C4",
+      "text": "「他见过黑面纱，可认不全东区换了披肩的药铺丫头。他只要在中午十二点前私下接触过哪位不该见的人，三点钟我就拿这张底牌呛得他不敢开口。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_C2_C5",
+      "text": "「那我回局里帮你查一下他今早填的进出门登记簿。只要记下了马车号牌，你去查就省力得多。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_C2_C5",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N030",
+      "text": "「妙呀，大小姐终于肯动真格帮我放风啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N030",
+      "type": "action",
+      "next_node_id": "R5_S03_N031",
+      "text": "克拉拉将那只裹着旧报纸的墨水瓶攥紧，浅灰细皮手套的指背沾上一层潮冷的雾气。她抬手理了理浅鸽灰软帽的蕾丝束带，指尖已经不再发抖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "R5_S03_N031",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N032",
+      "text": "「这回我不等父亲先开口了。档案室那边需要谁去签字、谁去周旋，交给我来办，我不会把你一个人留在前头。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N032",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N033",
+      "text": "「话先别说得太满。记住我的话，外头真乱起来时别把自己贴得太近，您父亲还经不起再挨一次盘查。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N033",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N034",
+      "text": "「我知道分寸。十一点半前，我把回信塞进白教堂那家老药铺的门缝，还是老暗号。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N034",
+      "type": "dialogue",
+      "next_node_id": "R5_S03_N035",
+      "text": "「好，那咱们各自去办。午后三点之前，谁也别叫格雷格森先动那张火漆封条。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "R5_S03_N035",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "上午十点十五分，街角帆布棚外的白雾终于散开了一角，露出几缕发灰的天光。距午后三点的双签复核只剩不到五个钟头，克拉拉转身快步汇入通往苏格兰场的行人，我也拎紧藤篮扎进了东去的巷道。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

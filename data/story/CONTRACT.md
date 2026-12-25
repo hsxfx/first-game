@@ -2,7 +2,11 @@
 
 Runtime files for 《雾都暗蚀：绯烬共犯》 v2.2. Load `manifest.json` first.
 
-A scene is converted only when its release JSON `status` is `RELEASED`. The file `status` is the release gate. A missing `status`, or any other `status`, is listed in `gaps.json` and is not converted. When `status` is absent, `gaps.json` also records `qa_status` if the file has one.
+A volume scene is converted only when its release JSON `status` is `RELEASED`.
+
+A route scene is converted when its file `status` is `RELEASED`, or when `00_PROJECT_INDEX.json` lists it in `released_scenes` or `released_route_scenes` and the file is not `PENDING_QA` and not a draft. If a listed route file has no `status` field, `qa_status` `RELEASED` is kept on the runtime scene. `PENDING_QA`, drafts, and route files the index does not list are recorded in `gaps.json` and are not converted.
+
+Some route files store the choice id in `option_id`. The runtime `choice_id` copies that value, and `choice_id_field` records the source field. Some route options store the flag id in `flag` or in an effects object such as `{set_flags: [...]}`. Those effects are copied as written. If `entry_node_id` is absent, playback starts at the first source node and `gaps.json` records that.
 
 ## Files
 

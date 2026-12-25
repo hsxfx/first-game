@@ -1,0 +1,1281 @@
+{
+  "scene_id": "R6_S03",
+  "title": "药铺门廊的旧债头目与半张无署名药方：孤身挡风的代价",
+  "volume_id": null,
+  "status": null,
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": null,
+  "entry_node_id": "R6_S03_N001",
+  "next_scene_id": null,
+  "ending_anchor": null,
+  "location_id": null,
+  "meta": {
+    "time": "1882-05-10 09:30-10:30",
+    "location": "帕丁顿东区马车站捷径巷道、白教堂老哈罗德药铺前门与柜台后屋",
+    "location_id": null,
+    "bg_asset_id": null,
+    "cast": null,
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": null
+  },
+  "tooltips": [
+    {
+      "glossary_id": "GLOSS_SEA_SALT_CREDIT",
+      "term": "粗海盐与止痛草赊账",
+      "unlock_node_id": "R6_S03_N005",
+      "status": "unlocked",
+      "protagonist_note": "东区穷铺子常将海盐与镇痛草挂账过冬，科尔翻旧账上门显然意在生事。"
+    },
+    {
+      "glossary_id": "GLOSS_IODINE_SLIP",
+      "term": "碘酒味药方纸角",
+      "unlock_node_id": "R6_S03_N029",
+      "status": "unlocked",
+      "protagonist_note": "无署名纸角借退烧药名遮眼，提醒十点前避开主街。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "R6_S03_N001",
+      "type": "action",
+      "text": "09:30，我一早钻出帕丁顿诊所后院菜门，走东区马车站近道赶到白教堂，压低黑丝绒面纱女帽遮住暗赤铜长发，黑羊皮长手套遮紧右腕旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N002"
+    },
+    {
+      "node_id": "R6_S03_N002",
+      "type": "narration",
+      "text": "湿雾压着白教堂砖墙，车辙积着黑水。药铺前廊早有人影堵门，咳喘声隔着街口就传了出来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R6_S03_N003"
+    },
+    {
+      "node_id": "R6_S03_N003",
+      "type": "thought",
+      "text": "早茶铺左桌那两名湿大衣分头走了，我得抢在他们前面藏起涉帕丁顿的旧账页。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N004"
+    },
+    {
+      "node_id": "R6_S03_N004",
+      "type": "action",
+      "text": "拐进街口，南岸旧债帮的科尔正带两名打手堵住药铺门口。沾着南岸煤黑泥的皮靴踩住账木板，一手揪着老哈罗德的衣领。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N005"
+    },
+    {
+      "node_id": "R6_S03_N005",
+      "type": "dialogue",
+      "text": "老头，前年冬天赊的两袋粗海盐，外加四罐止痛草浸膏，连本带利早该翻一倍了。今天别拿咳喘糊弄我，现钱放上柜台，还是我替你卸下两扇木门板？",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_N006"
+    },
+    {
+      "node_id": "R6_S03_N006",
+      "type": "dialogue",
+      "text": "科尔先生，咳，咳咳，前年那笔海盐早就折了半袋泻盐抵过数！那几罐止痛草也没拆封，全堆在里架上。求您宽限两日，等街坊结清药钱，我一分不少给您送去南岸！",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N007"
+    },
+    {
+      "node_id": "R6_S03_N007",
+      "type": "dialogue",
+      "text": "宽限两日？我手底下这两兄弟可等不了两天吃饭。白教堂谁不知道你抽屉里藏着几页外区大单据？搬出来抵押也成，免得大家动粗。",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_N008"
+    },
+    {
+      "node_id": "R6_S03_N008",
+      "type": "dialogue",
+      "text": "把手松开。他这把骨头经不起你这么拽，真咳出血来，这笔烂账你找谁去讨？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N009"
+    },
+    {
+      "node_id": "R6_S03_N009",
+      "type": "dialogue",
+      "text": "呵，我还以为铺子里没人撑腰呢。黑面纱遮得倒严实，凯恩小姐，今天从哪个码头钻回来的？这老头欠南岸的债，轮不到你一个管账的女人插嘴。",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_N010"
+    },
+    {
+      "node_id": "R6_S03_N010",
+      "type": "dialogue",
+      "text": "凯恩小姐，您别管我，快走吧！这些人是南岸码头的饿狼，手里没讲过半句理！",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N011"
+    },
+    {
+      "node_id": "R6_S03_N011",
+      "type": "dialogue",
+      "text": "科尔，这铺子门口还挂着我舅舅留下的牌子，账本也在我手里。你张口就要前年冬天的老账，先把南岸签字盖火漆的借据拿出来给我看看，别拿一张白纸糊弄人。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N012"
+    },
+    {
+      "node_id": "R6_S03_N012",
+      "type": "action",
+      "text": "余光瞥见街对面雨棚底下站着一名深灰湿大衣便衣，帽檐低垂，冷眼盯着药铺。我没白厅靠山，也没黑道帮手，只能独自硬顶。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C1"
+    },
+    {
+      "node_id": "R6_S03_C1_A1",
+      "type": "action",
+      "text": "我掏出柜台铁盒里仅剩的几枚先令与硬币，拍在破木桌上，钱币滚到他煤黑泥靴边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C1_A2"
+    },
+    {
+      "node_id": "R6_S03_C1_A2",
+      "type": "dialogue",
+      "text": "七先令六便士，全在这儿了。前年那袋海盐早抵了一半，剩下的拿这些先令销账。你数清了，立刻带人离开这条街。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C1_A3"
+    },
+    {
+      "node_id": "R6_S03_C1_A3",
+      "type": "dialogue",
+      "text": "呵，凯恩小姐倒是痛快，宁可掏空家底也要护着个快断气的老东西。行，今天这钱我收下，至于够不够填平利息，过两日咱们再算。",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_C1_A4"
+    },
+    {
+      "node_id": "R6_S03_C1_A4",
+      "type": "dialogue",
+      "text": "小姐，那是下周进硼酸和棉花纱布的本钱啊！您全给了他们，我们明天拿什么进货开张？",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N013"
+    },
+    {
+      "node_id": "R6_S03_C1_B1",
+      "type": "dialogue",
+      "text": "科尔，你嗓门再拔高点，街对面雨棚底下那件深灰湿大衣就能把你们南岸帮的名单抄全了。他脚底下穿的是制式防滑钉靴，不像是来买止痛草的吧？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C1_B2"
+    },
+    {
+      "node_id": "R6_S03_C1_B2",
+      "type": "action",
+      "text": "科尔斜眼瞥向雨棚，煤黑泥皮靴退了半步，抓衣领的手也松了几分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_debt_boss",
+      "next_node_id": "R6_S03_C1_B3"
+    },
+    {
+      "node_id": "R6_S03_C1_B3",
+      "type": "dialogue",
+      "text": "少吓唬我！就算那是眼线，你敢替这破药铺报案？你抽屉里那本账页怕是比我鞋底子还脏！",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_C1_B4"
+    },
+    {
+      "node_id": "R6_S03_C1_B4",
+      "type": "dialogue",
+      "text": "我不怕他翻我的账页，就怕你在这儿闹出人命，把整个白教堂的哨子都招来。南岸码头那点走私糖蜜的买卖，可经不起他顺藤摸瓜。你要赌一把吗？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N013"
+    },
+    {
+      "node_id": "R6_S03_C1_C1",
+      "type": "action",
+      "text": "我装作打滑，撞翻门口那架廉价泻盐和粗醋瓶。绿玻璃砸满石砖，酸味和白粉扑了半条门廊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C1_C2"
+    },
+    {
+      "node_id": "R6_S03_C1_C2",
+      "type": "dialogue",
+      "text": "大家快来看看！南岸来的人白日闯进药铺砸架子了！老哈罗德快喘不上气了，哪位帮我喊巡警过来！",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C1_C3"
+    },
+    {
+      "node_id": "R6_S03_C1_C3",
+      "type": "dialogue",
+      "text": "好个狠心的丫头，你阴我！走，别让这群穷酸围着看热闹，玻璃渣子溅一脸，倒霉！",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_C1_C4"
+    },
+    {
+      "node_id": "R6_S03_C1_C4",
+      "type": "dialogue",
+      "text": "哎哟，我的粗醋瓶子……不过菜贩子都探头过来了，总算把那几个瘟神挤跑了！",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N013"
+    },
+    {
+      "node_id": "R6_S03_N013",
+      "type": "dialogue",
+      "text": "凯恩小姐，今天算你手硬。记着，白教堂风向变得快，别以为躲在这扇破门后面就能安稳过夜。我们走！",
+      "speaker_label": "科尔",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔",
+      "next_node_id": "R6_S03_N014"
+    },
+    {
+      "node_id": "R6_S03_N014",
+      "type": "action",
+      "text": "科尔带人退开前廊，沾着黑泥的皮靴大步踩过门槛石砖，拐进了斜对面的窄巷。街对面雨棚底下那件深灰湿大衣也悄声隐进了雾里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N015"
+    },
+    {
+      "node_id": "R6_S03_N015",
+      "type": "action",
+      "text": "我扶老哈罗德进屋插上门栓，拉下遮雨布帘。进了后屋，我摘下黑丝绒面纱女帽露出暗赤铜长发，黑羊皮长手套依然遮着右腕旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N016"
+    },
+    {
+      "node_id": "R6_S03_N016",
+      "type": "dialogue",
+      "text": "小姐，您快坐下喝口温水。咳咳，这帮南岸人平素只催码头货款，今天怎么一大早就直奔我这小铺子来了？还专问外区大单据！",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N017"
+    },
+    {
+      "node_id": "R6_S03_N017",
+      "type": "dialogue",
+      "text": "您别往心里去，多半是缺酒钱找软柿子捏。这几天风声紧，谁敲门您都别轻易拉开门栓，特别是问帕丁顿还是问外区进货单的，一律说不知道。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N018"
+    },
+    {
+      "node_id": "R6_S03_N018",
+      "type": "dialogue",
+      "text": "帕丁顿？我连西边马车站都没去过两回，哪儿认得什么诊所。哦，您是怕有人借着进货账来找麻烦？",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N019"
+    },
+    {
+      "node_id": "R6_S03_N019",
+      "type": "dialogue",
+      "text": "正是。您上楼歇着，拿热帕子敷敷胸口。门口那几道泥脚印和乱摊的账册我来收拾，柜台里的旧进货账，我也得先收进木匣子里。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N020"
+    },
+    {
+      "node_id": "R6_S03_N020",
+      "type": "dialogue",
+      "text": "那怎么行，让您拿抹布……哎，好吧，我这老腰实在弯不下去。热水壶就在炉子边，您回头洗洗手。",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N021"
+    },
+    {
+      "node_id": "R6_S03_N021",
+      "type": "action",
+      "text": "楼上没了动静。我独自拿干抹布擦净门廊和柜台边留下的黑泥脚印，又把摊乱的旧进货账拢整齐，黑羊皮手套上沾了一层薄灰。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N022"
+    },
+    {
+      "node_id": "R6_S03_N022",
+      "type": "thought",
+      "text": "铁盒里的先令凑不齐下周进硼酸和纱布的货钱，诊所那头的旧账又不敢挪回铺子。两头紧绷，今晚前我必须先把账册藏稳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N023"
+    },
+    {
+      "node_id": "R6_S03_N023",
+      "type": "narration",
+      "text": "门板底下轻响两声，一张叠成三角的硬纸角顺着门缝滑了进来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R6_S03_N024"
+    },
+    {
+      "node_id": "R6_S03_N024",
+      "type": "action",
+      "text": "我顺手把黑丝绒女帽重新扣回头上、垂下面纱遮住暗赤铜长发，这才拉开半截门栓掀开一条窄缝，门外站着个挎铁皮奶桶的送奶童，正缩着脖子张望街角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N025"
+    },
+    {
+      "node_id": "R6_S03_N025",
+      "type": "dialogue",
+      "text": "小姐，这纸角是西头诊所一位穿素色裙子的女医生托我早班顺路捎的。她多给了我两便士，让我送完西区这一趟就把纸角塞进白教堂挂绿木牌的药铺门缝。",
+      "speaker_label": "送奶童",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童",
+      "next_node_id": "R6_S03_N026"
+    },
+    {
+      "node_id": "R6_S03_N026",
+      "type": "dialogue",
+      "text": "一路上有人跟着你吗？马车站那边有人盘问你吗？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N027"
+    },
+    {
+      "node_id": "R6_S03_N027",
+      "type": "dialogue",
+      "text": "没人盘问。倒是有两个穿湿大衣的男人在马车站棚底下看时刻表，拿着本子记了半天。小姐，那位女大夫没让我等回信，要不我先走？",
+      "speaker_label": "送奶童",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童",
+      "next_node_id": "R6_S03_N028"
+    },
+    {
+      "node_id": "R6_S03_N028",
+      "type": "dialogue",
+      "text": "等我片刻，把纸角看完再走。奶桶提在手里，地上湿冷。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N029"
+    },
+    {
+      "node_id": "R6_S03_N029",
+      "type": "action",
+      "text": "纸角带着淡淡碘酒味，上面写着一味寻常退烧药名和一行极细的钢笔字：今晚十点前别回主街，左桌那两名湿大衣一早就在诊所斜对面转悠，你前脚刚走他们便分头追出门去了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N030"
+    },
+    {
+      "node_id": "R6_S03_N030",
+      "type": "thought",
+      "text": "是琼从西头捎来的信。连她都怕沾上字迹麻烦，看来外头那几双眼睛盯得比我想的还紧，这笔账今晚得算仔细了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C2"
+    },
+    {
+      "node_id": "R6_S03_C2_A1",
+      "type": "action",
+      "text": "我将纸角凑近墙角煤气灯火苗，钢笔字化作黑灰落进冷茶碟里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C2_A2"
+    },
+    {
+      "node_id": "R6_S03_C2_A2",
+      "type": "dialogue",
+      "text": "没什么要捎回去的。你快回东区巷子送奶吧，往后别再接这种捎纸的差事，两便士不值得惹麻烦。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C2_A3"
+    },
+    {
+      "node_id": "R6_S03_C2_A3",
+      "type": "dialogue",
+      "text": "哦，那行，小姐您多保重。我这就拐去后街，不在这主道上晃荡了。",
+      "speaker_label": "送奶童",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童",
+      "next_node_id": "R6_S03_C2_A4"
+    },
+    {
+      "node_id": "R6_S03_C2_A4",
+      "type": "thought",
+      "text": "琼的好意我收下了，东区的泥水绝不能溅回帕丁顿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N031"
+    },
+    {
+      "node_id": "R6_S03_C2_B1",
+      "type": "action",
+      "text": "我抓了一小把干薄荷叶折成糙黄纸包，没留字，顺门缝递出去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_C2_B2"
+    },
+    {
+      "node_id": "R6_S03_C2_B2",
+      "type": "dialogue",
+      "text": "回西头时顺道把这包薄荷叶搁在那位女大夫窗台，只说是老药铺赠她泡茶润嗓的，多余的字一个也别提。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C2_B3"
+    },
+    {
+      "node_id": "R6_S03_C2_B3",
+      "type": "dialogue",
+      "text": "放心吧小姐，干薄荷叶而已，谁瞧见也只当是抓错的茶叶包。我这就揣好走！",
+      "speaker_label": "送奶童",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童",
+      "next_node_id": "R6_S03_C2_B4"
+    },
+    {
+      "node_id": "R6_S03_C2_B4",
+      "type": "thought",
+      "text": "一包薄荷叶谁也挑不出错，琼却明白我还安稳站着。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N031"
+    },
+    {
+      "node_id": "R6_S03_C2_C1",
+      "type": "dialogue",
+      "text": "再问一句，马车站棚底下那两个湿大衣男人，记的是几点往白教堂开的班次？还是往南岸码头去的？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C2_C2"
+    },
+    {
+      "node_id": "R6_S03_C2_C2",
+      "type": "dialogue",
+      "text": "我瞄了一眼粉笔黑板，他们用铅笔圈了十一点和晚上九点半两趟，还问车夫今晚雾大不大，南岸渡口封不封。",
+      "speaker_label": "送奶童",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童",
+      "next_node_id": "R6_S03_C2_C3"
+    },
+    {
+      "node_id": "R6_S03_C2_C3",
+      "type": "dialogue",
+      "text": "我知道了，多谢你。快走吧，别在巷口回头。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_C2_C4"
+    },
+    {
+      "node_id": "R6_S03_C2_C4",
+      "type": "thought",
+      "text": "科尔偏在湿大衣摸来前堵门，今晚我得反绕南岸查清是谁牵绳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N031"
+    },
+    {
+      "node_id": "R6_S03_N031",
+      "type": "action",
+      "text": "送走孩子，我插回门栓，把沾灰的抹布丢进旧铁桶。挂钟敲了一声半，指针停在 10:30。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N032"
+    },
+    {
+      "node_id": "R6_S03_N032",
+      "type": "dialogue",
+      "text": "楼下门栓那边怎么有动静？凯恩小姐，是不是科尔那帮混账又折回来了？",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德",
+      "next_node_id": "R6_S03_N033"
+    },
+    {
+      "node_id": "R6_S03_N033",
+      "type": "dialogue",
+      "text": "不是，是送早奶的孩子跑错了门，刚在门缝外头碰响了木板。您安心躺着，街面上的动静我听得真切，就在下面看着铺子。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "next_node_id": "R6_S03_N034"
+    },
+    {
+      "node_id": "R6_S03_N034",
+      "type": "action",
+      "text": "我拉整黑丝绒面纱女帽，将涉帕丁顿旧账锁进暗格，门外铁箍车轮压过积水声正逼近隔着两扇门板的位置。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S03_N035"
+    },
+    {
+      "node_id": "R6_S03_N035",
+      "type": "action",
+      "text": "我吹灭柜台油灯，拉整黑羊皮长手套，扶住门栓盯着帘缝外停稳的黑影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "actor_id": "char_mc",
+      "next_node_id": "R6_S04_N001",
+      "end_type": "SCENE_END"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "R6_S03_C1",
+      "prompt": "债帮堵死前廊，街对面湿大衣冷眼旁观，你怎么破局？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A1",
+          "text": "当街掏出药铺仅剩的先令与硬币，硬压下旧账护住老哈罗德。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=PAID_CASH",
+            "stat:silver-1"
+          ],
+          "next_node_id": "R6_S03_C1_A1",
+          "source_text": "当街掏出药铺仅剩的先令与硬币，硬压下旧账护住老哈罗德。"
+        },
+        {
+          "choice_id": "A2",
+          "text": "拿街对面湿大衣便衣的眼线震慑科尔，逼他收手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=BLUFF_COP"
+          ],
+          "next_node_id": "R6_S03_C1_B1",
+          "source_text": "拿街对面湿大衣便衣的眼线震慑科尔，逼他收手。"
+        },
+        {
+          "choice_id": "A3",
+          "text": "故意砸翻门边一架廉价药瓶，搅起围观借乱挤走债帮。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=SMASH_BOTTLES"
+          ],
+          "next_node_id": "R6_S03_C1_C1",
+          "source_text": "故意砸翻门边一架廉价药瓶，搅起围观借乱挤走债帮。"
+        }
+      ]
+    },
+    {
+      "node_id": "R6_S03_C2",
+      "prompt": "握着带碘酒味的无署名纸角，送奶童就在门外，你决定：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A1",
+          "text": "立刻烧掉纸角，把风险拦在东区，绝不回信拖累琼。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=BURN_NOTE"
+          ],
+          "next_node_id": "R6_S03_C2_A1",
+          "source_text": "立刻烧掉纸角，把风险拦在东区，绝不回信拖累琼。"
+        },
+        {
+          "choice_id": "A2",
+          "text": "托送奶童带回一包寻常薄荷叶，给帕丁顿暗报平安。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=SEND_MINT"
+          ],
+          "next_node_id": "R6_S03_C2_B1",
+          "source_text": "托送奶童带回一包寻常薄荷叶，给帕丁顿暗报平安。"
+        },
+        {
+          "choice_id": "A3",
+          "text": "记下盯梢的马车班次，今晚反绕南岸摸清债帮幕后雇主。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=TRACK_SOUTH_BANK"
+          ],
+          "next_node_id": "R6_S03_C2_C1",
+          "source_text": "记下盯梢的马车班次，今晚反绕南岸摸清债帮幕后雇主。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "R6_S03_N001",
+      "type": "action",
+      "next_node_id": "R6_S03_N002",
+      "text": "09:30，我一早钻出帕丁顿诊所后院菜门，走东区马车站近道赶到白教堂，压低黑丝绒面纱女帽遮住暗赤铜长发，黑羊皮长手套遮紧右腕旧疤。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N002",
+      "type": "narration",
+      "next_node_id": "R6_S03_N003",
+      "text": "湿雾压着白教堂砖墙，车辙积着黑水。药铺前廊早有人影堵门，咳喘声隔着街口就传了出来。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R6_S03_N003",
+      "type": "thought",
+      "next_node_id": "R6_S03_N004",
+      "text": "早茶铺左桌那两名湿大衣分头走了，我得抢在他们前面藏起涉帕丁顿的旧账页。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N004",
+      "type": "action",
+      "next_node_id": "R6_S03_N005",
+      "text": "拐进街口，南岸旧债帮的科尔正带两名打手堵住药铺门口。沾着南岸煤黑泥的皮靴踩住账木板，一手揪着老哈罗德的衣领。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N005",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N006",
+      "text": "老头，前年冬天赊的两袋粗海盐，外加四罐止痛草浸膏，连本带利早该翻一倍了。今天别拿咳喘糊弄我，现钱放上柜台，还是我替你卸下两扇木门板？",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_N006",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N007",
+      "text": "科尔先生，咳，咳咳，前年那笔海盐早就折了半袋泻盐抵过数！那几罐止痛草也没拆封，全堆在里架上。求您宽限两日，等街坊结清药钱，我一分不少给您送去南岸！",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N007",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N008",
+      "text": "宽限两日？我手底下这两兄弟可等不了两天吃饭。白教堂谁不知道你抽屉里藏着几页外区大单据？搬出来抵押也成，免得大家动粗。",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_N008",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N009",
+      "text": "把手松开。他这把骨头经不起你这么拽，真咳出血来，这笔烂账你找谁去讨？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N009",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N010",
+      "text": "呵，我还以为铺子里没人撑腰呢。黑面纱遮得倒严实，凯恩小姐，今天从哪个码头钻回来的？这老头欠南岸的债，轮不到你一个管账的女人插嘴。",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_N010",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N011",
+      "text": "凯恩小姐，您别管我，快走吧！这些人是南岸码头的饿狼，手里没讲过半句理！",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N011",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N012",
+      "text": "科尔，这铺子门口还挂着我舅舅留下的牌子，账本也在我手里。你张口就要前年冬天的老账，先把南岸签字盖火漆的借据拿出来给我看看，别拿一张白纸糊弄人。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N012",
+      "type": "action",
+      "next_node_id": "R6_S03_C1",
+      "text": "余光瞥见街对面雨棚底下站着一名深灰湿大衣便衣，帽檐低垂，冷眼盯着药铺。我没白厅靠山，也没黑道帮手，只能独自硬顶。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C1",
+      "type": "choice",
+      "prompt": "债帮堵死前廊，街对面湿大衣冷眼旁观，你怎么破局？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A1",
+          "text": "当街掏出药铺仅剩的先令与硬币，硬压下旧账护住老哈罗德。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=PAID_CASH",
+            "stat:silver-1"
+          ],
+          "next_node_id": "R6_S03_C1_A1",
+          "source_text": "当街掏出药铺仅剩的先令与硬币，硬压下旧账护住老哈罗德。"
+        },
+        {
+          "choice_id": "A2",
+          "text": "拿街对面湿大衣便衣的眼线震慑科尔，逼他收手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=BLUFF_COP"
+          ],
+          "next_node_id": "R6_S03_C1_B1",
+          "source_text": "拿街对面湿大衣便衣的眼线震慑科尔，逼他收手。"
+        },
+        {
+          "choice_id": "A3",
+          "text": "故意砸翻门边一架廉价药瓶，搅起围观借乱挤走债帮。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C1=SMASH_BOTTLES"
+          ],
+          "next_node_id": "R6_S03_C1_C1",
+          "source_text": "故意砸翻门边一架廉价药瓶，搅起围观借乱挤走债帮。"
+        }
+      ]
+    },
+    {
+      "node_id": "R6_S03_C1_A1",
+      "type": "action",
+      "next_node_id": "R6_S03_C1_A2",
+      "text": "我掏出柜台铁盒里仅剩的几枚先令与硬币，拍在破木桌上，钱币滚到他煤黑泥靴边。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_A3",
+      "text": "七先令六便士，全在这儿了。前年那袋海盐早抵了一半，剩下的拿这些先令销账。你数清了，立刻带人离开这条街。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_A4",
+      "text": "呵，凯恩小姐倒是痛快，宁可掏空家底也要护着个快断气的老东西。行，今天这钱我收下，至于够不够填平利息，过两日咱们再算。",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N013",
+      "text": "小姐，那是下周进硼酸和棉花纱布的本钱啊！您全给了他们，我们明天拿什么进货开张？",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_B2",
+      "text": "科尔，你嗓门再拔高点，街对面雨棚底下那件深灰湿大衣就能把你们南岸帮的名单抄全了。他脚底下穿的是制式防滑钉靴，不像是来买止痛草的吧？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C1_B2",
+      "type": "action",
+      "next_node_id": "R6_S03_C1_B3",
+      "text": "科尔斜眼瞥向雨棚，煤黑泥皮靴退了半步，抓衣领的手也松了几分。",
+      "speaker_label": null,
+      "actor_id": "char_debt_boss"
+    },
+    {
+      "node_id": "R6_S03_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_B4",
+      "text": "少吓唬我！就算那是眼线，你敢替这破药铺报案？你抽屉里那本账页怕是比我鞋底子还脏！",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N013",
+      "text": "我不怕他翻我的账页，就怕你在这儿闹出人命，把整个白教堂的哨子都招来。南岸码头那点走私糖蜜的买卖，可经不起他顺藤摸瓜。你要赌一把吗？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C1_C1",
+      "type": "action",
+      "next_node_id": "R6_S03_C1_C2",
+      "text": "我装作打滑，撞翻门口那架廉价泻盐和粗醋瓶。绿玻璃砸满石砖，酸味和白粉扑了半条门廊。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_C3",
+      "text": "大家快来看看！南岸来的人白日闯进药铺砸架子了！老哈罗德快喘不上气了，哪位帮我喊巡警过来！",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C1_C4",
+      "text": "好个狠心的丫头，你阴我！走，别让这群穷酸围着看热闹，玻璃渣子溅一脸，倒霉！",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N013",
+      "text": "哎哟，我的粗醋瓶子……不过菜贩子都探头过来了，总算把那几个瘟神挤跑了！",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N013",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N014",
+      "text": "凯恩小姐，今天算你手硬。记着，白教堂风向变得快，别以为躲在这扇破门后面就能安稳过夜。我们走！",
+      "speaker_label": "科尔",
+      "speaker_id": "char_debt_boss",
+      "speaker": "科尔"
+    },
+    {
+      "node_id": "R6_S03_N014",
+      "type": "action",
+      "next_node_id": "R6_S03_N015",
+      "text": "科尔带人退开前廊，沾着黑泥的皮靴大步踩过门槛石砖，拐进了斜对面的窄巷。街对面雨棚底下那件深灰湿大衣也悄声隐进了雾里。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N015",
+      "type": "action",
+      "next_node_id": "R6_S03_N016",
+      "text": "我扶老哈罗德进屋插上门栓，拉下遮雨布帘。进了后屋，我摘下黑丝绒面纱女帽露出暗赤铜长发，黑羊皮长手套依然遮着右腕旧疤。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N016",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N017",
+      "text": "小姐，您快坐下喝口温水。咳咳，这帮南岸人平素只催码头货款，今天怎么一大早就直奔我这小铺子来了？还专问外区大单据！",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N017",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N018",
+      "text": "您别往心里去，多半是缺酒钱找软柿子捏。这几天风声紧，谁敲门您都别轻易拉开门栓，特别是问帕丁顿还是问外区进货单的，一律说不知道。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N018",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N019",
+      "text": "帕丁顿？我连西边马车站都没去过两回，哪儿认得什么诊所。哦，您是怕有人借着进货账来找麻烦？",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N019",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N020",
+      "text": "正是。您上楼歇着，拿热帕子敷敷胸口。门口那几道泥脚印和乱摊的账册我来收拾，柜台里的旧进货账，我也得先收进木匣子里。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N020",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N021",
+      "text": "那怎么行，让您拿抹布……哎，好吧，我这老腰实在弯不下去。热水壶就在炉子边，您回头洗洗手。",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N021",
+      "type": "action",
+      "next_node_id": "R6_S03_N022",
+      "text": "楼上没了动静。我独自拿干抹布擦净门廊和柜台边留下的黑泥脚印，又把摊乱的旧进货账拢整齐，黑羊皮手套上沾了一层薄灰。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N022",
+      "type": "thought",
+      "next_node_id": "R6_S03_N023",
+      "text": "铁盒里的先令凑不齐下周进硼酸和纱布的货钱，诊所那头的旧账又不敢挪回铺子。两头紧绷，今晚前我必须先把账册藏稳。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N023",
+      "type": "narration",
+      "next_node_id": "R6_S03_N024",
+      "text": "门板底下轻响两声，一张叠成三角的硬纸角顺着门缝滑了进来。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R6_S03_N024",
+      "type": "action",
+      "next_node_id": "R6_S03_N025",
+      "text": "我顺手把黑丝绒女帽重新扣回头上、垂下面纱遮住暗赤铜长发，这才拉开半截门栓掀开一条窄缝，门外站着个挎铁皮奶桶的送奶童，正缩着脖子张望街角。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N025",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N026",
+      "text": "小姐，这纸角是西头诊所一位穿素色裙子的女医生托我早班顺路捎的。她多给了我两便士，让我送完西区这一趟就把纸角塞进白教堂挂绿木牌的药铺门缝。",
+      "speaker_label": "送奶童",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童"
+    },
+    {
+      "node_id": "R6_S03_N026",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N027",
+      "text": "一路上有人跟着你吗？马车站那边有人盘问你吗？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N027",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N028",
+      "text": "没人盘问。倒是有两个穿湿大衣的男人在马车站棚底下看时刻表，拿着本子记了半天。小姐，那位女大夫没让我等回信，要不我先走？",
+      "speaker_label": "送奶童",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童"
+    },
+    {
+      "node_id": "R6_S03_N028",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N029",
+      "text": "等我片刻，把纸角看完再走。奶桶提在手里，地上湿冷。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N029",
+      "type": "action",
+      "next_node_id": "R6_S03_N030",
+      "text": "纸角带着淡淡碘酒味，上面写着一味寻常退烧药名和一行极细的钢笔字：今晚十点前别回主街，左桌那两名湿大衣一早就在诊所斜对面转悠，你前脚刚走他们便分头追出门去了。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N030",
+      "type": "thought",
+      "next_node_id": "R6_S03_C2",
+      "text": "是琼从西头捎来的信。连她都怕沾上字迹麻烦，看来外头那几双眼睛盯得比我想的还紧，这笔账今晚得算仔细了。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C2",
+      "type": "choice",
+      "prompt": "握着带碘酒味的无署名纸角，送奶童就在门外，你决定：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A1",
+          "text": "立刻烧掉纸角，把风险拦在东区，绝不回信拖累琼。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=BURN_NOTE"
+          ],
+          "next_node_id": "R6_S03_C2_A1",
+          "source_text": "立刻烧掉纸角，把风险拦在东区，绝不回信拖累琼。"
+        },
+        {
+          "choice_id": "A2",
+          "text": "托送奶童带回一包寻常薄荷叶，给帕丁顿暗报平安。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=SEND_MINT"
+          ],
+          "next_node_id": "R6_S03_C2_B1",
+          "source_text": "托送奶童带回一包寻常薄荷叶，给帕丁顿暗报平安。"
+        },
+        {
+          "choice_id": "A3",
+          "text": "记下盯梢的马车班次，今晚反绕南岸摸清债帮幕后雇主。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            "flag:R6_S03_C2=TRACK_SOUTH_BANK"
+          ],
+          "next_node_id": "R6_S03_C2_C1",
+          "source_text": "记下盯梢的马车班次，今晚反绕南岸摸清债帮幕后雇主。"
+        }
+      ]
+    },
+    {
+      "node_id": "R6_S03_C2_A1",
+      "type": "action",
+      "next_node_id": "R6_S03_C2_A2",
+      "text": "我将纸角凑近墙角煤气灯火苗，钢笔字化作黑灰落进冷茶碟里。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_A3",
+      "text": "没什么要捎回去的。你快回东区巷子送奶吧，往后别再接这种捎纸的差事，两便士不值得惹麻烦。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_A4",
+      "text": "哦，那行，小姐您多保重。我这就拐去后街，不在这主道上晃荡了。",
+      "speaker_label": "送奶童",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童"
+    },
+    {
+      "node_id": "R6_S03_C2_A4",
+      "type": "thought",
+      "next_node_id": "R6_S03_N031",
+      "text": "琼的好意我收下了，东区的泥水绝不能溅回帕丁顿。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C2_B1",
+      "type": "action",
+      "next_node_id": "R6_S03_C2_B2",
+      "text": "我抓了一小把干薄荷叶折成糙黄纸包，没留字，顺门缝递出去。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_B3",
+      "text": "回西头时顺道把这包薄荷叶搁在那位女大夫窗台，只说是老药铺赠她泡茶润嗓的，多余的字一个也别提。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_B4",
+      "text": "放心吧小姐，干薄荷叶而已，谁瞧见也只当是抓错的茶叶包。我这就揣好走！",
+      "speaker_label": "送奶童",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童"
+    },
+    {
+      "node_id": "R6_S03_C2_B4",
+      "type": "thought",
+      "next_node_id": "R6_S03_N031",
+      "text": "一包薄荷叶谁也挑不出错，琼却明白我还安稳站着。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_C2",
+      "text": "再问一句，马车站棚底下那两个湿大衣男人，记的是几点往白教堂开的班次？还是往南岸码头去的？",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_C3",
+      "text": "我瞄了一眼粉笔黑板，他们用铅笔圈了十一点和晚上九点半两趟，还问车夫今晚雾大不大，南岸渡口封不封。",
+      "speaker_label": "送奶童",
+      "speaker_id": "char_milkboy",
+      "speaker": "送奶童"
+    },
+    {
+      "node_id": "R6_S03_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_C2_C4",
+      "text": "我知道了，多谢你。快走吧，别在巷口回头。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_C2_C4",
+      "type": "thought",
+      "next_node_id": "R6_S03_N031",
+      "text": "科尔偏在湿大衣摸来前堵门，今晚我得反绕南岸查清是谁牵绳。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N031",
+      "type": "action",
+      "next_node_id": "R6_S03_N032",
+      "text": "送走孩子，我插回门栓，把沾灰的抹布丢进旧铁桶。挂钟敲了一声半，指针停在 10:30。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N032",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N033",
+      "text": "楼下门栓那边怎么有动静？凯恩小姐，是不是科尔那帮混账又折回来了？",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_harold",
+      "speaker": "老哈罗德"
+    },
+    {
+      "node_id": "R6_S03_N033",
+      "type": "dialogue",
+      "next_node_id": "R6_S03_N034",
+      "text": "不是，是送早奶的孩子跑错了门，刚在门缝外头碰响了木板。您安心躺着，街面上的动静我听得真切，就在下面看着铺子。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩"
+    },
+    {
+      "node_id": "R6_S03_N034",
+      "type": "action",
+      "next_node_id": "R6_S03_N035",
+      "text": "我拉整黑丝绒面纱女帽，将涉帕丁顿旧账锁进暗格，门外铁箍车轮压过积水声正逼近隔着两扇门板的位置。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    },
+    {
+      "node_id": "R6_S03_N035",
+      "type": "action",
+      "next_node_id": "R6_S04_N001",
+      "end_type": "SCENE_END",
+      "text": "我吹灭柜台油灯，拉整黑羊皮长手套，扶住门栓盯着帘缝外停稳的黑影。",
+      "speaker_label": null,
+      "actor_id": "char_mc"
+    }
+  ],
+  "entry_node_source": "first_node"
+}

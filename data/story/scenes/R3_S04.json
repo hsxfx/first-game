@@ -1,0 +1,1366 @@
+{
+  "scene_id": "R3_S04",
+  "title": "东印度外泊位的潮汐磅单：夹缝里的第二道铁闸",
+  "volume_id": null,
+  "status": null,
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": null,
+  "entry_node_id": "R3_S04_N001",
+  "next_scene_id": null,
+  "ending_anchor": null,
+  "location_id": null,
+  "meta": {
+    "time": "1882-05-10 10:30-11:30",
+    "location": "东印度码头外街货棚区、外泊位石堤与海关旧磅房",
+    "location_id": null,
+    "bg_asset_id": null,
+    "cast": null,
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": null
+  },
+  "tooltips": [
+    {
+      "glossary_id": "gray_sparrow_brig",
+      "term": "灰雀号（多佛双桅商船）",
+      "unlock_node_id": "R3_S04_N016",
+      "status": "unlocked",
+      "protagonist_note": "船头新漆“灰雀号”，底漆仍留多佛短驳船残码。名义运送工业灰泥，天亮前先卸下四只包铅铁箍木箱锁入三号湿货棚，舱底仍压着同批未卸重箱。"
+    },
+    {
+      "glossary_id": "wet_cargo_shed_3",
+      "term": "第三号湿货棚",
+      "unlock_node_id": "R3_S04_N012",
+      "status": "unlocked",
+      "protagonist_note": "位于东印度码头外泊位石堤尽头，贴近退潮铁环与灰雀号右舷，是白厅旧司夜间转驳前的临时藏箱点。"
+    },
+    {
+      "glossary_id": "eh_special_permit",
+      "term": "特许免检便签",
+      "unlock_node_id": "R3_S04_N014",
+      "status": "unlocked",
+      "protagonist_note": "挂白厅内务部旧司名义放行的免检凭证，允许高密度箱货绕开港务常规开箱复核。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "R3_S04_N001",
+      "type": "narration",
+      "text": "上午十点半，出租马车刹在了东印度码头的外街货棚区，车轮压过煤泥溅湿了木栈板。风里裹着咸腥的河雾与生铁锈味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N002"
+    },
+    {
+      "node_id": "R3_S04_N002",
+      "type": "action",
+      "text": "我付清了车资，压紧黑丝绒面纱女帽的边缘，确认暗赤铜长发没漏出半缕。黑羊皮长手套隔着外套暗袋，抵住了三号暗库的黄铜通行牌和那张折好的泊位便条。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N003"
+    },
+    {
+      "node_id": "R3_S04_N003",
+      "type": "thought",
+      "text": "离五月十二日清晨六点的限期，只剩四十三个半钟头了。得先核实外泊位那艘多佛双桅船的真伪，再套出他们几时动箱子。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N004"
+    },
+    {
+      "node_id": "R3_S04_N004",
+      "type": "action",
+      "text": "外泊位石堤斜伸进了深水区，雾隙里果然泊着艘双桅商船，船舷的漆号改涂过半截，挂着褪色的灰泥卸货旗。吃水线却沉得贴近淤泥，舷梯收了一半。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N005"
+    },
+    {
+      "node_id": "R3_S04_N005",
+      "type": "action",
+      "text": "石堤北口铁栅边靠着个穿油布短褂的男人，帽檐压得很低，旧军靴踩得笔直，左耳廓缺了一小块，拇指慢吞吞地弹着烟灰。我收回目光，径直推开了海关旧磅房的油漆木门。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N006"
+    },
+    {
+      "node_id": "R3_S04_N006",
+      "type": "dialogue",
+      "text": "停步，太太。磅房后头正在校铁秤，不接待闲客。您要是找丝绸船或者茶栈，往内港的二号门走，别踩脏了湿磅台。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N007"
+    },
+    {
+      "node_id": "R3_S04_N007",
+      "type": "dialogue",
+      "text": "我不找丝绸，布里格斯先生。昨夜十一点靠在外泊位的那艘多佛双桅船，申报货名写的可是“工业灰泥”，麻烦您帮我查查过磅的吨数。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N008"
+    },
+    {
+      "node_id": "R3_S04_N008",
+      "type": "dialogue",
+      "text": "您怎么知道我姓布里格斯？……算了，墙上的木牌写着呢。可这单子归港务署管，外人问起来，我半个字也不能漏。您还是请回吧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N009"
+    },
+    {
+      "node_id": "R3_S04_N009",
+      "type": "dialogue",
+      "text": "北岸报关行刚核完了底账，吃水线跟灰泥吨位差了一大截。港务署午后真要追究潮汐延误的罚金，挨扣工钱的可不是船东，是值夜签单的磅秤手。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N010"
+    },
+    {
+      "node_id": "R3_S04_N010",
+      "type": "dialogue",
+      "text": "嘿，北岸那帮写字楼的先生们倒真会推卸干系！昨夜船确实靠了，可压根一袋灰泥也没卸下来。我这本子只过了一张空秤复核单，您说冤不冤？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N011"
+    },
+    {
+      "node_id": "R3_S04_N011",
+      "type": "dialogue",
+      "text": "一袋没卸，船身还压得那么沉？布里格斯先生，您的铁秤兴许没撒谎，谎话全写在别处。真正落进货棚的到底是什么？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N012"
+    },
+    {
+      "node_id": "R3_S04_N012",
+      "type": "dialogue",
+      "text": "嘘，声音放轻些。天亮前，副手带着四个壮汉先卸下了四只外封铁箍木箱，死沉死沉的，压得吊钩缆绳直响，先锁进了外堤尽头的第三号湿货棚；船舱底下怕是还压着同批没起吊的重箱。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N012B"
+    },
+    {
+      "node_id": "R3_S04_N012B",
+      "type": "dialogue",
+      "text": "四只箱子就能把吃水压低两尺？里面多半塞满了铅锭或别的铁家伙。搬箱子的工头可认得那些货主的脸？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N012C"
+    },
+    {
+      "node_id": "R3_S04_N012C",
+      "type": "dialogue",
+      "text": "哪能瞧真切呀。雾重得连灯笼都昏黄，那几位全穿着高领长呢大衣，只让伙计们闷头干活，给的工钱倒是平日的三倍。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N013"
+    },
+    {
+      "node_id": "R3_S04_N013",
+      "type": "dialogue",
+      "text": "免检？港务署的人昨夜闭着眼签的放行条？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N014"
+    },
+    {
+      "node_id": "R3_S04_N014",
+      "type": "dialogue",
+      "text": "哪敢呀。纸条上盖着白厅内务部旧司的印鉴，写着“特许免检”。天亮前又有人来改过蒸汽吊机的派工单，把原本下午两点的试吊挪到了入夜退潮后。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N015"
+    },
+    {
+      "node_id": "R3_S04_N015",
+      "type": "dialogue",
+      "text": "那艘船叫什么名号？改期前的旧货单副本，现下还压在您的抽屉里吗？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N016"
+    },
+    {
+      "node_id": "R3_S04_N016",
+      "type": "dialogue",
+      "text": "船头新刷了“灰雀号”三个字，可旧漆底子透着个多佛短驳船的残码。副页就在我手边的账簿夹层里……不好，外头石堤上有人来了！",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N017"
+    },
+    {
+      "node_id": "R3_S04_N017",
+      "type": "action",
+      "text": "磅房玻璃窗外掠过一片深灰呢大衣的下摆，来人腋下夹着系了深靛蓝缎带的公文袋。北口铁栅边那个军伍站姿、左耳缺口的油布短褂男人也掐灭雪茄，斜斜地朝磅房门口挪了两步。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N018"
+    },
+    {
+      "node_id": "R3_S04_N018",
+      "type": "thought",
+      "text": "前门多半是白厅另一拨巡港文书官，外头那个站姿跟鞋跟擦油的做派，像极了退伍兵替某位上校盯梢。磅单副页就在眼前，得在他们合围之前先抢一步。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C1"
+    },
+    {
+      "node_id": "R3_S04_C1_A1",
+      "type": "action",
+      "text": "我抽出三号暗库的黄铜通行牌，轻敲在账簿夹层旁，指尖顺势抽走了那页折角的磅单副页。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C1_A2"
+    },
+    {
+      "node_id": "R3_S04_C1_A2",
+      "type": "dialogue",
+      "text": "怕丢饭碗，就把今晚吊机的改期钟点报实。帕尔默街讨厌听含糊话，这张副页我先借去对账。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_A3"
+    },
+    {
+      "node_id": "R3_S04_C1_A3",
+      "type": "dialogue",
+      "text": "三号……您手脚利索点，快藏进袖袋！改期条上写着今晚九点前后退潮起吊，四只铅箍木箱的编号都在副页背面，我可什么都没瞧见。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_C1_A3B"
+    },
+    {
+      "node_id": "R3_S04_C1_A3B",
+      "type": "dialogue",
+      "text": "懂规矩就省心。把册子合上吧，等外头那位进门，咱们彼此不识。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_A4"
+    },
+    {
+      "node_id": "R3_S04_C1_A4",
+      "type": "thought",
+      "text": "副页到手了，吨位差和箱号全实了。可方才黄铜牌的反光擦过玻璃窗，外头那个退伍兵多半已经盯紧了我。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N019"
+    },
+    {
+      "node_id": "R3_S04_C1_B1",
+      "type": "action",
+      "text": "我把黄铜牌按死在暗袋里，指尖滑出半镑银币，悄无声息地压到账簿折角下。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C1_B2"
+    },
+    {
+      "node_id": "R3_S04_C1_B2",
+      "type": "dialogue",
+      "text": "先生辛苦，买包好烟丝驱驱河雾。副页您锁回铁匣，只告诉我那船是不是真装的灰泥，货主是谁。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_B3"
+    },
+    {
+      "node_id": "R3_S04_C1_B3",
+      "type": "dialogue",
+      "text": "太太懂规矩。水手刚漏过口风，船底压舱水早就抽干了，全靠舱底还压着的那批同款铁箍重箱撑住吃水。货主不是多佛灰泥商，是白厅旧司借壳雇的私船。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_C1_B3B"
+    },
+    {
+      "node_id": "R3_S04_C1_B3B",
+      "type": "dialogue",
+      "text": "行，话说到这就够了。银币收好，我站到煤堆那边避避风头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_B4"
+    },
+    {
+      "node_id": "R3_S04_C1_B4",
+      "type": "thought",
+      "text": "牌子没露，可半镑银币打了水漂，箱子编号也没摸到手。先贴着煤堆退半步，听听外头来人怎么说。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N019"
+    },
+    {
+      "node_id": "R3_S04_C1_C1",
+      "type": "action",
+      "text": "我扯过一张空白的潮汐油纸和半截铅笔，推开磅房后侧小门，沿着货棚阴影贴近了北口铁栅。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C1_C2"
+    },
+    {
+      "node_id": "R3_S04_C1_C2",
+      "type": "dialogue",
+      "text": "烟灰快落鞋面上了。北边那位还没发话呢，阁下背后那位上校就这么急着替旧司看大门？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_C3"
+    },
+    {
+      "node_id": "R3_S04_C1_C3",
+      "type": "dialogue",
+      "text": "戴黑面纱的小丫头，嘴倒是够滑。上校没交代跟女人废话。我们盯北闸口，防旧司把箱子提前拉走。今晚几时起吊，我这儿也还没准信。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_moran_lookout",
+      "next_node_id": "R3_S04_C1_C4"
+    },
+    {
+      "node_id": "R3_S04_C1_C4",
+      "type": "dialogue",
+      "text": "少往湿货棚凑。再迈半步，别怪我不讲体面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_moran_lookout",
+      "next_node_id": "R3_S04_C1_C4B"
+    },
+    {
+      "node_id": "R3_S04_C1_C4B",
+      "type": "dialogue",
+      "text": "放心，我还不爱沾湿泥呢。劳驾替我向莫兰上校问声好，今晚风大，叫他别蹲太近。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C1_C5"
+    },
+    {
+      "node_id": "R3_S04_C1_C5",
+      "type": "thought",
+      "text": "他那边也没拿到确切的起吊钟点，只死堵着北闸口。代价是我这身面纱与身量，彻底进了他眼睛。趁着皮尔森踏上石堤的空当，我贴着棚影迅速闪回了磅房后门内侧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N019"
+    },
+    {
+      "node_id": "R3_S04_N019",
+      "type": "action",
+      "text": "磅房木门被重重地推开，铁铃震颤未绝。系深靛蓝缎带的巡港文书官皮尔森跨进了门槛，皮靴沾满湿泥，手里抖着一份加急封栈令。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N020"
+    },
+    {
+      "node_id": "R3_S04_N020",
+      "type": "dialogue",
+      "text": "布里格斯！电报局刚转来了内务部旧司的加急条子，东印度外泊位今日午后提前封栈。第三号湿货棚的钥匙呢？立刻交出来核对封蜡！",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_N021"
+    },
+    {
+      "node_id": "R3_S04_N021",
+      "type": "dialogue",
+      "text": "皮尔森先生，钥匙昨夜就让旧司的副手锁走了，我这儿只有空秤簿子。派工单半夜改过一回，您要是查漏，得找上头批条的人问哪。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N021B"
+    },
+    {
+      "node_id": "R3_S04_N021B",
+      "type": "dialogue",
+      "text": "那副手叫什么名字？连夜改了蒸汽吊机的工时，连个备案字条都没留在巡港司！",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_N021C"
+    },
+    {
+      "node_id": "R3_S04_N021C",
+      "type": "dialogue",
+      "text": "帽檐压得低，只亮了一枚旧司秘档处的火漆印。我一个看秤的哪敢拦他问姓氏呀。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_weighmaster",
+      "next_node_id": "R3_S04_N022"
+    },
+    {
+      "node_id": "R3_S04_N022",
+      "type": "dialogue",
+      "text": "胡闹！半夜改单也不知会巡港司，真叫北边那间暗库抓着了把柄，背处分的可是我。站旁边那位太太，您又是哪家商行的？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_N023"
+    },
+    {
+      "node_id": "R3_S04_N023",
+      "type": "dialogue",
+      "text": "别紧张，皮尔森先生。我不过是替人核一笔灰泥损耗账。刚才在北口铁栅边瞧见个硬茬，眼神直往您公文袋上瞟，倒像是北边那位先一步派来验货的。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N024"
+    },
+    {
+      "node_id": "R3_S04_N024",
+      "type": "dialogue",
+      "text": "帕尔默街的人这么快就摸到东堤了？他们手未免伸得太长！……咳，我说失言了。这位太太，外泊位今日属内务部公务封锁，您最好立刻离场。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_N024B"
+    },
+    {
+      "node_id": "R3_S04_N024B",
+      "type": "dialogue",
+      "text": "赶我走倒是容易。可要是连您自己都不晓得那几只箱子几时转驳，万一撞上北边午后的复查，这份封栈令怕是要白签了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N024C"
+    },
+    {
+      "node_id": "R3_S04_N024C",
+      "type": "dialogue",
+      "text": "太太这话说得倒轻巧，北岸那位先生早上刚封了报关行旧簿，转身又来压东堤。两头催着办，倒好像就我巡港司该替人顶罪似的！",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_N024D"
+    },
+    {
+      "node_id": "R3_S04_N024D",
+      "type": "dialogue",
+      "text": "那可怨不得我呀。谁让您手里攥着封栈令呢，我不过想替您顺一顺今夜的钟点，省得两拨人半夜撞一块儿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N025"
+    },
+    {
+      "node_id": "R3_S04_N025",
+      "type": "action",
+      "text": "窗外石堤铁柱旁，北口那个退伍兵冷冷地抬起下巴，朝磅房内扫来一眼。皮尔森捏紧了靛蓝缎带公文袋，额角渗出一层细汗。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N026"
+    },
+    {
+      "node_id": "R3_S04_N026",
+      "type": "thought",
+      "text": "白厅两派互相提防到了连半夜改单都瞒着彼此的地步。趁皮尔森方寸微乱，现在正是把装卸时间窗逼出来的空档。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C2"
+    },
+    {
+      "node_id": "R3_S04_C2_A1",
+      "type": "dialogue",
+      "text": "离场之前，皮尔森先生最好算清一笔账。午后底单送到帕尔默街案头时，他们可不管谁半夜改的派工单。今晚几时开闸放拖船，报个实话，我替您少写一行“蓄意隐匿”。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C2_A2"
+    },
+    {
+      "node_id": "R3_S04_C2_A2",
+      "type": "dialogue",
+      "text": "您果真替北边那位办事？……也罢，白厅内部程序本就该互通。八点半东侧小闸放拖船入泊，九点一刻前完成吊装，十点整必须离泊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_C2_A3"
+    },
+    {
+      "node_id": "R3_S04_C2_A3",
+      "type": "dialogue",
+      "text": "话我已经说到这份上，请留个姓名备查。我午后必须急报旧司的上司，免得出了岔子算在我头上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_C2_A3B"
+    },
+    {
+      "node_id": "R3_S04_C2_A3B",
+      "type": "dialogue",
+      "text": "姓名免了，皮尔森先生。您只管按程序报上去，记得写清楚是谁半夜改的条子就行。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C2_A4"
+    },
+    {
+      "node_id": "R3_S04_C2_A4",
+      "type": "thought",
+      "text": "八点半开闸、九点一刻前吊完，准点全套出来了。代价是他肯定会往旧司急报，入夜之前这片堤岸只会更烫手。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N027"
+    },
+    {
+      "node_id": "R3_S04_C2_B1",
+      "type": "dialogue",
+      "text": "先生真要赶人，不如先赶外头那位。北口铁栅边那男人刚往湿货棚瞄了三回，鞋底沾的是海军退伍的皮靴油，可不像等灰泥的力夫。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C2_B2"
+    },
+    {
+      "node_id": "R3_S04_C2_B2",
+      "type": "dialogue",
+      "text": "果然是外派的暗探！布里格斯，随我叫两位港警去北口盘查！太太，您趁早从侧道离开。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_C2_B3"
+    },
+    {
+      "node_id": "R3_S04_C2_B3",
+      "type": "action",
+      "text": "皮尔森带人急匆匆地冲向北口铁栅，远处立刻传来那退伍兵冷硬的喝斥与铁栅拍响。我压低面纱贴着棚墙疾步绕到外堤尽头，记下了第三号湿货棚的双扣黄铜挂锁与灰雀号半垂的右舷梯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_C2_B3B"
+    },
+    {
+      "node_id": "R3_S04_C2_B3B",
+      "type": "dialogue",
+      "text": "黑面纱的丫头，少在堤上耍滑头。这笔账上校会记住的。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_moran_lookout",
+      "next_node_id": "R3_S04_C2_B4"
+    },
+    {
+      "node_id": "R3_S04_C2_B4",
+      "type": "thought",
+      "text": "锁型与登船口全摸清了，可惜没撬出精确的开闸分钟数。而且北口那汉子这一眼，算是把我记死在了名册上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N027"
+    },
+    {
+      "node_id": "R3_S04_C2_C1",
+      "type": "dialogue",
+      "text": "先生，别光顾着封条。那艘双桅船吃水深得反常，箱子要是沉在浅滩或撞坏了驳船，上头的免检副署躲得干干净净，签封栈令的巡港文书可逃不掉失职。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C2_C2"
+    },
+    {
+      "node_id": "R3_S04_C2_C2",
+      "type": "dialogue",
+      "text": "您提醒得是……可免检条子挂的是旧司秘档处‘E.H.’副署，我哪敢拦？今晚八点四十分潮水回稳时，巡港艇得绕行外堤灯标避礁，约莫有二十分钟空当。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_C2_C3"
+    },
+    {
+      "node_id": "R3_S04_C2_C3",
+      "type": "dialogue",
+      "text": "既然您点破了吃水风险，劳驾在这张空白回执上留个商行代号，好让我日后向上头交差。顺便我再让工头去给湿货棚加道明锁。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_port_clerk",
+      "next_node_id": "R3_S04_C2_C3B"
+    },
+    {
+      "node_id": "R3_S04_C2_C3B",
+      "type": "dialogue",
+      "text": "行，我替您签个‘诺斯灰泥行’。至于加锁的事，随您的便，只要别把箱子闷坏了就行。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_C2_C4"
+    },
+    {
+      "node_id": "R3_S04_C2_C4",
+      "type": "thought",
+      "text": "‘E.H.’副署加上八点四十分的二十分钟盲区，足够摸上去掀箱盖了。只是明锁一加，今晚得带上撬锁的家什。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N027"
+    },
+    {
+      "node_id": "R3_S04_N027",
+      "type": "narration",
+      "text": "码头钟楼敲响了十一点半。潮水正沿石堤石阶往下退，露出沾满了黑泥的系缆铁环。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N028"
+    },
+    {
+      "node_id": "R3_S04_N028",
+      "type": "action",
+      "text": "灰雀号的主桅顶悄悄升起了一面无字的暗灰小旗，在湿风里拉得笔直。那是招呼外河拖船准备靠泊的潮信。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": "R3_S04_N029"
+    },
+    {
+      "node_id": "R3_S04_N029",
+      "type": "dialogue",
+      "text": "两拨人都盯着同一批箱子。赶在拖船入泊前，先回内街备齐夜里登船的家什。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": "char_mc",
+      "next_node_id": "R3_S04_N030"
+    },
+    {
+      "node_id": "R3_S04_N030",
+      "type": "action",
+      "text": "我扫了一眼湿货棚的灰顶和暗灰小旗，压稳帽檐，转身步入外街煤烟缭绕的马车候客点，抬手截下了一辆驶往西区的双轮出租马车。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "R3_S04_C1",
+      "prompt": "异派巡港文书官踏上了石堤，莫兰暗桩逼近门口，我该怎么抢下磅单去向？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A",
+          "text": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_BRASS_COPY",
+            "moran_alert": 1,
+            "clue_cargo_manifest": "full_copy"
+          },
+          "next_node_id": "R3_S04_C1_A1",
+          "label": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。",
+          "source_text": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。"
+        },
+        {
+          "choice_id": "B",
+          "text": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_BRIBE_LOW",
+            "cash_delta": -0.5,
+            "clue_cargo_manifest": "oral_ballast"
+          },
+          "next_node_id": "R3_S04_C1_B1",
+          "label": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。",
+          "source_text": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。"
+        },
+        {
+          "choice_id": "C",
+          "text": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_PROBE_JAKE",
+            "moran_alert": 2,
+            "clue_moran_blindspot": true
+          },
+          "next_node_id": "R3_S04_C1_C1",
+          "label": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。",
+          "source_text": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。"
+        }
+      ],
+      "choice_group": "R3_S04_C1"
+    },
+    {
+      "node_id": "R3_S04_C2",
+      "prompt": "皮尔森急着封栈又忌惮北边那位，北口那汉子还在棚外盯着，我该如何撬出装卸时间窗？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A",
+          "text": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_PRESS_WHITEHALL",
+            "whitehall_heat": 2,
+            "clue_transfer_window": "20:30_gate_21:15_load"
+          },
+          "next_node_id": "R3_S04_C2_A1",
+          "label": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。",
+          "source_text": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。"
+        },
+        {
+          "choice_id": "B",
+          "text": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_DIVERT_TO_JAKE",
+            "moran_hostility": 2,
+            "clue_shed_route": "lock_and_gangway"
+          },
+          "next_node_id": "R3_S04_C2_B1",
+          "label": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。",
+          "source_text": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。"
+        },
+        {
+          "choice_id": "C",
+          "text": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_LIABILITY_BLUFF",
+            "paper_trail_risk": 1,
+            "clue_patrol_gap": "20:40_20min_blind"
+          },
+          "next_node_id": "R3_S04_C2_C1",
+          "label": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。",
+          "source_text": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。"
+        }
+      ],
+      "choice_group": "R3_S04_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "R3_S04_N001",
+      "type": "narration",
+      "next_node_id": "R3_S04_N002",
+      "text": "上午十点半，出租马车刹在了东印度码头的外街货棚区，车轮压过煤泥溅湿了木栈板。风里裹着咸腥的河雾与生铁锈味。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N002",
+      "type": "action",
+      "next_node_id": "R3_S04_N003",
+      "text": "我付清了车资，压紧黑丝绒面纱女帽的边缘，确认暗赤铜长发没漏出半缕。黑羊皮长手套隔着外套暗袋，抵住了三号暗库的黄铜通行牌和那张折好的泊位便条。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N003",
+      "type": "thought",
+      "next_node_id": "R3_S04_N004",
+      "text": "离五月十二日清晨六点的限期，只剩四十三个半钟头了。得先核实外泊位那艘多佛双桅船的真伪，再套出他们几时动箱子。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N004",
+      "type": "action",
+      "next_node_id": "R3_S04_N005",
+      "text": "外泊位石堤斜伸进了深水区，雾隙里果然泊着艘双桅商船，船舷的漆号改涂过半截，挂着褪色的灰泥卸货旗。吃水线却沉得贴近淤泥，舷梯收了一半。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N005",
+      "type": "action",
+      "next_node_id": "R3_S04_N006",
+      "text": "石堤北口铁栅边靠着个穿油布短褂的男人，帽檐压得很低，旧军靴踩得笔直，左耳廓缺了一小块，拇指慢吞吞地弹着烟灰。我收回目光，径直推开了海关旧磅房的油漆木门。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N006",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N007",
+      "text": "停步，太太。磅房后头正在校铁秤，不接待闲客。您要是找丝绸船或者茶栈，往内港的二号门走，别踩脏了湿磅台。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N007",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N008",
+      "text": "我不找丝绸，布里格斯先生。昨夜十一点靠在外泊位的那艘多佛双桅船，申报货名写的可是“工业灰泥”，麻烦您帮我查查过磅的吨数。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N008",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N009",
+      "text": "您怎么知道我姓布里格斯？……算了，墙上的木牌写着呢。可这单子归港务署管，外人问起来，我半个字也不能漏。您还是请回吧。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N009",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N010",
+      "text": "北岸报关行刚核完了底账，吃水线跟灰泥吨位差了一大截。港务署午后真要追究潮汐延误的罚金，挨扣工钱的可不是船东，是值夜签单的磅秤手。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N010",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N011",
+      "text": "嘿，北岸那帮写字楼的先生们倒真会推卸干系！昨夜船确实靠了，可压根一袋灰泥也没卸下来。我这本子只过了一张空秤复核单，您说冤不冤？",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N011",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N012",
+      "text": "一袋没卸，船身还压得那么沉？布里格斯先生，您的铁秤兴许没撒谎，谎话全写在别处。真正落进货棚的到底是什么？",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N012",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N012B",
+      "text": "嘘，声音放轻些。天亮前，副手带着四个壮汉先卸下了四只外封铁箍木箱，死沉死沉的，压得吊钩缆绳直响，先锁进了外堤尽头的第三号湿货棚；船舱底下怕是还压着同批没起吊的重箱。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N012B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N012C",
+      "text": "四只箱子就能把吃水压低两尺？里面多半塞满了铅锭或别的铁家伙。搬箱子的工头可认得那些货主的脸？",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N012C",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N013",
+      "text": "哪能瞧真切呀。雾重得连灯笼都昏黄，那几位全穿着高领长呢大衣，只让伙计们闷头干活，给的工钱倒是平日的三倍。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N013",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N014",
+      "text": "免检？港务署的人昨夜闭着眼签的放行条？",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N014",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N015",
+      "text": "哪敢呀。纸条上盖着白厅内务部旧司的印鉴，写着“特许免检”。天亮前又有人来改过蒸汽吊机的派工单，把原本下午两点的试吊挪到了入夜退潮后。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N015",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N016",
+      "text": "那艘船叫什么名号？改期前的旧货单副本，现下还压在您的抽屉里吗？",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N016",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N017",
+      "text": "船头新刷了“灰雀号”三个字，可旧漆底子透着个多佛短驳船的残码。副页就在我手边的账簿夹层里……不好，外头石堤上有人来了！",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N017",
+      "type": "action",
+      "next_node_id": "R3_S04_N018",
+      "text": "磅房玻璃窗外掠过一片深灰呢大衣的下摆，来人腋下夹着系了深靛蓝缎带的公文袋。北口铁栅边那个军伍站姿、左耳缺口的油布短褂男人也掐灭雪茄，斜斜地朝磅房门口挪了两步。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N018",
+      "type": "thought",
+      "next_node_id": "R3_S04_C1",
+      "text": "前门多半是白厅另一拨巡港文书官，外头那个站姿跟鞋跟擦油的做派，像极了退伍兵替某位上校盯梢。磅单副页就在眼前，得在他们合围之前先抢一步。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1",
+      "type": "choice",
+      "prompt": "异派巡港文书官踏上了石堤，莫兰暗桩逼近门口，我该怎么抢下磅单去向？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A",
+          "text": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_BRASS_COPY",
+            "moran_alert": 1,
+            "clue_cargo_manifest": "full_copy"
+          },
+          "next_node_id": "R3_S04_C1_A1",
+          "label": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。",
+          "source_text": "亮出三号暗库黄铜牌，强扣磅单副页并逼问吊机的改期钟点。"
+        },
+        {
+          "choice_id": "B",
+          "text": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_BRIBE_LOW",
+            "cash_delta": -0.5,
+            "clue_cargo_manifest": "oral_ballast"
+          },
+          "next_node_id": "R3_S04_C1_B1",
+          "label": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。",
+          "source_text": "塞半镑银币买布里格斯口头报信，藏起牌子退向煤堆掩饰。"
+        },
+        {
+          "choice_id": "C",
+          "text": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C1_PROBE_JAKE",
+            "moran_alert": 2,
+            "clue_moran_blindspot": true
+          },
+          "next_node_id": "R3_S04_C1_C1",
+          "label": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。",
+          "source_text": "借油纸佯装核查潮汐误差，绕去后门主动试探莫兰暗桩。"
+        }
+      ],
+      "choice_group": "R3_S04_C1"
+    },
+    {
+      "node_id": "R3_S04_C1_A1",
+      "type": "action",
+      "next_node_id": "R3_S04_C1_A2",
+      "text": "我抽出三号暗库的黄铜通行牌，轻敲在账簿夹层旁，指尖顺势抽走了那页折角的磅单副页。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_A3",
+      "text": "怕丢饭碗，就把今晚吊机的改期钟点报实。帕尔默街讨厌听含糊话，这张副页我先借去对账。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_A3B",
+      "text": "三号……您手脚利索点，快藏进袖袋！改期条上写着今晚九点前后退潮起吊，四只铅箍木箱的编号都在副页背面，我可什么都没瞧见。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_C1_A3B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_A4",
+      "text": "懂规矩就省心。把册子合上吧，等外头那位进门，咱们彼此不识。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_A4",
+      "type": "thought",
+      "next_node_id": "R3_S04_N019",
+      "text": "副页到手了，吨位差和箱号全实了。可方才黄铜牌的反光擦过玻璃窗，外头那个退伍兵多半已经盯紧了我。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1_B1",
+      "type": "action",
+      "next_node_id": "R3_S04_C1_B2",
+      "text": "我把黄铜牌按死在暗袋里，指尖滑出半镑银币，悄无声息地压到账簿折角下。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_B3",
+      "text": "先生辛苦，买包好烟丝驱驱河雾。副页您锁回铁匣，只告诉我那船是不是真装的灰泥，货主是谁。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_B3B",
+      "text": "太太懂规矩。水手刚漏过口风，船底压舱水早就抽干了，全靠舱底还压着的那批同款铁箍重箱撑住吃水。货主不是多佛灰泥商，是白厅旧司借壳雇的私船。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_C1_B3B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_B4",
+      "text": "行，话说到这就够了。银币收好，我站到煤堆那边避避风头。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_B4",
+      "type": "thought",
+      "next_node_id": "R3_S04_N019",
+      "text": "牌子没露，可半镑银币打了水漂，箱子编号也没摸到手。先贴着煤堆退半步，听听外头来人怎么说。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1_C1",
+      "type": "action",
+      "next_node_id": "R3_S04_C1_C2",
+      "text": "我扯过一张空白的潮汐油纸和半截铅笔，推开磅房后侧小门，沿着货棚阴影贴近了北口铁栅。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_C3",
+      "text": "烟灰快落鞋面上了。北边那位还没发话呢，阁下背后那位上校就这么急着替旧司看大门？",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_C4",
+      "text": "戴黑面纱的小丫头，嘴倒是够滑。上校没交代跟女人废话。我们盯北闸口，防旧司把箱子提前拉走。今晚几时起吊，我这儿也还没准信。",
+      "speaker_label": null,
+      "speaker_id": "char_moran_lookout"
+    },
+    {
+      "node_id": "R3_S04_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_C4B",
+      "text": "少往湿货棚凑。再迈半步，别怪我不讲体面。",
+      "speaker_label": null,
+      "speaker_id": "char_moran_lookout"
+    },
+    {
+      "node_id": "R3_S04_C1_C4B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C1_C5",
+      "text": "放心，我还不爱沾湿泥呢。劳驾替我向莫兰上校问声好，今晚风大，叫他别蹲太近。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C1_C5",
+      "type": "thought",
+      "next_node_id": "R3_S04_N019",
+      "text": "他那边也没拿到确切的起吊钟点，只死堵着北闸口。代价是我这身面纱与身量，彻底进了他眼睛。趁着皮尔森踏上石堤的空当，我贴着棚影迅速闪回了磅房后门内侧。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N019",
+      "type": "action",
+      "next_node_id": "R3_S04_N020",
+      "text": "磅房木门被重重地推开，铁铃震颤未绝。系深靛蓝缎带的巡港文书官皮尔森跨进了门槛，皮靴沾满湿泥，手里抖着一份加急封栈令。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N020",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N021",
+      "text": "布里格斯！电报局刚转来了内务部旧司的加急条子，东印度外泊位今日午后提前封栈。第三号湿货棚的钥匙呢？立刻交出来核对封蜡！",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_N021",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N021B",
+      "text": "皮尔森先生，钥匙昨夜就让旧司的副手锁走了，我这儿只有空秤簿子。派工单半夜改过一回，您要是查漏，得找上头批条的人问哪。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N021B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N021C",
+      "text": "那副手叫什么名字？连夜改了蒸汽吊机的工时，连个备案字条都没留在巡港司！",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_N021C",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N022",
+      "text": "帽檐压得低，只亮了一枚旧司秘档处的火漆印。我一个看秤的哪敢拦他问姓氏呀。",
+      "speaker_label": null,
+      "speaker_id": "char_weighmaster"
+    },
+    {
+      "node_id": "R3_S04_N022",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N023",
+      "text": "胡闹！半夜改单也不知会巡港司，真叫北边那间暗库抓着了把柄，背处分的可是我。站旁边那位太太，您又是哪家商行的？",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_N023",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N024",
+      "text": "别紧张，皮尔森先生。我不过是替人核一笔灰泥损耗账。刚才在北口铁栅边瞧见个硬茬，眼神直往您公文袋上瞟，倒像是北边那位先一步派来验货的。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N024",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N024B",
+      "text": "帕尔默街的人这么快就摸到东堤了？他们手未免伸得太长！……咳，我说失言了。这位太太，外泊位今日属内务部公务封锁，您最好立刻离场。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_N024B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N024C",
+      "text": "赶我走倒是容易。可要是连您自己都不晓得那几只箱子几时转驳，万一撞上北边午后的复查，这份封栈令怕是要白签了。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N024C",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N024D",
+      "text": "太太这话说得倒轻巧，北岸那位先生早上刚封了报关行旧簿，转身又来压东堤。两头催着办，倒好像就我巡港司该替人顶罪似的！",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_N024D",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N025",
+      "text": "那可怨不得我呀。谁让您手里攥着封栈令呢，我不过想替您顺一顺今夜的钟点，省得两拨人半夜撞一块儿。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N025",
+      "type": "action",
+      "next_node_id": "R3_S04_N026",
+      "text": "窗外石堤铁柱旁，北口那个退伍兵冷冷地抬起下巴，朝磅房内扫来一眼。皮尔森捏紧了靛蓝缎带公文袋，额角渗出一层细汗。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N026",
+      "type": "thought",
+      "next_node_id": "R3_S04_C2",
+      "text": "白厅两派互相提防到了连半夜改单都瞒着彼此的地步。趁皮尔森方寸微乱，现在正是把装卸时间窗逼出来的空档。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C2",
+      "type": "choice",
+      "prompt": "皮尔森急着封栈又忌惮北边那位，北口那汉子还在棚外盯着，我该如何撬出装卸时间窗？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "A",
+          "text": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_PRESS_WHITEHALL",
+            "whitehall_heat": 2,
+            "clue_transfer_window": "20:30_gate_21:15_load"
+          },
+          "next_node_id": "R3_S04_C2_A1",
+          "label": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。",
+          "source_text": "抬出帕尔默街的午后复核相逼，套取晚间开闸与转驳的准点。"
+        },
+        {
+          "choice_id": "B",
+          "text": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_DIVERT_TO_JAKE",
+            "moran_hostility": 2,
+            "clue_shed_route": "lock_and_gangway"
+          },
+          "next_node_id": "R3_S04_C2_B1",
+          "label": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。",
+          "source_text": "祸水东引让皮尔森去查北口那汉子，趁乱摸清湿货棚的铁锁与舷梯。"
+        },
+        {
+          "choice_id": "C",
+          "text": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "flag_id": "FLAG_R3_S04_C2_LIABILITY_BLUFF",
+            "paper_trail_risk": 1,
+            "clue_patrol_gap": "20:40_20min_blind"
+          },
+          "next_node_id": "R3_S04_C2_C1",
+          "label": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。",
+          "source_text": "借沉船担责软刀套话，诱他漏出免检副署与巡港艇的盲区。"
+        }
+      ],
+      "choice_group": "R3_S04_C2"
+    },
+    {
+      "node_id": "R3_S04_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_A2",
+      "text": "离场之前，皮尔森先生最好算清一笔账。午后底单送到帕尔默街案头时，他们可不管谁半夜改的派工单。今晚几时开闸放拖船，报个实话，我替您少写一行“蓄意隐匿”。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_A3",
+      "text": "您果真替北边那位办事？……也罢，白厅内部程序本就该互通。八点半东侧小闸放拖船入泊，九点一刻前完成吊装，十点整必须离泊。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_A3B",
+      "text": "话我已经说到这份上，请留个姓名备查。我午后必须急报旧司的上司，免得出了岔子算在我头上。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_C2_A3B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_A4",
+      "text": "姓名免了，皮尔森先生。您只管按程序报上去，记得写清楚是谁半夜改的条子就行。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C2_A4",
+      "type": "thought",
+      "next_node_id": "R3_S04_N027",
+      "text": "八点半开闸、九点一刻前吊完，准点全套出来了。代价是他肯定会往旧司急报，入夜之前这片堤岸只会更烫手。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_B2",
+      "text": "先生真要赶人，不如先赶外头那位。北口铁栅边那男人刚往湿货棚瞄了三回，鞋底沾的是海军退伍的皮靴油，可不像等灰泥的力夫。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_B3",
+      "text": "果然是外派的暗探！布里格斯，随我叫两位港警去北口盘查！太太，您趁早从侧道离开。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_C2_B3",
+      "type": "action",
+      "next_node_id": "R3_S04_C2_B3B",
+      "text": "皮尔森带人急匆匆地冲向北口铁栅，远处立刻传来那退伍兵冷硬的喝斥与铁栅拍响。我压低面纱贴着棚墙疾步绕到外堤尽头，记下了第三号湿货棚的双扣黄铜挂锁与灰雀号半垂的右舷梯。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C2_B3B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_B4",
+      "text": "黑面纱的丫头，少在堤上耍滑头。这笔账上校会记住的。",
+      "speaker_label": null,
+      "speaker_id": "char_moran_lookout"
+    },
+    {
+      "node_id": "R3_S04_C2_B4",
+      "type": "thought",
+      "next_node_id": "R3_S04_N027",
+      "text": "锁型与登船口全摸清了，可惜没撬出精确的开闸分钟数。而且北口那汉子这一眼，算是把我记死在了名册上。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_C2",
+      "text": "先生，别光顾着封条。那艘双桅船吃水深得反常，箱子要是沉在浅滩或撞坏了驳船，上头的免检副署躲得干干净净，签封栈令的巡港文书可逃不掉失职。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_C3",
+      "text": "您提醒得是……可免检条子挂的是旧司秘档处‘E.H.’副署，我哪敢拦？今晚八点四十分潮水回稳时，巡港艇得绕行外堤灯标避礁，约莫有二十分钟空当。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_C3B",
+      "text": "既然您点破了吃水风险，劳驾在这张空白回执上留个商行代号，好让我日后向上头交差。顺便我再让工头去给湿货棚加道明锁。",
+      "speaker_label": null,
+      "speaker_id": "char_port_clerk"
+    },
+    {
+      "node_id": "R3_S04_C2_C3B",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_C2_C4",
+      "text": "行，我替您签个‘诺斯灰泥行’。至于加锁的事，随您的便，只要别把箱子闷坏了就行。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_C2_C4",
+      "type": "thought",
+      "next_node_id": "R3_S04_N027",
+      "text": "‘E.H.’副署加上八点四十分的二十分钟盲区，足够摸上去掀箱盖了。只是明锁一加，今晚得带上撬锁的家什。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N027",
+      "type": "narration",
+      "next_node_id": "R3_S04_N028",
+      "text": "码头钟楼敲响了十一点半。潮水正沿石堤石阶往下退，露出沾满了黑泥的系缆铁环。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N028",
+      "type": "action",
+      "next_node_id": "R3_S04_N029",
+      "text": "灰雀号的主桅顶悄悄升起了一面无字的暗灰小旗，在湿风里拉得笔直。那是招呼外河拖船准备靠泊的潮信。",
+      "speaker_label": null
+    },
+    {
+      "node_id": "R3_S04_N029",
+      "type": "dialogue",
+      "next_node_id": "R3_S04_N030",
+      "text": "两拨人都盯着同一批箱子。赶在拖船入泊前，先回内街备齐夜里登船的家什。",
+      "speaker_label": null,
+      "speaker_id": "char_mc"
+    },
+    {
+      "node_id": "R3_S04_N030",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我扫了一眼湿货棚的灰顶和暗灰小旗，压稳帽檐，转身步入外街煤烟缭绕的马车候客点，抬手截下了一辆驶往西区的双轮出租马车。",
+      "speaker_label": null
+    }
+  ],
+  "entry_node_source": "first_node"
+}
