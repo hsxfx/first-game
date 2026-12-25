@@ -61,6 +61,7 @@ HIDE = {
         "prop_jar_b",
         "hearth",
         "hearth_ember",
+        "window_backroom",
         "door_back",
         "prop_ledger_open",
         "hidden_drawer",
@@ -157,34 +158,6 @@ FACADE_WINDOWS = {
 # Furniture sits on the walking surface. Scale is metres / native size, applied in model space.
 PLACEMENTS = {
     "whitechapel_apothecary": [
-        {"model": "ClassicConsole_01", "name": "shop_counter", "pos": (0.85, 0.0, 0.62), "yaw": 0, "scale": (1.42, 1.0, 0.92)},
-        {"model": "painted_wooden_nightstand", "name": "counter_drawer", "pos": (-0.55, 0.0, 0.62), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "dining_chair_02", "name": "hearth_chair", "pos": (-0.70, 0.0, -1.85), "yaw": 20, "scale": (1, 1, 1)},
-        {"model": "fishermans_hat", "name": "chair_hat", "pos": (-0.70, 0.48, -1.85), "yaw": 20, "scale": (1, 1, 1)},
-        {"model": "painted_wooden_stool", "name": "hearth_stool", "pos": (-2.05, 0.0, -0.85), "yaw": 15, "scale": (1, 1, 1)},
-        {"model": "wooden_bookshelf_worn", "name": "shop_shelf", "pos": (-2.55, 0.0, 1.35), "yaw": 90, "scale": (1, 1, 1)},
-        {"model": "vintage_oil_lamp", "name": "counter_lamp", "pos": (0.22, 0.95, 0.58), "yaw": 0, "scale": (0.55, 0.55, 0.55)},
-        {"model": "wine_bottles_01", "name": "counter_bottle_a", "pos": (0.48, 0.95, 0.58), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "wine_bottles_01", "name": "counter_bottle_b", "pos": (0.62, 0.95, 0.66), "yaw": 40, "scale": (1, 1, 1)},
-        {"model": "ceramic_vase_01", "name": "counter_jar_a", "pos": (0.36, 0.95, 0.70), "yaw": 0, "scale": (0.42, 0.42, 0.42)},
-        {"model": "antique_ceramic_vase_01", "name": "counter_jar_b", "pos": (0.50, 0.95, 0.72), "yaw": 25, "scale": (0.38, 0.38, 0.38)},
-        {"model": "wooden_bowl_01", "name": "counter_mortar", "pos": (1.12, 0.95, 0.58), "yaw": 15, "scale": (0.72, 0.85, 0.72)},
-        {"books": (0, 3, 6, 9, 12), "name": "counter_books", "pos": (0.78, 0.95, 0.54), "yaw": 188, "gap": 0.008, "lean": 0, "scale": 1.22},
-        {"books": (14,), "name": "counter_open_book", "pos": (1.22, 0.95, 0.56), "yaw": 100, "gap": 0.0, "lean": 0, "scale": 1.05, "flat": True},
-        {"books": (0, 3, 7, 11, 15, 18, 2, 6, 10, 14, 1, 5, 9, 13, 17, 19, 4, 8, 12, 16, 0, 5, 10, 15), "name": "shelf_books_base", "pos": (-2.60, 0.12, 1.92), "yaw": 90, "gap": 0.003, "lean": 2, "scale": 0.84},
-        {"books": (0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 2, 7, 12, 17), "name": "shelf_books_low", "pos": (-2.60, 0.40, 1.92), "yaw": 90, "gap": 0.003, "lean": 3, "scale": 0.86},
-        {"books": (1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 3, 8, 13, 18), "name": "shelf_books_mid", "pos": (-2.60, 0.68, 1.90), "yaw": 90, "gap": 0.003, "lean": -4, "scale": 0.86},
-        {"books": (16, 18, 17, 19, 2, 6, 10, 14, 0, 4, 8, 12, 1, 5, 9, 13, 3, 7, 11, 15), "name": "shelf_books_high", "pos": (-2.60, 1.29, 1.90), "yaw": 90, "gap": 0.003, "lean": 5, "scale": 0.84},
-        {"books": (4, 8, 12, 1, 5, 9, 13, 17, 3, 7, 11, 15, 0, 6, 10, 14, 18, 2), "name": "shelf_books_top", "pos": (-2.60, 1.67, 1.88), "yaw": 90, "gap": 0.003, "lean": -3, "scale": 0.82},
-        {"model": "chemistry_set", "name": "counter_chemistry", "pos": (1.28, 0.95, 0.78), "yaw": 20, "scale": (0.82, 0.82, 0.82)},
-        {"model": "vintage_wooden_drawer_01", "name": "shop_cabinet", "pos": (1.20, 0.0, -2.02), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "wicker_basket_01", "name": "herb_basket", "pos": (-2.48, 0.97, 0.78), "yaw": 90, "scale": (0.62, 0.62, 0.62)},
-        {"model": "nettle_plant", "name": "herb_bundle", "pos": (-2.48, 1.04, 0.78), "yaw": 90, "scale": (0.22, 0.38, 0.22)},
-        {"model": "ceramic_vase_01", "name": "shelf_jar_a", "pos": (-2.48, 0.97, 1.86), "yaw": 10, "scale": (0.32, 0.32, 0.32)},
-        {"model": "antique_ceramic_vase_01", "name": "shelf_jar_b", "pos": (-2.48, 1.29, 0.76), "yaw": -15, "scale": (0.30, 0.30, 0.30)},
-        {"model": "wine_bottles_01", "name": "shelf_bottles", "pos": (-2.48, 1.67, 0.78), "yaw": 90, "scale": (0.80, 0.80, 0.80)},
-        {"model": "wooden_bowl_01", "name": "shelf_bowl", "pos": (-2.48, 0.12, 0.76), "yaw": 20, "scale": (0.55, 0.62, 0.55)},
-        {"model": "lantern_chandelier_01", "name": "shop_ceiling_lamp", "pos": (0.0, 3.09, 0.0), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "street_lamp_01", "name": "alley_gas_lamp", "pos": (-1.35, 0.0, 8.4), "yaw": 90, "scale": (0.62, 0.62, 0.62)},
         {"model": "wooden_lantern_01", "name": "alley_lantern_a", "pos": (0.0, 2.12, 10.5), "yaw": 0, "scale": (1.15, 1.15, 1.15)},
         {"model": "wooden_lantern_01", "name": "alley_lantern_b", "pos": (0.0, 2.12, 15.09), "yaw": 20, "scale": (1.15, 1.15, 1.15)},
@@ -235,6 +208,8 @@ class Scene:
         self.nodes: list[dict] = []
         self.image_index: dict[str, int] = {}
         self.texture_index: dict[str, int] = {}
+        self.extensions_used: list[str] = []
+        self.extensions_required: list[str] = []
 
     def add_bytes(self, data: bytes, target: int | None = None) -> int:
         offset = len(self.bin)
@@ -346,6 +321,10 @@ class Scene:
             "bufferViews": self.views,
             "buffers": [{"byteLength": len(self.bin)}],
         }
+        if self.extensions_used:
+            gltf["extensionsUsed"] = list(self.extensions_used)
+        if self.extensions_required:
+            gltf["extensionsRequired"] = list(self.extensions_required)
         json_bytes = pad4(json.dumps(gltf, separators=(",", ":")).encode(), b" ")
         bin_bytes = pad4(bytes(self.bin))
         total = 12 + 8 + len(json_bytes) + 8 + len(bin_bytes)
@@ -485,9 +464,22 @@ def transform(positions, normals, pos, yaw_deg, pitch_deg=0.0):
     return out_p, out_n
 
 
+DRESS_SLUG = ""
+
+
 def material_key(module: dict) -> str:
     color = module.get("color", "plaster")
     module_id = module.get("id")
+    if DRESS_SLUG == "whitechapel_apothecary":
+        mid = str(module_id or "")
+        if mid == "floor_backroom":
+            return "worn_floor"
+        if mid == "ceiling_backroom":
+            return "beam_wood"
+        if mid.startswith("wall_backroom") or mid == "lintel_back_door":
+            return "stained_plaster"
+        if mid == "floor_backroom" or (module.get("part") == "wall" and "backroom" in mid):
+            return "stained_plaster"
     if module_id == "floor_duty":
         return "wood_floor"
     if module_id in ASHLAR_IDS:
@@ -2411,17 +2403,8 @@ def add_whitechapel_windows(scene: Scene, layout: dict, mats: dict) -> None:
                 ("v1", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, -sz * 0.25)),
                 ("v2", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, sz * 0.25)),
             ]
-            # West shop window looks across a court. Sky sits behind the far wall,
-            # not as a slab just outside the pane.
-            add_box(scene, f"{module['id']}_court_floor", (6.4, 0.08, 5.2), (px - 3.35, 0.02, pz), 0, mats["stone"], view)
-            add_box(scene, f"{module['id']}_far_wall", (0.22, 1.28, 5.4), (px - 6.55, 0.64, pz), 0, mats["brick"], view)
-            add_box(scene, f"{module['id']}_court_north", (6.2, 3.6, 0.18), (px - 3.35, 1.75, pz + 2.55), 0, mats["brick"], view)
-            add_box(scene, f"{module['id']}_court_south", (6.2, 3.6, 0.18), (px - 3.35, 1.75, pz - 2.55), 0, mats["brick"], view)
-            add_box(scene, f"{module['id']}_sky", (0.10, 7.5, 12.0), (px - 8.6, 3.4, pz), 0, mats["sky"], view)
-            add_box(scene, f"{module['id']}_far_roof", (0.48, 0.08, 5.5), (px - 6.68, 1.32, pz), 0, mats["wood"], view)
-            add_box(scene, f"{module['id']}_far_window_l", (0.06, 0.62, 0.55), (px - 6.42, 0.78, pz - 0.95), 0, mats["court_shadow"], view)
-            add_box(scene, f"{module['id']}_far_window_r", (0.06, 0.62, 0.55), (px - 6.42, 0.78, pz + 0.95), 0, mats["court_shadow"], view)
-            add_box(scene, f"{module['id']}_chimney", (0.38, 0.85, 0.38), (px - 6.48, 1.74, pz + 1.45), 0, mats["brick"], view)
+            # The shop window is dressed later as fogged diamond glass onto blank fog.
+            bars = []
         else:
             bars = [
                 ("h", (sx * 0.92, 0.028, min(sx, sz) + 0.03), (0, 0, 0)),
@@ -2455,17 +2438,32 @@ def add_whitechapel_light_anchors(scene: Scene, layout: dict) -> None:
             "distance": light.get("distance", 8.0),
             "color": [1.0, 0.84, 0.48],
         }
+        pos = module["position"]
+        if module["id"] == "light_ceiling_backroom":
+            # The plate's only room lamp is the low-wick oil lamp on the counter.
+            # Keep the light beside the chimney so the glass does not clip to white.
+            extras["light_kind"] = "window"
+            extras["intensity"] = 0.48
+            extras["distance"] = 4.2
+            extras["color"] = [1.0, 0.72, 0.38]
+            scene.add_empty(module["id"], (0.16, 1.32, 0.50), extras)
+            continue
         # Keep the accepted dressed lamp height: ceiling fixtures previously sat
         # 0.72 m below the cube centre, other fixtures 0.12 m below it.
         drop = 0.67 if extras["light_kind"] == "ceiling" else 0.07
-        pos = module["position"]
         scene.add_empty(module["id"], (pos[0], pos[1] - drop, pos[2]), extras)
 
 
 def dress(slug: str) -> None:
+    global DRESS_SLUG
+    DRESS_SLUG = slug
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
     mats = build_materials(scene)
+    if slug == "whitechapel_apothecary":
+        from dress_whitechapel import add_apothecary_materials
+
+        add_apothecary_materials(scene, mats)
     hidden = HIDE[slug]
     for module in layout["modules"]:
         if module["id"] in hidden:
@@ -2500,14 +2498,15 @@ def dress(slug: str) -> None:
             extras["distance"] = light.get("distance", 8.0)
             extras["color"] = [1.0, 0.84, 0.48]
         scene.add_mesh(module["id"], positions, normals, arrays[2], arrays[3], mats[key], extras)
-        if module.get("part") == "window":
+        if module.get("part") == "window" and not (slug == "whitechapel_apothecary" and module["id"] == "window_backroom"):
             add_window_frame(scene, module, mats["wood"])
     by_id = {module["id"]: module for module in layout["modules"]}
     for door_id in DOOR_LEAVES[slug]:
+        if slug == "whitechapel_apothecary":
+            continue
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
-        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0, flames=True)
         add_whitechapel_windows(scene, layout, mats)
         add_whitechapel_light_anchors(scene, layout)
     elif slug == "baker_street_221b":
@@ -2515,6 +2514,10 @@ def dress(slug: str) -> None:
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
     close_visible_shell(scene, layout, mats)
+    if slug == "whitechapel_apothecary":
+        from dress_whitechapel import dress_apothecary
+
+        dress_apothecary(scene, layout, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
             place_books(scene, item)

@@ -62,7 +62,7 @@ function attachMapLights(mapScene, night, dressed) {
   });
 }
 
-function applyRoomLights(mapScene, night, dressed) {
+function applyRoomLights(mapScene, night, dressed, mapUrl) {
   hemi.intensity = night ? 0.14 : 0.42;
   hemi.color.set(0xc9d2dc);
   hemi.groundColor.set(0x3a2a20);
@@ -82,9 +82,82 @@ function applyRoomLights(mapScene, night, dressed) {
     key.position.set(4.5, 7.5, 3.2);
     fill.intensity = night ? 0.55 : 0.88;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    if (mapUrl === "assets/maps/whitechapel_apothecary.glb") {
+      if (!scene.environment) {
+        const envScene = new THREE.Scene();
+        envScene.background = new THREE.Color(0x4e5652);
+        envScene.add(new THREE.HemisphereLight(0xe4ecee, 0x6a5844, 0.85));
+        const envKey = new THREE.DirectionalLight(0xfff1d8, 2.6);
+        envKey.position.set(-2.4, 3.2, 1.1);
+        envScene.add(envKey);
+        const envCool = new THREE.DirectionalLight(0xd2dee6, 1.5);
+        envCool.position.set(-4.2, 2.1, -0.6);
+        envScene.add(envCool);
+        const pmrem = new THREE.PMREMGenerator(renderer);
+        scene.environment = pmrem.fromScene(envScene, 0.04).texture;
+        pmrem.dispose();
+      }
+      // The plate room is dim: warm lamp, cool fogged glass, small stove fire.
+      // One room light keeps glass, iron, herbs, paper, plaster, and wood readable.
+      renderer.toneMappingExposure = night ? 1.08 : 1.16;
+      hemi.color.set(0xc8cec6);
+      hemi.groundColor.set(0x8a7862);
+      hemi.intensity = night ? 0.64 : 0.92;
+      key.intensity = night ? 0.30 : 0.46;
+      key.color.set(0xdce0d8);
+      key.position.set(-4.2, 3.6, -0.8);
+      fill.intensity = night ? 0.20 : 0.34;
+      fill.color.set(0xd8ddd8);
+      attachMapLights(mapScene, night, true);
+      const lamp = new THREE.PointLight(0xffb15a, night ? 0.34 : 0.46, 3.6, 2);
+      lamp.position.set(0.16, 1.32, 0.50);
+      mapScene.add(lamp);
+      const windowLight = new THREE.PointLight(0xd5dee0, night ? 0.22 : 0.30, 4.2, 2);
+      windowLight.position.set(-2.42, 1.74, -0.60);
+      mapScene.add(windowLight);
+      const stoveLight = new THREE.PointLight(0xff6a28, night ? 0.10 : 0.14, 0.55, 2);
+      stoveLight.position.set(-2.22, 0.46, -1.74);
+      mapScene.add(stoveLight);
+      const stoveBody = new THREE.PointLight(0xc5ced2, night ? 0.36 : 0.52, 2.6, 2);
+      stoveBody.position.set(-1.58, 1.02, -1.38);
+      mapScene.add(stoveBody);
+      const leftShelf = new THREE.PointLight(0xf0d0a4, night ? 0.52 : 0.78, 3.8, 2);
+      leftShelf.position.set(-2.05, 1.78, 1.32);
+      mapScene.add(leftShelf);
+      const rightShelf = new THREE.PointLight(0xf0d0a4, night ? 0.52 : 0.78, 3.8, 2);
+      rightShelf.position.set(2.05, 1.78, 1.52);
+      mapScene.add(rightShelf);
+      const leftShelfLow = new THREE.PointLight(0xe8c898, night ? 0.36 : 0.58, 2.6, 2);
+      leftShelfLow.position.set(-2.20, 1.15, 1.28);
+      mapScene.add(leftShelfLow);
+      const wallShelf = new THREE.PointLight(0xe0d2bc, night ? 0.40 : 0.66, 2.6, 2);
+      wallShelf.position.set(-2.48, 1.68, -1.40);
+      mapScene.add(wallShelf);
+      const counterFill = new THREE.PointLight(0xffd2a0, night ? 0.42 : 0.68, 3.2, 2);
+      counterFill.position.set(0.72, 1.42, 0.18);
+      mapScene.add(counterFill);
+      const counterFront = new THREE.PointLight(0xe8c8a0, night ? 0.28 : 0.46, 2.8, 2);
+      counterFront.position.set(0.70, 0.72, -0.05);
+      mapScene.add(counterFront);
+      const floorFill = new THREE.PointLight(0xe8d8c0, night ? 0.32 : 0.52, 4.0, 2);
+      floorFill.position.set(0.10, 1.55, -0.20);
+      mapScene.add(floorFill);
+      const ceilingBounce = new THREE.PointLight(0xd8c8b0, night ? 0.24 : 0.40, 4.6, 2);
+      ceilingBounce.position.set(-0.20, 2.55, -0.10);
+      mapScene.add(ceilingBounce);
+      const herbLight = new THREE.PointLight(0xe4d2b0, night ? 0.28 : 0.46, 3.8, 2);
+      herbLight.position.set(-1.10, 2.35, 0.40);
+      mapScene.add(herbLight);
+      const northWall = new THREE.PointLight(0xe0d4c4, night ? 0.24 : 0.40, 3.6, 2);
+      northWall.position.set(0.10, 1.70, 1.70);
+      mapScene.add(northWall);
+      return;
+    }
     attachMapLights(mapScene, night, true);
+    scene.environment = null;
     return;
   }
+  scene.environment = null;
   renderer.toneMapping = THREE.NoToneMapping;
   renderer.toneMappingExposure = 1;
   scene.fog.near = 18;
@@ -227,14 +300,16 @@ async function showScene(sceneId, beatId) {
   root.add(mapGltf.scene);
   const night = String(currentScene.location_id || "").includes("night");
   const dressed = DRESSED_MAPS.has(currentScene.map);
-  applyRoomLights(mapGltf.scene, night, dressed);
+  applyRoomLights(mapGltf.scene, night, dressed, currentScene.map);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers
     .map((m) => `<div>${m.userData.marker_id}</div>`)
     .join("");
 
+  const paramsNow = new URLSearchParams(location.search);
   const showGizmos = gizmoToggle.checked;
+  const showFigures = paramsNow.get("figures") !== "0";
   mapGltf.scene.traverse((obj) => {
     if (obj.userData && obj.userData.gizmo) obj.visible = showGizmos;
   });
@@ -268,7 +343,7 @@ async function showScene(sceneId, beatId) {
   });
 
   const cache = {};
-  for (const stand of beat.stands) {
+  for (const stand of showFigures ? beat.stands : []) {
     const marker = markers.find((m) => m.userData.marker_id === stand.marker);
     if (!marker) continue;
     if (!cache[stand.character]) {
@@ -295,6 +370,9 @@ async function boot() {
   resize();
   const params = new URLSearchParams(location.search);
   if (params.get("gizmos") === "0") gizmoToggle.checked = false;
+  if (params.get("figures") === "0") {
+    document.body.dataset.figures = "0";
+  }
   const startScene = params.get("scene") || catalog.scenes[0].scene_id;
   if ([...sceneSelect.options].some((o) => o.value === startScene)) {
     sceneSelect.value = startScene;
