@@ -1556,6 +1556,32 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
     append_gltf(scene, MODELS / "vintage_oil_lamp", "passage_east_wall_lamp", (0.98, 1.72, -8.55), -90, (0.58, 0.58, 0.58))
 
 
+def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
+    """Dress the hall face of the swung back-door leaf as a paneled door.
+
+    The parked leaf already carries shallow Door_8 panels, but from the hall
+    they read as a flat slab. Raised stiles, rails, and panels sit only on
+    that face, with a handle on the part of the leaf the doorway camera sees.
+    The leaf itself and the brick meet stay where they are.
+    """
+    extras = {"part": "door_leaf", "dressed_trim": True, "module_id": "back_door"}
+    # This face is seen edge-on from the hall, so unlit sides read black. Use the lit hall wood.
+    wood, brass = mats["hall_wood"], mats["brass"]
+    # Hall face of the leaf is about z=-7.273. Keep the trim in front of that face
+    # and inside the leaf, clear of the brick-to-frame meet at x=0.895.
+    face_z = -7.246
+    add_box(scene, "back_door_leaf_stile_l", (0.075, 2.00, 0.028), (0.952, 1.05, face_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_stile_r", (0.075, 2.00, 0.028), (1.888, 1.05, face_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_rail_top", (0.86, 0.08, 0.028), (1.42, 1.97, face_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_rail_lock", (0.86, 0.07, 0.028), (1.42, 1.08, face_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_rail_bot", (0.86, 0.10, 0.028), (1.42, 0.18, face_z), 0, wood, extras)
+    add_box(scene, "back_door_leaf_panel_upper", (0.68, 0.70, 0.016), (1.42, 1.52, -7.252), 0, wood, extras)
+    add_box(scene, "back_door_leaf_panel_lower", (0.68, 0.72, 0.016), (1.42, 0.60, -7.252), 0, wood, extras)
+    # The latch edge is off the doorway frame, so the handle sits on the visible face.
+    add_box(scene, "back_door_leaf_handle_plate", (0.028, 0.13, 0.010), (1.035, 1.22, -7.226), 0, brass, extras)
+    add_box(scene, "back_door_leaf_handle", (0.080, 0.016, 0.016), (1.078, 1.22, -7.210), 0, brass, extras)
+
+
 def add_hall_side_panel(scene: Scene, mats: dict) -> None:
     """Finish the plain panel beside the far door as a framed paneled wood door.
 
@@ -1746,6 +1772,7 @@ def dress(slug: str) -> None:
         add_yard_masonry(scene, layout["modules"], mats)
         add_back_door_closure(scene, mats)
         add_hall_right_wall(scene, mats)
+        add_back_door_leaf_face(scene, mats)
         add_hall_side_panel(scene, mats)
         add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
