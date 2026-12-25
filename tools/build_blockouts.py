@@ -440,8 +440,27 @@ def main() -> None:
                 os.path.join(ROOT, "source", "obj", f"{slug}.obj"),
             )
         )
+    dressed_characters = {
+        "char_mc",
+        "char_mc_hatless",
+        "char_joan",
+        "char_charlotte",
+        "char_clara",
+        "char_npc_harold",
+        "char_lestrade",
+    }
     chars = []
     for char_id, spec in CHARACTERS.items():
+        if char_id in dressed_characters and os.path.exists(os.path.join(ROOT, "assets", "characters", f"{char_id}.glb")):
+            chars.append(
+                {
+                    "id": char_id,
+                    "glb": f"assets/characters/{char_id}.glb",
+                    "obj": f"source/obj/{char_id}.obj",
+                    "height_m": 1.70,
+                }
+            )
+            continue
         chars.append(
             build_character(
                 char_id,
@@ -533,6 +552,9 @@ def main() -> None:
                 with open(os.path.join(staging_dir, name), encoding="utf-8") as fh:
                     catalog["scenes"].append(json.load(fh))
     write_json(os.path.join(ROOT, "data", "catalog.json"), catalog)
+    from dress_rooms import main as dress_finished_rooms
+
+    dress_finished_rooms()
     print(f"built {len(maps)} maps and {len(chars)} characters")
 
 
