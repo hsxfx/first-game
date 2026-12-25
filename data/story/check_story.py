@@ -6,7 +6,9 @@ order.json, or effects.json, or when a dialogue line or choice text differs
 from the stored scene file. Also fails when the play graph has a gap that
 gaps.json does not record, when a choice or goto destination names a scene
 with no scene file and gaps.json does not record that destination, or when
-runtime.json disagrees with the catalogs.
+runtime.json disagrees with the catalogs. Also fails when a flag read,
+an unlisted flag write, or an effects.json row with no scene or node is
+missing from flag_gaps.json.
 """
 
 from __future__ import annotations
@@ -378,6 +380,208 @@ def computed_missing_destinations() -> list[dict]:
     return gaps
 
 
+def canon_flag_id(flag_id):
+    if isinstance(flag_id, str) and flag_id.startswith("flag:"):
+        return flag_id[5:]
+    return flag_id
+
+
+def scene_flag_writes() -> list[dict]:
+    writes: list[dict] = []
+    seen: set[tuple[str, str, str, str]] = set()
+
+    def add(scene_id, node_id, choice_id, flag_id, write_field) -> None:
+        if not isinstance(flag_id, str) or not flag_id:
+            return
+        key = (scene_id, node_id or "", choice_id or "", canon_flag_id(flag_id))
+        if key in seen:
+            return
+        seen.add(key)
+        writes.append({
+            "scene_id": scene_id,
+            "node_id": node_id,
+            "choice_id": choice_id,
+            "flag_id": canon_flag_id(flag_id),
+            "write_field": write_field,
+        })
+
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        for node in scene.get("nodes") or []:
+            if not isinstance(node, dict):
+                continue
+            for option in node.get("options") or []:
+                if not isinstance(option, dict):
+                    continue
+                node_id = node.get("node_id")
+                choice_id = option.get("choice_id")
+                add(scene_id, node_id, choice_id, option.get("flag"), "option.flag")
+                add(scene_id, node_id, choice_id, option.get("flag_id"), "option.flag_id")
+                effects = option.get("effects")
+                if isinstance(effects, list):
+                    items = effects
+                elif isinstance(effects, (dict, str)):
+                    items = [effects]
+                else:
+                    items = []
+                for item in items:
+                    if isinstance(item, str):
+                        if item.startswith(("clue:", "item:", "risk:")):
+                            continue
+                        add(scene_id, node_id, choice_id, item, "effects[]")
+                    elif isinstance(item, dict):
+                        add(scene_id, node_id, choice_id, item.get("flag_id"), "effects.flag_id")
+                        if item.get("type") in ("flag", "set_flag"):
+                            add(scene_id, node_id, choice_id, item.get("key"), "key")
+                        add(scene_id, node_id, choice_id, item.get("flag"), "flag")
+                        if isinstance(item.get("set_flags"), list):
+                            for flag_id in item["set_flags"]:
+                                add(scene_id, node_id, choice_id, flag_id, "set_flags[]")
+                        elif isinstance(item.get("set_flags"), dict):
+                            for flag_id in item["set_flags"]:
+                                add(scene_id, node_id, choice_id, flag_id, "set_flags")
+                        if isinstance(item.get("flags_set"), list):
+                            for flag_id in item["flags_set"]:
+                                add(scene_id, node_id, choice_id, flag_id, "flags_set[]")
+                        if isinstance(item.get("flags"), dict):
+                            for flag_id in item["flags"]:
+                                add(scene_id, node_id, choice_id, flag_id, "flags")
+                        if item.get("type") == "item":
+                            continue
+                        structural = {"set_flags", "flags_set", "flags", "flag", "flag_id", "key", "type", "value", "item_id", "action", "state"}
+                        if not any(key in item for key in ("set_flags", "flags_set", "flags", "flag_id", "flag", "type", "key")):
+                            for flag_id in item:
+                                add(scene_id, node_id, choice_id, flag_id, "effects key")
+                        elif "flag_id" in item and "type" not in item:
+                            for flag_id in item:
+                                if flag_id not in structural:
+                                    add(scene_id, node_id, choice_id, flag_id, "effects key")
+    return writes
+
+
+def scene_flag_reads(written_ids: set[str]) -> list[dict]:
+    reads: list[dict] = []
+    skip = {"flag", "all", "location", "has_item", "has_clue", "fallback_visible"}
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        for node in scene.get("nodes") or []:
+            if not isinstance(node, dict):
+                continue
+            for option in node.get("options") or []:
+                if not isinstance(option, dict) or not isinstance(option.get("conditions"), dict):
+                    continue
+                conditions = option["conditions"]
+                found: list[tuple[str, str]] = []
+                if isinstance(conditions.get("flag"), str):
+                    found.append((conditions["flag"], "conditions.flag"))
+                for item in conditions.get("all") or []:
+                    if isinstance(item, dict) and isinstance(item.get("flag"), str):
+                        found.append((item["flag"], "conditions.all.flag"))
+                for key, value in conditions.items():
+                    if key in skip:
+                        continue
+                    if isinstance(value, str) and value.startswith(">="):
+                        continue
+                    if key in written_ids:
+                        found.append((key, "conditions." + key))
+                for flag_id, read_field in found:
+                    reads.append({
+                        "scene_id": scene_id,
+                        "node_id": node.get("node_id"),
+                        "choice_id": option.get("choice_id"),
+                        "flag_id": flag_id,
+                        "read_field": read_field,
+                    })
+    return reads
+
+
+def computed_flag_gaps(effects: dict) -> list[dict]:
+    writes = scene_flag_writes()
+    written_ids = {row["flag_id"] for row in writes}
+    listed = set()
+    for scene in effects.get("scenes") or []:
+        for row in scene.get("effects") or []:
+            if row.get("flag_id"):
+                listed.add((
+                    row.get("scene_id"),
+                    row.get("node_id"),
+                    row.get("choice_id"),
+                    canon_flag_id(row.get("flag_id")),
+                ))
+
+    gaps: list[dict] = []
+    for row in scene_flag_reads(written_ids):
+        if row["flag_id"] not in written_ids:
+            gaps.append({
+                "kind": "flag_read_unwritten",
+                "scene_id": row["scene_id"],
+                "node_id": row["node_id"],
+                "choice_id": row["choice_id"],
+                "flag_id": row["flag_id"],
+                "read_field": row["read_field"],
+                "detail": "A scene reads a flag that no converted scene writes.",
+            })
+    for row in writes:
+        key = (row["scene_id"], row["node_id"], row["choice_id"], row["flag_id"])
+        if key not in listed:
+            gaps.append({
+                "kind": "flag_write_unlisted",
+                "scene_id": row["scene_id"],
+                "node_id": row["node_id"],
+                "choice_id": row["choice_id"],
+                "flag_id": row["flag_id"],
+                "write_field": row["write_field"],
+                "detail": "A scene file writes a flag that effects.json does not list.",
+            })
+
+    scene_ids = scene_file_ids()
+    nodes_by_scene: dict[str, set[str]] = {}
+    for scene in effects.get("scenes") or []:
+        scene_id = scene.get("scene_id")
+        for row in scene.get("effects") or []:
+            node_id = row.get("node_id")
+            if scene_id not in scene_ids:
+                gaps.append({
+                    "kind": "effect_row_missing_target",
+                    "scene_id": scene_id,
+                    "node_id": node_id,
+                    "choice_id": row.get("choice_id"),
+                    "reason": "scene",
+                    "detail": "An effects.json row names a scene that has no scene file.",
+                })
+                continue
+            if scene_id not in nodes_by_scene:
+                stored = load_json(STORY / "scenes" / f"{scene_id}.json")
+                nodes_by_scene[scene_id] = {
+                    node.get("node_id")
+                    for node in stored.get("nodes") or []
+                    if isinstance(node, dict) and node.get("node_id")
+                }
+            if node_id not in nodes_by_scene[scene_id]:
+                gaps.append({
+                    "kind": "effect_row_missing_target",
+                    "scene_id": scene_id,
+                    "node_id": node_id,
+                    "choice_id": row.get("choice_id"),
+                    "reason": "node",
+                    "detail": "An effects.json row names a node that does not exist in the scene file.",
+                })
+    return gaps
+
+
+def check_flag_gaps(effects: dict, failures: list[str]) -> None:
+    path = STORY / "flag_gaps.json"
+    if not path.exists():
+        failures.append("flag_gaps.json is missing")
+        return
+    recorded = load_json(path).get("gaps") or []
+    for gap in computed_flag_gaps(effects):
+        if gap not in recorded:
+            failures.append(
+                f"{gap.get('scene_id')}: flag gap {gap.get('kind')} is missing from flag_gaps.json"
+            )
+
+
 def check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures: list[str]) -> None:
     scene_ids = scene_file_ids()
     runtime_ids = [row.get("scene_id") for row in runtime.get("scenes") or []]
@@ -462,6 +666,7 @@ def main() -> int:
             check_against_source(scene_id, scene, args.source, failures)
 
     check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures)
+    check_flag_gaps(effects, failures)
 
     if failures:
         print(f"FAIL {len(failures)}")

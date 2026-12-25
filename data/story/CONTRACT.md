@@ -19,8 +19,9 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `runtime.json` — load index for each converted scene: location id, speakers, order, and flag effects, pointing at the scene file
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, missing source scenes, and play-graph gaps
+- `flag_gaps.json` — flag reads that no converted scene writes, scene flag writes that `effects.json` does not list, and `effects.json` rows whose scene or node does not exist
 - `scenes/<scene_id>.json` — one released scene
-- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, or if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`
+- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, or if a flag audit gap is missing from `flag_gaps.json`
 
 ## Start
 
@@ -130,3 +131,9 @@ Each speaker with an id records whether a placeholder mesh already exists. If it
 `gaps.json` also records a choice or goto destination that names a scene with no scene file.
 
 `check_story.py` fails when one of those gaps is present and `gaps.json` does not record it, when a missing choice or goto destination is not recorded, or when `runtime.json` disagrees with the scene files, locations, or manifest.
+
+## Flag gaps
+
+`flag_gaps.json` records three audits of the converted scene files against `effects.json`: a flag a scene reads that no converted scene writes, a flag write in a scene file that `effects.json` does not list, and an `effects.json` row whose scene or node does not exist. A `flag:` prefix is the same flag id as the unprefixed id. Stat comparisons such as `>= 0` are not flag reads.
+
+`check_story.py` fails when one of those flag gaps is present and `flag_gaps.json` does not record it.

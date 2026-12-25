@@ -1,0 +1,100 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "source": "data/story/scenes",
+  "compared_with": "data/story/effects.json",
+  "rules": {
+    "reads": "A flag read is a choice condition flag field, a flag inside conditions.all, or a condition key that a converted scene writes. A comparison such as >= 0 is not a flag read.",
+    "writes": "A flag write is taken from the converted scene option and its stored effects. clue:, item:, and risk: strings are not flag writes.",
+    "prefix": "A flag: prefix is the same flag id as the unprefixed id.",
+    "listed": "A scene flag write is listed when effects.json has a row for the same scene, node, choice, and flag id."
+  },
+  "counts": {
+    "flag_read_unwritten": 3,
+    "flag_write_unlisted": 6,
+    "effect_row_missing_target": 0
+  },
+  "gaps": [
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "flag_id": "r3_s08_fold_clue_found",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S09",
+      "node_id": "c1",
+      "choice_id": "c1_b",
+      "flag_id": "r3_s08_grey_wax_note",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "flag_read_unwritten",
+      "scene_id": "R3_S10",
+      "node_id": "c1",
+      "choice_id": "c1_a",
+      "flag_id": "r3_s09_hijack_confirmed",
+      "read_field": "conditions.all.flag",
+      "detail": "A scene reads a flag that no converted scene writes."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C1",
+      "choice_id": "A",
+      "flag_id": "FLAG_R3_S04_C1_BRASS_COPY",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C1",
+      "choice_id": "B",
+      "flag_id": "FLAG_R3_S04_C1_BRIBE_LOW",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C1",
+      "choice_id": "C",
+      "flag_id": "FLAG_R3_S04_C1_PROBE_JAKE",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C2",
+      "choice_id": "A",
+      "flag_id": "FLAG_R3_S04_C2_PRESS_WHITEHALL",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C2",
+      "choice_id": "B",
+      "flag_id": "FLAG_R3_S04_C2_DIVERT_TO_JAKE",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    },
+    {
+      "kind": "flag_write_unlisted",
+      "scene_id": "R3_S04",
+      "node_id": "R3_S04_C2",
+      "choice_id": "C",
+      "flag_id": "FLAG_R3_S04_C2_LIABILITY_BLUFF",
+      "write_field": "effects.flag_id",
+      "detail": "A scene file writes a flag that effects.json does not list."
+    }
+  ]
+}
