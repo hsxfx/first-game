@@ -1,0 +1,1356 @@
+{
+  "scene_id": "V03_S29",
+  "title": "萨里回信与冷茶杯盖：第欧根尼后廊的三方借势",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S29_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S29_N35：1882年3月7日21:25，梅格戴严黑丝绒面纱女帽与黑羊皮长手套走出第欧根尼后廊暖阁，双岗靴声缀后，三方借势将在明早头班潮期前见第一道口子。",
+  "location_id": "LOC_DIOGENES_BACK_CORRIDOR",
+  "meta": {
+    "time": "1882年3月7日（星期二）20:30–21:25",
+    "location": "伦敦·第欧根尼俱乐部后廊暖阁",
+    "location_id": "LOC_DIOGENES_BACK_CORRIDOR",
+    "bg_asset_id": "BG_DIOGENES_CORRIDOR_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_mycroft",
+      "char_irene"
+    ],
+    "bgm_id": "BGM_HIGH_SOCIETY_DANGER",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S29_01",
+      "term": "萨里邮戳副本",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S29_N10",
+      "short_def": "迈克罗夫特截留的二月二十七日萨里郡挂号回执复印件，底册留有转寄暗号，与剧院戏服托运单撞号。",
+      "protagonist_note": "这东西捏在白厅手里专用来卡艾琳的软肋，我接得太软会吃亏，接得太硬又怕把她逼急了。"
+    },
+    {
+      "tooltip_id": "TT_V03_S29_02",
+      "term": "白厅电报核销单",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S29_N05",
+      "short_def": "记录三月五日夜南岸船行借用白厅备案电报线发出加密货讯的核销凭证，尾号与达特穆尔邮袋残页同源。",
+      "protagonist_note": "账面缺了一枚码头验舱戳，拿它顺水推舟，正好借白厅的手挤住莫里亚蒂外围船行。"
+    },
+    {
+      "tooltip_id": "TT_V03_S29_03",
+      "term": "第欧根尼后廊暖阁",
+      "category": "环境线索",
+      "unlock_node_id": "V03_S29_N01",
+      "short_def": "帕尔迈尔大街第欧根尼俱乐部后侧的私密会客间，设暗橡木屏风与偏门暗道，当晚已加派双岗。",
+      "protagonist_note": "前厅老先生耳背装聋，后廊却步步是耳朵，冷茶杯盖一合就是白厅的逐客暗号。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S29_N01",
+      "type": "narration",
+      "text": "一八八二年三月七日，星期二，晚八点半。帕尔迈尔大街第欧根尼俱乐部后廊暖阁里，壁炉余烬低低跳着，茶几上两盏红茶早就凉透了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S29_N02"
+    },
+    {
+      "node_id": "V03_S29_N02",
+      "type": "action",
+      "text": "我压低黑丝绒面纱女帽的帽檐，黑羊皮长手套扣到袖口最紧一格，把暗赤铜长发和右腕旧疤严严实实藏在里头。对面，迈克罗夫特早脱了礼帽搁在几旁，指尖慢吞吞摩挲着一只金壳怀表。几面上压着两张纸：一张萨里邮戳副本，一张白厅电报核销单。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S29_N03"
+    },
+    {
+      "node_id": "V03_S29_N03",
+      "type": "dialogue",
+      "text": "「坐吧，凯恩小姐。这盏红茶凉得快，趁还没结油膜，你要是不嫌弃，自己揭盖尝一口。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N04"
+    },
+    {
+      "node_id": "V03_S29_N04",
+      "type": "dialogue",
+      "text": "「劳阁下惦记，我可不敢沾这么金贵的茶叶。八点半叫我绕后门进来，总不能光为了请我喝口冷茶吧？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N05"
+    },
+    {
+      "node_id": "V03_S29_N05",
+      "type": "dialogue",
+      "text": "「白厅的钟准得很，你倒踩着点。前厅老先生耳背，后廊说话稳妥些。先瞧那张核销单吧，三月五号夜里南岸发的加急电报，报尾记号跟达特穆尔邮袋的货号是一个路子。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N06"
+    },
+    {
+      "node_id": "V03_S29_N06",
+      "type": "thought",
+      "text": "他话只说了半句，眼神却往暗橡木屏风那边扫了一下。茶几角多了一只细瓷茶托，刚才仆役没端第三盏茶进来。屏风后头还坐着人。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N07"
+    },
+    {
+      "node_id": "V03_S29_N07",
+      "type": "action",
+      "text": "屏风后头响了一声轻脆的磕碰，冷茶杯盖搭回了杯沿。艾琳·艾德勒绕过漆面转角坐进了暖阁灯影里，黑羽酒红剧场宽檐帽压低了眉眼，蕾丝袖口下那枚空心银戒藏得极稳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S29_N08"
+    },
+    {
+      "node_id": "V03_S29_N08",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生请客，爱挑闷罐子一样的暖阁。凯恩小姐别见怪，我早到了一刻钟，替欧陆交还旧信，顺道蹭了杯冷茶。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N09"
+    },
+    {
+      "node_id": "V03_S29_N09",
+      "type": "dialogue",
+      "text": "「艾德勒小姐客气了。有您撑场面，这暖阁再冷也不亏。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N10"
+    },
+    {
+      "node_id": "V03_S29_N10",
+      "type": "dialogue",
+      "text": "「旧信已经收妥了。艾德勒小姐再瞧瞧那张复印件吧。二月二十七日萨里郡寄出的挂号回执，邮局底册留了个转寄暗号，和剧院的戏服托运单撞了号。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N11"
+    },
+    {
+      "node_id": "V03_S29_N11",
+      "type": "dialogue",
+      "text": "「萨里乡下做裙撑的老裁缝，字写得潦草有什么稀奇。先生连定衬布的账也要核对，内阁真清闲。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N12"
+    },
+    {
+      "node_id": "V03_S29_N12",
+      "type": "dialogue",
+      "text": "「裁缝可不用每月底换两趟邮局寄汇票，也不用避开总站分拣员。白厅明早派书记员去村里核实收信人的姓氏，想来也没人拦。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N13"
+    },
+    {
+      "node_id": "V03_S29_N13",
+      "type": "action",
+      "text": "艾琳端茶盏的手指顿了顿，拇指压住袖口里藏着的空心银戒，面上笑意浅了两分。她的目光落回了我黑丝绒面纱上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S29_N14"
+    },
+    {
+      "node_id": "V03_S29_N14",
+      "type": "dialogue",
+      "text": "「凯恩小姐常给西区送药材和包裹，这戏服单的规矩您比白厅熟。替我说说，那串字母是不是货栈写错的？」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1"
+    },
+    {
+      "node_id": "V03_S29_C1_A_1",
+      "type": "dialogue",
+      "text": "「阁下，那串号子我还真见过。上个月剧院托东区药房代寄除蛀樟脑和演出衬布，南岸货栈图省事，把萨里乡下的回执单跟戏服单钉在同一本底账上。白厅真派人去小村敲门，怕是要把老裁缝吓得连夜搬走。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_2"
+    },
+    {
+      "node_id": "V03_S29_C1_A_2",
+      "type": "dialogue",
+      "text": "「哦？你替艾德勒小姐圆得倒利落。樟脑和衬布能走挂号汇票，南岸货栈的账房先生确实比我手下有创意。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_3"
+    },
+    {
+      "node_id": "V03_S29_C1_A_3",
+      "type": "dialogue",
+      "text": "「凯恩小姐记性真好。这份情我记下了，明晚后台收工后，帕尔迈尔那两个拉活的车夫我叫他们去你药房门口候着，有跑腿的脏活尽管使唤。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_4"
+    },
+    {
+      "node_id": "V03_S29_C1_A_4",
+      "type": "thought",
+      "text": "艾琳松开袖口那下很轻，人情算是落稳了。白厅没立刻撕破脸，可迈克罗夫特的眼神明白告诉我，这笔账他先挂在门廊上，晚些时候总要连本讨回来。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N19"
+    },
+    {
+      "node_id": "V03_S29_C1_B_1",
+      "type": "dialogue",
+      "text": "「货栈拼错单子倒常见，不过萨里那边确实有两张回执没经我的手。阁下真要查，不妨先让我拿剧场车夫的跑单对一遍日期；省得白厅白跑乡下，艾德勒小姐也不至于丢了体面。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_2"
+    },
+    {
+      "node_id": "V03_S29_C1_B_2",
+      "type": "dialogue",
+      "text": "「小姑娘算盘打得挺响。行吧，既然要对日期，那三个给贵族府邸送戏服的女工，明早我也拨给你问话。只是记住一条，乡下人胆子小，谁也不许去惊动。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_3"
+    },
+    {
+      "node_id": "V03_S29_C1_B_3",
+      "type": "dialogue",
+      "text": "「很好。既然二位自己愿意先理清账目，萨里郡那两位书记员我就晚两天再派。只是两天之后，我要看到干净的结论。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_4"
+    },
+    {
+      "node_id": "V03_S29_C1_B_4",
+      "type": "thought",
+      "text": "话留了半截，艾琳咬牙把女工线吐了出来，迈克罗夫特也只给了四十八小时喘息。两端都挂着钩子，倒挺合我意。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N19"
+    },
+    {
+      "node_id": "V03_S29_C1_C_1",
+      "type": "dialogue",
+      "text": "「哎哟，艾德勒小姐高看我了。我一个替药铺跑腿的，哪看得懂西区剧院的挂号托运单呀。阁下桌上那两张纸，我连邮戳字迹都认不全呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_2"
+    },
+    {
+      "node_id": "V03_S29_C1_C_2",
+      "type": "dialogue",
+      "text": "「凯恩小姐倒会装糊涂。行，那我就不兜圈子了，先生。萨里那封信与欧陆旧档毫无瓜葛，您要是硬派人去敲乡下的门，明天伦敦日报上可就不止登歌剧广告了。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_3"
+    },
+    {
+      "node_id": "V03_S29_C1_C_3",
+      "type": "dialogue",
+      "text": "「威胁内务部算不上高明，艾德勒小姐。不过我今晚召二位来，确实不只为了萨里郡那张废纸。旧信既已交还，这笔私账先搁一边。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_4"
+    },
+    {
+      "node_id": "V03_S29_C1_C_4",
+      "type": "thought",
+      "text": "艾琳手底下还攥着能捅上日报的副本，怪不得她敢硬顶白厅。她刚才看我那眼冷得很，可至少我把两边的底价都称出来了。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N19"
+    },
+    {
+      "node_id": "V03_S29_N19",
+      "type": "action",
+      "text": "迈克罗夫特伸出两根手指，把萨里邮戳副本轻轻扣在怀表下面，顺手把那张白厅电报核销单推到了桌沿，正对着我的黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S29_N20"
+    },
+    {
+      "node_id": "V03_S29_N20",
+      "type": "dialogue",
+      "text": "「萨里的事暂且压下。三月五号夜里，南岸一家挂名船行借白厅备案电报线发了三条加密货讯，保人是贝克街附近的一间空办公室。你在南岸走动多，该听过东家是谁。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N21"
+    },
+    {
+      "node_id": "V03_S29_N21",
+      "type": "dialogue",
+      "text": "「南岸船行那么多，干私活的少说七八家。阁下不点明哪座泊位，我哪敢瞎猜呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N22"
+    },
+    {
+      "node_id": "V03_S29_N22",
+      "type": "dialogue",
+      "text": "「七号泊位往东，驳船专跑多佛夜班。白厅外围盯梢已经记下这一周来往的马车号了，后廊今晚也加了双岗。你要是继续装傻，内务部只好顺着药房进货单查过去。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N23"
+    },
+    {
+      "node_id": "V03_S29_N23",
+      "type": "thought",
+      "text": "盯梢都摸到后廊偏门了，再拿药房打掩护准被掀个底朝天。七号泊位往东跑夜班驳船，十有八九挂在莫里亚蒂外围船行名下。干脆把刀锋引去咬那家船行，省得白厅查到我头上。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N24"
+    },
+    {
+      "node_id": "V03_S29_N24",
+      "type": "dialogue",
+      "text": "「先生倒会算总账。不过七号泊位确实不安生，前天夜里我的车夫瞧见他们往空箱里搬铅块，押车人穿得跟学院书记员一样齐整。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N25"
+    },
+    {
+      "node_id": "V03_S29_N25",
+      "type": "dialogue",
+      "text": "「铅块、空箱、夜间电报。莫里亚蒂那位外围掌柜近来手伸得太长。凯恩小姐，想让我怎么动这家船行，你开个价。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N26"
+    },
+    {
+      "node_id": "V03_S29_N26",
+      "type": "thought",
+      "text": "他终于肯递笔了。艾琳那句铅块消息刚好补上缺口。得借白厅的手挤莫里亚蒂外围船行一口，顺便把自己从后廊双岗里摘出来。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_C2"
+    },
+    {
+      "node_id": "V03_S29_C2_A_1",
+      "type": "dialogue",
+      "text": "「阁下瞧核销单右上角的税号，少盖了一枚码头验舱戳。您不用动苏格兰场，只要明早叫海关税务司顺着这枚缺戳把七号泊位的仓门封三天，船行急着赶多佛潮期，压仓的铅块自己就得浮出来。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_2"
+    },
+    {
+      "node_id": "V03_S29_C2_A_2",
+      "type": "dialogue",
+      "text": "「拿税戳卡船期，倒省了内阁不少口舌。行，明早六点海关就会下封仓单，三天内一条船也别想出港。作为交换，你的南岸药房这周免检。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_3"
+    },
+    {
+      "node_id": "V03_S29_C2_A_3",
+      "type": "dialogue",
+      "text": "「干脆利落。海关一封门，那些穿得像书记员的押车人准会急着换泊位，到时候我的车夫替你们记车牌。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_4"
+    },
+    {
+      "node_id": "V03_S29_C2_A_4",
+      "type": "thought",
+      "text": "封仓单一下，船行三天动弹不得，我的药房也得了一周空档。莫里亚蒂那头吃这么个闷亏，迟早要查是谁递的税号。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N31"
+    },
+    {
+      "node_id": "V03_S29_C2_B_1",
+      "type": "dialogue",
+      "text": "「直接封仓容易惊草。不如请阁下让人往码头公文箱里漏一份改过舱号的假报关单，把铅块写成军械备件。莫里亚蒂的掌柜多疑得很，今晚准会连夜挪船换库，咱们趁他挪窝看清真正的接货人。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_2"
+    },
+    {
+      "node_id": "V03_S29_C2_B_2",
+      "type": "dialogue",
+      "text": "「你倒是胆大，敢拿假报关单钓鱼。也罢，这份脏活算白厅配合你一回。要是明天退潮前鱼没咬钩，核销单上那道电报签收章，我就照章算在你头上了。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_3"
+    },
+    {
+      "node_id": "V03_S29_C2_B_3",
+      "type": "dialogue",
+      "text": "「挪窝最怕黑灯瞎火。阁下别光漏单子，顺道叫河警少巡一趟东口，省得吓缩了他们。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_4"
+    },
+    {
+      "node_id": "V03_S29_C2_B_4",
+      "type": "thought",
+      "text": "这一步踩在钢丝上，骗得到船行就能揪出背后接货的狐狸，骗不到我就得替白厅背黑锅。明早退潮前绝不能打盹。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N31"
+    },
+    {
+      "node_id": "V03_S29_C2_C_1",
+      "type": "dialogue",
+      "text": "「阁下要查电报暗账，我不敢拦。只是帕尔迈尔后廊和西区那几双盯梢的眼睛要是今晚还不撤，船行的人早吓跑了。您把眼线收回去，明晚驳货的夜路我和艾德勒小姐的人去卡，省得白厅沾一身码头泥。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_2"
+    },
+    {
+      "node_id": "V03_S29_C2_C_2",
+      "type": "dialogue",
+      "text": "「想把白厅的眼睛支开，自己留着暗线办差。算盘精明，可惜我向来不爱赊账。后廊的岗哨我可以撤掉一半，剩下那一半，得看你明早交回几张货单。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_3"
+    },
+    {
+      "node_id": "V03_S29_C2_C_3",
+      "type": "dialogue",
+      "text": "「撤一半也够了，凯恩小姐。我手底下车夫熟悉窄巷，避开那几个穿大衣的板凳哨兵不算难事。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_4"
+    },
+    {
+      "node_id": "V03_S29_C2_C_4",
+      "type": "thought",
+      "text": "白厅肯松开一半盯梢已经难得，剩下的全看我和艾琳明晚怎么抢下南岸那条驳货暗路。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S29_N31"
+    },
+    {
+      "node_id": "V03_S29_N31",
+      "type": "action",
+      "text": "迈克罗夫特啪地合上金壳怀表盖，连同那张白厅电报核销单一起压进马甲口袋。桌上的冷红茶一口没动，杯沿浮着一层细薄的茶油。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S29_N32"
+    },
+    {
+      "node_id": "V03_S29_N32",
+      "type": "dialogue",
+      "text": "「九点二十五了，茶也凉透了。二位慢走，后门马车已经备好。提醒一句，明早头班潮期过了，船行那边谁先出血，可不由得我们在这间暖阁里说了算。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N33"
+    },
+    {
+      "node_id": "V03_S29_N33",
+      "type": "dialogue",
+      "text": "「多谢先生款待。凯恩小姐，台阶滑，出门把面纱扶稳些。明晚的消息按规矩单次结清，出了纰漏，各凭本事脱身。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N34"
+    },
+    {
+      "node_id": "V03_S29_N34",
+      "type": "dialogue",
+      "text": "「放心吧，艾德勒小姐，我的帽子稳得很。阁下慢慢养神，明早潮水一落，咱们各自对账。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S29_N35"
+    },
+    {
+      "node_id": "V03_S29_N35",
+      "type": "narration",
+      "text": "九点二十五分，我扶稳黑丝绒面纱女帽，隔着黑羊皮长手套推开暖阁暗门。帕尔迈尔大街的冷雾扑在帽檐上，后廊那道双岗的靴声不远不近地缀在身后，明早头班潮期之前，这场三方借势才刚见第一道口子。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S29_C1",
+      "prompt": "艾琳把球轻飘飘推到我脚边，迈克罗夫特正拿怀表盖等着我开口。萨里郡那张邮戳副本就压在桌心，我该怎么接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S29_C1_A",
+          "text": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_shield_irene_surrey",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_A_1",
+          "label": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。",
+          "source_text": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。"
+        },
+        {
+          "choice_id": "V03_S29_C1_B",
+          "text": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_trade_postmark_half",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_B_1",
+          "label": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。",
+          "source_text": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。"
+        },
+        {
+          "choice_id": "V03_S29_C1_C",
+          "text": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_stay_silent_pressure",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_C_1",
+          "label": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。",
+          "source_text": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。"
+        }
+      ],
+      "choice_group": "V03_S29_C1"
+    },
+    {
+      "node_id": "V03_S29_C2",
+      "prompt": "白厅电报核销单摊在面前，七号泊位的夜船明天清晨就要结关。我该怎么借迈克罗夫特的手挤住莫里亚蒂外围船行：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S29_C2_A",
+          "text": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_redirect_customs_audit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_A_1",
+          "label": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。",
+          "source_text": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。"
+        },
+        {
+          "choice_id": "V03_S29_C2_B",
+          "text": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_leak_false_manifest",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_B_1",
+          "label": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。",
+          "source_text": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。"
+        },
+        {
+          "choice_id": "V03_S29_C2_C",
+          "text": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_swap_watch_for_lane",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_C_1",
+          "label": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。",
+          "source_text": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。"
+        }
+      ],
+      "choice_group": "V03_S29_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S29_N01",
+      "type": "narration",
+      "next_node_id": "V03_S29_N02",
+      "text": "一八八二年三月七日，星期二，晚八点半。帕尔迈尔大街第欧根尼俱乐部后廊暖阁里，壁炉余烬低低跳着，茶几上两盏红茶早就凉透了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S29_N02",
+      "type": "action",
+      "next_node_id": "V03_S29_N03",
+      "text": "我压低黑丝绒面纱女帽的帽檐，黑羊皮长手套扣到袖口最紧一格，把暗赤铜长发和右腕旧疤严严实实藏在里头。对面，迈克罗夫特早脱了礼帽搁在几旁，指尖慢吞吞摩挲着一只金壳怀表。几面上压着两张纸：一张萨里邮戳副本，一张白厅电报核销单。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S29_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N04",
+      "text": "「坐吧，凯恩小姐。这盏红茶凉得快，趁还没结油膜，你要是不嫌弃，自己揭盖尝一口。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N05",
+      "text": "「劳阁下惦记，我可不敢沾这么金贵的茶叶。八点半叫我绕后门进来，总不能光为了请我喝口冷茶吧？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N06",
+      "text": "「白厅的钟准得很，你倒踩着点。前厅老先生耳背，后廊说话稳妥些。先瞧那张核销单吧，三月五号夜里南岸发的加急电报，报尾记号跟达特穆尔邮袋的货号是一个路子。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N06",
+      "type": "thought",
+      "next_node_id": "V03_S29_N07",
+      "text": "他话只说了半句，眼神却往暗橡木屏风那边扫了一下。茶几角多了一只细瓷茶托，刚才仆役没端第三盏茶进来。屏风后头还坐着人。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_N07",
+      "type": "action",
+      "next_node_id": "V03_S29_N08",
+      "text": "屏风后头响了一声轻脆的磕碰，冷茶杯盖搭回了杯沿。艾琳·艾德勒绕过漆面转角坐进了暖阁灯影里，黑羽酒红剧场宽檐帽压低了眉眼，蕾丝袖口下那枚空心银戒藏得极稳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S29_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N09",
+      "text": "「福尔摩斯先生请客，爱挑闷罐子一样的暖阁。凯恩小姐别见怪，我早到了一刻钟，替欧陆交还旧信，顺道蹭了杯冷茶。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N10",
+      "text": "「艾德勒小姐客气了。有您撑场面，这暖阁再冷也不亏。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N11",
+      "text": "「旧信已经收妥了。艾德勒小姐再瞧瞧那张复印件吧。二月二十七日萨里郡寄出的挂号回执，邮局底册留了个转寄暗号，和剧院的戏服托运单撞了号。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N12",
+      "text": "「萨里乡下做裙撑的老裁缝，字写得潦草有什么稀奇。先生连定衬布的账也要核对，内阁真清闲。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N13",
+      "text": "「裁缝可不用每月底换两趟邮局寄汇票，也不用避开总站分拣员。白厅明早派书记员去村里核实收信人的姓氏，想来也没人拦。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N13",
+      "type": "action",
+      "next_node_id": "V03_S29_N14",
+      "text": "艾琳端茶盏的手指顿了顿，拇指压住袖口里藏着的空心银戒，面上笑意浅了两分。她的目光落回了我黑丝绒面纱上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S29_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1",
+      "text": "「凯恩小姐常给西区送药材和包裹，这戏服单的规矩您比白厅熟。替我说说，那串字母是不是货栈写错的？」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1",
+      "type": "choice",
+      "prompt": "艾琳把球轻飘飘推到我脚边，迈克罗夫特正拿怀表盖等着我开口。萨里郡那张邮戳副本就压在桌心，我该怎么接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S29_C1_A",
+          "text": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_shield_irene_surrey",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_A_1",
+          "label": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。",
+          "source_text": "替艾琳打圆场，把萨里邮戳往东区药材与戏服混寄的错账上引，保下乡下血亲，暗换伦敦暗网。"
+        },
+        {
+          "choice_id": "V03_S29_C1_B",
+          "text": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_trade_postmark_half",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_B_1",
+          "label": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。",
+          "source_text": "不戳破乡下血亲姓氏，却只帮她挡下一半怀疑，借机逼艾琳当场许下车夫与女佣的夜巡消息线。"
+        },
+        {
+          "choice_id": "V03_S29_C1_C",
+          "text": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c1_stay_silent_pressure",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C1_C_1",
+          "label": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。",
+          "source_text": "装作不认得萨里邮戳格式，任迈克罗夫特继续施压，先摸清艾琳那封王室旧信的真实分量再抬价。"
+        }
+      ],
+      "choice_group": "V03_S29_C1"
+    },
+    {
+      "node_id": "V03_S29_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_2",
+      "text": "「阁下，那串号子我还真见过。上个月剧院托东区药房代寄除蛀樟脑和演出衬布，南岸货栈图省事，把萨里乡下的回执单跟戏服单钉在同一本底账上。白厅真派人去小村敲门，怕是要把老裁缝吓得连夜搬走。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_3",
+      "text": "「哦？你替艾德勒小姐圆得倒利落。樟脑和衬布能走挂号汇票，南岸货栈的账房先生确实比我手下有创意。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_A_4",
+      "text": "「凯恩小姐记性真好。这份情我记下了，明晚后台收工后，帕尔迈尔那两个拉活的车夫我叫他们去你药房门口候着，有跑腿的脏活尽管使唤。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_A_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N19",
+      "text": "艾琳松开袖口那下很轻，人情算是落稳了。白厅没立刻撕破脸，可迈克罗夫特的眼神明白告诉我，这笔账他先挂在门廊上，晚些时候总要连本讨回来。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_2",
+      "text": "「货栈拼错单子倒常见，不过萨里那边确实有两张回执没经我的手。阁下真要查，不妨先让我拿剧场车夫的跑单对一遍日期；省得白厅白跑乡下，艾德勒小姐也不至于丢了体面。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_3",
+      "text": "「小姑娘算盘打得挺响。行吧，既然要对日期，那三个给贵族府邸送戏服的女工，明早我也拨给你问话。只是记住一条，乡下人胆子小，谁也不许去惊动。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_B_4",
+      "text": "「很好。既然二位自己愿意先理清账目，萨里郡那两位书记员我就晚两天再派。只是两天之后，我要看到干净的结论。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_B_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N19",
+      "text": "话留了半截，艾琳咬牙把女工线吐了出来，迈克罗夫特也只给了四十八小时喘息。两端都挂着钩子，倒挺合我意。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_2",
+      "text": "「哎哟，艾德勒小姐高看我了。我一个替药铺跑腿的，哪看得懂西区剧院的挂号托运单呀。阁下桌上那两张纸，我连邮戳字迹都认不全呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_3",
+      "text": "「凯恩小姐倒会装糊涂。行，那我就不兜圈子了，先生。萨里那封信与欧陆旧档毫无瓜葛，您要是硬派人去敲乡下的门，明天伦敦日报上可就不止登歌剧广告了。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C1_C_4",
+      "text": "「威胁内务部算不上高明，艾德勒小姐。不过我今晚召二位来，确实不只为了萨里郡那张废纸。旧信既已交还，这笔私账先搁一边。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C1_C_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N19",
+      "text": "艾琳手底下还攥着能捅上日报的副本，怪不得她敢硬顶白厅。她刚才看我那眼冷得很，可至少我把两边的底价都称出来了。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_N19",
+      "type": "action",
+      "next_node_id": "V03_S29_N20",
+      "text": "迈克罗夫特伸出两根手指，把萨里邮戳副本轻轻扣在怀表下面，顺手把那张白厅电报核销单推到了桌沿，正对着我的黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S29_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N21",
+      "text": "「萨里的事暂且压下。三月五号夜里，南岸一家挂名船行借白厅备案电报线发了三条加密货讯，保人是贝克街附近的一间空办公室。你在南岸走动多，该听过东家是谁。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N22",
+      "text": "「南岸船行那么多，干私活的少说七八家。阁下不点明哪座泊位，我哪敢瞎猜呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N23",
+      "text": "「七号泊位往东，驳船专跑多佛夜班。白厅外围盯梢已经记下这一周来往的马车号了，后廊今晚也加了双岗。你要是继续装傻，内务部只好顺着药房进货单查过去。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N23",
+      "type": "thought",
+      "next_node_id": "V03_S29_N24",
+      "text": "盯梢都摸到后廊偏门了，再拿药房打掩护准被掀个底朝天。七号泊位往东跑夜班驳船，十有八九挂在莫里亚蒂外围船行名下。干脆把刀锋引去咬那家船行，省得白厅查到我头上。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N25",
+      "text": "「先生倒会算总账。不过七号泊位确实不安生，前天夜里我的车夫瞧见他们往空箱里搬铅块，押车人穿得跟学院书记员一样齐整。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N26",
+      "text": "「铅块、空箱、夜间电报。莫里亚蒂那位外围掌柜近来手伸得太长。凯恩小姐，想让我怎么动这家船行，你开个价。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N26",
+      "type": "thought",
+      "next_node_id": "V03_S29_C2",
+      "text": "他终于肯递笔了。艾琳那句铅块消息刚好补上缺口。得借白厅的手挤莫里亚蒂外围船行一口，顺便把自己从后廊双岗里摘出来。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_C2",
+      "type": "choice",
+      "prompt": "白厅电报核销单摊在面前，七号泊位的夜船明天清晨就要结关。我该怎么借迈克罗夫特的手挤住莫里亚蒂外围船行：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S29_C2_A",
+          "text": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_redirect_customs_audit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_A_1",
+          "label": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。",
+          "source_text": "指明核销单上的港务错漏，请迈克罗夫特借海关查仓直接卡死船行的清关船期。"
+        },
+        {
+          "choice_id": "V03_S29_C2_B",
+          "text": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_leak_false_manifest",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_B_1",
+          "label": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。",
+          "source_text": "请迈克罗夫特放出一份改过舱号的假报关单，诱船行夜里自己改道露脚。"
+        },
+        {
+          "choice_id": "V03_S29_C2_C",
+          "text": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s29_c2_swap_watch_for_lane",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S29_C2_C_1",
+          "label": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。",
+          "source_text": "拿暗账核销风险换白厅撤走西区外围眼线，自己借艾琳车夫网去断船行夜驳线。"
+        }
+      ],
+      "choice_group": "V03_S29_C2"
+    },
+    {
+      "node_id": "V03_S29_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_2",
+      "text": "「阁下瞧核销单右上角的税号，少盖了一枚码头验舱戳。您不用动苏格兰场，只要明早叫海关税务司顺着这枚缺戳把七号泊位的仓门封三天，船行急着赶多佛潮期，压仓的铅块自己就得浮出来。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_3",
+      "text": "「拿税戳卡船期，倒省了内阁不少口舌。行，明早六点海关就会下封仓单，三天内一条船也别想出港。作为交换，你的南岸药房这周免检。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_A_4",
+      "text": "「干脆利落。海关一封门，那些穿得像书记员的押车人准会急着换泊位，到时候我的车夫替你们记车牌。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_A_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N31",
+      "text": "封仓单一下，船行三天动弹不得，我的药房也得了一周空档。莫里亚蒂那头吃这么个闷亏，迟早要查是谁递的税号。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_2",
+      "text": "「直接封仓容易惊草。不如请阁下让人往码头公文箱里漏一份改过舱号的假报关单，把铅块写成军械备件。莫里亚蒂的掌柜多疑得很，今晚准会连夜挪船换库，咱们趁他挪窝看清真正的接货人。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_3",
+      "text": "「你倒是胆大，敢拿假报关单钓鱼。也罢，这份脏活算白厅配合你一回。要是明天退潮前鱼没咬钩，核销单上那道电报签收章，我就照章算在你头上了。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_B_4",
+      "text": "「挪窝最怕黑灯瞎火。阁下别光漏单子，顺道叫河警少巡一趟东口，省得吓缩了他们。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_B_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N31",
+      "text": "这一步踩在钢丝上，骗得到船行就能揪出背后接货的狐狸，骗不到我就得替白厅背黑锅。明早退潮前绝不能打盹。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_2",
+      "text": "「阁下要查电报暗账，我不敢拦。只是帕尔迈尔后廊和西区那几双盯梢的眼睛要是今晚还不撤，船行的人早吓跑了。您把眼线收回去，明晚驳货的夜路我和艾德勒小姐的人去卡，省得白厅沾一身码头泥。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_3",
+      "text": "「想把白厅的眼睛支开，自己留着暗线办差。算盘精明，可惜我向来不爱赊账。后廊的岗哨我可以撤掉一半，剩下那一半，得看你明早交回几张货单。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_C2_C_4",
+      "text": "「撤一半也够了，凯恩小姐。我手底下车夫熟悉窄巷，避开那几个穿大衣的板凳哨兵不算难事。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_C2_C_4",
+      "type": "thought",
+      "next_node_id": "V03_S29_N31",
+      "text": "白厅肯松开一半盯梢已经难得，剩下的全看我和艾琳明晚怎么抢下南岸那条驳货暗路。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S29_N31",
+      "type": "action",
+      "next_node_id": "V03_S29_N32",
+      "text": "迈克罗夫特啪地合上金壳怀表盖，连同那张白厅电报核销单一起压进马甲口袋。桌上的冷红茶一口没动，杯沿浮着一层细薄的茶油。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S29_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N33",
+      "text": "「九点二十五了，茶也凉透了。二位慢走，后门马车已经备好。提醒一句，明早头班潮期过了，船行那边谁先出血，可不由得我们在这间暖阁里说了算。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N34",
+      "text": "「多谢先生款待。凯恩小姐，台阶滑，出门把面纱扶稳些。明晚的消息按规矩单次结清，出了纰漏，各凭本事脱身。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N34",
+      "type": "dialogue",
+      "next_node_id": "V03_S29_N35",
+      "text": "「放心吧，艾德勒小姐，我的帽子稳得很。阁下慢慢养神，明早潮水一落，咱们各自对账。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S29_N35",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "九点二十五分，我扶稳黑丝绒面纱女帽，隔着黑羊皮长手套推开暖阁暗门。帕尔迈尔大街的冷雾扑在帽檐上，后廊那道双岗的靴声不远不近地缀在身后，明早头班潮期之前，这场三方借势才刚见第一道口子。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

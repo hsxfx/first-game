@@ -1,0 +1,1535 @@
+{
+  "scene_id": "V05_S17",
+  "title": "电键滴答与红纱提单：迈林根邮局的雨夜换手",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S17_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S17_N035：1882年5月5日20:15，迈林根电报邮局封线落锁，艾琳先一步离去筹备明早06:00歌剧班下山，琼决定天亮后再探瀑崖下游，梅格戴紧黑羊皮长手套与暗发夹领巾隐匿红发，带着新换手的巴塞尔情报踏入暴雪前的寒雨。",
+  "location_id": "loc_meiringen_telegraph_office",
+  "meta": {
+    "time": "1882-05-05 星期五 19:20-20:15",
+    "location": "瑞士·迈林根镇电报邮局木柜台与侧廊（室内）",
+    "location_id": "loc_meiringen_telegraph_office",
+    "bg_asset_id": "BG_MEIRINGEN_TELEGRAPH_RAIN_V1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_joan"
+    ],
+    "bgm_id": "bgm_meiringen_morse_rain",
+    "hat_state_log": {
+      "char_mc": "进邮局后脱湿外氅，压紧暗发夹与领巾严密隐匿赤铜色红发，全程佩戴黑羊皮长手套遮掩右腕旧疤；出门前重新披上湿外氅并复检暗发夹与领巾。",
+      "char_joan": "进邮局后摘下湿透的深绿圆帽掸去水珠挂在衣架边，离开前重新戴正。",
+      "char_irene": "前厅柜台发报时佩戴黑羽酒红宽檐礼帽；退入侧廊后解披肩摘帽搁于长凳，离场前重新戴好理平薄纱。"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S17_01",
+      "glossary_id": "GL_V05_WET_SILVER_CASE",
+      "term": "湿透的银烟盒与残纸角",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S17_N015",
+      "short_def": "在瀑崖雾散后拾获的瘪角银烟盒与半片焦边残纸，纸上残存与伦敦帕廷顿抄件一致的蓝墨水编号。",
+      "protagonist_note": "箱子空着，人影没见着，但编号绝不会自己长腿跑出来。"
+    },
+    {
+      "tooltip_id": "TT_V05_S17_02",
+      "glossary_id": "GL_V05_BASEL_RED_BILL",
+      "term": "红纱巴塞尔金库提单",
+      "category": "核心信物",
+      "unlock_node_id": "V05_S17_N020",
+      "short_def": "艾琳夹在乐谱中的巴塞尔私银提单副本，以细红纱线封边，须与骑缝残页核对后方可开启寄存匣。",
+      "protagonist_note": "认票不认人的金库，才最方便我们把水搅浑。"
+    },
+    {
+      "tooltip_id": "TT_V05_S17_03",
+      "glossary_id": "GL_V05_OPERA_TRUNK_SLOT",
+      "term": "歌剧班戏箱暗夹层",
+      "category": "关键机制",
+      "unlock_node_id": "V05_S17_C2_A3",
+      "short_def": "皇家歌剧院演出箱底层改装的隐蔽暗格，借名伶巡演行李规避瑞士与英伦边境例行抽检。",
+      "protagonist_note": "借名伶的体面行方便，比自己硬闯海关划算得多。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S17_N001",
+      "type": "narration",
+      "text": "一八八二年五月五日，星期五，晚七点二十分。暴雪前的寒雨压着迈林根的石板街，电报邮局橡木柜台后，莫尔斯电键一记紧过一记。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S17_N002"
+    },
+    {
+      "node_id": "V05_S17_N002",
+      "type": "action",
+      "text": "我闪进门廊脱下湿外氅挂上铜钩，按紧了暗发夹与领巾藏严红发，黑羊皮手套遮住旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N003"
+    },
+    {
+      "node_id": "V05_S17_N003",
+      "type": "action",
+      "text": "琼·华生带严门扇，摘下湿透的深绿圆帽掸了水挂好，右手顺手按住了左肩。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N004"
+    },
+    {
+      "node_id": "V05_S17_N004",
+      "type": "dialogue",
+      "text": "「暖炉烧着，湿靴子别久站门垫。瀑崖那边的雾散得太快了，巡山人说半小时前崖下已再没听见半点人声。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N005"
+    },
+    {
+      "node_id": "V05_S17_N005",
+      "type": "dialogue",
+      "text": "「放心，华生医生，我还没那么容易折在山里。崖底白雾一片，福尔摩斯小姐和莫里亚蒂教授眼下在哪儿谁也说不准，我们先摸清电报线再说。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N006"
+    },
+    {
+      "node_id": "V05_S17_N006",
+      "type": "action",
+      "text": "柜台的油灯晃了一下。一名戴黑羽酒红宽檐礼帽的女子伏在窗边，蕾丝手套压着带维也纳边纹的深蓝护照，把电报稿推给了职员。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N007"
+    },
+    {
+      "node_id": "V05_S17_N007",
+      "type": "thought",
+      "text": "（艾琳·阿德勒？昨夜在驿站马棚碰面时她不是说清早便走的么，怎么还滞留在前厅发报？那本维也纳蓝皮护照右下角的印泥泛乌，透着假味。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S17_N008"
+    },
+    {
+      "node_id": "V05_S17_N008",
+      "type": "action",
+      "text": "我轻拽琼的袖口挪向侧廊。艾琳没回头，把银币按上了单角，尾音轻扬。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N009"
+    },
+    {
+      "node_id": "V05_S17_N009",
+      "type": "dialogue",
+      "text": "「请走巴塞尔的加急线，回执只留我姓氏简写即可。……二位躲在邮袋后头偷听，靴底的雨水可要把木地板泡发了。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N010"
+    },
+    {
+      "node_id": "V05_S17_N010",
+      "type": "dialogue",
+      "text": "「艾德勒小姐的耳朵倒灵光。昨夜马棚一别，我还当大名伶清早就随戏班下山了，哪想到今晚又在前厅撞见您排戏？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N011"
+    },
+    {
+      "node_id": "V05_S17_N011",
+      "type": "dialogue",
+      "text": "「大雪快封了隘口，外头的柜台人杂。进来坐吧，华生医生，您的脸色比山谷里的白雾还要惨白。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N012"
+    },
+    {
+      "node_id": "V05_S17_N012",
+      "type": "action",
+      "text": "她收起回执领我们进了侧廊，厚呢帘一落，电键声闷成了鼓点。艾琳解下披肩摘帽搁上长凳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N013"
+    },
+    {
+      "node_id": "V05_S17_N013",
+      "type": "dialogue",
+      "text": "「艾德勒小姐，您滞留到了今晚再走巴塞尔中转发报，究竟是为了夏洛蒂，还是为了别的人？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N014"
+    },
+    {
+      "node_id": "V05_S17_N014",
+      "type": "dialogue",
+      "text": "「问得真直白，华生医生。我原定今晨押着戏箱下山，可下午瀑崖闹出了那样大的动静，我总得先查清那位侦探有没有把我拖下水。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N015"
+    },
+    {
+      "node_id": "V05_S17_N015",
+      "type": "action",
+      "text": "我摊开内袋的油纸包，露出雾散后从崖缝里拾回的瘪角银烟盒与半片焦纸。艾琳目光一落，指尖停住了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N016"
+    },
+    {
+      "node_id": "V05_S17_N016",
+      "type": "thought",
+      "text": "（她乐谱夹缝里露出了一截细红纱，正是金库封提单的线绳。帘外电键愈发急促，得先抢占话头。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S17_C1"
+    },
+    {
+      "node_id": "V05_S17_C1_A1",
+      "type": "dialogue",
+      "text": "「艾德勒小姐，您那本维也纳蓝皮护照挺体面，可惜右下角的海关暗戳油墨发乌，连巴塞尔的边检都骗不过。刚才那封加急电，是报平安，还是替谁催放行的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C1_A2"
+    },
+    {
+      "node_id": "V05_S17_C1_A2",
+      "type": "action",
+      "text": "艾琳微顿，收起了歌剧院里的慵懒笑意，指间的空心银戒在灯下转了半圈。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C1_A3"
+    },
+    {
+      "node_id": "V05_S17_C1_A3",
+      "type": "dialogue",
+      "text": "「眼力还是这么刁。行，我直说——护照是托旧识赶印的假货，电报发给了巴塞尔私银的库管，让他明早先冻住那只寄存匣。至于匣里压着谁的旧账，你们比我更急着看。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N017"
+    },
+    {
+      "node_id": "V05_S17_C1_B1",
+      "type": "action",
+      "text": "我替琼拉过木凳挡在她与艾琳之间，语气放软了三分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C1_B2"
+    },
+    {
+      "node_id": "V05_S17_C1_B2",
+      "type": "dialogue",
+      "text": "「华生医生从瀑崖一路折返，肩伤都犯了，经不起这般猜哑谜。艾德勒小姐，我们先交个实底：您占着前厅那条电报线，一会儿让不让我们往伦敦递信？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C1_B3"
+    },
+    {
+      "node_id": "V05_S17_C1_B3",
+      "type": "dialogue",
+      "text": "「难得见你替人撑伞。放心，我发往巴塞尔的短码只占两分钟，伦敦线八点前空着呢。不过提醒一句，白厅今午已经派人盯住了迈林根的发报底簿。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N017"
+    },
+    {
+      "node_id": "V05_S17_C1_C1",
+      "type": "dialogue",
+      "text": "「戏箱里夹着金库提单，艾德勒小姐这手买卖真讲究。去年梅费尔那笔转手账还差了尾数呢，您乐谱里那根红纱，绑的是巴塞尔的真存单，还是哄外行的空壳？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C1_C2"
+    },
+    {
+      "node_id": "V05_S17_C1_C2",
+      "type": "action",
+      "text": "艾琳挑眉，用银柄小剪钝端轻敲了乐谱封皮两下，低笑了一声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C1_C3"
+    },
+    {
+      "node_id": "V05_S17_C1_C3",
+      "type": "dialogue",
+      "text": "「小红雀的记性真好，连梅费尔的旧灰都翻得出来。真存单哪敢贴身带着？这张是带印的骑缝副本，专核提货暗码。要验真伪，拿你桌上那半张焦纸来对。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N017"
+    },
+    {
+      "node_id": "V05_S17_N017",
+      "type": "action",
+      "text": "琼拨开油纸托起湿银烟盒。盒扣撞瘪了，内里尚干，只留着一点极淡的松烟味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N018"
+    },
+    {
+      "node_id": "V05_S17_N018",
+      "type": "dialogue",
+      "text": "「烟盒上的磕痕是新撞的，但里头没有血迹，夏洛蒂未必受了致命伤。那半片焦纸角呢，梅格，上面留着什么字？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N019"
+    },
+    {
+      "node_id": "V05_S17_N019",
+      "type": "dialogue",
+      "text": "「纸边叫水泡烂了，只剩半截蓝墨水的编号和一点火漆碎屑。字迹路数跟伦敦那份帕廷顿抄件完全对得上，像是从厚账册上硬撕下来的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N020"
+    },
+    {
+      "node_id": "V05_S17_N020",
+      "type": "action",
+      "text": "艾琳自乐谱抽出一张系着猩红纱线的薄纸摊在烟盒旁，印记色泽与焦纸同出一家商号。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N021"
+    },
+    {
+      "node_id": "V05_S17_N021",
+      "type": "dialogue",
+      "text": "「巴塞尔老城的金库认票不认人。九点开门后，谁凑齐了红纱提单与骑缝残页，就能提走那只锡匣。我本想趁乱过境的，没料到下午山谷先出了变故。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N022"
+    },
+    {
+      "node_id": "V05_S17_N022",
+      "type": "dialogue",
+      "text": "「夏洛蒂若还在山里周旋，我们擅动锡匣只怕会打乱了她的后手。可万一她回不来，这东西落进了莫里亚蒂教授或白厅手里，伦敦南岸那些人谁也逃不掉。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N023"
+    },
+    {
+      "node_id": "V05_S17_N023",
+      "type": "narration",
+      "text": "挂钟跳到了七点五十分。瑞士学徒端进三杯热黑茶与一叠空白电报单，叮嘱八点一刻准时断线封簿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S17_N024"
+    },
+    {
+      "node_id": "V05_S17_N024",
+      "type": "action",
+      "text": "学徒退去，厚帘垂落。琼没动茶，将银烟盒裹回了油纸，目光落向了我怀里的暗袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N025"
+    },
+    {
+      "node_id": "V05_S17_N025",
+      "type": "dialogue",
+      "text": "「还剩二十来分钟了。歌剧班明早六点下山，电报局八点一刻停线。小红雀，这盘棋你想先落哪一子？」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N026"
+    },
+    {
+      "node_id": "V05_S17_N026",
+      "type": "thought",
+      "text": "（怀里压着帕廷顿抄件，桌上摊着红纱提单副本，帘外是通向伦敦的末班电报线。这一步走出去便没了回头路。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S17_C2"
+    },
+    {
+      "node_id": "V05_S17_C2_A1",
+      "type": "action",
+      "text": "我抽出折扁的帕廷顿抄件连同焦纸角推给了艾琳，压紧了黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C2_A2"
+    },
+    {
+      "node_id": "V05_S17_C2_A2",
+      "type": "dialogue",
+      "text": "「边境关卡盯我这种生面孔盯得紧，倒不会去翻名伶的戏箱。这东西托艾德勒小姐夹进戏服裙衬里带过巴塞尔，条件只有一条：到了那边等我的暗记，绝不许私拆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C2_A3"
+    },
+    {
+      "node_id": "V05_S17_C2_A3",
+      "type": "dialogue",
+      "text": "「好精明的打算，让我替你背过境的风险。……行，这桩活我接了，戏箱底层的暗夹连老练的关员都摸不着。账面五五开，少了一先令我都不认。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C2_A4"
+    },
+    {
+      "node_id": "V05_S17_C2_A4",
+      "type": "dialogue",
+      "text": "「梅格，把副本托人带走，总比烂在雪山里强。到了巴塞尔，务必写封信回贝克街报个准信。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N027"
+    },
+    {
+      "node_id": "V05_S17_C2_B1",
+      "type": "action",
+      "text": "我拉过空白电报单把铅笔推给了琼。她微怔一瞬，随即会意落笔写下了地址。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C2_B2"
+    },
+    {
+      "node_id": "V05_S17_C2_B2",
+      "type": "dialogue",
+      "text": "「发给南岸夜诊所，就写『雨季停运，货栈封门十日』。伦敦那头见到了前四个字，便知道先把白厅的眼线引开。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C2_B3"
+    },
+    {
+      "node_id": "V05_S17_C2_B3",
+      "type": "dialogue",
+      "text": "「词句妥帖，白厅截了底簿也挑不出毛病。我署上旧诊所的代号，这就递去前厅赶末班线。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C2_B4"
+    },
+    {
+      "node_id": "V05_S17_C2_B4",
+      "type": "dialogue",
+      "text": "「『雨季停运』……倒是个干净的暗号。去吧，华生医生，我替你望风，顺便帮梅格结清了茶钱。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N027"
+    },
+    {
+      "node_id": "V05_S17_C2_C1",
+      "type": "action",
+      "text": "趁艾琳掀帘看前厅，我挪茶杯挡住琼的视线，戴手套磨过纸面，飞快抽出了封套里的提单副本折进掌心，将空白电报单裁折塞了回去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_C2_C2"
+    },
+    {
+      "node_id": "V05_S17_C2_C2",
+      "type": "thought",
+      "text": "（纸厚相差无几，猩红纱线仍留在外头。她不在灯下重翻暗纹，明早以前察觉不出破绽。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V05_S17_C2_C3"
+    },
+    {
+      "node_id": "V05_S17_C2_C3",
+      "type": "dialogue",
+      "text": "「茶凉得真快。艾德勒小姐，外头的柜台可还有人盯着？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_C2_C4"
+    },
+    {
+      "node_id": "V05_S17_C2_C4",
+      "type": "dialogue",
+      "text": "「只有两个躲雨的脚夫。你倒比刚进门时规矩多了。收好茶杯吧，我们也该分头动身了。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N027"
+    },
+    {
+      "node_id": "V05_S17_N027",
+      "type": "narration",
+      "text": "八点零八分，前厅的莫尔斯电键敲完了最后一组短音，彻底静了下来。职员落章收了簿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S17_N028"
+    },
+    {
+      "node_id": "V05_S17_N028",
+      "type": "action",
+      "text": "艾琳收好乐谱夹，重新戴正了黑羽酒红宽檐礼帽理平薄纱，披上了微潮的丝绒外氅。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N029"
+    },
+    {
+      "node_id": "V05_S17_N029",
+      "type": "dialogue",
+      "text": "「今晚这出戏便唱到这儿了。明早六点驿站起行，只要大雪封不住隘口，巴塞尔见。记住，别把自己的脚印留在雪地上。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N030"
+    },
+    {
+      "node_id": "V05_S17_N030",
+      "type": "action",
+      "text": "她朝琼微一颔首，拉开侧廊木栓闪进了后巷夜色，裙摆掠过门槛无声无息。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N031"
+    },
+    {
+      "node_id": "V05_S17_N031",
+      "type": "action",
+      "text": "琼取下深绿圆帽按正了帽檐，把包着银烟盒的油纸塞进了黑皮药箱内侧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N032"
+    },
+    {
+      "node_id": "V05_S17_N032",
+      "type": "dialogue",
+      "text": "「明早天亮了，我再随当地的向导去一趟瀑崖下游。梅格，你右腕的旧伤若冷得发疼，回旅店记得拿温水敷一敷，别硬扛着。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N033"
+    },
+    {
+      "node_id": "V05_S17_N033",
+      "type": "dialogue",
+      "text": "「知道了，华生医生，多谢您的惦记。我先去驿站盯住明早的车班，谁知道这雪夜里还会不会有伦敦的眼线摸上来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S17_N034"
+    },
+    {
+      "node_id": "V05_S17_N034",
+      "type": "action",
+      "text": "我披回了带寒气的湿外氅，复检暗发夹与领巾把红发捂严，扯紧了黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S17_N035"
+    },
+    {
+      "node_id": "V05_S17_N035",
+      "type": "narration",
+      "text": "八点十五分，伙计吹灭了侧廊的挂灯，黄铜门铃在身后轻响。我按紧领巾与怀里尚带体温的筹算，迈进了迈林根压满铅云的寒雨夜。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S17_C1",
+      "prompt": "帘外的电键声一紧，艾琳按着乐谱夹笑而不语。我打算怎么接这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S17_C1_A",
+          "text": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_expose_passport_stamp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_A1",
+          "label": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。",
+          "source_text": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。"
+        },
+        {
+          "choice_id": "V05_S17_C1_B",
+          "text": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_shield_joan_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_B1",
+          "label": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。",
+          "source_text": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。"
+        },
+        {
+          "choice_id": "V05_S17_C1_C",
+          "text": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_probe_mayfair_bill",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_C1",
+          "label": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。",
+          "source_text": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。"
+        }
+      ],
+      "choice_group": "V05_S17_C1"
+    },
+    {
+      "node_id": "V05_S17_C2",
+      "prompt": "离封线只剩二十来分钟了，热茶冒着微白的水汽。我如何处置这批要命的物件：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S17_C2_A",
+          "text": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_hide_page_opera_trunk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_A1",
+          "label": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。",
+          "source_text": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。"
+        },
+        {
+          "choice_id": "V05_S17_C2_B",
+          "text": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_wire_rainy_halt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_B1",
+          "label": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。",
+          "source_text": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。"
+        },
+        {
+          "choice_id": "V05_S17_C2_C",
+          "text": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_swap_basel_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_C1",
+          "label": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。",
+          "source_text": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。"
+        }
+      ],
+      "choice_group": "V05_S17_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S17_N001",
+      "type": "narration",
+      "next_node_id": "V05_S17_N002",
+      "text": "一八八二年五月五日，星期五，晚七点二十分。暴雪前的寒雨压着迈林根的石板街，电报邮局橡木柜台后，莫尔斯电键一记紧过一记。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S17_N002",
+      "type": "action",
+      "next_node_id": "V05_S17_N003",
+      "text": "我闪进门廊脱下湿外氅挂上铜钩，按紧了暗发夹与领巾藏严红发，黑羊皮手套遮住旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N003",
+      "type": "action",
+      "next_node_id": "V05_S17_N004",
+      "text": "琼·华生带严门扇，摘下湿透的深绿圆帽掸了水挂好，右手顺手按住了左肩。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N004",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N005",
+      "text": "「暖炉烧着，湿靴子别久站门垫。瀑崖那边的雾散得太快了，巡山人说半小时前崖下已再没听见半点人声。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N006",
+      "text": "「放心，华生医生，我还没那么容易折在山里。崖底白雾一片，福尔摩斯小姐和莫里亚蒂教授眼下在哪儿谁也说不准，我们先摸清电报线再说。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N006",
+      "type": "action",
+      "next_node_id": "V05_S17_N007",
+      "text": "柜台的油灯晃了一下。一名戴黑羽酒红宽檐礼帽的女子伏在窗边，蕾丝手套压着带维也纳边纹的深蓝护照，把电报稿推给了职员。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N007",
+      "type": "thought",
+      "next_node_id": "V05_S17_N008",
+      "text": "（艾琳·阿德勒？昨夜在驿站马棚碰面时她不是说清早便走的么，怎么还滞留在前厅发报？那本维也纳蓝皮护照右下角的印泥泛乌，透着假味。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S17_N008",
+      "type": "action",
+      "next_node_id": "V05_S17_N009",
+      "text": "我轻拽琼的袖口挪向侧廊。艾琳没回头，把银币按上了单角，尾音轻扬。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N010",
+      "text": "「请走巴塞尔的加急线，回执只留我姓氏简写即可。……二位躲在邮袋后头偷听，靴底的雨水可要把木地板泡发了。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N011",
+      "text": "「艾德勒小姐的耳朵倒灵光。昨夜马棚一别，我还当大名伶清早就随戏班下山了，哪想到今晚又在前厅撞见您排戏？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N011",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N012",
+      "text": "「大雪快封了隘口，外头的柜台人杂。进来坐吧，华生医生，您的脸色比山谷里的白雾还要惨白。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N012",
+      "type": "action",
+      "next_node_id": "V05_S17_N013",
+      "text": "她收起回执领我们进了侧廊，厚呢帘一落，电键声闷成了鼓点。艾琳解下披肩摘帽搁上长凳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N014",
+      "text": "「艾德勒小姐，您滞留到了今晚再走巴塞尔中转发报，究竟是为了夏洛蒂，还是为了别的人？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N015",
+      "text": "「问得真直白，华生医生。我原定今晨押着戏箱下山，可下午瀑崖闹出了那样大的动静，我总得先查清那位侦探有没有把我拖下水。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N015",
+      "type": "action",
+      "next_node_id": "V05_S17_N016",
+      "text": "我摊开内袋的油纸包，露出雾散后从崖缝里拾回的瘪角银烟盒与半片焦纸。艾琳目光一落，指尖停住了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N016",
+      "type": "thought",
+      "next_node_id": "V05_S17_C1",
+      "text": "（她乐谱夹缝里露出了一截细红纱，正是金库封提单的线绳。帘外电键愈发急促，得先抢占话头。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S17_C1",
+      "type": "choice",
+      "prompt": "帘外的电键声一紧，艾琳按着乐谱夹笑而不语。我打算怎么接这一招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S17_C1_A",
+          "text": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_expose_passport_stamp",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_A1",
+          "label": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。",
+          "source_text": "拆穿艾琳的维也纳假护照暗戳，逼她摊开发往巴塞尔的电报底细。"
+        },
+        {
+          "choice_id": "V05_S17_C1_B",
+          "text": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_shield_joan_wire",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_B1",
+          "label": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。",
+          "source_text": "先护住肩伤发作的琼，借机稳住通往伦敦的电报线。"
+        },
+        {
+          "choice_id": "V05_S17_C1_C",
+          "text": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c1_probe_mayfair_bill",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C1_C1",
+          "label": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。",
+          "source_text": "借梅费尔旧账试探艾琳手里那张巴塞尔提单的真伪。"
+        }
+      ],
+      "choice_group": "V05_S17_C1"
+    },
+    {
+      "node_id": "V05_S17_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C1_A2",
+      "text": "「艾德勒小姐，您那本维也纳蓝皮护照挺体面，可惜右下角的海关暗戳油墨发乌，连巴塞尔的边检都骗不过。刚才那封加急电，是报平安，还是替谁催放行的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C1_A2",
+      "type": "action",
+      "next_node_id": "V05_S17_C1_A3",
+      "text": "艾琳微顿，收起了歌剧院里的慵懒笑意，指间的空心银戒在灯下转了半圈。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N017",
+      "text": "「眼力还是这么刁。行，我直说——护照是托旧识赶印的假货，电报发给了巴塞尔私银的库管，让他明早先冻住那只寄存匣。至于匣里压着谁的旧账，你们比我更急着看。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C1_B1",
+      "type": "action",
+      "next_node_id": "V05_S17_C1_B2",
+      "text": "我替琼拉过木凳挡在她与艾琳之间，语气放软了三分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C1_B3",
+      "text": "「华生医生从瀑崖一路折返，肩伤都犯了，经不起这般猜哑谜。艾德勒小姐，我们先交个实底：您占着前厅那条电报线，一会儿让不让我们往伦敦递信？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N017",
+      "text": "「难得见你替人撑伞。放心，我发往巴塞尔的短码只占两分钟，伦敦线八点前空着呢。不过提醒一句，白厅今午已经派人盯住了迈林根的发报底簿。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C1_C2",
+      "text": "「戏箱里夹着金库提单，艾德勒小姐这手买卖真讲究。去年梅费尔那笔转手账还差了尾数呢，您乐谱里那根红纱，绑的是巴塞尔的真存单，还是哄外行的空壳？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C1_C2",
+      "type": "action",
+      "next_node_id": "V05_S17_C1_C3",
+      "text": "艾琳挑眉，用银柄小剪钝端轻敲了乐谱封皮两下，低笑了一声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N017",
+      "text": "「小红雀的记性真好，连梅费尔的旧灰都翻得出来。真存单哪敢贴身带着？这张是带印的骑缝副本，专核提货暗码。要验真伪，拿你桌上那半张焦纸来对。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N017",
+      "type": "action",
+      "next_node_id": "V05_S17_N018",
+      "text": "琼拨开油纸托起湿银烟盒。盒扣撞瘪了，内里尚干，只留着一点极淡的松烟味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N019",
+      "text": "「烟盒上的磕痕是新撞的，但里头没有血迹，夏洛蒂未必受了致命伤。那半片焦纸角呢，梅格，上面留着什么字？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N019",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N020",
+      "text": "「纸边叫水泡烂了，只剩半截蓝墨水的编号和一点火漆碎屑。字迹路数跟伦敦那份帕廷顿抄件完全对得上，像是从厚账册上硬撕下来的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N020",
+      "type": "action",
+      "next_node_id": "V05_S17_N021",
+      "text": "艾琳自乐谱抽出一张系着猩红纱线的薄纸摊在烟盒旁，印记色泽与焦纸同出一家商号。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N022",
+      "text": "「巴塞尔老城的金库认票不认人。九点开门后，谁凑齐了红纱提单与骑缝残页，就能提走那只锡匣。我本想趁乱过境的，没料到下午山谷先出了变故。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N023",
+      "text": "「夏洛蒂若还在山里周旋，我们擅动锡匣只怕会打乱了她的后手。可万一她回不来，这东西落进了莫里亚蒂教授或白厅手里，伦敦南岸那些人谁也逃不掉。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N023",
+      "type": "narration",
+      "next_node_id": "V05_S17_N024",
+      "text": "挂钟跳到了七点五十分。瑞士学徒端进三杯热黑茶与一叠空白电报单，叮嘱八点一刻准时断线封簿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S17_N024",
+      "type": "action",
+      "next_node_id": "V05_S17_N025",
+      "text": "学徒退去，厚帘垂落。琼没动茶，将银烟盒裹回了油纸，目光落向了我怀里的暗袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N026",
+      "text": "「还剩二十来分钟了。歌剧班明早六点下山，电报局八点一刻停线。小红雀，这盘棋你想先落哪一子？」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N026",
+      "type": "thought",
+      "next_node_id": "V05_S17_C2",
+      "text": "（怀里压着帕廷顿抄件，桌上摊着红纱提单副本，帘外是通向伦敦的末班电报线。这一步走出去便没了回头路。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S17_C2",
+      "type": "choice",
+      "prompt": "离封线只剩二十来分钟了，热茶冒着微白的水汽。我如何处置这批要命的物件：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S17_C2_A",
+          "text": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_hide_page_opera_trunk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_A1",
+          "label": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。",
+          "source_text": "将帕廷顿残页托艾琳藏进歌剧班戏箱暗渡出瑞士。"
+        },
+        {
+          "choice_id": "V05_S17_C2_B",
+          "text": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_wire_rainy_halt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_B1",
+          "label": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。",
+          "source_text": "与琼联手发「雨季停运」暗语电报，先稳住伦敦南岸。"
+        },
+        {
+          "choice_id": "V05_S17_C2_C",
+          "text": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s17_c2_swap_basel_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S17_C2_C1",
+          "label": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。",
+          "source_text": "趁换茶的档口抽走乐谱里的巴塞尔提单副本，塞进折好的空白电报单掩人耳目。"
+        }
+      ],
+      "choice_group": "V05_S17_C2"
+    },
+    {
+      "node_id": "V05_S17_C2_A1",
+      "type": "action",
+      "next_node_id": "V05_S17_C2_A2",
+      "text": "我抽出折扁的帕廷顿抄件连同焦纸角推给了艾琳，压紧了黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C2_A3",
+      "text": "「边境关卡盯我这种生面孔盯得紧，倒不会去翻名伶的戏箱。这东西托艾德勒小姐夹进戏服裙衬里带过巴塞尔，条件只有一条：到了那边等我的暗记，绝不许私拆。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C2_A4",
+      "text": "「好精明的打算，让我替你背过境的风险。……行，这桩活我接了，戏箱底层的暗夹连老练的关员都摸不着。账面五五开，少了一先令我都不认。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N027",
+      "text": "「梅格，把副本托人带走，总比烂在雪山里强。到了巴塞尔，务必写封信回贝克街报个准信。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_B1",
+      "type": "action",
+      "next_node_id": "V05_S17_C2_B2",
+      "text": "我拉过空白电报单把铅笔推给了琼。她微怔一瞬，随即会意落笔写下了地址。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C2_B3",
+      "text": "「发给南岸夜诊所，就写『雨季停运，货栈封门十日』。伦敦那头见到了前四个字，便知道先把白厅的眼线引开。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C2_B4",
+      "text": "「词句妥帖，白厅截了底簿也挑不出毛病。我署上旧诊所的代号，这就递去前厅赶末班线。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N027",
+      "text": "「『雨季停运』……倒是个干净的暗号。去吧，华生医生，我替你望风，顺便帮梅格结清了茶钱。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_C1",
+      "type": "action",
+      "next_node_id": "V05_S17_C2_C2",
+      "text": "趁艾琳掀帘看前厅，我挪茶杯挡住琼的视线，戴手套磨过纸面，飞快抽出了封套里的提单副本折进掌心，将空白电报单裁折塞了回去。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_C2_C2",
+      "type": "thought",
+      "next_node_id": "V05_S17_C2_C3",
+      "text": "（纸厚相差无几，猩红纱线仍留在外头。她不在灯下重翻暗纹，明早以前察觉不出破绽。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S17_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_C2_C4",
+      "text": "「茶凉得真快。艾德勒小姐，外头的柜台可还有人盯着？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N027",
+      "text": "「只有两个躲雨的脚夫。你倒比刚进门时规矩多了。收好茶杯吧，我们也该分头动身了。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N027",
+      "type": "narration",
+      "next_node_id": "V05_S17_N028",
+      "text": "八点零八分，前厅的莫尔斯电键敲完了最后一组短音，彻底静了下来。职员落章收了簿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S17_N028",
+      "type": "action",
+      "next_node_id": "V05_S17_N029",
+      "text": "艾琳收好乐谱夹，重新戴正了黑羽酒红宽檐礼帽理平薄纱，披上了微潮的丝绒外氅。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N029",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N030",
+      "text": "「今晚这出戏便唱到这儿了。明早六点驿站起行，只要大雪封不住隘口，巴塞尔见。记住，别把自己的脚印留在雪地上。」",
+      "speaker_label": "艾琳·阿德勒",
+      "speaker_id": "char_irene",
+      "speaker_name": "艾琳·阿德勒",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N030",
+      "type": "action",
+      "next_node_id": "V05_S17_N031",
+      "text": "她朝琼微一颔首，拉开侧廊木栓闪进了后巷夜色，裙摆掠过门槛无声无息。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N031",
+      "type": "action",
+      "next_node_id": "V05_S17_N032",
+      "text": "琼取下深绿圆帽按正了帽檐，把包着银烟盒的油纸塞进了黑皮药箱内侧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N032",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N033",
+      "text": "「明早天亮了，我再随当地的向导去一趟瀑崖下游。梅格，你右腕的旧伤若冷得发疼，回旅店记得拿温水敷一敷，别硬扛着。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N033",
+      "type": "dialogue",
+      "next_node_id": "V05_S17_N034",
+      "text": "「知道了，华生医生，多谢您的惦记。我先去驿站盯住明早的车班，谁知道这雪夜里还会不会有伦敦的眼线摸上来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S17_N034",
+      "type": "action",
+      "next_node_id": "V05_S17_N035",
+      "text": "我披回了带寒气的湿外氅，复检暗发夹与领巾把红发捂严，扯紧了黑羊皮手套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S17_N035",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "八点十五分，伙计吹灭了侧廊的挂灯，黄铜门铃在身后轻响。我按紧领巾与怀里尚带体温的筹算，迈进了迈林根压满铅云的寒雨夜。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

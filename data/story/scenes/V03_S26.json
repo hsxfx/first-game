@@ -1,0 +1,1524 @@
+{
+  "scene_id": "V03_S26",
+  "title": "松脂火把与双膛猎枪：格林彭泥潭外缘的暗哨摊牌",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S26_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S26_N42：1882年3月4日22:15，梅格戴严深色厚羊毛帽与黑羊皮长手套，拎着空铁皮灯油壶走进夏洛蒂的风灯照明范围，石垛旁留着莫兰的银币擦痕与刚熄灭的松脂火把余烬。",
+  "location_id": "LOC_GRIMPEN_CAUSEWAY",
+  "meta": {
+    "time": "1882年3月4日（星期六）21:20–22:15",
+    "location": "格林彭泥潭外缘废石堤与猎人暗哨（室外）",
+    "location_id": "LOC_GRIMPEN_CAUSEWAY",
+    "bg_asset_id": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1",
+    "cast": [
+      "char_mc",
+      "char_moran",
+      "char_charlotte"
+    ],
+    "bgm_id": "BGM_MOOR_AMBUSH_CLIMAX",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S26_01",
+      "term": "松脂火把与水洼残烬",
+      "category": "环境线索",
+      "unlock_node_id": "V03_S26_N04",
+      "short_def": "插在废石堤暗哨背风处的半截松脂火把，在夏洛蒂提灯逼近时被莫兰踹入浅水洼熄灭。",
+      "protagonist_note": "火把刚熄、水洼发温，混着新雪茄灰的味道，瞒不过夏洛蒂那双毒眼睛。"
+    },
+    {
+      "tooltip_id": "TT_V03_S26_02",
+      "term": "双膛猎枪与枪油味",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S26_N14",
+      "short_def": "莫兰上校在格林彭泥潭外缘截杀时使用的双膛猎枪，枪身带着浓重的殖民地擦枪油与雪茄焦气。",
+      "protagonist_note": "两颗独头弹都压在膛里，他若真动了杀心，大雾一遮连声响都会被泥潭吃掉。"
+    },
+    {
+      "tooltip_id": "TT_V03_S26_03",
+      "term": "银币划痕与新石灰",
+      "category": "人物破绽",
+      "unlock_node_id": "V03_S26_N37",
+      "short_def": "莫兰指背翻银币留下的石板细白擦痕，以及梅格靴跟沾上的格林彭外缘废石窑新石灰。",
+      "protagonist_note": "老军官跑进雾里了，可这笔账刚起头，夏洛蒂已经盯死我今晚说出去的每一个字。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S26_N01",
+      "type": "narration",
+      "text": "一八八二年三月四日，晚上九点二十分。格林彭泥潭外缘的废石堤泡在冷雾里，湿重的泥炭气味顺着夜风直往领口钻。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S26_N02"
+    },
+    {
+      "node_id": "V03_S26_N02",
+      "type": "action",
+      "text": "我把深色厚羊毛帽往下压紧，暗赤铜长发全收在帽衬里，黑羊皮长手套扣严了右腕那截袖口。左手拎着空铁皮灯油壶，刚绕过那堆半塌的花岗岩暗哨，一根冷冰冰的双膛猎枪枪管就横在了我胸前。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N03"
+    },
+    {
+      "node_id": "V03_S26_N03",
+      "type": "dialogue",
+      "text": "「站住。再往前一步，你就得去泥潭里捞那只破油壶了。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N04"
+    },
+    {
+      "node_id": "V03_S26_N04",
+      "type": "action",
+      "text": "暗哨石垛背面插着半截冒青烟的松脂火把，火舌叫雾压得矮矮的。莫兰上校压着猎装帽檐靠在湿石头上，右手拇指与食指之间正慢条斯理翻着一枚银币，袖口散出浓重的雪茄焦味和枪油气。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N05"
+    },
+    {
+      "node_id": "V03_S26_N05",
+      "type": "dialogue",
+      "text": "「哎哟，吓死我了。上校，这大黑天的您端着双膛猎枪守在石头堆后头，我还当碰上哪个偷羊的猎户呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N06"
+    },
+    {
+      "node_id": "V03_S26_N06",
+      "type": "dialogue",
+      "text": "「庄园厨下缺灯油，用得着绕出半英里，专走泥潭外缘这条废石堤。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N07"
+    },
+    {
+      "node_id": "V03_S26_N07",
+      "type": "dialogue",
+      "text": "「西边那条大路泥太深，靴子陷进去拔都拔不出来。我一个跑腿打杂的，哪晓得上校挑了这么清静的地界抽雪茄呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N08"
+    },
+    {
+      "node_id": "V03_S26_N08",
+      "type": "thought",
+      "text": "枪口没抖，说明他手指头压着护圈，真敢开响。我得先稳住步子，趁他还没往我的袖口凑，把取灯油的幌子圆过去。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S26_N09"
+    },
+    {
+      "node_id": "V03_S26_N09",
+      "type": "action",
+      "text": "莫兰没接我打哈哈的话。他往前挪了半步，猎枪管仍抵在两尺开外，指背那枚银币啪地停在指缝间，抽了抽鼻子。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N10"
+    },
+    {
+      "node_id": "V03_S26_N10",
+      "type": "dialogue",
+      "text": "「灯油壶是空的。你袖口倒是带了股烘焦的苦药草味。南岸码头那回，雾里窜出去的那个矮影子，身上也是这股味。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N11"
+    },
+    {
+      "node_id": "V03_S26_N11",
+      "type": "dialogue",
+      "text": "「伦敦卖苦药草的多了去了，上校鼻子真灵，搁德文郡都能闻出泰晤士河边的味儿。您该不会认错人了吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N12"
+    },
+    {
+      "node_id": "V03_S26_N12",
+      "type": "dialogue",
+      "text": "「我不认脸，认味道和靴跟。南岸货栈那批加急箱子，少了半页铅笔货号。你一个庄园帮厨，戴着这么厚的黑羊皮手套往泥潭边跑，说吧，货号抄在哪儿。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N13"
+    },
+    {
+      "node_id": "V03_S26_N13",
+      "type": "dialogue",
+      "text": "「上校这话说得我耳朵发烫。我要真捏着伦敦南岸的财路，还用得着大冷天提只破铁壶出来受这份罪呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N14"
+    },
+    {
+      "node_id": "V03_S26_N14",
+      "type": "dialogue",
+      "text": "「少给我绕弯子。双膛里两颗独头弹都压实了。这雾厚得很，放倒你踢进泥潭，明早连只水鸟都浮不上来。报个准数，或者自己选先挨哪条腿。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N14_B"
+    },
+    {
+      "node_id": "V03_S26_N14_B",
+      "type": "dialogue",
+      "text": "「两颗独头弹留着打泥潭里那头大狗不好嘛，打我一个跑腿的，您就不怕回头庄园里连烧热水的人都缺。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N14_C"
+    },
+    {
+      "node_id": "V03_S26_N14_C",
+      "type": "dialogue",
+      "text": "「少贫嘴。我数到三，你要是再耍滑头，先打断你提油壶的那只手。一，二。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N15"
+    },
+    {
+      "node_id": "V03_S26_N15",
+      "type": "thought",
+      "text": "装傻已经糊弄不过去了。他连我南岸货栈那股焦药草味都记着，只是还没瞧见我帽子底下的头发，也没摸准我手里到底捏着整号还是残号。硬顶着说不知道，下一秒他就真敢扣扳机。得趁松脂火把还在劈啪烧着，甩出半真半假的南岸货号换口喘气。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S26_C1"
+    },
+    {
+      "node_id": "V03_S26_C1_A_1",
+      "type": "dialogue",
+      "text": "「行吧，别拿枪口戳着我啦，怪冷的。前缀一四七，后头横杠跟的什么我只瞄了半眼。南岸那家货栈上礼拜早嫌查得紧，连夜改走埃克塞特南岸驳船了，您在这泥潭边蹲一宿也抓不着船呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_2"
+    },
+    {
+      "node_id": "V03_S26_C1_A_2",
+      "type": "dialogue",
+      "text": "「一四七。少胡扯，上回抄给伦敦的头批加急号根本不走那条水路。你敢拿假驳船唬我，嫌命长了。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_3"
+    },
+    {
+      "node_id": "V03_S26_C1_A_3",
+      "type": "dialogue",
+      "text": "「哎呀，账房改道哪会提前给您发请帖呢。您要是不信，明天大可派人去埃克塞特码头闻闻桐油味，我可没本事凭空编个船名出来。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_4"
+    },
+    {
+      "node_id": "V03_S26_C1_A_4",
+      "type": "action",
+      "text": "莫兰哼了一声，指背上的银币又慢悠悠转了半圈。他没全信，枪口倒是往下沉了一分。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N20"
+    },
+    {
+      "node_id": "V03_S26_C1_B_1",
+      "type": "dialogue",
+      "text": "「上校把枪往旁边挪挪，我这就给您交底。邮袋残页确实从庄园后院排水沟里捞出来的，背面的三位数前缀我记了个大概，是一六三开头。动刀割袋子的是管家巴里摩尔，鞋印都还踩在沟沿泥里呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_2"
+    },
+    {
+      "node_id": "V03_S26_C1_B_2",
+      "type": "dialogue",
+      "text": "「巴里摩尔？那个缩头缩脑的老仆人倒敢碰加急邮袋。残页现在在哪儿，别告诉我叫你烧灶膛里了。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_3"
+    },
+    {
+      "node_id": "V03_S26_C1_B_3",
+      "type": "dialogue",
+      "text": "「哪能轮到我烧呀，早让人收进物证袋贴身揣着啦。您想要全号，不如先问问庄园里那位大侦探肯不肯让您翻外套兜。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_4"
+    },
+    {
+      "node_id": "V03_S26_C1_B_4",
+      "type": "dialogue",
+      "text": "「嘴挺硬。你倒是会顺水推舟，拿福尔摩斯压我。先把枪托收着，账咱们慢慢算。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N20"
+    },
+    {
+      "node_id": "V03_S26_C1_C_1",
+      "type": "dialogue",
+      "text": "「您闻闻我这铁皮壶口，底子里压着半指深的松节油。庄园哪用得着这么冲的油？我真要跑路，不会先拎只空壶往您枪口上撞。先把枪管垂下来，我给您念个准前缀，咱们各留条后路。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_2"
+    },
+    {
+      "node_id": "V03_S26_C1_C_2",
+      "type": "dialogue",
+      "text": "「小丫头，还敢跟我讲条件？枪在谁手里，你看清楚了。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_3"
+    },
+    {
+      "node_id": "V03_S26_C1_C_3",
+      "type": "dialogue",
+      "text": "「我清楚得很呀。可枪响了，这泥潭外缘一英里都听得见，您蹲这暗哨怕是也白蹲啦。不如爽快点，枪口往下垂点，换您少走两里冤枉路。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_4"
+    },
+    {
+      "node_id": "V03_S26_C1_C_4",
+      "type": "dialogue",
+      "text": "「算盘打得挺响。念吧，少一个字我都当你在耍滑头。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N20"
+    },
+    {
+      "node_id": "V03_S26_N20",
+      "type": "action",
+      "text": "莫兰正要伸手过来搜我的围裙口袋，西侧石堤尽头的浓雾里忽然晕开一团橘黄灯影。硬底皮靴踩碎了路边的薄霜和碎石，步子快而且稳，直朝暗哨这边切过来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N21"
+    },
+    {
+      "node_id": "V03_S26_N21",
+      "type": "dialogue",
+      "text": "「石堤上谁在点松脂火把？这烟味顺风飘出半英里了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N22"
+    },
+    {
+      "node_id": "V03_S26_N22",
+      "type": "action",
+      "text": "夏洛蒂的声音隔着雾传过来，又冷又脆。我余光瞥见她压低了深灰猎鹿帽，右手提着防风提灯，左手插在长呢大衣兜里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N23"
+    },
+    {
+      "node_id": "V03_S26_N23",
+      "type": "action",
+      "text": "莫兰收起那枚银币塞进指掌，一脚把松脂火把踹进石垛边的浅水洼里。焦烟呲啦一声炸开，他矮身退进石头阴影，冷枪管贴上了我的左肩胛后。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N24"
+    },
+    {
+      "node_id": "V03_S26_N24",
+      "type": "dialogue",
+      "text": "「别回头。应她一声，把那位大侦探支走。敢漏半个字，我先打穿你的肋巴骨，再跟她算总账。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N24_B"
+    },
+    {
+      "node_id": "V03_S26_N24_B",
+      "type": "dialogue",
+      "text": "「知道啦，您那枪口凉得跟冰窖似的，别抖就行。大侦探鼻子灵，您自己也把雪茄气憋住呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N25"
+    },
+    {
+      "node_id": "V03_S26_N25",
+      "type": "dialogue",
+      "text": "「梅格？站石垛边发什么愣。刚才是不是有人踩了水洼？灯给我举高点，别缩在影子里。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N26"
+    },
+    {
+      "node_id": "V03_S26_N26",
+      "type": "thought",
+      "text": "前头是提灯走过来的夏洛蒂，鼻子比猎犬还灵；后头是扣着扳机的莫兰，真敢当场响枪。火把刚熄，石垛背面的雪茄和枪油味还没散干净。我得在三句话里把局势拧偏，顺势替自己留出退路。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S26_C2"
+    },
+    {
+      "node_id": "V03_S26_C2_A_1",
+      "type": "dialogue",
+      "text": "「小姐！别往这泥洼里踩，滑得很！刚才我取灯油路过，瞧见北坡旧矿坑那边有人举火把晃了一下，往石堆后头钻去了，呛得我直咳嗽！」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_A_2"
+    },
+    {
+      "node_id": "V03_S26_C2_A_2",
+      "type": "dialogue",
+      "text": "「算你机灵。记住你报的货号，要敢差一个字，下回可没这么好说话。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_A_3"
+    },
+    {
+      "node_id": "V03_S26_C2_A_3",
+      "type": "action",
+      "text": "背后那股硬邦邦的冷意一下撤走，黑靴轻响两下，顺着石堤东面灌木滑进黑雾里，绕往北缘旧矿坑方向去了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_C2_A_4"
+    },
+    {
+      "node_id": "V03_S26_C2_A_4",
+      "type": "dialogue",
+      "text": "「北坡旧矿坑？火把是顺着西风吹过来的，可石垛这儿的水洼还烫手。梅格，你跟我扯什么北坡。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N35"
+    },
+    {
+      "node_id": "V03_S26_C2_B_1",
+      "type": "action",
+      "text": "我装作脚下打滑，靴尖一挑，把水洼里冒青烟的半截松脂火把踢翻在石头背面，一股混着新鲜雪茄灰和枪油的辛辣气味顺风飘向灯影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_C2_B_2"
+    },
+    {
+      "node_id": "V03_S26_C2_B_2",
+      "type": "dialogue",
+      "text": "「哎哟，呛死我了！哪儿丢的烂松脂呀，味儿冲得直钻鼻子，里头还混着一股子烟丝和铁油味，小姐您闻闻看！」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_B_3"
+    },
+    {
+      "node_id": "V03_S26_C2_B_3",
+      "type": "dialogue",
+      "text": "「小畜生，你找死。别乱动。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_B_4"
+    },
+    {
+      "node_id": "V03_S26_C2_B_4",
+      "type": "dialogue",
+      "text": "「退开，梅格！那不是烂松脂，是刚抽掉的印度雪茄和擦枪油。石垛后头有人，出来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N35"
+    },
+    {
+      "node_id": "V03_S26_C2_C_1",
+      "type": "action",
+      "text": "我顺势膝盖一软，拎着空铁皮壶摔在石堤亮面，顺嘴冲背后石头缝极轻地吐出四个字：西沟荒草。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_C2_C_2"
+    },
+    {
+      "node_id": "V03_S26_C2_C_2",
+      "type": "dialogue",
+      "text": "「嘶，倒霉透了！福尔摩斯小姐，扶我一把嘛，这石阶上全是青苔，我脚踝扭着啦，壶都差点滚进泥潭里！」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_C_3"
+    },
+    {
+      "node_id": "V03_S26_C2_C_3",
+      "type": "dialogue",
+      "text": "「行，欠你一条命。南岸的账，下回伦敦再跟你说清楚。」",
+      "speaker_label": "char_moran",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_C2_C_4"
+    },
+    {
+      "node_id": "V03_S26_C2_C_4",
+      "type": "dialogue",
+      "text": "「少装可怜，自己站起来。你摔倒的方向不对，眼睛一直在往西沟那边瞟。石垛后头刚才站着谁？」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N35"
+    },
+    {
+      "node_id": "V03_S26_N35",
+      "type": "action",
+      "text": "雾气卷着泥潭特有的腥冷气息扑过来。石垛后面空荡荡的，只剩下几片溅湿的焦黑木屑，和一圈浅浅的、被硬鞋跟碾平的草茎。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N36"
+    },
+    {
+      "node_id": "V03_S26_N36",
+      "type": "action",
+      "text": "夏洛蒂把风灯压到离地尺许，弯腰拾起湿石板上一点极细的亮色划痕。深灰猎鹿帽遮住了她大半眉眼，只露出紧抿的嘴角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S26_N37"
+    },
+    {
+      "node_id": "V03_S26_N37",
+      "type": "dialogue",
+      "text": "「湿石头上有银币边沿刮出来的细白痕，还有刚灭掉的雪茄烟灰。猎装靴印宽而且深，不是管家巴里摩尔那双旧鞋。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N38"
+    },
+    {
+      "node_id": "V03_S26_N38",
+      "type": "dialogue",
+      "text": "「小姐别这么盯着我呀，我真就是出来取灯油的。哪晓得石头堆后头藏着个揣银币抽雪茄的大老爷，吓得我手心全是冷汗。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N39"
+    },
+    {
+      "node_id": "V03_S26_N39",
+      "type": "dialogue",
+      "text": "「你说话的时候左手一直按着羊毛帽檐，右手藏在黑羊皮手套里扣着铁皮壶柄。梅格，那人没开枪，是因为你刚给了他想要的价码。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N40"
+    },
+    {
+      "node_id": "V03_S26_N40",
+      "type": "dialogue",
+      "text": "「大侦探可真会替人编故事。我要真跟他谈拢了价码，他干嘛还把我的壶踹到石头边上呀。回庄园吧，这雾冷得骨头疼，灯油还没打着呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N40_B"
+    },
+    {
+      "node_id": "V03_S26_N40_B",
+      "type": "dialogue",
+      "text": "「他要真想踹飞你的壶，壶口边上怎么连块新磕痕都没有。梅格，别在我眼皮底下耍小聪明。刚才他走的时候，是不是往你耳朵边丢话了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N40_C"
+    },
+    {
+      "node_id": "V03_S26_N40_C",
+      "type": "dialogue",
+      "text": "「真没说什么好听的，无非叫我管紧这张嘴罢了。小姐您要是急着抓人，趁雾还没彻底封路，现在往北坡追兴许还能拾到半截雪茄烟头呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N41"
+    },
+    {
+      "node_id": "V03_S26_N41",
+      "type": "dialogue",
+      "text": "「走前头。你的靴跟沾了北坡废石窑才有的新石灰，回庄园之前，把今晚撞见的人和你说出口的每一个数字，给我一字不落交代清楚。」",
+      "speaker_label": "char_charlotte",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S26_N42"
+    },
+    {
+      "node_id": "V03_S26_N42",
+      "type": "narration",
+      "text": "十点一刻，雾里极远的地方传来两下压低的枯枝折断声。我扶严深色厚羊毛帽，隔着黑羊皮手套拎起空铁皮灯油壶，踩进夏洛蒂提灯照出的窄石道里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S26_C1",
+      "prompt": "莫兰横着双膛猎枪逼问南岸货号，雾里火把烧得噼啪响，我必须立刻甩出筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S26_C1_A",
+          "text": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_fake_code_exeter_dock",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_A_1",
+          "label": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。",
+          "source_text": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。"
+        },
+        {
+          "choice_id": "V03_S26_C1_B",
+          "text": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_half_true_barrymore",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_B_1",
+          "label": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。",
+          "source_text": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。"
+        },
+        {
+          "choice_id": "V03_S26_C1_C",
+          "text": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_bargain_lamp_oil_pass",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_C_1",
+          "label": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。",
+          "source_text": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。"
+        }
+      ],
+      "choice_group": "V03_S26_C1"
+    },
+    {
+      "node_id": "V03_S26_C2",
+      "prompt": "夏洛蒂提着风灯逼近到三十步内，枪管还顶在背后，我决定怎么把局搅开：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S26_C2_A",
+          "text": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_misdirect_moran_north",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_A_1",
+          "label": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。",
+          "source_text": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。"
+        },
+        {
+          "choice_id": "V03_S26_C2_B",
+          "text": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_tip_charlotte_cigar",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_B_1",
+          "label": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。",
+          "source_text": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。"
+        },
+        {
+          "choice_id": "V03_S26_C2_C",
+          "text": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_play_both_sides_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_C_1",
+          "label": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。",
+          "source_text": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。"
+        }
+      ],
+      "choice_group": "V03_S26_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S26_N01",
+      "type": "narration",
+      "next_node_id": "V03_S26_N02",
+      "text": "一八八二年三月四日，晚上九点二十分。格林彭泥潭外缘的废石堤泡在冷雾里，湿重的泥炭气味顺着夜风直往领口钻。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S26_N02",
+      "type": "action",
+      "next_node_id": "V03_S26_N03",
+      "text": "我把深色厚羊毛帽往下压紧，暗赤铜长发全收在帽衬里，黑羊皮长手套扣严了右腕那截袖口。左手拎着空铁皮灯油壶，刚绕过那堆半塌的花岗岩暗哨，一根冷冰冰的双膛猎枪枪管就横在了我胸前。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N04",
+      "text": "「站住。再往前一步，你就得去泥潭里捞那只破油壶了。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N04",
+      "type": "action",
+      "next_node_id": "V03_S26_N05",
+      "text": "暗哨石垛背面插着半截冒青烟的松脂火把，火舌叫雾压得矮矮的。莫兰上校压着猎装帽檐靠在湿石头上，右手拇指与食指之间正慢条斯理翻着一枚银币，袖口散出浓重的雪茄焦味和枪油气。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N06",
+      "text": "「哎哟，吓死我了。上校，这大黑天的您端着双膛猎枪守在石头堆后头，我还当碰上哪个偷羊的猎户呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N07",
+      "text": "「庄园厨下缺灯油，用得着绕出半英里，专走泥潭外缘这条废石堤。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N08",
+      "text": "「西边那条大路泥太深，靴子陷进去拔都拔不出来。我一个跑腿打杂的，哪晓得上校挑了这么清静的地界抽雪茄呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N08",
+      "type": "thought",
+      "next_node_id": "V03_S26_N09",
+      "text": "枪口没抖，说明他手指头压着护圈，真敢开响。我得先稳住步子，趁他还没往我的袖口凑，把取灯油的幌子圆过去。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S26_N09",
+      "type": "action",
+      "next_node_id": "V03_S26_N10",
+      "text": "莫兰没接我打哈哈的话。他往前挪了半步，猎枪管仍抵在两尺开外，指背那枚银币啪地停在指缝间，抽了抽鼻子。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N11",
+      "text": "「灯油壶是空的。你袖口倒是带了股烘焦的苦药草味。南岸码头那回，雾里窜出去的那个矮影子，身上也是这股味。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N12",
+      "text": "「伦敦卖苦药草的多了去了，上校鼻子真灵，搁德文郡都能闻出泰晤士河边的味儿。您该不会认错人了吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N13",
+      "text": "「我不认脸，认味道和靴跟。南岸货栈那批加急箱子，少了半页铅笔货号。你一个庄园帮厨，戴着这么厚的黑羊皮手套往泥潭边跑，说吧，货号抄在哪儿。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N14",
+      "text": "「上校这话说得我耳朵发烫。我要真捏着伦敦南岸的财路，还用得着大冷天提只破铁壶出来受这份罪呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N14_B",
+      "text": "「少给我绕弯子。双膛里两颗独头弹都压实了。这雾厚得很，放倒你踢进泥潭，明早连只水鸟都浮不上来。报个准数，或者自己选先挨哪条腿。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N14_B",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N14_C",
+      "text": "「两颗独头弹留着打泥潭里那头大狗不好嘛，打我一个跑腿的，您就不怕回头庄园里连烧热水的人都缺。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N14_C",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N15",
+      "text": "「少贫嘴。我数到三，你要是再耍滑头，先打断你提油壶的那只手。一，二。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N15",
+      "type": "thought",
+      "next_node_id": "V03_S26_C1",
+      "text": "装傻已经糊弄不过去了。他连我南岸货栈那股焦药草味都记着，只是还没瞧见我帽子底下的头发，也没摸准我手里到底捏着整号还是残号。硬顶着说不知道，下一秒他就真敢扣扳机。得趁松脂火把还在劈啪烧着，甩出半真半假的南岸货号换口喘气。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S26_C1",
+      "type": "choice",
+      "prompt": "莫兰横着双膛猎枪逼问南岸货号，雾里火把烧得噼啪响，我必须立刻甩出筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S26_C1_A",
+          "text": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_fake_code_exeter_dock",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_A_1",
+          "label": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。",
+          "source_text": "报出截断的旧货号，谎称货栈早改走埃克塞特南岸驳船，把他的眼线引偏。"
+        },
+        {
+          "choice_id": "V03_S26_C1_B",
+          "text": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_half_true_barrymore",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_B_1",
+          "label": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。",
+          "source_text": "供出庄园管家巴里摩尔截过邮袋，拿残页上的三位数前缀顶缸换他松开枪口。"
+        },
+        {
+          "choice_id": "V03_S26_C1_C",
+          "text": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c1_bargain_lamp_oil_pass",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C1_C_1",
+          "label": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。",
+          "source_text": "拿铁皮壶底的松节油味打赌，反逼莫兰先收起枪口再报出后半截货号。"
+        }
+      ],
+      "choice_group": "V03_S26_C1"
+    },
+    {
+      "node_id": "V03_S26_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_2",
+      "text": "「行吧，别拿枪口戳着我啦，怪冷的。前缀一四七，后头横杠跟的什么我只瞄了半眼。南岸那家货栈上礼拜早嫌查得紧，连夜改走埃克塞特南岸驳船了，您在这泥潭边蹲一宿也抓不着船呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_3",
+      "text": "「一四七。少胡扯，上回抄给伦敦的头批加急号根本不走那条水路。你敢拿假驳船唬我，嫌命长了。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_A_4",
+      "text": "「哎呀，账房改道哪会提前给您发请帖呢。您要是不信，明天大可派人去埃克塞特码头闻闻桐油味，我可没本事凭空编个船名出来。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_A_4",
+      "type": "action",
+      "next_node_id": "V03_S26_N20",
+      "text": "莫兰哼了一声，指背上的银币又慢悠悠转了半圈。他没全信，枪口倒是往下沉了一分。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_2",
+      "text": "「上校把枪往旁边挪挪，我这就给您交底。邮袋残页确实从庄园后院排水沟里捞出来的，背面的三位数前缀我记了个大概，是一六三开头。动刀割袋子的是管家巴里摩尔，鞋印都还踩在沟沿泥里呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_3",
+      "text": "「巴里摩尔？那个缩头缩脑的老仆人倒敢碰加急邮袋。残页现在在哪儿，别告诉我叫你烧灶膛里了。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_B_4",
+      "text": "「哪能轮到我烧呀，早让人收进物证袋贴身揣着啦。您想要全号，不如先问问庄园里那位大侦探肯不肯让您翻外套兜。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_B_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N20",
+      "text": "「嘴挺硬。你倒是会顺水推舟，拿福尔摩斯压我。先把枪托收着，账咱们慢慢算。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_2",
+      "text": "「您闻闻我这铁皮壶口，底子里压着半指深的松节油。庄园哪用得着这么冲的油？我真要跑路，不会先拎只空壶往您枪口上撞。先把枪管垂下来，我给您念个准前缀，咱们各留条后路。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_3",
+      "text": "「小丫头，还敢跟我讲条件？枪在谁手里，你看清楚了。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C1_C_4",
+      "text": "「我清楚得很呀。可枪响了，这泥潭外缘一英里都听得见，您蹲这暗哨怕是也白蹲啦。不如爽快点，枪口往下垂点，换您少走两里冤枉路。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C1_C_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N20",
+      "text": "「算盘打得挺响。念吧，少一个字我都当你在耍滑头。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N20",
+      "type": "action",
+      "next_node_id": "V03_S26_N21",
+      "text": "莫兰正要伸手过来搜我的围裙口袋，西侧石堤尽头的浓雾里忽然晕开一团橘黄灯影。硬底皮靴踩碎了路边的薄霜和碎石，步子快而且稳，直朝暗哨这边切过来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N22",
+      "text": "「石堤上谁在点松脂火把？这烟味顺风飘出半英里了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N22",
+      "type": "action",
+      "next_node_id": "V03_S26_N23",
+      "text": "夏洛蒂的声音隔着雾传过来，又冷又脆。我余光瞥见她压低了深灰猎鹿帽，右手提着防风提灯，左手插在长呢大衣兜里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N23",
+      "type": "action",
+      "next_node_id": "V03_S26_N24",
+      "text": "莫兰收起那枚银币塞进指掌，一脚把松脂火把踹进石垛边的浅水洼里。焦烟呲啦一声炸开，他矮身退进石头阴影，冷枪管贴上了我的左肩胛后。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N24_B",
+      "text": "「别回头。应她一声，把那位大侦探支走。敢漏半个字，我先打穿你的肋巴骨，再跟她算总账。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N24_B",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N25",
+      "text": "「知道啦，您那枪口凉得跟冰窖似的，别抖就行。大侦探鼻子灵，您自己也把雪茄气憋住呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N26",
+      "text": "「梅格？站石垛边发什么愣。刚才是不是有人踩了水洼？灯给我举高点，别缩在影子里。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N26",
+      "type": "thought",
+      "next_node_id": "V03_S26_C2",
+      "text": "前头是提灯走过来的夏洛蒂，鼻子比猎犬还灵；后头是扣着扳机的莫兰，真敢当场响枪。火把刚熄，石垛背面的雪茄和枪油味还没散干净。我得在三句话里把局势拧偏，顺势替自己留出退路。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S26_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂提着风灯逼近到三十步内，枪管还顶在背后，我决定怎么把局搅开：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S26_C2_A",
+          "text": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_misdirect_moran_north",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_A_1",
+          "label": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。",
+          "source_text": "扬声喊北坡石堆有烟影，既支开夏洛蒂视线，又顺势把莫兰逼往北缘旧矿坑。"
+        },
+        {
+          "choice_id": "V03_S26_C2_B",
+          "text": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_tip_charlotte_cigar",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_B_1",
+          "label": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。",
+          "source_text": "借口松脂火把余烬呛人，故意踢翻残枝把雪茄与枪油味扇向夏洛蒂的风口。"
+        },
+        {
+          "choice_id": "V03_S26_C2_C",
+          "text": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s26_c2_play_both_sides_delay",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S26_C2_C_1",
+          "label": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。",
+          "source_text": "假装踩滑摔进灯影里拖住夏洛蒂，同时低声放莫兰从西沟荒草道脱身换个旧账。"
+        }
+      ],
+      "choice_group": "V03_S26_C2"
+    },
+    {
+      "node_id": "V03_S26_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_A_2",
+      "text": "「小姐！别往这泥洼里踩，滑得很！刚才我取灯油路过，瞧见北坡旧矿坑那边有人举火把晃了一下，往石堆后头钻去了，呛得我直咳嗽！」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_A_3",
+      "text": "「算你机灵。记住你报的货号，要敢差一个字，下回可没这么好说话。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_A_3",
+      "type": "action",
+      "next_node_id": "V03_S26_C2_A_4",
+      "text": "背后那股硬邦邦的冷意一下撤走，黑靴轻响两下，顺着石堤东面灌木滑进黑雾里，绕往北缘旧矿坑方向去了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_C2_A_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N35",
+      "text": "「北坡旧矿坑？火把是顺着西风吹过来的，可石垛这儿的水洼还烫手。梅格，你跟我扯什么北坡。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_B_1",
+      "type": "action",
+      "next_node_id": "V03_S26_C2_B_2",
+      "text": "我装作脚下打滑，靴尖一挑，把水洼里冒青烟的半截松脂火把踢翻在石头背面，一股混着新鲜雪茄灰和枪油的辛辣气味顺风飘向灯影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_B_3",
+      "text": "「哎哟，呛死我了！哪儿丢的烂松脂呀，味儿冲得直钻鼻子，里头还混着一股子烟丝和铁油味，小姐您闻闻看！」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_B_4",
+      "text": "「小畜生，你找死。别乱动。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_B_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N35",
+      "text": "「退开，梅格！那不是烂松脂，是刚抽掉的印度雪茄和擦枪油。石垛后头有人，出来。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_C_1",
+      "type": "action",
+      "next_node_id": "V03_S26_C2_C_2",
+      "text": "我顺势膝盖一软，拎着空铁皮壶摔在石堤亮面，顺嘴冲背后石头缝极轻地吐出四个字：西沟荒草。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_C_3",
+      "text": "「嘶，倒霉透了！福尔摩斯小姐，扶我一把嘛，这石阶上全是青苔，我脚踝扭着啦，壶都差点滚进泥潭里！」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_C2_C_4",
+      "text": "「行，欠你一条命。南岸的账，下回伦敦再跟你说清楚。」",
+      "speaker_label": "char_moran",
+      "speaker_id": "char_moran",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_C2_C_4",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N35",
+      "text": "「少装可怜，自己站起来。你摔倒的方向不对，眼睛一直在往西沟那边瞟。石垛后头刚才站着谁？」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N35",
+      "type": "action",
+      "next_node_id": "V03_S26_N36",
+      "text": "雾气卷着泥潭特有的腥冷气息扑过来。石垛后面空荡荡的，只剩下几片溅湿的焦黑木屑，和一圈浅浅的、被硬鞋跟碾平的草茎。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N36",
+      "type": "action",
+      "next_node_id": "V03_S26_N37",
+      "text": "夏洛蒂把风灯压到离地尺许，弯腰拾起湿石板上一点极细的亮色划痕。深灰猎鹿帽遮住了她大半眉眼，只露出紧抿的嘴角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S26_N37",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N38",
+      "text": "「湿石头上有银币边沿刮出来的细白痕，还有刚灭掉的雪茄烟灰。猎装靴印宽而且深，不是管家巴里摩尔那双旧鞋。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N38",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N39",
+      "text": "「小姐别这么盯着我呀，我真就是出来取灯油的。哪晓得石头堆后头藏着个揣银币抽雪茄的大老爷，吓得我手心全是冷汗。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N39",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N40",
+      "text": "「你说话的时候左手一直按着羊毛帽檐，右手藏在黑羊皮手套里扣着铁皮壶柄。梅格，那人没开枪，是因为你刚给了他想要的价码。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N40",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N40_B",
+      "text": "「大侦探可真会替人编故事。我要真跟他谈拢了价码，他干嘛还把我的壶踹到石头边上呀。回庄园吧，这雾冷得骨头疼，灯油还没打着呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N40_B",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N40_C",
+      "text": "「他要真想踹飞你的壶，壶口边上怎么连块新磕痕都没有。梅格，别在我眼皮底下耍小聪明。刚才他走的时候，是不是往你耳朵边丢话了。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N40_C",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N41",
+      "text": "「真没说什么好听的，无非叫我管紧这张嘴罢了。小姐您要是急着抓人，趁雾还没彻底封路，现在往北坡追兴许还能拾到半截雪茄烟头呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N41",
+      "type": "dialogue",
+      "next_node_id": "V03_S26_N42",
+      "text": "「走前头。你的靴跟沾了北坡废石窑才有的新石灰，回庄园之前，把今晚撞见的人和你说出口的每一个数字，给我一字不落交代清楚。」",
+      "speaker_label": "char_charlotte",
+      "speaker_id": "char_charlotte",
+      "speaker": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S26_N42",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十点一刻，雾里极远的地方传来两下压低的枯枝折断声。我扶严深色厚羊毛帽，隔着黑羊皮手套拎起空铁皮灯油壶，踩进夏洛蒂提灯照出的窄石道里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

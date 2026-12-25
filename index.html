@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>雾都暗蚀：绯烬共犯</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="hud">
+      <div id="place"></div>
+      <div id="prompt" hidden></div>
+      <div id="flags"></div>
+      <div id="tools">
+        <button type="button" id="btn-save">保存</button>
+        <button type="button" id="btn-load">读取</button>
+      </div>
+      <p id="help">WASD 移动 · 拖动鼠标转视角 · E 交谈 · F5 保存 · F9 读取</p>
+    </div>
+    <div id="talk" hidden>
+      <div id="talk-who"></div>
+      <div id="talk-text"></div>
+      <div id="talk-choices"></div>
+      <div id="talk-hint">E / Enter 继续</div>
+    </div>
+    <div id="travel" hidden></div>
+    <div id="title">
+      <h1>雾都暗蚀：绯烬共犯</h1>
+      <p>开场切片</p>
+      <button type="button" id="btn-new">开始</button>
+      <button type="button" id="btn-continue" hidden>读取存档</button>
+    </div>
+    <div id="toast" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

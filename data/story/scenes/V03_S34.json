@@ -1,0 +1,1187 @@
+{
+  "scene_id": "V03_S34",
+  "title": "黑檀算盘与停泊令：梅费尔沙龙的伦敦收网局",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S34_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S34_N35：1882年3月14日21:15，梅格戴严旧羊毛帽退回梅费尔雨雾；南华克停泊令压住了莫兰的换仓船期，朱迪丝给了最后期限，内室煤气灯随银怀表合盖一同暗下。",
+  "location_id": "LOC_MAYFAIR_SALON_STUDY",
+  "meta": {
+    "time": "1882-03-14 20:20–21:15",
+    "location": "伦敦·梅费尔沙龙内室（室内）",
+    "location_id": "LOC_MAYFAIR_SALON_STUDY",
+    "bg_asset_id": "BG_MAYFAIR_SALON_STUDY_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_npc_vance"
+    ],
+    "bgm_id": "BGM_MORIARTY_ABACUS_NIGHT",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S34_01",
+      "glossary_id": "HK_C01_POISONED_LEDGER",
+      "term": "蓝皮副册骑缝核销",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S34_N04",
+      "short_def": "伊芙琳·万斯在三月五日白教堂后库核账后亲笔划下斜杠与缩写签名的深蓝布面副册，夹带着梅格伪造的高可信度脏数据。",
+      "protagonist_note": "墨迹干了就是铁证，她想把这本副册撇清可没那么容易。"
+    },
+    {
+      "tooltip_id": "TT_V03_S34_02",
+      "glossary_id": "HK_S13_CHLOROFORM_DEFICIT",
+      "term": "双层氯仿缺口",
+      "category": "暗线账目",
+      "unlock_node_id": "V03_S34_N05",
+      "short_def": "白教堂后库零碎药液属末梢分仓，南华克码头工业氯仿属大宗关税；两笔亏空在十日内同时引爆。",
+      "protagonist_note": "零售分仓和大宗报关根本不是一本簿子，谁混在一起喊抓贼，谁就心里有鬼。"
+    },
+    {
+      "tooltip_id": "TT_V03_S34_03",
+      "glossary_id": "HK_S13_WAX_SEAL_157",
+      "term": "南华克扣押停泊令",
+      "category": "官方文书",
+      "unlock_node_id": "V03_S34_N04",
+      "short_def": "海关盖下红戳、扣留涉事驳船与大宗氯仿的停泊令，直接卡住了莫兰原定当晚的南岸157号换仓船期。",
+      "protagonist_note": "白厅老爷们一旦顺着这张红戳单子往深处摸，梅费尔那架乌木框子也得跟着抖三抖。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S34_N01",
+      "type": "narration",
+      "text": "刚过晚八点二十分，雨点还在双层玻璃外沙沙地响。梅费尔内室拉严了厚绒窗帘，炉火劈啪轻响，墙角的落地钟走得又沉又慢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S34_N02"
+    },
+    {
+      "node_id": "V03_S34_N02",
+      "type": "action",
+      "text": "门房在廊外轻声通报过后，我才跨进门槛。按西区规矩摘下沾潮的旧羊毛帽挂上胡桃木衣架，发网仍妥帖拢着暗赤铜长发，黑羊皮长手套扣得严实，右腕旧疤没露半点边角。红木长桌后坐着朱迪丝·莫里亚蒂，手边搁着合盖的银怀表与一架乌木算盘。伊芙琳·万斯立在她斜后半步，指尖正把一叠回执的页边齐得笔直。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N03"
+    },
+    {
+      "node_id": "V03_S34_N03",
+      "type": "dialogue",
+      "text": "「坐吧，凯恩小姐。我今晚只给你一个钟头。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N04"
+    },
+    {
+      "node_id": "V03_S34_N04",
+      "type": "action",
+      "text": "她拇指扣开银怀表看了一眼，啪地合上表盖，将两份东西推到灯圈里。左边是万斯那本深蓝布面的副册，骑缝处还留着三月五日夜里的斜杠核销；右边是一张盖着鲜红海关戳记的南华克码头扣押停泊令。我昨儿才搭埃克塞特的返程列车进京，莫兰上校原话放着今晚南岸一五七号要换仓，这会儿竟被这张红戳子牢牢地压住了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N05"
+    },
+    {
+      "node_id": "V03_S34_N05",
+      "type": "dialogue",
+      "text": "「白教堂后库短了药液，一五七号暗箱缺了签收副联。隔了不到十天，南华克又压下来这张停泊令，莫兰今晚连船缆都解不开。凯恩小姐，两头前后脚出了岔子，会是巧合吗？」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N06"
+    },
+    {
+      "node_id": "V03_S34_N06",
+      "type": "dialogue",
+      "text": "「小姐，白教堂那笔账我当晚就如实封存了。凯恩小姐交来的草纸原件已单独归档，我在批注栏标明了待核。南岸停泊令一落，我已通知码头暂停移货。根子在东区，应先从白教堂查起。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N07"
+    },
+    {
+      "node_id": "V03_S34_N07",
+      "type": "dialogue",
+      "text": "「哎呀，万斯小姐这笔账推得可真干净。三月五日夜里在老哈罗德后库，蘸水钢笔可握在您自己手里。您若真信不过那张草纸，当初何必在骑缝上画那道核销斜杠、签上自己的日期缩写呢？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N08"
+    },
+    {
+      "node_id": "V03_S34_N08",
+      "type": "dialogue",
+      "text": "「停。两处账都在我桌上，只看今晚怎么止血。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N09"
+    },
+    {
+      "node_id": "V03_S34_N09",
+      "type": "thought",
+      "text": "我扫了一眼万斯仍整齐干净的袖口，又盯住了那枚鲜红的停泊令。怪不得朱迪丝偏偏挑在今晚召我进梅费尔，把我按在了这间屋里。南岸换仓叫海关堵死了，她既要查漏洞，也是怕我今晚跑去南岸搅局。要是顺着万斯的套子往白教堂缩，我连这扇橡木门都走不出去。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S34_N10"
+    },
+    {
+      "node_id": "V03_S34_N10",
+      "type": "dialogue",
+      "text": "「一五七印从东区出的，这笔账撇不掉。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N11"
+    },
+    {
+      "node_id": "V03_S34_N11",
+      "type": "thought",
+      "text": "万斯这人手脚利索、办差一丝不苟，偏偏咬死一五七不松口。朱迪丝手指轻压在银怀表壳上，等的就是我先乱了方寸。我得找准破口，把这记闷棍顶回去。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S34_C1"
+    },
+    {
+      "node_id": "V03_S34_C1_A_1",
+      "type": "dialogue",
+      "text": "「莫里亚蒂小姐最重规矩，我也照规矩回话。骑缝那道斜杠和缩写，是万斯小姐亲手落墨的。核账的人当时没拦住，如今回头单拎递纸的人出来顶缸，传出去梅费尔的规矩岂不成了摆设？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_A_2"
+    },
+    {
+      "node_id": "V03_S34_C1_A_2",
+      "type": "dialogue",
+      "text": "「斜杠只认收单，没替你的假账画押。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_A_3"
+    },
+    {
+      "node_id": "V03_S34_C1_A_3",
+      "type": "dialogue",
+      "text": "「收单还是核销，桌面上白纸黑字摆着呢，莫里亚蒂小姐一眼就瞧得穿，用不着您替我拆字。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N18"
+    },
+    {
+      "node_id": "V03_S34_C1_B_1",
+      "type": "dialogue",
+      "text": "「万斯小姐大概忙着盯南岸，把两本簿子混在一处了。白教堂那点零碎零售药单，走的是后库小账；南华克压船的工业大货，走的是海关总册，压根没过我的手。拿药柜抽屉的缺口去填大船舱的窟窿，账房先生看了也要摇头。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_B_2"
+    },
+    {
+      "node_id": "V03_S34_C1_B_2",
+      "type": "dialogue",
+      "text": "「货批同源，拆开抄也摘不出暗箱。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_B_3"
+    },
+    {
+      "node_id": "V03_S34_C1_B_3",
+      "type": "dialogue",
+      "text": "「同源就更该去查签放行条的码头管事呀，盯着老哈罗德那杆旧天平可捞不回沉掉的大货。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N18"
+    },
+    {
+      "node_id": "V03_S34_C1_C_1",
+      "type": "dialogue",
+      "text": "「南岸泊位早有苏格兰场外围的眼线在兜圈子。二月二十六日晚我替您摸进档案室打探风声，抢在他们顺藤查船前把视线引开了，这才保住梅费尔半个月清静。您倒好，转头拿停泊令找我算账。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_C_2"
+    },
+    {
+      "node_id": "V03_S34_C1_C_2",
+      "type": "dialogue",
+      "text": "「擅自牵进警场线人，副册信誉担不起。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C1_C_3"
+    },
+    {
+      "node_id": "V03_S34_C1_C_3",
+      "type": "dialogue",
+      "text": "「信誉能叫停泊令撤走吗？您若嫌我手脚粗，明儿不妨自己去码头拦巡警的船。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N18"
+    },
+    {
+      "node_id": "V03_S34_N18",
+      "type": "action",
+      "text": "朱迪丝轻轻地把一颗上珠拨回了原位，指腹停在乌木框沿上。她没有训斥万斯，只拾起那张停泊令对着灯火侧照了一眼，目光随后落回了我搭在膝头的黑羊皮手套上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N19"
+    },
+    {
+      "node_id": "V03_S34_N19",
+      "type": "dialogue",
+      "text": "「嘴皮子倒是利索，凯恩小姐。可我只看结果。十天之内两处先后卡壳，你今晚拿不出实在东西，单靠嘴上争辩走不出这道门。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N20"
+    },
+    {
+      "node_id": "V03_S34_N20",
+      "type": "dialogue",
+      "text": "「那我就说件实在的。二月二十六日晚，我亲眼瞥见苏格兰场收到一封白厅特别审计公函，限四十八小时把南岸与特许药栈旧账移交内务部。前些天帕尔迈尔那边又特意拿关税稽查敲打我。您想想，东区那几瓶零碎药水哪值得内阁大员弯腰？他们真正想借着核账按死的，是南华克那批大货。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N21"
+    },
+    {
+      "node_id": "V03_S34_N21",
+      "type": "dialogue",
+      "text": "「她跑东区的，哪来白厅的准信？」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N22"
+    },
+    {
+      "node_id": "V03_S34_N22",
+      "type": "dialogue",
+      "text": "「退到门边去，伊芙琳。大局上我另有计较，这事我来问。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N23"
+    },
+    {
+      "node_id": "V03_S34_N23",
+      "type": "action",
+      "text": "万斯沉着脸收拢了手边副页的折角，依言颔首退到了门边站定，垂手不再插话。朱迪丝合上深蓝副册，把银怀表往桌沿轻推过去，抽出一张无字的象牙白名刺搁在了煤气灯的亮圈里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N24"
+    },
+    {
+      "node_id": "V03_S34_N24",
+      "type": "dialogue",
+      "text": "「开个价吧。说说你能替我压住哪份卷宗？」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N25"
+    },
+    {
+      "node_id": "V03_S34_N25",
+      "type": "thought",
+      "text": "这一步算踩稳了。朱迪丝不信旧情，只信捏在手里的硬筹码。白厅审计死线迫在眉睫，我绝不能再只做她随手可弃的白教堂跑腿。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S34_C2"
+    },
+    {
+      "node_id": "V03_S34_C2_A_1",
+      "type": "dialogue",
+      "text": "「钱太沉，东区巷子藏不住。我就想听一句实话：真到了伦敦收网那天，莫里亚蒂小姐在欧陆那边留的中转退路怎么走？您先给个风声，我就替您把南华克那几笔窟窿的卷宗口风压住。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_A_2"
+    },
+    {
+      "node_id": "V03_S34_C2_A_2",
+      "type": "dialogue",
+      "text": "「倒惦记起海外退路了。话别说太满，等你先把本月南岸的审计尾声压平，我再考虑要不要透半句中转口岸的消息。眼下你没资格讨价。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_A_3"
+    },
+    {
+      "node_id": "V03_S34_C2_A_3",
+      "type": "dialogue",
+      "text": "「有您这一句留口，我就没白跑这趟雨夜。咱们各留一手，买卖才长久。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N30"
+    },
+    {
+      "node_id": "V03_S34_C2_B_1",
+      "type": "dialogue",
+      "text": "「我这人胆小，只求晚上睡安稳。请小姐给老哈罗德那间白教堂药房留张字据，往后别再拿那几瓶零售药液去敲他的后门。东区安生了，南岸和警署那头才有替您传信的耳朵。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_B_2"
+    },
+    {
+      "node_id": "V03_S34_C2_B_2",
+      "type": "dialogue",
+      "text": "「护短护到我桌上来了。白教堂暂缓查抄，可以。前提是下回再有缺角蜡模从那扇门里跑出来，我只找你算账。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_B_3"
+    },
+    {
+      "node_id": "V03_S34_C2_B_3",
+      "type": "dialogue",
+      "text": "「成交。冲我一个人来就行，只要别敲碎老人家那杆旧黄铜天平。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N30"
+    },
+    {
+      "node_id": "V03_S34_C2_C_1",
+      "type": "dialogue",
+      "text": "「光给个跑腿名分可不好替小姐办大事。南华克和白教堂两头对账的脏活，往后不如先过我的手，替您理成外头挑不出刺的底本。作为回报，往后分筹码的时候，得给我留个位置。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_C_2"
+    },
+    {
+      "node_id": "V03_S34_C2_C_2",
+      "type": "dialogue",
+      "text": "「胃口不小。底本我可以先交一半让你试手，但位置得靠本事挣。漏掉一个印号，梅费尔不留废人。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_C2_C_3"
+    },
+    {
+      "node_id": "V03_S34_C2_C_3",
+      "type": "dialogue",
+      "text": "「小姐放心，我拨珠子虽不如您优雅，替自己留活路倒向来算得清。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N30"
+    },
+    {
+      "node_id": "V03_S34_N30",
+      "type": "action",
+      "text": "朱迪丝把深蓝布面副册严丝合缝盖在扣押停泊令上，顺手合拢乌木框沿推回桌心，发出清脆一响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N31"
+    },
+    {
+      "node_id": "V03_S34_N31",
+      "type": "dialogue",
+      "text": "「茶没来得及泡，下回带着压平的卷宗再来。记住，在白厅把单子递上法庭前，我要见干净结果。」",
+      "speaker_label": "char_judith",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N32"
+    },
+    {
+      "node_id": "V03_S34_N32",
+      "type": "dialogue",
+      "text": "「慢走。副册我收好了，下回再对。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N33"
+    },
+    {
+      "node_id": "V03_S34_N33",
+      "type": "dialogue",
+      "text": "「万斯小姐客气啦。下回签字前记得吸干墨水，免得又洇湿骑缝。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S34_N34"
+    },
+    {
+      "node_id": "V03_S34_N34",
+      "type": "action",
+      "text": "我起身欠了欠身，退到了门廊的胡桃木衣架前取回旧羊毛帽。跨出梅费尔宅邸的橡木门，湿冷的夜雾扑面而来，我这才重新戴严了羊毛帽压低帽檐挡住细雨，隔着黑羊皮手套理平了袖扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S34_N35"
+    },
+    {
+      "node_id": "V03_S34_N35",
+      "type": "narration",
+      "text": "九点十五分。门房在身后轻轻地带拢了铜门环，二楼内室那线橘黄的灯影随之暗了下去。我按紧大衣暗袋里发潮的纸角，脚步没停，转身没入了西区的雨雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S34_C1",
+      "prompt": "朱迪丝拨停黑檀算珠等我交代，万斯又把火苗往东区引，我该怎么反击：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S34_C1_A",
+          "text": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_pin_vance_signature",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_A_1",
+          "label": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。",
+          "source_text": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。"
+        },
+        {
+          "choice_id": "V03_S34_C1_B",
+          "text": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_split_tier_defense",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_B_1",
+          "label": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。",
+          "source_text": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。"
+        },
+        {
+          "choice_id": "V03_S34_C1_C",
+          "text": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_offer_yard_leak_price",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_C_1",
+          "label": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。",
+          "source_text": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S34_C2",
+      "prompt": "象牙白名刺就压在灯下，朱迪丝给了我谈价的缝隙，我得挑好索要哪张入场筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S34_C2_A",
+          "text": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_demand_swiss_route_hint",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_A_1",
+          "label": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。",
+          "source_text": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。"
+        },
+        {
+          "choice_id": "V03_S34_C2_B",
+          "text": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_demand_whitechapel_immunity",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_B_1",
+          "label": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。",
+          "source_text": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。"
+        },
+        {
+          "choice_id": "V03_S34_C2_C",
+          "text": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_propose_double_ledger_cut",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_C_1",
+          "label": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。",
+          "source_text": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S34_N01",
+      "type": "narration",
+      "next_node_id": "V03_S34_N02",
+      "text": "刚过晚八点二十分，雨点还在双层玻璃外沙沙地响。梅费尔内室拉严了厚绒窗帘，炉火劈啪轻响，墙角的落地钟走得又沉又慢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S34_N02",
+      "type": "action",
+      "next_node_id": "V03_S34_N03",
+      "text": "门房在廊外轻声通报过后，我才跨进门槛。按西区规矩摘下沾潮的旧羊毛帽挂上胡桃木衣架，发网仍妥帖拢着暗赤铜长发，黑羊皮长手套扣得严实，右腕旧疤没露半点边角。红木长桌后坐着朱迪丝·莫里亚蒂，手边搁着合盖的银怀表与一架乌木算盘。伊芙琳·万斯立在她斜后半步，指尖正把一叠回执的页边齐得笔直。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N04",
+      "text": "「坐吧，凯恩小姐。我今晚只给你一个钟头。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N04",
+      "type": "action",
+      "next_node_id": "V03_S34_N05",
+      "text": "她拇指扣开银怀表看了一眼，啪地合上表盖，将两份东西推到灯圈里。左边是万斯那本深蓝布面的副册，骑缝处还留着三月五日夜里的斜杠核销；右边是一张盖着鲜红海关戳记的南华克码头扣押停泊令。我昨儿才搭埃克塞特的返程列车进京，莫兰上校原话放着今晚南岸一五七号要换仓，这会儿竟被这张红戳子牢牢地压住了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N06",
+      "text": "「白教堂后库短了药液，一五七号暗箱缺了签收副联。隔了不到十天，南华克又压下来这张停泊令，莫兰今晚连船缆都解不开。凯恩小姐，两头前后脚出了岔子，会是巧合吗？」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N07",
+      "text": "「小姐，白教堂那笔账我当晚就如实封存了。凯恩小姐交来的草纸原件已单独归档，我在批注栏标明了待核。南岸停泊令一落，我已通知码头暂停移货。根子在东区，应先从白教堂查起。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N08",
+      "text": "「哎呀，万斯小姐这笔账推得可真干净。三月五日夜里在老哈罗德后库，蘸水钢笔可握在您自己手里。您若真信不过那张草纸，当初何必在骑缝上画那道核销斜杠、签上自己的日期缩写呢？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N09",
+      "text": "「停。两处账都在我桌上，只看今晚怎么止血。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N09",
+      "type": "thought",
+      "next_node_id": "V03_S34_N10",
+      "text": "我扫了一眼万斯仍整齐干净的袖口，又盯住了那枚鲜红的停泊令。怪不得朱迪丝偏偏挑在今晚召我进梅费尔，把我按在了这间屋里。南岸换仓叫海关堵死了，她既要查漏洞，也是怕我今晚跑去南岸搅局。要是顺着万斯的套子往白教堂缩，我连这扇橡木门都走不出去。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S34_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N11",
+      "text": "「一五七印从东区出的，这笔账撇不掉。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N11",
+      "type": "thought",
+      "next_node_id": "V03_S34_C1",
+      "text": "万斯这人手脚利索、办差一丝不苟，偏偏咬死一五七不松口。朱迪丝手指轻压在银怀表壳上，等的就是我先乱了方寸。我得找准破口，把这记闷棍顶回去。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S34_C1",
+      "type": "choice",
+      "prompt": "朱迪丝拨停黑檀算珠等我交代，万斯又把火苗往东区引，我该怎么反击：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S34_C1_A",
+          "text": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_pin_vance_signature",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_A_1",
+          "label": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。",
+          "source_text": "死咬蓝皮副册骑缝处的核销签字，逼万斯把审验疏漏一并扛下。"
+        },
+        {
+          "choice_id": "V03_S34_C1_B",
+          "text": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_split_tier_defense",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_B_1",
+          "label": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。",
+          "source_text": "把白教堂二十四瓶零售分仓与南华克七桶关税账彻底拆开，反驳万斯混为一谈。"
+        },
+        {
+          "choice_id": "V03_S34_C1_C",
+          "text": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c1_offer_yard_leak_price",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C1_C_1",
+          "label": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。",
+          "source_text": "提起外围巡警查船的暗线代价，挑明自己早替沙龙挡过一轮风头。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S34_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_A_2",
+      "text": "「莫里亚蒂小姐最重规矩，我也照规矩回话。骑缝那道斜杠和缩写，是万斯小姐亲手落墨的。核账的人当时没拦住，如今回头单拎递纸的人出来顶缸，传出去梅费尔的规矩岂不成了摆设？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_A_3",
+      "text": "「斜杠只认收单，没替你的假账画押。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N18",
+      "text": "「收单还是核销，桌面上白纸黑字摆着呢，莫里亚蒂小姐一眼就瞧得穿，用不着您替我拆字。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_B_2",
+      "text": "「万斯小姐大概忙着盯南岸，把两本簿子混在一处了。白教堂那点零碎零售药单，走的是后库小账；南华克压船的工业大货，走的是海关总册，压根没过我的手。拿药柜抽屉的缺口去填大船舱的窟窿，账房先生看了也要摇头。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_B_3",
+      "text": "「货批同源，拆开抄也摘不出暗箱。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N18",
+      "text": "「同源就更该去查签放行条的码头管事呀，盯着老哈罗德那杆旧天平可捞不回沉掉的大货。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_C_2",
+      "text": "「南岸泊位早有苏格兰场外围的眼线在兜圈子。二月二十六日晚我替您摸进档案室打探风声，抢在他们顺藤查船前把视线引开了，这才保住梅费尔半个月清静。您倒好，转头拿停泊令找我算账。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C1_C_3",
+      "text": "「擅自牵进警场线人，副册信誉担不起。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N18",
+      "text": "「信誉能叫停泊令撤走吗？您若嫌我手脚粗，明儿不妨自己去码头拦巡警的船。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N18",
+      "type": "action",
+      "next_node_id": "V03_S34_N19",
+      "text": "朱迪丝轻轻地把一颗上珠拨回了原位，指腹停在乌木框沿上。她没有训斥万斯，只拾起那张停泊令对着灯火侧照了一眼，目光随后落回了我搭在膝头的黑羊皮手套上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N20",
+      "text": "「嘴皮子倒是利索，凯恩小姐。可我只看结果。十天之内两处先后卡壳，你今晚拿不出实在东西，单靠嘴上争辩走不出这道门。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N21",
+      "text": "「那我就说件实在的。二月二十六日晚，我亲眼瞥见苏格兰场收到一封白厅特别审计公函，限四十八小时把南岸与特许药栈旧账移交内务部。前些天帕尔迈尔那边又特意拿关税稽查敲打我。您想想，东区那几瓶零碎药水哪值得内阁大员弯腰？他们真正想借着核账按死的，是南华克那批大货。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N22",
+      "text": "「她跑东区的，哪来白厅的准信？」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N23",
+      "text": "「退到门边去，伊芙琳。大局上我另有计较，这事我来问。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N23",
+      "type": "action",
+      "next_node_id": "V03_S34_N24",
+      "text": "万斯沉着脸收拢了手边副页的折角，依言颔首退到了门边站定，垂手不再插话。朱迪丝合上深蓝副册，把银怀表往桌沿轻推过去，抽出一张无字的象牙白名刺搁在了煤气灯的亮圈里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N25",
+      "text": "「开个价吧。说说你能替我压住哪份卷宗？」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N25",
+      "type": "thought",
+      "next_node_id": "V03_S34_C2",
+      "text": "这一步算踩稳了。朱迪丝不信旧情，只信捏在手里的硬筹码。白厅审计死线迫在眉睫，我绝不能再只做她随手可弃的白教堂跑腿。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S34_C2",
+      "type": "choice",
+      "prompt": "象牙白名刺就压在灯下，朱迪丝给了我谈价的缝隙，我得挑好索要哪张入场筹码：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S34_C2_A",
+          "text": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_demand_swiss_route_hint",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_A_1",
+          "label": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。",
+          "source_text": "讨要一条欧陆海外中转退路的风声，替往后的终局留个活口。"
+        },
+        {
+          "choice_id": "V03_S34_C2_B",
+          "text": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_demand_whitechapel_immunity",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_B_1",
+          "label": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。",
+          "source_text": "索要白教堂药房与老哈罗德的书面停查豁免，先护住东区根基。"
+        },
+        {
+          "choice_id": "V03_S34_C2_C",
+          "text": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s34_c2_propose_double_ledger_cut",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S34_C2_C_1",
+          "label": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。",
+          "source_text": "主动提议接手双栏对账的脏活，换取梅费尔终局牌桌上的分账资格。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S34_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_A_2",
+      "text": "「钱太沉，东区巷子藏不住。我就想听一句实话：真到了伦敦收网那天，莫里亚蒂小姐在欧陆那边留的中转退路怎么走？您先给个风声，我就替您把南华克那几笔窟窿的卷宗口风压住。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_A_3",
+      "text": "「倒惦记起海外退路了。话别说太满，等你先把本月南岸的审计尾声压平，我再考虑要不要透半句中转口岸的消息。眼下你没资格讨价。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N30",
+      "text": "「有您这一句留口，我就没白跑这趟雨夜。咱们各留一手，买卖才长久。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_B_2",
+      "text": "「我这人胆小，只求晚上睡安稳。请小姐给老哈罗德那间白教堂药房留张字据，往后别再拿那几瓶零售药液去敲他的后门。东区安生了，南岸和警署那头才有替您传信的耳朵。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_B_3",
+      "text": "「护短护到我桌上来了。白教堂暂缓查抄，可以。前提是下回再有缺角蜡模从那扇门里跑出来，我只找你算账。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N30",
+      "text": "「成交。冲我一个人来就行，只要别敲碎老人家那杆旧黄铜天平。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_C_2",
+      "text": "「光给个跑腿名分可不好替小姐办大事。南华克和白教堂两头对账的脏活，往后不如先过我的手，替您理成外头挑不出刺的底本。作为回报，往后分筹码的时候，得给我留个位置。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_C2_C_3",
+      "text": "「胃口不小。底本我可以先交一半让你试手，但位置得靠本事挣。漏掉一个印号，梅费尔不留废人。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N30",
+      "text": "「小姐放心，我拨珠子虽不如您优雅，替自己留活路倒向来算得清。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N30",
+      "type": "action",
+      "next_node_id": "V03_S34_N31",
+      "text": "朱迪丝把深蓝布面副册严丝合缝盖在扣押停泊令上，顺手合拢乌木框沿推回桌心，发出清脆一响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N31",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N32",
+      "text": "「茶没来得及泡，下回带着压平的卷宗再来。记住，在白厅把单子递上法庭前，我要见干净结果。」",
+      "speaker_label": "char_judith",
+      "speaker_id": "char_judith",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N33",
+      "text": "「慢走。副册我收好了，下回再对。」",
+      "speaker_label": "char_npc_vance",
+      "speaker_id": "char_npc_vance",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S34_N34",
+      "text": "「万斯小姐客气啦。下回签字前记得吸干墨水，免得又洇湿骑缝。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S34_N34",
+      "type": "action",
+      "next_node_id": "V03_S34_N35",
+      "text": "我起身欠了欠身，退到了门廊的胡桃木衣架前取回旧羊毛帽。跨出梅费尔宅邸的橡木门，湿冷的夜雾扑面而来，我这才重新戴严了羊毛帽压低帽檐挡住细雨，隔着黑羊皮手套理平了袖扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S34_N35",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "九点十五分。门房在身后轻轻地带拢了铜门环，二楼内室那线橘黄的灯影随之暗了下去。我按紧大衣暗袋里发潮的纸角，脚步没停，转身没入了西区的雨雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

@@ -1,0 +1,5819 @@
+{
+  "start_map": "whitechapel",
+  "maps": {
+    "whitechapel": {
+      "location_id": "LOC_whitechapel_apothecary",
+      "title_from_scene": "V01_S01",
+      "player_spawn": {
+        "position": [
+          -1.45,
+          0,
+          -1.15
+        ],
+        "yaw": 0.3491
+      },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V01_S01"
+            },
+            {
+              "id": "V01_S09",
+              "requires_scene": "V01_S02"
+            },
+            {
+              "id": "V03_S11",
+              "requires_scene": "V03_S10"
+            }
+          ],
+          "position": [
+            1.55,
+            0,
+            1.15
+          ],
+          "yaw": 3.1416,
+          "radius": 2.6
+        },
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V03_S11",
+              "requires_scene": "V03_S10"
+            }
+          ],
+          "position": [
+            -0.3,
+            0,
+            0.5
+          ],
+          "yaw": 3.1416,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_baker",
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S01"
+        },
+        {
+          "id": "back_pall_mall_telegraph_after_V01_S08",
+          "to_map": "pall_mall_telegraph",
+          "requires_scene": "V01_S08"
+        },
+        {
+          "id": "to_lestrade_parlor_after_V01_S09",
+          "to_map": "lestrade_parlor",
+          "requires_scene": "V01_S09"
+        },
+        {
+          "id": "back_anchor_bell_backroom_after_V03_S10",
+          "to_map": "anchor_bell_backroom",
+          "requires_scene": "V03_S10"
+        },
+        {
+          "id": "to_baskerville_backyard_gate_after_V03_S11",
+          "to_map": "baskerville_backyard_gate",
+          "requires_scene": "V03_S11"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          18.55
+        ],
+        "radius": 1.35
+      }
+    },
+    "baker_221b": {
+      "location_id": "LOC_baker_street_221b",
+      "title_from_scene": "V01_S02",
+      "player_spawn": {
+        "position": [
+          -1.6,
+          0,
+          6.2
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V01_S02",
+              "requires_scene": "V01_S01"
+            },
+            {
+              "id": "V01_S15",
+              "requires_scene": "V01_S09"
+            },
+            {
+              "id": "V02_S16",
+              "requires_scene": "V02_S15"
+            },
+            {
+              "id": "V02_S21",
+              "requires_scene": "V02_S20"
+            },
+            {
+              "id": "V02_S25",
+              "requires_scene": "V02_S23"
+            }
+          ],
+          "position": [
+            0.15,
+            0.28,
+            2.35
+          ],
+          "yaw": 0.0,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V01_S02",
+              "requires_scene": "V01_S01"
+            },
+            {
+              "id": "V01_S15",
+              "requires_scene": "V01_S09"
+            },
+            {
+              "id": "V02_S16",
+              "requires_scene": "V02_S15"
+            },
+            {
+              "id": "V02_S21",
+              "requires_scene": "V02_S20"
+            },
+            {
+              "id": "V02_S25",
+              "requires_scene": "V02_S23"
+            }
+          ],
+          "position": [
+            -1.3,
+            2.9,
+            -9.15
+          ],
+          "yaw": 0.3491,
+          "radius": 2.6
+        }
+      ],
+      "exits": [
+        {
+          "id": "to_whitechapel",
+          "to_map": "whitechapel",
+          "requires_scene": "V01_S02"
+        },
+        {
+          "id": "back_whitechapel_after_V01_S01",
+          "to_map": "whitechapel",
+          "requires_scene": "V01_S01"
+        },
+        {
+          "id": "to_scotland_yard_lestrade_backyard_after_V01_S02",
+          "to_map": "scotland_yard_lestrade_backyard",
+          "requires_scene": "V01_S02"
+        },
+        {
+          "id": "back_thames_south_warehouse_after_V01_S13",
+          "to_map": "thames_south_warehouse",
+          "requires_scene": "V01_S13"
+        },
+        {
+          "id": "to_lestrade_study_corridor_after_V01_S15",
+          "to_map": "lestrade_study_corridor",
+          "requires_scene": "V01_S15"
+        },
+        {
+          "id": "back_southbank_clinic_after_V02_S15",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V02_S15"
+        },
+        {
+          "id": "to_moriarty_salon_inner_after_V02_S16",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S16"
+        },
+        {
+          "id": "back_thames_south_warehouse_after_V02_S20",
+          "to_map": "thames_south_warehouse",
+          "requires_scene": "V02_S20"
+        },
+        {
+          "id": "to_royal_opera_backstage_after_V02_S21",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S21"
+        },
+        {
+          "id": "back_lestrade_parlor_night_after_V02_S23",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S23"
+        },
+        {
+          "id": "to_southbank_clinic_night_after_V02_S25",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V02_S25"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -0.45,
+          2.9,
+          -4.15
+        ],
+        "radius": 1.05
+      }
+    },
+    "scotland_yard_lestrade_backyard": {
+      "location_id": "LOC_scotland_yard_lestrade_backyard",
+      "title_from_scene": "V01_S03",
+      "player_spawn": {
+        "position": [
+          0.1,
+          0,
+          11.2
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V01_S03",
+              "requires_scene": "V01_S02"
+            }
+          ],
+          "position": [
+            0.25,
+            0,
+            -7.7
+          ],
+          "yaw": 0.0,
+          "radius": 2.5
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V01_S03",
+              "requires_scene": "V01_S02"
+            }
+          ],
+          "position": [
+            0.3,
+            0,
+            -9.6
+          ],
+          "yaw": 0.0,
+          "radius": 2.5
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_221b_after_V01_S02",
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S02"
+        },
+        {
+          "id": "to_royal_opera_backstage_after_V01_S03",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V01_S03"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.1,
+          0,
+          8.55
+        ],
+        "radius": 1.15
+      }
+    },
+    "royal_opera_backstage": {
+      "location_id": "LOC_royal_opera_backstage",
+      "title_from_scene": "V01_S04",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0,
+          7.4
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V01_S04",
+              "requires_scene": "V01_S03"
+            },
+            {
+              "id": "V01_S11",
+              "requires_scene": "V01_S10"
+            },
+            {
+              "id": "V02_S03",
+              "requires_scene": "V02_S02"
+            },
+            {
+              "id": "V02_S22",
+              "requires_scene": "V02_S21"
+            },
+            {
+              "id": "V02_S27",
+              "requires_scene": "V02_S26"
+            }
+          ],
+          "position": [
+            -1.2,
+            0,
+            -8.2
+          ],
+          "yaw": 0.3491,
+          "radius": 2.5
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V01_S04",
+              "requires_scene": "V01_S03"
+            }
+          ],
+          "position": [
+            1.1,
+            0,
+            -5.4
+          ],
+          "yaw": 0.3491,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_scotland_yard_lestrade_backyard_after_V01_S03",
+          "to_map": "scotland_yard_lestrade_backyard",
+          "requires_scene": "V01_S03"
+        },
+        {
+          "id": "to_clerkenwell_brick_arch_teashed_after_V01_S04",
+          "to_map": "clerkenwell_brick_arch_teashed",
+          "requires_scene": "V01_S04"
+        },
+        {
+          "id": "back_lestrade_parlor_after_V01_S10",
+          "to_map": "lestrade_parlor",
+          "requires_scene": "V01_S10"
+        },
+        {
+          "id": "to_southbank_clinic_after_V01_S11",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V01_S11"
+        },
+        {
+          "id": "back_lestrade_parlor_after_V02_S02",
+          "to_map": "lestrade_parlor",
+          "requires_scene": "V02_S02"
+        },
+        {
+          "id": "to_diogenes_annex_parlor_after_V02_S03",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S03"
+        },
+        {
+          "id": "back_baker_221b_after_V02_S21",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S21"
+        },
+        {
+          "id": "to_lestrade_parlor_night_after_V02_S22",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S22"
+        },
+        {
+          "id": "back_southbank_clinic_night_after_V02_S26",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V02_S26"
+        },
+        {
+          "id": "to_moriarty_salon_inner_after_V02_S27",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S27"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          6.1
+        ],
+        "radius": 0.85
+      }
+    },
+    "clerkenwell_brick_arch_teashed": {
+      "location_id": "LOC_clerkenwell_brick_arch_teashed",
+      "title_from_scene": "V01_S05",
+      "player_spawn": {
+        "position": [
+          -0.4,
+          0,
+          5.2
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V01_S05",
+              "requires_scene": "V01_S04"
+            }
+          ],
+          "position": [
+            7.8,
+            0,
+            8.9
+          ],
+          "yaw": 3.4907,
+          "radius": 2.6
+        },
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V01_S05",
+              "requires_scene": "V01_S04"
+            }
+          ],
+          "position": [
+            0.2,
+            0,
+            4.4
+          ],
+          "yaw": 0.1745,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_royal_opera_backstage_after_V01_S04",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V01_S04"
+        },
+        {
+          "id": "to_baker_street_221b_night_after_V01_S05",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V01_S05"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          2.2
+        ],
+        "radius": 1.15
+      }
+    },
+    "baker_street_221b_night": {
+      "location_id": "LOC_baker_street_221b_night",
+      "title_from_scene": "V01_S06",
+      "player_spawn": {
+        "position": [
+          0.2,
+          2.9,
+          -5.2
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V01_S06",
+              "requires_scene": "V01_S05"
+            },
+            {
+              "id": "V01_S25",
+              "requires_scene": "V01_S24"
+            },
+            {
+              "id": "V02_S01",
+              "requires_scene": "V01_S25"
+            },
+            {
+              "id": "V02_S09",
+              "requires_scene": "V02_S08"
+            }
+          ],
+          "position": [
+            1.5,
+            2.9,
+            -8.2
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V01_S06",
+              "requires_scene": "V01_S05"
+            },
+            {
+              "id": "V01_S25",
+              "requires_scene": "V01_S24"
+            },
+            {
+              "id": "V02_S01",
+              "requires_scene": "V01_S25"
+            },
+            {
+              "id": "V02_S09",
+              "requires_scene": "V02_S08"
+            }
+          ],
+          "position": [
+            -1.3,
+            2.9,
+            -9.15
+          ],
+          "yaw": 0.5236,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V01_S25",
+              "requires_scene": "V01_S24"
+            }
+          ],
+          "position": [
+            -1.6,
+            2.9,
+            -8.9
+          ],
+          "yaw": 0.3491,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_clerkenwell_brick_arch_teashed_after_V01_S05",
+          "to_map": "clerkenwell_brick_arch_teashed",
+          "requires_scene": "V01_S05"
+        },
+        {
+          "id": "to_kings_cross_bookstall_after_V01_S06",
+          "to_map": "kings_cross_bookstall",
+          "requires_scene": "V01_S06"
+        },
+        {
+          "id": "back_thames_south_dock_alley_after_V01_S24",
+          "to_map": "thames_south_dock_alley",
+          "requires_scene": "V01_S24"
+        },
+        {
+          "id": "to_lestrade_parlor_after_V02_S01",
+          "to_map": "lestrade_parlor",
+          "requires_scene": "V02_S01"
+        },
+        {
+          "id": "back_whitechapel_apothecary_backroom_after_V02_S08",
+          "to_map": "whitechapel_apothecary_backroom",
+          "requires_scene": "V02_S08"
+        },
+        {
+          "id": "to_lestrade_study_night_after_V02_S09",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V02_S09"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -0.45,
+          2.9,
+          -4.15
+        ],
+        "radius": 0.85
+      }
+    },
+    "kings_cross_bookstall": {
+      "location_id": "LOC_kings_cross_bookstall",
+      "title_from_scene": "V01_S07",
+      "player_spawn": {
+        "position": [
+          -3.2,
+          0,
+          6.4
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V01_S07",
+              "requires_scene": "V01_S06"
+            }
+          ],
+          "position": [
+            -2.2,
+            0,
+            5.5
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V01_S07",
+              "requires_scene": "V01_S06"
+            }
+          ],
+          "position": [
+            3.5,
+            0,
+            1.8
+          ],
+          "yaw": 0.6981,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_street_221b_night_after_V01_S06",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V01_S06"
+        },
+        {
+          "id": "to_pall_mall_telegraph_after_V01_S07",
+          "to_map": "pall_mall_telegraph",
+          "requires_scene": "V01_S07"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -2.0,
+          0,
+          9.45
+        ],
+        "radius": 1.15
+      }
+    },
+    "pall_mall_telegraph": {
+      "location_id": "LOC_pall_mall_telegraph",
+      "title_from_scene": "V01_S08",
+      "player_spawn": {
+        "position": [
+          -3.2,
+          0,
+          4.3
+        ],
+        "yaw": 0.0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V01_S08",
+              "requires_scene": "V01_S07"
+            }
+          ],
+          "position": [
+            -1.2,
+            0,
+            5.0
+          ],
+          "yaw": 3.4907,
+          "radius": 2.5
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V01_S08",
+              "requires_scene": "V01_S07"
+            }
+          ],
+          "position": [
+            -4.4,
+            0,
+            4.8
+          ],
+          "yaw": 0.6981,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_kings_cross_bookstall_after_V01_S07",
+          "to_map": "kings_cross_bookstall",
+          "requires_scene": "V01_S07"
+        },
+        {
+          "id": "to_whitechapel_after_V01_S08",
+          "to_map": "whitechapel",
+          "requires_scene": "V01_S08"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -3.2,
+          0,
+          3.45
+        ],
+        "radius": 0.7
+      }
+    },
+    "lestrade_parlor": {
+      "location_id": "LOC_lestrade_parlor",
+      "title_from_scene": "V01_S10",
+      "player_spawn": {
+        "position": [
+          -1.5,
+          0,
+          0.55
+        ],
+        "yaw": 0.3491
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V01_S10",
+              "requires_scene": "V01_S09"
+            },
+            {
+              "id": "V02_S02",
+              "requires_scene": "V02_S01"
+            }
+          ],
+          "position": [
+            1.3,
+            0,
+            -0.2
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V01_S10",
+              "requires_scene": "V01_S09"
+            },
+            {
+              "id": "V02_S02",
+              "requires_scene": "V02_S01"
+            }
+          ],
+          "position": [
+            -1.7,
+            0,
+            -1.5
+          ],
+          "yaw": 0.5236,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_whitechapel_after_V01_S09",
+          "to_map": "whitechapel",
+          "requires_scene": "V01_S09"
+        },
+        {
+          "id": "to_royal_opera_backstage_after_V01_S10",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V01_S10"
+        },
+        {
+          "id": "back_baker_street_221b_night_after_V02_S01",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V02_S01"
+        },
+        {
+          "id": "to_royal_opera_backstage_after_V02_S02",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S02"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -0.35,
+          0,
+          2.6
+        ],
+        "radius": 0.9
+      }
+    },
+    "southbank_clinic": {
+      "location_id": "LOC_southbank_clinic",
+      "title_from_scene": "V01_S12",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0,
+          1.7
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V01_S12",
+              "requires_scene": "V01_S11"
+            },
+            {
+              "id": "V01_S19",
+              "requires_scene": "V01_S18"
+            },
+            {
+              "id": "V02_S15",
+              "requires_scene": "V02_S14"
+            }
+          ],
+          "position": [
+            0.9,
+            0,
+            -1.8
+          ],
+          "yaw": 0.3491,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V01_S19",
+              "requires_scene": "V01_S18"
+            }
+          ],
+          "position": [
+            -2.6,
+            0,
+            2.2
+          ],
+          "yaw": 0.1745,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_royal_opera_backstage_after_V01_S11",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V01_S11"
+        },
+        {
+          "id": "to_thames_south_warehouse_after_V01_S12",
+          "to_map": "thames_south_warehouse",
+          "requires_scene": "V01_S12"
+        },
+        {
+          "id": "back_moriarty_salon_anteroom_after_V01_S18",
+          "to_map": "moriarty_salon_anteroom",
+          "requires_scene": "V01_S18"
+        },
+        {
+          "id": "to_royal_opera_seamstress_room_after_V01_S19",
+          "to_map": "royal_opera_seamstress_room",
+          "requires_scene": "V01_S19"
+        },
+        {
+          "id": "back_royal_opera_seamstress_room_after_V02_S14",
+          "to_map": "royal_opera_seamstress_room",
+          "requires_scene": "V02_S14"
+        },
+        {
+          "id": "to_baker_221b_after_V02_S15",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S15"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -0.55,
+          0,
+          1.05
+        ],
+        "radius": 0.55
+      }
+    },
+    "thames_south_warehouse": {
+      "location_id": "LOC_thames_south_warehouse",
+      "title_from_scene": "V01_S13",
+      "player_spawn": {
+        "position": [
+          -4.2,
+          0,
+          4.0
+        ],
+        "yaw": 0.6981
+      },
+      "talk": [
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V01_S13",
+              "requires_scene": "V01_S12"
+            }
+          ],
+          "position": [
+            1.6,
+            0,
+            2.5
+          ],
+          "yaw": 3.1416,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V01_S13",
+              "requires_scene": "V01_S12"
+            },
+            {
+              "id": "V02_S20",
+              "requires_scene": "V02_S19"
+            }
+          ],
+          "position": [
+            3.2,
+            0,
+            1.3
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        },
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V02_S20",
+              "requires_scene": "V02_S19"
+            }
+          ],
+          "position": [
+            0.8000000000000003,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southbank_clinic_after_V01_S12",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V01_S12"
+        },
+        {
+          "id": "to_baker_221b_after_V01_S13",
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S13"
+        },
+        {
+          "id": "back_diogenes_annex_parlor_after_V02_S19",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S19"
+        },
+        {
+          "id": "to_baker_221b_after_V02_S20",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S20"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -2.4,
+          0,
+          0.55
+        ],
+        "radius": 1.05
+      }
+    },
+    "lestrade_study_corridor": {
+      "location_id": "LOC_lestrade_study_corridor",
+      "title_from_scene": "V01_S16",
+      "player_spawn": {
+        "position": [
+          0.1,
+          0,
+          2.4
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V01_S16",
+              "requires_scene": "V01_S15"
+            }
+          ],
+          "position": [
+            -0.8,
+            0,
+            1.3
+          ],
+          "yaw": 0.3491,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V01_S16",
+              "requires_scene": "V01_S15"
+            }
+          ],
+          "position": [
+            2.6,
+            0,
+            -1.0
+          ],
+          "yaw": -1.5708,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_221b_after_V01_S15",
+          "to_map": "baker_221b",
+          "requires_scene": "V01_S15"
+        },
+        {
+          "id": "to_royal_opera_dressing_room_after_V01_S16",
+          "to_map": "royal_opera_dressing_room",
+          "requires_scene": "V01_S16"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          -3.85
+        ],
+        "radius": 0.9
+      }
+    },
+    "royal_opera_dressing_room": {
+      "location_id": "LOC_royal_opera_dressing_room",
+      "title_from_scene": "V01_S17",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0,
+          1.6
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V01_S17",
+              "requires_scene": "V01_S16"
+            }
+          ],
+          "position": [
+            -1.4,
+            0,
+            -1.2
+          ],
+          "yaw": 0.1745,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_corridor_after_V01_S16",
+          "to_map": "lestrade_study_corridor",
+          "requires_scene": "V01_S16"
+        },
+        {
+          "id": "to_moriarty_salon_anteroom_after_V01_S17",
+          "to_map": "moriarty_salon_anteroom",
+          "requires_scene": "V01_S17"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          2.4
+        ],
+        "radius": 0.65
+      }
+    },
+    "moriarty_salon_anteroom": {
+      "location_id": "LOC_moriarty_salon_anteroom",
+      "title_from_scene": "V01_S18",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0,
+          1.5
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V01_S18",
+              "requires_scene": "V01_S17"
+            }
+          ],
+          "position": [
+            0.0,
+            0,
+            -1.7
+          ],
+          "yaw": 0.0,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V01_S18",
+              "requires_scene": "V01_S17"
+            }
+          ],
+          "position": [
+            1.2,
+            0,
+            0.2
+          ],
+          "yaw": 3.4907,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_royal_opera_dressing_room_after_V01_S17",
+          "to_map": "royal_opera_dressing_room",
+          "requires_scene": "V01_S17"
+        },
+        {
+          "id": "to_southbank_clinic_after_V01_S18",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V01_S18"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          2.5
+        ],
+        "radius": 0.7
+      }
+    },
+    "royal_opera_seamstress_room": {
+      "location_id": "LOC_royal_opera_seamstress_room",
+      "title_from_scene": "V01_S21",
+      "player_spawn": {
+        "position": [
+          -0.4,
+          0,
+          0.1
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V01_S21",
+              "requires_scene": "V01_S19"
+            },
+            {
+              "id": "V02_S14",
+              "requires_scene": "V02_S13"
+            }
+          ],
+          "position": [
+            1.9,
+            0,
+            0.3
+          ],
+          "yaw": -1.5708,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southbank_clinic_after_V01_S19",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V01_S19"
+        },
+        {
+          "id": "to_lestrade_study_after_V01_S21",
+          "to_map": "lestrade_study",
+          "requires_scene": "V01_S21"
+        },
+        {
+          "id": "back_lestrade_parlor_night_after_V02_S13",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S13"
+        },
+        {
+          "id": "to_southbank_clinic_after_V02_S14",
+          "to_map": "southbank_clinic",
+          "requires_scene": "V02_S14"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.0,
+          0,
+          2.4
+        ],
+        "radius": 0.75
+      }
+    },
+    "lestrade_study": {
+      "location_id": "LOC_lestrade_study",
+      "title_from_scene": "V01_S22",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0.2,
+          3.3
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V01_S22",
+              "requires_scene": "V01_S21"
+            },
+            {
+              "id": "V02_S29",
+              "requires_scene": "V02_S28"
+            },
+            {
+              "id": "V03_S27",
+              "requires_scene": "V03_S26"
+            }
+          ],
+          "position": [
+            0.2,
+            0,
+            1.2
+          ],
+          "yaw": 0.0,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V01_S22",
+              "requires_scene": "V01_S21"
+            },
+            {
+              "id": "V02_S29",
+              "requires_scene": "V02_S28"
+            },
+            {
+              "id": "V03_S27",
+              "requires_scene": "V03_S26"
+            }
+          ],
+          "position": [
+            1.2,
+            0,
+            1.5
+          ],
+          "yaw": 0.6981,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_royal_opera_seamstress_room_after_V01_S21",
+          "to_map": "royal_opera_seamstress_room",
+          "requires_scene": "V01_S21"
+        },
+        {
+          "id": "to_diogenes_annex_parlor_after_V01_S22",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V01_S22"
+        },
+        {
+          "id": "back_moriarty_salon_inner_after_V02_S28",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S28"
+        },
+        {
+          "id": "to_diogenes_annex_parlor_after_V02_S29",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S29"
+        },
+        {
+          "id": "back_grimpen_causeway_after_V03_S26",
+          "to_map": "grimpen_causeway",
+          "requires_scene": "V03_S26"
+        },
+        {
+          "id": "to_whitechapel_backroom_after_V03_S27",
+          "to_map": "whitechapel_backroom",
+          "requires_scene": "V03_S27"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0.15,
+          0,
+          2.05
+        ],
+        "radius": 0.7
+      }
+    },
+    "diogenes_annex_parlor": {
+      "location_id": "LOC_diogenes_annex_parlor",
+      "title_from_scene": "V01_S23",
+      "player_spawn": {
+        "position": [
+          0.0,
+          0,
+          1.6
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V01_S23",
+              "requires_scene": "V01_S22"
+            },
+            {
+              "id": "V02_S04",
+              "requires_scene": "V02_S03"
+            },
+            {
+              "id": "V02_S19",
+              "requires_scene": "V02_S17"
+            },
+            {
+              "id": "V02_S31",
+              "requires_scene": "V02_S29"
+            }
+          ],
+          "position": [
+            1.15,
+            0,
+            -0.2
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_after_V01_S22",
+          "to_map": "lestrade_study",
+          "requires_scene": "V01_S22"
+        },
+        {
+          "id": "to_thames_south_dock_alley_after_V01_S23",
+          "to_map": "thames_south_dock_alley",
+          "requires_scene": "V01_S23"
+        },
+        {
+          "id": "back_royal_opera_backstage_after_V02_S03",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S03"
+        },
+        {
+          "id": "to_moriarty_salon_annex_after_V02_S04",
+          "to_map": "moriarty_salon_annex",
+          "requires_scene": "V02_S04"
+        },
+        {
+          "id": "back_moriarty_salon_inner_after_V02_S17",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S17"
+        },
+        {
+          "id": "to_thames_south_warehouse_after_V02_S19",
+          "to_map": "thames_south_warehouse",
+          "requires_scene": "V02_S19"
+        },
+        {
+          "id": "back_lestrade_study_after_V02_S29",
+          "to_map": "lestrade_study",
+          "requires_scene": "V02_S29"
+        },
+        {
+          "id": "to_southbank_clinic_night_after_V02_S31",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V02_S31"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          -0.45,
+          0,
+          2.4
+        ],
+        "radius": 0.65
+      }
+    },
+    "thames_south_dock_alley": {
+      "location_id": "LOC_thames_south_dock_alley",
+      "title_from_scene": "V01_S24",
+      "player_spawn": {
+        "position": [
+          1.4,
+          0,
+          3.4
+        ],
+        "yaw": 3.1416
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V01_S24",
+              "requires_scene": "V01_S23"
+            }
+          ],
+          "position": [
+            -3.2,
+            0,
+            7.6
+          ],
+          "yaw": 2.7925,
+          "radius": 2.5
+        },
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V01_S24",
+              "requires_scene": "V01_S23"
+            }
+          ],
+          "position": [
+            2.4,
+            0,
+            3.2
+          ],
+          "yaw": 3.4907,
+          "radius": 2.4
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_annex_parlor_after_V01_S23",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V01_S23"
+        },
+        {
+          "id": "to_baker_street_221b_night_after_V01_S24",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V01_S24"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          1.4,
+          0,
+          1.2
+        ],
+        "radius": 0.95
+      }
+    },
+    "moriarty_salon_annex": {
+      "location_id": "LOC_moriarty_salon_annex",
+      "title_from_scene": "V02_S05",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V02_S05",
+              "requires_scene": "V02_S04"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V02_S05",
+              "requires_scene": "V02_S04"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_annex_parlor_after_V02_S04",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S04"
+        },
+        {
+          "id": "to_briony_lodge_parlor_after_V02_S05",
+          "to_map": "briony_lodge_parlor",
+          "requires_scene": "V02_S05"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "briony_lodge_parlor": {
+      "location_id": "LOC_briony_lodge_parlor",
+      "title_from_scene": "V02_S07",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V02_S07",
+              "requires_scene": "V02_S05"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V02_S07",
+              "requires_scene": "V02_S05"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_moriarty_salon_annex_after_V02_S05",
+          "to_map": "moriarty_salon_annex",
+          "requires_scene": "V02_S05"
+        },
+        {
+          "id": "to_whitechapel_apothecary_backroom_after_V02_S07",
+          "to_map": "whitechapel_apothecary_backroom",
+          "requires_scene": "V02_S07"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "whitechapel_apothecary_backroom": {
+      "location_id": "LOC_whitechapel_apothecary_backroom",
+      "title_from_scene": "V02_S08",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V02_S08",
+              "requires_scene": "V02_S07"
+            },
+            {
+              "id": "V04_S19",
+              "requires_scene": "V04_S17"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V02_S08",
+              "requires_scene": "V02_S07"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V04_S19",
+              "requires_scene": "V04_S17"
+            }
+          ],
+          "position": [
+            0.8000000000000003,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_briony_lodge_parlor_after_V02_S07",
+          "to_map": "briony_lodge_parlor",
+          "requires_scene": "V02_S07"
+        },
+        {
+          "id": "to_baker_street_221b_night_after_V02_S08",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V02_S08"
+        },
+        {
+          "id": "back_baker_street_221b_interior_after_V04_S17",
+          "to_map": "baker_street_221b_interior",
+          "requires_scene": "V04_S17"
+        },
+        {
+          "id": "to_opera_wardrobe_basement_after_V04_S19",
+          "to_map": "opera_wardrobe_basement",
+          "requires_scene": "V04_S19"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "lestrade_study_night": {
+      "location_id": "LOC_lestrade_study_night",
+      "title_from_scene": "V02_S10",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V02_S10",
+              "requires_scene": "V02_S09"
+            },
+            {
+              "id": "V04_S05",
+              "requires_scene": "V04_S04"
+            },
+            {
+              "id": "V04_S16",
+              "requires_scene": "V04_S15"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V02_S10",
+              "requires_scene": "V02_S09"
+            },
+            {
+              "id": "V04_S05",
+              "requires_scene": "V04_S04"
+            },
+            {
+              "id": "V04_S16",
+              "requires_scene": "V04_S15"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_street_221b_night_after_V02_S09",
+          "to_map": "baker_street_221b_night",
+          "requires_scene": "V02_S09"
+        },
+        {
+          "id": "to_southbank_dock_office_after_V02_S10",
+          "to_map": "southbank_dock_office",
+          "requires_scene": "V02_S10"
+        },
+        {
+          "id": "back_thames_culvert_gate_after_V04_S04",
+          "to_map": "thames_culvert_gate",
+          "requires_scene": "V04_S04"
+        },
+        {
+          "id": "to_harold_apothecary_backroom_after_V04_S05",
+          "to_map": "harold_apothecary_backroom",
+          "requires_scene": "V04_S05"
+        },
+        {
+          "id": "back_diogenes_corridor_night_after_V04_S15",
+          "to_map": "diogenes_corridor_night",
+          "requires_scene": "V04_S15"
+        },
+        {
+          "id": "to_baker_street_221b_interior_after_V04_S16",
+          "to_map": "baker_street_221b_interior",
+          "requires_scene": "V04_S16"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "southbank_dock_office": {
+      "location_id": "LOC_southbank_dock_office",
+      "title_from_scene": "V02_S11",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V02_S11",
+              "requires_scene": "V02_S10"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V02_S11",
+              "requires_scene": "V02_S10"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_night_after_V02_S10",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V02_S10"
+        },
+        {
+          "id": "to_lestrade_parlor_night_after_V02_S11",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S11"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "lestrade_parlor_night": {
+      "location_id": "LOC_lestrade_parlor_night",
+      "title_from_scene": "V02_S13",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V02_S13",
+              "requires_scene": "V02_S11"
+            },
+            {
+              "id": "V02_S23",
+              "requires_scene": "V02_S22"
+            },
+            {
+              "id": "V02_S35",
+              "requires_scene": "V02_S34"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V02_S13",
+              "requires_scene": "V02_S11"
+            },
+            {
+              "id": "V02_S23",
+              "requires_scene": "V02_S22"
+            },
+            {
+              "id": "V02_S35",
+              "requires_scene": "V02_S34"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southbank_dock_office_after_V02_S11",
+          "to_map": "southbank_dock_office",
+          "requires_scene": "V02_S11"
+        },
+        {
+          "id": "to_royal_opera_seamstress_room_after_V02_S13",
+          "to_map": "royal_opera_seamstress_room",
+          "requires_scene": "V02_S13"
+        },
+        {
+          "id": "back_royal_opera_backstage_after_V02_S22",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S22"
+        },
+        {
+          "id": "to_baker_221b_after_V02_S23",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S23"
+        },
+        {
+          "id": "back_moriarty_salon_inner_after_V02_S34",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S34"
+        },
+        {
+          "id": "to_paddington_station_platform_after_V02_S35",
+          "to_map": "paddington_station_platform",
+          "requires_scene": "V02_S35"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "moriarty_salon_inner": {
+      "location_id": "LOC_moriarty_salon_inner",
+      "title_from_scene": "V02_S17",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V02_S17",
+              "requires_scene": "V02_S16"
+            },
+            {
+              "id": "V02_S28",
+              "requires_scene": "V02_S27"
+            },
+            {
+              "id": "V02_S34",
+              "requires_scene": "V02_S32"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V02_S17",
+              "requires_scene": "V02_S16"
+            },
+            {
+              "id": "V02_S28",
+              "requires_scene": "V02_S27"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V02_S34",
+              "requires_scene": "V02_S32"
+            }
+          ],
+          "position": [
+            0.8000000000000003,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_221b_after_V02_S16",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S16"
+        },
+        {
+          "id": "to_diogenes_annex_parlor_after_V02_S17",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S17"
+        },
+        {
+          "id": "back_royal_opera_backstage_after_V02_S27",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S27"
+        },
+        {
+          "id": "to_lestrade_study_after_V02_S28",
+          "to_map": "lestrade_study",
+          "requires_scene": "V02_S28"
+        },
+        {
+          "id": "back_southbank_clinic_night_after_V02_S32",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V02_S32"
+        },
+        {
+          "id": "to_lestrade_parlor_night_after_V02_S34",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S34"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "southbank_clinic_night": {
+      "location_id": "LOC_southbank_clinic_night",
+      "title_from_scene": "V02_S26",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V02_S26",
+              "requires_scene": "V02_S25"
+            },
+            {
+              "id": "V02_S32",
+              "requires_scene": "V02_S31"
+            },
+            {
+              "id": "V04_S13",
+              "requires_scene": "V04_S11"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V02_S26",
+              "requires_scene": "V02_S25"
+            },
+            {
+              "id": "V02_S32",
+              "requires_scene": "V02_S31"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_221b_after_V02_S25",
+          "to_map": "baker_221b",
+          "requires_scene": "V02_S25"
+        },
+        {
+          "id": "to_royal_opera_backstage_after_V02_S26",
+          "to_map": "royal_opera_backstage",
+          "requires_scene": "V02_S26"
+        },
+        {
+          "id": "back_diogenes_annex_parlor_after_V02_S31",
+          "to_map": "diogenes_annex_parlor",
+          "requires_scene": "V02_S31"
+        },
+        {
+          "id": "to_moriarty_salon_inner_after_V02_S32",
+          "to_map": "moriarty_salon_inner",
+          "requires_scene": "V02_S32"
+        },
+        {
+          "id": "back_mayfair_salon_inner_after_V04_S11",
+          "to_map": "mayfair_salon_inner",
+          "requires_scene": "V04_S11"
+        },
+        {
+          "id": "to_paddington_freight_shed_after_V04_S13",
+          "to_map": "paddington_freight_shed",
+          "requires_scene": "V04_S13"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "paddington_station_platform": {
+      "location_id": "LOC_paddington_station_platform",
+      "title_from_scene": "V03_S01",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S01",
+              "requires_scene": "V02_S35"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S01",
+              "requires_scene": "V02_S35"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V03_S01",
+              "requires_scene": "V02_S35"
+            }
+          ],
+          "position": [
+            0.8000000000000003,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_parlor_night_after_V02_S35",
+          "to_map": "lestrade_parlor_night",
+          "requires_scene": "V02_S35"
+        },
+        {
+          "id": "to_baskerville_hall_parlor_after_V03_S01",
+          "to_map": "baskerville_hall_parlor",
+          "requires_scene": "V03_S01"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "baskerville_hall_parlor": {
+      "location_id": "LOC_baskerville_hall_parlor",
+      "title_from_scene": "V03_S02",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S02",
+              "requires_scene": "V03_S01"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S02",
+              "requires_scene": "V03_S01"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_paddington_station_platform_after_V03_S01",
+          "to_map": "paddington_station_platform",
+          "requires_scene": "V03_S01"
+        },
+        {
+          "id": "to_grimpen_mire_wall_after_V03_S02",
+          "to_map": "grimpen_mire_wall",
+          "requires_scene": "V03_S02"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "grimpen_mire_wall": {
+      "location_id": "LOC_grimpen_mire_wall",
+      "title_from_scene": "V03_S03",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V03_S03",
+              "requires_scene": "V03_S02"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S03",
+              "requires_scene": "V03_S02"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baskerville_hall_parlor_after_V03_S02",
+          "to_map": "baskerville_hall_parlor",
+          "requires_scene": "V03_S02"
+        },
+        {
+          "id": "to_moriarty_salon_after_V03_S03",
+          "to_map": "moriarty_salon",
+          "requires_scene": "V03_S03"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "moriarty_salon": {
+      "location_id": "LOC_moriarty_salon",
+      "title_from_scene": "V03_S04",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V03_S04",
+              "requires_scene": "V03_S03"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S04",
+              "requires_scene": "V03_S03"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_grimpen_mire_wall_after_V03_S03",
+          "to_map": "grimpen_mire_wall",
+          "requires_scene": "V03_S03"
+        },
+        {
+          "id": "to_merripit_conservatory_after_V03_S04",
+          "to_map": "merripit_conservatory",
+          "requires_scene": "V03_S04"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "merripit_conservatory": {
+      "location_id": "LOC_merripit_conservatory",
+      "title_from_scene": "V03_S07",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S07",
+              "requires_scene": "V03_S04"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S07",
+              "requires_scene": "V03_S04"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_moriarty_salon_after_V03_S04",
+          "to_map": "moriarty_salon",
+          "requires_scene": "V03_S04"
+        },
+        {
+          "id": "to_black_tor_hut_after_V03_S07",
+          "to_map": "black_tor_hut",
+          "requires_scene": "V03_S07"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "black_tor_hut": {
+      "location_id": "LOC_black_tor_hut",
+      "title_from_scene": "V03_S08",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S08",
+              "requires_scene": "V03_S07"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_merripit_conservatory_after_V03_S07",
+          "to_map": "merripit_conservatory",
+          "requires_scene": "V03_S07"
+        },
+        {
+          "id": "to_diogenes_annex_after_V03_S08",
+          "to_map": "diogenes_annex",
+          "requires_scene": "V03_S08"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "diogenes_annex": {
+      "location_id": "LOC_diogenes_annex",
+      "title_from_scene": "V03_S09",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V03_S09",
+              "requires_scene": "V03_S08"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_black_tor_hut_after_V03_S08",
+          "to_map": "black_tor_hut",
+          "requires_scene": "V03_S08"
+        },
+        {
+          "id": "to_anchor_bell_backroom_after_V03_S09",
+          "to_map": "anchor_bell_backroom",
+          "requires_scene": "V03_S09"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "anchor_bell_backroom": {
+      "location_id": "LOC_anchor_bell_backroom",
+      "title_from_scene": "V03_S10",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S10",
+              "requires_scene": "V03_S09"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V03_S10",
+              "requires_scene": "V03_S09"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_annex_after_V03_S09",
+          "to_map": "diogenes_annex",
+          "requires_scene": "V03_S09"
+        },
+        {
+          "id": "to_whitechapel_after_V03_S10",
+          "to_map": "whitechapel",
+          "requires_scene": "V03_S10"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "baskerville_backyard_gate": {
+      "location_id": "LOC_baskerville_backyard_gate",
+      "title_from_scene": "V03_S13",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S13",
+              "requires_scene": "V03_S11"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S13",
+              "requires_scene": "V03_S11"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_whitechapel_after_V03_S11",
+          "to_map": "whitechapel",
+          "requires_scene": "V03_S11"
+        },
+        {
+          "id": "to_grimpen_mire_trail_after_V03_S13",
+          "to_map": "grimpen_mire_trail",
+          "requires_scene": "V03_S13"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "grimpen_mire_trail": {
+      "location_id": "LOC_grimpen_mire_trail",
+      "title_from_scene": "V03_S14",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V03_S14",
+              "requires_scene": "V03_S13"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S14",
+              "requires_scene": "V03_S13"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baskerville_backyard_gate_after_V03_S13",
+          "to_map": "baskerville_backyard_gate",
+          "requires_scene": "V03_S13"
+        },
+        {
+          "id": "to_diogenes_side_room_after_V03_S14",
+          "to_map": "diogenes_side_room",
+          "requires_scene": "V03_S14"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "diogenes_side_room": {
+      "location_id": "LOC_diogenes_side_room",
+      "title_from_scene": "V03_S15",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V03_S15",
+              "requires_scene": "V03_S14"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V03_S15",
+              "requires_scene": "V03_S14"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_grimpen_mire_trail_after_V03_S14",
+          "to_map": "grimpen_mire_trail",
+          "requires_scene": "V03_S14"
+        },
+        {
+          "id": "to_mayfair_underground_salon_after_V03_S15",
+          "to_map": "mayfair_underground_salon",
+          "requires_scene": "V03_S15"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "mayfair_underground_salon": {
+      "location_id": "LOC_mayfair_underground_salon",
+      "title_from_scene": "V03_S16",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moriarty",
+          "scenes": [
+            {
+              "id": "V03_S16",
+              "requires_scene": "V03_S15"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S16",
+              "requires_scene": "V03_S15"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_side_room_after_V03_S15",
+          "to_map": "diogenes_side_room",
+          "requires_scene": "V03_S15"
+        },
+        {
+          "id": "to_southbank_barge_wharf_after_V03_S16",
+          "to_map": "southbank_barge_wharf",
+          "requires_scene": "V03_S16"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "southbank_barge_wharf": {
+      "location_id": "LOC_southbank_barge_wharf",
+      "title_from_scene": "V03_S17",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S17",
+              "requires_scene": "V03_S16"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V03_S17",
+              "requires_scene": "V03_S16"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_mayfair_underground_salon_after_V03_S16",
+          "to_map": "mayfair_underground_salon",
+          "requires_scene": "V03_S16"
+        },
+        {
+          "id": "to_baskerville_cellar_after_V03_S17",
+          "to_map": "baskerville_cellar",
+          "requires_scene": "V03_S17"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "baskerville_cellar": {
+      "location_id": "LOC_BASKERVILLE_CELLAR",
+      "title_from_scene": "V03_S19",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S19",
+              "requires_scene": "V03_S17"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S19",
+              "requires_scene": "V03_S17"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southbank_barge_wharf_after_V03_S17",
+          "to_map": "southbank_barge_wharf",
+          "requires_scene": "V03_S17"
+        },
+        {
+          "id": "to_dartmoor_tin_mine_after_V03_S19",
+          "to_map": "dartmoor_tin_mine",
+          "requires_scene": "V03_S19"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "dartmoor_tin_mine": {
+      "location_id": "LOC_DARTMOOR_TIN_MINE",
+      "title_from_scene": "V03_S20",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S20",
+              "requires_scene": "V03_S19"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V03_S20",
+              "requires_scene": "V03_S19"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baskerville_cellar_after_V03_S19",
+          "to_map": "baskerville_cellar",
+          "requires_scene": "V03_S19"
+        },
+        {
+          "id": "to_scotland_yard_archive_after_V03_S20",
+          "to_map": "scotland_yard_archive",
+          "requires_scene": "V03_S20"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "scotland_yard_archive": {
+      "location_id": "LOC_SCOTLAND_YARD_ARCHIVE",
+      "title_from_scene": "V03_S21",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V03_S21",
+              "requires_scene": "V03_S20"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V03_S21",
+              "requires_scene": "V03_S20"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_dartmoor_tin_mine_after_V03_S20",
+          "to_map": "dartmoor_tin_mine",
+          "requires_scene": "V03_S20"
+        },
+        {
+          "id": "to_princetown_post_after_V03_S21",
+          "to_map": "princetown_post",
+          "requires_scene": "V03_S21"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "princetown_post": {
+      "location_id": "LOC_PRINCETOWN_POST",
+      "title_from_scene": "V03_S25",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S25",
+              "requires_scene": "V03_S21"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V03_S25",
+              "requires_scene": "V03_S21"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_scotland_yard_archive_after_V03_S21",
+          "to_map": "scotland_yard_archive",
+          "requires_scene": "V03_S21"
+        },
+        {
+          "id": "to_grimpen_causeway_after_V03_S25",
+          "to_map": "grimpen_causeway",
+          "requires_scene": "V03_S25"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "grimpen_causeway": {
+      "location_id": "LOC_GRIMPEN_CAUSEWAY",
+      "title_from_scene": "V03_S26",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V03_S26",
+              "requires_scene": "V03_S25"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V03_S26",
+              "requires_scene": "V03_S25"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_princetown_post_after_V03_S25",
+          "to_map": "princetown_post",
+          "requires_scene": "V03_S25"
+        },
+        {
+          "id": "to_lestrade_study_after_V03_S26",
+          "to_map": "lestrade_study",
+          "requires_scene": "V03_S26"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "whitechapel_backroom": {
+      "location_id": "LOC_WHITECHAPEL_BACKROOM",
+      "title_from_scene": "V03_S28",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V03_S28",
+              "requires_scene": "V03_S27"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V03_S28",
+              "requires_scene": "V03_S27"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_after_V03_S27",
+          "to_map": "lestrade_study",
+          "requires_scene": "V03_S27"
+        },
+        {
+          "id": "to_diogenes_back_corridor_after_V03_S28",
+          "to_map": "diogenes_back_corridor",
+          "requires_scene": "V03_S28"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "diogenes_back_corridor": {
+      "location_id": "LOC_DIOGENES_BACK_CORRIDOR",
+      "title_from_scene": "V03_S29",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V03_S29",
+              "requires_scene": "V03_S28"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S29",
+              "requires_scene": "V03_S28"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_whitechapel_backroom_after_V03_S28",
+          "to_map": "whitechapel_backroom",
+          "requires_scene": "V03_S28"
+        },
+        {
+          "id": "to_southwark_customs_pier_after_V03_S29",
+          "to_map": "southwark_customs_pier",
+          "requires_scene": "V03_S29"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "southwark_customs_pier": {
+      "location_id": "LOC_SOUTHWARK_CUSTOMS_PIER",
+      "title_from_scene": "V03_S33",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V03_S33",
+              "requires_scene": "V03_S29"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V03_S33",
+              "requires_scene": "V03_S29"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_back_corridor_after_V03_S29",
+          "to_map": "diogenes_back_corridor",
+          "requires_scene": "V03_S29"
+        },
+        {
+          "id": "to_mayfair_salon_study_after_V03_S33",
+          "to_map": "mayfair_salon_study",
+          "requires_scene": "V03_S33"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "mayfair_salon_study": {
+      "location_id": "LOC_MAYFAIR_SALON_STUDY",
+      "title_from_scene": "V03_S34",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V03_S34",
+              "requires_scene": "V03_S33"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V03_S34",
+              "requires_scene": "V03_S33"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southwark_customs_pier_after_V03_S33",
+          "to_map": "southwark_customs_pier",
+          "requires_scene": "V03_S33"
+        },
+        {
+          "id": "to_covent_garden_box_after_V03_S34",
+          "to_map": "covent_garden_box",
+          "requires_scene": "V03_S34"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "covent_garden_box": {
+      "location_id": "LOC_COVENT_GARDEN_BOX",
+      "title_from_scene": "V03_S35",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V03_S35",
+              "requires_scene": "V03_S34"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V03_S35",
+              "requires_scene": "V03_S34"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_mayfair_salon_study_after_V03_S34",
+          "to_map": "mayfair_salon_study",
+          "requires_scene": "V03_S34"
+        },
+        {
+          "id": "to_221b_living_room_after_V03_S35",
+          "to_map": "221b_living_room",
+          "requires_scene": "V03_S35"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "221b_living_room": {
+      "location_id": "loc_221b_living_room",
+      "title_from_scene": "V04_S01",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V04_S01",
+              "requires_scene": "V03_S35"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V04_S01",
+              "requires_scene": "V03_S35"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_covent_garden_box_after_V03_S35",
+          "to_map": "covent_garden_box",
+          "requires_scene": "V03_S35"
+        },
+        {
+          "id": "to_mayfair_salon_inner_after_V04_S01",
+          "to_map": "mayfair_salon_inner",
+          "requires_scene": "V04_S01"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "mayfair_salon_inner": {
+      "location_id": "loc_mayfair_salon_inner",
+      "title_from_scene": "V04_S02",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V04_S02",
+              "requires_scene": "V04_S01"
+            },
+            {
+              "id": "V04_S11",
+              "requires_scene": "V04_S10"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V04_S02",
+              "requires_scene": "V04_S01"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S11",
+              "requires_scene": "V04_S10"
+            }
+          ],
+          "position": [
+            0.8000000000000003,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_221b_living_room_after_V04_S01",
+          "to_map": "221b_living_room",
+          "requires_scene": "V04_S01"
+        },
+        {
+          "id": "to_diogenes_outer_room_after_V04_S02",
+          "to_map": "diogenes_outer_room",
+          "requires_scene": "V04_S02"
+        },
+        {
+          "id": "back_scotland_yard_evidence_corridor_after_V04_S10",
+          "to_map": "scotland_yard_evidence_corridor",
+          "requires_scene": "V04_S10"
+        },
+        {
+          "id": "to_southbank_clinic_night_after_V04_S11",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V04_S11"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "diogenes_outer_room": {
+      "location_id": "loc_diogenes_outer_room",
+      "title_from_scene": "V04_S03",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V04_S03",
+              "requires_scene": "V04_S02"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_mayfair_salon_inner_after_V04_S02",
+          "to_map": "mayfair_salon_inner",
+          "requires_scene": "V04_S02"
+        },
+        {
+          "id": "to_thames_culvert_gate_after_V04_S03",
+          "to_map": "thames_culvert_gate",
+          "requires_scene": "V04_S03"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "thames_culvert_gate": {
+      "location_id": "loc_thames_culvert_gate",
+      "title_from_scene": "V04_S04",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V04_S04",
+              "requires_scene": "V04_S03"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S04",
+              "requires_scene": "V04_S03"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_diogenes_outer_room_after_V04_S03",
+          "to_map": "diogenes_outer_room",
+          "requires_scene": "V04_S03"
+        },
+        {
+          "id": "to_lestrade_study_night_after_V04_S04",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V04_S04"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "harold_apothecary_backroom": {
+      "location_id": "loc_harold_apothecary_backroom",
+      "title_from_scene": "V04_S07",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_npc_harold",
+          "scenes": [
+            {
+              "id": "V04_S07",
+              "requires_scene": "V04_S05"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S07",
+              "requires_scene": "V04_S05"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_night_after_V04_S05",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V04_S05"
+        },
+        {
+          "id": "to_221b_sitting_room_night_after_V04_S07",
+          "to_map": "221b_sitting_room_night",
+          "requires_scene": "V04_S07"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "221b_sitting_room_night": {
+      "location_id": "loc_221b_sitting_room_night",
+      "title_from_scene": "V04_S08",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V04_S08",
+              "requires_scene": "V04_S07"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V04_S08",
+              "requires_scene": "V04_S07"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_harold_apothecary_backroom_after_V04_S07",
+          "to_map": "harold_apothecary_backroom",
+          "requires_scene": "V04_S07"
+        },
+        {
+          "id": "to_opera_cloakroom_night_after_V04_S08",
+          "to_map": "opera_cloakroom_night",
+          "requires_scene": "V04_S08"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "opera_cloakroom_night": {
+      "location_id": "loc_opera_cloakroom_night",
+      "title_from_scene": "V04_S09",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V04_S09",
+              "requires_scene": "V04_S08"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V04_S09",
+              "requires_scene": "V04_S08"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_221b_sitting_room_night_after_V04_S08",
+          "to_map": "221b_sitting_room_night",
+          "requires_scene": "V04_S08"
+        },
+        {
+          "id": "to_scotland_yard_evidence_corridor_after_V04_S09",
+          "to_map": "scotland_yard_evidence_corridor",
+          "requires_scene": "V04_S09"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "scotland_yard_evidence_corridor": {
+      "location_id": "loc_scotland_yard_evidence_corridor",
+      "title_from_scene": "V04_S10",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V04_S10",
+              "requires_scene": "V04_S09"
+            },
+            {
+              "id": "V04_S22",
+              "requires_scene": "V04_S21"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V04_S10",
+              "requires_scene": "V04_S09"
+            },
+            {
+              "id": "V04_S22",
+              "requires_scene": "V04_S21"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_opera_cloakroom_night_after_V04_S09",
+          "to_map": "opera_cloakroom_night",
+          "requires_scene": "V04_S09"
+        },
+        {
+          "id": "to_mayfair_salon_inner_after_V04_S10",
+          "to_map": "mayfair_salon_inner",
+          "requires_scene": "V04_S10"
+        },
+        {
+          "id": "back_southbank_salt_warehouse_after_V04_S21",
+          "to_map": "southbank_salt_warehouse",
+          "requires_scene": "V04_S21"
+        },
+        {
+          "id": "to_mayfair_conservatory_tea_after_V04_S22",
+          "to_map": "mayfair_conservatory_tea",
+          "requires_scene": "V04_S22"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "paddington_freight_shed": {
+      "location_id": "loc_paddington_freight_shed",
+      "title_from_scene": "V04_S14",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S14",
+              "requires_scene": "V04_S13"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_southbank_clinic_night_after_V04_S13",
+          "to_map": "southbank_clinic_night",
+          "requires_scene": "V04_S13"
+        },
+        {
+          "id": "to_diogenes_corridor_night_after_V04_S14",
+          "to_map": "diogenes_corridor_night",
+          "requires_scene": "V04_S14"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "diogenes_corridor_night": {
+      "location_id": "loc_diogenes_corridor_night",
+      "title_from_scene": "V04_S15",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V04_S15",
+              "requires_scene": "V04_S14"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_paddington_freight_shed_after_V04_S14",
+          "to_map": "paddington_freight_shed",
+          "requires_scene": "V04_S14"
+        },
+        {
+          "id": "to_lestrade_study_night_after_V04_S15",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V04_S15"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "baker_street_221b_interior": {
+      "location_id": "loc_baker_street_221b_interior",
+      "title_from_scene": "V04_S17",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V04_S17",
+              "requires_scene": "V04_S16"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_lestrade_study_night_after_V04_S16",
+          "to_map": "lestrade_study_night",
+          "requires_scene": "V04_S16"
+        },
+        {
+          "id": "to_whitechapel_apothecary_backroom_after_V04_S17",
+          "to_map": "whitechapel_apothecary_backroom",
+          "requires_scene": "V04_S17"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "opera_wardrobe_basement": {
+      "location_id": "loc_opera_wardrobe_basement",
+      "title_from_scene": "V04_S20",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V04_S20",
+              "requires_scene": "V04_S19"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_whitechapel_apothecary_backroom_after_V04_S19",
+          "to_map": "whitechapel_apothecary_backroom",
+          "requires_scene": "V04_S19"
+        },
+        {
+          "id": "to_southbank_salt_warehouse_after_V04_S20",
+          "to_map": "southbank_salt_warehouse",
+          "requires_scene": "V04_S20"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "southbank_salt_warehouse": {
+      "location_id": "loc_southbank_salt_warehouse",
+      "title_from_scene": "V04_S21",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V04_S21",
+              "requires_scene": "V04_S20"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S21",
+              "requires_scene": "V04_S20"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_opera_wardrobe_basement_after_V04_S20",
+          "to_map": "opera_wardrobe_basement",
+          "requires_scene": "V04_S20"
+        },
+        {
+          "id": "to_scotland_yard_evidence_corridor_after_V04_S21",
+          "to_map": "scotland_yard_evidence_corridor",
+          "requires_scene": "V04_S21"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "mayfair_conservatory_tea": {
+      "location_id": "loc_mayfair_conservatory_tea",
+      "title_from_scene": "V04_S23",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V04_S23",
+              "requires_scene": "V04_S22"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V04_S23",
+              "requires_scene": "V04_S22"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_scotland_yard_evidence_corridor_after_V04_S22",
+          "to_map": "scotland_yard_evidence_corridor",
+          "requires_scene": "V04_S22"
+        },
+        {
+          "id": "to_dover_old_customs_shed_after_V04_S23",
+          "to_map": "dover_old_customs_shed",
+          "requires_scene": "V04_S23"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "dover_old_customs_shed": {
+      "location_id": "loc_dover_old_customs_shed",
+      "title_from_scene": "V04_S25",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V04_S25",
+              "requires_scene": "V04_S23"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V04_S25",
+              "requires_scene": "V04_S23"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_mayfair_conservatory_tea_after_V04_S23",
+          "to_map": "mayfair_conservatory_tea",
+          "requires_scene": "V04_S23"
+        },
+        {
+          "id": "to_baker_street_221b_living_room_after_V04_S25",
+          "to_map": "baker_street_221b_living_room",
+          "requires_scene": "V04_S25"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "baker_street_221b_living_room": {
+      "location_id": "loc_baker_street_221b_living_room",
+      "title_from_scene": "V04_S26",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V04_S26",
+              "requires_scene": "V04_S25"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V04_S26",
+              "requires_scene": "V04_S25"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_dover_old_customs_shed_after_V04_S25",
+          "to_map": "dover_old_customs_shed",
+          "requires_scene": "V04_S25"
+        },
+        {
+          "id": "to_mayfair_cellar_ledger_after_V04_S26",
+          "to_map": "mayfair_cellar_ledger",
+          "requires_scene": "V04_S26"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "mayfair_cellar_ledger": {
+      "location_id": "loc_mayfair_cellar_ledger",
+      "title_from_scene": "V04_S27",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V04_S27",
+              "requires_scene": "V04_S26"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V04_S27",
+              "requires_scene": "V04_S26"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_baker_street_221b_living_room_after_V04_S26",
+          "to_map": "baker_street_221b_living_room",
+          "requires_scene": "V04_S26"
+        },
+        {
+          "id": "to_scotland_yard_clocktower_vault_after_V04_S27",
+          "to_map": "scotland_yard_clocktower_vault",
+          "requires_scene": "V04_S27"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "scotland_yard_clocktower_vault": {
+      "location_id": "loc_scotland_yard_clocktower_vault",
+      "title_from_scene": "V04_S28",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V04_S28",
+              "requires_scene": "V04_S27"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V04_S28",
+              "requires_scene": "V04_S27"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_mayfair_cellar_ledger_after_V04_S27",
+          "to_map": "mayfair_cellar_ledger",
+          "requires_scene": "V04_S27"
+        },
+        {
+          "id": "to_whitehall_teahouse_secret_after_V04_S28",
+          "to_map": "whitehall_teahouse_secret",
+          "requires_scene": "V04_S28"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "whitehall_teahouse_secret": {
+      "location_id": "loc_whitehall_teahouse_secret",
+      "title_from_scene": "V05_S03",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_mycroft",
+          "scenes": [
+            {
+              "id": "V05_S03",
+              "requires_scene": "V04_S28"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_scotland_yard_clocktower_vault_after_V04_S28",
+          "to_map": "scotland_yard_clocktower_vault",
+          "requires_scene": "V04_S28"
+        },
+        {
+          "id": "to_scotland_yard_east_wing_after_V05_S03",
+          "to_map": "scotland_yard_east_wing",
+          "requires_scene": "V05_S03"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "scotland_yard_east_wing": {
+      "location_id": "loc_scotland_yard_east_wing",
+      "title_from_scene": "V05_S04",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_lestrade",
+          "scenes": [
+            {
+              "id": "V05_S04",
+              "requires_scene": "V05_S03"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_clara",
+          "scenes": [
+            {
+              "id": "V05_S04",
+              "requires_scene": "V05_S03"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_whitehall_teahouse_secret_after_V05_S03",
+          "to_map": "whitehall_teahouse_secret",
+          "requires_scene": "V05_S03"
+        },
+        {
+          "id": "to_dover_west_breakwater_shed_after_V05_S04",
+          "to_map": "dover_west_breakwater_shed",
+          "requires_scene": "V05_S04"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "dover_west_breakwater_shed": {
+      "location_id": "loc_dover_west_breakwater_shed",
+      "title_from_scene": "V05_S05",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V05_S05",
+              "requires_scene": "V05_S04"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V05_S05",
+              "requires_scene": "V05_S04"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_scotland_yard_east_wing_after_V05_S04",
+          "to_map": "scotland_yard_east_wing",
+          "requires_scene": "V05_S04"
+        },
+        {
+          "id": "to_meiringen_englischer_hof_room_after_V05_S05",
+          "to_map": "meiringen_englischer_hof_room",
+          "requires_scene": "V05_S05"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "meiringen_englischer_hof_room": {
+      "location_id": "loc_meiringen_englischer_hof_room",
+      "title_from_scene": "V05_S07",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V05_S07",
+              "requires_scene": "V05_S05"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V05_S07",
+              "requires_scene": "V05_S05"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_dover_west_breakwater_shed_after_V05_S05",
+          "to_map": "dover_west_breakwater_shed",
+          "requires_scene": "V05_S05"
+        },
+        {
+          "id": "to_reichenbach_north_ridge_shed_after_V05_S07",
+          "to_map": "reichenbach_north_ridge_shed",
+          "requires_scene": "V05_S07"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "reichenbach_north_ridge_shed": {
+      "location_id": "loc_reichenbach_north_ridge_shed",
+      "title_from_scene": "V05_S08",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V05_S08",
+              "requires_scene": "V05_S07"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_meiringen_englischer_hof_room_after_V05_S07",
+          "to_map": "meiringen_englischer_hof_room",
+          "requires_scene": "V05_S07"
+        },
+        {
+          "id": "to_meiringen_post_office_loft_after_V05_S08",
+          "to_map": "meiringen_post_office_loft",
+          "requires_scene": "V05_S08"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "meiringen_post_office_loft": {
+      "location_id": "loc_meiringen_post_office_loft",
+      "title_from_scene": "V05_S09",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V05_S09",
+              "requires_scene": "V05_S08"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_reichenbach_north_ridge_shed_after_V05_S08",
+          "to_map": "reichenbach_north_ridge_shed",
+          "requires_scene": "V05_S08"
+        },
+        {
+          "id": "to_meiringen_chalet_study_after_V05_S09",
+          "to_map": "meiringen_chalet_study",
+          "requires_scene": "V05_S09"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "meiringen_chalet_study": {
+      "location_id": "loc_meiringen_chalet_study",
+      "title_from_scene": "V05_S10",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V05_S10",
+              "requires_scene": "V05_S09"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_npc_vance",
+          "scenes": [
+            {
+              "id": "V05_S10",
+              "requires_scene": "V05_S09"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_meiringen_post_office_loft_after_V05_S09",
+          "to_map": "meiringen_post_office_loft",
+          "requires_scene": "V05_S09"
+        },
+        {
+          "id": "to_meiringen_englischer_hof_suite_after_V05_S10",
+          "to_map": "meiringen_englischer_hof_suite",
+          "requires_scene": "V05_S10"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "meiringen_englischer_hof_suite": {
+      "location_id": "loc_meiringen_englischer_hof_suite",
+      "title_from_scene": "V05_S11",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V05_S11",
+              "requires_scene": "V05_S10"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V05_S11",
+              "requires_scene": "V05_S10"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_meiringen_chalet_study_after_V05_S10",
+          "to_map": "meiringen_chalet_study",
+          "requires_scene": "V05_S10"
+        },
+        {
+          "id": "to_reichenbach_mule_path_bend_after_V05_S11",
+          "to_map": "reichenbach_mule_path_bend",
+          "requires_scene": "V05_S11"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "reichenbach_mule_path_bend": {
+      "location_id": "loc_reichenbach_mule_path_bend",
+      "title_from_scene": "V05_S13",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V05_S13",
+              "requires_scene": "V05_S11"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V05_S13",
+              "requires_scene": "V05_S11"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_meiringen_englischer_hof_suite_after_V05_S11",
+          "to_map": "meiringen_englischer_hof_suite",
+          "requires_scene": "V05_S11"
+        },
+        {
+          "id": "to_reichenbach_north_cliff_ledge_after_V05_S13",
+          "to_map": "reichenbach_north_cliff_ledge",
+          "requires_scene": "V05_S13"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "reichenbach_north_cliff_ledge": {
+      "location_id": "loc_reichenbach_north_cliff_ledge",
+      "title_from_scene": "V05_S14",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_moran",
+          "scenes": [
+            {
+              "id": "V05_S14",
+              "requires_scene": "V05_S13"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_reichenbach_mule_path_bend_after_V05_S13",
+          "to_map": "reichenbach_mule_path_bend",
+          "requires_scene": "V05_S13"
+        },
+        {
+          "id": "to_reichenbach_falls_cliff_gap_after_V05_S14",
+          "to_map": "reichenbach_falls_cliff_gap",
+          "requires_scene": "V05_S14"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "reichenbach_falls_cliff_gap": {
+      "location_id": "loc_reichenbach_falls_cliff_gap",
+      "title_from_scene": "V05_S15",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V05_S15",
+              "requires_scene": "V05_S14"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V05_S15",
+              "requires_scene": "V05_S14"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_reichenbach_north_cliff_ledge_after_V05_S14",
+          "to_map": "reichenbach_north_cliff_ledge",
+          "requires_scene": "V05_S14"
+        },
+        {
+          "id": "to_meiringen_telegraph_office_after_V05_S15",
+          "to_map": "meiringen_telegraph_office",
+          "requires_scene": "V05_S15"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "meiringen_telegraph_office": {
+      "location_id": "loc_meiringen_telegraph_office",
+      "title_from_scene": "V05_S17",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V05_S17",
+              "requires_scene": "V05_S15"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        },
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V05_S17",
+              "requires_scene": "V05_S15"
+            }
+          ],
+          "position": [
+            -0.7999999999999998,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_reichenbach_falls_cliff_gap_after_V05_S15",
+          "to_map": "reichenbach_falls_cliff_gap",
+          "requires_scene": "V05_S15"
+        },
+        {
+          "id": "to_zurich_vault_chamber_after_V05_S17",
+          "to_map": "zurich_vault_chamber",
+          "requires_scene": "V05_S17"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "zurich_vault_chamber": {
+      "location_id": "loc_zurich_vault_chamber",
+      "title_from_scene": "V05_S19",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_irene",
+          "scenes": [
+            {
+              "id": "V05_S19",
+              "requires_scene": "V05_S17"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_meiringen_telegraph_office_after_V05_S17",
+          "to_map": "meiringen_telegraph_office",
+          "requires_scene": "V05_S17"
+        },
+        {
+          "id": "to_paris_gare_du_nord_lounge_after_V05_S19",
+          "to_map": "paris_gare_du_nord_lounge",
+          "requires_scene": "V05_S19"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "paris_gare_du_nord_lounge": {
+      "location_id": "loc_paris_gare_du_nord_lounge",
+      "title_from_scene": "V05_S21",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_joan",
+          "scenes": [
+            {
+              "id": "V05_S21",
+              "requires_scene": "V05_S19"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_zurich_vault_chamber_after_V05_S19",
+          "to_map": "zurich_vault_chamber",
+          "requires_scene": "V05_S19"
+        },
+        {
+          "id": "to_dover_london_night_comp_after_V05_S21",
+          "to_map": "dover_london_night_comp",
+          "requires_scene": "V05_S21"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "dover_london_night_comp": {
+      "location_id": "loc_dover_london_night_comp",
+      "title_from_scene": "V05_S23",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_charlotte",
+          "scenes": [
+            {
+              "id": "V05_S23",
+              "requires_scene": "V05_S21"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_paris_gare_du_nord_lounge_after_V05_S21",
+          "to_map": "paris_gare_du_nord_lounge",
+          "requires_scene": "V05_S21"
+        },
+        {
+          "id": "to_whitechapel_apothecary_cellar_after_V05_S23",
+          "to_map": "whitechapel_apothecary_cellar",
+          "requires_scene": "V05_S23"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    },
+    "whitechapel_apothecary_cellar": {
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "title_from_scene": "V05_S24",
+      "player_spawn": {
+        "position": [
+          0,
+          0,
+          4.6
+        ],
+        "yaw": 0
+      },
+      "talk": [
+        {
+          "char_id": "char_judith",
+          "scenes": [
+            {
+              "id": "V05_S24",
+              "requires_scene": "V05_S23"
+            }
+          ],
+          "position": [
+            -2.4,
+            0,
+            0.2
+          ],
+          "yaw": 3.1416,
+          "radius": 2.3
+        }
+      ],
+      "exits": [
+        {
+          "id": "back_dover_london_night_comp_after_V05_S23",
+          "to_map": "dover_london_night_comp",
+          "requires_scene": "V05_S23"
+        }
+      ],
+      "exit_pad": {
+        "position": [
+          0,
+          0,
+          8.3
+        ],
+        "radius": 1.4
+      }
+    }
+  }
+}

@@ -1,0 +1,1712 @@
+{
+  "scene_id": "V03_S11",
+  "title": "第七只空瓶与蓝黑账页：白教堂药房的夜半逼宫",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S11_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S11_END_05",
+  "location_id": "LOC_whitechapel_apothecary",
+  "meta": {
+    "time": "1882年2月16日（星期四）20:15–21:10",
+    "location": "白教堂老哈罗德药房后院配药室（室内）",
+    "location_id": "LOC_whitechapel_apothecary",
+    "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1",
+    "cast": [
+      "char_mc",
+      "char_judith",
+      "char_npc_harold"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S11_EBONY_ABACUS",
+      "glossary_id": "TT_V03_S11_EBONY_ABACUS",
+      "term": "黑檀算珠",
+      "category": "人物信物",
+      "unlock_node_id": "V03_S11_N14",
+      "short_def": "朱迪丝·莫里亚蒂随身携带的两粒磨光黑檀木算珠，常在核账或施压时轻叩柜面计时。",
+      "protagonist_note": "两粒破木珠子听着没杀伤力，可她拨出那一声脆响，比揣着左轮枪进门还叫老哈罗德发抖。"
+    },
+    {
+      "tooltip_id": "TT_V03_S11_BLUE_BLACK_LEDGER",
+      "glossary_id": "TT_V03_S11_BLUE_BLACK_LEDGER",
+      "term": "蓝黑墨水抄本",
+      "category": "关键物证",
+      "unlock_node_id": "V03_S11_N17",
+      "short_def": "苏格兰场总务房领用簿的蓝黑墨水复抄页，页角压着与梅格药房同批的蜡油印痕，被朱迪丝拿来当场试探。",
+      "protagonist_note": "她能从警署书吏手里摸到复抄页，还认出了页角同批蜡油痕，说明白教堂的暗账早进了她的眼皮。"
+    },
+    {
+      "tooltip_id": "TT_V03_S11_SEVENTH_BOTTLE",
+      "glossary_id": "TT_V03_S11_SEVENTH_BOTTLE",
+      "term": "第七只氯仿空瓶",
+      "category": "医学物证",
+      "unlock_node_id": "V03_S11_N13",
+      "short_def": "东区药房账面报损为碎裂、实则留存瓶底焦苦褐渣与暗红蜡封的第七只氯仿玻璃空瓶。",
+      "protagonist_note": "账上写的碎玻璃是糊弄外人的。这空瓶沾着南岸诊所和德文郡两边的线头，谁捏住它，谁就能在伦敦真空期多喊半句价。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S11_N01",
+      "type": "narration",
+      "text": "二月十六日夜里八点一刻，白教堂雾气透着煤灰与酸草腥气。老哈罗德药房后院配药室拉着厚绒帘，煤气灯芯拧在低档。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S11_N02"
+    },
+    {
+      "node_id": "V03_S11_N02",
+      "type": "action",
+      "text": "我进门先按住深灰旧羊毛圆帽檐，将耳后暗赤铜长发全塞回里衬，又拽紧黑羊皮长手套，严严遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N03"
+    },
+    {
+      "node_id": "V03_S11_N03",
+      "type": "dialogue",
+      "text": "「梅格，门栓落死没有？今儿街面静过头了，连巡警的靴子声都没听见。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N04"
+    },
+    {
+      "node_id": "V03_S11_N04",
+      "type": "dialogue",
+      "text": "「落死了，老头子。后巷就两只野猫抢鱼骨头，你手抖什么，药秤都要翻了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N05"
+    },
+    {
+      "node_id": "V03_S11_N05",
+      "type": "action",
+      "text": "木柜台外响起两声极轻的叩门声，节奏规整，敲完便停，没带半点街痞砸门火气。老哈罗德胳膊一缩，怀里紧搂旧账本。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N06"
+    },
+    {
+      "node_id": "V03_S11_N06",
+      "type": "dialogue",
+      "text": "「这会儿早歇业了。前铺没挂灯，哪个不长眼往后院凑？」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N07"
+    },
+    {
+      "node_id": "V03_S11_N07",
+      "type": "dialogue",
+      "text": "「开门，哈罗德。风挺大，我没带护卫，也懒得等第二遍。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N08"
+    },
+    {
+      "node_id": "V03_S11_N08",
+      "type": "thought",
+      "text": "嗓音不高，偏像冷铁贴上玻璃。夏洛蒂这周远在达特穆尔泥沼里追犬影，伦敦巡警空了一大半，朱迪丝·莫里亚蒂挑这工夫登门，准没安好心。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S11_N09"
+    },
+    {
+      "node_id": "V03_S11_N09",
+      "type": "dialogue",
+      "text": "「哟，这位贵客真会挑时辰。老哈罗德，开门吧，省得人家嫌咱们东区没规矩。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N10"
+    },
+    {
+      "node_id": "V03_S11_N10",
+      "type": "action",
+      "text": "老哈罗德咽着唾沫拉开木栓。朱迪丝独身跨进配药室，黑羊毛斗篷与深色面纱礼帽上只沾着一点雾湿，进屋也没摘帽，目光在昏黄灯影里绕过药架。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N11"
+    },
+    {
+      "node_id": "V03_S11_N11",
+      "type": "dialogue",
+      "text": "「陈皮味、樟脑味，还有未洗净的鸦片残渣。你这铺子十年没换过灯油，味道倒是始终如一。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N12"
+    },
+    {
+      "node_id": "V03_S11_N12",
+      "type": "dialogue",
+      "text": "「莫、莫里亚蒂小姐怎么这会儿亲自来了？您要查哪批货，我这就搬凳子给您坐。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N13"
+    },
+    {
+      "node_id": "V03_S11_N13",
+      "type": "dialogue",
+      "text": "「不必搬。我站着算完账就走。哈罗德，上月该进北仓的那箱鸦片酊，东区少了一半。还有第七只氯仿空瓶，账面写着摔碎在码头，可碎玻璃没交回来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N14"
+    },
+    {
+      "node_id": "V03_S11_N14",
+      "type": "action",
+      "text": "她从袖口摸出两粒黑檀算珠，轻放在柜台铜秤旁，指尖一拨。清脆一声哒，老哈罗德肩头跟着一颤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N15"
+    },
+    {
+      "node_id": "V03_S11_N15",
+      "type": "dialogue",
+      "text": "「莫里亚蒂小姐，码头潮气重，上月查得又紧。那批酊剂是真断供了，至于氯仿瓶子，我老眼昏花，真记不清碎哪块石板上了。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N16"
+    },
+    {
+      "node_id": "V03_S11_N16",
+      "type": "dialogue",
+      "text": "「记不清没关系。我替你记着。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N17"
+    },
+    {
+      "node_id": "V03_S11_N17",
+      "type": "action",
+      "text": "朱迪丝把一张发黄典契推到算珠右边，紧接着从内袋抽出一页誊抄件，平摊在典契旁。那是苏格兰场领用簿的蓝黑墨水复抄页，页角压着与我暗屉同批的蜡油印痕。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N18"
+    },
+    {
+      "node_id": "V03_S11_N18",
+      "type": "thought",
+      "text": "我背心一紧，手套指尖贴紧柜台木沿，没往后退半步。她居然顺着警署总务房的领用簿摸出了复抄件，连页角沾过蜡油的痕都比对了出来。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S11_N19"
+    },
+    {
+      "node_id": "V03_S11_N19",
+      "type": "dialogue",
+      "text": "「哎呀，莫里亚蒂小姐连东区破铺子的典契都随身带着，您这皮包可比药箱能装。不过这页蓝黑墨水瞧着眼熟，您是从哪位警署书吏手里买来的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N20"
+    },
+    {
+      "node_id": "V03_S11_N20",
+      "type": "dialogue",
+      "text": "「帽子压挺低，手套也戴得严实。梅格·凯恩，在老哈罗德面前演跑腿伙计，你不嫌闷吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N21"
+    },
+    {
+      "node_id": "V03_S11_N21",
+      "type": "dialogue",
+      "text": "「小姐，她就是帮我抓药封蜡的跑腿丫头！典契是我一个人签的，您真要收铺子，好歹宽限我几天凑钱，别把巡警引到门口来呀！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N22"
+    },
+    {
+      "node_id": "V03_S11_N22",
+      "type": "dialogue",
+      "text": "「闭嘴，老家伙。你签的典契明天早上十点到期，我只要递张条子，东区这间药房就得换锁。现在我想听的，是这位戴帽子的姑娘给我算明白一笔账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_N23"
+    },
+    {
+      "node_id": "V03_S11_N23",
+      "type": "action",
+      "text": "第二粒黑檀算珠顺着木纹滚过来，精准停在蓝黑抄本边角。柜台像张绷紧的弓弦，只等我开腔。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_N24"
+    },
+    {
+      "node_id": "V03_S11_N24",
+      "type": "dialogue",
+      "text": "「把你今晚的话说清楚。你究竟是会替我省力气的合伙人，还是该清出账面的坏账。答错了，连铺子带人一块儿销号。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1"
+    },
+    {
+      "node_id": "V03_S11_C1A_01",
+      "type": "dialogue",
+      "text": "「莫里亚蒂小姐这话可冤枉死我了。上月码头巡检连夜换了三拨生面孔，苏格兰场也在东区盯梢，断供哪是咱们敢做的手脚。我一个抓药的丫头，哪有本事跟您作对。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1A_02"
+    },
+    {
+      "node_id": "V03_S11_C1A_02",
+      "type": "dialogue",
+      "text": "「省省这副乖巧腔调。码头换班是我让人透出去的风声，为的就是筛出谁在暗地截货。你戴着手套挡什么，我也懒得掀，把那第七只空瓶去向吐出来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1A_03"
+    },
+    {
+      "node_id": "V03_S11_C1A_03",
+      "type": "dialogue",
+      "text": "「莫里亚蒂小姐别动气，空瓶子真没卖给外人！蜡封好好的，我怕巡警搜出来连累铺子，先擦净瓶身藏去地窖煤堆暗格，前天又让梅格收严实了。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1A_04"
+    },
+    {
+      "node_id": "V03_S11_C1A_04",
+      "type": "dialogue",
+      "text": "「哟，我当您真不知情呢。既然您自己放风筛人，那总该瞧出来了，巡警摸遍前铺没摸着半根毛。您要真嫌我碍事，何必大老远独身跑白教堂这一趟。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_01"
+    },
+    {
+      "node_id": "V03_S11_C1B_01",
+      "type": "dialogue",
+      "text": "「莫里亚蒂小姐眼睛真尖，可这复抄页您看漏了一处。第三行日期压根没核齐，总务房那瓶蓝黑墨水本就漏边，书吏抄急了才留脏点。真闹大，苏格兰场顺藤摸瓜可绕不开北仓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1B_02"
+    },
+    {
+      "node_id": "V03_S11_C1B_02",
+      "type": "dialogue",
+      "text": "「少跟我绕弯子。这批蓝黑墨水是内务部退下来的旧货，伦敦就三家书铺供。警署总务房刚丢了半本领用底账，你铺子里的封蜡味又刚好沾在页角，是替谁留的后手？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1B_03"
+    },
+    {
+      "node_id": "V03_S11_C1B_03",
+      "type": "dialogue",
+      "text": "「梅格，你咋连苏格兰场的账都敢沾啊！这要是捅了上去，铺子封了，我这把老骨头也得进大牢！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1B_04"
+    },
+    {
+      "node_id": "V03_S11_C1B_04",
+      "type": "dialogue",
+      "text": "「闭上嘴捂好账本，老头子。莫里亚蒂小姐真想送咱们上绞刑架，就不会只带两粒算珠敲后门。这页抄件真捅出去，北仓那头的窟窿她自己也得填。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_01"
+    },
+    {
+      "node_id": "V03_S11_C1C_01",
+      "type": "dialogue",
+      "text": "「老头子往后站，别让木刺扎着手。莫里亚蒂小姐，您大晚上不带随从，揣张旧典契来白教堂吓唬人，收铺子的封条揣在斗篷里了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1C_02"
+    },
+    {
+      "node_id": "V03_S11_C1C_02",
+      "type": "dialogue",
+      "text": "「收一间东区药房用不着封条。明天早上十点以前，债务人不到典当行清账，法院的书吏自然来换锁。你拿什么拦，凭这两只黑手套？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1C_03"
+    },
+    {
+      "node_id": "V03_S11_C1C_03",
+      "type": "dialogue",
+      "text": "「梅格，别顶撞莫里亚蒂小姐了！我把压箱底的那几枚先令全掏出来，求小姐宽限半个月成不成？」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C1C_04"
+    },
+    {
+      "node_id": "V03_S11_C1C_04",
+      "type": "dialogue",
+      "text": "「收好你的铜板，别丢人现眼。莫里亚蒂小姐肯等法院书吏慢慢走手续，今晚就不会踩进白教堂的泥水里。明人不说暗话，您缺的哪是那点典钱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_01"
+    },
+    {
+      "node_id": "V03_S11_M1_01",
+      "type": "action",
+      "text": "朱迪丝没立刻接话，手指在黑檀算珠上轻压了一下，目光落向了老哈罗德怀里的那本旧账本。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_M1_02"
+    },
+    {
+      "node_id": "V03_S11_M1_02",
+      "type": "dialogue",
+      "text": "「嘴挺利索。难怪夏洛蒂离了伦敦几天，白教堂这边一点风浪没起。可惜你算漏了一件事，账面上少掉的那半箱鸦片酊，东区的诊所没人敢接，北仓却急着核销。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_03"
+    },
+    {
+      "node_id": "V03_S11_M1_03",
+      "type": "dialogue",
+      "text": "「西郊盯得紧，北仓却急着在伦敦核销旧账，莫里亚蒂小姐心里比我清楚。南岸那家诊所最近风声不对，您是怕货号顺着空瓶子漏出去吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_04"
+    },
+    {
+      "node_id": "V03_S11_M1_04",
+      "type": "thought",
+      "text": "这话一出，朱迪丝按在柜台上的指尖顿住半秒。我没敢提琼·华生手里的氯仿记录，只把南岸诊所往外轻轻一抛，赌她自己心虚。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S11_M1_05"
+    },
+    {
+      "node_id": "V03_S11_M1_05",
+      "type": "dialogue",
+      "text": "「南岸诊所的事，轮不到你打听。我再问最后一遍，第七只氯仿空瓶现在在哪儿。瓶颈上的那道暗红蜡封，你动了没。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_06"
+    },
+    {
+      "node_id": "V03_S11_M1_06",
+      "type": "dialogue",
+      "text": "「蜡封没破！真没破！我发誓，我只拿干布擦净了瓶身外头的泥灰，塞子压根没拔过，一直连着底渣封得好好的！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_07"
+    },
+    {
+      "node_id": "V03_S11_M1_07",
+      "type": "dialogue",
+      "text": "「老头子你越发誓越像心虚。行啦，莫里亚蒂小姐，那第七只空瓶前天让我从地窖暗格收起来了。蜡封完好，瓶底那点焦苦褐渣也没倒，更没交给贝克街。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_08"
+    },
+    {
+      "node_id": "V03_S11_M1_08",
+      "type": "action",
+      "text": "老哈罗德的脸色灰败，双手把账本抱紧了，背脊缩向了药架的阴影里。朱迪丝停住了拨算珠的指尖，头一回正眼打量我帽檐底下的阴影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_M1_09"
+    },
+    {
+      "node_id": "V03_S11_M1_09",
+      "type": "dialogue",
+      "text": "「你倒是诚实得讨嫌。既然知道那点渣子沾着谁的线，就该明白留着它有多烫手。把空瓶交出来，蓝黑抄本我也拿走了，老哈罗德的典契宽限一个月。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_10"
+    },
+    {
+      "node_id": "V03_S11_M1_10",
+      "type": "dialogue",
+      "text": "「哟，宽限一个月，听着跟打发叫花子似的。您拿走两样保命的底牌，就扔给我一张迟早要债的破纸？这笔账我可不认。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_11"
+    },
+    {
+      "node_id": "V03_S11_M1_11",
+      "type": "dialogue",
+      "text": "「亏不亏，看你手里还剩几张牌。这会儿全伦敦的警力空虚，我想让白教堂少了一间药房，不需要半点麻烦。梅格·凯恩，你真打算拿老家伙一辈子的饭碗陪我赌吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_12"
+    },
+    {
+      "node_id": "V03_S11_M1_12",
+      "type": "dialogue",
+      "text": "「小梅，别跟莫里亚蒂小姐硬顶了！铺子真被法院换了锁，我俩明早连落脚熬药的灶台都没了，巡警再顺手查进来，谁也跑不脱啊！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_13"
+    },
+    {
+      "node_id": "V03_S11_M1_13",
+      "type": "thought",
+      "text": "老家伙平日抠门精明，到了真要掀桌的时候，嘴上喊着怕没灶台、怕招来巡警，腿肚子倒先软了。这大小姐拿捏准了他的死穴，我也得把砝码加回秤盘。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S11_M1_14"
+    },
+    {
+      "node_id": "V03_S11_M1_14",
+      "type": "dialogue",
+      "text": "「听见没，莫里亚蒂小姐，光脚的输不起，穿皮鞋的更怕沾泥。您别光算着夏洛蒂不在伦敦，雷斯垂德警长可还在城里转悠。空瓶子真换了主，明早苏格兰场告示牌上可不止挂一间小药铺。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_M1_15"
+    },
+    {
+      "node_id": "V03_S11_M1_15",
+      "type": "dialogue",
+      "text": "「够了。别拿虚张声势搪塞我。我给你一分钟，开出你能让步的底价，证明你值这个合伙人的席位。说服不了我，今晚就按坏账结清了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2"
+    },
+    {
+      "node_id": "V03_S11_C2A_01",
+      "type": "dialogue",
+      "text": "「铺子留着，典契延三个月，东区断供那批鸦片酊改由我过手。您收账，省得北仓生手惊动雷斯垂德。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2A_02"
+    },
+    {
+      "node_id": "V03_S11_C2A_02",
+      "type": "dialogue",
+      "text": "「胃口挺大。东区的货线一直归北仓直管，你一个小铺子吃得下吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2A_03"
+    },
+    {
+      "node_id": "V03_S11_C2A_03",
+      "type": "dialogue",
+      "text": "「吃不吃得下，明早您看哪条雾巷不漏风就知道了。北仓的人穿得太体面了，踩进泥水里老远就招眼，哪有我这种烂泥沟里钻出来的丫头顺手。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2A_04"
+    },
+    {
+      "node_id": "V03_S11_C2A_04",
+      "type": "dialogue",
+      "text": "「先试七天。今晚把第七只空瓶交出来押账，东区那份货让你过手，抽成按北仓老规矩。账面少了一便士，典契明早照样生效。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_END_01"
+    },
+    {
+      "node_id": "V03_S11_C2B_01",
+      "type": "dialogue",
+      "text": "「空瓶子算我押给您的筹码。德文郡一有电报或邮车回京，我替您盯紧贝克街的信箱动静。作为抵押，老哈罗德的典契副本得先签延展条留在这儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2B_02"
+    },
+    {
+      "node_id": "V03_S11_C2B_02",
+      "type": "dialogue",
+      "text": "「你倒是会做无本买卖。拿我的消息换我的典契，还顺手白捞了一张贝克街的通行证。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2B_03"
+    },
+    {
+      "node_id": "V03_S11_C2B_03",
+      "type": "dialogue",
+      "text": "「买卖讲究两头落锁，各占半边便宜才长久。您要信不过，大可派人蹲去贝克街门口，看哈德森太太和街口那群小报童认不认得您的马车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2B_04"
+    },
+    {
+      "node_id": "V03_S11_C2B_04",
+      "type": "dialogue",
+      "text": "「空瓶我今晚先带走，典契原件归我账房锁着，先给你签七天延展条。德文郡一有回音立刻递话到北仓，晚半天，原契照收。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_END_01"
+    },
+    {
+      "node_id": "V03_S11_C2C_01",
+      "type": "dialogue",
+      "text": "「这页蓝黑抄件记着两头数，咱们干脆一人撕一半：您扣北仓发运那半，我留领用签收这半。铺子照开，鸦片酊按新价走，谁翻脸谁先湿鞋。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2C_02"
+    },
+    {
+      "node_id": "V03_S11_C2C_02",
+      "type": "dialogue",
+      "text": "「你倒是不怕我明天找人连人带页一起收走了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2C_03"
+    },
+    {
+      "node_id": "V03_S11_C2C_03",
+      "type": "dialogue",
+      "text": "「您可以试试呀，反正我留着的那半页早就托人誊在别处了。真闹穿了，破药房关张不要紧，可莫里亚蒂小姐沙龙里那盏茶，怕是端不稳了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_C2C_04"
+    },
+    {
+      "node_id": "V03_S11_C2C_04",
+      "type": "dialogue",
+      "text": "「狠倒是挺狠。行，就按各扣一半办了。老家伙的典契我暂且压回抽屉里，别让我瞧见你们耍花招。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_END_01"
+    },
+    {
+      "node_id": "V03_S11_END_01",
+      "type": "action",
+      "text": "朱迪丝把两粒黑檀算珠收进了袖袋，提起黑羊毛斗篷的下摆，转身推开了配药室的后门。冷风灌进来一阵，转眼又被木门隔断了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S11_END_02"
+    },
+    {
+      "node_id": "V03_S11_END_02",
+      "type": "dialogue",
+      "text": "「走、走了吗？哎哟，我两条老腿软得都站不直了……梅格，你刚才真吓死我了，居然敢跟莫里亚蒂小姐当面讨价！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_END_03"
+    },
+    {
+      "node_id": "V03_S11_END_03",
+      "type": "dialogue",
+      "text": "「怕什么呀，她连个打手都没带，本来就是来称斤两的。把门栓再上紧了一道，明天一早东区的这几条雾巷，也该换个新规矩啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S11_END_04"
+    },
+    {
+      "node_id": "V03_S11_END_04",
+      "type": "thought",
+      "text": "我按稳深灰羊毛圆帽的帽檐，黑羊皮手套摩挲着右腕旧疤。柜台上那两粒算珠磕出的冷响还没散，她肯退一步，说明南岸的口子比我想得还紧。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought",
+      "next_node_id": "V03_S11_END_05"
+    },
+    {
+      "node_id": "V03_S11_END_05",
+      "type": "narration",
+      "text": "老哈罗德抖着手把后门木栓插死，抓起桌上的旧账本塞进柜底。巷口马车轮碾过湿石板的声音，正顺着白教堂的雾气越滚越远。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S11_C1",
+      "prompt": "朱迪丝把老哈罗德的典契和蓝黑墨水抄本并排摆上柜台，两粒黑檀算珠卡死退路。我得先接住她第一轮冷压。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S11_C1_A",
+          "text": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_blame_dock_inspection",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1A_01",
+          "label": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班",
+          "source_text": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班"
+        },
+        {
+          "choice_id": "V03_S11_C1_B",
+          "text": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_barter_ledger_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1B_01",
+          "label": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页",
+          "source_text": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页"
+        },
+        {
+          "choice_id": "V03_S11_C1_C",
+          "text": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_shield_harold_challenge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1C_01",
+          "label": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条",
+          "source_text": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S11_C2",
+      "prompt": "朱迪丝收住了两粒黑檀算珠，停在掌心里等我最后的报价。我要保住药房，更要把这几天的伦敦话语权抬高了一格。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S11_C2_A",
+          "text": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_hold_london_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2A_01",
+          "label": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安",
+          "source_text": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安"
+        },
+        {
+          "choice_id": "V03_S11_C2_B",
+          "text": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_price_seventh_bottle",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2B_01",
+          "label": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契",
+          "source_text": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契"
+        },
+        {
+          "choice_id": "V03_S11_C2_C",
+          "text": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_split_ledger_risk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2C_01",
+          "label": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约",
+          "source_text": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S11_N01",
+      "type": "narration",
+      "next_node_id": "V03_S11_N02",
+      "text": "二月十六日夜里八点一刻，白教堂雾气透着煤灰与酸草腥气。老哈罗德药房后院配药室拉着厚绒帘，煤气灯芯拧在低档。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S11_N02",
+      "type": "action",
+      "next_node_id": "V03_S11_N03",
+      "text": "我进门先按住深灰旧羊毛圆帽檐，将耳后暗赤铜长发全塞回里衬，又拽紧黑羊皮长手套，严严遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N04",
+      "text": "「梅格，门栓落死没有？今儿街面静过头了，连巡警的靴子声都没听见。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N05",
+      "text": "「落死了，老头子。后巷就两只野猫抢鱼骨头，你手抖什么，药秤都要翻了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N05",
+      "type": "action",
+      "next_node_id": "V03_S11_N06",
+      "text": "木柜台外响起两声极轻的叩门声，节奏规整，敲完便停，没带半点街痞砸门火气。老哈罗德胳膊一缩，怀里紧搂旧账本。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N07",
+      "text": "「这会儿早歇业了。前铺没挂灯，哪个不长眼往后院凑？」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N08",
+      "text": "「开门，哈罗德。风挺大，我没带护卫，也懒得等第二遍。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N08",
+      "type": "thought",
+      "next_node_id": "V03_S11_N09",
+      "text": "嗓音不高，偏像冷铁贴上玻璃。夏洛蒂这周远在达特穆尔泥沼里追犬影，伦敦巡警空了一大半，朱迪丝·莫里亚蒂挑这工夫登门，准没安好心。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S11_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N10",
+      "text": "「哟，这位贵客真会挑时辰。老哈罗德，开门吧，省得人家嫌咱们东区没规矩。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N10",
+      "type": "action",
+      "next_node_id": "V03_S11_N11",
+      "text": "老哈罗德咽着唾沫拉开木栓。朱迪丝独身跨进配药室，黑羊毛斗篷与深色面纱礼帽上只沾着一点雾湿，进屋也没摘帽，目光在昏黄灯影里绕过药架。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N12",
+      "text": "「陈皮味、樟脑味，还有未洗净的鸦片残渣。你这铺子十年没换过灯油，味道倒是始终如一。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N13",
+      "text": "「莫、莫里亚蒂小姐怎么这会儿亲自来了？您要查哪批货，我这就搬凳子给您坐。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N14",
+      "text": "「不必搬。我站着算完账就走。哈罗德，上月该进北仓的那箱鸦片酊，东区少了一半。还有第七只氯仿空瓶，账面写着摔碎在码头，可碎玻璃没交回来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N14",
+      "type": "action",
+      "next_node_id": "V03_S11_N15",
+      "text": "她从袖口摸出两粒黑檀算珠，轻放在柜台铜秤旁，指尖一拨。清脆一声哒，老哈罗德肩头跟着一颤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N15",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N16",
+      "text": "「莫里亚蒂小姐，码头潮气重，上月查得又紧。那批酊剂是真断供了，至于氯仿瓶子，我老眼昏花，真记不清碎哪块石板上了。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N16",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N17",
+      "text": "「记不清没关系。我替你记着。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N17",
+      "type": "action",
+      "next_node_id": "V03_S11_N18",
+      "text": "朱迪丝把一张发黄典契推到算珠右边，紧接着从内袋抽出一页誊抄件，平摊在典契旁。那是苏格兰场领用簿的蓝黑墨水复抄页，页角压着与我暗屉同批的蜡油印痕。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N18",
+      "type": "thought",
+      "next_node_id": "V03_S11_N19",
+      "text": "我背心一紧，手套指尖贴紧柜台木沿，没往后退半步。她居然顺着警署总务房的领用簿摸出了复抄件，连页角沾过蜡油的痕都比对了出来。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S11_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N20",
+      "text": "「哎呀，莫里亚蒂小姐连东区破铺子的典契都随身带着，您这皮包可比药箱能装。不过这页蓝黑墨水瞧着眼熟，您是从哪位警署书吏手里买来的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N21",
+      "text": "「帽子压挺低，手套也戴得严实。梅格·凯恩，在老哈罗德面前演跑腿伙计，你不嫌闷吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N22",
+      "text": "「小姐，她就是帮我抓药封蜡的跑腿丫头！典契是我一个人签的，您真要收铺子，好歹宽限我几天凑钱，别把巡警引到门口来呀！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_N23",
+      "text": "「闭嘴，老家伙。你签的典契明天早上十点到期，我只要递张条子，东区这间药房就得换锁。现在我想听的，是这位戴帽子的姑娘给我算明白一笔账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_N23",
+      "type": "action",
+      "next_node_id": "V03_S11_N24",
+      "text": "第二粒黑檀算珠顺着木纹滚过来，精准停在蓝黑抄本边角。柜台像张绷紧的弓弦，只等我开腔。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1",
+      "text": "「把你今晚的话说清楚。你究竟是会替我省力气的合伙人，还是该清出账面的坏账。答错了，连铺子带人一块儿销号。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1",
+      "type": "choice",
+      "prompt": "朱迪丝把老哈罗德的典契和蓝黑墨水抄本并排摆上柜台，两粒黑檀算珠卡死退路。我得先接住她第一轮冷压。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S11_C1_A",
+          "text": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_blame_dock_inspection",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1A_01",
+          "label": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班",
+          "source_text": "装乖示弱，把鸦片酊断供推给码头巡检与警局换班"
+        },
+        {
+          "choice_id": "V03_S11_C1_B",
+          "text": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_barter_ledger_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1B_01",
+          "label": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页",
+          "source_text": "指着蓝黑抄本的墨迹错漏，挑明自己替她看住了总务房领用簿复抄页"
+        },
+        {
+          "choice_id": "V03_S11_C1_C",
+          "text": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c1_shield_harold_challenge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C1C_01",
+          "label": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条",
+          "source_text": "把老哈罗德拨到身后，直接顶问她今晚带没带收铺子的封条"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S11_C1A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1A_02",
+      "text": "「莫里亚蒂小姐这话可冤枉死我了。上月码头巡检连夜换了三拨生面孔，苏格兰场也在东区盯梢，断供哪是咱们敢做的手脚。我一个抓药的丫头，哪有本事跟您作对。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1A_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1A_03",
+      "text": "「省省这副乖巧腔调。码头换班是我让人透出去的风声，为的就是筛出谁在暗地截货。你戴着手套挡什么，我也懒得掀，把那第七只空瓶去向吐出来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1A_04",
+      "text": "「莫里亚蒂小姐别动气，空瓶子真没卖给外人！蜡封好好的，我怕巡警搜出来连累铺子，先擦净瓶身藏去地窖煤堆暗格，前天又让梅格收严实了。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_01",
+      "text": "「哟，我当您真不知情呢。既然您自己放风筛人，那总该瞧出来了，巡警摸遍前铺没摸着半根毛。您要真嫌我碍事，何必大老远独身跑白教堂这一趟。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1B_02",
+      "text": "「莫里亚蒂小姐眼睛真尖，可这复抄页您看漏了一处。第三行日期压根没核齐，总务房那瓶蓝黑墨水本就漏边，书吏抄急了才留脏点。真闹大，苏格兰场顺藤摸瓜可绕不开北仓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1B_03",
+      "text": "「少跟我绕弯子。这批蓝黑墨水是内务部退下来的旧货，伦敦就三家书铺供。警署总务房刚丢了半本领用底账，你铺子里的封蜡味又刚好沾在页角，是替谁留的后手？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1B_04",
+      "text": "「梅格，你咋连苏格兰场的账都敢沾啊！这要是捅了上去，铺子封了，我这把老骨头也得进大牢！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_01",
+      "text": "「闭上嘴捂好账本，老头子。莫里亚蒂小姐真想送咱们上绞刑架，就不会只带两粒算珠敲后门。这页抄件真捅出去，北仓那头的窟窿她自己也得填。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1C_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1C_02",
+      "text": "「老头子往后站，别让木刺扎着手。莫里亚蒂小姐，您大晚上不带随从，揣张旧典契来白教堂吓唬人，收铺子的封条揣在斗篷里了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1C_03",
+      "text": "「收一间东区药房用不着封条。明天早上十点以前，债务人不到典当行清账，法院的书吏自然来换锁。你拿什么拦，凭这两只黑手套？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C1C_04",
+      "text": "「梅格，别顶撞莫里亚蒂小姐了！我把压箱底的那几枚先令全掏出来，求小姐宽限半个月成不成？」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C1C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_01",
+      "text": "「收好你的铜板，别丢人现眼。莫里亚蒂小姐肯等法院书吏慢慢走手续，今晚就不会踩进白教堂的泥水里。明人不说暗话，您缺的哪是那点典钱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_01",
+      "type": "action",
+      "next_node_id": "V03_S11_M1_02",
+      "text": "朱迪丝没立刻接话，手指在黑檀算珠上轻压了一下，目光落向了老哈罗德怀里的那本旧账本。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_M1_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_03",
+      "text": "「嘴挺利索。难怪夏洛蒂离了伦敦几天，白教堂这边一点风浪没起。可惜你算漏了一件事，账面上少掉的那半箱鸦片酊，东区的诊所没人敢接，北仓却急着核销。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_04",
+      "text": "「西郊盯得紧，北仓却急着在伦敦核销旧账，莫里亚蒂小姐心里比我清楚。南岸那家诊所最近风声不对，您是怕货号顺着空瓶子漏出去吧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_04",
+      "type": "thought",
+      "next_node_id": "V03_S11_M1_05",
+      "text": "这话一出，朱迪丝按在柜台上的指尖顿住半秒。我没敢提琼·华生手里的氯仿记录，只把南岸诊所往外轻轻一抛，赌她自己心虚。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S11_M1_05",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_06",
+      "text": "「南岸诊所的事，轮不到你打听。我再问最后一遍，第七只氯仿空瓶现在在哪儿。瓶颈上的那道暗红蜡封，你动了没。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_06",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_07",
+      "text": "「蜡封没破！真没破！我发誓，我只拿干布擦净了瓶身外头的泥灰，塞子压根没拔过，一直连着底渣封得好好的！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_07",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_08",
+      "text": "「老头子你越发誓越像心虚。行啦，莫里亚蒂小姐，那第七只空瓶前天让我从地窖暗格收起来了。蜡封完好，瓶底那点焦苦褐渣也没倒，更没交给贝克街。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_08",
+      "type": "action",
+      "next_node_id": "V03_S11_M1_09",
+      "text": "老哈罗德的脸色灰败，双手把账本抱紧了，背脊缩向了药架的阴影里。朱迪丝停住了拨算珠的指尖，头一回正眼打量我帽檐底下的阴影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_M1_09",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_10",
+      "text": "「你倒是诚实得讨嫌。既然知道那点渣子沾着谁的线，就该明白留着它有多烫手。把空瓶交出来，蓝黑抄本我也拿走了，老哈罗德的典契宽限一个月。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_10",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_11",
+      "text": "「哟，宽限一个月，听着跟打发叫花子似的。您拿走两样保命的底牌，就扔给我一张迟早要债的破纸？这笔账我可不认。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_11",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_12",
+      "text": "「亏不亏，看你手里还剩几张牌。这会儿全伦敦的警力空虚，我想让白教堂少了一间药房，不需要半点麻烦。梅格·凯恩，你真打算拿老家伙一辈子的饭碗陪我赌吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_12",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_13",
+      "text": "「小梅，别跟莫里亚蒂小姐硬顶了！铺子真被法院换了锁，我俩明早连落脚熬药的灶台都没了，巡警再顺手查进来，谁也跑不脱啊！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_13",
+      "type": "thought",
+      "next_node_id": "V03_S11_M1_14",
+      "text": "老家伙平日抠门精明，到了真要掀桌的时候，嘴上喊着怕没灶台、怕招来巡警，腿肚子倒先软了。这大小姐拿捏准了他的死穴，我也得把砝码加回秤盘。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S11_M1_14",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_M1_15",
+      "text": "「听见没，莫里亚蒂小姐，光脚的输不起，穿皮鞋的更怕沾泥。您别光算着夏洛蒂不在伦敦，雷斯垂德警长可还在城里转悠。空瓶子真换了主，明早苏格兰场告示牌上可不止挂一间小药铺。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_M1_15",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2",
+      "text": "「够了。别拿虚张声势搪塞我。我给你一分钟，开出你能让步的底价，证明你值这个合伙人的席位。说服不了我，今晚就按坏账结清了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2",
+      "type": "choice",
+      "prompt": "朱迪丝收住了两粒黑檀算珠，停在掌心里等我最后的报价。我要保住药房，更要把这几天的伦敦话语权抬高了一格。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S11_C2_A",
+          "text": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_hold_london_valve",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2A_01",
+          "label": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安",
+          "source_text": "要求划出断供鸦片酊的东区经手权，用真空期的秩序换平安"
+        },
+        {
+          "choice_id": "V03_S11_C2_B",
+          "text": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_price_seventh_bottle",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2B_01",
+          "label": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契",
+          "source_text": "把第七只空瓶折成盯梢达特穆尔回信的活价，逼她先押回典契"
+        },
+        {
+          "choice_id": "V03_S11_C2_C",
+          "text": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s11_c2_split_ledger_risk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S11_C2C_01",
+          "label": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约",
+          "source_text": "提议将蓝黑抄本拆成两半各扣一页，绑成双边的暗账约"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S11_C2A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2A_02",
+      "text": "「铺子留着，典契延三个月，东区断供那批鸦片酊改由我过手。您收账，省得北仓生手惊动雷斯垂德。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2A_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2A_03",
+      "text": "「胃口挺大。东区的货线一直归北仓直管，你一个小铺子吃得下吗。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2A_04",
+      "text": "「吃不吃得下，明早您看哪条雾巷不漏风就知道了。北仓的人穿得太体面了，踩进泥水里老远就招眼，哪有我这种烂泥沟里钻出来的丫头顺手。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_END_01",
+      "text": "「先试七天。今晚把第七只空瓶交出来押账，东区那份货让你过手，抽成按北仓老规矩。账面少了一便士，典契明早照样生效。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2B_02",
+      "text": "「空瓶子算我押给您的筹码。德文郡一有电报或邮车回京，我替您盯紧贝克街的信箱动静。作为抵押，老哈罗德的典契副本得先签延展条留在这儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2B_03",
+      "text": "「你倒是会做无本买卖。拿我的消息换我的典契，还顺手白捞了一张贝克街的通行证。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2B_04",
+      "text": "「买卖讲究两头落锁，各占半边便宜才长久。您要信不过，大可派人蹲去贝克街门口，看哈德森太太和街口那群小报童认不认得您的马车。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_END_01",
+      "text": "「空瓶我今晚先带走，典契原件归我账房锁着，先给你签七天延展条。德文郡一有回音立刻递话到北仓，晚半天，原契照收。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2C_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2C_02",
+      "text": "「这页蓝黑抄件记着两头数，咱们干脆一人撕一半：您扣北仓发运那半，我留领用签收这半。铺子照开，鸦片酊按新价走，谁翻脸谁先湿鞋。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2C_03",
+      "text": "「你倒是不怕我明天找人连人带页一起收走了。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_C2C_04",
+      "text": "「您可以试试呀，反正我留着的那半页早就托人誊在别处了。真闹穿了，破药房关张不要紧，可莫里亚蒂小姐沙龙里那盏茶，怕是端不稳了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_C2C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_END_01",
+      "text": "「狠倒是挺狠。行，就按各扣一半办了。老家伙的典契我暂且压回抽屉里，别让我瞧见你们耍花招。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_END_01",
+      "type": "action",
+      "next_node_id": "V03_S11_END_02",
+      "text": "朱迪丝把两粒黑檀算珠收进了袖袋，提起黑羊毛斗篷的下摆，转身推开了配药室的后门。冷风灌进来一阵，转眼又被木门隔断了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S11_END_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_END_03",
+      "text": "「走、走了吗？哎哟，我两条老腿软得都站不直了……梅格，你刚才真吓死我了，居然敢跟莫里亚蒂小姐当面讨价！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker": "老哈罗德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_END_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S11_END_04",
+      "text": "「怕什么呀，她连个打手都没带，本来就是来称斤两的。把门栓再上紧了一道，明天一早东区的这几条雾巷，也该换个新规矩啦。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S11_END_04",
+      "type": "thought",
+      "next_node_id": "V03_S11_END_05",
+      "text": "我按稳深灰羊毛圆帽的帽檐，黑羊皮手套摩挲着右腕旧疤。柜台上那两粒算珠磕出的冷响还没散，她肯退一步，说明南岸的口子比我想得还紧。",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker": "梅格·凯恩",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S11_END_05",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "老哈罗德抖着手把后门木栓插死，抓起桌上的旧账本塞进柜底。巷口马车轮碾过湿石板的声音，正顺着白教堂的雾气越滚越远。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

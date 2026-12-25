@@ -1,0 +1,1356 @@
+{
+  "scene_id": "V03_S35",
+  "title": "幕布落灰与萨里回邮：歌剧院包厢的三方暗契",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S35_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S35_N35：1882年3月16日20:25，梅格别稳黑丝绒面纱帽推开皇家歌剧院二楼暗包厢侧门，第三只干爽的细瓷茶托仍留在酒红帘缝里。",
+  "location_id": "LOC_COVENT_GARDEN_BOX",
+  "meta": {
+    "time": "1882年3月16日（星期四）19:30–20:25",
+    "location": "伦敦·皇家歌剧院二楼暗包厢",
+    "location_id": "LOC_COVENT_GARDEN_BOX",
+    "bg_asset_id": "BG_COVENT_GARDEN_OPERA_BOX_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_mycroft"
+    ],
+    "bgm_id": "BGM_OPERA_BOX_VELVET",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S35_01",
+      "term": "萨里回邮",
+      "category": "物证线索",
+      "unlock_node_id": "V03_S35_N24",
+      "short_def": "艾琳·艾德勒于三月十四日收到的萨里郡回执，虽称乡下亲人已转移妥当，但邮戳边角蹭花，疑似经过转寄。",
+      "protagonist_note": "这层软肋松了一半，却没完全脱身，难怪她还要拿暗红滤纸跟我互押底牌。"
+    },
+    {
+      "tooltip_id": "TT_V03_S35_02",
+      "term": "关税停兑函",
+      "category": "暗线代号",
+      "unlock_node_id": "V03_S35_N08",
+      "short_def": "迈克罗夫特隔帘递入的财务施压公文，紧咬南华克七桶大宗氯仿与南岸一百五十七号缺口，右下角缺了码头主官复核签字。",
+      "protagonist_note": "迈克罗夫特从来不爱当场翻脸，他只拿缺口和滞港费压人，连空白签字栏都能当筹码使。"
+    },
+    {
+      "tooltip_id": "TT_V03_S35_03",
+      "term": "歌剧院二楼暗包厢",
+      "category": "环境线索",
+      "unlock_node_id": "V03_S35_N01",
+      "short_def": "皇家歌剧院西侧二楼日场散场后、闭馆彩排歇场时的私密暗包厢，酒红丝绒帘将内室与外侧门廊隔开，便于三方隔帘对账。",
+      "protagonist_note": "浮灰落得慢，灯芯拧得暗，连茶托都要摆三只，正好演完这出不露脸的夜戏。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S35_N01",
+      "type": "narration",
+      "text": "一八八二年三月十六日，星期四，晚七点半。皇家歌剧院日场散场后正值闭馆彩排歇场，二楼西侧暗包厢的酒红丝绒帘半掩着。煤气壁灯拧到了半芯，细碎的浮灰在暗光里慢慢地往下落。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S35_N02"
+    },
+    {
+      "node_id": "V03_S35_N02",
+      "type": "action",
+      "text": "我反手扣上了门闩，把黑丝绒面纱帽的细别针略微松开了点，半透明的面纱向上撩了一折。暗赤铜的发梢仍妥帖地收在发网与帽檐底下，右腕那道酸蚀的旧疤也藏严在黑羊皮长手套里。小圆茶几上摆着三只细瓷茶托，一只归艾琳，一只空着等我，第三只却偏偏塞在了酒红丝绒帘缝的里侧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S35_N03"
+    },
+    {
+      "node_id": "V03_S35_N03",
+      "type": "dialogue",
+      "text": "「门带严实点。楼下乐池刚收了谱架，歇场的脚夫耳朵尖着呢。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N04"
+    },
+    {
+      "node_id": "V03_S35_N04",
+      "type": "dialogue",
+      "text": "「我这不是关了嘛。您假离境躲进了伦敦暗处，反倒挑包厢见我？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N05"
+    },
+    {
+      "node_id": "V03_S35_N05",
+      "type": "dialogue",
+      "text": "「维也纳的空戏箱早就叫万斯押往多佛，晃开了外头的灰呢眼线。倒是您托人带的暗红滤纸备好了吗。先别催，瞧瞧帘缝那只多出来的茶托。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N06"
+    },
+    {
+      "node_id": "V03_S35_N06",
+      "type": "thought",
+      "text": "那只茶托底下一点水渍也没有，瓷盖却擦得锃亮。上周在帕尔迈尔的后廊我见过同样的摆法，外侧的门廊里早就坐着第三位了。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N07"
+    },
+    {
+      "node_id": "V03_S35_N07",
+      "type": "action",
+      "text": "酒红丝绒帘外轻轻地响了一声瓷盖碰沿。戴着灰呢手套的手探过帘底，平稳地推入了半张方正的公文纸，火漆印角压着海关与财政的双栏戳，偏偏右下角那栏「码头主官复核」空着没落签字。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S35_N08"
+    },
+    {
+      "node_id": "V03_S35_N08",
+      "type": "dialogue",
+      "text": "「打扰二位了。外侧门廊的风凉，正好配这张停兑函。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N09"
+    },
+    {
+      "node_id": "V03_S35_N09",
+      "type": "dialogue",
+      "text": "「阁下好兴致。这是冻谁的账呀？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N10"
+    },
+    {
+      "node_id": "V03_S35_N10",
+      "type": "dialogue",
+      "text": "「一起算，省了纸墨。三月八日白厅并完了双栏赤字，南华克码头少了七桶大宗氯仿，南岸一百五十七号泊位与 S-9 的旧批号也对不上。明日正午停兑函一落，多佛关口与东区的药材汇票一并卡死。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N11"
+    },
+    {
+      "node_id": "V03_S35_N11",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生真会挑日子。偏赶在我收到了萨里回邮的当口？」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N12"
+    },
+    {
+      "node_id": "V03_S35_N12",
+      "type": "dialogue",
+      "text": "「乡下的裁缝不在账上。借戏箱转寄的通道在。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N13"
+    },
+    {
+      "node_id": "V03_S35_N13",
+      "type": "dialogue",
+      "text": "「多佛一旦封关，积压的可不止戏箱，七条商船的滞港费总得内阁先垫着。您坐门廊喝冷茶，总该留了条缝吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N14"
+    },
+    {
+      "node_id": "V03_S35_N14",
+      "type": "dialogue",
+      "text": "「留了。怀表走完一格，给个能平账的说法。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1"
+    },
+    {
+      "node_id": "V03_S35_C1_A_1",
+      "type": "dialogue",
+      "text": "「我备好了一页干净的誊本。南岸一百五十七号的旧批号和东区药房的汇票逐笔拆开，萨里那头只挂一笔普通的衬布尾款。至于南华克七桶的去向栏，容我明晚再填。缓二十四小时，白厅也省得背滞港的骂名。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_2"
+    },
+    {
+      "node_id": "V03_S35_C1_A_2",
+      "type": "dialogue",
+      "text": "「字迹倒规矩，偏偏空了最值钱的一栏。也罢，二十四小时我签了。明晚若还空着，停兑函照发。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_3"
+    },
+    {
+      "node_id": "V03_S35_C1_A_3",
+      "type": "dialogue",
+      "text": "「算盘打得脆。先替我捂住了多佛的口子，这情我领了。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_4"
+    },
+    {
+      "node_id": "V03_S35_C1_A_4",
+      "type": "thought",
+      "text": "灰呢手套将誊本压在了公文角上，指节连一点折痕都没多压。那栏空白处留下的墨迹很快就干了，可我总觉得它像根细线，正攥在帘外那双手里。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N19"
+    },
+    {
+      "node_id": "V03_S35_C1_B_1",
+      "type": "dialogue",
+      "text": "「既然论交易，我就说了实话。我手里那枚加密的银版底片对上了南岸一百五十七号的汇兑戳，连 S-9 泊位的旧转运单也能核出缺口。您撤了停兑函，替艾德勒小姐留一张合法的离境暗戳。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_2"
+    },
+    {
+      "node_id": "V03_S35_C1_B_2",
+      "type": "dialogue",
+      "text": "「拿南岸的汇兑戳换一位名伶出关？倒不亏本。暗红滤纸验完的抄件递过来，离境期卡死在三月二十五日前。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_3"
+    },
+    {
+      "node_id": "V03_S35_C1_B_3",
+      "type": "dialogue",
+      "text": "「够我收起了旧乐谱。多谢阁下通融，也谢凯恩小姐肯押这张底片。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_4"
+    },
+    {
+      "node_id": "V03_S35_C1_B_4",
+      "type": "thought",
+      "text": "迈克罗夫特收下抄件时没发出一声纸响。门廊外的煤气壁灯正巧闪了一下，把帘角那道黑影拉长了半截，一直拖到了我的裙边。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N19"
+    },
+    {
+      "node_id": "V03_S35_C1_C_1",
+      "type": "dialogue",
+      "text": "「阁下何必逼急了我。东区的药行税单、上月苏格兰场那份四十八小时的特别审计函，还有德文郡人为延误的电报留底，凑在一块儿若漏去了舰队街，您猜明日早报头版卖多少钱？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_2"
+    },
+    {
+      "node_id": "V03_S35_C1_C_2",
+      "type": "dialogue",
+      "text": "「舰队街的版面归内务部管，算不上筹码。不过这函确实缺了码头主官的复核签字。暂缓三日，若三日后多出了必要损耗之外的变故，白厅自然按规矩清场。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_3"
+    },
+    {
+      "node_id": "V03_S35_C1_C_3",
+      "type": "dialogue",
+      "text": "「哟，您比上回胆子还肥了。少喝两口冷茶吧，省得嗓子发紧。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_4"
+    },
+    {
+      "node_id": "V03_S35_C1_C_4",
+      "type": "thought",
+      "text": "公文右下角那行空白的签字栏在灯下格外扎眼。他压根没被吓住，只是懒得在戏院包厢里多耗笔墨，留下的三天倒像套在了颈上的软绳。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N19"
+    },
+    {
+      "node_id": "V03_S35_N19",
+      "type": "action",
+      "text": "帘外的灰呢手套把停兑函抽回了一半，金壳怀表轻轻地一合。迈克罗夫特没掀起丝绒帘，只把那只干爽的细瓷茶托留在了原处。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S35_N20"
+    },
+    {
+      "node_id": "V03_S35_N20",
+      "type": "dialogue",
+      "text": "「只剩九天了。三月二十五日之前，账要平。走廊外有两位先生，说话留神隔墙。晚安。」",
+      "speaker_label": "char_mycroft",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N21"
+    },
+    {
+      "node_id": "V03_S35_N21",
+      "type": "dialogue",
+      "text": "「阁下慢走。台阶暗，当心脚下。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N22"
+    },
+    {
+      "node_id": "V03_S35_N22",
+      "type": "dialogue",
+      "text": "「鞋跟落在了地毯上一点声也没有，真讨人嫌。来吧，清静了，说说底片和回邮。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N23"
+    },
+    {
+      "node_id": "V03_S35_N23",
+      "type": "action",
+      "text": "艾琳从天鹅绒的手笼里抽出了一只磨毛的厚牛皮信封，拇指按住了袖口里的空心银戒，将封口那枚印着萨里郡邮戳的回执推到了煤气灯下，顺手又摊开了小片暗红滤纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S35_N24"
+    },
+    {
+      "node_id": "V03_S35_N24",
+      "type": "dialogue",
+      "text": "「三月十四日的萨里回邮，说乡下的人已经挪进了新宅。只是这邮戳的边角蹭花了一块，像是经过了两手转寄，我心里还悬着半截。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N25"
+    },
+    {
+      "node_id": "V03_S35_N25",
+      "type": "dialogue",
+      "text": "「难怪您还留着暗红滤纸。南岸一百五十七号那枚加密的银版底片我一直贴身藏着，没露半点风。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N26"
+    },
+    {
+      "node_id": "V03_S35_N26",
+      "type": "dialogue",
+      "text": "「底片在您的手心，才不至于白费了我演的那出多佛假离境。可眼下南华克的七桶氯仿闹大了，南岸一百五十七号盯着咱们的眼线只多不少。我得给您压点真本钱，也给自己留条后路，谁也不许先卖了对方。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2"
+    },
+    {
+      "node_id": "V03_S35_C2_A_1",
+      "type": "dialogue",
+      "text": "「既然假戏做足了，真走的时候别再惊动了港务。真要启程前，我往歌剧院的东侧门缝塞一撮白教堂的煤灰，您就知道多佛的暗栈可以登船。帕尔迈尔两位车夫的口令和加莱转寄箱的钥匙，先留给我互押。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_2"
+    },
+    {
+      "node_id": "V03_S35_C2_A_2",
+      "type": "dialogue",
+      "text": "「干脆。钥匙和口令都在这张折纸里了。伦敦这边要是撑不住，加莱的箱子里替您留着干爽的雨衣。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_3"
+    },
+    {
+      "node_id": "V03_S35_C2_A_3",
+      "type": "dialogue",
+      "text": "「用不上才好。登船前把旧礼帽丢车厢里。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_4"
+    },
+    {
+      "node_id": "V03_S35_C2_A_4",
+      "type": "thought",
+      "text": "铜钥匙压进了掌心时还带着艾琳手笼里的麝香暖意，折纸的边缘毛糙，刮得手套指缝发痒。东侧门缝那撮煤灰若真撒出去了，多佛的雾气也该散了。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N31"
+    },
+    {
+      "node_id": "V03_S35_C2_B_1",
+      "type": "dialogue",
+      "text": "「现在顶着停兑的风声走多佛，太显眼了。不如继续留在白教堂药房后头的阁楼暂避到二十五日，我替您放两封萨里的假回执引视线。这九天，西区后台谁往包厢递话，您替我听着；底片仍归我保管，谁先露馅谁担责。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_2"
+    },
+    {
+      "node_id": "V03_S35_C2_B_2",
+      "type": "dialogue",
+      "text": "「躲药房的阁楼闻九天樟脑味？行吧，总比喂海关犬强。西区我还捏着两个眼线，但二十五日夜里事了，您得送我上南行的快车。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_3"
+    },
+    {
+      "node_id": "V03_S35_C2_B_3",
+      "type": "dialogue",
+      "text": "「成交。窗户朝暗巷，给您备了两盏干净的灯。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_4"
+    },
+    {
+      "node_id": "V03_S35_C2_B_4",
+      "type": "thought",
+      "text": "艾琳合拢手笼时，银戒碰着木桌角发出了一声轻响。樟脑味厚重的阁楼留得住人，却未必压得住她那股歌剧院里的晚香玉味儿。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N31"
+    },
+    {
+      "node_id": "V03_S35_C2_C_1",
+      "type": "dialogue",
+      "text": "「外围认帽针，也认披肩的暗扣。不如把您帽上的这枚黑羽别针，换我包里的绯色披肩暗扣。二十五日的夜里，谁先被咬住了，谁就替对方引开半条街。拿各自的真底牌互押，谁也别赖账。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_2"
+    },
+    {
+      "node_id": "V03_S35_C2_C_2",
+      "type": "dialogue",
+      "text": "「拿衣裳互相顶缸？这法子合了我的胃口。别针扣在左帽檐，下巴抬高两分，保准晃花了暗哨的眼。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_3"
+    },
+    {
+      "node_id": "V03_S35_C2_C_3",
+      "type": "dialogue",
+      "text": "「暗扣收好。只是您的身段和晚香玉香水太招眼，别针别歪了也容易穿帮，走夜路把披肩裹紧些。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_4"
+    },
+    {
+      "node_id": "V03_S35_C2_C_4",
+      "type": "thought",
+      "text": "黑羽别针凉冰冰地躺在了我的掌心里，羽梗的边缘磨得光滑。那枚暗扣被她收进了手笼时，袖口擦过暗红滤纸的脆响轻得叫人心头发紧。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S35_N31"
+    },
+    {
+      "node_id": "V03_S35_N31",
+      "type": "action",
+      "text": "煤气灯芯又矮了一截，酒红丝绒帘落下了薄灰。我重新垂下了黑丝绒面纱别稳帽针，拉平了黑羊皮长手套的腕口；艾琳将萨里回邮的信封与暗红滤纸收进了手笼深处，拢紧了斗篷。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S35_N32"
+    },
+    {
+      "node_id": "V03_S35_N32",
+      "type": "dialogue",
+      "text": "「门廊的那只茶托还是干的呢。您走侧门的楼梯，我走台口的廊道，别前后脚撞一起。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N33"
+    },
+    {
+      "node_id": "V03_S35_N33",
+      "type": "dialogue",
+      "text": "「成。二十五日的夜里见。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N34"
+    },
+    {
+      "node_id": "V03_S35_N34",
+      "type": "dialogue",
+      "text": "「慢走。台阶的灯暗，留神那位先生的耳目。」",
+      "speaker_label": "char_irene",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S35_N35"
+    },
+    {
+      "node_id": "V03_S35_N35",
+      "type": "narration",
+      "text": "八点二十五分，包厢的侧门咔哒一声轻合了。酒红丝绒帘晃了一晃，帘缝里那只干爽的细瓷茶托仍旧空着。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S35_C1",
+      "prompt": "关税停兑函压在酒红丝绒帘脚下，迈克罗夫特隔帘等着平账。我该如何接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S35_C1_A",
+          "text": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_hand_clean_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_A_1",
+          "label": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。",
+          "source_text": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。"
+        },
+        {
+          "choice_id": "V03_S35_C1_B",
+          "text": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_barter_irene_passage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_B_1",
+          "label": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。",
+          "source_text": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。"
+        },
+        {
+          "choice_id": "V03_S35_C1_C",
+          "text": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_threaten_customs_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_C_1",
+          "label": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。",
+          "source_text": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。"
+        }
+      ],
+      "choice_group": "V03_S35_C1"
+    },
+    {
+      "node_id": "V03_S35_C2",
+      "prompt": "艾琳把萨里回邮和空心银戒推到灯光下，距离三月二十五日只剩九天。我要怎么和她敲定暗契：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S35_C2_A",
+          "text": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_seal_dover_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_A_1",
+          "label": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。",
+          "source_text": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。"
+        },
+        {
+          "choice_id": "V03_S35_C2_B",
+          "text": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_keep_irene_in_london",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_B_1",
+          "label": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。",
+          "source_text": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。"
+        },
+        {
+          "choice_id": "V03_S35_C2_C",
+          "text": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_swap_mask_identity",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_C_1",
+          "label": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。",
+          "source_text": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。"
+        }
+      ],
+      "choice_group": "V03_S35_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S35_N01",
+      "type": "narration",
+      "next_node_id": "V03_S35_N02",
+      "text": "一八八二年三月十六日，星期四，晚七点半。皇家歌剧院日场散场后正值闭馆彩排歇场，二楼西侧暗包厢的酒红丝绒帘半掩着。煤气壁灯拧到了半芯，细碎的浮灰在暗光里慢慢地往下落。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S35_N02",
+      "type": "action",
+      "next_node_id": "V03_S35_N03",
+      "text": "我反手扣上了门闩，把黑丝绒面纱帽的细别针略微松开了点，半透明的面纱向上撩了一折。暗赤铜的发梢仍妥帖地收在发网与帽檐底下，右腕那道酸蚀的旧疤也藏严在黑羊皮长手套里。小圆茶几上摆着三只细瓷茶托，一只归艾琳，一只空着等我，第三只却偏偏塞在了酒红丝绒帘缝的里侧。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S35_N03",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N04",
+      "text": "「门带严实点。楼下乐池刚收了谱架，歇场的脚夫耳朵尖着呢。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N05",
+      "text": "「我这不是关了嘛。您假离境躲进了伦敦暗处，反倒挑包厢见我？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N06",
+      "text": "「维也纳的空戏箱早就叫万斯押往多佛，晃开了外头的灰呢眼线。倒是您托人带的暗红滤纸备好了吗。先别催，瞧瞧帘缝那只多出来的茶托。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N06",
+      "type": "thought",
+      "next_node_id": "V03_S35_N07",
+      "text": "那只茶托底下一点水渍也没有，瓷盖却擦得锃亮。上周在帕尔迈尔的后廊我见过同样的摆法，外侧的门廊里早就坐着第三位了。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_N07",
+      "type": "action",
+      "next_node_id": "V03_S35_N08",
+      "text": "酒红丝绒帘外轻轻地响了一声瓷盖碰沿。戴着灰呢手套的手探过帘底，平稳地推入了半张方正的公文纸，火漆印角压着海关与财政的双栏戳，偏偏右下角那栏「码头主官复核」空着没落签字。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S35_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N09",
+      "text": "「打扰二位了。外侧门廊的风凉，正好配这张停兑函。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N10",
+      "text": "「阁下好兴致。这是冻谁的账呀？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N11",
+      "text": "「一起算，省了纸墨。三月八日白厅并完了双栏赤字，南华克码头少了七桶大宗氯仿，南岸一百五十七号泊位与 S-9 的旧批号也对不上。明日正午停兑函一落，多佛关口与东区的药材汇票一并卡死。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N12",
+      "text": "「福尔摩斯先生真会挑日子。偏赶在我收到了萨里回邮的当口？」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N13",
+      "text": "「乡下的裁缝不在账上。借戏箱转寄的通道在。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N14",
+      "text": "「多佛一旦封关，积压的可不止戏箱，七条商船的滞港费总得内阁先垫着。您坐门廊喝冷茶，总该留了条缝吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N14",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1",
+      "text": "「留了。怀表走完一格，给个能平账的说法。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1",
+      "type": "choice",
+      "prompt": "关税停兑函压在酒红丝绒帘脚下，迈克罗夫特隔帘等着平账。我该如何接这一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S35_C1_A",
+          "text": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_hand_clean_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_A_1",
+          "label": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。",
+          "source_text": "递出整理好的干净誊本，把萨里邮戳与药材汇票摘清，换二十四小时停兑缓冲。"
+        },
+        {
+          "choice_id": "V03_S35_C1_B",
+          "text": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_barter_irene_passage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_B_1",
+          "label": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。",
+          "source_text": "明码议价，用加密银版底片与南岸一百五十七号汇兑戳的核对线索换白厅替艾琳留离境暗戳。"
+        },
+        {
+          "choice_id": "V03_S35_C1_C",
+          "text": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c1_threaten_customs_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C1_C_1",
+          "label": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。",
+          "source_text": "暗敲边鼓，点破东区药行税单、审计函与电报延误留底漏去舰队街的风险，逼他先收手。"
+        }
+      ],
+      "choice_group": "V03_S35_C1"
+    },
+    {
+      "node_id": "V03_S35_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_2",
+      "text": "「我备好了一页干净的誊本。南岸一百五十七号的旧批号和东区药房的汇票逐笔拆开，萨里那头只挂一笔普通的衬布尾款。至于南华克七桶的去向栏，容我明晚再填。缓二十四小时，白厅也省得背滞港的骂名。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_3",
+      "text": "「字迹倒规矩，偏偏空了最值钱的一栏。也罢，二十四小时我签了。明晚若还空着，停兑函照发。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_A_4",
+      "text": "「算盘打得脆。先替我捂住了多佛的口子，这情我领了。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_A_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N19",
+      "text": "灰呢手套将誊本压在了公文角上，指节连一点折痕都没多压。那栏空白处留下的墨迹很快就干了，可我总觉得它像根细线，正攥在帘外那双手里。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_2",
+      "text": "「既然论交易，我就说了实话。我手里那枚加密的银版底片对上了南岸一百五十七号的汇兑戳，连 S-9 泊位的旧转运单也能核出缺口。您撤了停兑函，替艾德勒小姐留一张合法的离境暗戳。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_3",
+      "text": "「拿南岸的汇兑戳换一位名伶出关？倒不亏本。暗红滤纸验完的抄件递过来，离境期卡死在三月二十五日前。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_B_4",
+      "text": "「够我收起了旧乐谱。多谢阁下通融，也谢凯恩小姐肯押这张底片。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_B_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N19",
+      "text": "迈克罗夫特收下抄件时没发出一声纸响。门廊外的煤气壁灯正巧闪了一下，把帘角那道黑影拉长了半截，一直拖到了我的裙边。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_2",
+      "text": "「阁下何必逼急了我。东区的药行税单、上月苏格兰场那份四十八小时的特别审计函，还有德文郡人为延误的电报留底，凑在一块儿若漏去了舰队街，您猜明日早报头版卖多少钱？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_3",
+      "text": "「舰队街的版面归内务部管，算不上筹码。不过这函确实缺了码头主官的复核签字。暂缓三日，若三日后多出了必要损耗之外的变故，白厅自然按规矩清场。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C1_C_4",
+      "text": "「哟，您比上回胆子还肥了。少喝两口冷茶吧，省得嗓子发紧。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C1_C_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N19",
+      "text": "公文右下角那行空白的签字栏在灯下格外扎眼。他压根没被吓住，只是懒得在戏院包厢里多耗笔墨，留下的三天倒像套在了颈上的软绳。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_N19",
+      "type": "action",
+      "next_node_id": "V03_S35_N20",
+      "text": "帘外的灰呢手套把停兑函抽回了一半，金壳怀表轻轻地一合。迈克罗夫特没掀起丝绒帘，只把那只干爽的细瓷茶托留在了原处。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S35_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N21",
+      "text": "「只剩九天了。三月二十五日之前，账要平。走廊外有两位先生，说话留神隔墙。晚安。」",
+      "speaker_label": "char_mycroft",
+      "speaker_id": "char_mycroft",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N21",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N22",
+      "text": "「阁下慢走。台阶暗，当心脚下。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N23",
+      "text": "「鞋跟落在了地毯上一点声也没有，真讨人嫌。来吧，清静了，说说底片和回邮。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N23",
+      "type": "action",
+      "next_node_id": "V03_S35_N24",
+      "text": "艾琳从天鹅绒的手笼里抽出了一只磨毛的厚牛皮信封，拇指按住了袖口里的空心银戒，将封口那枚印着萨里郡邮戳的回执推到了煤气灯下，顺手又摊开了小片暗红滤纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S35_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N25",
+      "text": "「三月十四日的萨里回邮，说乡下的人已经挪进了新宅。只是这邮戳的边角蹭花了一块，像是经过了两手转寄，我心里还悬着半截。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N26",
+      "text": "「难怪您还留着暗红滤纸。南岸一百五十七号那枚加密的银版底片我一直贴身藏着，没露半点风。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N26",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2",
+      "text": "「底片在您的手心，才不至于白费了我演的那出多佛假离境。可眼下南华克的七桶氯仿闹大了，南岸一百五十七号盯着咱们的眼线只多不少。我得给您压点真本钱，也给自己留条后路，谁也不许先卖了对方。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2",
+      "type": "choice",
+      "prompt": "艾琳把萨里回邮和空心银戒推到灯光下，距离三月二十五日只剩九天。我要怎么和她敲定暗契：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S35_C2_A",
+          "text": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_seal_dover_exit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_A_1",
+          "label": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。",
+          "source_text": "替她封妥多佛撤离通道，呼应白教堂煤灰门缝暗号，换西区车夫钥匙与欧陆转寄暗箱。"
+        },
+        {
+          "choice_id": "V03_S35_C2_B",
+          "text": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_keep_irene_in_london",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_B_1",
+          "label": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。",
+          "source_text": "留艾琳继续在伦敦暗处暂避到三月二十五日，拿东区阁楼庇护换她在西区替我盯人。"
+        },
+        {
+          "choice_id": "V03_S35_C2_C",
+          "text": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s35_c2_swap_mask_identity",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S35_C2_C_1",
+          "label": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。",
+          "source_text": "互换黑羽别针与绯色披肩暗扣，约好终局之夜轮流替对方引开外围盯梢。"
+        }
+      ],
+      "choice_group": "V03_S35_C2"
+    },
+    {
+      "node_id": "V03_S35_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_2",
+      "text": "「既然假戏做足了，真走的时候别再惊动了港务。真要启程前，我往歌剧院的东侧门缝塞一撮白教堂的煤灰，您就知道多佛的暗栈可以登船。帕尔迈尔两位车夫的口令和加莱转寄箱的钥匙，先留给我互押。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_3",
+      "text": "「干脆。钥匙和口令都在这张折纸里了。伦敦这边要是撑不住，加莱的箱子里替您留着干爽的雨衣。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_A_4",
+      "text": "「用不上才好。登船前把旧礼帽丢车厢里。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_A_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N31",
+      "text": "铜钥匙压进了掌心时还带着艾琳手笼里的麝香暖意，折纸的边缘毛糙，刮得手套指缝发痒。东侧门缝那撮煤灰若真撒出去了，多佛的雾气也该散了。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_2",
+      "text": "「现在顶着停兑的风声走多佛，太显眼了。不如继续留在白教堂药房后头的阁楼暂避到二十五日，我替您放两封萨里的假回执引视线。这九天，西区后台谁往包厢递话，您替我听着；底片仍归我保管，谁先露馅谁担责。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_3",
+      "text": "「躲药房的阁楼闻九天樟脑味？行吧，总比喂海关犬强。西区我还捏着两个眼线，但二十五日夜里事了，您得送我上南行的快车。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_B_4",
+      "text": "「成交。窗户朝暗巷，给您备了两盏干净的灯。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_B_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N31",
+      "text": "艾琳合拢手笼时，银戒碰着木桌角发出了一声轻响。樟脑味厚重的阁楼留得住人，却未必压得住她那股歌剧院里的晚香玉味儿。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_2",
+      "text": "「外围认帽针，也认披肩的暗扣。不如把您帽上的这枚黑羽别针，换我包里的绯色披肩暗扣。二十五日的夜里，谁先被咬住了，谁就替对方引开半条街。拿各自的真底牌互押，谁也别赖账。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_3",
+      "text": "「拿衣裳互相顶缸？这法子合了我的胃口。别针扣在左帽檐，下巴抬高两分，保准晃花了暗哨的眼。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_C2_C_4",
+      "text": "「暗扣收好。只是您的身段和晚香玉香水太招眼，别针别歪了也容易穿帮，走夜路把披肩裹紧些。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_C2_C_4",
+      "type": "thought",
+      "next_node_id": "V03_S35_N31",
+      "text": "黑羽别针凉冰冰地躺在了我的掌心里，羽梗的边缘磨得光滑。那枚暗扣被她收进了手笼时，袖口擦过暗红滤纸的脆响轻得叫人心头发紧。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S35_N31",
+      "type": "action",
+      "next_node_id": "V03_S35_N32",
+      "text": "煤气灯芯又矮了一截，酒红丝绒帘落下了薄灰。我重新垂下了黑丝绒面纱别稳帽针，拉平了黑羊皮长手套的腕口；艾琳将萨里回邮的信封与暗红滤纸收进了手笼深处，拢紧了斗篷。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S35_N32",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N33",
+      "text": "「门廊的那只茶托还是干的呢。您走侧门的楼梯，我走台口的廊道，别前后脚撞一起。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N33",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N34",
+      "text": "「成。二十五日的夜里见。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N34",
+      "type": "dialogue",
+      "next_node_id": "V03_S35_N35",
+      "text": "「慢走。台阶的灯暗，留神那位先生的耳目。」",
+      "speaker_label": "char_irene",
+      "speaker_id": "char_irene",
+      "speaker": "char_irene",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S35_N35",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "八点二十五分，包厢的侧门咔哒一声轻合了。酒红丝绒帘晃了一晃，帘缝里那只干爽的细瓷茶托仍旧空着。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}
