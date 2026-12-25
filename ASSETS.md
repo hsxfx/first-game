@@ -94,6 +94,12 @@ Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack au
 | [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Whitechapel and 221B hearth surrounds |
 | [Column Square Big](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Scotland Yard gate piers |
 
+Kenney Particle Pack flames are CC0 1.0 (`assets/licenses/kenney-CC0.txt`). The pack author is Kenney Vleugels (Kenney.nl). Source: [Particle Pack](https://kenney.nl/assets/particle-pack). The vendored files are the transparent `flame_01` through `flame_04` sprites.
+
+| Asset | Author | Used for |
+| --- | --- | --- |
+| [Particle Pack flame sprites](https://kenney.nl/assets/particle-pack) | Kenney Vleugels | 221B parlor hearth fire |
+
 Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), author Microsoft, license MIT.
 
 | Character | Rocketbox avatar |
@@ -107,7 +113,7 @@ Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/m
 
 ## Not used
 
-- No Kenney, KayKit, or MakeHuman meshes are vendored in this pass.
+- No Kenney, KayKit, or MakeHuman meshes are vendored in this pass. The 221B hearth uses Kenney Particle Pack flame sprites, listed above.
 - No majo-no-tabitabi fan models.
 - No official Sherlock Holmes assets.
 - No script 2D portraits converted into 3D models. Martha's placeholder is original mannequin geometry, not the portrait file.

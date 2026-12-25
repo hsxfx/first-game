@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
 QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+KENNEY_FLAMES = ROOT / "assets" / "third_party" / "kenney" / "particle_pack"
 # Native sizes of the exported dressing meshes, in metres, Y-up.
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
@@ -1071,6 +1072,80 @@ def add_fire_log(scene: Scene, name: str, radius: float, length: float, position
         add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
 
 
+def add_flame_card(scene: Scene, name: str, width: float, height: float, position, yaw: float, material: int, extras) -> None:
+    """Upright flame sprite. The card base sits on position and faces local +Z."""
+    hw = width / 2.0
+    positions = [-hw, 0.0, 0.0, hw, 0.0, 0.0, hw, height, 0.0, -hw, height, 0.0]
+    normals = [0.0, 0.0, 1.0] * 4
+    uvs = [0.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0, 1.0]
+    indices = [0, 1, 2, 0, 2, 3]
+    positions, normals = transform(positions, normals, position, yaw)
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def png_rgba(path: Path) -> tuple[bytes, int, int]:
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        text=True,
+    ).strip()
+    width, height = (int(part) for part in probe.split(","))
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgba", "-"])
+    return raw, width, height
+
+
+def encode_png_rgba(width: int, height: int, rgba: bytes) -> bytes:
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    raw = b"".join(b"\x00" + rgba[y * width * 4 : (y + 1) * width * 4] for y in range(height))
+    return b"".join(
+        [
+            b"\x89PNG\r\n\x1a\n",
+            chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0)),
+            chunk(b"IDAT", zlib.compress(raw, 9)),
+            chunk(b"IEND", b""),
+        ]
+    )
+
+
+def tint_kenney_flame(path: Path) -> bytes:
+    """Keep the Kenney flame shape and alpha, and color the gray sprite as fire."""
+    raw, width, height = png_rgba(path)
+    tinted = bytearray(len(raw))
+    for i in range(0, len(raw), 4):
+        lum = max(raw[i], raw[i + 1], raw[i + 2]) / 255.0
+        # Hotter cores go yellow. The soft edge stays orange.
+        tinted[i] = min(255, int(255 * min(1.0, lum * 1.35)))
+        tinted[i + 1] = min(255, int(168 * lum + 70 * lum * lum))
+        tinted[i + 2] = min(255, int(28 * lum))
+        tinted[i + 3] = min(255, int(raw[i + 3] * 1.45))
+    return encode_png_rgba(width, height, bytes(tinted))
+
+
+def parlor_flame_materials(scene: Scene) -> list[int]:
+    materials = []
+    for flame in ("flame_01", "flame_02", "flame_03", "flame_04"):
+        texture = scene.texture_bytes(
+            f"kenney-flame-{flame}",
+            flame,
+            tint_kenney_flame(KENNEY_FLAMES / f"{flame}.png"),
+            "image/png",
+        )
+        material = scene.material_pbr(
+            flame,
+            (1.0, 1.0, 1.0),
+            texture=texture,
+            roughness=1.0,
+            emissive=(1.0, 0.55, 0.12),
+            emissive_texture=texture,
+            double_sided=True,
+        )
+        # The Kenney flame PNGs carry a transparent background.
+        scene.materials[material]["alphaMode"] = "BLEND"
+        materials.append(material)
+    return materials
+
+
 def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
     extras = {"part": "fireplace", "dressed_trim": True}
     cx, cz = center
@@ -1123,6 +1198,44 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             log_yaw,
             pitch,
         )
+    if name == "parlor_hearth":
+        # The ember boxes read as flat orange bars through the grate.
+        flames = parlor_flame_materials(scene)
+        cards = (
+            (-0.28, 0.00, 0.30, 0.50, 0),
+            (-0.14, 0.02, 0.28, 0.46, 1),
+            (0.00, -0.01, 0.32, 0.54, 2),
+            (0.14, 0.02, 0.28, 0.44, 3),
+            (0.28, 0.00, 0.30, 0.48, 0),
+            (-0.20, 0.03, 0.24, 0.38, 2),
+            (0.18, 0.03, 0.24, 0.36, 1),
+        )
+        # Sit just behind the grate bars and in front of the logs, so the flames read through the opening.
+        flame_z = front - 0.07
+        flame_base = bed_y + 0.04
+        for i, (dx, dz, card_w, card_h, flame) in enumerate(cards):
+            add_flame_card(
+                scene,
+                f"{name}_flame_{i}",
+                card_w,
+                card_h,
+                (cx + dx, flame_base, flame_z + dz),
+                yaw,
+                flames[flame],
+                extras,
+            )
+            # A crossed card keeps the flame readable when the hearth is seen off-axis.
+            add_flame_card(
+                scene,
+                f"{name}_flame_{i}_cross",
+                card_w * 0.82,
+                card_h,
+                (cx + dx, flame_base, flame_z + dz),
+                yaw + 90.0,
+                flames[flame],
+                extras,
+            )
+        return
     # Small ember lumps sit under the logs, behind the grate, not as a front bar.
     chunks = (
         (-0.12, 0.010, -0.01, 0.055, 0.022, 0.040),
