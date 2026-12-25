@@ -1426,8 +1426,19 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         "lamp_glass",
         (0.96, 0.74, 0.38),
         roughness=0.22,
-        emissive=(0.92, 0.58, 0.20),
+        emissive=(0.72, 0.44, 0.16),
         double_sided=True,
+    )
+    # The layout back wall stops at the dado, so the plaster above it is open to the dark background.
+    add_baker_piece(
+        scene,
+        "wall_parlor_back_upper",
+        "box",
+        (7.2, 2.16, 0.16),
+        (0.0, 5.02, -10.3),
+        0,
+        mats["plaster"],
+        {"part": "wall", "dressed_trim": True, "module_id": "wall_parlor_back"},
     )
     # Doorway lanterns sit on the facade, clear of the open leaf and the steps.
     add_wall_lantern(
@@ -1436,7 +1447,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (-0.92, 2.12, 2.60),
         0,
         mats,
-        baker_light_extras("light_floor_street", "window", 5.5, 7.0),
+        baker_light_extras("light_floor_street", "window", 1.7, 6.0),
     )
     add_wall_lantern(
         scene,
@@ -1444,7 +1455,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (0.92, 2.12, 2.60),
         0,
         mats,
-        baker_light_extras("light_floor_street_far", "window", 5.5, 7.0),
+        baker_light_extras("light_floor_street_far", "window", 1.7, 6.0),
     )
     # Hall sconces light the passage walls at standing height.
     add_wall_lantern(
@@ -1453,7 +1464,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (-1.90, 2.12, -0.35),
         90,
         mats,
-        baker_light_extras("light_floor_hall", "window", 5.2, 7.0),
+        baker_light_extras("light_floor_hall", "window", 1.55, 6.0),
     )
     add_wall_lantern(
         scene,
@@ -1461,7 +1472,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (1.90, 2.12, 0.55),
         -90,
         mats,
-        baker_light_extras("light_hall_east", "window", 4.6, 6.5),
+        baker_light_extras("light_hall_east", "window", 1.45, 5.5),
     )
     # Landing lantern faces the stair head, below the parlor door lintel.
     add_wall_lantern(
@@ -1470,16 +1481,16 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (-1.15, 4.18, -4.28),
         180,
         mats,
-        baker_light_extras("light_landing", "window", 12.0, 7.0),
+        baker_light_extras("light_landing", "window", 1.9, 6.5),
     )
-    # Upper-wall sconces keep the parlor plaster from falling into a dark grid.
+    # Upper-wall sconces light the parlor plaster without washing the nearby faces.
     add_wall_lantern(
         scene,
         "light_parlor_west",
         (-3.50, 5.22, -7.2),
         90,
         mats,
-        baker_light_extras("light_parlor_west", "window", 14.0, 8.0),
+        baker_light_extras("light_parlor_west", "window", 2.1, 7.0),
     )
     add_wall_lantern(
         scene,
@@ -1487,7 +1498,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (3.50, 5.22, -7.0),
         -90,
         mats,
-        baker_light_extras("light_parlor_east", "window", 14.0, 8.0),
+        baker_light_extras("light_parlor_east", "window", 2.1, 7.0),
     )
     add_wall_lantern(
         scene,
@@ -1495,7 +1506,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (3.50, 5.22, -9.3),
         -90,
         mats,
-        baker_light_extras("light_parlor_east_back", "window", 12.0, 7.0),
+        baker_light_extras("light_parlor_east_back", "window", 1.9, 6.5),
     )
     add_wall_lantern(
         scene,
@@ -1503,7 +1514,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         (-3.50, 5.18, -8.8),
         90,
         mats,
-        baker_light_extras("light_parlor_west_hearth", "window", 12.0, 7.0),
+        baker_light_extras("light_parlor_west_hearth", "window", 1.9, 6.5),
     )
     add_ceiling_lamp(
         scene,
@@ -1512,7 +1523,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         0.0,
         -7.2,
         mats,
-        baker_light_extras("light_ceiling_parlor", "ceiling", 26.0, 11.0),
+        baker_light_extras("light_ceiling_parlor", "ceiling", 4.6, 10.0),
     )
     # Bookcase lamp replaces the pale cube that sat above the shelf.
     append_gltf(
@@ -1526,7 +1537,7 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
     scene.add_empty(
         "light_bookcase",
         (2.52, 4.42, -6.42),
-        baker_light_extras("prop_gas_lamp_parlor", "window", 10.0, 6.0),
+        baker_light_extras("prop_gas_lamp_parlor", "window", 1.7, 5.5),
     )
 
 
