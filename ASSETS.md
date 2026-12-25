@@ -58,12 +58,12 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | Asset | Author | Used for |
 | --- | --- | --- |
 | [Red Brick 03](https://polyhaven.com/a/red_brick_03) | Rob Tuytel | Brick walls |
-| [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls |
-| [Oak Wood Planks](https://polyhaven.com/a/oak_wood_planks) | Dimitrios Savva | Wood trim, doors, and frames |
+| [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls. The 221B parlor walls use a seam-softened sample of the same maps. |
+| [Oak Wood Planks](https://polyhaven.com/a/oak_wood_planks) | Dimitrios Savva | Wood trim, doors, frames, the 221B tea table, and the 221B wall table |
 | [Dark Wooden Planks](https://polyhaven.com/a/dark_wooden_planks) | Amal Kumar | Wood floors |
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |
 | [Metal Plate](https://polyhaven.com/a/metal_plate) | Rob Tuytel | Iron and lamps |
-| [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props |
+| [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props, the 221B sofa, and the 221B armchair back and seat |
 | [Painted Wooden Table](https://polyhaven.com/a/painted_wooden_table) | Kirill Sannikov | Shop counter and Yard duty desk |
 | [Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | James Ray Cock | Hearth chair and duty chair |
 | [Wooden Stool 01](https://polyhaven.com/a/wooden_stool_01) | Kuutti Siitonen | Whitechapel stool |
@@ -71,10 +71,10 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Vintage Oil Lamp](https://polyhaven.com/a/vintage_oil_lamp) | Monsta3D | Counter and parlor lamps |
 | [Wine Bottles 01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | Counter bottles |
 | [Book Encyclopedia Set 01](https://polyhaven.com/a/book_encyclopedia_set_01) | John Malcolm | Ledgers and tea-table books |
-| [Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | Kirill Sannikov | 221B armchair |
-| [Sofa 01](https://polyhaven.com/a/Sofa_01) | Kirill Sannikov | 221B sofa |
-| [Coffee Table 01](https://polyhaven.com/a/CoffeeTable_01) | Fernando Quinn | 221B tea table |
-| [School Desk 01](https://polyhaven.com/a/SchoolDesk_01) | Ethan Place | 221B desk |
+| [Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | Kirill Sannikov | 221B armchair mesh, with the back and seat dressed in leather |
+| [Sofa 01](https://polyhaven.com/a/Sofa_01) | Kirill Sannikov | 221B sofa mesh, dressed with leather |
+| [Coffee Table 01](https://polyhaven.com/a/CoffeeTable_01) | Fernando Quinn | 221B tea-table mesh, dressed with oak |
+| [School Desk 01](https://polyhaven.com/a/SchoolDesk_01) | Ethan Place | 221B wall-table mesh, dressed with oak |
 | [Mantel Clock 01](https://polyhaven.com/a/mantel_clock_01) | Yann Kervran, Rico Cilliers | 221B mantel |
 | [Street Lamp 01](https://polyhaven.com/a/street_lamp_01) | Josh Dean | Scotland Yard lamp |
 | [Chemistry Set](https://polyhaven.com/a/chemistry_set) | Jiří Ptáček | Whitechapel counter |
@@ -94,6 +94,12 @@ Quaternius files are CC0 1.0 (`assets/licenses/quaternius-CC0.txt`). The pack au
 | [Fireplace](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Whitechapel and 221B hearth surrounds |
 | [Column Square Big](https://quaternius.com/packs/ultimatehomeinterior.html) | Quaternius | Scotland Yard gate piers |
 
+Kenney Particle Pack flames are CC0 1.0 (`assets/licenses/kenney-CC0.txt`). The pack author is Kenney Vleugels (Kenney.nl). Source: [Particle Pack](https://kenney.nl/assets/particle-pack). The vendored files are the transparent `flame_01` through `flame_06` sprites.
+
+| Asset | Author | Used for |
+| --- | --- | --- |
+| [Particle Pack flame sprites](https://kenney.nl/assets/particle-pack) | Kenney Vleugels | 221B parlor hearth fire |
+
 Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox), author Microsoft, license MIT.
 
 | Character | Rocketbox avatar |
@@ -107,7 +113,7 @@ Microsoft Rocketbox source: [microsoft/Microsoft-Rocketbox](https://github.com/m
 
 ## Not used
 
-- No Kenney, KayKit, or MakeHuman meshes are vendored in this pass.
+- No Kenney, KayKit, or MakeHuman meshes are vendored in this pass. The 221B hearth uses Kenney Particle Pack flame sprites, listed above.
 - No majo-no-tabitabi fan models.
 - No official Sherlock Holmes assets.
 - No script 2D portraits converted into 3D models. Martha's placeholder is original mannequin geometry, not the portrait file.

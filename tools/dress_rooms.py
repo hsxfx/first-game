@@ -11,13 +11,16 @@ import json
 import math
 import os
 import struct
+import subprocess
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
 QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+KENNEY_FLAMES = ROOT / "assets" / "third_party" / "kenney" / "particle_pack"
 # Native sizes of the exported dressing meshes, in metres, Y-up.
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
@@ -70,6 +73,7 @@ HIDE = {
         "tea_table",
         "prop_teapot",
         "vials_delivered",
+        "newspaper_pile",
         "fireplace",
         "fire",
         "mantel",
@@ -170,9 +174,24 @@ PLACEMENTS = {
         {"model": "CoffeeTable_01", "name": "parlor_tea_table", "pos": (-0.20, 2.90, -8.45), "yaw": 0, "scale": (0.72, 0.92, 0.72)},
         {"model": "SchoolDesk_01", "name": "parlor_desk", "pos": (2.45, 2.90, -7.85), "yaw": 90, "scale": (1.15, 0.86, 1)},
         {"model": "wooden_bookshelf_worn", "name": "parlor_shelf", "pos": (2.85, 2.90, -6.35), "yaw": -90, "scale": (1, 1, 1)},
-        {"books": (1, 4, 8, 13, 16), "name": "tea_books", "pos": (-0.34, 3.36, -8.42), "yaw": 198, "gap": 0.008, "lean": 6, "scale": 1.18},
-        {"books": (2, 7, 11, 15, 19), "name": "parlor_shelf_books", "pos": (2.58, 3.62, -6.52), "yaw": -90, "gap": 0.007, "lean": -5, "scale": 1.08},
-        {"books": (18,), "name": "tea_flat_book", "pos": (0.02, 3.36, -8.58), "yaw": 80, "gap": 0.0, "lean": 0, "scale": 1.0, "flat": True},
+        # Covers face the standing approach from the north side of the tea table.
+        {"books": (0, 6, 12), "name": "tea_books", "pos": (-0.48, 3.383, -8.58), "yaw": -90, "gap": 0.028, "lean": 0, "scale": 1.05},
+        {"books": (4,), "name": "tea_book_apart", "pos": (-0.22, 3.383, -8.46), "yaw": -72, "gap": 0.0, "lean": 10, "scale": 1.0},
+        {"books": (9,), "name": "tea_flat_book", "pos": (0.02, 3.383, -8.40), "yaw": 18, "gap": 0.0, "lean": 0, "scale": 1.12, "flat": True, "cover_up": True},
+        {"books": (16,), "name": "tea_flat_book_upper", "pos": (0.04, 3.424, -8.42), "yaw": -8, "gap": 0.0, "lean": 0, "scale": 1.02, "flat": True, "cover_up": True},
+        # Floor volumes replace the newspaper-pile cube in front of the tea table.
+        {"books": (2, 7, 11, 15, 19), "name": "floor_books_stand", "pos": (1.16, 2.90, -8.16), "yaw": 12, "gap": 0.01, "lean": 8, "scale": 1.08},
+        {"books": (5,), "name": "floor_books_flat", "pos": (1.46, 2.90, -8.02), "yaw": -18, "gap": 0.0, "lean": 0, "scale": 1.12, "flat": True, "cover_up": True},
+        {"books": (13,), "name": "floor_books_flat_upper", "pos": (1.47, 2.934, -8.01), "yaw": 6, "gap": 0.0, "lean": 0, "scale": 1.04, "flat": True, "cover_up": True},
+        # Spines face the parlor. Rows fill each shelf and leave the two shelf lamps clear.
+        {"books": (1, 3, 5, 8, 10, 13, 15, 18, 2, 7, 11, 14, 17, 19, 0, 4, 6, 9, 12, 16, 1, 5, 8, 11, 14, 18, 3, 7, 10, 15, 19, 2, 6), "name": "parlor_shelf_books_low", "pos": (2.62, 3.012, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
+        {"books": (2, 5, 8, 11, 14, 17, 0, 3, 6, 9, 12, 15, 18, 1, 4, 7, 10, 13, 16, 19, 2, 6, 9, 13, 17, 0, 4, 8, 12, 16, 1, 5, 9), "name": "parlor_shelf_books_mid", "pos": (2.62, 3.297, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
+        {"books": (3, 7, 11, 15, 19, 1, 5, 9, 13), "name": "parlor_shelf_books_lamp_s", "pos": (2.62, 3.577, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.96},
+        {"books": (6, 10, 14, 18, 2, 7, 11, 15, 19, 0, 4, 8, 12, 16, 3, 7), "name": "parlor_shelf_books_lamp_n", "pos": (2.62, 3.577, -6.34), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.96},
+        {"books": (4, 8, 12, 16, 0, 5, 9, 13, 17, 1, 6, 10, 14, 18, 2, 7, 11, 15, 19, 3, 8, 12, 16, 0, 5, 9, 13, 17, 1, 6, 10, 14), "name": "parlor_shelf_books_upper", "pos": (2.62, 3.866, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.98},
+        {"books": (5, 9, 13, 17, 1, 6, 10, 14, 18), "name": "parlor_shelf_books_lamp2_s", "pos": (2.62, 4.181, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.0},
+        {"books": (18, 2, 7, 11, 15, 19, 3, 8, 12, 16, 0, 4, 9, 13, 17, 1), "name": "parlor_shelf_books_lamp2_n", "pos": (2.62, 4.181, -6.32), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.0},
+        {"books": (6, 10, 14, 18, 2, 7, 11, 15, 19, 0, 3, 8, 12, 16, 1, 4, 9, 13, 17, 5, 10, 14, 18, 2, 7, 11, 15, 19, 0, 4, 8, 12), "name": "parlor_shelf_books_top", "pos": (2.62, 4.569, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.02},
         {"model": "mantel_clock_01", "name": "mantel_clock", "pos": (-2.30, 4.52, -9.85), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "vintage_oil_lamp", "name": "parlor_lamp", "pos": (2.55, 3.55, -6.5), "yaw": 0, "scale": (0.7, 0.7, 0.7)},
         {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
@@ -232,16 +251,20 @@ class Scene:
         if key in self.texture_index:
             return self.texture_index[key]
         data = path.read_bytes()
-        digest = data
-        if digest in self.image_index:
-            self.texture_index[key] = self.image_index[digest]
+        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+        return self.texture_bytes(key, path.stem, data, mime)
+
+    def texture_bytes(self, key: str, name: str, data: bytes, mime: str) -> int:
+        if key in self.texture_index:
+            return self.texture_index[key]
+        if data in self.image_index:
+            self.texture_index[key] = self.image_index[data]
             return self.texture_index[key]
         view = self.add_bytes(data)
-        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
-        self.images.append({"mimeType": mime, "bufferView": view, "name": path.stem})
+        self.images.append({"mimeType": mime, "bufferView": view, "name": name})
         self.textures.append({"sampler": 0, "source": len(self.images) - 1})
         self.texture_index[key] = len(self.textures) - 1
-        self.image_index[digest] = self.texture_index[key]
+        self.image_index[data] = self.texture_index[key]
         return self.texture_index[key]
 
     def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
@@ -421,6 +444,60 @@ def material_key(module: dict) -> str:
     return "plaster"
 
 
+def log_end_grain_png(size: int = 256) -> bytes:
+    """Cut-log face with growth rings, radial grain, and a bark rim."""
+    rgba = bytearray(size * size * 4)
+    cx = cy = (size - 1) * 0.5
+    radius = size * 0.49
+    for y in range(size):
+        for x in range(size):
+            dx = x - cx
+            dy = y - cy
+            dist = math.hypot(dx, dy)
+            angle = math.atan2(dy, dx)
+            wobble = 1.6 * math.sin(angle * 3.0) + 0.7 * math.sin(angle * 7.0 + 0.8)
+            ring = dist + wobble
+            band = 0.5 + 0.5 * math.sin(ring * 0.42)
+            fine = 0.5 + 0.5 * math.sin(ring * 1.15 + 0.4)
+            grain = 0.5 + 0.5 * math.sin(angle * 22.0 + dist * 0.08)
+            crack = abs(math.sin(angle * 2.0 + 0.3))
+            if dist > radius:
+                rgb = (42, 28, 16)
+            elif dist > radius * 0.90:
+                shade = 0.72 + 0.18 * grain
+                rgb = (int(78 * shade), int(52 * shade), int(30 * shade))
+            else:
+                tone = 0.62 + 0.22 * band + 0.10 * fine + 0.08 * grain
+                if crack > 0.985 and dist > radius * 0.18:
+                    tone *= 0.72
+                rgb = (
+                    min(255, int(168 * tone + 28)),
+                    min(255, int(118 * tone + 16)),
+                    min(255, int(68 * tone + 8)),
+                )
+            i = (y * size + x) * 4
+            rgba[i : i + 4] = bytes((rgb[0], rgb[1], rgb[2], 255))
+    return encode_png_rgba(size, size, bytes(rgba))
+
+
+def wrought_iron_png(size: int = 128) -> bytes:
+    """Hammered charcoal iron. No texel is black, so an unlit face cannot drop to luminance 0."""
+    rgba = bytearray(size * size * 4)
+    for y in range(size):
+        for x in range(size):
+            hammer = 0.5 + 0.5 * math.sin(x * 0.37 + y * 0.11) * math.sin(y * 0.29 - x * 0.07)
+            pit = 0.5 + 0.5 * math.sin(x * 1.7 + 0.4) * math.sin(y * 1.9)
+            tone = 0.78 + 0.16 * hammer + 0.06 * pit
+            rgb = (
+                min(255, int(92 * tone + 28)),
+                min(255, int(90 * tone + 26)),
+                min(255, int(86 * tone + 24)),
+            )
+            i = (y * size + x) * 4
+            rgba[i : i + 4] = bytes((rgb[0], rgb[1], rgb[2], 255))
+    return encode_png_rgba(size, size, bytes(rgba))
+
+
 def build_materials(scene: Scene) -> dict[str, int]:
     def maps(folder):
         base = TEX / folder
@@ -447,10 +524,30 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["stone_brick"] = scene.material_pbr("stone_brick", (1, 1, 1), texture=stone_brick[0], normal=stone_brick[1], rough_tex=stone_brick[2], roughness=1, double_sided=True)
     mats["ashlar_joint"] = scene.material_pbr("ashlar_joint", (0.28, 0.25, 0.21), roughness=0.98, double_sided=True)
     mats["marble"] = scene.material_pbr("marble", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, double_sided=True)
+    # The lintel soffit faces down and drops to near black. A little emissive keeps the same pale stone readable from the hearth camera.
+    mats["lintel_soffit"] = scene.material_pbr("lintel_soffit", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, emissive=(0.46, 0.38, 0.26), emissive_texture=marble[0], double_sided=True)
+    mats["lintel_soffit_joint"] = scene.material_pbr("lintel_soffit_joint", (0.28, 0.25, 0.21), roughness=0.98, emissive=(0.07, 0.06, 0.045), double_sided=True)
+    # Lintel face joints sit in a deep recess and drop near black. This mortar is tuned to the jamb joint tone.
+    mats["lintel_joint"] = scene.material_pbr("lintel_joint", (0.12, 0.095, 0.065), roughness=0.96, emissive=(0.022, 0.017, 0.011), double_sided=True)
+    mats["lintel_course_joint"] = scene.material_pbr("lintel_course_joint", (0.095, 0.078, 0.055), roughness=0.96, emissive=(0.020, 0.016, 0.010), double_sided=True)
     mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
     mats["log"] = scene.material_pbr("log", (1.20, 1.08, 0.92), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.92, emissive=(0.38, 0.24, 0.12), emissive_texture=bark[0], double_sided=True)
-    mats["log_end"] = scene.material_pbr("log_end", (1.15, 1.02, 0.82), texture=wood[0], normal=wood[1], roughness=0.78, emissive=(0.22, 0.14, 0.07), emissive_texture=wood[0], double_sided=True)
+    # Cut ends were a flat oak disk. Rings and radial grain make them read as wood from the hearth camera.
+    log_end_tex = scene.texture_bytes("parlor-log-end-grain", "log_end_grain", log_end_grain_png(), "image/png")
+    mats["log_end"] = scene.material_pbr("log_end", (1, 1, 1), texture=log_end_tex, roughness=0.82, emissive=(0.18, 0.12, 0.06), emissive_texture=log_end_tex, double_sided=True)
     mats["firebrick"] = scene.material_pbr("firebrick", (0.86, 0.70, 0.58), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.16, 0.08, 0.04), emissive_texture=brick[0], double_sided=True)
+    # The dentil-shelf underside faces down and reads as a near-black strip. Lift the same brick without washing it to white.
+    mats["shelf_underside"] = scene.material_pbr(
+        "shelf_underside",
+        (0.92, 0.74, 0.60),
+        texture=brick[0],
+        normal=brick[1],
+        rough_tex=brick[2],
+        roughness=1,
+        emissive=(0.42, 0.26, 0.14),
+        emissive_texture=brick[0],
+        double_sided=True,
+    )
     mats["mortar"] = scene.material_pbr("mortar", (0.33, 0.30, 0.26), roughness=0.96, double_sided=True)
     mats["panel"] = scene.material_pbr("panel", (0.55, 0.40, 0.26), texture=wood[0], normal=wood[1], roughness=0.72, double_sided=True)
     mats["coal"] = scene.material_pbr("coal", (0.22, 0.14, 0.10), roughness=0.92, emissive=(0.06, 0.02, 0.008), double_sided=True)
@@ -458,6 +555,18 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["soot"] = scene.material_pbr("soot", (0.16, 0.12, 0.10), roughness=0.95, double_sided=True)
     mats["brass"] = scene.material_pbr("brass", (0.72, 0.55, 0.22), metallic=0.7, roughness=0.35, double_sided=True)
     mats["metal"] = scene.material_pbr("metal", (0.55, 0.55, 0.57), texture=metal[0], normal=metal[1], metallic=0.35, roughness=0.48, double_sided=True)
+    # Parlor grate bars used the dark diamond plate and dropped to unlit black.
+    iron_tex = scene.texture_bytes("parlor-wrought-iron", "wrought_iron", wrought_iron_png(), "image/png")
+    mats["parlor_iron"] = scene.material_pbr(
+        "parlor_iron",
+        (1, 1, 1),
+        texture=iron_tex,
+        metallic=0.08,
+        roughness=0.46,
+        emissive=(0.11, 0.11, 0.12),
+        emissive_texture=iron_tex,
+        double_sided=True,
+    )
     mats["lamp"] = scene.material_pbr("lamp", (0.85, 0.72, 0.42), texture=metal[0], normal=metal[1], metallic=0.2, roughness=0.4, emissive=(0.55, 0.38, 0.12), double_sided=True)
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
@@ -568,9 +677,185 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     scene.nodes.append(holder)
 
 
+def dress_prop_material(scene: Scene, holder_name: str, material: int) -> None:
+    """Cover a placed prop with a room material so the mesh reads as that finish."""
+    holder = next(node for node in scene.nodes if node.get("name") == holder_name)
+    stack = list(holder.get("children") or [])
+    while stack:
+        node = scene.nodes[stack.pop()]
+        stack.extend(node.get("children") or [])
+        if "mesh" not in node:
+            continue
+        for prim in scene.meshes[node["mesh"]]["primitives"]:
+            prim["material"] = material
+            prim["attributes"].pop("COLOR_0", None)
+            prim["attributes"].pop("COLOR_1", None)
+
+
+def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
+    """Cover a placed prop with the room oak so its top and legs read as wood."""
+    dress_prop_material(scene, holder_name, wood_material)
+
+
+def accessor_bytes(scene: Scene, index: int) -> bytes:
+    acc = scene.accessors[index]
+    view = scene.views[acc["bufferView"]]
+    start = view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+    width = {"SCALAR": 1, "VEC2": 2, "VEC3": 3}[acc["type"]]
+    size = {5123: 2, 5125: 4, 5126: 4}[acc["componentType"]]
+    return bytes(scene.bin[start : start + acc["count"] * width * size])
+
+
+def dress_armchair_upholstery(scene: Scene, holder_name: str, fabric_material: int) -> None:
+    """Cover the armchair back and seat with leather, and leave the wood frame."""
+    diffuse, width, height = decode_rgb(MODELS / "ArmChair_01" / "textures" / "Armchair_01_diff_1k.jpg")
+
+    def fabric_at(u: float, v: float) -> bool:
+        x = min(width - 1, max(0, int((u % 1.0) * (width - 1))))
+        y = min(height - 1, max(0, int((v % 1.0) * (height - 1))))
+        i = (y * width + x) * 3
+        r, g, b = diffuse[i], diffuse[i + 1], diffuse[i + 2]
+        luma = (r + g + b) / 3
+        sat = max(r, g, b) - min(r, g, b)
+        return luma >= 125 and sat <= 55
+
+    holder = next(node for node in scene.nodes if node.get("name") == holder_name)
+    stack = list(holder.get("children") or [])
+    while stack:
+        node = scene.nodes[stack.pop()]
+        stack.extend(node.get("children") or [])
+        if "mesh" not in node:
+            continue
+        mesh = scene.meshes[node["mesh"]]
+        dressed = []
+        for prim in mesh["primitives"]:
+            uv_raw = accessor_bytes(scene, prim["attributes"]["TEXCOORD_0"])
+            pos_raw = accessor_bytes(scene, prim["attributes"]["POSITION"])
+            nrm_raw = accessor_bytes(scene, prim["attributes"]["NORMAL"])
+            uvs = struct.unpack(f"<{len(uv_raw) // 4}f", uv_raw)
+            positions = struct.unpack(f"<{len(pos_raw) // 4}f", pos_raw)
+            normals = struct.unpack(f"<{len(nrm_raw) // 4}f", nrm_raw)
+            idx_acc = scene.accessors[prim["indices"]]
+            idx_raw = accessor_bytes(scene, prim["indices"])
+            if idx_acc["componentType"] == 5123:
+                indices = struct.unpack(f"<{len(idx_raw) // 2}H", idx_raw)
+            else:
+                indices = struct.unpack(f"<{len(idx_raw) // 4}I", idx_raw)
+            fabric_idx = []
+            wood_idx = []
+            for t in range(0, len(indices), 3):
+                tri = indices[t : t + 3]
+                votes = 0
+                for vi in tri:
+                    if fabric_at(uvs[vi * 2], uvs[vi * 2 + 1]):
+                        votes += 1
+                cu = sum(uvs[vi * 2] for vi in tri) / 3
+                cv = sum(uvs[vi * 2 + 1] for vi in tri) / 3
+                target = fabric_idx if votes >= 2 or (votes == 1 and fabric_at(cu, cv)) else wood_idx
+                target.extend(tri)
+            if not fabric_idx or not wood_idx:
+                raise RuntimeError(f"{holder_name} upholstery split found {len(fabric_idx)} fabric and {len(wood_idx)} wood indices")
+            # Leather grain follows the chair surface. The source UVs are an atlas layout.
+            leather_uvs = []
+            tile = 0.42
+            for i in range(0, len(positions), 3):
+                x, y, z = positions[i], positions[i + 1], positions[i + 2]
+                nx, ny, nz = normals[i], normals[i + 1], normals[i + 2]
+                if abs(ny) >= abs(nx) and abs(ny) >= abs(nz):
+                    u, v = x / tile, z / tile
+                elif abs(nx) >= abs(nz):
+                    u, v = z / tile, y / tile
+                else:
+                    u, v = x / tile, y / tile
+                leather_uvs.extend((u, v))
+            uv_view = scene.add_bytes(struct.pack(f"<{len(leather_uvs)}f", *leather_uvs), 34962)
+            fabric_uv = scene.add_accessor(uv_view, 5126, len(leather_uvs) // 2, "VEC2")
+            fabric_view = scene.add_bytes(struct.pack(f"<{len(fabric_idx)}I", *fabric_idx), 34963)
+            wood_view = scene.add_bytes(struct.pack(f"<{len(wood_idx)}I", *wood_idx), 34963)
+            fabric_attrs = dict(prim["attributes"])
+            fabric_attrs["TEXCOORD_0"] = fabric_uv
+            dressed.append(
+                {
+                    "attributes": fabric_attrs,
+                    "indices": scene.add_accessor(fabric_view, 5125, len(fabric_idx), "SCALAR"),
+                    "material": fabric_material,
+                }
+            )
+            dressed.append(
+                {
+                    "attributes": dict(prim["attributes"]),
+                    "indices": scene.add_accessor(wood_view, 5125, len(wood_idx), "SCALAR"),
+                    "material": prim["material"],
+                }
+            )
+        mesh["primitives"] = dressed
+
+
 def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
     arrays = box_arrays(*size, tile=1.2)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def chamfered_box_arrays(sx, sy, sz, chamfer=0.004, tile=1.2):
+    """Box with the long edges cut back, so a bar or post shows a lit iron edge."""
+    hx, hy, hz = sx / 2.0, sy / 2.0, sz / 2.0
+    cut = min(chamfer, hx * 0.38, hz * 0.38, hy * 0.38)
+    ring = (
+        (-hx + cut, hz),
+        (hx - cut, hz),
+        (hx, hz - cut),
+        (hx, -hz + cut),
+        (hx - cut, -hz),
+        (-hx + cut, -hz),
+        (-hx, -hz + cut),
+        (-hx, hz - cut),
+    )
+    positions, normals, uvs, indices = [], [], [], []
+
+    def add_quad(corners, normal, span_u, span_v):
+        base = len(positions) // 3
+        face_uv = ((0.0, 0.0), (span_u / tile, 0.0), (span_u / tile, span_v / tile), (0.0, span_v / tile))
+        for corner, tex in zip(corners, face_uv):
+            positions.extend(corner)
+            normals.extend(normal)
+            uvs.extend(tex)
+        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+
+    for i, (x0, z0) in enumerate(ring):
+        x1, z1 = ring[(i + 1) % len(ring)]
+        dx, dz = x1 - x0, z1 - z0
+        length = math.hypot(dx, dz) or 1.0
+        normal = (-dz / length, 0.0, dx / length)
+        add_quad(
+            ((x0, -hy, z0), (x1, -hy, z1), (x1, hy, z1), (x0, hy, z0)),
+            normal,
+            length,
+            sy,
+        )
+    top = [(x, hy, z) for x, z in ring]
+    bottom = [(x, -hy, z) for x, z in ring]
+    # Caps are fans from the first corner so the octagon stays closed.
+    for cap, normal, sign in ((top, (0.0, 1.0, 0.0), 1.0), (bottom, (0.0, -1.0, 0.0), -1.0)):
+        origin = len(positions) // 3
+        positions.extend(cap[0])
+        normals.extend(normal)
+        uvs.extend((0.5, 0.5))
+        for x, y, z in cap[1:]:
+            positions.extend((x, y, z))
+            normals.extend(normal)
+            uvs.extend((0.5 + x / max(sx, 1e-4), 0.5 + z / max(sz, 1e-4)))
+        for i in range(1, len(cap) - 1):
+            if sign > 0:
+                indices.extend((origin, origin + i, origin + i + 1))
+            else:
+                indices.extend((origin, origin + i + 1, origin + i))
+    return positions, normals, uvs, indices
+
+
+def add_chamfered_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, chamfer=0.004) -> None:
+    arrays = chamfered_box_arrays(*size, chamfer=chamfer)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
 
@@ -935,11 +1220,379 @@ def add_fire_log(scene: Scene, name: str, radius: float, length: float, position
         add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
 
 
+def parlor_log_side_arrays(radius: float, length: float, segments: int = 20, tile: float = 0.42):
+    """Smooth bark cylinder. Grain runs along the log, and the silhouette stays round."""
+    positions, normals, uvs, indices = [], [], [], []
+    hy = length / 2.0
+    v_max = length / tile
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        corners = (
+            (math.cos(a0) * radius, -hy, math.sin(a0) * radius, math.cos(a0), 0.0, math.sin(a0), i / segments, 0.0),
+            (math.cos(a1) * radius, -hy, math.sin(a1) * radius, math.cos(a1), 0.0, math.sin(a1), (i + 1) / segments, 0.0),
+            (math.cos(a1) * radius, hy, math.sin(a1) * radius, math.cos(a1), 0.0, math.sin(a1), (i + 1) / segments, v_max),
+            (math.cos(a0) * radius, hy, math.sin(a0) * radius, math.cos(a0), 0.0, math.sin(a0), i / segments, v_max),
+        )
+        base = len(positions) // 3
+        for x, y, z, nx, ny, nz, u, v in corners:
+            positions.extend((x, y, z))
+            normals.extend((nx, ny, nz))
+            uvs.extend((u, v))
+        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    return positions, normals, uvs, indices
+
+
+def parlor_log_cap_arrays(radius: float, length: float, segments: int = 20):
+    """Cut faces on both ends, mapped so the growth rings read from the hearth camera."""
+    positions, normals, uvs, indices = [], [], [], []
+    hy = length / 2.0
+    for sign, ny in ((-1.0, -1.0), (1.0, 1.0)):
+        center = len(positions) // 3
+        positions.extend((0.0, sign * hy, 0.0))
+        normals.extend((0.0, ny, 0.0))
+        uvs.extend((0.5, 0.5))
+        ring = []
+        for i in range(segments):
+            angle = (i / segments) * math.tau
+            ring.append(len(positions) // 3)
+            positions.extend((math.cos(angle) * radius, sign * hy, math.sin(angle) * radius))
+            normals.extend((0.0, ny, 0.0))
+            uvs.extend((0.5 + 0.48 * math.cos(angle), 0.5 + 0.48 * math.sin(angle)))
+        for i in range(segments):
+            a = ring[i]
+            b = ring[(i + 1) % segments]
+            if sign > 0:
+                indices.extend((center, a, b))
+            else:
+                indices.extend((center, b, a))
+    return positions, normals, uvs, indices
+
+
+def add_parlor_fire_log(scene: Scene, name: str, radius: float, length: float, position, bark: int, wood: int, extras, yaw: float, pitch: float) -> None:
+    side = parlor_log_side_arrays(radius, length)
+    side_pos, side_n = transform(side[0], side[1], position, yaw, pitch)
+    scene.add_mesh(name, side_pos, side_n, side[2], side[3], bark, extras)
+    cap = parlor_log_cap_arrays(radius * 0.98, length)
+    cap_pos, cap_n = transform(cap[0], cap[1], position, yaw, pitch)
+    scene.add_mesh(f"{name}_end", cap_pos, cap_n, cap[2], cap[3], wood, extras)
+
+
+def add_flame_card(scene: Scene, name: str, width: float, height: float, position, yaw: float, material: int, extras, flip: bool = False) -> None:
+    """Upright flame sprite. The card base sits on position and faces local +Z."""
+    hw = width / 2.0
+    positions = [-hw, 0.0, 0.0, hw, 0.0, 0.0, hw, height, 0.0, -hw, height, 0.0]
+    normals = [0.0, 0.0, 1.0] * 4
+    # glTF v=0 is the top of the image, so the flame base samples the bottom row.
+    uvs = [1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0] if flip else [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+    indices = [0, 1, 2, 0, 2, 3]
+    positions, normals = transform(positions, normals, position, yaw)
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def png_rgba(path: Path) -> tuple[bytes, int, int]:
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        text=True,
+    ).strip()
+    width, height = (int(part) for part in probe.split(","))
+    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgba", "-"])
+    return raw, width, height
+
+
+def encode_png_rgba(width: int, height: int, rgba: bytes) -> bytes:
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    raw = b"".join(b"\x00" + rgba[y * width * 4 : (y + 1) * width * 4] for y in range(height))
+    return b"".join(
+        [
+            b"\x89PNG\r\n\x1a\n",
+            chunk(b"IHDR", struct.pack(">IIBBBBB", width, height, 8, 6, 0, 0, 0)),
+            chunk(b"IDAT", zlib.compress(raw, 9)),
+            chunk(b"IEND", b""),
+        ]
+    )
+
+
+def tint_kenney_flame(path: Path) -> bytes:
+    """Crop the Kenney sprite to the flame and color it as a bright, opaque tongue."""
+    raw, width, height = png_rgba(path)
+    # Keep the main tongue. A few Kenney sprites include a detached spark.
+    seen = bytearray(width * height)
+    best = []
+    for y in range(height):
+        for x in range(width):
+            start = y * width + x
+            if seen[start] or raw[start * 4 + 3] <= 16:
+                continue
+            stack = [(x, y)]
+            seen[start] = 1
+            cells = []
+            while stack:
+                cx0, cy0 = stack.pop()
+                cells.append((cx0, cy0))
+                for nx, ny in ((cx0 - 1, cy0), (cx0 + 1, cy0), (cx0, cy0 - 1), (cx0, cy0 + 1)):
+                    if nx < 0 or ny < 0 or nx >= width or ny >= height:
+                        continue
+                    idx = ny * width + nx
+                    if seen[idx] or raw[idx * 4 + 3] <= 16:
+                        continue
+                    seen[idx] = 1
+                    stack.append((nx, ny))
+            if len(cells) > len(best):
+                best = cells
+    if not best:
+        raise RuntimeError(f"empty flame sprite {path}")
+    keep = bytearray(width * height)
+    for x, y in best:
+        for ny in range(max(0, y - 2), min(height, y + 3)):
+            row = ny * width
+            for nx in range(max(0, x - 2), min(width, x + 3)):
+                keep[row + nx] = 1
+    xs = [cell[0] for cell in best]
+    ys = [cell[1] for cell in best]
+    margin = 6
+    x0 = max(0, min(xs) - margin)
+    y0 = max(0, min(ys) - margin)
+    x1 = min(width - 1, max(xs) + margin)
+    y1 = min(height - 1, max(ys) + margin)
+    crop_w = x1 - x0 + 1
+    crop_h = y1 - y0 + 1
+    tinted = bytearray(crop_w * crop_h * 4)
+    for y in range(crop_h):
+        for x in range(crop_w):
+            src = ((y0 + y) * width + (x0 + x)) * 4
+            dst = (y * crop_w + x) * 4
+            if not keep[(y0 + y) * width + (x0 + x)]:
+                continue
+            lum = max(raw[src], raw[src + 1], raw[src + 2]) / 255.0
+            alpha = raw[src + 3] / 255.0
+            if alpha < 0.04:
+                continue
+            # Opaque orange body, with a yellow-white core. The fringe stays soft.
+            body = min(1.0, alpha ** 0.42)
+            core = lum ** 1.35
+            tinted[dst] = 255
+            tinted[dst + 1] = min(255, int(46 + 200 * core))
+            tinted[dst + 2] = min(255, int(2 + 170 * core * core))
+            tinted[dst + 3] = min(255, int(255 * body))
+    return encode_png_rgba(crop_w, crop_h, bytes(tinted))
+
+
+def parlor_flame_materials(scene: Scene) -> list[int]:
+    materials = []
+    for flame in ("flame_01", "flame_02", "flame_03", "flame_04", "flame_05", "flame_06"):
+        texture = scene.texture_bytes(
+            f"kenney-flame-{flame}",
+            flame,
+            tint_kenney_flame(KENNEY_FLAMES / f"{flame}.png"),
+            "image/png",
+        )
+        material = scene.material_pbr(
+            flame,
+            (0.22, 0.08, 0.02),
+            texture=texture,
+            roughness=1.0,
+            emissive=(1.20, 0.50, 0.06),
+            emissive_texture=texture,
+            double_sided=True,
+        )
+        # The cropped Kenney sprites keep a soft edge, but the flame body stays opaque.
+        scene.materials[material]["alphaMode"] = "BLEND"
+        materials.append(material)
+    return materials
+
+
+def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: float, floor_y: float, scale: float, yaw: float) -> None:
+    """Cover the pale parlor surround with coursed stone. The firebox stays untouched."""
+    extras = {"part": "fireplace", "dressed_trim": True}
+    stone, joint = mats["marble"], mats["ashlar_joint"]
+    gap = 0.012
+    proud = 0.008
+
+    def world(nx, ny, nz):
+        return (cx + nx * scale, floor_y + ny * scale, cz + nz * scale)
+
+    def panel(tag, origin, axis_u, axis_v, u0, u1, v0, v1, block, proud_dir=1.0, gap=gap, proud=proud, stone=stone, joint=joint):
+        # Joint bed, then running-bond blocks proud of the marble face.
+        u_mid = (u0 + u1) / 2.0
+        v_mid = (v0 + v1) / 2.0
+        span_u = u1 - u0
+        span_v = v1 - v0
+        bed = [0.0, 0.0, 0.0]
+        bed[axis_u] = span_u
+        bed[axis_v] = span_v
+        bed_axis = 3 - axis_u - axis_v
+        bed[bed_axis] = 0.006
+        bed_pos = list(origin)
+        bed_pos[axis_u] += u_mid
+        bed_pos[axis_v] += v_mid
+        bed_pos[bed_axis] += proud_dir * proud * 0.45
+        add_box(scene, f"{name}_{tag}_joints", tuple(bed), tuple(bed_pos), yaw, joint, extras)
+        course = 0
+        v = v0
+        while v < v1 - 0.01:
+            v_next = min(v1, v + block[1])
+            height = v_next - v - gap
+            if height < 0.02:
+                break
+            shift = 0.0 if course % 2 == 0 else block[0] * 0.5
+            u = u0 - shift
+            piece = 0
+            while u < u1 - 0.008:
+                u_a = max(u0, u)
+                u_b = min(u1, u + block[0])
+                width = u_b - u_a - gap
+                if width >= 0.025:
+                    size = [0.0, 0.0, 0.0]
+                    size[axis_u] = width
+                    size[axis_v] = height
+                    size[bed_axis] = 0.012
+                    pos = list(origin)
+                    pos[axis_u] += (u_a + u_b) / 2.0
+                    pos[axis_v] += (v + v_next) / 2.0
+                    pos[bed_axis] += proud_dir * proud
+                    add_box(scene, f"{name}_{tag}_{course}_{piece}", tuple(size), tuple(pos), yaw, stone, extras)
+                    piece += 1
+                u += block[0]
+            v = v_next
+            course += 1
+
+    # Front jambs, lintel, and hearth sill. Native marble face sits at z = 0.16.
+    front = world(0.0, 0.0, 0.168)
+    jamb_in = 0.890 * scale
+    jamb_out = 1.145 * scale
+    outer = 1.58 * scale
+    sill_y0 = 0.50 * scale
+    sill_y1 = 0.722 * scale
+    lintel_y0 = 1.879 * scale
+    panel("jamb_l", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
+    panel("jamb_r", (cx + jamb_in, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
+    # Lintel face only. Two short courses keep the plaster wall and the lower lip, and the deeper joint reads from the hearth camera.
+    panel(
+        "lintel",
+        (cx - jamb_out, floor_y, front[2]),
+        0,
+        1,
+        0.0,
+        jamb_out * 2.0,
+        1.828 * scale,
+        1.958 * scale,
+        (0.070, 0.038),
+        gap=0.011,
+        proud=0.018,
+        joint=mats["lintel_joint"],
+    )
+    # The horizontal joint between the two lintel courses drops near black. Bring that mortar forward to the block faces.
+    course_joint_y = floor_y + 1.828 * scale + 0.0395
+    add_box(
+        scene,
+        f"{name}_lintel_course_joint",
+        (jamb_out * 2.0, 0.011, 0.003),
+        (cx, course_joint_y, front[2] + 0.022),
+        yaw,
+        mats["lintel_course_joint"],
+        extras,
+    )
+    # Soffit under the accepted lintel face. Sit it on the underside of that face and bring the lower edge forward.
+    soffit_y = floor_y + 1.828 * scale
+    panel(
+        "lintel_soffit",
+        (cx - jamb_in + 0.028, soffit_y, cz),
+        0,
+        2,
+        0.0,
+        jamb_in * 2.0 - 0.056,
+        0.150 * scale,
+        0.206 * scale,
+        (0.070, 0.056),
+        proud_dir=-1.0,
+        gap=0.010,
+        proud=0.003,
+        stone=mats["lintel_soffit"],
+        joint=mats["lintel_soffit_joint"],
+    )
+    # Lower edge of the soffit, flush under the lintel face and inside the jambs.
+    add_box(
+        scene,
+        f"{name}_lintel_soffit_edge",
+        (jamb_in * 2.0 - 0.056, 0.010, 0.010),
+        (cx, soffit_y + 0.001, front[2] + 0.018),
+        yaw,
+        mats["lintel_soffit"],
+        extras,
+    )
+    # The visible band under the dentil shelf is the down-facing throat brick, which reads near black.
+    # Cover only that band, in front of the deeper throat and behind the accepted soffit.
+    under_front = cz + 0.108 * scale
+    under_back = cz - 0.210 * scale
+    add_box(
+        scene,
+        f"{name}_shelf_underside",
+        (jamb_in * 2.0 - 0.12, 0.004, under_front - under_back),
+        (cx, floor_y + 1.824 * scale, (under_front + under_back) / 2.0),
+        yaw,
+        mats["shelf_underside"],
+        extras,
+    )
+    # Hearth shelf face and top lip. The shelf nose sits in front of the marble face at z = 0.16.
+    shelf_front = world(0.0, 0.0, 0.236)[2]
+    panel("sill", (cx - jamb_out, floor_y, shelf_front), 0, 1, 0.0, jamb_out * 2.0, 0.590 * scale, 0.792 * scale, (0.13, 0.058))
+    panel("shelf_lip", (cx - jamb_out, floor_y + 0.730 * scale, cz), 0, 2, 0.0, jamb_out * 2.0, 0.020 * scale, 0.262 * scale, (0.13, 0.045))
+
+    # Outer pilasters and the projecting plinth still read as plain marble slabs.
+    pier_front = world(0.0, 0.0, 0.256)[2]
+    panel("pier_l", (cx - outer, floor_y, pier_front), 0, 1, 0.0, outer - jamb_out + 0.01, 0.50 * scale, 2.10 * scale, (0.12, 0.11))
+    panel("pier_r", (cx + jamb_out - 0.01, floor_y, pier_front), 0, 1, 0.0, outer - jamb_out + 0.01, 0.50 * scale, 2.10 * scale, (0.12, 0.11))
+    plinth_front = world(0.0, 0.0, 0.414)[2]
+    panel("plinth", (cx - outer, floor_y, plinth_front), 0, 1, 0.0, outer * 2.0, 0.28 * scale, 0.52 * scale, (0.20, 0.10))
+    panel("base", (cx - outer, floor_y, plinth_front), 0, 1, 0.0, outer * 2.0, 0.0, 0.30 * scale, (0.22, 0.12))
+    # Horizontal shelf tops still read as plain marble lips in front of the firebox floor.
+    panel("shelf_top", (cx - 1.14 * scale, floor_y + 0.616 * scale, cz), 0, 2, 0.0, 2.28 * scale, 0.10 * scale, 0.230 * scale, (0.18, 0.08))
+    panel("step_top", (cx - outer, floor_y + 0.504 * scale, cz), 0, 2, 0.0, outer * 2.0, 0.22 * scale, 0.328 * scale, (0.18, 0.07))
+    panel("base_top", (cx - 1.63 * scale, floor_y + 0.298 * scale, cz), 0, 2, 0.0, 3.26 * scale, 0.30 * scale, 0.414 * scale, (0.20, 0.08))
+    for side, sign in (("l", -1.0), ("r", 1.0)):
+        panel(
+            f"outer_{side}",
+            (cx + sign * (outer + 0.004), floor_y, cz),
+            2,
+            1,
+            -0.20 * scale,
+            0.26 * scale,
+            0.30 * scale,
+            2.20 * scale,
+            (0.12, 0.11),
+            proud_dir=sign,
+        )
+
+    # Inner jamb reveals face the firebox. Keep them outside the brick lining.
+    reveal_z0 = -0.42 * scale
+    reveal_z1 = 0.175 * scale
+    for side, sign in (("l", -1.0), ("r", 1.0)):
+        face_x = cx + sign * (jamb_in - 0.002)
+        origin = (face_x, floor_y, cz)
+        panel(
+            f"reveal_{side}",
+            origin,
+            2,
+            1,
+            reveal_z0,
+            reveal_z1,
+            sill_y1,
+            lintel_y0,
+            (0.11, 0.105),
+            proud_dir=-sign,
+        )
+
+
 def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
     extras = {"part": "fireplace", "dressed_trim": True}
     cx, cz = center
     scale = width / FIREPLACE_NATIVE[0]
     append_gltf(scene, QUATERNIUS / "fireplace", name, (cx, floor_y, cz), yaw, (scale, scale, scale))
+    if name == "parlor_hearth":
+        add_parlor_surround(scene, mats, name, cx, cz, floor_y, scale, yaw)
     metal, coal, ember, soot = mats["metal"], mats["coal"], mats["ember"], mats["soot"]
     brick, ash, log, log_end = mats["firebrick"], mats["ash"], mats["log"], mats["log_end"]
     opening = FIREPLACE_OPENING
@@ -956,26 +1609,98 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
     add_box(scene, f"{name}_side_r", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx + half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, brick, extras)
     add_box(scene, f"{name}_floor", (half_w * 1.85, 0.025, depth * 0.85), (cx, y0 + 0.02, mid_z), yaw, brick, extras)
     add_box(scene, f"{name}_lintel_soot", (half_w * 1.70, 0.05, 0.02), (cx, y1 - 0.05, back + 0.05), yaw, soot, extras)
+    if name == "parlor_hearth":
+        # The marble ceiling sits above the dressing opening and reads as a black band.
+        # Close that throat with brick, stopping behind the stone lintel lip.
+        throat_y = floor_y + 1.879492 * scale
+        back_top = y1 - 0.02
+        rise = max(0.02, throat_y - back_top)
+        add_box(scene, f"{name}_throat_back", (half_w * 1.85, rise + 0.012, 0.03), (cx, back_top + rise / 2.0, back + 0.03), yaw, brick, extras)
+        add_box(scene, f"{name}_throat_side_l", (0.03, rise + 0.012, depth * 0.85), (cx - half_w * 0.92, back_top + rise / 2.0, mid_z), yaw, brick, extras)
+        add_box(scene, f"{name}_throat_side_r", (0.03, rise + 0.012, depth * 0.85), (cx + half_w * 0.92, back_top + rise / 2.0, mid_z), yaw, brick, extras)
+        soffit_h = 0.02
+        soffit_back = back + 0.015
+        soffit_front = cz + 0.145 * scale
+        add_box(
+            scene,
+            f"{name}_throat",
+            (half_w * 1.78, soffit_h, soffit_front - soffit_back),
+            (cx, throat_y - soffit_h / 2.0 - 0.003, (soffit_back + soffit_front) / 2.0),
+            yaw,
+            brick,
+            extras,
+        )
+        # The soot strip reads as a black band above the back brick. Cover it with brick.
+        face_h = (throat_y - soffit_h - 0.003) - (y1 - 0.08)
+        add_box(
+            scene,
+            f"{name}_throat_face",
+            (half_w * 1.74, face_h, 0.012),
+            (cx, (y1 - 0.08 + throat_y - soffit_h - 0.003) / 2.0, back + 0.068),
+            yaw,
+            brick,
+            extras,
+        )
     bed_y = y0 + 0.055
     add_box(scene, f"{name}_ash", (half_w * 1.45, 0.02, depth * 0.55), (cx, bed_y, mid_z), yaw, ash, extras)
     add_box(scene, f"{name}_coals", (half_w * 1.35, 0.04, depth * 0.48), (cx, bed_y + 0.02, mid_z + 0.01), yaw, coal, extras)
+    if name == "parlor_hearth":
+        # Ash, coal, and the thin firebox floor read as flat tan. Lay brick with courses that show.
+        def add_brick_floor(part, size, position):
+            arrays = box_arrays(*size, tile=0.22)
+            positions, normals = transform(arrays[0], arrays[1], position, yaw)
+            scene.add_mesh(part, positions, normals, arrays[2], arrays[3], brick, extras)
+
+        add_brick_floor(
+            f"{name}_hearth_floor",
+            (half_w * 1.72, 0.034, depth * 0.56),
+            (cx, bed_y + 0.026, mid_z),
+        )
+        # Front lip under the grate, kept below the grate and short of the stone surround.
+        lip_back = mid_z + depth * 0.27
+        lip_front = front - 0.012
+        add_brick_floor(
+            f"{name}_hearth_lip",
+            (half_w * 1.78, 0.006, lip_front - lip_back),
+            (cx, y0 + 0.033, (lip_back + lip_front) / 2.0),
+        )
     # Iron basket and andirons sit in front of the logs.
-    add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
-    for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
-        add_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, metal, extras)
-        add_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, metal, extras)
-    for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
-        add_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, metal, extras)
+    if name == "parlor_hearth":
+        # Flat boxes read as unlit black slabs. Chamfered wrought iron keeps a visible edge.
+        iron = mats["parlor_iron"]
+        add_chamfered_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, iron, extras, chamfer=0.003)
+        for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
+            add_chamfered_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, iron, extras, chamfer=0.005)
+            add_chamfered_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, iron, extras, chamfer=0.006)
+        for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
+            add_chamfered_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, iron, extras, chamfer=0.003)
+    else:
+        add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
+        for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
+            add_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, metal, extras)
+            add_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, metal, extras)
+        for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
+            add_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, metal, extras)
     # Thick bark logs with pale cut ends, stacked so they fill the opening.
     size = width / 1.42
     log_r = 0.050 * size
-    logs = (
-        (0.00, log_r * 1.20, -depth * 0.08, 90, 90, half_w * 1.72, 1.05),
-        (-0.02 * size, log_r * 2.45, depth * 0.06, 78, 88, half_w * 1.55, 0.96),
-        (0.03 * size, log_r * 3.55, -depth * 0.01, 100, 78, half_w * 1.32, 0.84),
-    )
+    if name == "parlor_hearth":
+        # Separate round billets, crossed so the cut ends and curved sides read from the room.
+        logs = (
+            (-0.07, log_r * 1.10, -depth * 0.14, 112, 90, half_w * 0.86, 1.04),
+            (0.03, log_r * 1.16, -depth * 0.18, 24, 90, half_w * 0.68, 1.00),
+            (0.07, log_r * 2.30, -depth * 0.12, 58, 90, half_w * 0.80, 0.96),
+            (-0.02, log_r * 3.05, -depth * 0.16, 96, 86, half_w * 0.78, 0.88),
+        )
+    else:
+        logs = (
+            (0.00, log_r * 1.20, -depth * 0.08, 90, 90, half_w * 1.72, 1.05),
+            (-0.02 * size, log_r * 2.45, depth * 0.06, 78, 88, half_w * 1.55, 0.96),
+            (0.03 * size, log_r * 3.55, -depth * 0.01, 100, 78, half_w * 1.32, 0.84),
+        )
     for i, (dx, lift, dz, log_yaw, pitch, length, radius_scale) in enumerate(logs):
-        add_fire_log(
+        place_log = add_parlor_fire_log if name == "parlor_hearth" else add_fire_log
+        place_log(
             scene,
             f"{name}_log_{i}",
             log_r * radius_scale,
@@ -987,6 +1712,52 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             log_yaw,
             pitch,
         )
+    if name == "parlor_hearth":
+        # Flame tongues rise from the top of the log pile, not as a sheet across the logs.
+        flames = parlor_flame_materials(scene)
+        def log_seat(x: float) -> tuple[float, float]:
+            crest = bed_y
+            face = mid_z
+            for dx, lift, dz, log_yaw, pitch, length, radius_scale in logs:
+                axis = log_axis(log_yaw, pitch)
+                radius = log_r * radius_scale
+                t = 0.0 if abs(axis[0]) < 1e-4 else (x - (cx + dx)) / axis[0]
+                t = max(-length / 2.0, min(length / 2.0, t))
+                axis_y = bed_y + 0.03 + lift + axis[1] * t
+                axis_z = mid_z + dz + axis[2] * t
+                top = axis_y + radius
+                if top > crest:
+                    crest = top
+                    face = axis_z + radius * 0.78
+            return crest, face
+
+        # dx, width, height, sprite, yaw offset, mirrored
+        # Each tongue sits on the local log crest and rises into the opening.
+        cards = (
+            (-0.20, 0.11, 0.28, 4, 7.0, False),
+            (-0.09, 0.12, 0.32, 5, -4.0, True),
+            (0.02, 0.12, 0.30, 4, 3.0, False),
+            (0.13, 0.11, 0.26, 5, -6.0, True),
+            (-0.01, 0.10, 0.22, 4, 9.0, True),
+            (0.21, 0.10, 0.24, 5, -8.0, False),
+        )
+        for i, (dx, card_w, card_h, flame, yaw_off, flip) in enumerate(cards):
+            crest, face = log_seat(cx + dx)
+            base = crest - 0.13
+            # Keep the pointed tips below the surround lintel.
+            card_h = min(card_h, max(0.12, 3.90 - base))
+            add_flame_card(
+                scene,
+                f"{name}_flame_{i}",
+                card_w,
+                card_h,
+                (cx + dx, base, min(front - 0.07, face + 0.02)),
+                yaw + yaw_off,
+                flames[flame],
+                extras,
+                flip,
+            )
+        return
     # Small ember lumps sit under the logs, behind the grate, not as a front bar.
     chunks = (
         (-0.12, 0.010, -0.01, 0.055, 0.022, 0.040),
@@ -1310,12 +2081,26 @@ def place_books(scene: Scene, item: dict) -> None:
         px = origin[0] + local_x * cy + (depth / 2.0) * sy
         pz = origin[2] - local_x * sy + (depth / 2.0) * cy
         if item.get("flat"):
-            # Lay the volume on its cover so the page block and boards read separately.
+            # Default lays the volume on its side. cover_up turns a board toward the ceiling.
+            if item.get("cover_up"):
+                half = yaw / 2
+                qz = (0.0, 0.0, 0.7071067811865476, 0.7071067811865476)
+                qy = (0.0, math.sin(half), 0.0, math.cos(half))
+                rotation = [
+                    qy[3] * qz[0] + qy[0] * qz[3] + qy[1] * qz[2] - qy[2] * qz[1],
+                    qy[3] * qz[1] - qy[0] * qz[2] + qy[1] * qz[3] + qy[2] * qz[0],
+                    qy[3] * qz[2] + qy[0] * qz[1] - qy[1] * qz[0] + qy[2] * qz[3],
+                    qy[3] * qz[3] - qy[0] * qz[0] - qy[1] * qz[1] - qy[2] * qz[2],
+                ]
+                lift = 0.02 * scale
+            else:
+                rotation = [0.7071067811865476, 0.0, 0.0, 0.7071067811865476]
+                lift = 0.02 * scale
             node = {
                 "name": f"{item['name']}_{n}",
                 "mesh": meshes[index],
-                "translation": [px, origin[1] + 0.02 * scale, pz],
-                "rotation": [0.7071067811865476, 0.0, 0.0, 0.7071067811865476],
+                "translation": [px, origin[1] + lift, pz],
+                "rotation": rotation,
                 "scale": [scale, scale, scale],
                 "extras": {"dressed_prop": True, "source_model": "book_encyclopedia_set_01"},
             }
@@ -1339,13 +2124,347 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+PARLOR_WALLS = {
+    "wall_parlor_west",
+    "wall_parlor_east",
+    "wall_parlor_back",
+    "wall_parlor_front_l",
+    "wall_parlor_front_r",
+}
+PARLOR_PLASTER_TILE = 2.4
+
+
+def decode_rgb(path: Path) -> tuple[bytes, int, int]:
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        text=True,
+    ).strip()
+    width, height = (int(part) for part in probe.split(","))
+    raw = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgb24", "pipe:1"]
+    )
+    if len(raw) != width * height * 3:
+        raise RuntimeError(f"could not decode {path}")
+    return raw, width, height
+
+
+def png_rgb(rgb: bytes, width: int, height: int) -> bytes:
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    rows = b"".join(b"\x00" + rgb[y * width * 3 : (y + 1) * width * 3] for y in range(height))
+    ihdr = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b"")
+
+
+def seam_columns(normal: bytes, width: int, height: int) -> list[bool]:
+    """Mark the panel joints in Plastered Wall 02. Those grooves read as hard seams."""
+    scores = []
+    step = 2
+    samples = len(range(0, height, step))
+    for x in range(width):
+        total = 0
+        for y in range(0, height, step):
+            total += abs(normal[(y * width + x) * 3] - 128)
+        scores.append(total / samples)
+    mean = sum(scores) / width
+    marked = [score > max(22.0, mean * 2.2) for score in scores]
+    cleaned = marked[:]
+    radius = 7
+    for x, flag in enumerate(marked):
+        if not flag:
+            continue
+        for col in range(max(0, x - radius), min(width, x + radius + 1)):
+            cleaned[col] = True
+    return cleaned
+
+
+def soften_seams(rgb: bytes, width: int, height: int, marked: list[bool]) -> bytes:
+    src = rgb
+    out = bytearray(rgb)
+    for y in range(height):
+        for x in range(width):
+            if not marked[x]:
+                continue
+            left = x
+            while left > 0 and marked[left]:
+                left -= 1
+            right = x
+            while right < width - 1 and marked[right]:
+                right += 1
+            if marked[left]:
+                left = right
+            if marked[right]:
+                right = left
+            span = max(1, right - left)
+            t = (x - left) / span
+            dst = (y * width + x) * 3
+            src_l = (y * width + left) * 3
+            src_r = (y * width + right) * 3
+            for k in range(3):
+                out[dst + k] = int(src[src_l + k] * (1 - t) + src[src_r + k] * t)
+    return bytes(out)
+
+
+def parlor_plaster_material(scene: Scene) -> int:
+    """Plastered Wall 02 with its panel joints softened, for the 221B parlor walls."""
+    folder = TEX / "plastered_wall_02"
+    diffuse, width, height = decode_rgb(folder / "diff.jpg")
+    normal, nor_w, nor_h = decode_rgb(folder / "nor.jpg")
+    if (nor_w, nor_h) != (width, height):
+        raise RuntimeError("plaster maps differ in size")
+    marked = seam_columns(normal, width, height)
+    diffuse = soften_seams(diffuse, width, height, marked)
+    normal = soften_seams(normal, width, height, marked)
+    diff_tex = scene.texture_bytes("parlor_plaster_diff", "parlor_plaster_diff", png_rgb(diffuse, width, height), "image/png")
+    nor_tex = scene.texture_bytes("parlor_plaster_nor", "parlor_plaster_nor", png_rgb(normal, width, height), "image/png")
+    return scene.material_pbr(
+        "parlor_plaster",
+        (0.92, 0.86, 0.76),
+        texture=diff_tex,
+        normal=nor_tex,
+        roughness=0.92,
+        double_sided=True,
+    )
+
+
+def world_wall_uvs(positions, normals, tile: float, origin) -> list[float]:
+    """Map a wall from world position so neighboring plaster pieces share one grain."""
+    ox, oy, oz = origin
+    uvs = []
+    for i in range(0, len(positions), 3):
+        x = positions[i] + ox
+        y = positions[i + 1] + oy
+        z = positions[i + 2] + oz
+        nx, ny, nz = normals[i], normals[i + 1], normals[i + 2]
+        if abs(nx) >= abs(ny) and abs(nx) >= abs(nz):
+            u, v = z / tile, y / tile
+        elif abs(nz) >= abs(ny):
+            u, v = x / tile, y / tile
+        else:
+            u, v = x / tile, z / tile
+        uvs.extend((u, v))
+    return uvs
+
+
+BAKER_LAMP_CUBES = {
+    "light_ceiling_parlor",
+    "light_floor_street",
+    "light_floor_street_far",
+    "light_floor_hall",
+    "prop_gas_lamp_parlor",
+}
+
+
+def add_baker_piece(scene: Scene, name: str, kind: str, size, pos, yaw: float, material: int, extras=None, tile=0.35, uvs=None) -> None:
+    if kind == "cylinder":
+        arrays = cylinder_arrays(size[0], size[1], segments=16)
+    else:
+        arrays = box_arrays(*size, tile=tile)
+    positions, normals = transform(arrays[0], arrays[1], pos, yaw)
+    scene.add_mesh(name, positions, normals, uvs if uvs is not None else arrays[2], arrays[3], material, extras)
+
+
+def baker_light_extras(module_id: str, kind: str, intensity: float, distance: float) -> dict:
+    return {
+        "module_id": module_id,
+        "editable": True,
+        "role": "blocking",
+        "part": "light",
+        "kind": "light",
+        "light_kind": kind,
+        "intensity": intensity,
+        "distance": distance,
+        "color": [1.0, 0.82, 0.48],
+    }
+
+
+def add_wall_lantern(scene: Scene, name: str, pos, yaw: float, mats: dict, extras: dict) -> None:
+    """Brass wall lantern about 0.42 m tall. Local +Z faces out from the wall."""
+    x, y, z = pos
+    rad = math.radians(yaw)
+    ox, oz = math.sin(rad), math.cos(rad)
+
+    def along(dist):
+        return (x + ox * dist, z + oz * dist)
+
+    add_baker_piece(scene, f"{name}_plate", "box", (0.14, 0.34, 0.025), (x, y, z), yaw, mats["brass"])
+    ax, az = along(0.08)
+    add_baker_piece(scene, f"{name}_arm", "box", (0.035, 0.035, 0.14), (ax, y + 0.10, az), yaw, mats["brass"])
+    gx, gz = along(0.18)
+    add_baker_piece(scene, f"{name}_hood", "cylinder", (0.11, 0.035), (gx, y + 0.20, gz), yaw, mats["brass"])
+    add_baker_piece(scene, f"{name}_cup", "cylinder", (0.09, 0.03), (gx, y - 0.16, gz), yaw, mats["brass"])
+    add_baker_piece(
+        scene,
+        name,
+        "cylinder",
+        (0.075, 0.30),
+        (gx, y + 0.02, gz),
+        yaw,
+        mats["lamp_glass"],
+        extras,
+    )
+    for i, (sx, sz) in enumerate(((-0.07, -0.07), (0.07, -0.07), (-0.07, 0.07), (0.07, 0.07))):
+        # Corner posts in lantern space, then rotated by yaw.
+        px = gx + sx * math.cos(rad) + sz * math.sin(rad)
+        pz = gz - sx * math.sin(rad) + sz * math.cos(rad)
+        add_baker_piece(scene, f"{name}_post_{i}", "box", (0.012, 0.30, 0.012), (px, y + 0.02, pz), yaw, mats["brass"])
+
+
+def add_ceiling_lamp(scene: Scene, name: str, ceiling_y: float, x: float, z: float, mats: dict, extras: dict) -> None:
+    add_baker_piece(scene, f"{name}_rose", "cylinder", (0.11, 0.03), (x, ceiling_y - 0.02, z), 0, mats["brass"])
+    add_baker_piece(scene, f"{name}_stem", "cylinder", (0.016, 0.36), (x, ceiling_y - 0.21, z), 0, mats["brass"])
+    add_baker_piece(scene, f"{name}_cap", "cylinder", (0.20, 0.04), (x, ceiling_y - 0.41, z), 0, mats["brass"])
+    add_baker_piece(
+        scene,
+        name,
+        "cylinder",
+        (0.18, 0.16),
+        (x, ceiling_y - 0.51, z),
+        0,
+        mats["lamp_glass"],
+        extras,
+    )
+    add_baker_piece(scene, f"{name}_rim", "cylinder", (0.21, 0.03), (x, ceiling_y - 0.60, z), 0, mats["brass"])
+
+
+def add_baker_lamps(scene: Scene, mats: dict) -> None:
+    """Replace the 221B lamp cubes with fixtures that carry the room lights."""
+    mats["lamp_glass"] = scene.material_pbr(
+        "lamp_glass",
+        (0.96, 0.74, 0.38),
+        roughness=0.22,
+        emissive=(0.72, 0.44, 0.16),
+        double_sided=True,
+    )
+    # The layout back wall stops at the dado, so the plaster above it is open to the dark background.
+    upper_size = (7.2, 2.16, 0.16)
+    upper_pos = (0.0, 5.02, -10.3)
+    upper_arrays = box_arrays(*upper_size, tile=PARLOR_PLASTER_TILE)
+    add_baker_piece(
+        scene,
+        "wall_parlor_back_upper",
+        "box",
+        upper_size,
+        upper_pos,
+        0,
+        mats["parlor_plaster"],
+        {"part": "wall", "dressed_trim": True, "module_id": "wall_parlor_back"},
+        tile=PARLOR_PLASTER_TILE,
+        uvs=world_wall_uvs(upper_arrays[0], upper_arrays[1], PARLOR_PLASTER_TILE, upper_pos),
+    )
+    # Doorway lanterns sit on the facade, clear of the open leaf and the steps.
+    add_wall_lantern(
+        scene,
+        "light_floor_street",
+        (-0.92, 2.12, 2.60),
+        0,
+        mats,
+        baker_light_extras("light_floor_street", "window", 1.7, 6.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_floor_street_far",
+        (0.92, 2.12, 2.60),
+        0,
+        mats,
+        baker_light_extras("light_floor_street_far", "window", 1.7, 6.0),
+    )
+    # Hall sconces light the passage walls at standing height.
+    add_wall_lantern(
+        scene,
+        "light_floor_hall",
+        (-1.90, 2.12, -0.35),
+        90,
+        mats,
+        baker_light_extras("light_floor_hall", "window", 1.55, 6.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_hall_east",
+        (1.90, 2.12, 0.55),
+        -90,
+        mats,
+        baker_light_extras("light_hall_east", "window", 1.45, 5.5),
+    )
+    # Landing lantern faces the stair head, below the parlor door lintel.
+    add_wall_lantern(
+        scene,
+        "light_landing",
+        (-1.15, 4.18, -4.28),
+        180,
+        mats,
+        baker_light_extras("light_landing", "window", 1.9, 6.5),
+    )
+    # Upper-wall sconces light the parlor plaster without washing the nearby faces.
+    add_wall_lantern(
+        scene,
+        "light_parlor_west",
+        (-3.50, 5.22, -7.2),
+        90,
+        mats,
+        baker_light_extras("light_parlor_west", "window", 2.1, 7.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_east",
+        (3.50, 5.22, -7.0),
+        -90,
+        mats,
+        baker_light_extras("light_parlor_east", "window", 2.1, 7.0),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_east_back",
+        (3.50, 5.22, -9.3),
+        -90,
+        mats,
+        baker_light_extras("light_parlor_east_back", "window", 1.9, 6.5),
+    )
+    add_wall_lantern(
+        scene,
+        "light_parlor_west_hearth",
+        (-3.50, 5.18, -8.8),
+        90,
+        mats,
+        baker_light_extras("light_parlor_west_hearth", "window", 1.9, 6.5),
+    )
+    add_ceiling_lamp(
+        scene,
+        "light_ceiling_parlor",
+        6.10,
+        0.0,
+        -7.2,
+        mats,
+        baker_light_extras("light_ceiling_parlor", "ceiling", 4.6, 10.0),
+    )
+    # Bookcase lamp replaces the pale cube that sat above the shelf.
+    append_gltf(
+        scene,
+        MODELS / "vintage_oil_lamp",
+        "prop_gas_lamp_parlor",
+        (2.52, 4.18, -6.42),
+        0,
+        (0.42, 0.42, 0.42),
+    )
+    scene.add_empty(
+        "light_bookcase",
+        (2.52, 4.42, -6.42),
+        baker_light_extras("prop_gas_lamp_parlor", "window", 1.7, 5.5),
+    )
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
     mats = build_materials(scene)
+    if slug == "baker_street_221b":
+        mats["parlor_plaster"] = parlor_plaster_material(scene)
     hidden = HIDE[slug]
     for module in layout["modules"]:
         if module["id"] in hidden:
+            continue
+        if slug == "baker_street_221b" and module["id"] in BAKER_LAMP_CUBES:
             continue
         if module.get("part") == "step" and str(module["id"]).startswith("stair"):
             continue
@@ -1355,10 +2474,23 @@ def dress(slug: str) -> None:
             arrays = cylinder_arrays(module.get("radius", size[0] / 2), module.get("height", size[1]))
         else:
             key_now = material_key(module)
-            tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
+            parlor_wall = slug == "baker_street_221b" and module["id"] in PARLOR_WALLS
+            if parlor_wall:
+                tile = PARLOR_PLASTER_TILE
+            else:
+                tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
             arrays = box_arrays(*size, tile=tile)
+            if parlor_wall:
+                arrays = (
+                    arrays[0],
+                    arrays[1],
+                    world_wall_uvs(arrays[0], arrays[1], PARLOR_PLASTER_TILE, module["position"]),
+                    arrays[3],
+                )
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
+        if slug == "baker_street_221b" and module["id"] in PARLOR_WALLS:
+            key = "parlor_plaster"
         extras = {
             "module_id": module["id"],
             "editable": True,
@@ -1383,6 +2515,7 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
+        add_baker_lamps(scene, mats)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
     for item in PLACEMENTS[slug]:
@@ -1390,6 +2523,15 @@ def dress(slug: str) -> None:
             place_books(scene, item)
         else:
             append_gltf(scene, model_folder(item), item["name"], item["pos"], item["yaw"], item["scale"])
+    if slug == "baker_street_221b":
+        # CoffeeTable_01 ships black vertex colors, which hide its texture in the viewer.
+        dress_prop_wood(scene, "parlor_tea_table", mats["wood"])
+        # The wall table by the bookcase is the school-desk mesh: wood top, dark metal legs.
+        dress_prop_wood(scene, "parlor_desk", mats["wood"])
+        # Sofa_01 ships a pale gray cloth that reads as a flat panel in the parlor.
+        dress_prop_material(scene, "parlor_sofa", mats["leather"])
+        # ArmChair_01 ships a pale gray cloth on the back and seat.
+        dress_armchair_upholstery(scene, "parlor_armchair", mats["leather"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],
