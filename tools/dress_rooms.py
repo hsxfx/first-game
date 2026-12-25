@@ -1671,6 +1671,70 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
     face_quad("back_door_leaf_handle_shadow_lever", 0.986, 1.148, -7.198, 1.086, 1.168, -7.198, handle_shadow)
 
 
+def add_study_door_handle(scene: Scene, mats: dict) -> None:
+    """Replace the far door's flat plate with a lever handle that has thickness.
+
+    The Door_8 metal is a pale plate and a dark ring. A wood face covers that
+    plate, and the rose, lever, darker edge, and shadow match the swung leaf.
+    The leaf, panels, and frame stay where they are.
+    """
+    extras = {"part": "door_handle", "dressed_trim": True, "module_id": "study_door"}
+    brass, brass_edge, handle_shadow = mats["leaf_brass"], mats["leaf_brass_edge"], mats["leaf_handle_shadow"]
+    wood = mats["wood"]
+
+    def face_quad(name, x0, y0, x1, y1, z, material):
+        scene.add_mesh(
+            name,
+            [x0, y0, z, x1, y0, z, x1, y1, z, x0, y1, z],
+            [0, 0, 1] * 4,
+            [0, 0, 1, 0, 1, 1, 0, 1],
+            [0, 1, 2, 0, 2, 3],
+            material,
+            extras,
+        )
+
+    def brass_bar(name, radius, length, position, yaw, pitch, material):
+        arrays = cylinder_arrays(radius, length, 16)
+        positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+        hy = length / 2
+        for sign, ny in ((-1, -1), (1, 1)):
+            base = len(positions) // 3
+            positions.extend((position[0], position[1], position[2]))
+            axis = transform([0, ny, 0], [0, ny, 0], (0, 0, 0), yaw, pitch)[1]
+            normals.extend(axis)
+            uvs_cap = [0.5, 0.5]
+            ring = []
+            for i in range(16):
+                ang = (i / 16) * math.tau
+                local = (math.cos(ang) * radius, sign * hy, math.sin(ang) * radius)
+                world_p, world_n = transform(list(local), [0, ny, 0], position, yaw, pitch)
+                ring.append(len(positions) // 3)
+                positions.extend(world_p)
+                normals.extend(world_n)
+                uvs_cap.extend((0.5 + 0.5 * math.cos(ang), 0.5 + 0.5 * math.sin(ang)))
+            arrays[2].extend(uvs_cap)
+            for i in range(16):
+                a = ring[i]
+                b = ring[(i + 1) % 16]
+                if sign > 0:
+                    arrays[3].extend((base, a, b))
+                else:
+                    arrays[3].extend((base, b, a))
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+    # The old plate sits in front of the leaf, about z=-10.679. Cover only that plate.
+    face_quad("study_door_handle_cover", -0.208, 0.848, -0.106, 1.186, -10.672, wood)
+    brass_bar("study_door_handle_rose_rim", 0.034, 0.028, (-0.157, 1.030, -10.656), 0, 90, brass_edge)
+    brass_bar("study_door_handle_rose", 0.026, 0.012, (-0.157, 1.030, -10.640), 0, 90, brass)
+    brass_bar("study_door_handle_neck", 0.012, 0.034, (-0.157, 1.030, -10.624), 0, 90, brass_edge)
+    brass_bar("study_door_handle_lever", 0.015, 0.112, (-0.095, 1.011, -10.614), 90, 90, brass)
+    brass_bar("study_door_handle_lever_edge", 0.016, 0.104, (-0.097, 0.999, -10.624), 90, 90, brass_edge)
+    brass_bar("study_door_handle_tip", 0.019, 0.016, (-0.035, 1.011, -10.614), 0, 90, brass)
+    brass_bar("study_door_handle_tip_rim", 0.021, 0.010, (-0.035, 1.011, -10.622), 0, 90, brass_edge)
+    face_quad("study_door_handle_shadow_rose", -0.194, 0.996, -0.132, 1.022, -10.670, handle_shadow)
+    face_quad("study_door_handle_shadow_lever", -0.138, 0.980, -0.038, 1.000, -10.670, handle_shadow)
+
+
 def add_hall_side_panel(scene: Scene, mats: dict) -> None:
     """Finish the plain panel beside the far door as a framed paneled wood door.
 
@@ -1862,6 +1926,7 @@ def dress(slug: str) -> None:
         add_back_door_closure(scene, mats)
         add_hall_right_wall(scene, mats)
         add_back_door_leaf_face(scene, mats)
+        add_study_door_handle(scene, mats)
         add_hall_side_panel(scene, mats)
         add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
