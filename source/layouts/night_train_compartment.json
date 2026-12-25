@@ -39,22 +39,6 @@
       "role": "wall"
     },
     {
-      "id": "wall_e",
-      "kind": "box",
-      "size": [
-        0.1,
-        2.5,
-        6.2
-      ],
-      "position": [
-        1.2,
-        1.25,
-        0
-      ],
-      "color": "wood_dark",
-      "role": "wall"
-    },
-    {
       "id": "wall_n",
       "kind": "box",
       "size": [
@@ -113,7 +97,7 @@
       "position": [
         -0.7,
         0.28,
-        -0.8
+        -1.15
       ],
       "color": "cloth",
       "role": "prop"
@@ -127,9 +111,9 @@
         1.6
       ],
       "position": [
-        0.7,
+        0.18,
         0.28,
-        -0.8
+        -0.5
       ],
       "color": "cloth",
       "role": "prop"
@@ -175,12 +159,13 @@
         0.8
       ],
       "position": [
-        1.16,
+        0.78,
         1.0,
-        1.8
+        2.65
       ],
       "color": "wood",
-      "role": "door"
+      "role": "door",
+      "yaw": 8
     },
     {
       "id": "window_blind",
@@ -245,6 +230,54 @@
       ],
       "color": "wood",
       "role": "prop"
+    },
+    {
+      "id": "wall_e_l",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        4.45
+      ],
+      "position": [
+        1.2,
+        1.25,
+        -0.875
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e_r",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        0.8500000000000001
+      ],
+      "position": [
+        1.2,
+        1.25,
+        2.675
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e_lintel",
+      "kind": "box",
+      "size": [
+        0.1,
+        0.5,
+        0.8999999999999999
+      ],
+      "position": [
+        1.2,
+        2.25,
+        1.8
+      ],
+      "color": "wood_dark",
+      "role": "wall"
     }
   ],
   "markers": [
@@ -268,9 +301,9 @@
       "character_id": "char_judith",
       "label": "V05_S06 judith",
       "position": [
-        0.9,
+        0.823,
         0.0,
-        -0.4
+        -0.215
       ],
       "yaw": 0
     },
@@ -281,9 +314,9 @@
       "character_id": "char_moran",
       "label": "V05_S06 moran",
       "position": [
-        -0.92,
+        -0.496,
         0.0,
-        -0.13
+        0.294
       ],
       "yaw": 0
     },
@@ -307,9 +340,9 @@
       "character_id": "char_mc_hatless",
       "label": "V05_S23 player",
       "position": [
-        0.98,
+        0.839,
         0.0,
-        -0.33
+        -0.189
       ],
       "yaw": 0
     },

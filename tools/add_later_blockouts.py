@@ -8,6 +8,7 @@ Does not copy script dialogue. Original geometry. MIT.
 from __future__ import annotations
 
 import json
+import math
 import os
 import subprocess
 import sys
@@ -538,7 +539,7 @@ def location_props(slug: str) -> list[dict]:
         "anchor_bell_backroom": [
             box("inn_board", [1.1, 0.6, 0.08], [2.2, 1.8, -2.25], "wood", "prop"),
             box("tankard_table", [0.9, 0.7, 0.6], [1.6, 0.35, 1.4], "wood", "prop"),
-            box("door_bar", [1.2, 0.1, 0.1], [0.0, 1.2, 2.25], "iron", "prop"),
+            box("door_bar", [0.1, 0.1, 1.2], [2.35, 1.2, 1.7], "iron", "prop"),
             box("cot", [1.6, 0.4, 0.7], [-1.8, 0.2, 1.4], "cloth", "prop"),
         ],
         "mayfair_underground_salon": [
@@ -700,8 +701,8 @@ def location_props(slug: str) -> list[dict]:
         ],
         "meiringen_chalet_study": [
             box("alpine_stove", [0.6, 1.2, 0.5], [2.2, 0.6, -1.8], "iron", "prop"),
-            box("map_table", [1.2, 0.75, 0.8], [0.2, 0.38, 1.4], "wood", "prop"),
-            box("map_sheet", [0.9, 0.04, 0.6], [0.2, 0.78, 1.4], "paper", "prop"),
+            box("map_table", [1.2, 0.75, 0.8], [-1.85, 0.38, 1.15], "wood", "prop"),
+            box("map_sheet", [0.9, 0.04, 0.6], [-1.85, 0.78, 1.15], "paper", "prop"),
             box("ski_pair", [0.12, 1.6, 0.08], [-2.3, 0.9, 1.6], "wood_dark", "prop"),
         ],
         "meiringen_telegraph_office": [
@@ -774,7 +775,15 @@ CHAR_LABEL = {
     "char_npc_harold": "harold",
     "char_npc_vance": "vance",
     "char_npc_clerk": "clerk",
+    "char_npc_night_clerk": "clerk",
 }
+
+
+def mesh_character(character: str) -> str:
+    """Night confidential clerk is a named speaker, not the generic clerk mesh."""
+    if character == "char_npc_clerk":
+        return "char_npc_night_clerk"
+    return character
 
 
 def box(mid, size, pos, color, role, yaw=None):
@@ -1163,7 +1172,7 @@ def add_reuse_markers(layouts: dict, scenes: list[dict]) -> None:
         existing = {m["id"] for m in layout["markers"]}
         spots = REUSE_SPOTS[slug]
         cast = cast_of(scene)
-        player = hatless(scene, "char_mc" if "char_mc" in cast else cast[0])
+        player = mesh_character(hatless(scene, "char_mc" if "char_mc" in cast else cast[0]))
         spawn_id = f"spawn_{scene_id.lower()}_player"
         if spawn_id not in existing:
             layout["markers"].append(
@@ -1171,7 +1180,7 @@ def add_reuse_markers(layouts: dict, scenes: list[dict]) -> None:
             )
         stand_chars = []
         for ch in cast:
-            stand_chars.append(hatless(scene, ch) if ch == "char_mc" else ch)
+            stand_chars.append(mesh_character(hatless(scene, ch) if ch == "char_mc" else ch))
         for j, ch in enumerate(stand_chars):
             label = CHAR_LABEL.get(ch, ch)
             stand_id = f"stand_{scene_id.lower()}_{label}"
@@ -1195,7 +1204,7 @@ def new_layout(spec: dict, scenes: list[dict]) -> dict:
     for i, scene in enumerate(related):
         scene_id = scene["scene_id"]
         cast = cast_of(scene)
-        player = hatless(scene, "char_mc" if "char_mc" in cast else cast[0])
+        player = mesh_character(hatless(scene, "char_mc" if "char_mc" in cast else cast[0]))
         y = 0.0
         if spec["kind"] == "platform":
             y = 0.3
@@ -1212,7 +1221,7 @@ def new_layout(spec: dict, scenes: list[dict]) -> dict:
                 180,
             )
         )
-        stand_chars = [hatless(scene, ch) if ch == "char_mc" else ch for ch in cast]
+        stand_chars = [mesh_character(hatless(scene, ch) if ch == "char_mc" else ch) for ch in cast]
         ring = [
             [0.9, 0.0, -0.4],
             [-1.0, 0.0, -0.2],
@@ -1253,9 +1262,9 @@ def staging_for(scene: dict) -> dict:
     loc_id = scene.get("location_id") or (scene.get("meta") or {}).get("location_id")
     slug = SCENE_MAP.get(scene_id) or slug_for_location(loc_id)
     cast = cast_of(scene)
-    player = hatless(scene, "char_mc" if "char_mc" in cast else cast[0])
+    player = mesh_character(hatless(scene, "char_mc" if "char_mc" in cast else cast[0]))
     stands = []
-    stand_chars = [hatless(scene, ch) if ch == "char_mc" else ch for ch in cast]
+    stand_chars = [mesh_character(hatless(scene, ch) if ch == "char_mc" else ch) for ch in cast]
     for ch in stand_chars:
         label = CHAR_LABEL.get(ch, ch)
         stands.append(
@@ -1267,7 +1276,7 @@ def staging_for(scene: dict) -> dict:
         )
     public_cast = []
     for ch in cast:
-        base = "char_mc" if ch == "char_mc" else ch
+        base = "char_mc" if ch == "char_mc" else mesh_character(ch)
         if base not in public_cast:
             public_cast.append(base)
     return {
@@ -1280,6 +1289,286 @@ def staging_for(scene: dict) -> dict:
         "stands": stands,
         "source_note": "Staging only. Script text is not copied into this repository.",
     }
+
+
+PERSON_RADIUS = 0.26
+DOOR_CLEAR_W = 0.78
+DOOR_CLEAR_H = 1.85
+WALK_ROLES = {"floor", "step"}
+BLOCK_ROLES = {"wall", "prop", "mass", "door"}
+
+
+def module_size(module: dict) -> list[float]:
+    if "size" in module:
+        return list(module["size"])
+    radius = module.get("radius", 0.2)
+    height = module.get("height", 1.0)
+    return [radius * 2, height, radius * 2]
+
+
+def _yaw_trig(module: dict) -> tuple[float, float]:
+    yaw = math.radians(module.get("yaw") or 0.0)
+    return math.cos(yaw), math.sin(yaw)
+
+
+def point_hits(module: dict, x: float, z: float, inflate: float) -> bool:
+    px, _, pz = module["position"]
+    if module.get("kind") == "cylinder":
+        radius = module.get("radius", module_size(module)[0] / 2)
+        return (x - px) ** 2 + (z - pz) ** 2 <= (radius + inflate) ** 2
+    hx, _, hz = (v / 2 for v in module_size(module))
+    cy, sy = _yaw_trig(module)
+    dx, dz = x - px, z - pz
+    lx = dx * cy - dz * sy
+    lz = dx * sy + dz * cy
+    return abs(lx) <= hx + inflate and abs(lz) <= hz + inflate
+
+
+def module_y_span(module: dict) -> tuple[float, float]:
+    py = module["position"][1]
+    hy = module_size(module)[1] / 2
+    return py - hy, py + hy
+
+
+def floor_top(layout: dict, x: float, z: float) -> float | None:
+    best = None
+    for module in layout["modules"]:
+        if module.get("role") not in WALK_ROLES:
+            continue
+        if not point_hits(module, x, z, 0.02):
+            continue
+        top = module_y_span(module)[1]
+        if best is None or top > best:
+            best = top
+    return best
+
+
+def body_blocked(layout: dict, x: float, z: float, floor_y: float, inflate: float) -> str | None:
+    for module in layout["modules"]:
+        if module.get("role") not in BLOCK_ROLES:
+            continue
+        bottom, top = module_y_span(module)
+        if top <= floor_y + 0.28 or bottom >= floor_y + 1.70:
+            continue
+        if point_hits(module, x, z, inflate):
+            return module["id"]
+    return None
+
+
+def marker_free(layout: dict, x: float, z: float) -> bool:
+    floor_y = floor_top(layout, x, z)
+    if floor_y is None:
+        return False
+    return body_blocked(layout, x, z, floor_y, PERSON_RADIUS) is None
+
+
+def _wall_covers_door(wall: dict, door: dict) -> bool:
+    wx, wy, wz = wall["position"]
+    px, py, pz = door["position"]
+    ws = module_size(wall)
+    if abs(wz - pz) < 0.55 and ws[0] >= ws[2]:
+        return abs(px - wx) <= ws[0] / 2 + 0.02 and abs(py - wy) <= ws[1] / 2 + 0.4
+    if abs(wx - px) < 0.55 and ws[2] > ws[0]:
+        return abs(pz - wz) <= ws[2] / 2 + 0.02 and abs(py - wy) <= ws[1] / 2 + 0.4
+    return False
+
+
+def cut_door_openings(layout: dict) -> None:
+    """Cut a person-sized gap where a door sits in a solid wall."""
+    modules = layout["modules"]
+    additions = []
+    remove_ids = set()
+    for door in modules:
+        if door.get("role") != "door":
+            continue
+        if any(token in door["id"] for token in ("surround", "frame", "jamb", "grille")):
+            continue
+        size = module_size(door)
+        if min(size[0], size[2]) > 0.28:
+            continue
+        gap_w = max(0.90, min(size[0], size[2]) if min(size[0], size[2]) > 0.2 else max(size[0], size[2]))
+        gap_w = max(gap_w, 0.90)
+        gap_h = max(DOOR_CLEAR_H, min(size[1], 2.20))
+        for wall in list(modules):
+            if wall.get("role") != "wall" or wall["id"] in remove_ids:
+                continue
+            if not _wall_covers_door(wall, door):
+                continue
+            wx, wy, wz = wall["position"]
+            ws = module_size(wall)
+            along_x = ws[0] >= ws[2]
+            center = door["position"][0] if along_x else door["position"][2]
+            wall_center = wx if along_x else wz
+            wall_len = ws[0] if along_x else ws[2]
+            left = wall_center - wall_len / 2
+            right = wall_center + wall_len / 2
+            gap_l = max(left + 0.08, center - gap_w / 2)
+            gap_r = min(right - 0.08, center + gap_w / 2)
+            if gap_r - gap_l < 0.78:
+                continue
+            bottom = wy - ws[1] / 2
+            top = wy + ws[1] / 2
+            remove_ids.add(wall["id"])
+            pieces = []
+            if gap_l - left > 0.08:
+                span = gap_l - left
+                pos_along = left + span / 2
+                piece = dict(wall)
+                piece["id"] = f"{wall['id']}_l"
+                piece["size"] = [span, ws[1], ws[2]] if along_x else [ws[0], ws[1], span]
+                piece["position"] = [pos_along, wy, wz] if along_x else [wx, wy, pos_along]
+                pieces.append(piece)
+            if right - gap_r > 0.08:
+                span = right - gap_r
+                pos_along = gap_r + span / 2
+                piece = dict(wall)
+                piece["id"] = f"{wall['id']}_r"
+                piece["size"] = [span, ws[1], ws[2]] if along_x else [ws[0], ws[1], span]
+                piece["position"] = [pos_along, wy, wz] if along_x else [wx, wy, pos_along]
+                pieces.append(piece)
+            lintel_bottom = bottom + gap_h
+            if top - lintel_bottom > 0.08:
+                lintel_h = top - lintel_bottom
+                piece = dict(wall)
+                piece["id"] = f"{wall['id']}_lintel"
+                piece["size"] = [gap_r - gap_l, lintel_h, ws[2]] if along_x else [ws[0], lintel_h, gap_r - gap_l]
+                piece["position"] = [
+                    (gap_l + gap_r) / 2 if along_x else wx,
+                    lintel_bottom + lintel_h / 2,
+                    wz if along_x else (gap_l + gap_r) / 2,
+                ]
+                pieces.append(piece)
+            additions.extend(pieces)
+    if remove_ids:
+        layout["modules"] = [m for m in modules if m["id"] not in remove_ids] + additions
+
+
+def open_door_gaps(layout: dict) -> None:
+    """Swing thin door leaves aside and keep each opening wide and tall enough for a person."""
+    walls = [m for m in layout["modules"] if m.get("role") == "wall"]
+    for door in layout["modules"]:
+        if door.get("role") != "door":
+            continue
+        if any(token in door["id"] for token in ("surround", "frame", "jamb", "grille")):
+            continue
+        size = module_size(door)
+        if min(size[0], size[2]) > 0.28:
+            continue
+        px, py, pz = door["position"]
+        # Find the wall opening this leaf sits in.
+        gap = None
+        for wall in walls:
+            wx, wy, wz = wall["position"]
+            ws = module_size(wall)
+            if abs(wz - pz) < 0.7 and ws[0] >= ws[2]:
+                gap = ("x", wz, wall)
+                break
+            if abs(wx - px) < 0.7 and ws[2] > ws[0]:
+                gap = ("z", wx, wall)
+                break
+        if gap is None:
+            continue
+        axis, plane, _wall = gap
+        floors = [m for m in layout["modules"] if m.get("role") in WALK_ROLES]
+        if floors:
+            if axis == "x":
+                interior = sum(m["position"][2] for m in floors) / len(floors)
+            else:
+                interior = sum(m["position"][0] for m in floors) / len(floors)
+        else:
+            interior = 0.0
+        inward = 0.42 if interior >= plane else -0.42
+        parked_yaw = 82 if axis == "x" else 8
+        # Already parked beside the opening on the room side.
+        if axis == "x" and abs(pz - (plane + inward)) < 0.12 and abs((door.get("yaw") or 0) - parked_yaw) < 5:
+            continue
+        if axis == "z" and abs(px - (plane + inward)) < 0.12 and abs((door.get("yaw") or 0) - parked_yaw) < 5:
+            continue
+        # Park the leaf beside the opening, swung into the room.
+        if axis == "x":
+            door["yaw"] = parked_yaw
+            door["position"] = [round(px + 0.85, 3), py, round(plane + inward, 3)]
+        else:
+            door["yaw"] = parked_yaw
+            door["position"] = [round(plane + inward, 3), py, round(pz + 0.85, 3)]
+
+    for module in layout["modules"]:
+        if module.get("role") != "wall" or "lintel" not in module["id"]:
+            continue
+        size = module_size(module)
+        floor_y = 0.0
+        bottom = module["position"][1] - size[1] / 2
+        if bottom < floor_y + DOOR_CLEAR_H:
+            lift = (floor_y + DOOR_CLEAR_H) - bottom
+            module["position"][1] = round(module["position"][1] + lift, 3)
+
+
+def shift_prop_clear(layout: dict, prop: dict) -> None:
+    origin = list(prop["position"])
+    for radius in (0.35, 0.6, 0.9, 1.2, 1.6):
+        for step in range(12):
+            ang = step * math.pi / 6
+            x = origin[0] + math.cos(ang) * radius
+            z = origin[2] + math.sin(ang) * radius
+            prop["position"] = [round(x, 3), origin[1], round(z, 3)]
+            if floor_top(layout, x, z) is None:
+                continue
+            # Prop center should sit on floor and not bury a marker.
+            blocked = False
+            for marker in layout["markers"]:
+                if point_hits(prop, marker["position"][0], marker["position"][2], PERSON_RADIUS):
+                    blocked = True
+                    break
+            if blocked:
+                continue
+            # Keep the prop out of walls.
+            hit_wall = False
+            for wall in layout["modules"]:
+                if wall.get("role") == "wall" and point_hits(wall, x, z, 0.05):
+                    hit_wall = True
+                    break
+            if not hit_wall:
+                return
+    prop["position"] = origin
+
+
+def clear_marker_spots(layout: dict) -> None:
+    for _pass in range(3):
+        moved = False
+        for marker in layout["markers"]:
+            x, _, z = marker["position"]
+            if marker_free(layout, x, z):
+                continue
+            floor_y = floor_top(layout, x, z)
+            hit = None if floor_y is None else body_blocked(layout, x, z, floor_y, PERSON_RADIUS)
+            prop = next((m for m in layout["modules"] if m["id"] == hit and m.get("role") == "prop"), None)
+            if prop is not None:
+                shift_prop_clear(layout, prop)
+                moved = True
+            if marker_free(layout, marker["position"][0], marker["position"][2]):
+                continue
+            # Keep the marker id. Move the stand onto the nearest clear floor.
+            placed = False
+            for radius in (0.2, 0.4, 0.6, 0.8, 1.1, 1.4):
+                for step in range(16):
+                    ang = step * math.pi / 8
+                    nx = x + math.cos(ang) * radius
+                    nz = z + math.sin(ang) * radius
+                    if marker_free(layout, nx, nz):
+                        fy = floor_top(layout, nx, nz) or 0.0
+                        marker["position"] = [round(nx, 3), round(fy, 3), round(nz, 3)]
+                        placed = True
+                        break
+                if placed:
+                    break
+        if not moved:
+            break
+
+
+def clear_walkways(layout: dict) -> None:
+    cut_door_openings(layout)
+    open_door_gaps(layout)
+    clear_marker_spots(layout)
 
 
 def main() -> None:
@@ -1300,6 +1589,16 @@ def main() -> None:
         layouts[spec["slug"]] = new_layout(spec, scenes)
 
     add_reuse_markers(layouts, scenes)
+
+    used = set()
+    for scene in scenes:
+        loc_id = scene.get("location_id") or (scene.get("meta") or {}).get("location_id")
+        used.add(SCENE_MAP.get(scene["scene_id"]) or slug_for_location(loc_id))
+    for slug in used:
+        clear_walkways(layouts[slug])
+        for marker in layouts[slug]["markers"]:
+            if marker.get("character_id") == "char_npc_clerk":
+                marker["character_id"] = "char_npc_night_clerk"
 
     for slug, layout in layouts.items():
         write_json(os.path.join(layout_dir, f"{slug}.json"), layout)

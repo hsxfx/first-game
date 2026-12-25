@@ -75,7 +75,7 @@ This repository holds original blockout geometry only. It does not include majo-
 - `assets/maps/zurich_vault_chamber.glb` — Zurich vault side chamber
 - `assets/maps/paris_gare_du_nord_lounge.glb` — Paris Gare du Nord waiting room
 - `assets/maps/whitechapel_apothecary_cellar.glb` — Whitechapel pharmacy cellar
-- `assets/characters/*.glb` — placeholder figures for the V01 cast, plus `char_moriarty` and `char_npc_clerk`
+- `assets/characters/*.glb` — placeholder figures for the V01 cast, plus `char_moriarty`, `char_npc_clerk`, and `char_npc_night_clerk`
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
@@ -85,7 +85,9 @@ Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_ni
 
 V03–V05 scenes reuse a V01 map when the script names the same place under another id. 221B living-room ids reuse `baker_street_221b`. Harold's pharmacy back room and compounding room reuse `whitechapel_apothecary`. The pharmacy cellar is a separate map. Lestrade study ids reuse `lestrade_study`; the night parlor beat uses `lestrade_parlor`. Mayfair salon inner-room ids reuse `moriarty_salon_inner`. Diogenes annex, side, and outer-room ids reuse `diogenes_annex_parlor`. The night clinic reuses `southbank_clinic`. The opera dressing-room and prop-corridor id reuses `royal_opera_dressing_room`. The Basel and Dover night trains share `night_train_compartment`.
 
-Each new map also carries a few original props for that place, such as a Paddington destination board, a Baskerville gun rack, or a Reichenbach falls sheet. Spawn and stand ids stay the contract with the runtime.
+Each new map also carries a few original props for that place, such as a Paddington destination board, a Baskerville gun rack, or a Reichenbach falls sheet. Spawn and stand ids stay the contract with the runtime. Door gaps on these maps are wide and tall enough for a person, and each spawn can walk to its stands without crossing a wall or prop.
+
+The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless indoor figure distinct from the generic clerk.
 
 ## Rebuild
 

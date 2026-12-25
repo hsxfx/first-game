@@ -374,7 +374,20 @@ CHARACTERS = {
         "accent": "#1c2024",
         "hair_height": 0.08,
         "hat": {"brim": 0.14, "crown": 0.10, "height": 0.09, "color": "#2a3036"},
-        "notes": "Office clerk silhouette with a short hard-brim hat.",
+        "notes": "Generic office clerk silhouette with a short hard-brim hat.",
+    },
+    "char_npc_night_clerk": {
+        "name": "Night confidential clerk placeholder",
+        "height": 1.64,
+        "shoulder": 0.33,
+        "hip": 0.30,
+        "stoop": 0.05,
+        "skin": "#c4aa90",
+        "cloth": "#3a3428",
+        "hair": "#4a4034",
+        "accent": "#6a5a38",
+        "hair_height": 0.07,
+        "notes": "Indoor night clerk, hatless, brown coat and a brass collar pin. Distinct from the generic clerk.",
     },
 }
 
