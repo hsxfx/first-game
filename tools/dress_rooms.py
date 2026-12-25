@@ -1454,8 +1454,21 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
     """Stone surround, round logs, and Kenney flame sprites for the Whitechapel shop hearth only."""
     extras = {"part": "fireplace", "dressed_trim": True, "whitechapel_hearth": True}
     stone = mats["stone_brick"]
-    brick, ash, coal = mats["firebrick"], mats["ash"], mats["coal"]
+    brick = mats["firebrick"]
     metal, soot = mats["metal"], mats["soot"]
+    # Horizontal coal and firebrick wash out to a pale panel. Darken only the firebox bed.
+    bed_diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    bed_nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    bed_rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    bed = scene.material_pbr(
+        "hearth_bed",
+        (0.11, 0.075, 0.058),
+        texture=bed_diff,
+        normal=bed_nor,
+        rough_tex=bed_rough,
+        roughness=1,
+        double_sided=True,
+    )
     bark, wood = mats["hearth_log"], mats["hearth_log_end"]
     fire_dir = Path("/tmp/whitechapel_fire")
     fire_mats = {}
@@ -1496,10 +1509,11 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
     block("shop_hearth_back", (0.92, 0.86, 0.04), (cx, 0.58, back + 0.04), brick, 0.7)
     block("shop_hearth_side_l", (0.04, 0.86, 0.36), (cx - 0.46, 0.58, mid_z), brick, 0.7)
     block("shop_hearth_side_r", (0.04, 0.86, 0.36), (cx + 0.46, 0.58, mid_z), brick, 0.7)
-    block("shop_hearth_floor", (0.92, 0.03, 0.36), (cx, 0.125, mid_z), brick, 0.7)
+    block("shop_hearth_floor", (0.92, 0.04, 0.36), (cx, 0.13, mid_z), bed, 0.38)
     block("shop_hearth_lintel_soot", (0.88, 0.04, 0.03), (cx, 1.06, back + 0.07), soot, 1.2)
-    block("shop_hearth_ash", (0.78, 0.02, 0.28), (cx, 0.15, mid_z), ash, 1.2)
-    block("shop_hearth_coals", (0.70, 0.03, 0.24), (cx, 0.17, mid_z), coal, 1.2)
+    # The coal slab is the pale panel left of the logs. Dress that bed as soot brick.
+    block("shop_hearth_ash", (0.90, 0.025, 0.34), (cx, 0.158, mid_z), bed, 0.38)
+    block("shop_hearth_coals", (0.70, 0.03, 0.24), (cx, 0.17, mid_z), bed, 0.38)
     block("shop_hearth_grate", (0.78, 0.016, 0.30), (cx, 0.145, mid_z + 0.02), metal, 1.2)
     for side, dx in (("l", -0.34), ("r", 0.34)):
         block(f"shop_hearth_andiron_{side}", (0.03, 0.26, 0.03), (cx + dx, 0.28, front - 0.06), metal, 1.2)
