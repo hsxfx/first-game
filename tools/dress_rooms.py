@@ -1499,12 +1499,59 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
         scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
     # Coursed stone surround. The pale marble mesh is left off this room.
-    block("shop_hearth_slab", (1.62, 0.10, 0.58), (cx, 0.05, back + 0.31), stone, 0.55)
-    block("shop_hearth_jamb_l", (0.28, 1.00, 0.48), (cx - 0.62, 0.60, mid_z), stone)
-    block("shop_hearth_jamb_r", (0.28, 1.00, 0.48), (cx + 0.62, 0.60, mid_z), stone)
-    block("shop_hearth_lintel", (0.98, 0.16, 0.44), (cx, 1.18, mid_z - 0.01), stone)
-    block("shop_hearth_mantel", (1.70, 0.12, 0.56), (cx, 1.32, mid_z + 0.02), stone, 0.55)
-    block("shop_hearth_breast", (1.42, 0.34, 0.22), (cx, 1.55, back + 0.12), stone)
+    # Stones cap a darker joint core, so each course reads as its own block.
+    joint = scene.material_pbr("hearth_joint", (0.13, 0.11, 0.09), roughness=0.98, double_sided=True)
+
+    def stones_along(prefix, count, span, gap, origin, y, z, thick, depth, tile=0.34):
+        stone_span = (span - gap * (count - 1)) / count
+        start = origin - span / 2.0 + stone_span / 2.0
+        for i in range(count):
+            along = start + i * (stone_span + gap)
+            block(f"{prefix}_{i}", (stone_span, thick, depth), (along, y, z), stone, tile)
+
+    block("shop_hearth_slab", (1.56, 0.07, 0.52), (cx, 0.04, back + 0.31), joint, 1.2)
+    stones_along("shop_hearth_slab_stone", 6, 1.62, 0.012, cx, 0.05, back + 0.31, 0.10, 0.58, 0.36)
+    for side, jx in (("l", cx - 0.62), ("r", cx + 0.62)):
+        block(f"shop_hearth_jamb_{side}", (0.22, 0.96, 0.42), (jx, 0.60, mid_z), joint, 1.2)
+        courses = 5
+        gap = 0.010
+        course_h = (1.00 - gap * (courses - 1)) / courses
+        for course in range(courses):
+            y = 0.10 + course * (course_h + gap) + course_h / 2.0
+            if course % 2 == 0:
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}",
+                    (0.28, course_h, 0.48),
+                    (jx, y, mid_z),
+                    stone,
+                    0.32,
+                )
+            else:
+                split = 0.010
+                half = (0.28 - split) / 2.0
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}_a",
+                    (half, course_h, 0.48),
+                    (jx - (half + split) / 2.0, y, mid_z),
+                    stone,
+                    0.32,
+                )
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}_b",
+                    (half, course_h, 0.48),
+                    (jx + (half + split) / 2.0, y, mid_z),
+                    stone,
+                    0.32,
+                )
+    block("shop_hearth_lintel", (0.92, 0.12, 0.38), (cx, 1.18, mid_z - 0.01), joint, 1.2)
+    stones_along("shop_hearth_lintel_stone", 3, 0.98, 0.012, cx, 1.18, mid_z - 0.01, 0.16, 0.44, 0.32)
+    block("shop_hearth_mantel", (1.64, 0.08, 0.50), (cx, 1.32, mid_z + 0.02), joint, 1.2)
+    stones_along("shop_hearth_mantel_stone", 6, 1.70, 0.012, cx, 1.32, mid_z + 0.02, 0.12, 0.56, 0.34)
+    block("shop_hearth_breast", (1.36, 0.30, 0.16), (cx, 1.55, back + 0.12), joint, 1.2)
+    breast_gap = 0.012
+    breast_h = (0.34 - breast_gap) / 2.0
+    for course, y in enumerate((1.38 + breast_h / 2.0, 1.72 - breast_h / 2.0)):
+        stones_along(f"shop_hearth_breast_c{course}", 4, 1.42, breast_gap, cx, y, back + 0.12, breast_h, 0.22, 0.32)
     # Brick firebox so the opening reads as a hearth.
     block("shop_hearth_back", (0.92, 0.86, 0.04), (cx, 0.58, back + 0.04), brick, 0.7)
     block("shop_hearth_side_l", (0.04, 0.86, 0.36), (cx - 0.46, 0.58, mid_z), brick, 0.7)
