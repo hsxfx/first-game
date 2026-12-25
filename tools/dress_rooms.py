@@ -661,20 +661,30 @@ def add_paneled_door(scene: Scene, module: dict, wood: int, brass: int) -> None:
     # Keep the molded Door_8 leaf near real thickness so the raised panels still read.
     thickness = 0.10
     scale = (sx / DOOR_NATIVE[0], sy / DOOR_NATIVE[1], thickness / 0.220)
+    leaf_pos = (px, py - sy / 2.0, pz)
+    leaf_yaw = yaw
+    frame = module
+    if module["id"] == "back_door":
+        # The layout leaf is parked open beside the opening. The frame stays in the wall gap.
+        frame = dict(module)
+        frame["position"] = [0.25, py, -7.50]
+        frame["yaw"] = 0
+        yaw = 0
+        px, py, pz = frame["position"]
     append_gltf(
         scene,
         QUATERNIUS / "door_paneled",
         module["id"],
-        (px, py - sy / 2.0, pz),
-        yaw,
+        leaf_pos,
+        leaf_yaw,
         scale,
     )
     extras = {"module_id": module["id"], "part": "door_frame", "dressed_trim": True}
     frame_z = max(0.14, sz * 2.2)
     for side, x in (("l", -sx / 2 - 0.055), ("r", sx / 2 + 0.055)):
-        add_box(scene, f"{module['id']}_jamb_{side}", (0.10, sy + 0.14, frame_z), module_point(module, (x, 0.03, 0)), yaw, wood, extras)
-    add_box(scene, f"{module['id']}_head", (sx + 0.22, 0.11, frame_z), module_point(module, (0, sy / 2 + 0.055, 0)), yaw, wood, extras)
-    add_box(scene, f"{module['id']}_threshold", (sx + 0.16, 0.04, frame_z * 0.7), module_point(module, (0, -sy / 2 + 0.01, 0)), yaw, wood, extras)
+        add_box(scene, f"{module['id']}_jamb_{side}", (0.10, sy + 0.14, frame_z), module_point(frame, (x, 0.03, 0)), yaw, wood, extras)
+    add_box(scene, f"{module['id']}_head", (sx + 0.22, 0.11, frame_z), module_point(frame, (0, sy / 2 + 0.055, 0)), yaw, wood, extras)
+    add_box(scene, f"{module['id']}_threshold", (sx + 0.16, 0.04, frame_z * 0.7), module_point(frame, (0, -sy / 2 + 0.01, 0)), yaw, wood, extras)
     del brass
 
 
