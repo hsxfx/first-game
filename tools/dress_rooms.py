@@ -610,6 +610,100 @@ def dress_prop_wood(scene: Scene, holder_name: str, wood_material: int) -> None:
     dress_prop_material(scene, holder_name, wood_material)
 
 
+def accessor_bytes(scene: Scene, index: int) -> bytes:
+    acc = scene.accessors[index]
+    view = scene.views[acc["bufferView"]]
+    start = view.get("byteOffset", 0) + acc.get("byteOffset", 0)
+    width = {"SCALAR": 1, "VEC2": 2, "VEC3": 3}[acc["type"]]
+    size = {5123: 2, 5125: 4, 5126: 4}[acc["componentType"]]
+    return bytes(scene.bin[start : start + acc["count"] * width * size])
+
+
+def dress_armchair_upholstery(scene: Scene, holder_name: str, fabric_material: int) -> None:
+    """Cover the armchair back and seat with leather, and leave the wood frame."""
+    diffuse, width, height = decode_rgb(MODELS / "ArmChair_01" / "textures" / "Armchair_01_diff_1k.jpg")
+
+    def fabric_at(u: float, v: float) -> bool:
+        x = min(width - 1, max(0, int((u % 1.0) * (width - 1))))
+        y = min(height - 1, max(0, int((v % 1.0) * (height - 1))))
+        i = (y * width + x) * 3
+        r, g, b = diffuse[i], diffuse[i + 1], diffuse[i + 2]
+        luma = (r + g + b) / 3
+        sat = max(r, g, b) - min(r, g, b)
+        return luma >= 125 and sat <= 55
+
+    holder = next(node for node in scene.nodes if node.get("name") == holder_name)
+    stack = list(holder.get("children") or [])
+    while stack:
+        node = scene.nodes[stack.pop()]
+        stack.extend(node.get("children") or [])
+        if "mesh" not in node:
+            continue
+        mesh = scene.meshes[node["mesh"]]
+        dressed = []
+        for prim in mesh["primitives"]:
+            uv_raw = accessor_bytes(scene, prim["attributes"]["TEXCOORD_0"])
+            pos_raw = accessor_bytes(scene, prim["attributes"]["POSITION"])
+            nrm_raw = accessor_bytes(scene, prim["attributes"]["NORMAL"])
+            uvs = struct.unpack(f"<{len(uv_raw) // 4}f", uv_raw)
+            positions = struct.unpack(f"<{len(pos_raw) // 4}f", pos_raw)
+            normals = struct.unpack(f"<{len(nrm_raw) // 4}f", nrm_raw)
+            idx_acc = scene.accessors[prim["indices"]]
+            idx_raw = accessor_bytes(scene, prim["indices"])
+            if idx_acc["componentType"] == 5123:
+                indices = struct.unpack(f"<{len(idx_raw) // 2}H", idx_raw)
+            else:
+                indices = struct.unpack(f"<{len(idx_raw) // 4}I", idx_raw)
+            fabric_idx = []
+            wood_idx = []
+            for t in range(0, len(indices), 3):
+                tri = indices[t : t + 3]
+                votes = 0
+                for vi in tri:
+                    if fabric_at(uvs[vi * 2], uvs[vi * 2 + 1]):
+                        votes += 1
+                cu = sum(uvs[vi * 2] for vi in tri) / 3
+                cv = sum(uvs[vi * 2 + 1] for vi in tri) / 3
+                target = fabric_idx if votes >= 2 or (votes == 1 and fabric_at(cu, cv)) else wood_idx
+                target.extend(tri)
+            if not fabric_idx or not wood_idx:
+                raise RuntimeError(f"{holder_name} upholstery split found {len(fabric_idx)} fabric and {len(wood_idx)} wood indices")
+            # Leather grain follows the chair surface. The source UVs are an atlas layout.
+            leather_uvs = []
+            tile = 0.42
+            for i in range(0, len(positions), 3):
+                x, y, z = positions[i], positions[i + 1], positions[i + 2]
+                nx, ny, nz = normals[i], normals[i + 1], normals[i + 2]
+                if abs(ny) >= abs(nx) and abs(ny) >= abs(nz):
+                    u, v = x / tile, z / tile
+                elif abs(nx) >= abs(nz):
+                    u, v = z / tile, y / tile
+                else:
+                    u, v = x / tile, y / tile
+                leather_uvs.extend((u, v))
+            uv_view = scene.add_bytes(struct.pack(f"<{len(leather_uvs)}f", *leather_uvs), 34962)
+            fabric_uv = scene.add_accessor(uv_view, 5126, len(leather_uvs) // 2, "VEC2")
+            fabric_view = scene.add_bytes(struct.pack(f"<{len(fabric_idx)}I", *fabric_idx), 34963)
+            wood_view = scene.add_bytes(struct.pack(f"<{len(wood_idx)}I", *wood_idx), 34963)
+            fabric_attrs = dict(prim["attributes"])
+            fabric_attrs["TEXCOORD_0"] = fabric_uv
+            dressed.append(
+                {
+                    "attributes": fabric_attrs,
+                    "indices": scene.add_accessor(fabric_view, 5125, len(fabric_idx), "SCALAR"),
+                    "material": fabric_material,
+                }
+            )
+            dressed.append(
+                {
+                    "attributes": dict(prim["attributes"]),
+                    "indices": scene.add_accessor(wood_view, 5125, len(wood_idx), "SCALAR"),
+                    "material": prim["material"],
+                }
+            )
+        mesh["primitives"] = dressed
+
+
 def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
     arrays = box_arrays(*size, tile=1.2)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
@@ -1801,6 +1895,8 @@ def dress(slug: str) -> None:
         dress_prop_wood(scene, "parlor_desk", mats["wood"])
         # Sofa_01 ships a pale gray cloth that reads as a flat panel in the parlor.
         dress_prop_material(scene, "parlor_sofa", mats["leather"])
+        # ArmChair_01 ships a pale gray cloth on the back and seat.
+        dress_armchair_upholstery(scene, "parlor_armchair", mats["leather"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],

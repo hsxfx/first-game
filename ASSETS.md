@@ -63,7 +63,7 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Dark Wooden Planks](https://polyhaven.com/a/dark_wooden_planks) | Amal Kumar | Wood floors |
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |
 | [Metal Plate](https://polyhaven.com/a/metal_plate) | Rob Tuytel | Iron and lamps |
-| [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props, and the 221B sofa |
+| [Brown Leather](https://polyhaven.com/a/brown_leather) | Rob Tuytel | Cloth and leather props, the 221B sofa, and the 221B armchair back and seat |
 | [Painted Wooden Table](https://polyhaven.com/a/painted_wooden_table) | Kirill Sannikov | Shop counter and Yard duty desk |
 | [Dining Chair 02](https://polyhaven.com/a/dining_chair_02) | James Ray Cock | Hearth chair and duty chair |
 | [Wooden Stool 01](https://polyhaven.com/a/wooden_stool_01) | Kuutti Siitonen | Whitechapel stool |
@@ -71,7 +71,7 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | [Vintage Oil Lamp](https://polyhaven.com/a/vintage_oil_lamp) | Monsta3D | Counter and parlor lamps |
 | [Wine Bottles 01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | Counter bottles |
 | [Book Encyclopedia Set 01](https://polyhaven.com/a/book_encyclopedia_set_01) | John Malcolm | Ledgers and tea-table books |
-| [Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | Kirill Sannikov | 221B armchair |
+| [Arm Chair 01](https://polyhaven.com/a/ArmChair_01) | Kirill Sannikov | 221B armchair mesh, with the back and seat dressed in leather |
 | [Sofa 01](https://polyhaven.com/a/Sofa_01) | Kirill Sannikov | 221B sofa mesh, dressed with leather |
 | [Coffee Table 01](https://polyhaven.com/a/CoffeeTable_01) | Fernando Quinn | 221B tea-table mesh, dressed with oak |
 | [School Desk 01](https://polyhaven.com/a/SchoolDesk_01) | Ethan Place | 221B wall-table mesh, dressed with oak |
