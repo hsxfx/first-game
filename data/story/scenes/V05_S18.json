@@ -1,0 +1,1497 @@
+{
+  "scene_id": "V05_S18",
+  "title": "幕间 B｜浸水密码册与冷壁炉：山腰驿站阁楼的黎明清账",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S18_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S18_N036：1882年5月6日星期六05:55，天色转青白，朱迪丝免帽以乌木发簪束发，扣紧披风领扣、按妥袖口暗袋里的票据，与万斯、莫兰自迈林根山腰旧修道院驿站阁楼动身，直扑巴塞尔清算暗柜。",
+  "location_id": "loc_meiringen_abbey_inn_attic",
+  "meta": {
+    "time": "1882-05-06 星期六 05:10-05:55",
+    "location": "瑞士·迈林根山腰旧修道院驿站二楼阁楼（室内）",
+    "location_id": "loc_meiringen_abbey_inn_attic",
+    "bg_asset_id": "BG_MEIRINGEN_ATTIC_DAWN_V1",
+    "cast": [
+      "char_judith",
+      "char_npc_vance",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_alpine_dawn_cold_hearth",
+    "hat_state_log": {
+      "char_judith": "永久免帽，瀑崖失帽后仅以乌木发簪收拢长发",
+      "char_npc_vance": "室内全程免帽，深灰硬檐小礼帽挂在木钉上，黑发挽成低髻",
+      "char_moran": "室内全程免帽，深色压檐帽扣在长凳角，临行前仅拎在手中"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S18_01",
+      "glossary_id": "GL_V05_BIRLSTONE_CIPHER_BOOK",
+      "term": "伯尔斯通密码册",
+      "category": "核心信物",
+      "unlock_node_id": "V05_S18_N004",
+      "short_def": "朱迪丝用来统筹欧陆汇兑与素数分组密令的羊皮密码册，昨夜在瀑崖湿气与冷水中受损卷边。",
+      "protagonist_note": "纸边晕开了不要紧，只要后半部的素数索引还在，账网就能重新接起来。"
+    },
+    {
+      "tooltip_id": "TT_V05_S18_02",
+      "glossary_id": "GL_V05_SWISS_CRATE_RECEIPT",
+      "term": "瑞士箱行提单",
+      "category": "核心证物",
+      "unlock_node_id": "V05_S18_N004",
+      "short_def": "印有巴塞尔中转编号与红戳的箱行提单，对应莫里亚蒂网络留在瑞士的清算暗柜。",
+      "protagonist_note": "迈林根只是个过场，巴塞尔这枚暗柜才决定谁笑到最后。"
+    },
+    {
+      "tooltip_id": "TT_V05_S18_03",
+      "glossary_id": "GL_V05_CHARCOAL_BRAZIER",
+      "term": "旧修道院无烟炭盆",
+      "category": "关键道具",
+      "unlock_node_id": "V05_S18_N002",
+      "short_def": "盛放硬木炭的浅铁炭盆，用来在不动冷壁炉、不冒烟柱的情况下烘烤浸水账册。",
+      "protagonist_note": "山谷里一道白烟就够招来搜山人，烧无烟炭才算稳妥。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S18_N001",
+      "type": "narration",
+      "text": "一八八二年五月六日，星期六，清晨五点十分。迈林根山腰的雪停了，昨夜弃了原租的木屋转进旧修道院驿站阁楼，冷白的晨光正落在未生火的石砌冷壁炉上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S18_N002"
+    },
+    {
+      "node_id": "V05_S18_N002",
+      "type": "action",
+      "text": "我严令不许点壁炉，白烟会引来镇上的搜山人。阁楼中央只搁着一只浅铁炭盆，无烟硬木炭烤得空气发干。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N003"
+    },
+    {
+      "node_id": "V05_S18_N003",
+      "type": "action",
+      "text": "瀑崖一役失了礼帽，我只用乌木发簪将长发收紧在了脑后。万斯的小礼帽挂在木钉上，莫兰的压檐帽扣在了长凳角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N004"
+    },
+    {
+      "node_id": "V05_S18_N004",
+      "type": "action",
+      "text": "我摊开浸了水的伯尔斯通密码册，用细尖蘸水笔杆隔开粘连的纸页，顺手确认桌角的铜匙无恙；旁侧的瑞士箱行提单尚潮，红戳还没花。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N005"
+    },
+    {
+      "node_id": "V05_S18_N005",
+      "type": "dialogue",
+      "text": "「炭火再压低些。纸边卷得太快了，素数索引会脆裂。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N006"
+    },
+    {
+      "node_id": "V05_S18_N006",
+      "type": "action",
+      "text": "万斯用铁钳拨开了外圈的白炭，挑开黎明前从山脚递上来的两封牛皮密笺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N007"
+    },
+    {
+      "node_id": "V05_S18_N007",
+      "type": "dialogue",
+      "text": "「小姐，镇上的回信核过两遍了。电报房四点半开的窗，发往苏黎世与伦敦的电报线都被英国人占满了，普通商电延后两小时放行。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N008"
+    },
+    {
+      "node_id": "V05_S18_N008",
+      "type": "dialogue",
+      "text": "「英国人旅馆那头呢？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N009"
+    },
+    {
+      "node_id": "V05_S18_N009",
+      "type": "dialogue",
+      "text": "「天没亮便聚了四名向导与两队镇警。前台记了两笔借绳索的出单，往栈道北侧和下游浅滩搜去了。还没人打听这座旧驿站。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N010"
+    },
+    {
+      "node_id": "V05_S18_N010",
+      "type": "action",
+      "text": "万斯将密笺的边角齐平压在木案上。阁楼角落忽响起了一声金属螺丝滚落的轻响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N011"
+    },
+    {
+      "node_id": "V05_S18_N011",
+      "type": "action",
+      "text": "莫兰左臂吊着渗血的粗布绷带，单手扶住静音大口径气枪，右手拿麂皮反复擦拭拆下的气压铜管，满室浮着雪茄与枪油的气味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N012"
+    },
+    {
+      "node_id": "V05_S18_N012",
+      "type": "dialogue",
+      "text": "「嘶，山里的湿气太毁铜件了。气压管的接头昨晚磕歪了一点，密封圈发硬，刚才试压漏了半格。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N013"
+    },
+    {
+      "node_id": "V05_S18_N013",
+      "type": "dialogue",
+      "text": "「你的肩伤若崩开了，便留在这里等天亮，别拖慢了行期。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N014"
+    },
+    {
+      "node_id": "V05_S18_N014",
+      "type": "dialogue",
+      "text": "「一点皮肉伤，妨碍不了扣扳机。下山前我定把铜管拧严实了，只要大雾别封死谷口就行。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C1"
+    },
+    {
+      "node_id": "V05_S18_C1_A1",
+      "type": "action",
+      "text": "我用吸墨纸压平了后半部的素数表，将尚可辨认的巴塞尔暗柜编号抄上了空白副联。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_C1_A2"
+    },
+    {
+      "node_id": "V05_S18_C1_A2",
+      "type": "dialogue",
+      "text": "「索引页保得住七成。提单原件我贴身收着，伊芙琳，把副联折进衣襟的夹层里，切莫与旧信混放。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C1_A3"
+    },
+    {
+      "node_id": "V05_S18_C1_A3",
+      "type": "dialogue",
+      "text": "「明白，小姐。若在山道上撞见了巡警，我立刻毁掉副联，绝不累及原件。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N015"
+    },
+    {
+      "node_id": "V05_S18_C1_B1",
+      "type": "action",
+      "text": "我裁下糊成一团的边页丢进了浅炭盆，随即掩严百叶、半盖铁罩压住了呛烟，湿纸很快缩成了黑灰。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_C1_B2"
+    },
+    {
+      "node_id": "V05_S18_C1_B2",
+      "type": "dialogue",
+      "text": "「糊掉的页码留着也是祸患。只要提单与巴塞尔的暗柜号还在，伦敦那边就断不了根。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C1_B3"
+    },
+    {
+      "node_id": "V05_S18_C1_B3",
+      "type": "dialogue",
+      "text": "「是。莫兰上校，待会儿请把炭灰碾碎了，别留半片带着数字的纸角。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N015"
+    },
+    {
+      "node_id": "V05_S18_C1_C1",
+      "type": "action",
+      "text": "我扯下前半本泡烂的旧页抛在了冷壁炉外沿的灰堆上，将烘得微干的瑞士箱行提单推给了万斯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_C1_C2"
+    },
+    {
+      "node_id": "V05_S18_C1_C2",
+      "type": "dialogue",
+      "text": "「真有人搜上来了，便让他们拿着半本废页慢慢对数。真提单你贴身带好，走后坡的骡道下山。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C1_C3"
+    },
+    {
+      "node_id": "V05_S18_C1_C3",
+      "type": "dialogue",
+      "text": "「高明，教授。留块废饵拴住镇警，省得他们追到了铁路沿线。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N015"
+    },
+    {
+      "node_id": "V05_S18_N015",
+      "type": "narration",
+      "text": "五点二十八分，窗外的雪脊透出了冷青光，谷底的瀑布轰鸣隔窗沉闷地叩在木墙上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S18_N016"
+    },
+    {
+      "node_id": "V05_S18_N016",
+      "type": "action",
+      "text": "我收起了细尖蘸水笔，指尖轻捻胸前暗银怀表链的搭扣，表盖没有合拢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N017"
+    },
+    {
+      "node_id": "V05_S18_N017",
+      "type": "dialogue",
+      "text": "「伊芙琳，把三月以来南岸与白教堂经手过瑞士汇兑的偏页再报一遍。漏了哪一环，今早在这里清清楚楚算清。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N018"
+    },
+    {
+      "node_id": "V05_S18_N018",
+      "type": "dialogue",
+      "text": "「三月五日，白教堂后库那二十四瓶氯仿的蓝皮副册，是那个凯恩坚持在骑缝处签了核对。更早之前，南岸三十七页的账差与苏格兰场流出的抄本里，也有两处时间差没对平。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N019"
+    },
+    {
+      "node_id": "V05_S18_N019",
+      "type": "thought",
+      "text": "（夏洛蒂与迈克罗夫特的步子，我早在冬天便推演过了。一个死盯证据链，一个护着内阁印章。唯独梅格·凯恩，既不守警署的章程，也不贪我开出的价码。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought",
+      "next_node_id": "V05_S18_N020"
+    },
+    {
+      "node_id": "V05_S18_N020",
+      "type": "dialogue",
+      "text": "「哼，那红发丫头确实古怪。我在伦敦街巷和泥沼都撞见过她，对着枪口手腕纹丝不动。原先我还当她只是贪几个先令的跑腿，如今看，她专往人松懈的地方递刀。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N021"
+    },
+    {
+      "node_id": "V05_S18_N021",
+      "type": "dialogue",
+      "text": "「小姐，旅馆与马车站的眼线昨夜也报了信——她一直在打听下山的车班，早晚会直扑巴塞尔。要不要先撤回镇外的人手，集中盯死她？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N022"
+    },
+    {
+      "node_id": "V05_S18_N022",
+      "type": "action",
+      "text": "万斯的语声平淡，指尖却悄然攥紧了领口的那枚旧铜针。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N023"
+    },
+    {
+      "node_id": "V05_S18_N023",
+      "type": "dialogue",
+      "text": "「先前是我把她放进了误差栏里，以为随手便能擦去。如今她竟能把苏格兰场的缺口与我的账页缝在一处，可见她手里握着不止一张凭据。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N024"
+    },
+    {
+      "node_id": "V05_S18_N024",
+      "type": "dialogue",
+      "text": "「那么教授怎么看：她这回究竟站在了福尔摩斯那边，还是白厅那边？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N025"
+    },
+    {
+      "node_id": "V05_S18_N025",
+      "type": "dialogue",
+      "text": "「哪边的生路更宽，她便踩向哪边。从东区泥淖爬出来的人，最不信体面人的空口许诺。迈林根既已铺开了搜查，这里便不可久留，下一场清算只能在巴塞尔。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N026"
+    },
+    {
+      "node_id": "V05_S18_N026",
+      "type": "action",
+      "text": "莫兰在指背轻翻了一枚银币，短促一嗤，将气压铜管卡回了气枪槽口。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N027"
+    },
+    {
+      "node_id": "V05_S18_N027",
+      "type": "dialogue",
+      "text": "「巴塞尔的暗柜存着整条欧陆线的备用金与旧底账。若真叫她抢先摸到了柜号，我们连回伦敦的船票都得抠着算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N028"
+    },
+    {
+      "node_id": "V05_S18_N028",
+      "type": "dialogue",
+      "text": "「小姐，早班的邮政马车五点五十分过山脚石桥，午间能接上赴伯尔尼的列车。我们须趁雾散前定下怎么走。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2"
+    },
+    {
+      "node_id": "V05_S18_C2_A1",
+      "type": "dialogue",
+      "text": "「现在杀一个传话的丫头，只会惊动瑞士警局。先在巴塞尔暗柜外挂一份动过手脚的空账，我看是谁顺着编号找上门来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_A2"
+    },
+    {
+      "node_id": "V05_S18_C2_A2",
+      "type": "dialogue",
+      "text": "「小姐，万一来接应的是白厅的人，一份空账拖不住他们太久。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_A3"
+    },
+    {
+      "node_id": "V05_S18_C2_A3",
+      "type": "dialogue",
+      "text": "「拖住了一日，便够我看清她的真凭实据了。伊芙琳，照旧例备好假交割单。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N029"
+    },
+    {
+      "node_id": "V05_S18_C2_B1",
+      "type": "dialogue",
+      "text": "「莫兰，你搭早班的邮政车先去巴塞尔南站外围守着。不必动响枪，见着了梅格·凯恩，直接扣住活口押进城西货栈。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_B2"
+    },
+    {
+      "node_id": "V05_S18_C2_B2",
+      "type": "dialogue",
+      "text": "「好，抓活的虽费些工夫，可我左肩这点伤还不至于叫个丫头脱了身。记住别让她先摸进了电报房。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_B3"
+    },
+    {
+      "node_id": "V05_S18_C2_B3",
+      "type": "dialogue",
+      "text": "「电报房归伊芙琳盯死。你只管守住月台西口，莫要失了手。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N029"
+    },
+    {
+      "node_id": "V05_S18_C2_C1",
+      "type": "dialogue",
+      "text": "「既不留活口也不必钓鱼了。立刻动身，经伯尔尼转巴塞尔，我亲自清空暗柜，所有流回伦敦的款项全数冻结。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_C2"
+    },
+    {
+      "node_id": "V05_S18_C2_C2",
+      "type": "dialogue",
+      "text": "「伦敦那几位码头工头下月领不到工钱，只怕会在南岸闹出乱子来。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_C2_C3"
+    },
+    {
+      "node_id": "V05_S18_C2_C3",
+      "type": "dialogue",
+      "text": "「乱便乱吧。斩断了一条支线，总比把整张清算网拱手赔给梅格·凯恩划算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N029"
+    },
+    {
+      "node_id": "V05_S18_N029",
+      "type": "narration",
+      "text": "五点四十六分，斜窗外的云层撕开了一道白口，雪面反出刺眼的亮色，楼下马厩传来了牵马的闷响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S18_N030"
+    },
+    {
+      "node_id": "V05_S18_N030",
+      "type": "action",
+      "text": "我手指轻按，怀表盖咔哒合拢了，收入灰呢套裙的暗袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N031"
+    },
+    {
+      "node_id": "V05_S18_N031",
+      "type": "dialogue",
+      "text": "「炭盆压灭，炭灰铲进窗外背阴的雪槽里。冷壁炉的内沿莫动，桌上的旧茶碗也原样留着。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N032"
+    },
+    {
+      "node_id": "V05_S18_N032",
+      "type": "action",
+      "text": "万斯利落地铲起余温炭灰倾进了檐下雪沟，扣回窗栓，顺手取下了自己的深灰硬檐小礼帽。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N033"
+    },
+    {
+      "node_id": "V05_S18_N033",
+      "type": "action",
+      "text": "莫兰拧紧了最后一道铜螺丝，将气枪滑进帆布套，按了按渗血的绷带，抄起凳角的压檐帽拎在手里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S18_N034"
+    },
+    {
+      "node_id": "V05_S18_N034",
+      "type": "dialogue",
+      "text": "「我先走前头五百步探道。巴塞尔南站的老货栈见，教授。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S18_N035"
+    },
+    {
+      "node_id": "V05_S18_N035",
+      "type": "thought",
+      "text": "（瀑崖的水雾已散，伦敦的电报线迟早会传出我的死讯。也好——只要巴塞尔暗柜的锁舌仍在掌中，下一个落子的人便只能是我。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought",
+      "next_node_id": "V05_S18_N036"
+    },
+    {
+      "node_id": "V05_S18_N036",
+      "type": "narration",
+      "text": "五点五十五分，天色彻底转成了清冷的青白。我拢紧灰呢披风的领扣，按了按袖口暗袋里收妥的票据，拉开了阁楼的旧木门。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S18_C1",
+      "prompt": "硬木炭轻爆了一粒火星，密码册湿透的书页正往外卷。我先处置哪一摊：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S18_C1_A",
+          "text": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_preserve_cipher_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_A1",
+          "label": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。",
+          "source_text": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。"
+        },
+        {
+          "choice_id": "V05_S18_C1_B",
+          "text": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_burn_wet_pages_keep_receipt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_B1",
+          "label": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。",
+          "source_text": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。"
+        },
+        {
+          "choice_id": "V05_S18_C1_C",
+          "text": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_split_decoy_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_C1",
+          "label": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。",
+          "source_text": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。"
+        }
+      ],
+      "choice_group": "V05_S18_C1"
+    },
+    {
+      "node_id": "V05_S18_C2",
+      "prompt": "山道隐约传来了早班马车的铜铃声。直扑巴塞尔清算暗柜，我定哪一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S18_C2_A",
+          "text": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_watch_meg_basel_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_A1",
+          "label": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。",
+          "source_text": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。"
+        },
+        {
+          "choice_id": "V05_S18_C2_B",
+          "text": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_dispatch_moran_intercept",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_B1",
+          "label": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。",
+          "source_text": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。"
+        },
+        {
+          "choice_id": "V05_S18_C2_C",
+          "text": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_cut_loss_freeze_vault",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_C1",
+          "label": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。",
+          "source_text": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。"
+        }
+      ],
+      "choice_group": "V05_S18_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S18_N001",
+      "type": "narration",
+      "next_node_id": "V05_S18_N002",
+      "text": "一八八二年五月六日，星期六，清晨五点十分。迈林根山腰的雪停了，昨夜弃了原租的木屋转进旧修道院驿站阁楼，冷白的晨光正落在未生火的石砌冷壁炉上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S18_N002",
+      "type": "action",
+      "next_node_id": "V05_S18_N003",
+      "text": "我严令不许点壁炉，白烟会引来镇上的搜山人。阁楼中央只搁着一只浅铁炭盆，无烟硬木炭烤得空气发干。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N003",
+      "type": "action",
+      "next_node_id": "V05_S18_N004",
+      "text": "瀑崖一役失了礼帽，我只用乌木发簪将长发收紧在了脑后。万斯的小礼帽挂在木钉上，莫兰的压檐帽扣在了长凳角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N004",
+      "type": "action",
+      "next_node_id": "V05_S18_N005",
+      "text": "我摊开浸了水的伯尔斯通密码册，用细尖蘸水笔杆隔开粘连的纸页，顺手确认桌角的铜匙无恙；旁侧的瑞士箱行提单尚潮，红戳还没花。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N006",
+      "text": "「炭火再压低些。纸边卷得太快了，素数索引会脆裂。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N006",
+      "type": "action",
+      "next_node_id": "V05_S18_N007",
+      "text": "万斯用铁钳拨开了外圈的白炭，挑开黎明前从山脚递上来的两封牛皮密笺。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N007",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N008",
+      "text": "「小姐，镇上的回信核过两遍了。电报房四点半开的窗，发往苏黎世与伦敦的电报线都被英国人占满了，普通商电延后两小时放行。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N008",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N009",
+      "text": "「英国人旅馆那头呢？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N010",
+      "text": "「天没亮便聚了四名向导与两队镇警。前台记了两笔借绳索的出单，往栈道北侧和下游浅滩搜去了。还没人打听这座旧驿站。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N010",
+      "type": "action",
+      "next_node_id": "V05_S18_N011",
+      "text": "万斯将密笺的边角齐平压在木案上。阁楼角落忽响起了一声金属螺丝滚落的轻响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N011",
+      "type": "action",
+      "next_node_id": "V05_S18_N012",
+      "text": "莫兰左臂吊着渗血的粗布绷带，单手扶住静音大口径气枪，右手拿麂皮反复擦拭拆下的气压铜管，满室浮着雪茄与枪油的气味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N013",
+      "text": "「嘶，山里的湿气太毁铜件了。气压管的接头昨晚磕歪了一点，密封圈发硬，刚才试压漏了半格。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N014",
+      "text": "「你的肩伤若崩开了，便留在这里等天亮，别拖慢了行期。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C1",
+      "text": "「一点皮肉伤，妨碍不了扣扳机。下山前我定把铜管拧严实了，只要大雾别封死谷口就行。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1",
+      "type": "choice",
+      "prompt": "硬木炭轻爆了一粒火星，密码册湿透的书页正往外卷。我先处置哪一摊：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S18_C1_A",
+          "text": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_preserve_cipher_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_A1",
+          "label": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。",
+          "source_text": "抢烘密码册后半部的素数索引，提单抄出副联后原件贴身封存。"
+        },
+        {
+          "choice_id": "V05_S18_C1_B",
+          "text": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_burn_wet_pages_keep_receipt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_B1",
+          "label": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。",
+          "source_text": "剪下浸糊的边页投入炭盆灰化，只留瑞士箱行提单与巴塞尔暗柜号。"
+        },
+        {
+          "choice_id": "V05_S18_C1_C",
+          "text": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c1_split_decoy_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C1_C1",
+          "label": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。",
+          "source_text": "扯出半本湿透的旧页留在驿站作饵，真提单交万斯贴身带走。"
+        }
+      ],
+      "choice_group": "V05_S18_C1"
+    },
+    {
+      "node_id": "V05_S18_C1_A1",
+      "type": "action",
+      "next_node_id": "V05_S18_C1_A2",
+      "text": "我用吸墨纸压平了后半部的素数表，将尚可辨认的巴塞尔暗柜编号抄上了空白副联。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C1_A3",
+      "text": "「索引页保得住七成。提单原件我贴身收着，伊芙琳，把副联折进衣襟的夹层里，切莫与旧信混放。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N015",
+      "text": "「明白，小姐。若在山道上撞见了巡警，我立刻毁掉副联，绝不累及原件。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1_B1",
+      "type": "action",
+      "next_node_id": "V05_S18_C1_B2",
+      "text": "我裁下糊成一团的边页丢进了浅炭盆，随即掩严百叶、半盖铁罩压住了呛烟，湿纸很快缩成了黑灰。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C1_B3",
+      "text": "「糊掉的页码留着也是祸患。只要提单与巴塞尔的暗柜号还在，伦敦那边就断不了根。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N015",
+      "text": "「是。莫兰上校，待会儿请把炭灰碾碎了，别留半片带着数字的纸角。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1_C1",
+      "type": "action",
+      "next_node_id": "V05_S18_C1_C2",
+      "text": "我扯下前半本泡烂的旧页抛在了冷壁炉外沿的灰堆上，将烘得微干的瑞士箱行提单推给了万斯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C1_C3",
+      "text": "「真有人搜上来了，便让他们拿着半本废页慢慢对数。真提单你贴身带好，走后坡的骡道下山。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N015",
+      "text": "「高明，教授。留块废饵拴住镇警，省得他们追到了铁路沿线。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N015",
+      "type": "narration",
+      "next_node_id": "V05_S18_N016",
+      "text": "五点二十八分，窗外的雪脊透出了冷青光，谷底的瀑布轰鸣隔窗沉闷地叩在木墙上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S18_N016",
+      "type": "action",
+      "next_node_id": "V05_S18_N017",
+      "text": "我收起了细尖蘸水笔，指尖轻捻胸前暗银怀表链的搭扣，表盖没有合拢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N017",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N018",
+      "text": "「伊芙琳，把三月以来南岸与白教堂经手过瑞士汇兑的偏页再报一遍。漏了哪一环，今早在这里清清楚楚算清。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N019",
+      "text": "「三月五日，白教堂后库那二十四瓶氯仿的蓝皮副册，是那个凯恩坚持在骑缝处签了核对。更早之前，南岸三十七页的账差与苏格兰场流出的抄本里，也有两处时间差没对平。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N019",
+      "type": "thought",
+      "next_node_id": "V05_S18_N020",
+      "text": "（夏洛蒂与迈克罗夫特的步子，我早在冬天便推演过了。一个死盯证据链，一个护着内阁印章。唯独梅格·凯恩，既不守警署的章程，也不贪我开出的价码。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S18_N020",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N021",
+      "text": "「哼，那红发丫头确实古怪。我在伦敦街巷和泥沼都撞见过她，对着枪口手腕纹丝不动。原先我还当她只是贪几个先令的跑腿，如今看，她专往人松懈的地方递刀。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N022",
+      "text": "「小姐，旅馆与马车站的眼线昨夜也报了信——她一直在打听下山的车班，早晚会直扑巴塞尔。要不要先撤回镇外的人手，集中盯死她？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N022",
+      "type": "action",
+      "next_node_id": "V05_S18_N023",
+      "text": "万斯的语声平淡，指尖却悄然攥紧了领口的那枚旧铜针。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N023",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N024",
+      "text": "「先前是我把她放进了误差栏里，以为随手便能擦去。如今她竟能把苏格兰场的缺口与我的账页缝在一处，可见她手里握着不止一张凭据。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N024",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N025",
+      "text": "「那么教授怎么看：她这回究竟站在了福尔摩斯那边，还是白厅那边？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N025",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N026",
+      "text": "「哪边的生路更宽，她便踩向哪边。从东区泥淖爬出来的人，最不信体面人的空口许诺。迈林根既已铺开了搜查，这里便不可久留，下一场清算只能在巴塞尔。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N026",
+      "type": "action",
+      "next_node_id": "V05_S18_N027",
+      "text": "莫兰在指背轻翻了一枚银币，短促一嗤，将气压铜管卡回了气枪槽口。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N028",
+      "text": "「巴塞尔的暗柜存着整条欧陆线的备用金与旧底账。若真叫她抢先摸到了柜号，我们连回伦敦的船票都得抠着算。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N028",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2",
+      "text": "「小姐，早班的邮政马车五点五十分过山脚石桥，午间能接上赴伯尔尼的列车。我们须趁雾散前定下怎么走。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2",
+      "type": "choice",
+      "prompt": "山道隐约传来了早班马车的铜铃声。直扑巴塞尔清算暗柜，我定哪一手：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S18_C2_A",
+          "text": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_watch_meg_basel_trap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_A1",
+          "label": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。",
+          "source_text": "暂不杀梅格：在巴塞尔暗柜外布空账，钓出她真正的雇主与后手。"
+        },
+        {
+          "choice_id": "V05_S18_C2_B",
+          "text": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_dispatch_moran_intercept",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_B1",
+          "label": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。",
+          "source_text": "令莫兰先行：赶赴巴塞尔南站外围截人，见到梅格直接扣活口问账。"
+        },
+        {
+          "choice_id": "V05_S18_C2_C",
+          "text": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s18_c2_cut_loss_freeze_vault",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S18_C2_C1",
+          "label": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。",
+          "source_text": "立刻绕道清柜：经伯尔尼直扑巴塞尔，亲手转移底账并冻结伦敦回流款。"
+        }
+      ],
+      "choice_group": "V05_S18_C2"
+    },
+    {
+      "node_id": "V05_S18_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_A2",
+      "text": "「现在杀一个传话的丫头，只会惊动瑞士警局。先在巴塞尔暗柜外挂一份动过手脚的空账，我看是谁顺着编号找上门来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_A3",
+      "text": "「小姐，万一来接应的是白厅的人，一份空账拖不住他们太久。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N029",
+      "text": "「拖住了一日，便够我看清她的真凭实据了。伊芙琳，照旧例备好假交割单。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_B2",
+      "text": "「莫兰，你搭早班的邮政车先去巴塞尔南站外围守着。不必动响枪，见着了梅格·凯恩，直接扣住活口押进城西货栈。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_B3",
+      "text": "「好，抓活的虽费些工夫，可我左肩这点伤还不至于叫个丫头脱了身。记住别让她先摸进了电报房。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N029",
+      "text": "「电报房归伊芙琳盯死。你只管守住月台西口，莫要失了手。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_C2",
+      "text": "「既不留活口也不必钓鱼了。立刻动身，经伯尔尼转巴塞尔，我亲自清空暗柜，所有流回伦敦的款项全数冻结。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_C2_C3",
+      "text": "「伦敦那几位码头工头下月领不到工钱，只怕会在南岸闹出乱子来。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N029",
+      "text": "「乱便乱吧。斩断了一条支线，总比把整张清算网拱手赔给梅格·凯恩划算。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N029",
+      "type": "narration",
+      "next_node_id": "V05_S18_N030",
+      "text": "五点四十六分，斜窗外的云层撕开了一道白口，雪面反出刺眼的亮色，楼下马厩传来了牵马的闷响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S18_N030",
+      "type": "action",
+      "next_node_id": "V05_S18_N031",
+      "text": "我手指轻按，怀表盖咔哒合拢了，收入灰呢套裙的暗袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N032",
+      "text": "「炭盆压灭，炭灰铲进窗外背阴的雪槽里。冷壁炉的内沿莫动，桌上的旧茶碗也原样留着。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N032",
+      "type": "action",
+      "next_node_id": "V05_S18_N033",
+      "text": "万斯利落地铲起余温炭灰倾进了檐下雪沟，扣回窗栓，顺手取下了自己的深灰硬檐小礼帽。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N033",
+      "type": "action",
+      "next_node_id": "V05_S18_N034",
+      "text": "莫兰拧紧了最后一道铜螺丝，将气枪滑进帆布套，按了按渗血的绷带，抄起凳角的压檐帽拎在手里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S18_N034",
+      "type": "dialogue",
+      "next_node_id": "V05_S18_N035",
+      "text": "「我先走前头五百步探道。巴塞尔南站的老货栈见，教授。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S18_N035",
+      "type": "thought",
+      "next_node_id": "V05_S18_N036",
+      "text": "（瀑崖的水雾已散，伦敦的电报线迟早会传出我的死讯。也好——只要巴塞尔暗柜的锁舌仍在掌中，下一个落子的人便只能是我。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_judith",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "speaker": "char_judith",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S18_N036",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "五点五十五分，天色彻底转成了清冷的青白。我拢紧灰呢披风的领扣，按了按袖口暗袋里收妥的票据，拉开了阁楼的旧木门。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

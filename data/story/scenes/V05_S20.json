@@ -1,0 +1,1601 @@
+{
+  "scene_id": "V05_S20",
+  "title": "幕间 A｜黑边讣闻与内务部红带：第欧根尼茶廊的五月封口",
+  "volume_id": "V05",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V05_S20_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V05_S20_N034：1882年5月6日19:50，克拉拉系稳浅鸽灰闺秀软帽、挽着父亲走出第欧根尼茶廊，借起身收拢茶具与衣摆之机暗中带走保命的真凭据，打算深夜等父亲睡熟后冒着被盯梢的风险去药房后巷探信。",
+  "location_id": "loc_diogenes_tea_gallery",
+  "meta": {
+    "time": "1882-05-06 19:00-19:50",
+    "location": "伦敦·白厅第欧根尼俱乐部二楼沉默厅外茶廊（半公开室内）",
+    "location_id": "loc_diogenes_tea_gallery",
+    "bg_asset_id": "BG_WHITEHALL_TEA_ROOM_V1",
+    "cast": [
+      "char_clara",
+      "char_mycroft",
+      "char_lestrade"
+    ],
+    "bgm_id": "bgm_diogenes_may_obituary",
+    "hat_state_log": {
+      "char_clara": "半公开室内全程佩戴浅鸽灰蕾丝束带闺秀软帽，左手袖口内折别着旧黄铜药房别针；父前守闺秀礼仪，背人时克制黑化。",
+      "char_mycroft": "茶廊扶手椅内免帽，深灰礼帽与长柄黑伞搁于椅侧小几，右手摩挲黄铜怀表边缘。",
+      "char_lestrade": "入茶廊后摘下警用硬檐圆顶礼帽夹于臂弯，左手不时摩挲粗呢大衣第二颗铜扣。"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V05_S20_01",
+      "glossary_id": "GL_V05_BLACK_EDGE_OBITUARY",
+      "term": "伯尔尼黑边讣闻急电",
+      "category": "核心变局",
+      "unlock_node_id": "V05_S20_N008",
+      "short_def": "一八八二年五月六日傍晚自伯尔尼转抵白厅的黑边官方电报抄件，声称福尔摩斯小姐与莫里亚蒂已于五月五日在迈林根瀑布双双坠崖，尸首未获。",
+      "protagonist_note": "连尸体都没捞上来，内阁就急着礼拜一见报结案，这出戏里一定还藏着活人。"
+    },
+    {
+      "tooltip_id": "TT_V05_S20_02",
+      "glossary_id": "GL_V05_HOME_OFFICE_RED_TAPE",
+      "term": "内务部红带封卷",
+      "category": "白厅暗档",
+      "unlock_node_id": "V05_S20_N013",
+      "short_def": "苏格兰场按白厅要求以红带捆扎移交的逾期旧档，内含四月三十日未结卷宗、老哈罗德七年前保释底账及东翼门房杂记。",
+      "protagonist_note": "红带一旦进库落锁，再想翻出来救人就难如登天了。"
+    },
+    {
+      "tooltip_id": "TT_V05_S20_03",
+      "glossary_id": "GL_V05_HAROLD_RECEIPT_COPY",
+      "term": "真签押副页与保释回执",
+      "category": "保命凭据",
+      "unlock_node_id": "V05_S20_N024",
+      "short_def": "夹藏于底账背面的老哈罗德保释回执复写页与梅格留存的真签押副页，是牵制白厅、守住伦敦本土退路的最后凭证。",
+      "protagonist_note": "我宁可让迈克罗夫特疑心我的帽带松了，也不能把这两页纸交进他手心。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V05_S20_N001",
+      "type": "narration",
+      "text": "一八八二年五月六日星期六傍晚七点，第欧根尼俱乐部二楼沉默厅外的茶廊里，煤气壁灯刚拨亮了一半，茶雾在暗绿墙纸上浮得很低。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V05_S20_N002"
+    },
+    {
+      "node_id": "V05_S20_N002",
+      "type": "action",
+      "text": "我垂眼替迈克罗夫特·福尔摩斯添了半杯热红茶。浅鸽灰蕾丝束带软帽压住鬓发，左手袖口内折别着那枚旧铜别针。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N003"
+    },
+    {
+      "node_id": "V05_S20_N003",
+      "type": "action",
+      "text": "迈克罗夫特把深灰礼帽搁在椅侧，拇指摩挲着黄铜怀表沿。我父亲将警帽夹在臂弯里，又摸向大衣第二颗铜扣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N004"
+    },
+    {
+      "node_id": "V05_S20_N004",
+      "type": "dialogue",
+      "text": "「克拉拉，茶水温度正好，倒完就退到墙边理卷宗去。大人们谈白厅的公务，别插嘴。待会儿回府我还得赶写周报呢。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N005"
+    },
+    {
+      "node_id": "V05_S20_N005",
+      "type": "dialogue",
+      "text": "「知道了，父亲。我把那几捆散了绳的红带卷宗再理一遍，免得待会儿您找不顺手，也省得叫先生多等。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N006"
+    },
+    {
+      "node_id": "V05_S20_N006",
+      "type": "dialogue",
+      "text": "「不必赶她走，警长。茶廊里闷得很，有位懂分寸的姑娘帮着归拢纸页，总比叫楼下那些笨手笨脚的茶役碰乱了强。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N007"
+    },
+    {
+      "node_id": "V05_S20_N007",
+      "type": "action",
+      "text": "他拨开桌上一张折好的硬纸电报抄件，纸边印着一指宽的黑边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N008"
+    },
+    {
+      "node_id": "V05_S20_N008",
+      "type": "dialogue",
+      "text": "「半个钟头前，伯尔尼发来的官方急电转过了白厅。五月五日午后，夏洛蒂与莫里亚蒂在迈林根上方的瀑布崖口双双失足，尸体至今未曾捞起。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N009"
+    },
+    {
+      "node_id": "V05_S20_N009",
+      "type": "dialogue",
+      "text": "「上帝保佑……这消息可太惊人了！福尔摩斯小姐怎么会同莫里亚蒂一起掉下悬崖？她上月还托人来局里问过南岸的货呢！先生，苏格兰场要不要马上派人……」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N010"
+    },
+    {
+      "node_id": "V05_S20_N010",
+      "type": "dialogue",
+      "text": "「苏格兰场什么也不用派，警长。瑞士当地已经出具了初步公函，礼拜一早上的《泰晤士报》会登出三栏短讯。伦敦要的是一份安静体面的结案，不是再多一串追问。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N011"
+    },
+    {
+      "node_id": "V05_S20_N011",
+      "type": "thought",
+      "text": "（双双坠崖，尸首未见。连亲哥哥都急着抢在礼拜一前封口，这黑边电报来得可真巧。我得替她把伦敦这一头的纸页看牢。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N012"
+    },
+    {
+      "node_id": "V05_S20_N012",
+      "type": "dialogue",
+      "text": "「五月十日正午，欧陆电报总闸例行核验，跨海峡线路会锁死四个钟头。我打算赶在那之前把所有挂账一并收箱。警长，你带来了几样东西？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N013"
+    },
+    {
+      "node_id": "V05_S20_N013",
+      "type": "dialogue",
+      "text": "「全按先生昨日的吩咐装好了！这是前两日封箱后追加清出的四月三十日逾期复核副卷、老哈罗德七年前的保释骑缝底账，还有……还有东翼门房的几本杂记，都在这捆红带公文里。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N014"
+    },
+    {
+      "node_id": "V05_S20_N014",
+      "type": "dialogue",
+      "text": "「我记着还缺一页。那个白教堂来的红发姑娘——梅格·凯恩，三月里曾借东翼侧廊出入过档案室。雷斯垂德小姐，你常替令尊整理文书，可曾见过那页通行记录？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1"
+    },
+    {
+      "node_id": "V05_S20_C1_A1",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生抬举我了。我平时只认得蓝布封皮和红带子，那些印着门房印戳的零碎纸条，父亲从不许我乱翻，我哪里记得谁走过东翼呢？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_A2"
+    },
+    {
+      "node_id": "V05_S20_C1_A2",
+      "type": "dialogue",
+      "text": "「可不是嘛！先生，我女儿整日就在家里理理针线账本，警署里头哪个东翼哪个西翼的，她哪分得清？肯定是底下书记官抄漏了！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_A3"
+    },
+    {
+      "node_id": "V05_S20_C1_A3",
+      "type": "dialogue",
+      "text": "「分不清也好。姑娘家太爱记门房的出入簿，夜里容易睡不踏实。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_A4"
+    },
+    {
+      "node_id": "V05_S20_C1_A4",
+      "type": "thought",
+      "text": "（他信了三分，疑心却还悬在半空。至少我父亲替我挡了第一句话，接下来绝不能叫他看见红带夹层。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N015"
+    },
+    {
+      "node_id": "V05_S20_C1_B1",
+      "type": "dialogue",
+      "text": "「回先生的话，上回我听父亲提过一嘴，说三月里东翼门房换过一回老书记，作废的通行条全塞去地下霉库里头了。父亲，是不是该叫人去门房核一眼底簿？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_B2"
+    },
+    {
+      "node_id": "V05_S20_C1_B2",
+      "type": "dialogue",
+      "text": "「对，对！就是那个叫威尔金斯的老书记，记性比漏筛还差！先生放心，我回局里就提着他的领子查清楚，绝不叫白厅等久了！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_B3"
+    },
+    {
+      "node_id": "V05_S20_C1_B3",
+      "type": "dialogue",
+      "text": "「门房那本流水账我昨夜已经让人看过了，上面干干净净，连三月二十日的墨水都像新补的。雷斯垂德小姐，你父亲手下的书记官倒是挺会省事。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_B4"
+    },
+    {
+      "node_id": "V05_S20_C1_B4",
+      "type": "thought",
+      "text": "（他连门房的流水账都翻过了。我只怕他下一秒就要伸手解开桌边那捆内务部红带。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N015"
+    },
+    {
+      "node_id": "V05_S20_C1_C1",
+      "type": "dialogue",
+      "text": "「先生说的是附在四月三十日旧档后头的那几张散页吗？前些天伦敦雨大，库房漏潮，好些骑缝章都晕开了，我帮父亲摊在窗台晾过，实在认不真切人名。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_C2"
+    },
+    {
+      "node_id": "V05_S20_C1_C2",
+      "type": "dialogue",
+      "text": "「受潮的纸页晕的是墨水，晕不掉编号。你倒是细心，连哪几张页子沾了雨气都记得这么清楚。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_C3"
+    },
+    {
+      "node_id": "V05_S20_C1_C3",
+      "type": "dialogue",
+      "text": "「克拉拉，少说两句！先生，局里地下库那扇铁窗早该修了，我回头就打报告给工务处！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C1_C4"
+    },
+    {
+      "node_id": "V05_S20_C1_C4",
+      "type": "thought",
+      "text": "（他那双眼睛在我的袖口上停了一瞬。别慌，手上的银茶匙一稳，他就抓不到半点错处。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N015"
+    },
+    {
+      "node_id": "V05_S20_N015",
+      "type": "action",
+      "text": "迈克罗夫特掀开怀表盖看了一眼，咔哒合拢。我往父亲杯里夹了两块方糖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N016"
+    },
+    {
+      "node_id": "V05_S20_N016",
+      "type": "dialogue",
+      "text": "「前两日封走的只是主箱，老哈罗德七年前那笔保释金的经手人是老典狱官，签押副页竟还钉在这本复核底账背面。如今人不在了，这笔旧账一并压进内务部封库，免得礼拜一以后再有人拿去问议员。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N017"
+    },
+    {
+      "node_id": "V05_S20_N017",
+      "type": "dialogue",
+      "text": "「那是自然，那是自然！上头怎么安排，我们当警长的就怎么办。再说了，格雷格森最近也在局里到处打听这几箱旧档，我要是不赶在礼拜一前封箱交上去，倒要叫他抢去邀功！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N018"
+    },
+    {
+      "node_id": "V05_S20_N018",
+      "type": "dialogue",
+      "text": "「格雷格森不会再问了。下午四点我已经让人把他调去南岸查船务了。警长，你只需要把桌面这几份清单签干净，别再让下头人乱翻。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N019"
+    },
+    {
+      "node_id": "V05_S20_N019",
+      "type": "dialogue",
+      "text": "「调走了？好啊，那可真是太省心了！我就说嘛，白厅心里有数，知道谁才是干实事的人。克拉拉，再替先生添点热茶！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N020"
+    },
+    {
+      "node_id": "V05_S20_N020",
+      "type": "action",
+      "text": "茶廊门轻响，老侍者端着黄铜托盘走近，在迈克罗夫特耳边低语了两句。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N021"
+    },
+    {
+      "node_id": "V05_S20_N021",
+      "type": "dialogue",
+      "text": "「楼下电报房要你亲自下去签个领收号，警长。顺便把门外那只铁皮公文箱的封条号码报给值班书记，对清了再回来。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N022"
+    },
+    {
+      "node_id": "V05_S20_N022",
+      "type": "dialogue",
+      "text": "「哎，我这就去！克拉拉，把这捆红带子系紧了，再核一遍页数，我上楼前得全装好，可别出岔子。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N023"
+    },
+    {
+      "node_id": "V05_S20_N023",
+      "type": "action",
+      "text": "父亲夹紧礼帽匆匆下了楼梯。迈克罗夫特望向窗外雨雾，把那捆红带档卷留在了我面前的矮桌上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N024"
+    },
+    {
+      "node_id": "V05_S20_N024",
+      "type": "thought",
+      "text": "（方才替父亲捆扎时，我摸到复核底账第三页里还夹着凯恩小姐留的真签押副页与老哈罗德保释回执。一旦封进内务部，她的退路就彻底断了。只剩不到一分钟。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_C2"
+    },
+    {
+      "node_id": "V05_S20_C2_A1",
+      "type": "action",
+      "text": "我俯身系红带时抽出那两张薄纸折小，借理帽带滑进软帽衬布夹层，拿旧铜别针暗暗别住。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_C2_A2"
+    },
+    {
+      "node_id": "V05_S20_C2_A2",
+      "type": "dialogue",
+      "text": "「茶廊里风大吗？看你抬手整理了两次帽带，要是冷，我叫侍者把窗扣紧。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_A3"
+    },
+    {
+      "node_id": "V05_S20_C2_A3",
+      "type": "dialogue",
+      "text": "「廊窗漏了点夜风，束带有些松，我怕待会儿下楼失了仪态，叫门房笑话呢。劳先生费心了。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_A4"
+    },
+    {
+      "node_id": "V05_S20_C2_A4",
+      "type": "thought",
+      "text": "（纸角贴在发髻里，一点声响也没漏。他绝不敢在茶廊掀我帽子。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N025"
+    },
+    {
+      "node_id": "V05_S20_C2_B1",
+      "type": "action",
+      "text": "趁茶壶挡住视线，我把真凭据压进空银茶托的亚麻餐巾底下，再把作废旧收据塞回红带夹缝。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_C2_B2"
+    },
+    {
+      "node_id": "V05_S20_C2_B2",
+      "type": "dialogue",
+      "text": "「红带打结的手法倒是熟练，连警署档案室常用的活扣都学会了？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_B3"
+    },
+    {
+      "node_id": "V05_S20_C2_B3",
+      "type": "dialogue",
+      "text": "「父亲每晚在书房赶文书，我在旁边看得多，就顺手学了点打结的法子。这样扎着牢靠，路上手拎着也不容易散。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_B4"
+    },
+    {
+      "node_id": "V05_S20_C2_B4",
+      "type": "thought",
+      "text": "（待会儿起身替父亲收拾茶托换茶布时，借餐巾掩护就能把这两页顺进袖口暗袋。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N025"
+    },
+    {
+      "node_id": "V05_S20_C2_C1",
+      "type": "action",
+      "text": "我用铜别针挑开骑缝线，只撕下保释回执印号与梅格签押那一截角纸折进腕口，空白衬页照旧扎紧红带。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_C2_C2"
+    },
+    {
+      "node_id": "V05_S20_C2_C2",
+      "type": "dialogue",
+      "text": "「那捆纸好像响了一声，可是存放太久受了干脆，裂了口子？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_C3"
+    },
+    {
+      "node_id": "V05_S20_C2_C3",
+      "type": "dialogue",
+      "text": "「许是边角脱了点毛，我替父亲把红带绕了两道压平了，绝不会散掉半张，请先生放心。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_C2_C4"
+    },
+    {
+      "node_id": "V05_S20_C2_C4",
+      "type": "thought",
+      "text": "（印号和签押贴在我手腕内侧。送进内务部的只剩空白废纸。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N025"
+    },
+    {
+      "node_id": "V05_S20_N025",
+      "type": "action",
+      "text": "楼梯口传来皮靴声，父亲喘着气回来，把签好的领收单递给迈克罗夫特。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N026"
+    },
+    {
+      "node_id": "V05_S20_N026",
+      "type": "dialogue",
+      "text": "「先生，楼下签好了，铁皮箱的封条号码也对上了！克拉拉，那捆红带都系好了吧？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N027"
+    },
+    {
+      "node_id": "V05_S20_N027",
+      "type": "dialogue",
+      "text": "「都系好了，父亲。您过目，一点也不松，页角也都齐整着呢。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N028"
+    },
+    {
+      "node_id": "V05_S20_N028",
+      "type": "action",
+      "text": "迈克罗夫特接过红带档卷掂了掂分量，放进黑色公文袋里，目光移向我。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V05_S20_N029"
+    },
+    {
+      "node_id": "V05_S20_N029",
+      "type": "dialogue",
+      "text": "「礼拜一早上，黑边讣闻一见报，伦敦的空气就会安静很多。转告你父亲，五月十日之前，别再往贝克街或白教堂那几条巷子派巡警了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N030"
+    },
+    {
+      "node_id": "V05_S20_N030",
+      "type": "dialogue",
+      "text": "「是，福尔摩斯先生。我记着替父亲传话，回了府便再提醒他一回。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N031"
+    },
+    {
+      "node_id": "V05_S20_N031",
+      "type": "dialogue",
+      "text": "「先生放心，我一定把嘴闭严实了！克拉拉，收拾好茶具就随我回府吧，天都黑透了，别在这里打扰先生清静。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N032"
+    },
+    {
+      "node_id": "V05_S20_N032",
+      "type": "dialogue",
+      "text": "「二位慢走。白厅夜里风凉，雷斯垂德小姐把帽子系稳些，省得路上吹乱了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V05_S20_N033"
+    },
+    {
+      "node_id": "V05_S20_N033",
+      "type": "thought",
+      "text": "（五月十日还剩四天。迈克罗夫特方才的目光已在帽带与袖口打过转，今晚十一点等父亲睡熟，哪怕冒着雷宅被白厅暗桩盯梢的风险，我也得赶在礼拜一见报前去药房后巷探一趟信。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought",
+      "next_node_id": "V05_S20_N034"
+    },
+    {
+      "node_id": "V05_S20_N034",
+      "type": "narration",
+      "text": "七点五十分，我借起身收拢茶具与衣摆之机稳妥藏好纸据，屈膝行礼扶住父亲走出第欧根尼茶廊。身后廊灯渐暗，那顶深灰礼帽还搁在椅边，我已将保命的真凭据带进了五月夜雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V05_S20_C1",
+      "prompt": "迈克罗夫特突然越过父亲直接点我的名，追问梅格·凯恩的东翼通行记录与逾期旧档。我该怎么接这一句？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S20_C1_A",
+          "text": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_feign_clueless",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_A1",
+          "label": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。",
+          "source_text": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。"
+        },
+        {
+          "choice_id": "V05_S20_C1_B",
+          "text": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_deflect_to_clerk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_B1",
+          "label": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。",
+          "source_text": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。"
+        },
+        {
+          "choice_id": "V05_S20_C1_C",
+          "text": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_cite_damp_pages",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_C1",
+          "label": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。",
+          "source_text": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。"
+        }
+      ],
+      "choice_group": "V05_S20_C1"
+    },
+    {
+      "node_id": "V05_S20_C2",
+      "prompt": "矮桌上摊着内务部红带档卷，迈克罗夫特就坐在五步开外静等父亲回来。我该怎么藏住那两页保命凭据？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S20_C2_A",
+          "text": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_hide_in_bonnet",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_A1",
+          "label": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。",
+          "source_text": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。"
+        },
+        {
+          "choice_id": "V05_S20_C2_B",
+          "text": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_swap_with_dummy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_B1",
+          "label": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。",
+          "source_text": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。"
+        },
+        {
+          "choice_id": "V05_S20_C2_C",
+          "text": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_keep_receipt_corner",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_C1",
+          "label": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。",
+          "source_text": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。"
+        }
+      ],
+      "choice_group": "V05_S20_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V05_S20_N001",
+      "type": "narration",
+      "next_node_id": "V05_S20_N002",
+      "text": "一八八二年五月六日星期六傍晚七点，第欧根尼俱乐部二楼沉默厅外的茶廊里，煤气壁灯刚拨亮了一半，茶雾在暗绿墙纸上浮得很低。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V05_S20_N002",
+      "type": "action",
+      "next_node_id": "V05_S20_N003",
+      "text": "我垂眼替迈克罗夫特·福尔摩斯添了半杯热红茶。浅鸽灰蕾丝束带软帽压住鬓发，左手袖口内折别着那枚旧铜别针。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N003",
+      "type": "action",
+      "next_node_id": "V05_S20_N004",
+      "text": "迈克罗夫特把深灰礼帽搁在椅侧，拇指摩挲着黄铜怀表沿。我父亲将警帽夹在臂弯里，又摸向大衣第二颗铜扣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N004",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N005",
+      "text": "「克拉拉，茶水温度正好，倒完就退到墙边理卷宗去。大人们谈白厅的公务，别插嘴。待会儿回府我还得赶写周报呢。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N005",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N006",
+      "text": "「知道了，父亲。我把那几捆散了绳的红带卷宗再理一遍，免得待会儿您找不顺手，也省得叫先生多等。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N006",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N007",
+      "text": "「不必赶她走，警长。茶廊里闷得很，有位懂分寸的姑娘帮着归拢纸页，总比叫楼下那些笨手笨脚的茶役碰乱了强。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N007",
+      "type": "action",
+      "next_node_id": "V05_S20_N008",
+      "text": "他拨开桌上一张折好的硬纸电报抄件，纸边印着一指宽的黑边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N008",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N009",
+      "text": "「半个钟头前，伯尔尼发来的官方急电转过了白厅。五月五日午后，夏洛蒂与莫里亚蒂在迈林根上方的瀑布崖口双双失足，尸体至今未曾捞起。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N009",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N010",
+      "text": "「上帝保佑……这消息可太惊人了！福尔摩斯小姐怎么会同莫里亚蒂一起掉下悬崖？她上月还托人来局里问过南岸的货呢！先生，苏格兰场要不要马上派人……」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N010",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N011",
+      "text": "「苏格兰场什么也不用派，警长。瑞士当地已经出具了初步公函，礼拜一早上的《泰晤士报》会登出三栏短讯。伦敦要的是一份安静体面的结案，不是再多一串追问。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N011",
+      "type": "thought",
+      "next_node_id": "V05_S20_N012",
+      "text": "（双双坠崖，尸首未见。连亲哥哥都急着抢在礼拜一前封口，这黑边电报来得可真巧。我得替她把伦敦这一头的纸页看牢。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_N012",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N013",
+      "text": "「五月十日正午，欧陆电报总闸例行核验，跨海峡线路会锁死四个钟头。我打算赶在那之前把所有挂账一并收箱。警长，你带来了几样东西？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N013",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N014",
+      "text": "「全按先生昨日的吩咐装好了！这是前两日封箱后追加清出的四月三十日逾期复核副卷、老哈罗德七年前的保释骑缝底账，还有……还有东翼门房的几本杂记，都在这捆红带公文里。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N014",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1",
+      "text": "「我记着还缺一页。那个白教堂来的红发姑娘——梅格·凯恩，三月里曾借东翼侧廊出入过档案室。雷斯垂德小姐，你常替令尊整理文书，可曾见过那页通行记录？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1",
+      "type": "choice",
+      "prompt": "迈克罗夫特突然越过父亲直接点我的名，追问梅格·凯恩的东翼通行记录与逾期旧档。我该怎么接这一句？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S20_C1_A",
+          "text": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_feign_clueless",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_A1",
+          "label": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。",
+          "source_text": "装出记性糊涂的闺秀模样：只说按颜色扎捆，不晓得东翼通行记录。"
+        },
+        {
+          "choice_id": "V05_S20_C1_B",
+          "text": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_deflect_to_clerk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_B1",
+          "label": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。",
+          "source_text": "顺着父亲的官腔引向书吏：提议去查东翼门房值班老头与三月作废册。"
+        },
+        {
+          "choice_id": "V05_S20_C1_C",
+          "text": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c1_cite_damp_pages",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C1_C1",
+          "label": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。",
+          "source_text": "轻轻点出湿气发霉：借修复受潮旧纸的由头，把他的视线引开那页附单。"
+        }
+      ],
+      "choice_group": "V05_S20_C1"
+    },
+    {
+      "node_id": "V05_S20_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_A2",
+      "text": "「福尔摩斯先生抬举我了。我平时只认得蓝布封皮和红带子，那些印着门房印戳的零碎纸条，父亲从不许我乱翻，我哪里记得谁走过东翼呢？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_A3",
+      "text": "「可不是嘛！先生，我女儿整日就在家里理理针线账本，警署里头哪个东翼哪个西翼的，她哪分得清？肯定是底下书记官抄漏了！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_A4",
+      "text": "「分不清也好。姑娘家太爱记门房的出入簿，夜里容易睡不踏实。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_A4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N015",
+      "text": "（他信了三分，疑心却还悬在半空。至少我父亲替我挡了第一句话，接下来绝不能叫他看见红带夹层。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_B2",
+      "text": "「回先生的话，上回我听父亲提过一嘴，说三月里东翼门房换过一回老书记，作废的通行条全塞去地下霉库里头了。父亲，是不是该叫人去门房核一眼底簿？」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_B3",
+      "text": "「对，对！就是那个叫威尔金斯的老书记，记性比漏筛还差！先生放心，我回局里就提着他的领子查清楚，绝不叫白厅等久了！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_B4",
+      "text": "「门房那本流水账我昨夜已经让人看过了，上面干干净净，连三月二十日的墨水都像新补的。雷斯垂德小姐，你父亲手下的书记官倒是挺会省事。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_B4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N015",
+      "text": "（他连门房的流水账都翻过了。我只怕他下一秒就要伸手解开桌边那捆内务部红带。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_C2",
+      "text": "「先生说的是附在四月三十日旧档后头的那几张散页吗？前些天伦敦雨大，库房漏潮，好些骑缝章都晕开了，我帮父亲摊在窗台晾过，实在认不真切人名。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_C3",
+      "text": "「受潮的纸页晕的是墨水，晕不掉编号。你倒是细心，连哪几张页子沾了雨气都记得这么清楚。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C1_C4",
+      "text": "「克拉拉，少说两句！先生，局里地下库那扇铁窗早该修了，我回头就打报告给工务处！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C1_C4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N015",
+      "text": "（他那双眼睛在我的袖口上停了一瞬。别慌，手上的银茶匙一稳，他就抓不到半点错处。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_N015",
+      "type": "action",
+      "next_node_id": "V05_S20_N016",
+      "text": "迈克罗夫特掀开怀表盖看了一眼，咔哒合拢。我往父亲杯里夹了两块方糖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N016",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N017",
+      "text": "「前两日封走的只是主箱，老哈罗德七年前那笔保释金的经手人是老典狱官，签押副页竟还钉在这本复核底账背面。如今人不在了，这笔旧账一并压进内务部封库，免得礼拜一以后再有人拿去问议员。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N017",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N018",
+      "text": "「那是自然，那是自然！上头怎么安排，我们当警长的就怎么办。再说了，格雷格森最近也在局里到处打听这几箱旧档，我要是不赶在礼拜一前封箱交上去，倒要叫他抢去邀功！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N018",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N019",
+      "text": "「格雷格森不会再问了。下午四点我已经让人把他调去南岸查船务了。警长，你只需要把桌面这几份清单签干净，别再让下头人乱翻。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N019",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N020",
+      "text": "「调走了？好啊，那可真是太省心了！我就说嘛，白厅心里有数，知道谁才是干实事的人。克拉拉，再替先生添点热茶！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N020",
+      "type": "action",
+      "next_node_id": "V05_S20_N021",
+      "text": "茶廊门轻响，老侍者端着黄铜托盘走近，在迈克罗夫特耳边低语了两句。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N021",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N022",
+      "text": "「楼下电报房要你亲自下去签个领收号，警长。顺便把门外那只铁皮公文箱的封条号码报给值班书记，对清了再回来。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N022",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N023",
+      "text": "「哎，我这就去！克拉拉，把这捆红带子系紧了，再核一遍页数，我上楼前得全装好，可别出岔子。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N023",
+      "type": "action",
+      "next_node_id": "V05_S20_N024",
+      "text": "父亲夹紧礼帽匆匆下了楼梯。迈克罗夫特望向窗外雨雾，把那捆红带档卷留在了我面前的矮桌上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N024",
+      "type": "thought",
+      "next_node_id": "V05_S20_C2",
+      "text": "（方才替父亲捆扎时，我摸到复核底账第三页里还夹着凯恩小姐留的真签押副页与老哈罗德保释回执。一旦封进内务部，她的退路就彻底断了。只剩不到一分钟。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_C2",
+      "type": "choice",
+      "prompt": "矮桌上摊着内务部红带档卷，迈克罗夫特就坐在五步开外静等父亲回来。我该怎么藏住那两页保命凭据？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V05_S20_C2_A",
+          "text": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_hide_in_bonnet",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_A1",
+          "label": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。",
+          "source_text": "借整理蕾丝软帽束带与袖口铜别针之机，将两页真副页折入帽衬暗夹层。"
+        },
+        {
+          "choice_id": "V05_S20_C2_B",
+          "text": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_swap_with_dummy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_B1",
+          "label": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。",
+          "source_text": "用事先备好的作废旧收据抽换真副页，把真页塞进空银茶托夹布底下。"
+        },
+        {
+          "choice_id": "V05_S20_C2_C",
+          "text": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v05_s20_c2_keep_receipt_corner",
+              "value": true
+            }
+          ],
+          "next_node_id": "V05_S20_C2_C1",
+          "label": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。",
+          "source_text": "只抽出老哈罗德保释回执与梅格签押骑缝角，其余空白纸页照原样扎紧红带。"
+        }
+      ],
+      "choice_group": "V05_S20_C2"
+    },
+    {
+      "node_id": "V05_S20_C2_A1",
+      "type": "action",
+      "next_node_id": "V05_S20_C2_A2",
+      "text": "我俯身系红带时抽出那两张薄纸折小，借理帽带滑进软帽衬布夹层，拿旧铜别针暗暗别住。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_A3",
+      "text": "「茶廊里风大吗？看你抬手整理了两次帽带，要是冷，我叫侍者把窗扣紧。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_A4",
+      "text": "「廊窗漏了点夜风，束带有些松，我怕待会儿下楼失了仪态，叫门房笑话呢。劳先生费心了。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_A4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N025",
+      "text": "（纸角贴在发髻里，一点声响也没漏。他绝不敢在茶廊掀我帽子。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_C2_B1",
+      "type": "action",
+      "next_node_id": "V05_S20_C2_B2",
+      "text": "趁茶壶挡住视线，我把真凭据压进空银茶托的亚麻餐巾底下，再把作废旧收据塞回红带夹缝。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_B3",
+      "text": "「红带打结的手法倒是熟练，连警署档案室常用的活扣都学会了？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_B4",
+      "text": "「父亲每晚在书房赶文书，我在旁边看得多，就顺手学了点打结的法子。这样扎着牢靠，路上手拎着也不容易散。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_B4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N025",
+      "text": "（待会儿起身替父亲收拾茶托换茶布时，借餐巾掩护就能把这两页顺进袖口暗袋。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_C2_C1",
+      "type": "action",
+      "next_node_id": "V05_S20_C2_C2",
+      "text": "我用铜别针挑开骑缝线，只撕下保释回执印号与梅格签押那一截角纸折进腕口，空白衬页照旧扎紧红带。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_C3",
+      "text": "「那捆纸好像响了一声，可是存放太久受了干脆，裂了口子？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_C2_C4",
+      "text": "「许是边角脱了点毛，我替父亲把红带绕了两道压平了，绝不会散掉半张，请先生放心。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_C2_C4",
+      "type": "thought",
+      "next_node_id": "V05_S20_N025",
+      "text": "（印号和签押贴在我手腕内侧。送进内务部的只剩空白废纸。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_N025",
+      "type": "action",
+      "next_node_id": "V05_S20_N026",
+      "text": "楼梯口传来皮靴声，父亲喘着气回来，把签好的领收单递给迈克罗夫特。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N026",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N027",
+      "text": "「先生，楼下签好了，铁皮箱的封条号码也对上了！克拉拉，那捆红带都系好了吧？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N027",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N028",
+      "text": "「都系好了，父亲。您过目，一点也不松，页角也都齐整着呢。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N028",
+      "type": "action",
+      "next_node_id": "V05_S20_N029",
+      "text": "迈克罗夫特接过红带档卷掂了掂分量，放进黑色公文袋里，目光移向我。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V05_S20_N029",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N030",
+      "text": "「礼拜一早上，黑边讣闻一见报，伦敦的空气就会安静很多。转告你父亲，五月十日之前，别再往贝克街或白教堂那几条巷子派巡警了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N030",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N031",
+      "text": "「是，福尔摩斯先生。我记着替父亲传话，回了府便再提醒他一回。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N031",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N032",
+      "text": "「先生放心，我一定把嘴闭严实了！克拉拉，收拾好茶具就随我回府吧，天都黑透了，别在这里打扰先生清静。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N032",
+      "type": "dialogue",
+      "next_node_id": "V05_S20_N033",
+      "text": "「二位慢走。白厅夜里风凉，雷斯垂德小姐把帽子系稳些，省得路上吹乱了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V05_S20_N033",
+      "type": "thought",
+      "next_node_id": "V05_S20_N034",
+      "text": "（五月十日还剩四天。迈克罗夫特方才的目光已在帽带与袖口打过转，今晚十一点等父亲睡熟，哪怕冒着雷宅被白厅暗桩盯梢的风险，我也得赶在礼拜一见报前去药房后巷探一趟信。）",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V05_S20_N034",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "七点五十分，我借起身收拢茶具与衣摆之机稳妥藏好纸据，屈膝行礼扶住父亲走出第欧根尼茶廊。身后廊灯渐暗，那顶深灰礼帽还搁在椅边，我已将保命的真凭据带进了五月夜雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}
