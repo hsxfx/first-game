@@ -1,0 +1,293 @@
+{
+  "id": "route_blackfriars_arch",
+  "slug": "blackfriars_arch",
+  "title": "Blackfriars bridge arch and wet steps",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R4_S27.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "arch",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.2,
+        10.0
+      ],
+      "position": [
+        0,
+        2.4,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "grate",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.6,
+        0.08
+      ],
+      "position": [
+        0.0,
+        0.8,
+        -4.9
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bridge_pier",
+      "kind": "box",
+      "size": [
+        0.6,
+        2.2,
+        0.6
+      ],
+      "position": [
+        -1.1,
+        1.1,
+        -2.4
+      ],
+      "color": "stone",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wet_step",
+      "kind": "box",
+      "size": [
+        2.2,
+        0.14,
+        0.5
+      ],
+      "position": [
+        0.0,
+        0.08,
+        2.6
+      ],
+      "color": "wet",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "proof_sheet",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.02,
+        0.4
+      ],
+      "position": [
+        0.4,
+        0.2,
+        0.2
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "arch_lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "arch_pier_b",
+      "kind": "box",
+      "size": [
+        0.7,
+        2.3,
+        0.7
+      ],
+      "position": [
+        1.1,
+        1.15,
+        -2.4
+      ],
+      "color": "stone",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wet_step_b",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.12,
+        0.5
+      ],
+      "position": [
+        0.0,
+        0.06,
+        2.8
+      ],
+      "color": "wet",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r4_s27_player",
+      "kind": "spawn",
+      "scene_id": "R4_S27",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S27",
+      "position": [
+        0,
+        0,
+        3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s27_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R4_S27",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R4_S27",
+      "position": [
+        0,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_blackfriars_arch_door",
+      "kind": "exit",
+      "label": "Doorway exit from blackfriars_arch",
+      "position": [
+        0.0,
+        0.0,
+        -4.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_blackfriars_arch_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 10.5,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ]
+    },
+    {
+      "id": "light_blackfriars_arch_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 12.5,
+      "position": [
+        -1.6,
+        1.677,
+        1.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "id": "route_opera_carriage_shed",
+  "slug": "opera_carriage_shed",
+  "title": "Royal Opera side-alley carriage shed and prop store",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R4_S06.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "carriage",
+      "kind": "box",
+      "size": [
+        1.5,
+        1.4,
+        2.0
+      ],
+      "position": [
+        0.0,
+        0.8,
+        -3.35
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "prop_crate",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.6,
+        0.6
+      ],
+      "position": [
+        1.2,
+        0.35,
+        1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "score_box",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.2,
+        0.3
+      ],
+      "position": [
+        1.2,
+        0.75,
+        1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shed_lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 1.8,
+      "size": [
+        0.12,
+        1.8,
+        0.12
+      ],
+      "position": [
+        -1.4,
+        0.9,
+        2.6
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "opera_carriage",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.5,
+        2.1
+      ],
+      "position": [
+        0.0,
+        0.85,
+        -3.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "prop_flat",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.6,
+        0.08
+      ],
+      "position": [
+        1.3,
+        0.9,
+        2.2
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r4_s06_player",
+      "kind": "spawn",
+      "scene_id": "R4_S06",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S06",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s06_char_irene",
+      "kind": "stand",
+      "scene_id": "R4_S06",
+      "character_id": "char_irene",
+      "label": "char_irene stand for R4_S06",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r4_s06_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R4_S06",
+      "character_id": "char_npc_hans",
+      "label": "char_npc_hans stand for R4_S06",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_opera_carriage_shed_door",
+      "kind": "exit",
+      "label": "Doorway exit from opera_carriage_shed",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_opera_carriage_shed_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 11.4,
+      "position": [
+        0.0,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_opera_carriage_shed_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 13.8,
+      "position": [
+        2.16,
+        2.052,
+        -1.44
+      ]
+    }
+  ]
+}

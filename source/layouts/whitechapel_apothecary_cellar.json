@@ -1,0 +1,523 @@
+{
+  "id": "loc_whitechapel_apothecary_cellar",
+  "slug": "whitechapel_apothecary_cellar",
+  "title": "Whitechapel apothecary locked cellar",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R1_S01, R1_S06.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        2.4,
+        0.16
+      ],
+      "position": [
+        0,
+        1.2,
+        -2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        2.4,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.2,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        2.4,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.2,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "whitechapel_apothecary_cellar_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.4,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.4,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        0.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.1,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_door",
+      "kind": "box",
+      "size": [
+        1.1,
+        2.0,
+        0.08
+      ],
+      "position": [
+        0,
+        1.0,
+        2.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "brazier",
+      "kind": "cylinder",
+      "radius": 0.22,
+      "height": 0.4,
+      "size": [
+        0.44,
+        0.4,
+        0.44
+      ],
+      "position": [
+        1.6,
+        0.2,
+        -1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "ledger_shelf",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.2,
+        0.28
+      ],
+      "position": [
+        2.2,
+        0.7,
+        -1.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "account_book",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.04,
+        0.36
+      ],
+      "position": [
+        0.3,
+        0.76,
+        -0.4
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "coal_brazier",
+      "kind": "cylinder",
+      "radius": 0.28,
+      "height": 0.46,
+      "size": [
+        0.56,
+        0.46,
+        0.56
+      ],
+      "position": [
+        -1.8,
+        0.23,
+        -1.6
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_bolt_bar",
+      "kind": "box",
+      "size": [
+        1.0,
+        0.08,
+        0.08
+      ],
+      "position": [
+        0.0,
+        1.4,
+        2.42
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_jar",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.28,
+        0.16
+      ],
+      "position": [
+        2.0,
+        1.4,
+        -1.8
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_rack",
+      "kind": "box",
+      "size": [
+        1.5,
+        1.3,
+        0.28
+      ],
+      "position": [
+        2.15,
+        0.75,
+        0.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "jar_a",
+      "kind": "cylinder",
+      "radius": 0.09,
+      "height": 0.28,
+      "size": [
+        0.18,
+        0.28,
+        0.18
+      ],
+      "position": [
+        1.8,
+        1.52,
+        0.4
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "jar_b",
+      "kind": "cylinder",
+      "radius": 0.09,
+      "height": 0.34,
+      "size": [
+        0.18,
+        0.34,
+        0.18
+      ],
+      "position": [
+        2.1,
+        1.55,
+        0.4
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "jar_c",
+      "kind": "cylinder",
+      "radius": 0.09,
+      "height": 0.26,
+      "size": [
+        0.18,
+        0.26,
+        0.18
+      ],
+      "position": [
+        2.4,
+        1.51,
+        0.4
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "coal_sack",
+      "kind": "box",
+      "size": [
+        0.45,
+        0.4,
+        0.35
+      ],
+      "position": [
+        -1.6,
+        0.22,
+        1.3
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r1_s01_player",
+      "kind": "spawn",
+      "scene_id": "R1_S01",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S01",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s01_char_judith",
+      "kind": "stand",
+      "scene_id": "R1_S01",
+      "character_id": "char_judith",
+      "label": "char_judith stand for R1_S01",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "spawn_r1_s06_player",
+      "kind": "spawn",
+      "scene_id": "R1_S06",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S06",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s06_char_npc_harold",
+      "kind": "stand",
+      "scene_id": "R1_S06",
+      "character_id": "char_npc_harold",
+      "label": "char_npc_harold stand for R1_S06",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r1_s06_char_charlotte",
+      "kind": "stand",
+      "scene_id": "R1_S06",
+      "character_id": "char_charlotte",
+      "label": "char_charlotte stand for R1_S06",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r1_s06_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R1_S06",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R1_S06",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_whitechapel_apothecary_cellar_door",
+      "kind": "exit",
+      "label": "Doorway exit from whitechapel_apothecary_cellar",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_whitechapel_apothecary_cellar_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.15,
+        0.41
+      ]
+    },
+    {
+      "id": "light_whitechapel_apothecary_cellar_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        1.677,
+        1.048
+      ]
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "id": "route_north_bank_gas_meter",
+  "slug": "north_bank_gas_meter",
+  "title": "North bank gas meter house",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R1_S37.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "north_bank_gas_meter_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        0.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "gas_meter",
+      "kind": "cylinder",
+      "radius": 0.38,
+      "height": 0.9,
+      "size": [
+        0.76,
+        0.9,
+        0.76
+      ],
+      "position": [
+        1.8,
+        0.5,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "pressure_gauge",
+      "kind": "cylinder",
+      "radius": 0.12,
+      "height": 0.08,
+      "size": [
+        0.24,
+        0.08,
+        0.24
+      ],
+      "position": [
+        1.8,
+        1.1,
+        1.4
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "pipe_run",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.1,
+        0.1
+      ],
+      "position": [
+        0.2,
+        1.8,
+        -2.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_door_plate",
+      "kind": "box",
+      "size": [
+        1.0,
+        1.8,
+        0.06
+      ],
+      "position": [
+        0.0,
+        0.95,
+        2.48
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "meter_drum",
+      "kind": "cylinder",
+      "radius": 0.5,
+      "height": 1.1,
+      "size": [
+        1.0,
+        1.1,
+        1.0
+      ],
+      "position": [
+        -1.6,
+        0.6,
+        1.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "gas_pipe",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.12,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.0,
+        -2.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r1_s37_player",
+      "kind": "spawn",
+      "scene_id": "R1_S37",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S37",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s37_char_charlotte",
+      "kind": "stand",
+      "scene_id": "R1_S37",
+      "character_id": "char_charlotte",
+      "label": "char_charlotte stand for R1_S37",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r1_s37_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R1_S37",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R1_S37",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r1_s37_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R1_S37",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R1_S37",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_north_bank_gas_meter_door",
+      "kind": "exit",
+      "label": "Doorway exit from north_bank_gas_meter",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_north_bank_gas_meter_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_north_bank_gas_meter_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        2.067,
+        1.048
+      ]
+    }
+  ]
+}

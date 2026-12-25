@@ -1,0 +1,363 @@
+{
+  "id": "route_greenwich_flatboat",
+  "slug": "greenwich_flatboat",
+  "title": "Greenwich channel flatboat and slipway",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S29.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.08,
+        5.0
+      ],
+      "position": [
+        0,
+        -0.04,
+        -0.2
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.0
+      ],
+      "position": [
+        -1.2,
+        0.9,
+        -0.2
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.0
+      ],
+      "position": [
+        1.2,
+        0.9,
+        -0.2
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_a",
+      "kind": "box",
+      "size": [
+        0.29999999999999993,
+        1.8,
+        0.08
+      ],
+      "position": [
+        -1.05,
+        0.9,
+        -2.7
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_b",
+      "kind": "box",
+      "size": [
+        0.9,
+        1.8,
+        0.08
+      ],
+      "position": [
+        0.75,
+        0.9,
+        -2.7
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "greenwich_flatboat_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.9,
+        -3.25
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_b",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0,
+        0.55,
+        2.3
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_l",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        -0.7,
+        0.28,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_r",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        0.7,
+        0.28,
+        0.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.12,
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "position": [
+        -0.3,
+        1.6,
+        -0.3
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "thwart",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.08,
+        0.28
+      ],
+      "position": [
+        -0.7,
+        0.42,
+        0.0
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "oar_port",
+      "kind": "cylinder",
+      "radius": 0.03,
+      "height": 1.8,
+      "size": [
+        0.06,
+        1.8,
+        0.06
+      ],
+      "position": [
+        -0.9,
+        0.5,
+        0.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "envelope",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.02,
+        0.3
+      ],
+      "position": [
+        0.55,
+        0.5,
+        0.1
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "signal_lamp",
+      "kind": "box",
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.8,
+        1.2,
+        -1.6
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "flatboat_thwart",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.08,
+        0.3
+      ],
+      "position": [
+        -0.5,
+        0.46,
+        -1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "flatboat_oar",
+      "kind": "cylinder",
+      "radius": 0.035,
+      "height": 2.0,
+      "size": [
+        0.07,
+        2.0,
+        0.07
+      ],
+      "position": [
+        -0.95,
+        0.55,
+        0.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s29_player",
+      "kind": "spawn",
+      "scene_id": "R2_S29",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S29",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s29_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R2_S29",
+      "character_id": "char_npc_dockhand",
+      "label": "char_npc_dockhand stand for R2_S29",
+      "position": [
+        0,
+        0,
+        0.2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_greenwich_flatboat_door",
+      "kind": "exit",
+      "label": "Doorway exit from greenwich_flatboat",
+      "position": [
+        -0.3,
+        0.0,
+        -2.28
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_greenwich_flatboat_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 5.64,
+      "position": [
+        0.0,
+        2.15,
+        -0.63
+      ]
+    },
+    {
+      "id": "light_greenwich_flatboat_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 6.83,
+      "position": [
+        1.069,
+        1.548,
+        -1.343
+      ]
+    }
+  ]
+}

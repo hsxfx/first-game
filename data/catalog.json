@@ -1,0 +1,5441 @@
+{
+  "maps": [
+    {
+      "id": "LOC_whitechapel_apothecary",
+      "slug": "whitechapel_apothecary",
+      "title": "Whitechapel back-alley apothecary and wet brick lane",
+      "glb": "assets/maps/whitechapel_apothecary.glb",
+      "spawn": "spawn_v01_s09_player_door",
+      "reused_from": "cursor/opening-blockout-maps-5ebf",
+      "reuse": "Same Harold Whitechapel shop, counter, and back alley as the opening pharmacy map."
+    },
+    {
+      "id": "LOC_baker_street_221b",
+      "slug": "baker_street_221b",
+      "title": "221B Baker Street porch, stair, and sitting room",
+      "glb": "assets/maps/baker_street_221b.glb",
+      "spawn": "spawn_v01_s15_player_mat",
+      "reused_from": "cursor/opening-blockout-maps-5ebf",
+      "reuse": "Same 221B sitting room and stair as the opening Baker Street map."
+    },
+    {
+      "id": "LOC_royal_opera_dressing_room",
+      "slug": "royal_opera_dressing_room",
+      "title": "Royal Opera principal dressing room",
+      "glb": "assets/maps/royal_opera_dressing_room.glb",
+      "spawn": "spawn_v01_s17_player_door",
+      "reused_from": "cursor/opening-blockout-maps-5ebf",
+      "reuse": "Same Royal Opera dressing room. Route id loc_royal_opera_dressing_room is that room."
+    },
+    {
+      "id": "LOC_royal_opera_backstage",
+      "slug": "royal_opera_backstage",
+      "title": "Royal Opera backstage corridor and Adler dressing room",
+      "glb": "assets/maps/royal_opera_backstage.glb",
+      "spawn": "spawn_v01_s04_player_side_door",
+      "reused_from": "cursor/opening-blockout-maps-5ebf",
+      "reuse": "Same opera backstage corridor and dressing approach as the opening map."
+    },
+    {
+      "id": "LOC_scotland_yard_lestrade_backyard",
+      "slug": "scotland_yard",
+      "title": "Scotland Yard gate, copy shop, and Lestrade backyard",
+      "glb": "assets/maps/scotland_yard.glb",
+      "spawn": "spawn_v01_s03_player_yard_gate",
+      "reused_from": "cursor/opening-blockout-maps-5ebf",
+      "reuse": "Same Yard gate and backyard. Later archive rooms stay on their own maps."
+    },
+    {
+      "id": "loc_whitechapel_apothecary_cellar",
+      "slug": "whitechapel_apothecary_cellar",
+      "title": "Whitechapel apothecary locked cellar",
+      "glb": "assets/maps/whitechapel_apothecary_cellar.glb",
+      "spawn": "spawn_r1_s01_player",
+      "scenes": [
+        "R1_S01",
+        "R1_S06"
+      ]
+    },
+    {
+      "id": "route_shadwell_tea_shed",
+      "slug": "shadwell_tea_shed",
+      "title": "Shadwell dock tea shed and west transfer yard",
+      "glb": "assets/maps/shadwell_tea_shed.glb",
+      "spawn": "spawn_r1_s04_player",
+      "scenes": [
+        "R1_S04"
+      ]
+    },
+    {
+      "id": "route_st_pancras_coal_shed",
+      "slug": "st_pancras_coal_shed",
+      "title": "St Pancras goods station east coal shed",
+      "glb": "assets/maps/st_pancras_coal_shed.glb",
+      "spawn": "spawn_r1_s07_player",
+      "scenes": [
+        "R1_S07"
+      ]
+    },
+    {
+      "id": "route_baker_alley_tea_shed",
+      "slug": "baker_alley_tea_shed",
+      "title": "Alley tea shed and old telegraph agency porch",
+      "glb": "assets/maps/baker_alley_tea_shed.glb",
+      "spawn": "spawn_r1_s08_player",
+      "scenes": [
+        "R1_S08"
+      ]
+    },
+    {
+      "id": "route_black_anchor_yard",
+      "slug": "black_anchor_yard",
+      "title": "Black Anchor yard, brick kiln, and warehouse lane",
+      "glb": "assets/maps/black_anchor_yard.glb",
+      "spawn": "spawn_r1_s09_player",
+      "scenes": [
+        "R1_S09",
+        "R1_S10",
+        "R1_S11"
+      ]
+    },
+    {
+      "id": "route_chandler_boat_shop",
+      "slug": "chandler_boat_shop",
+      "title": "Southbank chandler lane and old boat shed",
+      "glb": "assets/maps/chandler_boat_shop.glb",
+      "spawn": "spawn_r1_s13_player",
+      "scenes": [
+        "R1_S13"
+      ]
+    },
+    {
+      "id": "route_clocktower_street_countinghouse",
+      "slug": "clocktower_street_countinghouse",
+      "title": "Clocktower Street counting-house counter and gallery",
+      "glb": "assets/maps/clocktower_street_countinghouse.glb",
+      "spawn": "spawn_r1_s14_player",
+      "scenes": [
+        "R1_S14"
+      ]
+    },
+    {
+      "id": "route_whitehall_south_telegraph",
+      "slug": "whitehall_south_telegraph",
+      "title": "Whitehall south telegraph office",
+      "glb": "assets/maps/whitehall_south_telegraph.glb",
+      "spawn": "spawn_r1_s17_player",
+      "scenes": [
+        "R1_S17",
+        "R5_S19"
+      ]
+    },
+    {
+      "id": "route_pall_mall_watchmaker",
+      "slug": "pall_mall_watchmaker",
+      "title": "Pall Mall watchmaker shop and pendulum cellar",
+      "glb": "assets/maps/pall_mall_watchmaker.glb",
+      "spawn": "spawn_r1_s18_player",
+      "scenes": [
+        "R1_S18"
+      ]
+    },
+    {
+      "id": "route_victoria_marshalling_yard",
+      "slug": "victoria_marshalling_yard",
+      "title": "Victoria south marshalling yard and mail van",
+      "glb": "assets/maps/victoria_marshalling_yard.glb",
+      "spawn": "spawn_r1_s22_player",
+      "scenes": [
+        "R1_S22"
+      ]
+    },
+    {
+      "id": "route_st_martin_clinic_cellar",
+      "slug": "st_martin_clinic_cellar",
+      "title": "St Martin poor clinic drug cellar",
+      "glb": "assets/maps/st_martin_clinic_cellar.glb",
+      "spawn": "spawn_r1_s24_player",
+      "scenes": [
+        "R1_S24"
+      ]
+    },
+    {
+      "id": "route_east_dock_lock",
+      "slug": "east_dock_lock",
+      "title": "East Dock lock hut, iron bridge, and coal barge hatch",
+      "glb": "assets/maps/east_dock_lock.glb",
+      "spawn": "spawn_r1_s27_player",
+      "scenes": [
+        "R1_S27",
+        "R1_S28"
+      ]
+    },
+    {
+      "id": "route_north_bank_coal_shed_7",
+      "slug": "north_bank_coal_shed_7",
+      "title": "North bank coal shed 7 scale platform",
+      "glb": "assets/maps/north_bank_coal_shed_7.glb",
+      "spawn": "spawn_r1_s29_player",
+      "scenes": [
+        "R1_S29"
+      ]
+    },
+    {
+      "id": "route_postal_barge_wharf",
+      "slug": "postal_barge_wharf",
+      "title": "Old postal barge wharf and steam barge deck",
+      "glb": "assets/maps/postal_barge_wharf.glb",
+      "spawn": "spawn_r1_s30_player",
+      "scenes": [
+        "R1_S30"
+      ]
+    },
+    {
+      "id": "route_st_bartholomew_bell_tower",
+      "slug": "st_bartholomew_bell_tower",
+      "title": "St Bartholomew bell tower stair and loft",
+      "glb": "assets/maps/st_bartholomew_bell_tower.glb",
+      "spawn": "spawn_r1_s32_player",
+      "scenes": [
+        "R1_S32",
+        "R1_S33"
+      ]
+    },
+    {
+      "id": "route_north_bank_gas_meter",
+      "slug": "north_bank_gas_meter",
+      "title": "North bank gas meter house",
+      "glb": "assets/maps/north_bank_gas_meter.glb",
+      "spawn": "spawn_r1_s37_player",
+      "scenes": [
+        "R1_S37"
+      ]
+    },
+    {
+      "id": "route_limehouse_drydock_office",
+      "slug": "limehouse_drydock_office",
+      "title": "Limehouse dry dock warehouse office",
+      "glb": "assets/maps/limehouse_drydock_office.glb",
+      "spawn": "spawn_r1_s38_player",
+      "scenes": [
+        "R1_S38"
+      ]
+    },
+    {
+      "id": "loc_four_wheeler_to_south_bank",
+      "slug": "four_wheeler_south_bank",
+      "title": "Closed four-wheeler from Whitehall to the south bank",
+      "glb": "assets/maps/four_wheeler_south_bank.glb",
+      "spawn": "spawn_r2_s01_player",
+      "scenes": [
+        "R2_S01"
+      ]
+    },
+    {
+      "id": "route_london_bridge_cold_store",
+      "slug": "london_bridge_cold_store",
+      "title": "London Bridge south yard and cold store 3",
+      "glb": "assets/maps/london_bridge_cold_store.glb",
+      "spawn": "spawn_r2_s03_player",
+      "scenes": [
+        "R2_S03"
+      ]
+    },
+    {
+      "id": "route_city_transfer_yard",
+      "slug": "city_transfer_yard",
+      "title": "City transfer warehouse street and side yard",
+      "glb": "assets/maps/city_transfer_yard.glb",
+      "spawn": "spawn_r2_s04_player",
+      "scenes": [
+        "R2_S04"
+      ]
+    },
+    {
+      "id": "route_salt_warehouse_loft",
+      "slug": "salt_warehouse_loft",
+      "title": "Thames south salt warehouse loft study",
+      "glb": "assets/maps/salt_warehouse_loft.glb",
+      "spawn": "spawn_r2_s06_player",
+      "scenes": [
+        "R2_S06",
+        "R2_S07"
+      ]
+    },
+    {
+      "id": "route_borough_print_shop",
+      "slug": "borough_print_shop",
+      "title": "Borough market print shop back room",
+      "glb": "assets/maps/borough_print_shop.glb",
+      "spawn": "spawn_r2_s08_player",
+      "scenes": [
+        "R2_S08"
+      ]
+    },
+    {
+      "id": "route_waterloo_laundry_yard",
+      "slug": "waterloo_laundry_yard",
+      "title": "Waterloo laundry yard and Charing Cross goods canopy",
+      "glb": "assets/maps/waterloo_laundry_yard.glb",
+      "spawn": "spawn_r2_s09_player",
+      "scenes": [
+        "R2_S09"
+      ]
+    },
+    {
+      "id": "route_charing_cross_goods_shed",
+      "slug": "charing_cross_goods_shed",
+      "title": "Charing Cross goods shed and bookstall gate",
+      "glb": "assets/maps/charing_cross_goods_shed.glb",
+      "spawn": "spawn_r2_s10_player",
+      "scenes": [
+        "R2_S10"
+      ]
+    },
+    {
+      "id": "route_charing_cross_rail_tunnel",
+      "slug": "charing_cross_rail_tunnel",
+      "title": "Abandoned Charing Cross rail tunnel",
+      "glb": "assets/maps/charing_cross_rail_tunnel.glb",
+      "spawn": "spawn_r2_s11_player",
+      "scenes": [
+        "R2_S11"
+      ]
+    },
+    {
+      "id": "route_bridge_pier_freight_gate",
+      "slug": "bridge_pier_freight_gate",
+      "title": "Bridge pier freight platform and river gate",
+      "glb": "assets/maps/bridge_pier_freight_gate.glb",
+      "spawn": "spawn_r2_s13_player",
+      "scenes": [
+        "R2_S13"
+      ]
+    },
+    {
+      "id": "route_sugar_factory_cellar",
+      "slug": "sugar_factory_cellar",
+      "title": "Old sugar factory underground room",
+      "glb": "assets/maps/sugar_factory_cellar.glb",
+      "spawn": "spawn_r2_s14_player",
+      "scenes": [
+        "R2_S14"
+      ]
+    },
+    {
+      "id": "route_southbank_pawn_backroom",
+      "slug": "southbank_pawn_backroom",
+      "title": "Southbank pawnshop engraving back room",
+      "glb": "assets/maps/southbank_pawn_backroom.glb",
+      "spawn": "spawn_r2_s17_player",
+      "scenes": [
+        "R2_S17"
+      ]
+    },
+    {
+      "id": "route_blackfriars_north_skiff",
+      "slug": "blackfriars_north_skiff",
+      "title": "Blackfriars north bank unlit skiff landing",
+      "glb": "assets/maps/blackfriars_north_skiff.glb",
+      "spawn": "spawn_r2_s18_player",
+      "scenes": [
+        "R2_S18"
+      ]
+    },
+    {
+      "id": "route_north_bank_coal_culvert",
+      "slug": "north_bank_coal_culvert",
+      "title": "Iron barge deck and north bank coal culvert",
+      "glb": "assets/maps/north_bank_coal_culvert.glb",
+      "spawn": "spawn_r2_s20_player",
+      "scenes": [
+        "R2_S20"
+      ]
+    },
+    {
+      "id": "route_drydock_ferry_hut",
+      "slug": "drydock_ferry_hut",
+      "title": "Abandoned dry dock walk and ferryman hut",
+      "glb": "assets/maps/drydock_ferry_hut.glb",
+      "spawn": "spawn_r2_s22_player",
+      "scenes": [
+        "R2_S22"
+      ]
+    },
+    {
+      "id": "route_math_society_side_hall",
+      "slug": "math_society_side_hall",
+      "title": "North bank mathematical society side hall",
+      "glb": "assets/maps/math_society_side_hall.glb",
+      "spawn": "spawn_r2_s24_player",
+      "scenes": [
+        "R2_S24"
+      ]
+    },
+    {
+      "id": "route_red_lamp_pier",
+      "slug": "red_lamp_pier",
+      "title": "Red lamp buoy pier and Black Heron boat",
+      "glb": "assets/maps/red_lamp_pier.glb",
+      "spawn": "spawn_r2_s27_player",
+      "scenes": [
+        "R2_S27"
+      ]
+    },
+    {
+      "id": "route_rope_store_east",
+      "slug": "rope_store_east",
+      "title": "Abandoned rope store and night punt stage",
+      "glb": "assets/maps/rope_store_east.glb",
+      "spawn": "spawn_r2_s28_player",
+      "scenes": [
+        "R2_S28"
+      ]
+    },
+    {
+      "id": "route_greenwich_flatboat",
+      "slug": "greenwich_flatboat",
+      "title": "Greenwich channel flatboat and slipway",
+      "glb": "assets/maps/greenwich_flatboat.glb",
+      "spawn": "spawn_r2_s29_player",
+      "scenes": [
+        "R2_S29"
+      ]
+    },
+    {
+      "id": "route_greenwich_winch_shed",
+      "slug": "greenwich_winch_shed",
+      "title": "Greenwich winch shed and ledger table",
+      "glb": "assets/maps/greenwich_winch_shed.glb",
+      "spawn": "spawn_r2_s30_player",
+      "scenes": [
+        "R2_S30"
+      ]
+    },
+    {
+      "id": "route_greenwich_drain_culvert",
+      "slug": "greenwich_drain_culvert",
+      "title": "Half-flooded gate well and Greenwich coal quay",
+      "glb": "assets/maps/greenwich_drain_culvert.glb",
+      "spawn": "spawn_r2_s32_player",
+      "scenes": [
+        "R2_S32"
+      ]
+    },
+    {
+      "id": "route_greenwich_coal_yard",
+      "slug": "greenwich_coal_yard",
+      "title": "Greenwich old coal yard and berth 3",
+      "glb": "assets/maps/greenwich_coal_yard.glb",
+      "spawn": "spawn_r2_s33_player",
+      "scenes": [
+        "R2_S33",
+        "R3_S38"
+      ]
+    },
+    {
+      "id": "route_saviour_culvert",
+      "slug": "saviour_culvert",
+      "title": "St Saviour lane culvert and S-14 water grate",
+      "glb": "assets/maps/saviour_culvert.glb",
+      "spawn": "spawn_r2_s37_player",
+      "scenes": [
+        "R2_S37"
+      ]
+    },
+    {
+      "id": "route_east_india_dock",
+      "slug": "east_india_dock",
+      "title": "East India Dock outer gate, quay, and weigh house",
+      "glb": "assets/maps/east_india_dock.glb",
+      "spawn": "spawn_r2_s38_player",
+      "scenes": [
+        "R2_S38",
+        "R3_S04"
+      ]
+    },
+    {
+      "id": "loc_home_office_vault_3_anteroom",
+      "slug": "home_office_vault_anteroom",
+      "title": "Home Office vault 3 anteroom",
+      "glb": "assets/maps/home_office_vault_anteroom.glb",
+      "spawn": "spawn_r3_s01_player",
+      "scenes": [
+        "R3_S01"
+      ]
+    },
+    {
+      "id": "route_north_bank_customs_archive",
+      "slug": "north_bank_customs_archive",
+      "title": "London Bridge north telegraph side hall and shipping archive",
+      "glb": "assets/maps/north_bank_customs_archive.glb",
+      "spawn": "spawn_r3_s03_player",
+      "scenes": [
+        "R3_S03"
+      ]
+    },
+    {
+      "id": "route_side_street_clinic",
+      "slug": "side_street_clinic",
+      "title": "Side-street clinic medicine back room",
+      "glb": "assets/maps/side_street_clinic.glb",
+      "spawn": "spawn_r3_s08_player",
+      "scenes": [
+        "R3_S08"
+      ]
+    },
+    {
+      "id": "route_pall_mall_medical_carriage",
+      "slug": "pall_mall_medical_carriage",
+      "title": "Pall Mall west fog lane and medical bureau carriage",
+      "glb": "assets/maps/pall_mall_medical_carriage.glb",
+      "spawn": "spawn_r3_s09_player",
+      "scenes": [
+        "R3_S09"
+      ]
+    },
+    {
+      "id": "route_diogenes_visitor_room",
+      "slug": "diogenes_visitor_room",
+      "title": "Diogenes Club gatehouse and visitor room",
+      "glb": "assets/maps/diogenes_visitor_room.glb",
+      "spawn": "spawn_r3_s07_player",
+      "scenes": [
+        "R3_S07",
+        "R6_S08"
+      ]
+    },
+    {
+      "id": "route_diogenes_cold_hall",
+      "slug": "diogenes_cold_hall",
+      "title": "Diogenes Club side door and cold hall",
+      "glb": "assets/maps/diogenes_cold_hall.glb",
+      "spawn": "spawn_r3_s10_player",
+      "scenes": [
+        "R3_S10",
+        "R6_S11",
+        "R6_S13"
+      ]
+    },
+    {
+      "id": "route_whitehall_mail_sorting",
+      "slug": "whitehall_mail_sorting",
+      "title": "Whitehall mail transfer stair and sorting corridor",
+      "glb": "assets/maps/whitehall_mail_sorting.glb",
+      "spawn": "spawn_r3_s11_player",
+      "scenes": [
+        "R3_S11"
+      ]
+    },
+    {
+      "id": "route_dover_mail_train",
+      "slug": "dover_mail_train",
+      "title": "South-eastern mail train compartment",
+      "glb": "assets/maps/dover_mail_train.glb",
+      "spawn": "spawn_r3_s13_player",
+      "scenes": [
+        "R3_S13"
+      ]
+    },
+    {
+      "id": "route_dover_pier_3",
+      "slug": "dover_pier_3",
+      "title": "Dover pier 3 shed, customs store, and telegraph window",
+      "glb": "assets/maps/dover_pier_3.glb",
+      "spawn": "spawn_r3_s14_player",
+      "scenes": [
+        "R3_S14",
+        "R3_S33"
+      ]
+    },
+    {
+      "id": "route_folkestone_harbor",
+      "slug": "folkestone_harbor",
+      "title": "Folkestone harbor platform, ticket porch, and boat",
+      "glb": "assets/maps/folkestone_harbor.glb",
+      "spawn": "spawn_r3_s17_player",
+      "scenes": [
+        "R3_S17",
+        "R3_S18",
+        "R3_S21"
+      ]
+    },
+    {
+      "id": "route_channel_packet_steerage",
+      "slug": "channel_packet_steerage",
+      "title": "Night packet steerage passage and boiler gallery",
+      "glb": "assets/maps/channel_packet_steerage.glb",
+      "spawn": "spawn_r3_s22_player",
+      "scenes": [
+        "R3_S22"
+      ]
+    },
+    {
+      "id": "route_calais_quarantine_shed",
+      "slug": "calais_quarantine_shed",
+      "title": "Calais north pier old quarantine shed",
+      "glb": "assets/maps/calais_quarantine_shed.glb",
+      "spawn": "spawn_r3_s24_player",
+      "scenes": [
+        "R3_S24"
+      ]
+    },
+    {
+      "id": "route_dunkirk_pier_3",
+      "slug": "dunkirk_pier_3",
+      "title": "Dunkirk east harbor pier 3 and barge gangway",
+      "glb": "assets/maps/dunkirk_pier_3.glb",
+      "spawn": "spawn_r3_s27_player",
+      "scenes": [
+        "R3_S27"
+      ]
+    },
+    {
+      "id": "route_dunkirk_customs_yard",
+      "slug": "dunkirk_customs_yard",
+      "title": "Dunkirk customs yard scale shed",
+      "glb": "assets/maps/dunkirk_customs_yard.glb",
+      "spawn": "spawn_r3_s29_player",
+      "scenes": [
+        "R3_S29"
+      ]
+    },
+    {
+      "id": "route_south_dock_water_tower",
+      "slug": "south_dock_water_tower",
+      "title": "South dock brick water tower cistern hall",
+      "glb": "assets/maps/south_dock_water_tower.glb",
+      "spawn": "spawn_r3_s37_player",
+      "scenes": [
+        "R3_S37"
+      ]
+    },
+    {
+      "id": "route_city_bookshop",
+      "slug": "city_bookshop",
+      "title": "City bookshop front room and inner stacks",
+      "glb": "assets/maps/city_bookshop.glb",
+      "spawn": "spawn_r4_s03_player",
+      "scenes": [
+        "R4_S03"
+      ]
+    },
+    {
+      "id": "route_opera_carriage_shed",
+      "slug": "opera_carriage_shed",
+      "title": "Royal Opera side-alley carriage shed and prop store",
+      "glb": "assets/maps/opera_carriage_shed.glb",
+      "spawn": "spawn_r4_s06_player",
+      "scenes": [
+        "R4_S06"
+      ]
+    },
+    {
+      "id": "route_east_pier_gangway",
+      "slug": "east_pier_gangway",
+      "title": "East pier waiting shed and passenger gangway",
+      "glb": "assets/maps/east_pier_gangway.glb",
+      "spawn": "spawn_r4_s07_player",
+      "scenes": [
+        "R4_S07"
+      ]
+    },
+    {
+      "id": "route_channel_ferry",
+      "slug": "channel_ferry",
+      "title": "Channel ferry cabin, corridor, and captain room",
+      "glb": "assets/maps/channel_ferry.glb",
+      "spawn": "spawn_r4_s08_player",
+      "scenes": [
+        "R4_S08",
+        "R4_S09",
+        "R4_S10"
+      ]
+    },
+    {
+      "id": "route_calais_breakwater",
+      "slug": "calais_breakwater",
+      "title": "Calais breakwater and customs inspection porch",
+      "glb": "assets/maps/calais_breakwater.glb",
+      "spawn": "spawn_r4_s11_player",
+      "scenes": [
+        "R4_S11"
+      ]
+    },
+    {
+      "id": "route_calais_station",
+      "slug": "calais_station",
+      "title": "Calais station freight siding and Paris gate",
+      "glb": "assets/maps/calais_station.glb",
+      "spawn": "spawn_r4_s13_player",
+      "scenes": [
+        "R4_S13"
+      ]
+    },
+    {
+      "id": "route_paris_express",
+      "slug": "paris_express",
+      "title": "Calais–Paris express compartment and dining car",
+      "glb": "assets/maps/paris_express.glb",
+      "spawn": "spawn_r4_s14_player",
+      "scenes": [
+        "R4_S14"
+      ]
+    },
+    {
+      "id": "route_paris_opera_cellar_box",
+      "slug": "paris_opera_cellar_box",
+      "title": "Paris opera cellar box 7",
+      "glb": "assets/maps/paris_opera_cellar_box.glb",
+      "spawn": "spawn_r4_s17_player",
+      "scenes": [
+        "R4_S17"
+      ]
+    },
+    {
+      "id": "route_seine_culvert_barge",
+      "slug": "seine_culvert_barge",
+      "title": "Seine culvert, warehouse steps, and coal barge",
+      "glb": "assets/maps/seine_culvert_barge.glb",
+      "spawn": "spawn_r4_s18_player",
+      "scenes": [
+        "R4_S18"
+      ]
+    },
+    {
+      "id": "route_whitehall_colonnade_box",
+      "slug": "whitehall_colonnade_box",
+      "title": "Whitehall colonnade box 17 and west hall",
+      "glb": "assets/maps/whitehall_colonnade_box.glb",
+      "spawn": "spawn_r4_s24_player",
+      "scenes": [
+        "R4_S24"
+      ]
+    },
+    {
+      "id": "route_blackfriars_arch",
+      "slug": "blackfriars_arch",
+      "title": "Blackfriars bridge arch and wet steps",
+      "glb": "assets/maps/blackfriars_arch.glb",
+      "spawn": "spawn_r4_s27_player",
+      "scenes": [
+        "R4_S27"
+      ]
+    },
+    {
+      "id": "route_blackfriars_coal_ferry",
+      "slug": "blackfriars_coal_ferry",
+      "title": "Blackfriars coal wharf and green-lamp ferry cabin",
+      "glb": "assets/maps/blackfriars_coal_ferry.glb",
+      "spawn": "spawn_r4_s29_player",
+      "scenes": [
+        "R4_S29"
+      ]
+    },
+    {
+      "id": "route_fleet_street_press_cellar",
+      "slug": "fleet_street_press_cellar",
+      "title": "Fleet Street press cellar and coal vault",
+      "glb": "assets/maps/fleet_street_press_cellar.glb",
+      "spawn": "spawn_r4_s33_player",
+      "scenes": [
+        "R4_S33"
+      ]
+    },
+    {
+      "id": "route_east_end_print_shop",
+      "slug": "east_end_print_shop",
+      "title": "East End underground type shop",
+      "glb": "assets/maps/east_end_print_shop.glb",
+      "spawn": "spawn_r4_s37_player",
+      "scenes": [
+        "R4_S37"
+      ]
+    },
+    {
+      "id": "route_river_gate_paper_shed",
+      "slug": "river_gate_paper_shed",
+      "title": "River gate coal wharf paper-forme shed",
+      "glb": "assets/maps/river_gate_paper_shed.glb",
+      "spawn": "spawn_r4_s38_player",
+      "scenes": [
+        "R4_S38"
+      ]
+    },
+    {
+      "id": "loc_yard_side_alley_herb_stall",
+      "slug": "yard_herb_stall",
+      "title": "Scotland Yard side-alley herb stall",
+      "glb": "assets/maps/yard_herb_stall.glb",
+      "spawn": "spawn_r5_s03_player",
+      "scenes": [
+        "R5_S03"
+      ]
+    },
+    {
+      "id": "route_yard_archive_tea_room",
+      "slug": "yard_archive_tea_room",
+      "title": "Scotland Yard second-floor review corridor and archive tea room",
+      "glb": "assets/maps/yard_archive_tea_room.glb",
+      "spawn": "spawn_r5_s06_player",
+      "scenes": [
+        "R5_S06"
+      ]
+    },
+    {
+      "id": "route_yard_evidence_room",
+      "slug": "yard_evidence_room",
+      "title": "Scotland Yard evidence store",
+      "glb": "assets/maps/yard_evidence_room.glb",
+      "spawn": "spawn_r5_s07_player",
+      "scenes": [
+        "R5_S07"
+      ]
+    },
+    {
+      "id": "route_southbank_bonded_store",
+      "slug": "southbank_bonded_store",
+      "title": "Southbank bonded store and drain passage",
+      "glb": "assets/maps/southbank_bonded_store.glb",
+      "spawn": "spawn_r5_s08_player",
+      "scenes": [
+        "R5_S08",
+        "R5_S09"
+      ]
+    },
+    {
+      "id": "route_southbank_ferry_slip",
+      "slug": "southbank_ferry_slip",
+      "title": "Southbank ferry slip 3 and unlit barge",
+      "glb": "assets/maps/southbank_ferry_slip.glb",
+      "spawn": "spawn_r5_s10_player",
+      "scenes": [
+        "R5_S10"
+      ]
+    },
+    {
+      "id": "route_rotherhithe_dock_gate",
+      "slug": "rotherhithe_dock_gate",
+      "title": "Rotherhithe dock gate, weigh shed, and caisson ladder",
+      "glb": "assets/maps/rotherhithe_dock_gate.glb",
+      "spawn": "spawn_r5_s11_player",
+      "scenes": [
+        "R5_S11",
+        "R5_S33"
+      ]
+    },
+    {
+      "id": "route_whitehall_audit_archive",
+      "slug": "whitehall_audit_archive",
+      "title": "Whitehall north block audit corridor and sealed archive",
+      "glb": "assets/maps/whitehall_audit_archive.glb",
+      "spawn": "spawn_r5_s13_player",
+      "scenes": [
+        "R5_S13",
+        "R5_S14"
+      ]
+    },
+    {
+      "id": "route_clara_lodgings",
+      "slug": "clara_lodgings",
+      "title": "Clara Lestrade lodgings porch and curtained sitting room",
+      "glb": "assets/maps/clara_lodgings.glb",
+      "spawn": "spawn_r5_s18_player",
+      "scenes": [
+        "R5_S18"
+      ]
+    },
+    {
+      "id": "route_southbank_contract_pawn",
+      "slug": "southbank_contract_pawn",
+      "title": "Southbank contract pawnshop upstairs office",
+      "glb": "assets/maps/southbank_contract_pawn.glb",
+      "spawn": "spawn_r5_s21_player",
+      "scenes": [
+        "R5_S21"
+      ]
+    },
+    {
+      "id": "route_yard_north_archive",
+      "slug": "yard_north_archive",
+      "title": "Scotland Yard north block third-floor archive",
+      "glb": "assets/maps/yard_north_archive.glb",
+      "spawn": "spawn_r5_s24_player",
+      "scenes": [
+        "R5_S24"
+      ]
+    },
+    {
+      "id": "route_yard_west_copy_room",
+      "slug": "yard_west_copy_room",
+      "title": "Scotland Yard west wing copy room and iron cabinet",
+      "glb": "assets/maps/yard_west_copy_room.glb",
+      "spawn": "spawn_r5_s27_player",
+      "scenes": [
+        "R5_S27"
+      ]
+    },
+    {
+      "id": "route_customs_seal_hall",
+      "slug": "customs_seal_hall",
+      "title": "Old customs house seal hall",
+      "glb": "assets/maps/customs_seal_hall.glb",
+      "spawn": "spawn_r5_s29_player",
+      "scenes": [
+        "R5_S29"
+      ]
+    },
+    {
+      "id": "route_black_goose_berth",
+      "slug": "black_goose_berth",
+      "title": "Black Goose berth north pier and low-tide bollards",
+      "glb": "assets/maps/black_goose_berth.glb",
+      "spawn": "spawn_r5_s36_player",
+      "scenes": [
+        "R5_S36"
+      ]
+    },
+    {
+      "id": "route_st_thomas_drug_store",
+      "slug": "st_thomas_drug_store",
+      "title": "St Thomas back-street abandoned drug store",
+      "glb": "assets/maps/st_thomas_drug_store.glb",
+      "spawn": "spawn_r5_s37_player",
+      "scenes": [
+        "R5_S37"
+      ]
+    },
+    {
+      "id": "route_st_thomas_boiler_shed",
+      "slug": "st_thomas_boiler_shed",
+      "title": "St Thomas west boiler unloading shed",
+      "glb": "assets/maps/st_thomas_boiler_shed.glb",
+      "spawn": "spawn_r5_s38_player",
+      "scenes": [
+        "R5_S38"
+      ]
+    },
+    {
+      "id": "route_palmer_street_alley",
+      "slug": "palmer_street_alley",
+      "title": "Palmer Street fog alley and south gas-lamp pier",
+      "glb": "assets/maps/palmer_street_alley.glb",
+      "spawn": "spawn_r6_s06_player",
+      "scenes": [
+        "R6_S06"
+      ]
+    },
+    {
+      "id": "route_palmer_street_culvert",
+      "slug": "palmer_street_culvert",
+      "title": "Palmer Street grocery back alley and north culvert",
+      "glb": "assets/maps/palmer_street_culvert.glb",
+      "spawn": "spawn_r6_s07_player",
+      "scenes": [
+        "R6_S07"
+      ]
+    },
+    {
+      "id": "route_upstream_coal_shed_3",
+      "slug": "upstream_coal_shed_3",
+      "title": "Upstream coal shed 3 and timber berth",
+      "glb": "assets/maps/upstream_coal_shed_3.glb",
+      "spawn": "spawn_r6_s09_player",
+      "scenes": [
+        "R6_S09"
+      ]
+    },
+    {
+      "id": "route_black_sparrow_berth",
+      "slug": "black_sparrow_berth",
+      "title": "Black Sparrow berth and cold stove shed",
+      "glb": "assets/maps/black_sparrow_berth.glb",
+      "spawn": "spawn_r6_s10_player",
+      "scenes": [
+        "R6_S10"
+      ]
+    },
+    {
+      "id": "route_rotherhithe_salt_lane",
+      "slug": "rotherhithe_salt_lane",
+      "title": "Rotherhithe salt lane 7 furnace and timber stage",
+      "glb": "assets/maps/rotherhithe_salt_lane.glb",
+      "spawn": "spawn_r6_s14_player",
+      "scenes": [
+        "R6_S14"
+      ]
+    },
+    {
+      "id": "route_royal_medical_society",
+      "slug": "royal_medical_society",
+      "title": "Royal Medical Society steps, reading room, and waiting carriage",
+      "glb": "assets/maps/royal_medical_society.glb",
+      "spawn": "spawn_r6_s17_player",
+      "scenes": [
+        "R6_S17",
+        "R6_S18",
+        "R6_S19"
+      ]
+    },
+    {
+      "id": "route_unregistered_brick_warehouse",
+      "slug": "unregistered_brick_warehouse",
+      "title": "Unregistered brick warehouse and cellar drain",
+      "glb": "assets/maps/unregistered_brick_warehouse.glb",
+      "spawn": "spawn_r6_s21_player",
+      "scenes": [
+        "R6_S21",
+        "R6_S22"
+      ]
+    },
+    {
+      "id": "route_pall_mall_club_tea_room",
+      "slug": "pall_mall_club_tea_room",
+      "title": "Pall Mall club east tea room",
+      "glb": "assets/maps/pall_mall_club_tea_room.glb",
+      "spawn": "spawn_r6_s24_player",
+      "scenes": [
+        "R6_S24"
+      ]
+    },
+    {
+      "id": "route_abandoned_coal_works",
+      "slug": "abandoned_coal_works",
+      "title": "Abandoned south coal works berth and river steps",
+      "glb": "assets/maps/abandoned_coal_works.glb",
+      "spawn": "spawn_r6_s27_player",
+      "scenes": [
+        "R6_S27",
+        "R6_S29"
+      ]
+    },
+    {
+      "id": "route_treasury_warehouse_13",
+      "slug": "treasury_warehouse_13",
+      "title": "Treasury warehouse iron door 13 and lead furnace porch",
+      "glb": "assets/maps/treasury_warehouse_13.glb",
+      "spawn": "spawn_r6_s33_player",
+      "scenes": [
+        "R6_S33"
+      ]
+    },
+    {
+      "id": "route_treasury_north_alley",
+      "slug": "treasury_north_alley",
+      "title": "Treasury warehouse north alley to Whitehall postern",
+      "glb": "assets/maps/treasury_north_alley.glb",
+      "spawn": "spawn_r6_s36_player",
+      "scenes": [
+        "R6_S36"
+      ]
+    },
+    {
+      "id": "route_whitehall_courtyard",
+      "slug": "whitehall_courtyard",
+      "title": "Whitehall inner courtyard and duty archive",
+      "glb": "assets/maps/whitehall_courtyard.glb",
+      "spawn": "spawn_r6_s37_player",
+      "scenes": [
+        "R6_S37"
+      ]
+    },
+    {
+      "id": "route_whitehall_stationery_vault",
+      "slug": "whitehall_stationery_vault",
+      "title": "Whitehall basement stationery vault",
+      "glb": "assets/maps/whitehall_stationery_vault.glb",
+      "spawn": "spawn_r6_s38_player",
+      "scenes": [
+        "R6_S38"
+      ]
+    }
+  ],
+  "characters": [
+    {
+      "id": "char_mc",
+      "glb": "assets/characters/char_mc.glb",
+      "name": "Meg Kane placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_mc_hatless",
+      "glb": "assets/characters/char_mc_hatless.glb",
+      "name": "Meg Kane hatless placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_npc_harold",
+      "glb": "assets/characters/char_npc_harold.glb",
+      "name": "Old Harold placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_joan",
+      "glb": "assets/characters/char_joan.glb",
+      "name": "Joan Watson placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_charlotte",
+      "glb": "assets/characters/char_charlotte.glb",
+      "name": "Charlotte Holmes placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_clara",
+      "glb": "assets/characters/char_clara.glb",
+      "name": "Clara Lestrade placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_irene",
+      "glb": "assets/characters/char_irene.glb",
+      "name": "Irene Adler placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_npc_vance",
+      "glb": "assets/characters/char_npc_vance.glb",
+      "name": "Evelyn Vance placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_moran",
+      "glb": "assets/characters/char_moran.glb",
+      "name": "Colonel Moran placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_lestrade",
+      "glb": "assets/characters/char_lestrade.glb",
+      "name": "Inspector Lestrade placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_judith",
+      "glb": "assets/characters/char_judith.glb",
+      "name": "Judith Moriarty placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_mycroft",
+      "glb": "assets/characters/char_mycroft.glb",
+      "name": "Mycroft Holmes placeholder",
+      "reused_from": "cursor/opening-blockout-maps-5ebf"
+    },
+    {
+      "id": "char_npc_hudson",
+      "glb": "assets/characters/char_npc_hudson.glb",
+      "name": "Mrs Hudson placeholder"
+    },
+    {
+      "id": "char_npc_clerk",
+      "glb": "assets/characters/char_npc_clerk.glb",
+      "name": "Clerk placeholder"
+    },
+    {
+      "id": "char_npc_dockhand",
+      "glb": "assets/characters/char_npc_dockhand.glb",
+      "name": "Dockhand placeholder"
+    },
+    {
+      "id": "char_npc_coachman",
+      "glb": "assets/characters/char_npc_coachman.glb",
+      "name": "Coachman placeholder"
+    },
+    {
+      "id": "char_npc_guard",
+      "glb": "assets/characters/char_npc_guard.glb",
+      "name": "Guard placeholder"
+    },
+    {
+      "id": "char_npc_shopkeeper",
+      "glb": "assets/characters/char_npc_shopkeeper.glb",
+      "name": "Shopkeeper placeholder"
+    },
+    {
+      "id": "char_npc_printer",
+      "glb": "assets/characters/char_npc_printer.glb",
+      "name": "Printer placeholder"
+    },
+    {
+      "id": "char_clerk_whitehall",
+      "glb": "assets/characters/char_clerk_whitehall.glb",
+      "name": "Whitehall clerk placeholder"
+    },
+    {
+      "id": "char_npc_dock_foreman",
+      "glb": "assets/characters/char_npc_dock_foreman.glb",
+      "name": "Dock foreman placeholder"
+    },
+    {
+      "id": "char_npc_gregson",
+      "glb": "assets/characters/char_npc_gregson.glb",
+      "name": "Gregson placeholder"
+    },
+    {
+      "id": "char_npc_barton",
+      "glb": "assets/characters/char_npc_barton.glb",
+      "name": "Barton placeholder"
+    },
+    {
+      "id": "char_npc_leclerc",
+      "glb": "assets/characters/char_npc_leclerc.glb",
+      "name": "Leclerc placeholder"
+    },
+    {
+      "id": "char_npc_billy",
+      "glb": "assets/characters/char_npc_billy.glb",
+      "name": "Billy placeholder"
+    },
+    {
+      "id": "char_npc_hans",
+      "glb": "assets/characters/char_npc_hans.glb",
+      "name": "Hans placeholder"
+    },
+    {
+      "id": "char_npc_debt_boss",
+      "glb": "assets/characters/char_npc_debt_boss.glb",
+      "name": "Debt boss placeholder"
+    },
+    {
+      "id": "char_npc_martin_hawkes",
+      "glb": "assets/characters/char_npc_martin_hawkes.glb",
+      "name": "Martin Hawkes placeholder"
+    },
+    {
+      "id": "char_npc_hawkins",
+      "glb": "assets/characters/char_npc_hawkins.glb",
+      "name": "Old Hawkins placeholder"
+    },
+    {
+      "id": "char_npc_barnes",
+      "glb": "assets/characters/char_npc_barnes.glb",
+      "name": "Barnes placeholder"
+    },
+    {
+      "id": "char_npc_bell_ringer",
+      "glb": "assets/characters/char_npc_bell_ringer.glb",
+      "name": "Bell ringer placeholder"
+    },
+    {
+      "id": "char_npc_watchmaker",
+      "glb": "assets/characters/char_npc_watchmaker.glb",
+      "name": "Watchmaker placeholder"
+    },
+    {
+      "id": "char_npc_pawnbroker",
+      "glb": "assets/characters/char_npc_pawnbroker.glb",
+      "name": "Pawnbroker placeholder"
+    },
+    {
+      "id": "char_npc_bookseller",
+      "glb": "assets/characters/char_npc_bookseller.glb",
+      "name": "Bookseller placeholder"
+    },
+    {
+      "id": "char_npc_pilot",
+      "glb": "assets/characters/char_npc_pilot.glb",
+      "name": "Pilot placeholder"
+    },
+    {
+      "id": "char_npc_captain",
+      "glb": "assets/characters/char_npc_captain.glb",
+      "name": "Captain placeholder"
+    },
+    {
+      "id": "char_npc_laundress",
+      "glb": "assets/characters/char_npc_laundress.glb",
+      "name": "Laundress placeholder"
+    },
+    {
+      "id": "char_npc_milkboy",
+      "glb": "assets/characters/char_npc_milkboy.glb",
+      "name": "Milk boy placeholder"
+    },
+    {
+      "id": "char_npc_waiter",
+      "glb": "assets/characters/char_npc_waiter.glb",
+      "name": "Waiter placeholder"
+    },
+    {
+      "id": "char_shadow",
+      "glb": "assets/characters/char_shadow.glb",
+      "name": "Shadow placeholder"
+    },
+    {
+      "id": "char_npc_umbrella_gent",
+      "glb": "assets/characters/char_npc_umbrella_gent.glb",
+      "name": "Umbrella gentleman placeholder"
+    },
+    {
+      "id": "char_npc_mole",
+      "glb": "assets/characters/char_npc_mole.glb",
+      "name": "Mole placeholder"
+    },
+    {
+      "id": "char_npc_french_tail",
+      "glb": "assets/characters/char_npc_french_tail.glb",
+      "name": "French tail placeholder"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "R1_S01",
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "map": "assets/maps/whitechapel_apothecary_cellar.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s01_player",
+      "cast": [
+        "char_judith",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s01_player_spawn",
+          "marker": "spawn_r1_s01_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s01_char_judith",
+          "marker": "stand_r1_s01_char_judith",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S03",
+      "location_id": "LOC_whitechapel_apothecary",
+      "map": "assets/maps/whitechapel_apothecary.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s09_player_door",
+      "cast": [
+        "char_judith",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s03_player_spawn",
+          "marker": "spawn_v01_s09_player_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s03_char_npc_harold",
+          "marker": "stand_v01_s09_harold_counter",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_r1_s03_char_mc",
+          "marker": "stand_v01_s01_player_counter",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Shop front and counter reuse the Whitechapel pharmacy map. The locked cellar is the separate cellar map used by R1_S01."
+    },
+    {
+      "scene_id": "R1_S04",
+      "location_id": "route_shadwell_tea_shed",
+      "map": "assets/maps/shadwell_tea_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s04_player",
+      "cast": [
+        "char_npc_billy",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s04_player_spawn",
+          "marker": "spawn_r1_s04_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s04_char_npc_clerk",
+          "marker": "stand_r1_s04_char_npc_clerk",
+          "character": "char_npc_billy"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S06",
+      "location_id": "loc_whitechapel_apothecary_cellar",
+      "map": "assets/maps/whitechapel_apothecary_cellar.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s06_player",
+      "cast": [
+        "char_npc_harold",
+        "char_mc",
+        "char_charlotte",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s06_player_spawn",
+          "marker": "spawn_r1_s06_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s06_char_npc_harold",
+          "marker": "stand_r1_s06_char_npc_harold",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_r1_s06_char_charlotte",
+          "marker": "stand_r1_s06_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s06_char_npc_clerk",
+          "marker": "stand_r1_s06_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Opens in the old pharmacy dark room, staged on the cellar map. St Pancras is the later stop."
+    },
+    {
+      "scene_id": "R1_S07",
+      "location_id": "route_st_pancras_coal_shed",
+      "map": "assets/maps/st_pancras_coal_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s07_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_joan"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s07_player_spawn",
+          "marker": "spawn_r1_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s07_char_charlotte",
+          "marker": "stand_r1_s07_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s07_char_joan",
+          "marker": "stand_r1_s07_char_joan",
+          "character": "char_joan"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S08",
+      "location_id": "route_baker_alley_tea_shed",
+      "map": "assets/maps/baker_alley_tea_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s08_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_joan"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s08_player_spawn",
+          "marker": "spawn_r1_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s08_char_charlotte",
+          "marker": "stand_r1_s08_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s08_char_joan",
+          "marker": "stand_r1_s08_char_joan",
+          "character": "char_joan"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S09",
+      "location_id": "route_black_anchor_yard",
+      "map": "assets/maps/black_anchor_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s09_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_clerk",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s09_player_spawn",
+          "marker": "spawn_r1_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s09_char_charlotte",
+          "marker": "stand_r1_s09_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s09_char_joan",
+          "marker": "stand_r1_s09_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s09_char_npc_clerk",
+          "marker": "stand_r1_s09_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S10",
+      "location_id": "route_black_anchor_yard",
+      "map": "assets/maps/black_anchor_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s10_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s10_player_spawn",
+          "marker": "spawn_r1_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s10_char_charlotte",
+          "marker": "stand_r1_s10_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s10_char_joan",
+          "marker": "stand_r1_s10_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s10_char_npc_clerk",
+          "marker": "stand_r1_s10_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S11",
+      "location_id": "route_black_anchor_yard",
+      "map": "assets/maps/black_anchor_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s11_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_clerk",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s11_player_spawn",
+          "marker": "spawn_r1_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s11_char_charlotte",
+          "marker": "stand_r1_s11_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s11_char_joan",
+          "marker": "stand_r1_s11_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s11_char_npc_clerk",
+          "marker": "stand_r1_s11_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S13",
+      "location_id": "route_chandler_boat_shop",
+      "map": "assets/maps/chandler_boat_shop.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s13_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_hawkins"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s13_player_spawn",
+          "marker": "spawn_r1_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s13_char_charlotte",
+          "marker": "stand_r1_s13_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s13_char_joan",
+          "marker": "stand_r1_s13_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s13_char_npc_shopkeeper",
+          "marker": "stand_r1_s13_char_npc_shopkeeper",
+          "character": "char_npc_hawkins"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S14",
+      "location_id": "route_clocktower_street_countinghouse",
+      "map": "assets/maps/clocktower_street_countinghouse.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s14_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s14_player_spawn",
+          "marker": "spawn_r1_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s14_char_charlotte",
+          "marker": "stand_r1_s14_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s14_char_joan",
+          "marker": "stand_r1_s14_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s14_char_npc_clerk",
+          "marker": "stand_r1_s14_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S17",
+      "location_id": "route_whitehall_south_telegraph",
+      "map": "assets/maps/whitehall_south_telegraph.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s17_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_joan",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s17_player_spawn",
+          "marker": "spawn_r1_s17_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s17_char_charlotte",
+          "marker": "stand_r1_s17_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s17_char_joan",
+          "marker": "stand_r1_s17_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s17_char_npc_clerk",
+          "marker": "stand_r1_s17_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S18",
+      "location_id": "route_pall_mall_watchmaker",
+      "map": "assets/maps/pall_mall_watchmaker.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s18_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_joan",
+        "char_npc_watchmaker",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s18_player_spawn",
+          "marker": "spawn_r1_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s18_char_charlotte",
+          "marker": "stand_r1_s18_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s18_char_joan",
+          "marker": "stand_r1_s18_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s18_char_npc_guard",
+          "marker": "stand_r1_s18_char_npc_guard",
+          "character": "char_npc_watchmaker"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S20",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s15_player_mat",
+      "cast": [
+        "char_charlotte",
+        "char_joan",
+        "char_mc",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s20_player_spawn",
+          "marker": "spawn_v01_s15_player_mat",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s20_char_joan",
+          "marker": "stand_v01_s15_joan_hearth",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s20_char_charlotte",
+          "marker": "stand_v01_s15_charlotte_chair",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same 221B house. The rear gas well is the approach to that house map."
+    },
+    {
+      "scene_id": "R1_S22",
+      "location_id": "route_victoria_marshalling_yard",
+      "map": "assets/maps/victoria_marshalling_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s22_player",
+      "cast": [
+        "char_charlotte",
+        "char_joan",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s22_player_spawn",
+          "marker": "spawn_r1_s22_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s22_char_charlotte",
+          "marker": "stand_r1_s22_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s22_char_joan",
+          "marker": "stand_r1_s22_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r1_s22_char_npc_clerk",
+          "marker": "stand_r1_s22_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S24",
+      "location_id": "route_st_martin_clinic_cellar",
+      "map": "assets/maps/st_martin_clinic_cellar.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s24_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s24_player_spawn",
+          "marker": "spawn_r1_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s24_char_mc_table",
+          "marker": "stand_r1_s24_char_mc_table",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S27",
+      "location_id": "route_east_dock_lock",
+      "map": "assets/maps/east_dock_lock.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s27_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s27_player_spawn",
+          "marker": "spawn_r1_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s27_char_mc_table",
+          "marker": "stand_r1_s27_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S28",
+      "location_id": "route_east_dock_lock",
+      "map": "assets/maps/east_dock_lock.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s28_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s28_player_spawn",
+          "marker": "spawn_r1_s28_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s28_char_mc_table",
+          "marker": "stand_r1_s28_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S29",
+      "location_id": "route_north_bank_coal_shed_7",
+      "map": "assets/maps/north_bank_coal_shed_7.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s29_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s29_player_spawn",
+          "marker": "spawn_r1_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s29_char_mc_table",
+          "marker": "stand_r1_s29_char_mc_table",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S30",
+      "location_id": "route_postal_barge_wharf",
+      "map": "assets/maps/postal_barge_wharf.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s30_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s30_player_spawn",
+          "marker": "spawn_r1_s30_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s30_char_mc_table",
+          "marker": "stand_r1_s30_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S32",
+      "location_id": "route_st_bartholomew_bell_tower",
+      "map": "assets/maps/st_bartholomew_bell_tower.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s32_player",
+      "cast": [
+        "char_mc",
+        "char_charlotte",
+        "char_npc_bell_ringer",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s32_player_spawn",
+          "marker": "spawn_r1_s32_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s32_char_mc_table",
+          "marker": "stand_r1_s32_char_mc_table",
+          "character": "char_npc_bell_ringer"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S33",
+      "location_id": "route_st_bartholomew_bell_tower",
+      "map": "assets/maps/st_bartholomew_bell_tower.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s33_player",
+      "cast": [
+        "char_mc",
+        "char_npc_bell_ringer",
+        "char_charlotte",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s33_player_spawn",
+          "marker": "spawn_r1_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s33_char_mc_table",
+          "marker": "stand_r1_s33_char_mc_table",
+          "character": "char_npc_bell_ringer"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S37",
+      "location_id": "route_north_bank_gas_meter",
+      "map": "assets/maps/north_bank_gas_meter.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s37_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_guard",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s37_player_spawn",
+          "marker": "spawn_r1_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s37_char_charlotte",
+          "marker": "stand_r1_s37_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s37_char_npc_guard",
+          "marker": "stand_r1_s37_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r1_s37_char_npc_clerk",
+          "marker": "stand_r1_s37_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R1_S38",
+      "location_id": "route_limehouse_drydock_office",
+      "map": "assets/maps/limehouse_drydock_office.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r1_s38_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r1_s38_player_spawn",
+          "marker": "spawn_r1_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r1_s38_char_charlotte",
+          "marker": "stand_r1_s38_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r1_s38_char_npc_clerk",
+          "marker": "stand_r1_s38_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r1_s38_char_npc_dockhand",
+          "marker": "stand_r1_s38_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S01",
+      "location_id": "loc_four_wheeler_to_south_bank",
+      "map": "assets/maps/four_wheeler_south_bank.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s01_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s01_player_spawn",
+          "marker": "spawn_r2_s01_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s01_char_charlotte",
+          "marker": "stand_r2_s01_char_charlotte",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S03",
+      "location_id": "route_london_bridge_cold_store",
+      "map": "assets/maps/london_bridge_cold_store.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s03_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s03_player_spawn",
+          "marker": "spawn_r2_s03_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s03_char_charlotte",
+          "marker": "stand_r2_s03_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r2_s03_char_npc_clerk",
+          "marker": "stand_r2_s03_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S04",
+      "location_id": "route_city_transfer_yard",
+      "map": "assets/maps/city_transfer_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s04_player",
+      "cast": [
+        "char_charlotte",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s04_player_spawn",
+          "marker": "spawn_r2_s04_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s04_char_charlotte",
+          "marker": "stand_r2_s04_char_charlotte",
+          "character": "char_charlotte"
+        },
+        {
+          "id": "stand_r2_s04_char_npc_clerk",
+          "marker": "stand_r2_s04_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r2_s04_char_npc_guard",
+          "marker": "stand_r2_s04_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S06",
+      "location_id": "route_salt_warehouse_loft",
+      "map": "assets/maps/salt_warehouse_loft.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s06_player",
+      "cast": [
+        "char_npc_vance",
+        "char_mc",
+        "char_judith"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s06_player_spawn",
+          "marker": "spawn_r2_s06_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s06_char_npc_vance",
+          "marker": "stand_r2_s06_char_npc_vance",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_r2_s06_char_judith",
+          "marker": "stand_r2_s06_char_judith",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S07",
+      "location_id": "route_salt_warehouse_loft",
+      "map": "assets/maps/salt_warehouse_loft.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s07_player",
+      "cast": [
+        "char_npc_vance",
+        "char_mc",
+        "char_judith"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s07_player_spawn",
+          "marker": "spawn_r2_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s07_char_npc_vance",
+          "marker": "stand_r2_s07_char_npc_vance",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_r2_s07_char_judith",
+          "marker": "stand_r2_s07_char_judith",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S08",
+      "location_id": "route_borough_print_shop",
+      "map": "assets/maps/borough_print_shop.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s08_player",
+      "cast": [
+        "char_mc",
+        "char_npc_vance",
+        "char_judith"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s08_player_spawn",
+          "marker": "spawn_r2_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s08_char_npc_vance",
+          "marker": "stand_r2_s08_char_npc_vance",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_r2_s08_char_judith",
+          "marker": "stand_r2_s08_char_judith",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S09",
+      "location_id": "route_waterloo_laundry_yard",
+      "map": "assets/maps/waterloo_laundry_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s09_player",
+      "cast": [
+        "char_npc_laundress",
+        "char_mc",
+        "char_npc_shopkeeper",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s09_player_spawn",
+          "marker": "spawn_r2_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s09_char_npc_shopkeeper",
+          "marker": "stand_r2_s09_char_npc_shopkeeper",
+          "character": "char_npc_laundress"
+        },
+        {
+          "id": "stand_r2_s09_char_npc_clerk",
+          "marker": "stand_r2_s09_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S10",
+      "location_id": "route_charing_cross_goods_shed",
+      "map": "assets/maps/charing_cross_goods_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s10_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s10_player_spawn",
+          "marker": "spawn_r2_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s10_char_judith",
+          "marker": "stand_r2_s10_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s10_char_npc_clerk",
+          "marker": "stand_r2_s10_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S11",
+      "location_id": "route_charing_cross_rail_tunnel",
+      "map": "assets/maps/charing_cross_rail_tunnel.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s11_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s11_player_spawn",
+          "marker": "spawn_r2_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s11_char_judith",
+          "marker": "stand_r2_s11_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s11_char_npc_guard",
+          "marker": "stand_r2_s11_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S13",
+      "location_id": "route_bridge_pier_freight_gate",
+      "map": "assets/maps/bridge_pier_freight_gate.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s13_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_clerk",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s13_player_spawn",
+          "marker": "spawn_r2_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s13_char_judith",
+          "marker": "stand_r2_s13_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s13_char_npc_clerk",
+          "marker": "stand_r2_s13_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S14",
+      "location_id": "route_sugar_factory_cellar",
+      "map": "assets/maps/sugar_factory_cellar.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s14_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_mc",
+        "char_judith"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s14_player_spawn",
+          "marker": "spawn_r2_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s14_char_npc_clerk",
+          "marker": "stand_r2_s14_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r2_s14_char_judith",
+          "marker": "stand_r2_s14_char_judith",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S17",
+      "location_id": "route_southbank_pawn_backroom",
+      "map": "assets/maps/southbank_pawn_backroom.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s17_player",
+      "cast": [
+        "char_judith",
+        "char_mc",
+        "char_npc_pawnbroker",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s17_player_spawn",
+          "marker": "spawn_r2_s17_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s17_char_judith",
+          "marker": "stand_r2_s17_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s17_char_npc_shopkeeper",
+          "marker": "stand_r2_s17_char_npc_shopkeeper",
+          "character": "char_npc_pawnbroker"
+        },
+        {
+          "id": "stand_r2_s17_char_npc_clerk",
+          "marker": "stand_r2_s17_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S18",
+      "location_id": "route_blackfriars_north_skiff",
+      "map": "assets/maps/blackfriars_north_skiff.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s18_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_dockhand",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s18_player_spawn",
+          "marker": "spawn_r2_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s18_char_judith",
+          "marker": "stand_r2_s18_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s18_char_npc_dockhand",
+          "marker": "stand_r2_s18_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r2_s18_char_npc_guard",
+          "marker": "stand_r2_s18_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S20",
+      "location_id": "route_north_bank_coal_culvert",
+      "map": "assets/maps/north_bank_coal_culvert.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s20_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_dockhand",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s20_player_spawn",
+          "marker": "spawn_r2_s20_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s20_char_judith",
+          "marker": "stand_r2_s20_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s20_char_npc_dockhand",
+          "marker": "stand_r2_s20_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r2_s20_char_npc_clerk",
+          "marker": "stand_r2_s20_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S22",
+      "location_id": "route_drydock_ferry_hut",
+      "map": "assets/maps/drydock_ferry_hut.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s22_player",
+      "cast": [
+        "char_judith",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s22_player_spawn",
+          "marker": "spawn_r2_s22_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s22_char_judith",
+          "marker": "stand_r2_s22_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s22_char_npc_clerk",
+          "marker": "stand_r2_s22_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r2_s22_char_npc_dockhand",
+          "marker": "stand_r2_s22_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S24",
+      "location_id": "route_math_society_side_hall",
+      "map": "assets/maps/math_society_side_hall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s24_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_barton"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s24_player_spawn",
+          "marker": "spawn_r2_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s24_char_mc_table",
+          "marker": "stand_r2_s24_char_mc_table",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S27",
+      "location_id": "route_red_lamp_pier",
+      "map": "assets/maps/red_lamp_pier.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s27_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s27_player_spawn",
+          "marker": "spawn_r2_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s27_char_mc_table",
+          "marker": "stand_r2_s27_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S28",
+      "location_id": "route_rope_store_east",
+      "map": "assets/maps/rope_store_east.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s28_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_vance"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s28_player_spawn",
+          "marker": "spawn_r2_s28_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s28_char_mc_table",
+          "marker": "stand_r2_s28_char_mc_table",
+          "character": "char_judith"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S29",
+      "location_id": "route_greenwich_flatboat",
+      "map": "assets/maps/greenwich_flatboat.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s29_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_vance",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s29_player_spawn",
+          "marker": "spawn_r2_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s29_char_mc_table",
+          "marker": "stand_r2_s29_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S30",
+      "location_id": "route_greenwich_winch_shed",
+      "map": "assets/maps/greenwich_winch_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s30_player",
+      "cast": [
+        "char_mc",
+        "char_judith",
+        "char_npc_vance",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s30_player_spawn",
+          "marker": "spawn_r2_s30_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s30_char_mc_table",
+          "marker": "stand_r2_s30_char_mc_table",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S32",
+      "location_id": "route_greenwich_drain_culvert",
+      "map": "assets/maps/greenwich_drain_culvert.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s32_player",
+      "cast": [
+        "char_judith",
+        "char_mc",
+        "char_npc_guard",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s32_player_spawn",
+          "marker": "spawn_r2_s32_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s32_char_mc_table",
+          "marker": "stand_r2_s32_char_mc_table",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S33",
+      "location_id": "route_greenwich_coal_yard",
+      "map": "assets/maps/greenwich_coal_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s33_player",
+      "cast": [
+        "char_judith",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s33_player_spawn",
+          "marker": "spawn_r2_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s33_char_judith",
+          "marker": "stand_r2_s33_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s33_char_npc_clerk",
+          "marker": "stand_r2_s33_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r2_s33_char_npc_dockhand",
+          "marker": "stand_r2_s33_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S37",
+      "location_id": "route_saviour_culvert",
+      "map": "assets/maps/saviour_culvert.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s37_player",
+      "cast": [
+        "char_mc",
+        "char_npc_vance",
+        "char_judith",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s37_player_spawn",
+          "marker": "spawn_r2_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s37_char_npc_vance",
+          "marker": "stand_r2_s37_char_npc_vance",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_r2_s37_char_judith",
+          "marker": "stand_r2_s37_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s37_char_npc_guard",
+          "marker": "stand_r2_s37_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R2_S38",
+      "location_id": "route_east_india_dock",
+      "map": "assets/maps/east_india_dock.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r2_s38_player",
+      "cast": [
+        "char_mc",
+        "char_npc_vance",
+        "char_judith",
+        "char_npc_dock_foreman"
+      ],
+      "stands": [
+        {
+          "id": "stand_r2_s38_player_spawn",
+          "marker": "spawn_r2_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r2_s38_char_npc_vance",
+          "marker": "stand_r2_s38_char_npc_vance",
+          "character": "char_npc_vance"
+        },
+        {
+          "id": "stand_r2_s38_char_judith",
+          "marker": "stand_r2_s38_char_judith",
+          "character": "char_judith"
+        },
+        {
+          "id": "stand_r2_s38_char_npc_dockhand",
+          "marker": "stand_r2_s38_char_npc_dockhand",
+          "character": "char_npc_dock_foreman"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S01",
+      "location_id": "loc_home_office_vault_3_anteroom",
+      "map": "assets/maps/home_office_vault_anteroom.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s01_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s01_player_spawn",
+          "marker": "spawn_r3_s01_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s01_char_mycroft",
+          "marker": "stand_r3_s01_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S03",
+      "location_id": "route_north_bank_customs_archive",
+      "map": "assets/maps/north_bank_customs_archive.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s03_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s03_player_spawn",
+          "marker": "spawn_r3_s03_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s03_char_npc_clerk",
+          "marker": "stand_r3_s03_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S04",
+      "location_id": "route_east_india_dock",
+      "map": "assets/maps/east_india_dock.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s04_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s04_player_spawn",
+          "marker": "spawn_r3_s04_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s04_char_npc_clerk",
+          "marker": "stand_r3_s04_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r3_s04_char_npc_dockhand",
+          "marker": "stand_r3_s04_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S06",
+      "location_id": "LOC_baker_street_221b",
+      "map": "assets/maps/baker_street_221b.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s15_player_mat",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_hudson"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s06_player_spawn",
+          "marker": "spawn_v01_s15_player_mat",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s06_char_joan",
+          "marker": "stand_v01_s15_joan_hearth",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s06_char_charlotte",
+          "marker": "stand_v01_s15_charlotte_chair",
+          "character": "char_charlotte"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same 221B sitting room and stair as the opening Baker Street map."
+    },
+    {
+      "scene_id": "R3_S07",
+      "location_id": "route_diogenes_visitor_room",
+      "map": "assets/maps/diogenes_visitor_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s07_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s07_player_spawn",
+          "marker": "spawn_r3_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s07_char_mycroft",
+          "marker": "stand_r3_s07_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S08",
+      "location_id": "route_side_street_clinic",
+      "map": "assets/maps/side_street_clinic.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s08_player",
+      "cast": [
+        "char_joan",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s08_player_spawn",
+          "marker": "spawn_r3_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s08_char_joan",
+          "marker": "stand_r3_s08_char_joan",
+          "character": "char_joan"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S09",
+      "location_id": "route_pall_mall_medical_carriage",
+      "map": "assets/maps/pall_mall_medical_carriage.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s09_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s09_player_spawn",
+          "marker": "spawn_r3_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s09_char_joan",
+          "marker": "stand_r3_s09_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s09_char_npc_clerk",
+          "marker": "stand_r3_s09_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S10",
+      "location_id": "route_diogenes_cold_hall",
+      "map": "assets/maps/diogenes_cold_hall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s10_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_npc_guard",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s10_player_spawn",
+          "marker": "spawn_r3_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s10_char_joan",
+          "marker": "stand_r3_s10_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s10_char_npc_guard",
+          "marker": "stand_r3_s10_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r3_s10_char_mycroft",
+          "marker": "stand_r3_s10_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S11",
+      "location_id": "route_whitehall_mail_sorting",
+      "map": "assets/maps/whitehall_mail_sorting.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s11_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s11_player_spawn",
+          "marker": "spawn_r3_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s11_char_joan",
+          "marker": "stand_r3_s11_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s11_char_npc_clerk",
+          "marker": "stand_r3_s11_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S13",
+      "location_id": "route_dover_mail_train",
+      "map": "assets/maps/dover_mail_train.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s13_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_shadow",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s13_player_spawn",
+          "marker": "spawn_r3_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s13_char_joan",
+          "marker": "stand_r3_s13_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s13_char_npc_clerk",
+          "marker": "stand_r3_s13_char_npc_clerk",
+          "character": "char_shadow"
+        },
+        {
+          "id": "stand_r3_s13_char_npc_dockhand",
+          "marker": "stand_r3_s13_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S14",
+      "location_id": "route_dover_pier_3",
+      "map": "assets/maps/dover_pier_3.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s14_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_shadow",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s14_player_spawn",
+          "marker": "spawn_r3_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s14_char_joan",
+          "marker": "stand_r3_s14_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s14_char_npc_clerk",
+          "marker": "stand_r3_s14_char_npc_clerk",
+          "character": "char_shadow"
+        },
+        {
+          "id": "stand_r3_s14_char_npc_dockhand",
+          "marker": "stand_r3_s14_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S17",
+      "location_id": "route_folkestone_harbor",
+      "map": "assets/maps/folkestone_harbor.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s17_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_clerk",
+        "char_npc_guard",
+        "char_npc_pilot"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s17_player_spawn",
+          "marker": "spawn_r3_s17_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s17_char_joan",
+          "marker": "stand_r3_s17_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s17_char_npc_clerk",
+          "marker": "stand_r3_s17_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r3_s17_char_npc_guard",
+          "marker": "stand_r3_s17_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S18",
+      "location_id": "route_folkestone_harbor",
+      "map": "assets/maps/folkestone_harbor.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s18_player",
+      "cast": [
+        "char_mc",
+        "char_npc_pilot",
+        "char_joan",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s18_player_spawn",
+          "marker": "spawn_r3_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s18_char_npc_dockhand",
+          "marker": "stand_r3_s18_char_npc_dockhand",
+          "character": "char_npc_pilot"
+        },
+        {
+          "id": "stand_r3_s18_char_joan",
+          "marker": "stand_r3_s18_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s18_char_npc_guard",
+          "marker": "stand_r3_s18_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S21",
+      "location_id": "route_folkestone_harbor",
+      "map": "assets/maps/folkestone_harbor.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s21_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_french_tail"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s21_player_spawn",
+          "marker": "spawn_r3_s21_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s21_char_joan",
+          "marker": "stand_r3_s21_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s21_char_npc_clerk",
+          "marker": "stand_r3_s21_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r3_s21_char_npc_french_tail",
+          "marker": "stand_r3_s21_char_npc_french_tail",
+          "character": "char_npc_french_tail"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S22",
+      "location_id": "route_channel_packet_steerage",
+      "map": "assets/maps/channel_packet_steerage.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s22_player",
+      "cast": [
+        "char_joan",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_umbrella_gent"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s22_player_spawn",
+          "marker": "spawn_r3_s22_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s22_char_joan",
+          "marker": "stand_r3_s22_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s22_char_npc_clerk",
+          "marker": "stand_r3_s22_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r3_s22_char_npc_umbrella_gent",
+          "marker": "stand_r3_s22_char_npc_umbrella_gent",
+          "character": "char_npc_umbrella_gent"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S24",
+      "location_id": "route_calais_quarantine_shed",
+      "map": "assets/maps/calais_quarantine_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s24_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_leclerc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s24_player_spawn",
+          "marker": "spawn_r3_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s24_char_mc_table",
+          "marker": "stand_r3_s24_char_mc_table",
+          "character": "char_joan"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S27",
+      "location_id": "route_dunkirk_pier_3",
+      "map": "assets/maps/dunkirk_pier_3.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s27_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s27_player_spawn",
+          "marker": "spawn_r3_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s27_char_mc_table",
+          "marker": "stand_r3_s27_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S29",
+      "location_id": "route_dunkirk_customs_yard",
+      "map": "assets/maps/dunkirk_customs_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s29_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_clerk",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s29_player_spawn",
+          "marker": "spawn_r3_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s29_char_mc_table",
+          "marker": "stand_r3_s29_char_mc_table",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S33",
+      "location_id": "route_dover_pier_3",
+      "map": "assets/maps/dover_pier_3.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s33_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_guard",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s33_player_spawn",
+          "marker": "spawn_r3_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s33_char_joan",
+          "marker": "stand_r3_s33_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s33_char_npc_guard",
+          "marker": "stand_r3_s33_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r3_s33_char_npc_clerk",
+          "marker": "stand_r3_s33_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S37",
+      "location_id": "route_south_dock_water_tower",
+      "map": "assets/maps/south_dock_water_tower.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s37_player",
+      "cast": [
+        "char_mc",
+        "char_joan",
+        "char_npc_dockhand",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s37_player_spawn",
+          "marker": "spawn_r3_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s37_char_joan",
+          "marker": "stand_r3_s37_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s37_char_npc_dockhand",
+          "marker": "stand_r3_s37_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r3_s37_char_npc_clerk",
+          "marker": "stand_r3_s37_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R3_S38",
+      "location_id": "route_greenwich_coal_yard",
+      "map": "assets/maps/greenwich_coal_yard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r3_s38_player",
+      "cast": [
+        "char_joan",
+        "char_npc_dockhand",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r3_s38_player_spawn",
+          "marker": "spawn_r3_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r3_s38_char_joan",
+          "marker": "stand_r3_s38_char_joan",
+          "character": "char_joan"
+        },
+        {
+          "id": "stand_r3_s38_char_npc_dockhand",
+          "marker": "stand_r3_s38_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S01",
+      "location_id": "LOC_royal_opera_dressing_room",
+      "map": "assets/maps/royal_opera_dressing_room.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s17_player_door",
+      "cast": [
+        "char_irene",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s01_player_spawn",
+          "marker": "spawn_v01_s17_player_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s01_char_irene",
+          "marker": "stand_v01_s17_irene_mirror",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s01_char_mc",
+          "marker": "stand_v01_s17_player_table",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same Royal Opera dressing room. Route id loc_royal_opera_dressing_room is that room."
+    },
+    {
+      "scene_id": "R4_S03",
+      "location_id": "route_city_bookshop",
+      "map": "assets/maps/city_bookshop.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s03_player",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_bookseller"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s03_player_spawn",
+          "marker": "spawn_r4_s03_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s03_char_irene",
+          "marker": "stand_r4_s03_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s03_char_npc_shopkeeper",
+          "marker": "stand_r4_s03_char_npc_shopkeeper",
+          "character": "char_npc_bookseller"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S04",
+      "location_id": "LOC_royal_opera_backstage",
+      "map": "assets/maps/royal_opera_backstage.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s04_player_side_door",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s04_player_spawn",
+          "marker": "spawn_v01_s04_player_side_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s04_char_irene",
+          "marker": "stand_v01_s04_irene_dressing",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s04_char_mc",
+          "marker": "stand_v01_s11_player_door",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same opera backstage corridor and dressing approach as the opening map."
+    },
+    {
+      "scene_id": "R4_S06",
+      "location_id": "route_opera_carriage_shed",
+      "map": "assets/maps/opera_carriage_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s06_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_hans"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s06_player_spawn",
+          "marker": "spawn_r4_s06_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s06_char_irene",
+          "marker": "stand_r4_s06_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s06_char_npc_clerk",
+          "marker": "stand_r4_s06_char_npc_clerk",
+          "character": "char_npc_hans"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S07",
+      "location_id": "route_east_pier_gangway",
+      "map": "assets/maps/east_pier_gangway.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s07_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s07_player_spawn",
+          "marker": "spawn_r4_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s07_char_irene",
+          "marker": "stand_r4_s07_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s07_char_npc_clerk",
+          "marker": "stand_r4_s07_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S08",
+      "location_id": "route_channel_ferry",
+      "map": "assets/maps/channel_ferry.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s08_player",
+      "cast": [
+        "char_mc",
+        "char_irene"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s08_player_spawn",
+          "marker": "spawn_r4_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s08_char_irene",
+          "marker": "stand_r4_s08_char_irene",
+          "character": "char_irene"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S09",
+      "location_id": "route_channel_ferry",
+      "map": "assets/maps/channel_ferry.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s09_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_clerk",
+        "char_npc_captain",
+        "char_npc_mole"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s09_player_spawn",
+          "marker": "spawn_r4_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s09_char_irene",
+          "marker": "stand_r4_s09_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s09_char_npc_clerk",
+          "marker": "stand_r4_s09_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r4_s09_char_npc_mole",
+          "marker": "stand_r4_s09_char_npc_mole",
+          "character": "char_npc_mole"
+        },
+        {
+          "id": "stand_r4_s09_char_npc_captain",
+          "marker": "stand_r4_s09_char_npc_captain",
+          "character": "char_npc_captain"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S10",
+      "location_id": "route_channel_ferry",
+      "map": "assets/maps/channel_ferry.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s10_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s10_player_spawn",
+          "marker": "spawn_r4_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s10_char_irene",
+          "marker": "stand_r4_s10_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s10_char_npc_clerk",
+          "marker": "stand_r4_s10_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S11",
+      "location_id": "route_calais_breakwater",
+      "map": "assets/maps/calais_breakwater.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s11_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_dockhand",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s11_player_spawn",
+          "marker": "spawn_r4_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s11_char_irene",
+          "marker": "stand_r4_s11_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s11_char_npc_dockhand",
+          "marker": "stand_r4_s11_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r4_s11_char_npc_guard",
+          "marker": "stand_r4_s11_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S13",
+      "location_id": "route_calais_station",
+      "map": "assets/maps/calais_station.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s13_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_guard",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s13_player_spawn",
+          "marker": "spawn_r4_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s13_char_irene",
+          "marker": "stand_r4_s13_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s13_char_npc_guard",
+          "marker": "stand_r4_s13_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S14",
+      "location_id": "route_paris_express",
+      "map": "assets/maps/paris_express.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s14_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s14_player_spawn",
+          "marker": "spawn_r4_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s14_char_irene",
+          "marker": "stand_r4_s14_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s14_char_npc_clerk",
+          "marker": "stand_r4_s14_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S17",
+      "location_id": "route_paris_opera_cellar_box",
+      "map": "assets/maps/paris_opera_cellar_box.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s17_player",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s17_player_spawn",
+          "marker": "spawn_r4_s17_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s17_char_irene",
+          "marker": "stand_r4_s17_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s17_char_npc_clerk",
+          "marker": "stand_r4_s17_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S18",
+      "location_id": "route_seine_culvert_barge",
+      "map": "assets/maps/seine_culvert_barge.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s18_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_guard",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s18_player_spawn",
+          "marker": "spawn_r4_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s18_char_irene",
+          "marker": "stand_r4_s18_char_irene",
+          "character": "char_irene"
+        },
+        {
+          "id": "stand_r4_s18_char_npc_guard",
+          "marker": "stand_r4_s18_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r4_s18_char_npc_dockhand",
+          "marker": "stand_r4_s18_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S24",
+      "location_id": "route_whitehall_colonnade_box",
+      "map": "assets/maps/whitehall_colonnade_box.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s24_player",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s24_player_spawn",
+          "marker": "spawn_r4_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s24_char_mc_table",
+          "marker": "stand_r4_s24_char_mc_table",
+          "character": "char_irene"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S27",
+      "location_id": "route_blackfriars_arch",
+      "map": "assets/maps/blackfriars_arch.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s27_player",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s27_player_spawn",
+          "marker": "spawn_r4_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s27_char_mc_table",
+          "marker": "stand_r4_s27_char_mc_table",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S29",
+      "location_id": "route_blackfriars_coal_ferry",
+      "map": "assets/maps/blackfriars_coal_ferry.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s29_player",
+      "cast": [
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s29_player_spawn",
+          "marker": "spawn_r4_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s29_char_mc_table",
+          "marker": "stand_r4_s29_char_mc_table",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S33",
+      "location_id": "route_fleet_street_press_cellar",
+      "map": "assets/maps/fleet_street_press_cellar.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s33_player",
+      "cast": [
+        "char_mc",
+        "char_irene",
+        "char_npc_printer"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s33_player_spawn",
+          "marker": "spawn_r4_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s33_char_mc_table",
+          "marker": "stand_r4_s33_char_mc_table",
+          "character": "char_npc_printer"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S37",
+      "location_id": "route_east_end_print_shop",
+      "map": "assets/maps/east_end_print_shop.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s37_player",
+      "cast": [
+        "char_moran",
+        "char_mc",
+        "char_npc_printer"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s37_player_spawn",
+          "marker": "spawn_r4_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s37_char_moran",
+          "marker": "stand_r4_s37_char_moran",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_r4_s37_char_npc_printer",
+          "marker": "stand_r4_s37_char_npc_printer",
+          "character": "char_npc_printer"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R4_S38",
+      "location_id": "route_river_gate_paper_shed",
+      "map": "assets/maps/river_gate_paper_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r4_s38_player",
+      "cast": [
+        "char_mc",
+        "char_moran",
+        "char_npc_guard",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r4_s38_player_spawn",
+          "marker": "spawn_r4_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r4_s38_char_moran",
+          "marker": "stand_r4_s38_char_moran",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_r4_s38_char_npc_guard",
+          "marker": "stand_r4_s38_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r4_s38_char_npc_clerk",
+          "marker": "stand_r4_s38_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S03",
+      "location_id": "loc_yard_side_alley_herb_stall",
+      "map": "assets/maps/yard_herb_stall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s03_player",
+      "cast": [
+        "char_clerk_whitehall",
+        "char_mc",
+        "char_clara"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s03_player_spawn",
+          "marker": "spawn_r5_s03_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s03_char_npc_clerk",
+          "marker": "stand_r5_s03_char_npc_clerk",
+          "character": "char_clerk_whitehall"
+        },
+        {
+          "id": "stand_r5_s03_char_clara",
+          "marker": "stand_r5_s03_char_clara",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S06",
+      "location_id": "route_yard_archive_tea_room",
+      "map": "assets/maps/yard_archive_tea_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s06_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_gregson",
+        "char_lestrade",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s06_player_spawn",
+          "marker": "spawn_r5_s06_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s06_char_clara",
+          "marker": "stand_r5_s06_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s06_char_npc_clerk",
+          "marker": "stand_r5_s06_char_npc_clerk",
+          "character": "char_npc_gregson"
+        },
+        {
+          "id": "stand_r5_s06_char_lestrade",
+          "marker": "stand_r5_s06_char_lestrade",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S07",
+      "location_id": "route_yard_evidence_room",
+      "map": "assets/maps/yard_evidence_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s07_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s07_player_spawn",
+          "marker": "spawn_r5_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s07_char_clara",
+          "marker": "stand_r5_s07_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s07_char_lestrade",
+          "marker": "stand_r5_s07_char_lestrade",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S08",
+      "location_id": "route_southbank_bonded_store",
+      "map": "assets/maps/southbank_bonded_store.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s08_player",
+      "cast": [
+        "char_clara",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s08_player_spawn",
+          "marker": "spawn_r5_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s08_char_clara",
+          "marker": "stand_r5_s08_char_clara",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S09",
+      "location_id": "route_southbank_bonded_store",
+      "map": "assets/maps/southbank_bonded_store.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s09_player",
+      "cast": [
+        "char_npc_guard",
+        "char_clara",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s09_player_spawn",
+          "marker": "spawn_r5_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s09_char_npc_guard",
+          "marker": "stand_r5_s09_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r5_s09_char_clara",
+          "marker": "stand_r5_s09_char_clara",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S10",
+      "location_id": "route_southbank_ferry_slip",
+      "map": "assets/maps/southbank_ferry_slip.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s10_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_clara",
+        "char_mc",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s10_player_spawn",
+          "marker": "spawn_r5_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s10_char_npc_clerk",
+          "marker": "stand_r5_s10_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r5_s10_char_clara",
+          "marker": "stand_r5_s10_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s10_char_npc_dockhand",
+          "marker": "stand_r5_s10_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S11",
+      "location_id": "route_rotherhithe_dock_gate",
+      "map": "assets/maps/rotherhithe_dock_gate.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s11_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s11_player_spawn",
+          "marker": "spawn_r5_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s11_char_clara",
+          "marker": "stand_r5_s11_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s11_char_npc_clerk",
+          "marker": "stand_r5_s11_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S13",
+      "location_id": "route_whitehall_audit_archive",
+      "map": "assets/maps/whitehall_audit_archive.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s13_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s13_player_spawn",
+          "marker": "spawn_r5_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s13_char_clara",
+          "marker": "stand_r5_s13_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s13_char_npc_clerk",
+          "marker": "stand_r5_s13_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S14",
+      "location_id": "route_whitehall_audit_archive",
+      "map": "assets/maps/whitehall_audit_archive.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s14_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s14_player_spawn",
+          "marker": "spawn_r5_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s14_char_clara",
+          "marker": "stand_r5_s14_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s14_char_npc_clerk",
+          "marker": "stand_r5_s14_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S17",
+      "location_id": "LOC_scotland_yard_lestrade_backyard",
+      "map": "assets/maps/scotland_yard.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s03_player_yard_gate",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s17_player_spawn",
+          "marker": "spawn_v01_s03_player_yard_gate",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s17_char_clara",
+          "marker": "stand_v01_s03_clara_door",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s17_char_lestrade",
+          "marker": "stand_v01_s03_lestrade_hall",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Opens at the Yard backyard gate on the existing Scotland Yard map. Archive floors used later have their own maps."
+    },
+    {
+      "scene_id": "R5_S18",
+      "location_id": "route_clara_lodgings",
+      "map": "assets/maps/clara_lodgings.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s18_player",
+      "cast": [
+        "char_clara",
+        "char_mc",
+        "char_npc_guard",
+        "char_lestrade"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s18_player_spawn",
+          "marker": "spawn_r5_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s18_char_clara",
+          "marker": "stand_r5_s18_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s18_char_npc_guard",
+          "marker": "stand_r5_s18_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r5_s18_char_lestrade",
+          "marker": "stand_r5_s18_char_lestrade",
+          "character": "char_lestrade"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S19",
+      "location_id": "route_whitehall_south_telegraph",
+      "map": "assets/maps/whitehall_south_telegraph.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s19_player",
+      "cast": [
+        "char_lestrade",
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s19_player_spawn",
+          "marker": "spawn_r5_s19_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s19_char_lestrade",
+          "marker": "stand_r5_s19_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s19_char_clara",
+          "marker": "stand_r5_s19_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s19_char_npc_clerk",
+          "marker": "stand_r5_s19_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S21",
+      "location_id": "route_southbank_contract_pawn",
+      "map": "assets/maps/southbank_contract_pawn.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s21_player",
+      "cast": [
+        "char_lestrade",
+        "char_clara",
+        "char_mc",
+        "char_npc_shopkeeper"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s21_player_spawn",
+          "marker": "spawn_r5_s21_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s21_char_lestrade",
+          "marker": "stand_r5_s21_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s21_char_clara",
+          "marker": "stand_r5_s21_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s21_char_npc_shopkeeper",
+          "marker": "stand_r5_s21_char_npc_shopkeeper",
+          "character": "char_npc_shopkeeper"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S24",
+      "location_id": "route_yard_north_archive",
+      "map": "assets/maps/yard_north_archive.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s24_player",
+      "cast": [
+        "char_lestrade",
+        "char_clara",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s24_player_spawn",
+          "marker": "spawn_r5_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s24_char_lestrade",
+          "marker": "stand_r5_s24_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s24_char_clara",
+          "marker": "stand_r5_s24_char_clara",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S27",
+      "location_id": "route_yard_west_copy_room",
+      "map": "assets/maps/yard_west_copy_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s27_player",
+      "cast": [
+        "char_lestrade",
+        "char_npc_clerk",
+        "char_mc",
+        "char_clara"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s27_player_spawn",
+          "marker": "spawn_r5_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s27_char_lestrade",
+          "marker": "stand_r5_s27_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s27_char_npc_clerk",
+          "marker": "stand_r5_s27_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r5_s27_char_clara",
+          "marker": "stand_r5_s27_char_clara",
+          "character": "char_clara"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S29",
+      "location_id": "route_customs_seal_hall",
+      "map": "assets/maps/customs_seal_hall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s29_player",
+      "cast": [
+        "char_lestrade",
+        "char_mc",
+        "char_clara",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s29_player_spawn",
+          "marker": "spawn_r5_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s29_char_lestrade",
+          "marker": "stand_r5_s29_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s29_char_clara",
+          "marker": "stand_r5_s29_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s29_char_npc_clerk",
+          "marker": "stand_r5_s29_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S33",
+      "location_id": "route_rotherhithe_dock_gate",
+      "map": "assets/maps/rotherhithe_dock_gate.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s33_player",
+      "cast": [
+        "char_lestrade",
+        "char_mc",
+        "char_clara",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s33_player_spawn",
+          "marker": "spawn_r5_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s33_char_lestrade",
+          "marker": "stand_r5_s33_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s33_char_clara",
+          "marker": "stand_r5_s33_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s33_char_npc_dockhand",
+          "marker": "stand_r5_s33_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S36",
+      "location_id": "route_black_goose_berth",
+      "map": "assets/maps/black_goose_berth.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s36_player",
+      "cast": [
+        "char_lestrade",
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s36_player_spawn",
+          "marker": "spawn_r5_s36_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s36_char_lestrade",
+          "marker": "stand_r5_s36_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s36_char_clara",
+          "marker": "stand_r5_s36_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s36_char_npc_clerk",
+          "marker": "stand_r5_s36_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S37",
+      "location_id": "route_st_thomas_drug_store",
+      "map": "assets/maps/st_thomas_drug_store.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s37_player",
+      "cast": [
+        "char_lestrade",
+        "char_clara",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s37_player_spawn",
+          "marker": "spawn_r5_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s37_char_lestrade",
+          "marker": "stand_r5_s37_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s37_char_clara",
+          "marker": "stand_r5_s37_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s37_char_npc_clerk",
+          "marker": "stand_r5_s37_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R5_S38",
+      "location_id": "route_st_thomas_boiler_shed",
+      "map": "assets/maps/st_thomas_boiler_shed.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r5_s38_player",
+      "cast": [
+        "char_lestrade",
+        "char_mc",
+        "char_clara",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r5_s38_player_spawn",
+          "marker": "spawn_r5_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r5_s38_char_lestrade",
+          "marker": "stand_r5_s38_char_lestrade",
+          "character": "char_lestrade"
+        },
+        {
+          "id": "stand_r5_s38_char_clara",
+          "marker": "stand_r5_s38_char_clara",
+          "character": "char_clara"
+        },
+        {
+          "id": "stand_r5_s38_char_npc_clerk",
+          "marker": "stand_r5_s38_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S03",
+      "location_id": "LOC_whitechapel_apothecary",
+      "map": "assets/maps/whitechapel_apothecary.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s09_player_door",
+      "cast": [
+        "char_npc_debt_boss",
+        "char_npc_harold",
+        "char_mc",
+        "char_npc_milkboy"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s03_player_spawn",
+          "marker": "spawn_v01_s09_player_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s03_char_npc_harold",
+          "marker": "stand_v01_s09_harold_counter",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_r6_s03_char_mc",
+          "marker": "stand_v01_s01_player_counter",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same Harold Whitechapel shop as the opening pharmacy."
+    },
+    {
+      "scene_id": "R6_S04",
+      "location_id": "LOC_whitechapel_apothecary",
+      "map": "assets/maps/whitechapel_apothecary.glb",
+      "reused_opening_map": true,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_v01_s09_player_door",
+      "cast": [
+        "char_npc_harold",
+        "char_mc",
+        "char_npc_martin_hawkes"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s04_player_spawn",
+          "marker": "spawn_v01_s09_player_door",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s04_char_npc_harold",
+          "marker": "stand_v01_s09_harold_counter",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_r6_s04_char_mc",
+          "marker": "stand_v01_s01_player_counter",
+          "character": "char_mc"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository.",
+      "reuse_note": "Same Harold shop front, coal shed, and side passage."
+    },
+    {
+      "scene_id": "R6_S06",
+      "location_id": "route_palmer_street_alley",
+      "map": "assets/maps/palmer_street_alley.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s06_player",
+      "cast": [
+        "char_moran",
+        "char_mc",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s06_player_spawn",
+          "marker": "spawn_r6_s06_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s06_char_moran",
+          "marker": "stand_r6_s06_char_moran",
+          "character": "char_moran"
+        },
+        {
+          "id": "stand_r6_s06_char_mycroft",
+          "marker": "stand_r6_s06_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S07",
+      "location_id": "route_palmer_street_culvert",
+      "map": "assets/maps/palmer_street_culvert.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s07_player",
+      "cast": [
+        "char_npc_harold",
+        "char_mc",
+        "char_moran"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s07_player_spawn",
+          "marker": "spawn_r6_s07_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s07_char_npc_harold",
+          "marker": "stand_r6_s07_char_npc_harold",
+          "character": "char_npc_harold"
+        },
+        {
+          "id": "stand_r6_s07_char_moran",
+          "marker": "stand_r6_s07_char_moran",
+          "character": "char_moran"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S08",
+      "location_id": "route_diogenes_visitor_room",
+      "map": "assets/maps/diogenes_visitor_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s08_player",
+      "cast": [
+        "char_npc_dockhand",
+        "char_mc",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s08_player_spawn",
+          "marker": "spawn_r6_s08_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s08_char_npc_dockhand",
+          "marker": "stand_r6_s08_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r6_s08_char_mycroft",
+          "marker": "stand_r6_s08_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S09",
+      "location_id": "route_upstream_coal_shed_3",
+      "map": "assets/maps/upstream_coal_shed_3.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s09_player",
+      "cast": [
+        "char_npc_coachman",
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s09_player_spawn",
+          "marker": "spawn_r6_s09_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s09_char_npc_coachman",
+          "marker": "stand_r6_s09_char_npc_coachman",
+          "character": "char_npc_coachman"
+        },
+        {
+          "id": "stand_r6_s09_char_npc_clerk",
+          "marker": "stand_r6_s09_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S10",
+      "location_id": "route_black_sparrow_berth",
+      "map": "assets/maps/black_sparrow_berth.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s10_player",
+      "cast": [
+        "char_npc_coachman",
+        "char_mc",
+        "char_npc_dockhand",
+        "char_npc_shopkeeper"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s10_player_spawn",
+          "marker": "spawn_r6_s10_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s10_char_npc_coachman",
+          "marker": "stand_r6_s10_char_npc_coachman",
+          "character": "char_npc_coachman"
+        },
+        {
+          "id": "stand_r6_s10_char_npc_dockhand",
+          "marker": "stand_r6_s10_char_npc_dockhand",
+          "character": "char_npc_dockhand"
+        },
+        {
+          "id": "stand_r6_s10_char_npc_shopkeeper",
+          "marker": "stand_r6_s10_char_npc_shopkeeper",
+          "character": "char_npc_shopkeeper"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S11",
+      "location_id": "route_diogenes_cold_hall",
+      "map": "assets/maps/diogenes_cold_hall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s11_player",
+      "cast": [
+        "char_npc_coachman",
+        "char_mc",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s11_player_spawn",
+          "marker": "spawn_r6_s11_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s11_char_npc_coachman",
+          "marker": "stand_r6_s11_char_npc_coachman",
+          "character": "char_npc_coachman"
+        },
+        {
+          "id": "stand_r6_s11_char_mycroft",
+          "marker": "stand_r6_s11_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S13",
+      "location_id": "route_diogenes_cold_hall",
+      "map": "assets/maps/diogenes_cold_hall.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s13_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s13_player_spawn",
+          "marker": "spawn_r6_s13_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s13_char_mycroft",
+          "marker": "stand_r6_s13_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S14",
+      "location_id": "route_rotherhithe_salt_lane",
+      "map": "assets/maps/rotherhithe_salt_lane.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s14_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_npc_guard",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s14_player_spawn",
+          "marker": "spawn_r6_s14_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s14_char_npc_clerk",
+          "marker": "stand_r6_s14_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r6_s14_char_npc_guard",
+          "marker": "stand_r6_s14_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S17",
+      "location_id": "route_royal_medical_society",
+      "map": "assets/maps/royal_medical_society.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s17_player",
+      "cast": [
+        "char_mc",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s17_player_spawn",
+          "marker": "spawn_r6_s17_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s17_char_npc_clerk",
+          "marker": "stand_r6_s17_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S18",
+      "location_id": "route_royal_medical_society",
+      "map": "assets/maps/royal_medical_society.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s18_player",
+      "cast": [
+        "char_npc_clerk",
+        "char_mc"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s18_player_spawn",
+          "marker": "spawn_r6_s18_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s18_char_npc_clerk",
+          "marker": "stand_r6_s18_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S19",
+      "location_id": "route_royal_medical_society",
+      "map": "assets/maps/royal_medical_society.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s19_player",
+      "cast": [
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_coachman",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s19_player_spawn",
+          "marker": "spawn_r6_s19_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s19_char_npc_clerk",
+          "marker": "stand_r6_s19_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r6_s19_char_npc_coachman",
+          "marker": "stand_r6_s19_char_npc_coachman",
+          "character": "char_npc_coachman"
+        },
+        {
+          "id": "stand_r6_s19_char_mycroft",
+          "marker": "stand_r6_s19_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S21",
+      "location_id": "route_unregistered_brick_warehouse",
+      "map": "assets/maps/unregistered_brick_warehouse.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s21_player",
+      "cast": [
+        "char_mc",
+        "char_mycroft",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s21_player_spawn",
+          "marker": "spawn_r6_s21_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s21_char_mycroft",
+          "marker": "stand_r6_s21_char_mycroft",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_r6_s21_char_npc_guard",
+          "marker": "stand_r6_s21_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S22",
+      "location_id": "route_unregistered_brick_warehouse",
+      "map": "assets/maps/unregistered_brick_warehouse.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s22_player",
+      "cast": [
+        "char_mc",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s22_player_spawn",
+          "marker": "spawn_r6_s22_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s22_char_mycroft",
+          "marker": "stand_r6_s22_char_mycroft",
+          "character": "char_mycroft"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S24",
+      "location_id": "route_pall_mall_club_tea_room",
+      "map": "assets/maps/pall_mall_club_tea_room.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s24_player",
+      "cast": [
+        "char_mc",
+        "char_npc_waiter",
+        "char_mycroft"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s24_player_spawn",
+          "marker": "spawn_r6_s24_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s24_char_mc_table",
+          "marker": "stand_r6_s24_char_mc_table",
+          "character": "char_npc_waiter"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S27",
+      "location_id": "route_abandoned_coal_works",
+      "map": "assets/maps/abandoned_coal_works.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s27_player",
+      "cast": [
+        "char_mc",
+        "char_mycroft",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s27_player_spawn",
+          "marker": "spawn_r6_s27_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s27_char_mc_table",
+          "marker": "stand_r6_s27_char_mc_table",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S29",
+      "location_id": "route_abandoned_coal_works",
+      "map": "assets/maps/abandoned_coal_works.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s29_player",
+      "cast": [
+        "char_mc",
+        "char_mycroft",
+        "char_npc_dockhand"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s29_player_spawn",
+          "marker": "spawn_r6_s29_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s29_char_mc_table",
+          "marker": "stand_r6_s29_char_mc_table",
+          "character": "char_npc_dockhand"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S33",
+      "location_id": "route_treasury_warehouse_13",
+      "map": "assets/maps/treasury_warehouse_13.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s33_player",
+      "cast": [
+        "char_mc",
+        "char_mycroft",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s33_player_spawn",
+          "marker": "spawn_r6_s33_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s33_char_mycroft",
+          "marker": "stand_r6_s33_char_mycroft",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_r6_s33_char_npc_clerk",
+          "marker": "stand_r6_s33_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S36",
+      "location_id": "route_treasury_north_alley",
+      "map": "assets/maps/treasury_north_alley.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s36_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc",
+        "char_npc_guard",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s36_player_spawn",
+          "marker": "spawn_r6_s36_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s36_char_mycroft",
+          "marker": "stand_r6_s36_char_mycroft",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_r6_s36_char_npc_guard",
+          "marker": "stand_r6_s36_char_npc_guard",
+          "character": "char_npc_guard"
+        },
+        {
+          "id": "stand_r6_s36_char_npc_clerk",
+          "marker": "stand_r6_s36_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S37",
+      "location_id": "route_whitehall_courtyard",
+      "map": "assets/maps/whitehall_courtyard.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s37_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc",
+        "char_npc_barnes",
+        "char_npc_clerk"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s37_player_spawn",
+          "marker": "spawn_r6_s37_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s37_char_mycroft",
+          "marker": "stand_r6_s37_char_mycroft",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_r6_s37_char_npc_coachman",
+          "marker": "stand_r6_s37_char_npc_coachman",
+          "character": "char_npc_barnes"
+        },
+        {
+          "id": "stand_r6_s37_char_npc_clerk",
+          "marker": "stand_r6_s37_char_npc_clerk",
+          "character": "char_npc_clerk"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    },
+    {
+      "scene_id": "R6_S38",
+      "location_id": "route_whitehall_stationery_vault",
+      "map": "assets/maps/whitehall_stationery_vault.glb",
+      "reused_opening_map": false,
+      "player_character": "char_mc",
+      "player_spawn": "spawn_r6_s38_player",
+      "cast": [
+        "char_mycroft",
+        "char_mc",
+        "char_npc_clerk",
+        "char_npc_guard"
+      ],
+      "stands": [
+        {
+          "id": "stand_r6_s38_player_spawn",
+          "marker": "spawn_r6_s38_player",
+          "character": "char_mc"
+        },
+        {
+          "id": "stand_r6_s38_char_mycroft",
+          "marker": "stand_r6_s38_char_mycroft",
+          "character": "char_mycroft"
+        },
+        {
+          "id": "stand_r6_s38_char_npc_clerk",
+          "marker": "stand_r6_s38_char_npc_clerk",
+          "character": "char_npc_clerk"
+        },
+        {
+          "id": "stand_r6_s38_char_npc_guard",
+          "marker": "stand_r6_s38_char_npc_guard",
+          "character": "char_npc_guard"
+        }
+      ],
+      "source_note": "Staging only. Script text is not copied into this repository."
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": "route_treasury_north_alley",
+  "slug": "treasury_north_alley",
+  "title": "Treasury warehouse north alley to Whitehall postern",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R6_S36.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "postern_gate",
+      "kind": "box",
+      "size": [
+        1.4,
+        2.0,
+        0.08
+      ],
+      "position": [
+        0.0,
+        1.05,
+        -5.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wet_flagstone",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.04,
+        0.8
+      ],
+      "position": [
+        0.2,
+        0.04,
+        1.2
+      ],
+      "color": "wet",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "alley_lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 2.2,
+      "size": [
+        0.12,
+        2.2,
+        0.12
+      ],
+      "position": [
+        1.5,
+        1.1,
+        -1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "mail_slot",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.08,
+        0.04
+      ],
+      "position": [
+        0.4,
+        1.2,
+        -5.3
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "postern_gate_b",
+      "kind": "box",
+      "size": [
+        1.5,
+        2.0,
+        0.08
+      ],
+      "position": [
+        0.0,
+        1.05,
+        -5.3
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "treasury_lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 2.2,
+      "size": [
+        0.12,
+        2.2,
+        0.12
+      ],
+      "position": [
+        -1.5,
+        1.1,
+        1.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r6_s36_player",
+      "kind": "spawn",
+      "scene_id": "R6_S36",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S36",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s36_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R6_S36",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R6_S36",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s36_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R6_S36",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R6_S36",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r6_s36_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R6_S36",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R6_S36",
+      "position": [
+        0.2,
+        0,
+        -4.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_treasury_north_alley_door",
+      "kind": "exit",
+      "label": "Doorway exit from treasury_north_alley",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_treasury_north_alley_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 12.6,
+      "position": [
+        0.0,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_treasury_north_alley_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 15.0,
+      "position": [
+        -1.92,
+        2.223,
+        1.2
+      ]
+    }
+  ]
+}

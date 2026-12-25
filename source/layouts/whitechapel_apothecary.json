@@ -1,0 +1,1160 @@
+{
+  "id": "LOC_whitechapel_apothecary",
+  "slug": "whitechapel_apothecary",
+  "title": "Whitechapel back-alley apothecary and wet brick lane",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S01. Meg at the hearth, Harold at the counter, then the back door into the alley. Harold later watches from the upstairs window.",
+  "modules": [
+    {
+      "id": "floor_backroom",
+      "kind": "box",
+      "size": [
+        6.4,
+        0.12,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.06,
+        0
+      ],
+      "color": "floor",
+      "role": "floor"
+    },
+    {
+      "id": "wall_backroom_west_low",
+      "kind": "box",
+      "size": [
+        0.18,
+        1.15,
+        5.2
+      ],
+      "position": [
+        -3.2,
+        0.57,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_backroom_west_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.7,
+        5.2
+      ],
+      "position": [
+        -3.2,
+        2.75,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_backroom_east",
+      "kind": "box",
+      "size": [
+        0.18,
+        3.1,
+        5.2
+      ],
+      "position": [
+        3.2,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_backroom_south",
+      "kind": "box",
+      "size": [
+        6.4,
+        1.05,
+        0.18
+      ],
+      "position": [
+        0,
+        0.52,
+        -2.6
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_backroom_north_left",
+      "kind": "box",
+      "size": [
+        2.3,
+        3.1,
+        0.18
+      ],
+      "position": [
+        -2.05,
+        1.55,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_backroom_north_right",
+      "kind": "box",
+      "size": [
+        2.3,
+        3.1,
+        0.18
+      ],
+      "position": [
+        2.05,
+        1.55,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "lintel_back_door",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.9,
+        0.2
+      ],
+      "position": [
+        0,
+        2.65,
+        2.6
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "door_back",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.15,
+        0.08
+      ],
+      "position": [
+        1.12,
+        1.08,
+        2.72
+      ],
+      "yaw": 90,
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "ceiling_backroom",
+      "kind": "box",
+      "size": [
+        6.4,
+        0.12,
+        5.2
+      ],
+      "position": [
+        0,
+        3.16,
+        0
+      ],
+      "color": "wood",
+      "role": "ceiling"
+    },
+    {
+      "id": "window_backroom",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.1,
+        1.3
+      ],
+      "position": [
+        -3.18,
+        1.8,
+        -0.6
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "hearth",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.9,
+        0.7
+      ],
+      "position": [
+        -2.2,
+        0.45,
+        -1.9
+      ],
+      "color": "brick_dark",
+      "role": "prop"
+    },
+    {
+      "id": "hearth_ember",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.12,
+        0.35
+      ],
+      "position": [
+        -2.2,
+        0.55,
+        -1.7
+      ],
+      "color": "ember",
+      "role": "prop"
+    },
+    {
+      "id": "stool_hearth",
+      "kind": "cylinder",
+      "radius": 0.18,
+      "height": 0.42,
+      "position": [
+        -2.05,
+        0.21,
+        -0.85
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "chair_hat",
+      "kind": "box",
+      "size": [
+        0.42,
+        0.9,
+        0.42
+      ],
+      "position": [
+        -0.7,
+        0.45,
+        -1.9
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "hat_on_chair",
+      "kind": "cylinder",
+      "radius": 0.14,
+      "height": 0.08,
+      "position": [
+        -0.7,
+        0.96,
+        -1.9
+      ],
+      "color": "#4a4036",
+      "role": "prop"
+    },
+    {
+      "id": "counter",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.95,
+        0.32
+      ],
+      "position": [
+        0.85,
+        0.48,
+        0.65
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "counter_shelf",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.4,
+        0.28
+      ],
+      "position": [
+        -2.15,
+        1.7,
+        1.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "hidden_drawer",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.16,
+        0.22
+      ],
+      "position": [
+        0.7,
+        0.22,
+        0.65
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "vial_row",
+      "kind": "box",
+      "size": [
+        0.55,
+        0.12,
+        0.08
+      ],
+      "position": [
+        0.75,
+        1.02,
+        0.65
+      ],
+      "color": "#b56a2a",
+      "role": "prop"
+    },
+    {
+      "id": "oil_lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 0.22,
+      "position": [
+        0.2,
+        1.08,
+        0.35
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "floor_alley",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        16.4
+      ],
+      "position": [
+        0,
+        -0.05,
+        10.5
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "wall_alley_west",
+      "kind": "box",
+      "size": [
+        0.22,
+        2.6,
+        16.0
+      ],
+      "position": [
+        -1.7,
+        1.3,
+        10.7
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "wall_alley_east",
+      "kind": "box",
+      "size": [
+        0.22,
+        2.6,
+        16.0
+      ],
+      "position": [
+        1.7,
+        1.3,
+        10.7
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "floor_upstairs",
+      "kind": "box",
+      "size": [
+        6.4,
+        0.12,
+        5.2
+      ],
+      "position": [
+        0,
+        3.28,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_upstairs_west",
+      "kind": "box",
+      "size": [
+        0.18,
+        2.4,
+        5.2
+      ],
+      "position": [
+        -3.2,
+        4.5,
+        0
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_upstairs_east",
+      "kind": "box",
+      "size": [
+        0.18,
+        2.4,
+        5.2
+      ],
+      "position": [
+        3.2,
+        4.5,
+        0
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_upstairs_south",
+      "kind": "box",
+      "size": [
+        6.4,
+        1.0,
+        0.18
+      ],
+      "position": [
+        0,
+        3.8,
+        -2.6
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_upstairs_north_left",
+      "kind": "box",
+      "size": [
+        2.4,
+        2.4,
+        0.18
+      ],
+      "position": [
+        -2.0,
+        4.5,
+        2.6
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_upstairs_north_right",
+      "kind": "box",
+      "size": [
+        2.2,
+        2.4,
+        0.18
+      ],
+      "position": [
+        2.1,
+        4.5,
+        2.6
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "window_harold_upstairs",
+      "kind": "box",
+      "size": [
+        0.9,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0.35,
+        4.5,
+        2.62
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "gas_lamp_alley",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 2.4,
+      "position": [
+        -1.35,
+        1.2,
+        8.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "gas_lamp_head",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.28,
+        0.22
+      ],
+      "position": [
+        -1.35,
+        2.5,
+        8.4
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "floor_street",
+      "kind": "box",
+      "size": [
+        14.0,
+        0.1,
+        6.0
+      ],
+      "position": [
+        0,
+        -0.06,
+        21.6
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "street_front_west",
+      "kind": "box",
+      "size": [
+        5.0,
+        6.5,
+        0.3
+      ],
+      "position": [
+        -4.6,
+        3.25,
+        18.7
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "street_front_east",
+      "kind": "box",
+      "size": [
+        5.0,
+        6.5,
+        0.3
+      ],
+      "position": [
+        4.6,
+        3.25,
+        18.7
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "carriage_block",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.5,
+        3.2
+      ],
+      "position": [
+        3.4,
+        0.75,
+        21.8
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "carriage_wheel_l",
+      "kind": "cylinder",
+      "radius": 0.38,
+      "height": 0.12,
+      "position": [
+        2.55,
+        0.38,
+        20.8
+      ],
+      "yaw": 90,
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "carriage_wheel_r",
+      "kind": "cylinder",
+      "radius": 0.38,
+      "height": 0.12,
+      "position": [
+        4.25,
+        0.38,
+        20.8
+      ],
+      "yaw": 90,
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "prop_mortar",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.1,
+        0.16
+      ],
+      "position": [
+        1.05,
+        1.02,
+        0.65
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "prop_jar_a",
+      "kind": "cylinder",
+      "radius": 0.05,
+      "height": 0.16,
+      "position": [
+        0.35,
+        1.05,
+        0.67
+      ],
+      "color": "glass",
+      "role": "prop"
+    },
+    {
+      "id": "prop_jar_b",
+      "kind": "cylinder",
+      "radius": 0.05,
+      "height": 0.18,
+      "position": [
+        0.48,
+        1.06,
+        0.67
+      ],
+      "color": "#6a4a28",
+      "role": "prop"
+    },
+    {
+      "id": "prop_herb_bundle",
+      "kind": "box",
+      "size": [
+        0.12,
+        0.28,
+        0.08
+      ],
+      "position": [
+        -2.6,
+        1.9,
+        1.8
+      ],
+      "color": "#3a4a28",
+      "role": "prop"
+    },
+    {
+      "id": "prop_ledger_open",
+      "kind": "box",
+      "size": [
+        0.32,
+        0.03,
+        0.22
+      ],
+      "position": [
+        0.65,
+        0.98,
+        0.65
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "stair_up_1",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        0.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_2",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        0.48,
+        -1.9
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_3",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        0.76,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_4",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        1.04,
+        -1.3
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_5",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        1.32,
+        -1.0
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_6",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        1.6,
+        -0.7
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_7",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        1.88,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_8",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        2.16,
+        -0.1
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_9",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        2.44,
+        0.2
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_10",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        2.72,
+        0.5
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_11",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        3.0,
+        0.8
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "stair_up_12",
+      "kind": "box",
+      "size": [
+        0.78,
+        0.16,
+        0.38
+      ],
+      "position": [
+        2.45,
+        3.28,
+        1.1
+      ],
+      "color": "wood",
+      "role": "step"
+    },
+    {
+      "id": "light_ceiling_backroom",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        0,
+        3.02,
+        0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_alley",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        10.5
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_alley_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        15.092
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_upstairs",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        5.69,
+        0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_street",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.34,
+        21.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_street_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        3.92,
+        2.34,
+        21.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s01_player_hearth",
+      "kind": "spawn",
+      "scene_id": "V01_S01",
+      "character_id": "char_mc",
+      "label": "Meg at the hearth stool, hat on the chair",
+      "position": [
+        -1.45,
+        0.0,
+        -1.15
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v01_s01_harold_counter",
+      "kind": "stand",
+      "scene_id": "V01_S01",
+      "character_id": "char_npc_harold",
+      "label": "Harold behind the counter",
+      "position": [
+        1.55,
+        0.0,
+        1.15
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s01_player_counter",
+      "kind": "stand",
+      "scene_id": "V01_S01",
+      "character_id": "char_mc",
+      "label": "Meg at the counter for the vial beat",
+      "position": [
+        0.7,
+        0.0,
+        0.15
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "stand_v01_s01_player_back_door",
+      "kind": "stand",
+      "scene_id": "V01_S01",
+      "character_id": "char_mc",
+      "label": "Meg at the back door, hat on",
+      "position": [
+        0.0,
+        0.0,
+        2.15
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v01_s01_player_alley_corner",
+      "kind": "stand",
+      "scene_id": "V01_S01",
+      "character_id": "char_mc",
+      "label": "Meg pauses at the alley mouth",
+      "position": [
+        0.15,
+        0.0,
+        17.6
+      ],
+      "yaw": 10
+    },
+    {
+      "id": "stand_v01_s01_harold_upstairs_window",
+      "kind": "stand",
+      "scene_id": "V01_S01",
+      "character_id": "char_npc_harold",
+      "label": "Harold at the upstairs window slit",
+      "position": [
+        0.9,
+        3.35,
+        2.15
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v01_s01_exit_carriage",
+      "kind": "spawn",
+      "scene_id": "V01_S01",
+      "character_id": "char_mc",
+      "label": "Early carriage toward Baker Street",
+      "position": [
+        2.2,
+        0.0,
+        21.4
+      ],
+      "yaw": 90
+    },
+    {
+      "id": "spawn_v01_s09_player_door",
+      "kind": "spawn",
+      "scene_id": "V01_S09",
+      "character_id": "char_mc",
+      "label": "Meg bolts the pharmacy door",
+      "position": [
+        0.0,
+        0.0,
+        1.9
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s09_harold_counter",
+      "kind": "stand",
+      "scene_id": "V01_S09",
+      "character_id": "char_npc_harold",
+      "label": "Harold at the night counter",
+      "position": [
+        1.5,
+        0.0,
+        1.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s09_player_scale",
+      "kind": "stand",
+      "scene_id": "V01_S09",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the brass scale",
+      "position": [
+        0.6,
+        0.0,
+        0.2
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "exit_whitechapel_alley_mouth",
+      "kind": "exit",
+      "label": "Alley mouth between the street fronts",
+      "position": [
+        0.0,
+        0.0,
+        18.55
+      ],
+      "yaw": 0
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "id": "route_channel_ferry",
+  "slug": "channel_ferry",
+  "title": "Channel ferry cabin, corridor, and captain room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R4_S08, R4_S09, R4_S10.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.08,
+        5.4
+      ],
+      "position": [
+        0,
+        -0.04,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.4
+      ],
+      "position": [
+        -1.2,
+        0.9,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.4
+      ],
+      "position": [
+        1.2,
+        0.9,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_a",
+      "kind": "box",
+      "size": [
+        0.8999999999999999,
+        1.8,
+        0.08
+      ],
+      "position": [
+        -0.75,
+        0.9,
+        -3.1
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_b",
+      "kind": "box",
+      "size": [
+        0.30000000000000004,
+        1.8,
+        0.08
+      ],
+      "position": [
+        1.0499999999999998,
+        0.9,
+        -3.1
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "channel_ferry_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.9,
+        -3.65
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_b",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0,
+        0.55,
+        2.3
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_l",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        0.05,
+        0.28,
+        -1.3
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_r",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        -0.65,
+        0.28,
+        0.65
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.12,
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "position": [
+        0,
+        1.6,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "cabin_bunk",
+      "kind": "box",
+      "size": [
+        1.5,
+        0.3,
+        0.7
+      ],
+      "position": [
+        -0.3,
+        0.4,
+        -1.2
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "captain_desk",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.6,
+        0.4
+      ],
+      "position": [
+        0.75,
+        0.4,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "porthole",
+      "kind": "box",
+      "size": [
+        0.06,
+        0.28,
+        0.28
+      ],
+      "position": [
+        1.14,
+        1.2,
+        0.0
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "hatbox",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.22,
+        0.28
+      ],
+      "position": [
+        -0.6,
+        0.55,
+        0.6
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "ferry_bunk",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.25,
+        0.6
+      ],
+      "position": [
+        -0.2,
+        0.7,
+        -1.4
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "porthole_b",
+      "kind": "box",
+      "size": [
+        0.06,
+        0.3,
+        0.3
+      ],
+      "position": [
+        -1.14,
+        1.2,
+        0.2
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r4_s08_player",
+      "kind": "spawn",
+      "scene_id": "R4_S08",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S08",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s08_char_irene",
+      "kind": "stand",
+      "scene_id": "R4_S08",
+      "character_id": "char_irene",
+      "label": "char_irene stand for R4_S08",
+      "position": [
+        -0.55,
+        0,
+        -0.4
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "spawn_r4_s09_player",
+      "kind": "spawn",
+      "scene_id": "R4_S09",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S09",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s09_char_irene",
+      "kind": "stand",
+      "scene_id": "R4_S09",
+      "character_id": "char_irene",
+      "label": "char_irene stand for R4_S09",
+      "position": [
+        -0.55,
+        0,
+        -0.4
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r4_s09_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R4_S09",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R4_S09",
+      "position": [
+        0.55,
+        0,
+        0.8
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "spawn_r4_s10_player",
+      "kind": "spawn",
+      "scene_id": "R4_S10",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S10",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s10_char_irene",
+      "kind": "stand",
+      "scene_id": "R4_S10",
+      "character_id": "char_irene",
+      "label": "char_irene stand for R4_S10",
+      "position": [
+        -0.55,
+        0,
+        -0.4
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r4_s10_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R4_S10",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R4_S10",
+      "position": [
+        0.55,
+        0,
+        0.8
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r4_s09_char_npc_mole",
+      "kind": "stand",
+      "scene_id": "R4_S09",
+      "character_id": "char_npc_mole",
+      "label": "char_npc_mole stand for R4_S09",
+      "position": [
+        -0.8,
+        0.0,
+        1.8
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s09_char_npc_captain",
+      "kind": "stand",
+      "scene_id": "R4_S09",
+      "character_id": "char_npc_captain",
+      "label": "char_npc_captain stand for R4_S09",
+      "position": [
+        0.1,
+        0.0,
+        0.4
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_channel_ferry_door",
+      "kind": "exit",
+      "label": "Doorway exit from channel_ferry",
+      "position": [
+        0.3,
+        0.0,
+        -2.68
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_channel_ferry_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.66,
+      "position": [
+        0.0,
+        2.15,
+        -0.83
+      ]
+    },
+    {
+      "id": "light_channel_ferry_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.92,
+      "position": [
+        -1.014,
+        1.677,
+        -0.196
+      ]
+    }
+  ]
+}

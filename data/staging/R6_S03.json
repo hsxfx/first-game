@@ -1,0 +1,33 @@
+{
+  "scene_id": "R6_S03",
+  "location_id": "LOC_whitechapel_apothecary",
+  "map": "assets/maps/whitechapel_apothecary.glb",
+  "reused_opening_map": true,
+  "player_character": "char_mc",
+  "player_spawn": "spawn_v01_s09_player_door",
+  "cast": [
+    "char_npc_debt_boss",
+    "char_npc_harold",
+    "char_mc",
+    "char_npc_milkboy"
+  ],
+  "stands": [
+    {
+      "id": "stand_r6_s03_player_spawn",
+      "marker": "spawn_v01_s09_player_door",
+      "character": "char_mc"
+    },
+    {
+      "id": "stand_r6_s03_char_npc_harold",
+      "marker": "stand_v01_s09_harold_counter",
+      "character": "char_npc_harold"
+    },
+    {
+      "id": "stand_r6_s03_char_mc",
+      "marker": "stand_v01_s01_player_counter",
+      "character": "char_mc"
+    }
+  ],
+  "source_note": "Staging only. Script text is not copied into this repository.",
+  "reuse_note": "Same Harold Whitechapel shop as the opening pharmacy."
+}

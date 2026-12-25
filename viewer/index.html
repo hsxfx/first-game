@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fog-Eaten London — route blockouts</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <aside>
+    <h1>Route blockouts</h1>
+    <p class="note">Editable glTF maps and placeholder figures for converted route scenes. Marker ids stay stable for the runtime.</p>
+    <label>Scene
+      <select id="scene"></select>
+    </label>
+    <label>Beat
+      <select id="beat"></select>
+    </label>
+    <label class="check"><input type="checkbox" id="gizmos" checked /> Show stand gizmos</label>
+    <div id="markers"></div>
+  </aside>
+  <canvas id="view"></canvas>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

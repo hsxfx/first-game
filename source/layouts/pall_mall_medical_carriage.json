@@ -1,0 +1,325 @@
+{
+  "id": "route_pall_mall_medical_carriage",
+  "slug": "pall_mall_medical_carriage",
+  "title": "Pall Mall west fog lane and medical bureau carriage",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R3_S09.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "black_carriage",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.5,
+        2.2
+      ],
+      "position": [
+        0.0,
+        0.85,
+        -3.55
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "carriage_wheel",
+      "kind": "cylinder",
+      "radius": 0.32,
+      "height": 0.1,
+      "size": [
+        0.64,
+        0.1,
+        0.64
+      ],
+      "position": [
+        -0.9,
+        0.32,
+        -2.75
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "news_kiosk",
+      "kind": "box",
+      "size": [
+        0.8,
+        1.4,
+        0.6
+      ],
+      "position": [
+        1.3,
+        0.75,
+        2.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "folded_paper",
+      "kind": "box",
+      "size": [
+        0.2,
+        0.02,
+        0.28
+      ],
+      "position": [
+        1.3,
+        1.48,
+        2.4
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "medical_carriage",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.5,
+        2.2
+      ],
+      "position": [
+        0.0,
+        0.85,
+        -3.6
+      ],
+      "color": "slate",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "carriage_lamp",
+      "kind": "cylinder",
+      "radius": 0.08,
+      "height": 0.16,
+      "size": [
+        0.16,
+        0.16,
+        0.16
+      ],
+      "position": [
+        0.7,
+        1.5,
+        -2.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r3_s09_player",
+      "kind": "spawn",
+      "scene_id": "R3_S09",
+      "character_id": "char_mc",
+      "label": "Player spawn for R3_S09",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r3_s09_char_joan",
+      "kind": "stand",
+      "scene_id": "R3_S09",
+      "character_id": "char_joan",
+      "label": "char_joan stand for R3_S09",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r3_s09_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R3_S09",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R3_S09",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_pall_mall_medical_carriage_door",
+      "kind": "exit",
+      "label": "Doorway exit from pall_mall_medical_carriage",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_pall_mall_medical_carriage_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 12.6,
+      "position": [
+        0.0,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_pall_mall_medical_carriage_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 15.0,
+      "position": [
+        -1.92,
+        2.223,
+        1.2
+      ]
+    }
+  ]
+}

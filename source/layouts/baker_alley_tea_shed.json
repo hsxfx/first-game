@@ -1,0 +1,342 @@
+{
+  "id": "route_baker_alley_tea_shed",
+  "slug": "baker_alley_tea_shed",
+  "title": "Alley tea shed and old telegraph agency porch",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R1_S08.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tea_bench",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.45,
+        0.4
+      ],
+      "position": [
+        1.3,
+        0.28,
+        -3.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tea_pot",
+      "kind": "cylinder",
+      "radius": 0.1,
+      "height": 0.16,
+      "size": [
+        0.2,
+        0.16,
+        0.2
+      ],
+      "position": [
+        1.3,
+        0.58,
+        -3.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "telegraph_porch",
+      "kind": "box",
+      "size": [
+        1.2,
+        2.2,
+        0.16
+      ],
+      "position": [
+        -1.9,
+        1.1,
+        3.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wire_box",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "position": [
+        -1.5,
+        1.3,
+        3.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "telegraph_porch_sign",
+      "kind": "box",
+      "size": [
+        1.0,
+        0.4,
+        0.06
+      ],
+      "position": [
+        -1.9,
+        2.0,
+        3.2
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wire_pole",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 2.6,
+      "size": [
+        0.12,
+        2.6,
+        0.12
+      ],
+      "position": [
+        1.6,
+        1.3,
+        -3.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wire_crossarm",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.06,
+        0.06
+      ],
+      "position": [
+        1.6,
+        2.4,
+        -3.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r1_s08_player",
+      "kind": "spawn",
+      "scene_id": "R1_S08",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S08",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s08_char_charlotte",
+      "kind": "stand",
+      "scene_id": "R1_S08",
+      "character_id": "char_charlotte",
+      "label": "char_charlotte stand for R1_S08",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r1_s08_char_joan",
+      "kind": "stand",
+      "scene_id": "R1_S08",
+      "character_id": "char_joan",
+      "label": "char_joan stand for R1_S08",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_baker_alley_tea_shed_door",
+      "kind": "exit",
+      "label": "Doorway exit from baker_alley_tea_shed",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_baker_alley_tea_shed_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 12.6,
+      "position": [
+        -0.15,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_baker_alley_tea_shed_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 15.0,
+      "position": [
+        -2.07,
+        2.223,
+        1.2
+      ]
+    }
+  ]
+}

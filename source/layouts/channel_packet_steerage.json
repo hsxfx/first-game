@@ -1,0 +1,406 @@
+{
+  "id": "route_channel_packet_steerage",
+  "slug": "channel_packet_steerage",
+  "title": "Night packet steerage passage and boiler gallery",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R3_S22.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.08,
+        5.4
+      ],
+      "position": [
+        0,
+        -0.04,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.4
+      ],
+      "position": [
+        -1.2,
+        0.9,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        5.4
+      ],
+      "position": [
+        1.2,
+        0.9,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_a",
+      "kind": "box",
+      "size": [
+        0.8999999999999999,
+        1.8,
+        0.08
+      ],
+      "position": [
+        -0.75,
+        0.9,
+        -3.1
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_f_b",
+      "kind": "box",
+      "size": [
+        0.30000000000000004,
+        1.8,
+        0.08
+      ],
+      "position": [
+        1.0499999999999998,
+        0.9,
+        -3.1
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "channel_packet_steerage_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.9,
+        -3.65
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_b",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0,
+        0.55,
+        2.3
+      ],
+      "color": "wood",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_l",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        0.2,
+        0.28,
+        -1.3
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "seat_r",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.4,
+        1.2
+      ],
+      "position": [
+        -0.35,
+        0.28,
+        0.65
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.12,
+      "size": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "position": [
+        0,
+        1.6,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bunk_rail",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.08,
+        0.08
+      ],
+      "position": [
+        -0.4,
+        0.9,
+        -1.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "life_ring",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.4,
+        0.08
+      ],
+      "position": [
+        1.0,
+        1.2,
+        1.4
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "boiler_pipe",
+      "kind": "cylinder",
+      "radius": 0.08,
+      "height": 1.6,
+      "size": [
+        0.16,
+        1.6,
+        0.16
+      ],
+      "position": [
+        0.45,
+        0.9,
+        -1.6
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "cabin_number",
+      "kind": "box",
+      "size": [
+        0.2,
+        0.14,
+        0.03
+      ],
+      "position": [
+        -1.1,
+        1.3,
+        0.4
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bunk_a",
+      "kind": "box",
+      "size": [
+        1.5,
+        0.2,
+        0.6
+      ],
+      "position": [
+        -0.2,
+        0.55,
+        -1.5
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bunk_b",
+      "kind": "box",
+      "size": [
+        1.5,
+        0.2,
+        0.6
+      ],
+      "position": [
+        -0.2,
+        1.15,
+        -1.5
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "boiler_stack",
+      "kind": "cylinder",
+      "radius": 0.12,
+      "height": 1.5,
+      "size": [
+        0.24,
+        1.5,
+        0.24
+      ],
+      "position": [
+        0.85,
+        0.85,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r3_s22_player",
+      "kind": "spawn",
+      "scene_id": "R3_S22",
+      "character_id": "char_mc",
+      "label": "Player spawn for R3_S22",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r3_s22_char_joan",
+      "kind": "stand",
+      "scene_id": "R3_S22",
+      "character_id": "char_joan",
+      "label": "char_joan stand for R3_S22",
+      "position": [
+        -0.55,
+        0,
+        -0.4
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r3_s22_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R3_S22",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R3_S22",
+      "position": [
+        0.55,
+        0,
+        0.8
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r3_s22_char_npc_umbrella_gent",
+      "kind": "stand",
+      "scene_id": "R3_S22",
+      "character_id": "char_npc_umbrella_gent",
+      "label": "char_npc_umbrella_gent stand for R3_S22",
+      "position": [
+        -0.8,
+        0.0,
+        1.8
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_channel_packet_steerage_door",
+      "kind": "exit",
+      "label": "Doorway exit from channel_packet_steerage",
+      "position": [
+        0.3,
+        0.0,
+        -2.68
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_channel_packet_steerage_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 6.02,
+      "position": [
+        0.0,
+        2.15,
+        -0.83
+      ]
+    },
+    {
+      "id": "light_channel_packet_steerage_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 7.29,
+      "position": [
+        1.141,
+        1.548,
+        -1.591
+      ]
+    }
+  ]
+}

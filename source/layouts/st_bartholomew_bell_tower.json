@@ -1,0 +1,391 @@
+{
+  "id": "route_st_bartholomew_bell_tower",
+  "slug": "st_bartholomew_bell_tower",
+  "title": "St Bartholomew bell tower stair and loft",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R1_S32, R1_S33.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        5.0,
+        0.12,
+        5.0
+      ],
+      "position": [
+        0,
+        -0.06,
+        0
+      ],
+      "color": "stone",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        5.0,
+        4.2,
+        0.2
+      ],
+      "position": [
+        0,
+        2.1,
+        -2.5
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        4.2,
+        0.2
+      ],
+      "position": [
+        -2.4,
+        2.1,
+        2.5
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        3.5999999999999996,
+        4.2,
+        0.2
+      ],
+      "position": [
+        0.7000000000000002,
+        2.1,
+        2.5
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "st_bartholomew_bell_tower_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.05
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.2,
+        4.2,
+        5.0
+      ],
+      "position": [
+        2.5,
+        2.1,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.2,
+        4.2,
+        5.0
+      ],
+      "position": [
+        -2.5,
+        2.1,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stair",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.6,
+        2.4
+      ],
+      "position": [
+        -1.4,
+        0.8,
+        0.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "loft",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.1,
+        2.0
+      ],
+      "position": [
+        1.0,
+        2.2,
+        -0.8
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "bell",
+      "kind": "cylinder",
+      "radius": 0.35,
+      "height": 0.5,
+      "size": [
+        0.7,
+        0.5,
+        0.7
+      ],
+      "position": [
+        1.0,
+        2.6,
+        -0.8
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "great_bell",
+      "kind": "cylinder",
+      "radius": 0.42,
+      "height": 0.6,
+      "size": [
+        0.84,
+        0.6,
+        0.84
+      ],
+      "position": [
+        1.0,
+        2.7,
+        -0.8
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bell_rope",
+      "kind": "cylinder",
+      "radius": 0.03,
+      "height": 2.0,
+      "size": [
+        0.06,
+        2.0,
+        0.06
+      ],
+      "position": [
+        0.4,
+        1.2,
+        -0.4
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "beam",
+      "kind": "box",
+      "size": [
+        3.6,
+        0.16,
+        0.16
+      ],
+      "position": [
+        0.0,
+        2.3,
+        -0.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "ticket_niche",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.16
+      ],
+      "position": [
+        -2.2,
+        1.2,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tower_bell",
+      "kind": "cylinder",
+      "radius": 0.5,
+      "height": 0.7,
+      "size": [
+        1.0,
+        0.7,
+        1.0
+      ],
+      "position": [
+        1.0,
+        2.85,
+        -0.8
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bell_yoke",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.12,
+        0.12
+      ],
+      "position": [
+        1.0,
+        3.25,
+        -0.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r1_s32_player",
+      "kind": "spawn",
+      "scene_id": "R1_S32",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S32",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s32_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R1_S32",
+      "character_id": "char_npc_bell_ringer",
+      "label": "char_npc_bell_ringer stand for R1_S32",
+      "position": [
+        0.8,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_r1_s33_player",
+      "kind": "spawn",
+      "scene_id": "R1_S33",
+      "character_id": "char_mc",
+      "label": "Player spawn for R1_S33",
+      "position": [
+        0,
+        0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r1_s33_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R1_S33",
+      "character_id": "char_npc_bell_ringer",
+      "label": "char_npc_bell_ringer stand for R1_S33",
+      "position": [
+        0.8,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_st_bartholomew_bell_tower_door",
+      "kind": "exit",
+      "label": "Doorway exit from st_bartholomew_bell_tower",
+      "position": [
+        -1.7,
+        0.0,
+        2.08
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_st_bartholomew_bell_tower_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.3,
+      "position": [
+        0.0,
+        3.4,
+        0.4
+      ]
+    },
+    {
+      "id": "light_st_bartholomew_bell_tower_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.5,
+      "position": [
+        -0.96,
+        2.652,
+        1.0
+      ]
+    }
+  ]
+}

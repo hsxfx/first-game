@@ -1,0 +1,437 @@
+{
+  "id": "route_royal_medical_society",
+  "slug": "royal_medical_society",
+  "title": "Royal Medical Society steps, reading room, and waiting carriage",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R6_S17, R6_S18, R6_S19.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "royal_medical_society_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        0.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "reading_desk",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.74,
+        0.6
+      ],
+      "position": [
+        1.4,
+        0.42,
+        -1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tea_service",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.12,
+        0.3
+      ],
+      "position": [
+        1.4,
+        0.84,
+        -1.2
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "society_stair",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.4,
+        1.8
+      ],
+      "position": [
+        -2.1,
+        0.7,
+        0.9
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "front_step",
+      "kind": "box",
+      "size": [
+        2.0,
+        0.16,
+        0.6
+      ],
+      "position": [
+        0.0,
+        0.08,
+        2.4
+      ],
+      "color": "stone",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "society_desk",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.75,
+        0.6
+      ],
+      "position": [
+        -1.5,
+        0.42,
+        -1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "society_stair_b",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.4,
+        1.6
+      ],
+      "position": [
+        1.8,
+        0.7,
+        1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r6_s17_player",
+      "kind": "spawn",
+      "scene_id": "R6_S17",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S17",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s17_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R6_S17",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R6_S17",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "spawn_r6_s18_player",
+      "kind": "spawn",
+      "scene_id": "R6_S18",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S18",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s18_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R6_S18",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R6_S18",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "spawn_r6_s19_player",
+      "kind": "spawn",
+      "scene_id": "R6_S19",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S19",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s19_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R6_S19",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R6_S19",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s19_char_npc_coachman",
+      "kind": "stand",
+      "scene_id": "R6_S19",
+      "character_id": "char_npc_coachman",
+      "label": "char_npc_coachman stand for R6_S19",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r6_s19_char_mycroft",
+      "kind": "stand",
+      "scene_id": "R6_S19",
+      "character_id": "char_mycroft",
+      "label": "char_mycroft stand for R6_S19",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_royal_medical_society_door",
+      "kind": "exit",
+      "label": "Doorway exit from royal_medical_society",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_royal_medical_society_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_royal_medical_society_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        2.067,
+        1.048
+      ]
+    }
+  ]
+}

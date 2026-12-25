@@ -1,0 +1,412 @@
+{
+  "id": "route_sugar_factory_cellar",
+  "slug": "sugar_factory_cellar",
+  "title": "Old sugar factory underground room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S14.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        2.4,
+        0.16
+      ],
+      "position": [
+        0,
+        1.2,
+        -2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        2.4,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.2,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        2.4,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.2,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "sugar_factory_cellar_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.4,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.4,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        -1.15
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.1,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_door",
+      "kind": "box",
+      "size": [
+        1.1,
+        2.0,
+        0.08
+      ],
+      "position": [
+        0,
+        1.0,
+        2.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "brazier",
+      "kind": "cylinder",
+      "radius": 0.22,
+      "height": 0.4,
+      "size": [
+        0.44,
+        0.4,
+        0.44
+      ],
+      "position": [
+        1.6,
+        0.2,
+        -1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "sugar_vat",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.8,
+        1.1
+      ],
+      "position": [
+        1.8,
+        0.45,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "oil_lamp",
+      "kind": "box",
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.3,
+        0.84,
+        -0.4
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "mother_plate",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.03,
+        0.4
+      ],
+      "position": [
+        -0.2,
+        0.76,
+        -0.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "pipe",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 1.6,
+      "size": [
+        0.12,
+        1.6,
+        0.12
+      ],
+      "position": [
+        -2.3,
+        1.0,
+        0.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "sugar_vat_b",
+      "kind": "cylinder",
+      "radius": 0.45,
+      "height": 0.9,
+      "size": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "position": [
+        -1.6,
+        0.5,
+        1.3
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "sugar_sack",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.45,
+        0.4
+      ],
+      "position": [
+        1.6,
+        0.25,
+        -1.5
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s14_player",
+      "kind": "spawn",
+      "scene_id": "R2_S14",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S14",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s14_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R2_S14",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R2_S14",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r2_s14_char_judith",
+      "kind": "stand",
+      "scene_id": "R2_S14",
+      "character_id": "char_judith",
+      "label": "char_judith stand for R2_S14",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_sugar_factory_cellar_door",
+      "kind": "exit",
+      "label": "Doorway exit from sugar_factory_cellar",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_sugar_factory_cellar_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.15,
+        0.41
+      ]
+    },
+    {
+      "id": "light_sugar_factory_cellar_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        1.677,
+        1.048
+      ]
+    }
+  ]
+}

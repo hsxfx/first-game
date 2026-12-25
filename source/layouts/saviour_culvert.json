@@ -1,0 +1,319 @@
+{
+  "id": "route_saviour_culvert",
+  "slug": "saviour_culvert",
+  "title": "St Saviour lane culvert and S-14 water grate",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S37.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "arch",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.2,
+        10.0
+      ],
+      "position": [
+        0,
+        2.4,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "grate",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.6,
+        0.08
+      ],
+      "position": [
+        0,
+        0.8,
+        -4.6
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "water_grate",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.4,
+        0.08
+      ],
+      "position": [
+        0.0,
+        0.75,
+        -4.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "cache_niche",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.3,
+        0.24
+      ],
+      "position": [
+        1.2,
+        0.4,
+        -3.6
+      ],
+      "color": "brick",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_ladder",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 2.0,
+      "size": [
+        0.08,
+        2.0,
+        0.08
+      ],
+      "position": [
+        -1.1,
+        1.0,
+        2.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tide_mark",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.08,
+        0.04
+      ],
+      "position": [
+        1.4,
+        0.6,
+        0.0
+      ],
+      "color": "wet",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "s14_grate",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.5,
+        0.08
+      ],
+      "position": [
+        0.0,
+        0.8,
+        -4.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "culvert_water",
+      "kind": "box",
+      "size": [
+        2.2,
+        0.05,
+        6.0
+      ],
+      "position": [
+        0.0,
+        0.02,
+        -0.4
+      ],
+      "color": "water",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s37_player",
+      "kind": "spawn",
+      "scene_id": "R2_S37",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S37",
+      "position": [
+        0,
+        0,
+        3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s37_char_npc_vance",
+      "kind": "stand",
+      "scene_id": "R2_S37",
+      "character_id": "char_npc_vance",
+      "label": "char_npc_vance stand for R2_S37",
+      "position": [
+        -0.7,
+        0,
+        0.2
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r2_s37_char_judith",
+      "kind": "stand",
+      "scene_id": "R2_S37",
+      "character_id": "char_judith",
+      "label": "char_judith stand for R2_S37",
+      "position": [
+        0.7,
+        0,
+        -0.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r2_s37_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R2_S37",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R2_S37",
+      "position": [
+        0,
+        0,
+        -3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_saviour_culvert_door",
+      "kind": "exit",
+      "label": "Doorway exit from saviour_culvert",
+      "position": [
+        0.0,
+        0.0,
+        4.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_saviour_culvert_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 10.5,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ]
+    },
+    {
+      "id": "light_saviour_culvert_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 12.5,
+      "position": [
+        -1.6,
+        1.677,
+        1.0
+      ]
+    }
+  ]
+}

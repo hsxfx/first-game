@@ -1,0 +1,389 @@
+{
+  "id": "route_city_bookshop",
+  "slug": "city_bookshop",
+  "title": "City bookshop front room and inner stacks",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R4_S03.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "city_bookshop_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        -1.15
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "book_shelf_a",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.8,
+        0.28
+      ],
+      "position": [
+        -2.2,
+        1.0,
+        -1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "book_shelf_b",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.8,
+        0.28
+      ],
+      "position": [
+        2.2,
+        1.0,
+        -1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "front_counter",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.9,
+        0.45
+      ],
+      "position": [
+        0.0,
+        0.5,
+        1.1
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "tea_shed_table",
+      "kind": "box",
+      "size": [
+        0.6,
+        0.5,
+        0.6
+      ],
+      "position": [
+        1.6,
+        0.3,
+        1.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "book_row_a",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.7,
+        0.22
+      ],
+      "position": [
+        -2.15,
+        1.4,
+        -1.2
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "book_row_b",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.7,
+        0.22
+      ],
+      "position": [
+        2.15,
+        1.4,
+        -1.2
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shop_counter",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.9,
+        0.45
+      ],
+      "position": [
+        0.0,
+        0.5,
+        1.15
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r4_s03_player",
+      "kind": "spawn",
+      "scene_id": "R4_S03",
+      "character_id": "char_mc",
+      "label": "Player spawn for R4_S03",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r4_s03_char_irene",
+      "kind": "stand",
+      "scene_id": "R4_S03",
+      "character_id": "char_irene",
+      "label": "char_irene stand for R4_S03",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r4_s03_char_npc_shopkeeper",
+      "kind": "stand",
+      "scene_id": "R4_S03",
+      "character_id": "char_npc_bookseller",
+      "label": "char_npc_bookseller stand for R4_S03",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_city_bookshop_door",
+      "kind": "exit",
+      "label": "Doorway exit from city_bookshop",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_city_bookshop_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_city_bookshop_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        2.067,
+        1.048
+      ]
+    }
+  ]
+}

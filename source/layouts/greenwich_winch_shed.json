@@ -1,0 +1,365 @@
+{
+  "id": "route_greenwich_winch_shed",
+  "slug": "greenwich_winch_shed",
+  "title": "Greenwich winch shed and ledger table",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S30.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "greenwich_winch_shed_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0,
+        0.36,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "winch_drum",
+      "kind": "cylinder",
+      "radius": 0.32,
+      "height": 0.5,
+      "size": [
+        0.64,
+        0.5,
+        0.64
+      ],
+      "position": [
+        1.8,
+        0.4,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "ledger_table",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.72,
+        0.6
+      ],
+      "position": [
+        -1.4,
+        0.4,
+        1.3
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "valve_wheel",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.3,
+        0.06
+      ],
+      "position": [
+        -2.2,
+        1.3,
+        -1.6
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "cable",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 1.4,
+      "size": [
+        0.08,
+        1.4,
+        0.08
+      ],
+      "position": [
+        1.8,
+        0.8,
+        0.6
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "winch_wheel",
+      "kind": "cylinder",
+      "radius": 0.45,
+      "height": 0.12,
+      "size": [
+        0.9,
+        0.12,
+        0.9
+      ],
+      "position": [
+        1.7,
+        0.7,
+        1.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "cable_drum",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.5,
+        0.7
+      ],
+      "position": [
+        -2.1,
+        0.3,
+        -1.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s30_player",
+      "kind": "spawn",
+      "scene_id": "R2_S30",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S30",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s30_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R2_S30",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R2_S30",
+      "position": [
+        0,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_greenwich_winch_shed_door",
+      "kind": "exit",
+      "label": "Doorway exit from greenwich_winch_shed",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_greenwich_winch_shed_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 6.06,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_greenwich_winch_shed_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 7.34,
+      "position": [
+        1.038,
+        1.908,
+        -0.356
+      ]
+    }
+  ]
+}

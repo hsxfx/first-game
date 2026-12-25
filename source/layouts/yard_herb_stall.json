@@ -1,0 +1,355 @@
+{
+  "id": "loc_yard_side_alley_herb_stall",
+  "slug": "yard_herb_stall",
+  "title": "Scotland Yard side-alley herb stall",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R5_S03.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_basket",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.25,
+        0.3
+      ],
+      "position": [
+        -1.1,
+        1.2,
+        -2.5
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_basket_b",
+      "kind": "box",
+      "size": [
+        0.35,
+        0.22,
+        0.28
+      ],
+      "position": [
+        -0.45,
+        1.18,
+        -2.1
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "rain_awning",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.05,
+        1.2
+      ],
+      "position": [
+        -1.0,
+        2.3,
+        -2.2
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "stone_step",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.16,
+        0.5
+      ],
+      "position": [
+        0.0,
+        0.08,
+        3.4
+      ],
+      "color": "stone",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_bunch_a",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.55,
+        0.22
+      ],
+      "position": [
+        -1.2,
+        1.45,
+        -1.55
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_bunch_b",
+      "kind": "box",
+      "size": [
+        0.24,
+        0.6,
+        0.2
+      ],
+      "position": [
+        -0.95,
+        1.48,
+        -1.55
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "herb_bunch_c",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.5,
+        0.2
+      ],
+      "position": [
+        -0.55,
+        1.42,
+        -1.7
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "stall_sign",
+      "kind": "box",
+      "size": [
+        0.9,
+        0.32,
+        0.05
+      ],
+      "position": [
+        -1.0,
+        2.05,
+        -1.45
+      ],
+      "color": "paper",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r5_s03_player",
+      "kind": "spawn",
+      "scene_id": "R5_S03",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S03",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s03_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R5_S03",
+      "character_id": "char_clerk_whitehall",
+      "label": "char_clerk_whitehall stand for R5_S03",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r5_s03_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S03",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S03",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_yard_herb_stall_door",
+      "kind": "exit",
+      "label": "Doorway exit from yard_herb_stall",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_yard_herb_stall_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 12.6,
+      "position": [
+        0.0,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_yard_herb_stall_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 15.0,
+      "position": [
+        -1.92,
+        2.223,
+        1.2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "route_greenwich_drain_culvert",
+  "slug": "greenwich_drain_culvert",
+  "title": "Half-flooded gate well and Greenwich coal quay",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R2_S32.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.4,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.2,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "arch",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.2,
+        10.0
+      ],
+      "position": [
+        0,
+        2.4,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "grate",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.6,
+        0.08
+      ],
+      "position": [
+        0.0,
+        0.8,
+        -4.9
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.2,
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        0.8,
+        2.0,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "flood_water",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.08,
+        6.0
+      ],
+      "position": [
+        0.0,
+        0.02,
+        -1.0
+      ],
+      "color": "water",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "gate_well",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.4,
+        1.2
+      ],
+      "position": [
+        0.0,
+        0.6,
+        -3.6
+      ],
+      "color": "brick",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "ladder",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 1.8,
+      "size": [
+        0.08,
+        1.8,
+        0.08
+      ],
+      "position": [
+        1.1,
+        0.9,
+        -3.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "coal_quay_edge",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.3,
+        0.4
+      ],
+      "position": [
+        -0.8,
+        0.2,
+        3.0
+      ],
+      "color": "stone",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "flood_sheet",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.06,
+        5.5
+      ],
+      "position": [
+        0.0,
+        0.03,
+        -1.2
+      ],
+      "color": "water",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "gate_wheel_post",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.6,
+        0.16
+      ],
+      "position": [
+        0.0,
+        0.9,
+        -3.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r2_s32_player",
+      "kind": "spawn",
+      "scene_id": "R2_S32",
+      "character_id": "char_mc",
+      "label": "Player spawn for R2_S32",
+      "position": [
+        0,
+        0,
+        3.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r2_s32_char_mc_table",
+      "kind": "stand",
+      "scene_id": "R2_S32",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R2_S32",
+      "position": [
+        0,
+        0,
+        0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_greenwich_drain_culvert_door",
+      "kind": "exit",
+      "label": "Doorway exit from greenwich_drain_culvert",
+      "position": [
+        0.0,
+        0.0,
+        -4.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_greenwich_drain_culvert_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 9.5,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ]
+    },
+    {
+      "id": "light_greenwich_drain_culvert_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 11.5,
+      "position": [
+        1.8,
+        1.548,
+        -1.2
+      ]
+    }
+  ]
+}

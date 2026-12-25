@@ -1,0 +1,323 @@
+{
+  "id": "route_palmer_street_culvert",
+  "slug": "palmer_street_culvert",
+  "title": "Palmer Street grocery back alley and north culvert",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R6_S07.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        12.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wet",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        -2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        3.2,
+        12.0
+      ],
+      "position": [
+        2.1,
+        1.6,
+        0
+      ],
+      "color": "brick",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "stall",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.1,
+        0.8
+      ],
+      "position": [
+        -1.1,
+        0.55,
+        -2.8
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "canopy",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.08,
+        1.4
+      ],
+      "position": [
+        -1.0,
+        2.2,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 2.4,
+      "size": [
+        0.14,
+        2.4,
+        0.14
+      ],
+      "position": [
+        1.4,
+        1.2,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.18,
+        0.18
+      ],
+      "position": [
+        1.4,
+        2.4,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "grocery_crate",
+      "kind": "box",
+      "size": [
+        0.6,
+        0.45,
+        0.5
+      ],
+      "position": [
+        1.2,
+        0.28,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "wax_drawer",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.12,
+        0.3
+      ],
+      "position": [
+        1.2,
+        0.56,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "culvert_mouth",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.0,
+        0.2
+      ],
+      "position": [
+        0.0,
+        0.5,
+        -5.2
+      ],
+      "color": "brick",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "iron_grate_bar",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 1.0,
+      "size": [
+        0.08,
+        1.0,
+        0.08
+      ],
+      "position": [
+        0.3,
+        0.5,
+        -5.1
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "grocery_stall",
+      "kind": "box",
+      "size": [
+        1.1,
+        1.0,
+        0.6
+      ],
+      "position": [
+        1.2,
+        0.55,
+        -2.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "culvert_grate",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.0,
+        0.1
+      ],
+      "position": [
+        0.0,
+        0.55,
+        -5.2
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r6_s07_player",
+      "kind": "spawn",
+      "scene_id": "R6_S07",
+      "character_id": "char_mc",
+      "label": "Player spawn for R6_S07",
+      "position": [
+        0,
+        0,
+        4.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r6_s07_char_npc_harold",
+      "kind": "stand",
+      "scene_id": "R6_S07",
+      "character_id": "char_npc_harold",
+      "label": "char_npc_harold stand for R6_S07",
+      "position": [
+        -1.0,
+        0,
+        -2.0
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r6_s07_char_moran",
+      "kind": "stand",
+      "scene_id": "R6_S07",
+      "character_id": "char_moran",
+      "label": "char_moran stand for R6_S07",
+      "position": [
+        1.1,
+        0,
+        -1.4
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_palmer_street_culvert_door",
+      "kind": "exit",
+      "label": "Doorway exit from palmer_street_culvert",
+      "position": [
+        0.0,
+        0.0,
+        5.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_palmer_street_culvert_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 11.4,
+      "position": [
+        0.0,
+        2.85,
+        0.0
+      ]
+    },
+    {
+      "id": "light_palmer_street_culvert_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 13.8,
+      "position": [
+        2.16,
+        2.052,
+        -1.44
+      ]
+    }
+  ]
+}

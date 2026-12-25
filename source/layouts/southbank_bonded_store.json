@@ -1,0 +1,400 @@
+{
+  "id": "route_southbank_bonded_store",
+  "slug": "southbank_bonded_store",
+  "title": "Southbank bonded store and drain passage",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R5_S08, R5_S09.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "southbank_bonded_store_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        -1.15
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bonded_crate",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.7,
+        0.8
+      ],
+      "position": [
+        1.6,
+        0.4,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lead_case",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "position": [
+        1.6,
+        0.9,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "drain_grate",
+      "kind": "box",
+      "size": [
+        0.6,
+        0.04,
+        0.6
+      ],
+      "position": [
+        -1.6,
+        0.04,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "brass_key_hook",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 0.2,
+      "size": [
+        0.08,
+        0.2,
+        0.08
+      ],
+      "position": [
+        -2.2,
+        1.4,
+        0.2
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bonded_stack",
+      "kind": "box",
+      "size": [
+        1.1,
+        1.0,
+        0.9
+      ],
+      "position": [
+        -1.8,
+        0.55,
+        -1.2
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bond_seal",
+      "kind": "box",
+      "size": [
+        0.3,
+        0.2,
+        0.04
+      ],
+      "position": [
+        2.15,
+        1.5,
+        0.4
+      ],
+      "color": "cloth",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r5_s08_player",
+      "kind": "spawn",
+      "scene_id": "R5_S08",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S08",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s08_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S08",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S08",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "spawn_r5_s09_player",
+      "kind": "spawn",
+      "scene_id": "R5_S09",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S09",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s09_char_npc_guard",
+      "kind": "stand",
+      "scene_id": "R5_S09",
+      "character_id": "char_npc_guard",
+      "label": "char_npc_guard stand for R5_S09",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r5_s09_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S09",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S09",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "exit_southbank_bonded_store_door",
+      "kind": "exit",
+      "label": "Doorway exit from southbank_bonded_store",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_southbank_bonded_store_lamp",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        1.0,
+        0.86,
+        0.68
+      ],
+      "intensity": 22.0,
+      "range": 6.7,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_southbank_bonded_store_fill",
+      "type": "point",
+      "mood": "day",
+      "color": [
+        0.78,
+        0.84,
+        0.92
+      ],
+      "intensity": 10.0,
+      "range": 7.97,
+      "position": [
+        -1.131,
+        2.067,
+        1.048
+      ]
+    }
+  ]
+}

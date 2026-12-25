@@ -1,0 +1,22 @@
+:root {
+  color-scheme: dark;
+  --ink: #e8e0d4;
+  --panel: #1b1816;
+  --line: #3a322c;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #12100e; color: var(--ink); font: 14px/1.4 Georgia, serif; }
+body { display: grid; grid-template-columns: 280px 1fr; }
+aside { padding: 16px; background: var(--panel); border-right: 1px solid var(--line); overflow: auto; }
+h1 { font-size: 18px; margin: 0 0 8px; }
+.note { color: #b7aa9a; margin: 0 0 16px; }
+label { display: block; margin-bottom: 12px; }
+select { width: 100%; margin-top: 4px; background: #2a2420; color: var(--ink); border: 1px solid var(--line); padding: 6px; }
+.check { display: flex; gap: 8px; align-items: center; }
+#markers { font-family: ui-monospace, monospace; font-size: 11px; color: #cbbba8; }
+#markers div { padding: 3px 0; border-bottom: 1px solid #2a2420; }
+canvas { width: 100%; height: 100%; display: block; }
+@media (max-width: 800px) {
+  body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  aside { max-height: 40vh; }
+}

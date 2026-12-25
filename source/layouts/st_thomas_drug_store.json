@@ -1,0 +1,389 @@
+{
+  "id": "route_st_thomas_drug_store",
+  "slug": "st_thomas_drug_store",
+  "title": "St Thomas back-street abandoned drug store",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Route blockout. Scenes: R5_S37.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor",
+      "walk": "floor"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0,
+        1.5,
+        -2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_a",
+      "kind": "box",
+      "size": [
+        0.20000000000000018,
+        3.0,
+        0.16
+      ],
+      "position": [
+        -2.9,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_s_b",
+      "kind": "box",
+      "size": [
+        4.6,
+        3.0,
+        0.16
+      ],
+      "position": [
+        0.7000000000000002,
+        1.5,
+        2.6
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "st_thomas_drug_store_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.7
+      ],
+      "position": [
+        0.0,
+        1.0,
+        3.15
+      ],
+      "color": "wood",
+      "role": "door",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        5.2
+      ],
+      "position": [
+        -3.0,
+        1.5,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall",
+      "walk": "solid"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.72,
+        0.8
+      ],
+      "position": [
+        0.0,
+        0.36,
+        0.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        1.8,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.4,
+        0.8,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "lamp",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.16,
+      "size": [
+        0.12,
+        0.16,
+        0.12
+      ],
+      "position": [
+        0.2,
+        2.7,
+        0
+      ],
+      "color": "lamp",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "drug_shelf",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.6,
+        0.3
+      ],
+      "position": [
+        -2.2,
+        0.9,
+        -1.5
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "smoke_brazier",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "position": [
+        1.8,
+        0.25,
+        1.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "brick_bin",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "position": [
+        1.6,
+        0.3,
+        -1.4
+      ],
+      "color": "brick",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "bottle",
+      "kind": "cylinder",
+      "radius": 0.05,
+      "height": 0.16,
+      "size": [
+        0.1,
+        0.16,
+        0.1
+      ],
+      "position": [
+        -2.0,
+        1.5,
+        -1.4
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "drug_shelf_b",
+      "kind": "box",
+      "size": [
+        1.5,
+        1.6,
+        0.28
+      ],
+      "position": [
+        2.15,
+        0.9,
+        0.6
+      ],
+      "color": "wood",
+      "role": "prop",
+      "walk": "solid"
+    },
+    {
+      "id": "drug_bottle",
+      "kind": "cylinder",
+      "radius": 0.06,
+      "height": 0.22,
+      "size": [
+        0.12,
+        0.22,
+        0.12
+      ],
+      "position": [
+        2.0,
+        1.8,
+        0.6
+      ],
+      "color": "glass",
+      "role": "prop",
+      "walk": "solid"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_r5_s37_player",
+      "kind": "spawn",
+      "scene_id": "R5_S37",
+      "character_id": "char_mc",
+      "label": "Player spawn for R5_S37",
+      "position": [
+        0,
+        0,
+        1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_r5_s37_char_lestrade",
+      "kind": "stand",
+      "scene_id": "R5_S37",
+      "character_id": "char_lestrade",
+      "label": "char_lestrade stand for R5_S37",
+      "position": [
+        -1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_r5_s37_char_clara",
+      "kind": "stand",
+      "scene_id": "R5_S37",
+      "character_id": "char_clara",
+      "label": "char_clara stand for R5_S37",
+      "position": [
+        1.1,
+        0,
+        -0.3
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_r5_s37_char_npc_clerk",
+      "kind": "stand",
+      "scene_id": "R5_S37",
+      "character_id": "char_npc_clerk",
+      "label": "char_npc_clerk stand for R5_S37",
+      "position": [
+        0.2,
+        0,
+        -1.7
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_st_thomas_drug_store_door",
+      "kind": "exit",
+      "label": "Doorway exit from st_thomas_drug_store",
+      "position": [
+        -2.2,
+        0.0,
+        2.18
+      ],
+      "yaw": 0
+    }
+  ],
+  "lights": [
+    {
+      "id": "light_st_thomas_drug_store_lamp",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.62,
+        0.7,
+        0.86
+      ],
+      "intensity": 14.0,
+      "range": 6.06,
+      "position": [
+        -0.11,
+        2.65,
+        0.41
+      ]
+    },
+    {
+      "id": "light_st_thomas_drug_store_fill",
+      "type": "point",
+      "mood": "night",
+      "color": [
+        0.42,
+        0.48,
+        0.62
+      ],
+      "intensity": 6.0,
+      "range": 7.34,
+      "position": [
+        1.038,
+        1.908,
+        -0.356
+      ]
+    }
+  ]
+}
