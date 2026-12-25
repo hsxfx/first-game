@@ -9,7 +9,9 @@ with no scene file and gaps.json does not record that destination, or when
 runtime.json disagrees with the catalogs. Also fails when a flag read,
 an unlisted flag write, or an effects.json row with no scene or node is
 missing from flag_gaps.json. Also fails when play_stops.json does not match
-gaps.json and flag_gaps.json.
+gaps.json and flag_gaps.json. Also fails when a scene condition is missing
+from conditions.json, or when a conditions.json row does not match the scene
+file.
 """
 
 from __future__ import annotations
@@ -679,6 +681,91 @@ def expected_play_stops(gaps_doc: dict, flag_gaps_doc: dict) -> dict:
     }
 
 
+def condition_is_if(value) -> bool:
+    """An if-condition is a stored conditions value that is not empty."""
+    return value not in (None, [], {}, "")
+
+
+def scene_conditions() -> list[dict]:
+    rows: list[dict] = []
+    seen: set[tuple] = set()
+
+    def add(scene_id, node_id, choice_id, owner, conditions) -> None:
+        if not condition_is_if(conditions):
+            return
+        key = (scene_id, node_id, choice_id, owner)
+        if key in seen:
+            return
+        seen.add(key)
+        rows.append({
+            "scene_id": scene_id,
+            "node_id": node_id,
+            "choice_id": choice_id,
+            "owner": owner,
+            "conditions": conditions,
+        })
+
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        for node in scene.get("nodes") or []:
+            if not isinstance(node, dict):
+                continue
+            node_id = node.get("node_id")
+            if "conditions" in node:
+                add(scene_id, node_id, None, "node", node.get("conditions"))
+            for option in node.get("options") or []:
+                if isinstance(option, dict) and "conditions" in option:
+                    add(scene_id, node_id, option.get("choice_id"), "choice", option.get("conditions"))
+        for choice in scene.get("choices") or []:
+            if not isinstance(choice, dict):
+                continue
+            node_id = choice.get("node_id")
+            if "conditions" in choice:
+                add(scene_id, node_id, None, "node", choice.get("conditions"))
+            for option in choice.get("options") or []:
+                if isinstance(option, dict) and "conditions" in option:
+                    add(scene_id, node_id, option.get("choice_id"), "choice", option.get("conditions"))
+    return rows
+
+
+def check_conditions(failures: list[str]) -> None:
+    path = STORY / "conditions.json"
+    if not path.exists():
+        failures.append("conditions.json is missing")
+        return
+    recorded = load_json(path).get("conditions") or []
+    expected = scene_conditions()
+    recorded_keys = {
+        (row.get("scene_id"), row.get("node_id"), row.get("choice_id"), row.get("owner")): row
+        for row in recorded
+        if isinstance(row, dict)
+    }
+    for row in expected:
+        key = (row["scene_id"], row["node_id"], row["choice_id"], row["owner"])
+        stored = recorded_keys.get(key)
+        if stored is None:
+            failures.append(
+                f"{row['scene_id']}: condition {row['node_id']} {row['choice_id']} is missing from conditions.json"
+            )
+        elif stored.get("conditions") != row["conditions"]:
+            failures.append(
+                f"{row['scene_id']}: conditions.json row {row['node_id']} {row['choice_id']} does not match the scene file"
+            )
+    expected_keys = {
+        (row["scene_id"], row["node_id"], row["choice_id"], row["owner"])
+        for row in expected
+    }
+    for row in recorded:
+        if not isinstance(row, dict):
+            failures.append("conditions.json has a row that is not an object")
+            continue
+        key = (row.get("scene_id"), row.get("node_id"), row.get("choice_id"), row.get("owner"))
+        if key not in expected_keys:
+            failures.append(
+                f"{row.get('scene_id')}: conditions.json row {row.get('node_id')} {row.get('choice_id')} does not match the scene file"
+            )
+
+
 def check_play_stops(gaps_doc: dict, failures: list[str]) -> None:
     path = STORY / "play_stops.json"
     if not path.exists():
@@ -795,6 +882,7 @@ def main() -> int:
     check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures)
     check_flag_gaps(effects, failures)
     check_play_stops(gaps_doc, failures)
+    check_conditions(failures)
 
     if failures:
         print(f"FAIL {len(failures)}")

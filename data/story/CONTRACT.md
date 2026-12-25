@@ -21,8 +21,9 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `gaps.json` — missing ledger rows, unnamed next scenes, missing source scenes, and play-graph gaps
 - `flag_gaps.json` — flag reads that no converted scene writes, scene flag writes that `effects.json` does not list, and `effects.json` rows whose scene or node does not exist
 - `play_stops.json` — stops the playable client should honor: a named scene with no scene file, a choice that reads a flag no source writes, and a volume or route end with no next pointer
+- `conditions.json` — every converted node or choice if-condition, copied exactly from the scene file
 - `scenes/<scene_id>.json` — one released scene
-- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, if a flag audit gap is missing from `flag_gaps.json`, or if `play_stops.json` does not match `gaps.json` and `flag_gaps.json`
+- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, if a flag audit gap is missing from `flag_gaps.json`, if `play_stops.json` does not match `gaps.json` and `flag_gaps.json`, if a scene condition is missing from `conditions.json`, or if a `conditions.json` row does not match the scene file
 
 ## Start
 
@@ -142,3 +143,7 @@ Each speaker with an id records whether a placeholder mesh already exists. If it
 ## Play stops
 
 `play_stops.json` lists the stops a playable client should honor. A missing-scene stop is a scene id a converted scene points to that has no scene file. The gap reason is copied from `gaps.json`. An unwritten-flag stop is a flag a choice reads that `flag_gaps.json` records as unread by any converted write. A group-end stop is a volume or route whose play order ends with no next pointer. `check_story.py` fails when `play_stops.json` does not match `gaps.json` and `flag_gaps.json`.
+
+## Conditions
+
+`conditions.json` records every converted scene node or choice that stores an if-condition. An empty list or empty object is not an if-condition. Each row keeps the scene id, the node id, the choice id when the condition is on a choice, and the `conditions` value exactly as the scene file stores it. Dialogue text is not copied. `check_story.py` fails when a scene if-condition is missing from `conditions.json`, or when a `conditions.json` row does not match the scene file.
