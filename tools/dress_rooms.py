@@ -419,6 +419,35 @@ def fire_card_arrays(width, height):
     return positions, normals, uvs, indices
 
 
+def grain_sandstone_diff(src: Path, dest: Path, contrast: float = 3.4) -> Path:
+    """Raise sandstone grain while keeping the average tan. The raw face is nearly flat."""
+    from PIL import Image
+
+    image = Image.open(src).convert("RGB")
+    pixels = image.load()
+    width, height = image.size
+    totals = [0, 0, 0]
+    count = width * height
+    for y in range(height):
+        for x in range(width):
+            red, green, blue = pixels[x, y]
+            totals[0] += red
+            totals[1] += green
+            totals[2] += blue
+    mean = [channel / count for channel in totals]
+    for y in range(height):
+        for x in range(width):
+            red, green, blue = pixels[x, y]
+            pixels[x, y] = (
+                max(0, min(255, int(mean[0] + (red - mean[0]) * contrast))),
+                max(0, min(255, int(mean[1] + (green - mean[1]) * contrast))),
+                max(0, min(255, int(mean[2] + (blue - mean[2]) * contrast))),
+            )
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    image.save(dest, quality=92)
+    return dest
+
+
 def colorize_flame_mask(src: Path, dest: Path) -> float:
     """Turn a Kenney black-background flame mask into a cropped fire sprite.
 
@@ -1494,28 +1523,104 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
     front = back + depth
     mid_z = (back + front) / 2.0
 
-    def block(name, size, position, material, tile=0.62):
+    def block(name, size, position, material, tile=0.62, uv_rect=None):
         arrays = box_arrays(*size, tile=tile)
+        uvs = arrays[2]
+        if uv_rect is not None:
+            u0, v0, u1, v1 = uv_rect
+            uvs = []
+            for face in range(6):
+                face_uv = arrays[2][face * 8 : face * 8 + 8]
+                us = face_uv[0::2]
+                vs = face_uv[1::2]
+                umin, umax = min(us), max(us)
+                vmin, vmax = min(vs), max(vs)
+                du = (umax - umin) or 1.0
+                dv = (vmax - vmin) or 1.0
+                for i in range(0, 8, 2):
+                    uvs.append(u0 + (face_uv[i] - umin) / du * (u1 - u0))
+                    uvs.append(v0 + (face_uv[i + 1] - vmin) / dv * (v1 - v0))
         positions, normals = transform(arrays[0], arrays[1], position, 0.0)
-        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+        scene.add_mesh(name, positions, normals, uvs, arrays[3], material, extras)
 
     # Coursed stone surround. The pale marble mesh is left off this room.
     # Stones cap a darker joint core, so each course reads as its own block.
     joint = scene.material_pbr("hearth_joint", (0.13, 0.11, 0.09), roughness=0.98, double_sided=True)
+    # Front joint strips catch the hearth light. A darker factor keeps those joints dark.
+    joint_face = scene.material_pbr("hearth_joint_face", (0.025, 0.02, 0.016), roughness=1.0, double_sided=True)
+    # One sandstone face per block. The wall stamp repeated a carved square on every jamb stone.
+    # The raw sandstone face is too flat to read as stone, so the grain is raised first.
+    grain_diff = grain_sandstone_diff(
+        TEX / "sandstone_blocks_08" / "diff.jpg",
+        Path("/tmp/hearth_sandstone_grain.jpg"),
+    )
+    ashlar_maps = (
+        scene.texture(grain_diff),
+        scene.texture(TEX / "sandstone_blocks_08" / "nor.jpg"),
+        scene.texture(TEX / "sandstone_blocks_08" / "rough.jpg"),
+    )
+    cut_stone = scene.material_pbr(
+        "hearth_cut_stone",
+        (0.29, 0.25, 0.21),
+        texture=ashlar_maps[0],
+        normal=ashlar_maps[1],
+        rough_tex=ashlar_maps[2],
+        roughness=1,
+        double_sided=True,
+    )
+    # Inset sandstone faces, kept inside one block so the dark course joint is the only joint.
+    cut_faces = (
+        (0.197, 0.016, 0.479, 0.184),
+        (0.499, 0.016, 0.777, 0.184),
+        (0.050, 0.217, 0.330, 0.381),
+        (0.350, 0.217, 0.623, 0.381),
+        (0.643, 0.217, 0.989, 0.381),
+        (0.276, 0.420, 0.557, 0.582),
+        (0.576, 0.420, 0.853, 0.582),
+        (0.121, 0.621, 0.335, 0.779),
+        (0.480, 0.621, 0.710, 0.779),
+        (0.310, 0.820, 0.575, 0.980),
+    )
 
-    def stones_along(prefix, count, span, gap, origin, y, z, thick, depth, tile=0.34):
+    def cut_face(index):
+        return cut_faces[index % len(cut_faces)]
+
+    def stones_along(prefix, count, span, gap, origin, y, z, thick, depth, tile=0.34, material=None, face0=None):
         stone_span = (span - gap * (count - 1)) / count
         start = origin - span / 2.0 + stone_span / 2.0
+        use = stone if material is None else material
         for i in range(count):
             along = start + i * (stone_span + gap)
-            block(f"{prefix}_{i}", (stone_span, thick, depth), (along, y, z), stone, tile)
+            rect = None if face0 is None else cut_face(face0 + i)
+            block(
+                f"{prefix}_{i}",
+                (stone_span, thick, depth),
+                (along, y, z),
+                use,
+                tile,
+                rect,
+            )
 
     block("shop_hearth_slab", (1.56, 0.07, 0.52), (cx, 0.04, back + 0.31), joint, 1.2)
-    stones_along("shop_hearth_slab_stone", 6, 1.62, 0.012, cx, 0.05, back + 0.31, 0.10, 0.58, 0.36)
+    stones_along(
+        "shop_hearth_slab_stone",
+        6,
+        1.62,
+        0.014,
+        cx,
+        0.05,
+        back + 0.31,
+        0.10,
+        0.58,
+        1.0,
+        cut_stone,
+        0,
+    )
+    face_i = 2
     for side, jx in (("l", cx - 0.62), ("r", cx + 0.62)):
         block(f"shop_hearth_jamb_{side}", (0.22, 0.96, 0.42), (jx, 0.60, mid_z), joint, 1.2)
         courses = 5
-        gap = 0.010
+        gap = 0.016
         course_h = (1.00 - gap * (courses - 1)) / courses
         for course in range(courses):
             y = 0.10 + course * (course_h + gap) + course_h / 2.0
@@ -1524,28 +1629,105 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
                     f"shop_hearth_jamb_{side}_c{course}",
                     (0.28, course_h, 0.48),
                     (jx, y, mid_z),
-                    stone,
-                    0.32,
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
                 )
+                face_i += 1
             else:
-                split = 0.010
+                split = 0.016
                 half = (0.28 - split) / 2.0
                 block(
                     f"shop_hearth_jamb_{side}_c{course}_a",
                     (half, course_h, 0.48),
                     (jx - (half + split) / 2.0, y, mid_z),
-                    stone,
-                    0.32,
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
                 )
+                face_i += 1
                 block(
                     f"shop_hearth_jamb_{side}_c{course}_b",
                     (half, course_h, 0.48),
                     (jx + (half + split) / 2.0, y, mid_z),
-                    stone,
-                    0.32,
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
                 )
+                face_i += 1
+        # The course gap shows the lit stone edge. A dark strip on the front face reads as the joint.
+        stone_front = mid_z + 0.245
+        for course in range(courses - 1):
+            gap_y = 0.10 + (course + 1) * course_h + course * gap + gap / 2.0
+            block(
+                f"shop_hearth_jamb_{side}_joint_{course}",
+                (0.29, gap, 0.02),
+                (jx, gap_y, stone_front),
+                joint_face,
+                1.0,
+            )
+        for course in range(1, courses, 2):
+            split_y = 0.10 + course * (course_h + gap) + course_h / 2.0
+            block(
+                f"shop_hearth_jamb_{side}_split_{course}",
+                (0.016, course_h, 0.02),
+                (jx, split_y, stone_front),
+                joint_face,
+                1.0,
+            )
+    slab_front = back + 0.31 + 0.295
+    slab_gap = 0.014
+    slab_count = 6
+    slab_span = 1.62
+    slab_stone = (slab_span - slab_gap * (slab_count - 1)) / slab_count
+    slab_start = cx - slab_span / 2.0
+    for i in range(slab_count - 1):
+        joint_x = slab_start + (i + 1) * slab_stone + i * slab_gap + slab_gap / 2.0
+        block(
+            f"shop_hearth_slab_joint_{i}",
+            (slab_gap, 0.11, 0.02),
+            (joint_x, 0.05, slab_front),
+            joint_face,
+            1.0,
+        )
+        # The hearth camera looks down on the slab, so the joint has to read on the top face.
+        block(
+            f"shop_hearth_slab_joint_top_{i}",
+            (slab_gap, 0.012, 0.56),
+            (joint_x, 0.104, back + 0.31),
+            joint_face,
+            1.0,
+        )
+    lintel_gap = 0.014
+    lintel_count = 3
+    lintel_span = 0.98
+    lintel_stone = (lintel_span - lintel_gap * (lintel_count - 1)) / lintel_count
+    lintel_start = cx - lintel_span / 2.0
+    lintel_front = mid_z - 0.01 + 0.225
+    for i in range(lintel_count - 1):
+        joint_x = lintel_start + (i + 1) * lintel_stone + i * lintel_gap + lintel_gap / 2.0
+        block(
+            f"shop_hearth_lintel_joint_{i}",
+            (lintel_gap, 0.16, 0.02),
+            (joint_x, 1.18, lintel_front),
+            joint_face,
+            1.0,
+        )
     block("shop_hearth_lintel", (0.92, 0.12, 0.38), (cx, 1.18, mid_z - 0.01), joint, 1.2)
-    stones_along("shop_hearth_lintel_stone", 3, 0.98, 0.012, cx, 1.18, mid_z - 0.01, 0.16, 0.44, 0.32)
+    stones_along(
+        "shop_hearth_lintel_stone",
+        3,
+        0.98,
+        0.014,
+        cx,
+        1.18,
+        mid_z - 0.01,
+        0.16,
+        0.44,
+        1.0,
+        cut_stone,
+        4,
+    )
     block("shop_hearth_mantel", (1.64, 0.08, 0.50), (cx, 1.32, mid_z + 0.02), joint, 1.2)
     stones_along("shop_hearth_mantel_stone", 6, 1.70, 0.012, cx, 1.32, mid_z + 0.02, 0.12, 0.56, 0.34)
     block("shop_hearth_breast", (1.36, 0.30, 0.16), (cx, 1.55, back + 0.12), joint, 1.2)
