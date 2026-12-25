@@ -42,6 +42,7 @@ PALETTE = {
     "cloth": (0.32, 0.28, 0.26),
     "marker_spawn": (0.20, 0.70, 0.35),
     "marker_stand": (0.85, 0.55, 0.15),
+    "marker_exit": (0.20, 0.72, 0.98),
     "fog": (0.55, 0.58, 0.60, 0.18),
 }
 
@@ -80,11 +81,19 @@ def mesh_for(module: dict):
 
 def add_marker_gizmo(scene: GltfScene, marker: dict) -> None:
     kind = marker.get("kind", "stand")
-    color = PALETTE["marker_spawn"] if kind == "spawn" else PALETTE["marker_stand"]
+    if kind == "spawn":
+        color = PALETTE["marker_spawn"]
+    elif kind == "exit":
+        color = PALETTE["marker_exit"]
+    else:
+        color = PALETTE["marker_stand"]
     mat = scene.material(color, f"gizmo_{kind}")
     pos = marker["position"]
     # Small post so spawn/stand ids are visible in a blockout pass.
-    post = transform_mesh(cylinder_mesh(0.06, 0.08, 8), (pos[0], pos[1] + 0.04, pos[2]))
+    # Exit posts are taller so the doorway marker reads at map scale.
+    height = 0.55 if kind == "exit" else 0.08
+    radius = 0.08 if kind == "exit" else 0.06
+    post = transform_mesh(cylinder_mesh(radius, height, 8), (pos[0], pos[1] + height / 2, pos[2]))
     scene.add_mesh_node(f"gizmo_{marker['id']}", post, mat, {"marker_id": marker["id"], "gizmo": True})
 
 
@@ -110,6 +119,8 @@ def build_map(layout: dict, out_glb: str, out_obj: str) -> dict:
             "character_id": marker.get("character_id"),
             "label": marker.get("label", marker["id"]),
         }
+        if marker.get("kind") == "exit":
+            extras["radius"] = marker.get("radius", 1.6)
         scene.add_empty(marker["id"], marker["position"], extras, marker.get("yaw", 0))
         add_marker_gizmo(scene, marker)
         marker_ids.append(marker["id"])

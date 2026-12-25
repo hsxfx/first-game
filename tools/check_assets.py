@@ -16,7 +16,7 @@ def glb_marker_names(path):
     names = []
     for node in gltf.get("nodes", []):
         extras = node.get("extras") or {}
-        if extras.get("marker_id") and extras.get("kind") in ("spawn", "stand"):
+        if extras.get("marker_id") and extras.get("kind") in ("spawn", "stand", "exit"):
             names.append(extras["marker_id"])
     return names
 
@@ -44,6 +44,10 @@ def main():
         staging = json.load(open(os.path.join(staging_dir, name), encoding="utf-8"))
         if staging["player_spawn"] not in seen:
             missing.append(f"missing spawn {staging['player_spawn']}")
+        if name.startswith(("V03_", "V04_", "V05_")):
+            exit_id = staging.get("exit")
+            if not exit_id or exit_id not in seen:
+                missing.append(f"missing exit {exit_id or name}")
         for stand in staging["stands"]:
             if stand["marker"] not in seen:
                 missing.append(f"missing stand {stand['marker']}")

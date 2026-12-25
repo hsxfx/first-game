@@ -87,14 +87,18 @@ V03–V05 scenes reuse a V01 map when the script names the same place under anot
 
 Each new map also carries a few original props for that place, such as a Paddington destination board, a Baskerville gun rack, or a Reichenbach falls sheet. Spawn and stand ids stay the contract with the runtime. Door gaps on these maps are wide and tall enough for a person, and each spawn can walk to its stands without crossing a wall or prop.
 
+Each V03–V05 map has one exit marker, `exit_<map>`, in a doorway the player can reach from spawn. The GLB node carries `kind: "exit"`, the marker id, and a radius of 1.6 m. Staging files name that exit. The marker sits outside the 2.4 m talk radius of every stand on the same storey.
+
 The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless indoor figure distinct from the generic clerk.
 
 ## Rebuild
 
 ```sh
 python3 tools/add_later_blockouts.py
+python3 tools/place_exits.py
 python3 tools/build_blockouts.py
 python3 tools/check_assets.py
+python3 tools/check_walk_paths.py
 ```
 
 Edit a layout JSON, then rebuild. Marker ids are the contract with the runtime; keep them stable.

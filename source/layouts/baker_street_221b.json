@@ -23,22 +23,6 @@
       "role": "floor"
     },
     {
-      "id": "door_surround",
-      "kind": "box",
-      "size": [
-        1.5,
-        2.6,
-        0.12
-      ],
-      "position": [
-        0,
-        1.4,
-        2.58
-      ],
-      "color": "wood_dark",
-      "role": "door"
-    },
-    {
       "id": "door_leaf",
       "kind": "box",
       "size": [
@@ -65,7 +49,7 @@
       ],
       "position": [
         0.55,
-        1.45,
+        1.86,
         2.86
       ],
       "color": "lamp",
@@ -108,12 +92,12 @@
       "kind": "box",
       "size": [
         0.9,
-        0.03,
+        0.02,
         0.55
       ],
       "position": [
         0,
-        0.3,
+        0.25,
         2.55
       ],
       "color": "cloth",
@@ -232,15 +216,15 @@
       "role": "wall"
     },
     {
-      "id": "wall_hall_back",
+      "id": "wall_hall_back_l",
       "kind": "box",
       "size": [
-        4.2,
+        2.55,
         3.2,
         0.16
       ],
       "position": [
-        0,
+        -0.825,
         1.6,
         -3.1
       ],
@@ -863,6 +847,86 @@
       ],
       "color": "brick",
       "role": "wall"
+    },
+    {
+      "id": "door_jamb_l",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.6,
+        0.12
+      ],
+      "position": [
+        -0.185,
+        1.4,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "door_jamb_r",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.6,
+        0.12
+      ],
+      "position": [
+        1.085,
+        1.4,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "door_head",
+      "kind": "box",
+      "size": [
+        1.15,
+        0.28,
+        0.12
+      ],
+      "position": [
+        0.45,
+        2.29,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "wall_hall_back_r",
+      "kind": "box",
+      "size": [
+        0.28,
+        3.2,
+        0.16
+      ],
+      "position": [
+        1.96,
+        1.6,
+        -3.1
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "threshold",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.08,
+        0.7
+      ],
+      "position": [
+        0.45,
+        0.24,
+        2.48
+      ],
+      "color": "stone",
+      "role": "step"
     }
   ],
   "markers": [
@@ -886,9 +950,9 @@
       "character_id": "char_mc",
       "label": "Meg at the 221B knocker",
       "position": [
+        -1.344,
         0.0,
-        0.28,
-        2.95
+        4.449
       ],
       "yaw": 180
     },
@@ -899,9 +963,9 @@
       "character_id": "char_joan",
       "label": "Joan blocks the half-open door",
       "position": [
-        0.15,
+        -0.944,
         0.0,
-        1.95
+        0.249
       ],
       "yaw": 0
     },
@@ -912,9 +976,9 @@
       "character_id": "char_mc",
       "label": "Meg scrapes her boots on the mat",
       "position": [
-        0.23,
-        0.28,
-        3.054
+        -0.444,
+        0.0,
+        4.949
       ],
       "yaw": 180
     },
@@ -964,9 +1028,9 @@
       "character_id": "char_mc",
       "label": "Meg on the pavement below the steps",
       "position": [
-        0.2,
+        -0.244,
         0.0,
-        3.7
+        5.649
       ],
       "yaw": 0
     },
@@ -990,9 +1054,9 @@
       "character_id": "char_lestrade",
       "label": "Lestrade at the 221B steps",
       "position": [
-        0.9,
-        0.14,
-        3.2
+        1.756,
+        0.0,
+        4.549
       ],
       "yaw": 180
     },
@@ -1450,6 +1514,20 @@
         -7.34
       ],
       "yaw": 0
+    },
+    {
+      "id": "exit_baker_street_221b",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "221B Baker Street porch, stair, and sitting room exit",
+      "position": [
+        0.456,
+        0.28,
+        2.449
+      ],
+      "yaw": 0,
+      "radius": 1.6
     }
   ],
   "also_ids": [

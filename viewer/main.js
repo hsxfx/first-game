@@ -130,7 +130,7 @@ async function showScene(sceneId, beatId) {
   const markers = markerNodes(mapGltf.scene);
   const sceneKey = currentScene.scene_id.toLowerCase();
   markerList.innerHTML = markers
-    .filter((m) => String(m.userData.marker_id || "").includes(sceneKey) || String(m.userData.scene_id || "") === currentScene.scene_id)
+    .filter((m) => String(m.userData.marker_id || "").includes(sceneKey) || String(m.userData.scene_id || "") === currentScene.scene_id || m.userData.kind === "exit")
     .map((m) => `<div>${m.userData.marker_id}</div>`)
     .join("");
 
@@ -149,7 +149,7 @@ async function showScene(sceneId, beatId) {
   orbit.theta = 0.95;
   mapGltf.scene.traverse((obj) => {
     const name = obj.name || "";
-    if (name.startsWith("ceiling") || name.startsWith("fog") || name === "canopy" || name === "glass_roof") {
+    if (name.startsWith("ceiling") || name.startsWith("fog") || name === "canopy" || name === "glass_roof" || name === "floor_upstairs") {
       obj.visible = false;
     }
   });
