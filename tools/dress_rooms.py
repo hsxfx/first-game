@@ -1319,11 +1319,14 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
     sill_y0 = 0.50 * scale
     sill_y1 = 0.722 * scale
     lintel_y0 = 1.879 * scale
-    lintel_y1 = 2.46 * scale
     panel("jamb_l", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
     panel("jamb_r", (cx + jamb_in, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
-    panel("lintel", (cx - outer, floor_y, front[2]), 0, 1, 0.0, outer * 2.0, lintel_y0, lintel_y1, (0.20, 0.11))
-    panel("sill", (cx - outer, floor_y, front[2]), 0, 1, 0.0, outer * 2.0, sill_y0, sill_y1, (0.20, 0.10))
+    # Lintel face only. Courses above this band cover the plaster wall; a higher front edge leaves the lower lip bare.
+    panel("lintel", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out * 2.0, 1.828 * scale, 1.958 * scale, (0.13, 0.080))
+    # Hearth shelf face and top lip. The shelf nose sits in front of the marble face at z = 0.16.
+    shelf_front = world(0.0, 0.0, 0.236)[2]
+    panel("sill", (cx - jamb_out, floor_y, shelf_front), 0, 1, 0.0, jamb_out * 2.0, 0.590 * scale, 0.792 * scale, (0.13, 0.058))
+    panel("shelf_lip", (cx - jamb_out, floor_y + 0.730 * scale, cz), 0, 2, 0.0, jamb_out * 2.0, 0.020 * scale, 0.262 * scale, (0.13, 0.045))
 
     # Outer pilasters and the projecting plinth still read as plain marble slabs.
     pier_front = world(0.0, 0.0, 0.256)[2]
