@@ -217,7 +217,7 @@ class Scene:
         self.image_index[digest] = self.texture_index[key]
         return self.texture_index[key]
 
-    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, double_sided=False) -> int:
+    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
         mat = {
             "name": name,
             "pbrMetallicRoughness": {
@@ -239,6 +239,8 @@ class Scene:
             mat["doubleSided"] = True
         if emissive:
             mat["emissiveFactor"] = list(emissive)
+        if emissive_texture is not None:
+            mat["emissiveTexture"] = {"index": emissive_texture}
         self.materials.append(mat)
         return len(self.materials) - 1
 
@@ -419,16 +421,20 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["ashlar_joint"] = scene.material_pbr("ashlar_joint", (0.28, 0.25, 0.21), roughness=0.98, double_sided=True)
     mats["marble"] = scene.material_pbr("marble", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, double_sided=True)
     mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
+    mats["log"] = scene.material_pbr("log", (1.20, 1.08, 0.92), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.92, emissive=(0.38, 0.24, 0.12), emissive_texture=bark[0], double_sided=True)
+    mats["log_end"] = scene.material_pbr("log_end", (1.15, 1.02, 0.82), texture=wood[0], normal=wood[1], roughness=0.78, emissive=(0.22, 0.14, 0.07), emissive_texture=wood[0], double_sided=True)
+    mats["firebrick"] = scene.material_pbr("firebrick", (0.86, 0.70, 0.58), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.16, 0.08, 0.04), emissive_texture=brick[0], double_sided=True)
     mats["mortar"] = scene.material_pbr("mortar", (0.33, 0.30, 0.26), roughness=0.96, double_sided=True)
     mats["panel"] = scene.material_pbr("panel", (0.55, 0.40, 0.26), texture=wood[0], normal=wood[1], roughness=0.72, double_sided=True)
-    mats["coal"] = scene.material_pbr("coal", (0.08, 0.06, 0.05), roughness=0.85, double_sided=True)
-    mats["soot"] = scene.material_pbr("soot", (0.04, 0.035, 0.03), roughness=0.95, double_sided=True)
+    mats["coal"] = scene.material_pbr("coal", (0.22, 0.14, 0.10), roughness=0.92, emissive=(0.06, 0.02, 0.008), double_sided=True)
+    mats["ash"] = scene.material_pbr("ash", (0.34, 0.30, 0.26), roughness=0.96, double_sided=True)
+    mats["soot"] = scene.material_pbr("soot", (0.16, 0.12, 0.10), roughness=0.95, double_sided=True)
     mats["brass"] = scene.material_pbr("brass", (0.72, 0.55, 0.22), metallic=0.7, roughness=0.35, double_sided=True)
     mats["metal"] = scene.material_pbr("metal", (0.55, 0.55, 0.57), texture=metal[0], normal=metal[1], metallic=0.35, roughness=0.48, double_sided=True)
     mats["lamp"] = scene.material_pbr("lamp", (0.85, 0.72, 0.42), texture=metal[0], normal=metal[1], metallic=0.2, roughness=0.4, emissive=(0.55, 0.38, 0.12), double_sided=True)
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
-    mats["ember"] = scene.material_pbr("ember", (0.45, 0.16, 0.05), roughness=0.6, emissive=(0.7, 0.22, 0.05), double_sided=True)
+    mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -765,12 +771,34 @@ def hearth_center_z(wall_front_z: float, width: float) -> float:
     return wall_front_z + half_depth + 0.04
 
 
+def log_axis(yaw_deg: float, pitch_deg: float) -> tuple[float, float, float]:
+    yaw = math.radians(yaw_deg or 0)
+    pitch = math.radians(pitch_deg or 0)
+    cy, sy = math.cos(yaw), math.sin(yaw)
+    cp, sp = math.cos(pitch), math.sin(pitch)
+    # Unit +Y after the same pitch-then-yaw used by transform().
+    return (sp * sy, cp, sp * cy)
+
+
+def add_fire_log(scene: Scene, name: str, radius: float, length: float, position, bark: int, wood: int, extras, yaw: float, pitch: float) -> None:
+    add_cylinder(scene, name, radius, length, position, bark, extras, yaw=yaw, pitch=pitch)
+    axis = log_axis(yaw, pitch)
+    for sign, suffix in ((-1.0, "a"), (1.0, "b")):
+        end = (
+            position[0] + sign * axis[0] * length * 0.5,
+            position[1] + sign * axis[1] * length * 0.5,
+            position[2] + sign * axis[2] * length * 0.5,
+        )
+        add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
+
+
 def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
     extras = {"part": "fireplace", "dressed_trim": True}
     cx, cz = center
     scale = width / FIREPLACE_NATIVE[0]
     append_gltf(scene, QUATERNIUS / "fireplace", name, (cx, floor_y, cz), yaw, (scale, scale, scale))
-    wood, metal, coal, ember, soot, bark = mats["wood"], mats["metal"], mats["coal"], mats["ember"], mats["soot"], mats["bark"]
+    metal, coal, ember, soot = mats["metal"], mats["coal"], mats["ember"], mats["soot"]
+    brick, ash, log, log_end = mats["firebrick"], mats["ash"], mats["log"], mats["log_end"]
     opening = FIREPLACE_OPENING
     y0 = floor_y + opening["y0"] * scale
     y1 = floor_y + opening["y1"] * scale
@@ -779,31 +807,62 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
     front = cz + opening["front_z"] * scale
     mid_z = (back + front) / 2.0
     depth = max(0.12, front - back)
-    # Dark firebox so the opening reads as a hearth, not a filled panel.
-    add_box(scene, f"{name}_back", (half_w * 1.85, y1 - y0 - 0.04, 0.03), (cx, (y0 + y1) / 2.0, back + 0.03), yaw, soot, extras)
-    add_box(scene, f"{name}_side_l", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx - half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, soot, extras)
-    add_box(scene, f"{name}_side_r", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx + half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, soot, extras)
-    add_box(scene, f"{name}_floor", (half_w * 1.85, 0.025, depth * 0.85), (cx, y0 + 0.02, mid_z), yaw, soot, extras)
-    bed_y = y0 + 0.06
-    add_box(scene, f"{name}_coals", (half_w * 1.15, 0.035, depth * 0.42), (cx, bed_y, mid_z), yaw, coal, extras)
-    add_box(scene, f"{name}_ember", (half_w * 0.55, 0.025, depth * 0.22), (cx, bed_y + 0.025, mid_z + 0.01), yaw, ember, extras)
-    # Bark logs lie across the grate. Pitch 90 lays the cylinder along Z, yaw 90 turns it across the opening.
-    for i, (dz, lift, length) in enumerate(((-0.03, 0.00, 0.92), (0.04, 0.045, 0.78), (0.00, 0.09, 0.64))):
-        add_cylinder(
+    # Brick firebox so the cavity reads as a hearth instead of a black hole.
+    add_box(scene, f"{name}_back", (half_w * 1.85, y1 - y0 - 0.04, 0.03), (cx, (y0 + y1) / 2.0, back + 0.03), yaw, brick, extras)
+    add_box(scene, f"{name}_side_l", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx - half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, brick, extras)
+    add_box(scene, f"{name}_side_r", (0.03, y1 - y0 - 0.04, depth * 0.85), (cx + half_w * 0.92, (y0 + y1) / 2.0, mid_z), yaw, brick, extras)
+    add_box(scene, f"{name}_floor", (half_w * 1.85, 0.025, depth * 0.85), (cx, y0 + 0.02, mid_z), yaw, brick, extras)
+    add_box(scene, f"{name}_lintel_soot", (half_w * 1.70, 0.05, 0.02), (cx, y1 - 0.05, back + 0.05), yaw, soot, extras)
+    bed_y = y0 + 0.055
+    add_box(scene, f"{name}_ash", (half_w * 1.45, 0.02, depth * 0.55), (cx, bed_y, mid_z), yaw, ash, extras)
+    add_box(scene, f"{name}_coals", (half_w * 1.35, 0.04, depth * 0.48), (cx, bed_y + 0.02, mid_z + 0.01), yaw, coal, extras)
+    # Iron basket and andirons sit in front of the logs.
+    add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
+    for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
+        add_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, metal, extras)
+        add_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, metal, extras)
+    for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
+        add_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, metal, extras)
+    # Thick bark logs with pale cut ends, stacked so they fill the opening.
+    size = width / 1.42
+    log_r = 0.050 * size
+    logs = (
+        (0.00, log_r * 1.20, -depth * 0.08, 90, 90, half_w * 1.72, 1.05),
+        (-0.02 * size, log_r * 2.45, depth * 0.06, 78, 88, half_w * 1.55, 0.96),
+        (0.03 * size, log_r * 3.55, -depth * 0.01, 100, 78, half_w * 1.32, 0.84),
+    )
+    for i, (dx, lift, dz, log_yaw, pitch, length, radius_scale) in enumerate(logs):
+        add_fire_log(
             scene,
             f"{name}_log_{i}",
-            0.028,
-            half_w * length,
-            (cx, bed_y + 0.04 + lift, mid_z + dz),
-            bark,
+            log_r * radius_scale,
+            length,
+            (cx + dx, bed_y + 0.03 + lift, mid_z + dz),
+            log,
+            log_end,
             extras,
-            yaw=90,
-            pitch=90,
+            log_yaw,
+            pitch,
         )
-    add_box(scene, f"{name}_grate", (half_w * 1.35, 0.018, depth * 0.62), (cx, y0 + 0.04, mid_z + 0.01), yaw, metal, extras)
-    for i, dx in enumerate((-0.14, -0.05, 0.05, 0.14)):
-        add_box(scene, f"{name}_bar_{i}", (0.012, 0.10, 0.012), (cx + dx * scale, y0 + 0.09, front - 0.05), yaw, metal, extras)
-    del wood
+    # Small ember lumps sit under the logs, behind the grate, not as a front bar.
+    chunks = (
+        (-0.12, 0.010, -0.01, 0.055, 0.022, 0.040),
+        (0.00, 0.008, 0.02, 0.048, 0.020, 0.036),
+        (0.11, 0.012, -0.02, 0.050, 0.022, 0.038),
+        (-0.04, 0.016, -0.05, 0.040, 0.018, 0.032),
+        (0.06, 0.014, 0.04, 0.038, 0.018, 0.030),
+        (-0.16, 0.006, 0.03, 0.034, 0.016, 0.028),
+    )
+    for i, (dx, dy, dz, sx, sy, sz) in enumerate(chunks):
+        add_box(
+            scene,
+            f"{name}_ember_{i}",
+            (sx * size, sy, sz * size),
+            (cx + dx * size, bed_y + 0.028 + dy, mid_z + dz * size),
+            yaw,
+            ember,
+            extras,
+        )
 
 
 def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
