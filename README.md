@@ -79,6 +79,7 @@ This repository holds original blockout geometry only. It does not include majo-
 - `source/layouts/*.json` — editable module and marker layouts
 - `source/obj/*.obj` — editable mesh sources
 - `data/staging/*.json` — spawn points and NPC stands with stable ids
+- `data/maps/later.json` — playable index for the 82 converted V03–V05 scenes: map glb, spawn id, stand ids with character mesh, and exit id
 - `assets/manifest.json` and `ASSETS.md` — source and license for every asset
 
 Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_night`.
@@ -97,6 +98,7 @@ The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless i
 python3 tools/add_later_blockouts.py
 python3 tools/place_exits.py
 python3 tools/build_blockouts.py
+python3 tools/write_later_maps.py
 python3 tools/check_assets.py
 python3 tools/check_walk_paths.py
 ```
