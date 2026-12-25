@@ -21,6 +21,8 @@ The playable client reads these files in this order. Paths are under `data/story
 11. `play_stops.json` — `counts` and `stops`. Each stop uses `kind`. A `missing_scene` stop uses `scene_id` and `pointed_by`. An `unwritten_flag_read` stop uses `flag_id`, `scene_id`, `node_id`, `choice_id`, and `read_field`. A `group_end` stop uses `scene_id`, `group`, and `group_kind`.
 12. `save_schema.json` — `fields`, `flag_id`, and `item_id`. Each field uses `field`, `persist`, `source_key`, and, for `flags` and `items`, `id_key`. The client persists `scene_id`, `node_id`, `flags`, `items`, `scene_ids`, and `choice_ids`. `flag_id` and `item_id` list the ids a save may store. The file does not store current story values.
 
+Run `python3 data/story/load_story.py`. It loads the files above in that order, opens each scene file named by `runtime.json`, and fails if a required file or scene is missing. It treats `R5_S04` and `R6_S05` as stops from `play_stops.json`. It does not print dialogue.
+
 A volume scene is converted only when its release JSON `status` is `RELEASED`.
 
 A route scene is converted when its file `status` is `RELEASED`, or when `00_PROJECT_INDEX.json` lists it in `released_scenes` or `released_route_scenes` and the file is not `PENDING_QA` and not a draft. If a listed route file has no `status` field, `qa_status` `RELEASED` is kept on the runtime scene. `PENDING_QA`, drafts, and route files the index does not list are recorded in `gaps.json` and are not converted.
@@ -45,6 +47,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `actions.json` — every converted node or choice that stores a non-dialogue action key, with the stored action value
 - `save_schema.json` — save fields the playable client must persist
 - `scenes/<scene_id>.json` — one released scene
+- `load_story.py` — loads the contract files in order, opens each runtime scene file, and fails if a required file or scene is missing
 - `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, if a play-graph gap is missing from `gaps.json`, if a choice or goto destination names a scene with no scene file and that destination is missing from `gaps.json`, if a flag audit gap is missing from `flag_gaps.json`, if `play_stops.json` does not match `gaps.json` and `flag_gaps.json`, if a scene condition is missing from `conditions.json`, if a `conditions.json` row does not match the scene file, if a scene link is missing from `links.json`, if a `links.json` row does not match the scene file, if a link target names a scene with no scene file and that scene is not in `gaps.json` or `play_stops.json`, if a scene action is missing from `actions.json`, if an `actions.json` row does not match the scene file, or if `save_schema.json` names a flag or item id that no converted scene or `effects.json` row uses
 
 ## Start
