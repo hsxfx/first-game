@@ -1563,6 +1563,37 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
     append_gltf(scene, MODELS / "vintage_oil_lamp", "passage_east_wall_lamp", (0.98, 1.72, -8.55), -90, (0.58, 0.58, 0.58))
 
 
+def add_back_door_head_soffit(scene: Scene, mats: dict) -> None:
+    """Light the underside of the back-door head so it reads as wood.
+
+    From the hall camera that soffit faces down and falls to black, while the
+    head face and jambs read as lit oak. A thin board covers only that underside,
+    and a lower edge sits on the yard face so the head ends in wood.
+    """
+    extras = {"part": "door_frame", "dressed_trim": True, "module_id": "back_door"}
+    # back_door_head spans x -0.385..0.885, y 2.10..2.21, z -7.588..-7.412.
+    # Sit the board just under the head so the black soffit is covered and the opening stays clear.
+    add_box(
+        scene,
+        "back_door_head_soffit",
+        (1.270, 0.014, 0.176),
+        (0.250, 2.091, -7.500),
+        0,
+        mats["hall_wood"],
+        extras,
+    )
+    # Lower edge faces the hall camera. Keep it on the head's yard face, behind the swung leaf.
+    add_box(
+        scene,
+        "back_door_head_soffit_edge",
+        (1.270, 0.020, 0.012),
+        (0.250, 2.092, -7.406),
+        0,
+        mats["hall_wood"],
+        extras,
+    )
+
+
 def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
     """Dress the hall face of the swung back-door leaf as a paneled door.
 
@@ -2049,6 +2080,7 @@ def dress(slug: str) -> None:
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
         add_back_door_closure(scene, mats)
+        add_back_door_head_soffit(scene, mats)
         add_hall_right_wall(scene, mats)
         add_hall_left_pier(scene, mats)
         add_back_door_leaf_face(scene, mats)
