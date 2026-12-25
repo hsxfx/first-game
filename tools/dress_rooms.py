@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
 QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+KENNEY_FLAMES = ROOT / "assets" / "third_party" / "kenney" / "particle_pack"
 # Native sizes of the exported dressing meshes, in metres, Y-up.
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
@@ -62,6 +63,7 @@ HIDE = {
         "hearth_ember",
         "door_back",
         "prop_ledger_open",
+        "gas_lamp_head",
     },
     "baker_street_221b": {
         "armchair",
@@ -244,7 +246,7 @@ class Scene:
         self.image_index[digest] = self.texture_index[key]
         return self.texture_index[key]
 
-    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
+    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, alpha_mode: str | None = None, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
         mat = {
             "name": name,
             "pbrMetallicRoughness": {
@@ -259,7 +261,12 @@ class Scene:
             mat["pbrMetallicRoughness"]["metallicRoughnessTexture"] = {"index": rough_tex}
         if normal is not None:
             mat["normalTexture"] = {"index": normal}
-        if alpha < 1:
+        if alpha_mode:
+            mat["alphaMode"] = alpha_mode
+            mat["doubleSided"] = True
+            if alpha_mode == "MASK":
+                mat["alphaCutoff"] = 0.18
+        elif alpha < 1:
             mat["alphaMode"] = "BLEND"
             mat["doubleSided"] = True
         elif double_sided:
@@ -376,6 +383,165 @@ def cylinder_arrays(radius, height, segments=14, tile=1.2):
     return positions, normals, uvs, indices
 
 
+def capped_cylinder_arrays(radius, height, segments=20, tile=1.2):
+    positions, normals, uvs, indices = cylinder_arrays(radius, height, segments, tile)
+    hy = height / 2
+    for sign, ny in ((-1.0, -1.0), (1.0, 1.0)):
+        center = len(positions) // 3
+        positions.extend((0.0, sign * hy, 0.0))
+        normals.extend((0.0, ny, 0.0))
+        uvs.extend((0.5, 0.5))
+        ring = []
+        for i in range(segments):
+            a = (i / segments) * math.tau
+            ring.append(len(positions) // 3)
+            positions.extend((math.cos(a) * radius, sign * hy, math.sin(a) * radius))
+            normals.extend((0.0, ny, 0.0))
+            uvs.extend((0.5 + 0.5 * math.cos(a), 0.5 + 0.5 * math.sin(a)))
+        for i in range(segments):
+            a = ring[i]
+            b = ring[(i + 1) % segments]
+            if sign < 0:
+                indices.extend((center, b, a))
+            else:
+                indices.extend((center, a, b))
+    return positions, normals, uvs, indices
+
+
+def fire_card_arrays(width, height):
+    """Upright card for a flame sprite. Origin sits at the bottom center."""
+    hw = width / 2.0
+    positions = [-hw, 0.0, 0.0, hw, 0.0, 0.0, hw, height, 0.0, -hw, height, 0.0]
+    normals = [0.0, 0.0, 1.0] * 4
+    # glTF and this viewer sample V=0 at the top of the image.
+    uvs = [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+    indices = [0, 1, 2, 0, 2, 3]
+    return positions, normals, uvs, indices
+
+
+def grain_sandstone_diff(src: Path, dest: Path, contrast: float = 3.4) -> Path:
+    """Raise sandstone grain while keeping the average tan. The raw face is nearly flat."""
+    from PIL import Image
+
+    image = Image.open(src).convert("RGB")
+    pixels = image.load()
+    width, height = image.size
+    totals = [0, 0, 0]
+    count = width * height
+    for y in range(height):
+        for x in range(width):
+            red, green, blue = pixels[x, y]
+            totals[0] += red
+            totals[1] += green
+            totals[2] += blue
+    mean = [channel / count for channel in totals]
+    for y in range(height):
+        for x in range(width):
+            red, green, blue = pixels[x, y]
+            pixels[x, y] = (
+                max(0, min(255, int(mean[0] + (red - mean[0]) * contrast))),
+                max(0, min(255, int(mean[1] + (green - mean[1]) * contrast))),
+                max(0, min(255, int(mean[2] + (blue - mean[2]) * contrast))),
+            )
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    image.save(dest, quality=92)
+    return dest
+
+
+def log_end_grain(diff_dest: Path, nor_dest: Path) -> tuple[Path, Path]:
+    """Cut-wood face with growth rings and a bark rim. Plank grain read as boards."""
+    import numpy as np
+    from PIL import Image
+
+    size = 512
+    bark = np.asarray(Image.open(TEX / "bark_brown_01" / "diff.jpg").convert("RGB").resize((size, size)), dtype=np.float32)
+    yy, xx = np.mgrid[0:size, 0:size]
+    nx = (xx + 0.5) / size * 2.0 - 1.0
+    ny = (yy + 0.5) / size * 2.0 - 1.0
+    radius = np.sqrt(nx * nx + ny * ny)
+    angle = np.arctan2(ny, nx)
+    wobble = 0.035 * np.sin(angle * 3.0) + 0.02 * np.sin(angle * 7.0 + 0.8)
+    rings = radius * 16.0 + wobble * 8.0
+    late = 0.5 + 0.5 * np.sin(rings * math.tau)
+    late = late ** 1.6
+    grain = 0.5 + 0.5 * np.sin(angle * 28.0 + radius * 18.0)
+    wood = np.zeros((size, size, 3), dtype=np.float32)
+    wood[..., 0] = 168 - late * 46 - grain * 8
+    wood[..., 1] = 128 - late * 40 - grain * 6
+    wood[..., 2] = 78 - late * 26 - grain * 4
+    pith = np.clip(1.0 - radius / 0.08, 0.0, 1.0)
+    wood[..., 0] -= pith * 28
+    wood[..., 1] -= pith * 22
+    wood[..., 2] -= pith * 12
+    crack = np.exp(-((np.abs(((angle + 0.4) % (math.pi / 2.0)) - math.pi / 4.0) * radius) ** 2) / 0.0008)
+    crack *= (radius > 0.06) & (radius < 0.84)
+    wood -= crack[..., None] * np.array([38, 32, 18], dtype=np.float32)
+    rim = np.clip((radius - 0.82) / 0.08, 0.0, 1.0)
+    rim = rim * rim * (3.0 - 2.0 * rim)
+    wood = wood * (1.0 - rim[..., None]) + bark * rim[..., None]
+    wood = np.clip(wood, 0, 255).astype(np.uint8)
+    Image.fromarray(wood, "RGB").save(diff_dest, quality=92)
+
+    height = late * 0.55 + grain * 0.08 + rim * 0.35
+    dx = np.zeros_like(height)
+    dy = np.zeros_like(height)
+    dx[:, 1:-1] = height[:, 2:] - height[:, :-2]
+    dy[1:-1, :] = height[2:, :] - height[:-2, :]
+    normal = np.zeros((size, size, 3), dtype=np.float32)
+    normal[..., 0] = -dx * 2.4
+    normal[..., 1] = dy * 2.4
+    normal[..., 2] = 1.0
+    length = np.sqrt((normal ** 2).sum(axis=2, keepdims=True))
+    normal = normal / np.maximum(length, 1e-5)
+    packed = np.clip(normal * 0.5 + 0.5, 0, 1)
+    Image.fromarray((packed * 255).astype(np.uint8), "RGB").save(nor_dest)
+    return diff_dest, nor_dest
+
+
+def colorize_flame_mask(src: Path, dest: Path) -> float:
+    """Turn a Kenney black-background flame mask into a cropped fire sprite.
+
+    Returns the cropped width divided by height so the card keeps the sprite shape.
+    """
+    from PIL import Image
+
+    image = Image.open(src).convert("RGBA")
+    pixels = image.load()
+    width, height = image.size
+    xs, ys = [], []
+    for y in range(height):
+        for x in range(width):
+            red, green, blue, _alpha = pixels[x, y]
+            lum = max(red, green, blue)
+            if lum < 10:
+                pixels[x, y] = (0, 0, 0, 0)
+                continue
+            xs.append(x)
+            ys.append(y)
+            t = lum / 255.0
+            if t < 0.35:
+                u = t / 0.35
+                color = (int(110 + 110 * u), int(16 + 36 * u), int(4 + 8 * u))
+            elif t < 0.72:
+                u = (t - 0.35) / 0.37
+                color = (int(220 + 30 * u), int(52 + 120 * u), int(12 + 28 * u))
+            else:
+                u = (t - 0.72) / 0.28
+                color = (255, int(172 + 70 * u), int(40 + 170 * u))
+            pixels[x, y] = (*color, min(255, int(40 + lum * 0.84)))
+    pad = 8
+    crop = (
+        max(min(xs) - pad, 0),
+        max(min(ys) - pad, 0),
+        min(max(xs) + pad + 1, width),
+        min(max(ys) + pad + 1, height),
+    )
+    cropped = image.crop(crop)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    cropped.save(dest)
+    return cropped.size[0] / cropped.size[1]
+
+
 def transform(positions, normals, pos, yaw_deg, pitch_deg=0.0):
     yaw = math.radians(yaw_deg or 0)
     pitch = math.radians(pitch_deg or 0)
@@ -462,6 +628,21 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
+    mats["hearth_log"] = scene.material_pbr("hearth_log", (0.92, 0.74, 0.54), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.10, 0.05, 0.02), emissive_texture=bark[0], double_sided=True)
+    # Cut ends need rings and a bark rim. A flat pale disk does not read as wood.
+    end_diff, end_nor = log_end_grain(
+        Path("/tmp/hearth_log_end_grain.jpg"),
+        Path("/tmp/hearth_log_end_grain_nor.png"),
+    )
+    mats["hearth_log_end"] = scene.material_pbr(
+        "hearth_log_end",
+        (1.0, 0.94, 0.82),
+        texture=scene.texture(end_diff),
+        normal=scene.texture(end_nor),
+        roughness=0.86,
+        emissive=(0.04, 0.025, 0.012),
+        double_sided=True,
+    )
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -642,6 +823,37 @@ def stair_runs(modules: list[dict]) -> list[list[dict]]:
 def add_cylinder(scene: Scene, name: str, radius: float, height: float, position, material: int, extras=None, yaw=0.0, pitch=0.0) -> None:
     arrays = cylinder_arrays(radius, height, 12)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def add_round_log(scene: Scene, name: str, radius: float, length: float, position, bark: int, wood: int, extras, yaw: float, pitch: float) -> None:
+    arrays = capped_cylinder_arrays(radius, length, 20)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], bark, extras)
+    axis = log_axis(yaw, pitch)
+    for sign, suffix in ((-1.0, "a"), (1.0, "b")):
+        end = (
+            position[0] + sign * axis[0] * (length * 0.5 + 0.004),
+            position[1] + sign * axis[1] * (length * 0.5 + 0.004),
+            position[2] + sign * axis[2] * (length * 0.5 + 0.004),
+        )
+        # Bark collar matches the log body. The grain face sits inside that rim.
+        collar = capped_cylinder_arrays(radius * 0.96, 0.012, 20)
+        collar_pos, collar_nrm = transform(collar[0], collar[1], end, yaw, pitch)
+        scene.add_mesh(f"{name}_end_{suffix}_bark", collar_pos, collar_nrm, collar[2], collar[3], bark, extras)
+        face_at = (
+            end[0] + sign * axis[0] * 0.0085,
+            end[1] + sign * axis[1] * 0.0085,
+            end[2] + sign * axis[2] * 0.0085,
+        )
+        face = capped_cylinder_arrays(radius * 0.80, 0.004, 20)
+        face_pos, face_nrm = transform(face[0], face[1], face_at, yaw, pitch)
+        scene.add_mesh(f"{name}_end_{suffix}", face_pos, face_nrm, face[2], face[3], wood, extras)
+
+
+def add_fire_card(scene: Scene, name: str, width: float, height: float, position, material: int, extras, yaw: float = 0.0) -> None:
+    arrays = fire_card_arrays(width, height)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
 
@@ -1339,6 +1551,615 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
+    """Stone surround, round logs, and Kenney flame sprites for the Whitechapel shop hearth only."""
+    extras = {"part": "fireplace", "dressed_trim": True, "whitechapel_hearth": True}
+    stone = mats["stone_brick"]
+    brick = mats["firebrick"]
+    metal, soot = mats["metal"], mats["soot"]
+    # Horizontal coal and firebrick wash out to a pale panel. Darken only the firebox bed.
+    bed_diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    bed_nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    bed_rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    bed = scene.material_pbr(
+        "hearth_bed",
+        (0.11, 0.075, 0.058),
+        texture=bed_diff,
+        normal=bed_nor,
+        rough_tex=bed_rough,
+        roughness=1,
+        double_sided=True,
+    )
+    bark, wood = mats["hearth_log"], mats["hearth_log_end"]
+    fire_dir = Path("/tmp/whitechapel_fire")
+    fire_mats = {}
+    fire_aspects = {}
+    for flame_name in ("flame_05", "flame_06"):
+        dest = fire_dir / f"{flame_name}_fire.png"
+        fire_aspects[flame_name] = colorize_flame_mask(KENNEY_FLAMES / f"{flame_name}.png", dest)
+        fire_tex = scene.texture(dest)
+        fire_mats[flame_name] = scene.material_pbr(
+            f"hearth_{flame_name}",
+            (1, 1, 1),
+            texture=fire_tex,
+            roughness=0.42,
+            emissive=(1.0, 0.48, 0.10),
+            emissive_texture=fire_tex,
+            alpha_mode="BLEND",
+            double_sided=True,
+        )
+    cx = -2.20
+    back = -2.49
+    depth = 0.50
+    front = back + depth
+    mid_z = (back + front) / 2.0
+
+    def block(name, size, position, material, tile=0.62, uv_rect=None):
+        arrays = box_arrays(*size, tile=tile)
+        uvs = arrays[2]
+        if uv_rect is not None:
+            u0, v0, u1, v1 = uv_rect
+            uvs = []
+            for face in range(6):
+                face_uv = arrays[2][face * 8 : face * 8 + 8]
+                us = face_uv[0::2]
+                vs = face_uv[1::2]
+                umin, umax = min(us), max(us)
+                vmin, vmax = min(vs), max(vs)
+                du = (umax - umin) or 1.0
+                dv = (vmax - vmin) or 1.0
+                for i in range(0, 8, 2):
+                    uvs.append(u0 + (face_uv[i] - umin) / du * (u1 - u0))
+                    uvs.append(v0 + (face_uv[i + 1] - vmin) / dv * (v1 - v0))
+        positions, normals = transform(arrays[0], arrays[1], position, 0.0)
+        scene.add_mesh(name, positions, normals, uvs, arrays[3], material, extras)
+
+    # Coursed stone surround. The pale marble mesh is left off this room.
+    # Stones cap a darker joint core, so each course reads as its own block.
+    joint = scene.material_pbr("hearth_joint", (0.13, 0.11, 0.09), roughness=0.98, double_sided=True)
+    # Front joint strips catch the hearth light. A darker factor keeps those joints dark.
+    joint_face = scene.material_pbr("hearth_joint_face", (0.025, 0.02, 0.016), roughness=1.0, double_sided=True)
+    # One sandstone face per block. The wall stamp repeated a carved square on every jamb stone.
+    # The raw sandstone face is too flat to read as stone, so the grain is raised first.
+    grain_diff = grain_sandstone_diff(
+        TEX / "sandstone_blocks_08" / "diff.jpg",
+        Path("/tmp/hearth_sandstone_grain.jpg"),
+    )
+    ashlar_maps = (
+        scene.texture(grain_diff),
+        scene.texture(TEX / "sandstone_blocks_08" / "nor.jpg"),
+        scene.texture(TEX / "sandstone_blocks_08" / "rough.jpg"),
+    )
+    cut_stone = scene.material_pbr(
+        "hearth_cut_stone",
+        (0.29, 0.25, 0.21),
+        texture=ashlar_maps[0],
+        normal=ashlar_maps[1],
+        rough_tex=ashlar_maps[2],
+        roughness=1,
+        double_sided=True,
+    )
+    # Inset sandstone faces, kept inside one block so the dark course joint is the only joint.
+    cut_faces = (
+        (0.197, 0.016, 0.479, 0.184),
+        (0.499, 0.016, 0.777, 0.184),
+        (0.050, 0.217, 0.330, 0.381),
+        (0.350, 0.217, 0.623, 0.381),
+        (0.643, 0.217, 0.989, 0.381),
+        (0.276, 0.420, 0.557, 0.582),
+        (0.576, 0.420, 0.853, 0.582),
+        (0.121, 0.621, 0.335, 0.779),
+        (0.480, 0.621, 0.710, 0.779),
+        (0.310, 0.820, 0.575, 0.980),
+    )
+
+    def cut_face(index):
+        return cut_faces[index % len(cut_faces)]
+
+    def stones_along(prefix, count, span, gap, origin, y, z, thick, depth, tile=0.34, material=None, face0=None):
+        stone_span = (span - gap * (count - 1)) / count
+        start = origin - span / 2.0 + stone_span / 2.0
+        use = stone if material is None else material
+        for i in range(count):
+            along = start + i * (stone_span + gap)
+            rect = None if face0 is None else cut_face(face0 + i)
+            block(
+                f"{prefix}_{i}",
+                (stone_span, thick, depth),
+                (along, y, z),
+                use,
+                tile,
+                rect,
+            )
+
+    block("shop_hearth_slab", (1.56, 0.07, 0.52), (cx, 0.04, back + 0.31), joint, 1.2)
+    stones_along(
+        "shop_hearth_slab_stone",
+        6,
+        1.62,
+        0.014,
+        cx,
+        0.05,
+        back + 0.31,
+        0.10,
+        0.58,
+        1.0,
+        cut_stone,
+        0,
+    )
+    face_i = 2
+    for side, jx in (("l", cx - 0.62), ("r", cx + 0.62)):
+        block(f"shop_hearth_jamb_{side}", (0.22, 0.96, 0.42), (jx, 0.60, mid_z), joint, 1.2)
+        courses = 5
+        gap = 0.016
+        course_h = (1.00 - gap * (courses - 1)) / courses
+        for course in range(courses):
+            y = 0.10 + course * (course_h + gap) + course_h / 2.0
+            if course % 2 == 0:
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}",
+                    (0.28, course_h, 0.48),
+                    (jx, y, mid_z),
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
+                )
+                face_i += 1
+            else:
+                split = 0.016
+                half = (0.28 - split) / 2.0
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}_a",
+                    (half, course_h, 0.48),
+                    (jx - (half + split) / 2.0, y, mid_z),
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
+                )
+                face_i += 1
+                block(
+                    f"shop_hearth_jamb_{side}_c{course}_b",
+                    (half, course_h, 0.48),
+                    (jx + (half + split) / 2.0, y, mid_z),
+                    cut_stone,
+                    1.0,
+                    cut_face(face_i),
+                )
+                face_i += 1
+        # The course gap shows the lit stone edge. A dark strip on the front face reads as the joint.
+        stone_front = mid_z + 0.245
+        for course in range(courses - 1):
+            gap_y = 0.10 + (course + 1) * course_h + course * gap + gap / 2.0
+            block(
+                f"shop_hearth_jamb_{side}_joint_{course}",
+                (0.29, gap, 0.02),
+                (jx, gap_y, stone_front),
+                joint_face,
+                1.0,
+            )
+        for course in range(1, courses, 2):
+            split_y = 0.10 + course * (course_h + gap) + course_h / 2.0
+            block(
+                f"shop_hearth_jamb_{side}_split_{course}",
+                (0.016, course_h, 0.02),
+                (jx, split_y, stone_front),
+                joint_face,
+                1.0,
+            )
+    # The right firebox cheek top catches the key light and clips to a white strip
+    # where the pier meets the brick. The cap covers only that top face. Two tan
+    # stones and a dark joint read as the coursed pier top. The jamb stone clips
+    # this upward face to white, so the cap uses a darker factor and stronger grain.
+    cap_diff = grain_sandstone_diff(
+        TEX / "sandstone_blocks_08" / "diff.jpg",
+        Path("/tmp/hearth_cap_grain.jpg"),
+        contrast=5.2,
+    )
+    pier_cap = scene.material_pbr(
+        "hearth_pier_cap",
+        (0.240, 0.208, 0.164),
+        texture=scene.texture(cap_diff),
+        normal=ashlar_maps[1],
+        roughness=1,
+        double_sided=True,
+    )
+    # Full-strength stone normals clip this upward face to white.
+    scene.materials[pier_cap]["normalTexture"]["scale"] = 0.35
+    # Brick covers the rear of this top. A joint at mid depth sits on that
+    # hidden edge, so the joint crosses the visible half of the cap.
+    cap_gap = 0.036
+    cap_back = mid_z - 0.184
+    cap_front = mid_z + 0.184
+    joint_z = mid_z + 0.062
+    back_len = joint_z - cap_gap / 2.0 - cap_back
+    front_len = cap_front - (joint_z + cap_gap / 2.0)
+    for name, length, z, face in (
+        ("shop_hearth_jamb_r_top_cap_0", back_len, cap_back + back_len / 2.0, 0),
+        ("shop_hearth_jamb_r_top_cap_1", front_len, cap_front - front_len / 2.0, 1),
+    ):
+        block(
+            name,
+            (0.048, 0.014, length),
+            (cx + 0.46, 1.018, z),
+            pier_cap,
+            1.0,
+            cut_face(face),
+        )
+    block(
+        "shop_hearth_jamb_r_top_cap_joint",
+        (0.050, 0.016, cap_gap),
+        (cx + 0.46, 1.019, joint_z),
+        joint_face,
+        1.0,
+    )
+    slab_front = back + 0.31 + 0.295
+    slab_gap = 0.014
+    slab_count = 6
+    slab_span = 1.62
+    slab_stone = (slab_span - slab_gap * (slab_count - 1)) / slab_count
+    slab_start = cx - slab_span / 2.0
+    for i in range(slab_count - 1):
+        joint_x = slab_start + (i + 1) * slab_stone + i * slab_gap + slab_gap / 2.0
+        block(
+            f"shop_hearth_slab_joint_{i}",
+            (slab_gap, 0.11, 0.02),
+            (joint_x, 0.05, slab_front),
+            joint_face,
+            1.0,
+        )
+        # The hearth camera looks down on the slab, so the joint has to read on the top face.
+        block(
+            f"shop_hearth_slab_joint_top_{i}",
+            (slab_gap, 0.012, 0.56),
+            (joint_x, 0.104, back + 0.31),
+            joint_face,
+            1.0,
+        )
+    lintel_gap = 0.014
+    lintel_count = 3
+    lintel_span = 0.98
+    lintel_stone = (lintel_span - lintel_gap * (lintel_count - 1)) / lintel_count
+    lintel_start = cx - lintel_span / 2.0
+    lintel_front = mid_z - 0.01 + 0.225
+    for i in range(lintel_count - 1):
+        joint_x = lintel_start + (i + 1) * lintel_stone + i * lintel_gap + lintel_gap / 2.0
+        block(
+            f"shop_hearth_lintel_joint_{i}",
+            (lintel_gap, 0.16, 0.02),
+            (joint_x, 1.18, lintel_front),
+            joint_face,
+            1.0,
+        )
+    block("shop_hearth_lintel", (0.92, 0.12, 0.38), (cx, 1.18, mid_z - 0.01), joint, 1.2)
+    stones_along(
+        "shop_hearth_lintel_stone",
+        3,
+        0.98,
+        0.014,
+        cx,
+        1.18,
+        mid_z - 0.01,
+        0.16,
+        0.44,
+        1.0,
+        cut_stone,
+        4,
+    )
+    block("shop_hearth_mantel", (1.64, 0.08, 0.50), (cx, 1.32, mid_z + 0.02), joint, 1.2)
+    stones_along("shop_hearth_mantel_stone", 6, 1.70, 0.012, cx, 1.32, mid_z + 0.02, 0.12, 0.56, 0.34)
+    block("shop_hearth_breast", (1.36, 0.30, 0.16), (cx, 1.55, back + 0.12), joint, 1.2)
+    breast_gap = 0.012
+    breast_h = (0.34 - breast_gap) / 2.0
+    for course, y in enumerate((1.38 + breast_h / 2.0, 1.72 - breast_h / 2.0)):
+        stones_along(f"shop_hearth_breast_c{course}", 4, 1.42, breast_gap, cx, y, back + 0.12, breast_h, 0.22, 0.32)
+    # Brick firebox so the opening reads as a hearth.
+    block("shop_hearth_back", (0.92, 0.86, 0.04), (cx, 0.58, back + 0.04), brick, 0.7)
+    block("shop_hearth_side_l", (0.04, 0.86, 0.36), (cx - 0.46, 0.58, mid_z), brick, 0.7)
+    block("shop_hearth_side_r", (0.04, 0.86, 0.36), (cx + 0.46, 0.58, mid_z), brick, 0.7)
+    block("shop_hearth_floor", (0.92, 0.04, 0.36), (cx, 0.13, mid_z), bed, 0.38)
+    block("shop_hearth_lintel_soot", (0.88, 0.04, 0.03), (cx, 1.06, back + 0.07), soot, 1.2)
+    # The coal slab is the pale panel left of the logs. Dress that bed as soot brick.
+    block("shop_hearth_ash", (0.90, 0.025, 0.34), (cx, 0.158, mid_z), bed, 0.38)
+    block("shop_hearth_coals", (0.70, 0.03, 0.24), (cx, 0.17, mid_z), bed, 0.38)
+    block("shop_hearth_grate", (0.78, 0.016, 0.30), (cx, 0.145, mid_z + 0.02), metal, 1.2)
+    for side, dx in (("l", -0.34), ("r", 0.34)):
+        block(f"shop_hearth_andiron_{side}", (0.03, 0.26, 0.03), (cx + dx, 0.28, front - 0.06), metal, 1.2)
+        block(f"shop_hearth_finial_{side}", (0.05, 0.03, 0.05), (cx + dx, 0.42, front - 0.06), metal, 1.2)
+    for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
+        block(f"shop_hearth_bar_{i}", (0.014, 0.10, 0.014), (cx + dx, 0.20, front - 0.05), metal, 1.2)
+    # The firebox floor front reads as a dark brick panel. An iron face and bars
+    # sit in front of that brick so the grate reads as iron. Posts and finials stay.
+    grate_iron = scene.material_pbr(
+        "hearth_grate_iron",
+        (0.07, 0.07, 0.075),
+        metallic=0.82,
+        roughness=0.42,
+        double_sided=True,
+    )
+    grate_bar = scene.material_pbr(
+        "hearth_grate_bar",
+        (0.26, 0.26, 0.28),
+        metallic=0.86,
+        roughness=0.28,
+        double_sided=True,
+    )
+    # Behind the cut log ends and the iron posts, and far enough in front of the
+    # floor brick that the openings read as iron instead of the brick behind them.
+    grate_z = front - 0.055
+    grate_y = 0.222
+    grate_h = 0.164
+    block("shop_hearth_grate_face", (0.80, grate_h, 0.008), (cx, grate_y, grate_z), grate_iron, 0.4)
+    block("shop_hearth_grate_rail_b", (0.82, 0.014, 0.010), (cx, grate_y - grate_h / 2.0 + 0.008, grate_z + 0.006), grate_bar, 0.3)
+    block("shop_hearth_grate_rail_t", (0.82, 0.014, 0.010), (cx, grate_y + grate_h / 2.0 - 0.008, grate_z + 0.006), grate_bar, 0.3)
+    block("shop_hearth_grate_rail_m", (0.82, 0.010, 0.010), (cx, grate_y, grate_z + 0.006), grate_bar, 0.3)
+    for i in range(15):
+        bar_x = cx - 0.37 + i * 0.0528
+        block(f"shop_hearth_grate_bar_{i}", (0.014, grate_h - 0.010, 0.008), (bar_x, grate_y, grate_z + 0.007), grate_bar, 0.3)
+    # The older grate bars sit in front of the iron face and read as brown strips.
+    for i, dx in enumerate((-0.16, -0.05, 0.05, 0.16)):
+        block(f"shop_hearth_grate_cover_{i}", (0.018, grate_h - 0.012, 0.004), (cx + dx, grate_y, front - 0.041), grate_bar, 0.3)
+
+    # Separate round logs, crossed in the firebox, with the cut ends toward the shop.
+    logs = (
+        ("shop_hearth_log_0", 0.070, 0.68, (cx - 0.01, 0.25, mid_z - 0.03), 94.0, 90.0),
+        ("shop_hearth_log_1", 0.062, 0.40, (cx - 0.10, 0.37, mid_z + 0.01), 6.0, 88.0),
+        ("shop_hearth_log_2", 0.058, 0.38, (cx + 0.11, 0.36, mid_z + 0.00), -12.0, 86.0),
+        ("shop_hearth_log_3", 0.054, 0.56, (cx + 0.01, 0.47, mid_z - 0.02), 62.0, 82.0),
+    )
+    for name, radius, length, position, yaw, pitch in logs:
+        add_round_log(scene, name, radius, length, position, bark, wood, extras, yaw, pitch)
+
+    # Kenney flame sprites rise through the logs. Crossed cards keep a tongue from every side.
+    fires = (
+        ("shop_hearth_fire_0", "flame_05", 0.50, (cx - 0.01, 0.27, mid_z + 0.01), 6.0),
+        ("shop_hearth_fire_1", "flame_05", 0.50, (cx - 0.01, 0.27, mid_z + 0.01), 96.0),
+        ("shop_hearth_fire_2", "flame_06", 0.42, (cx - 0.16, 0.26, mid_z + 0.03), -18.0),
+        ("shop_hearth_fire_3", "flame_06", 0.42, (cx - 0.16, 0.26, mid_z + 0.03), 72.0),
+        ("shop_hearth_fire_4", "flame_05", 0.38, (cx + 0.15, 0.26, mid_z + 0.02), 22.0),
+        ("shop_hearth_fire_5", "flame_05", 0.38, (cx + 0.15, 0.26, mid_z + 0.02), 112.0),
+        ("shop_hearth_fire_6", "flame_06", 0.32, (cx + 0.04, 0.28, mid_z - 0.02), -8.0),
+        ("shop_hearth_fire_7", "flame_06", 0.32, (cx + 0.04, 0.28, mid_z - 0.02), 82.0),
+    )
+    for name, flame_name, height, position, yaw in fires:
+        width = height * fire_aspects[flame_name]
+        add_fire_card(scene, name, width, height, position, fire_mats[flame_name], extras, yaw)
+
+
+def add_whitechapel_hearth_floor(scene: Scene, mats: dict) -> None:
+    """Lay shop floorboards only on the patch in front of the Whitechapel hearth.
+
+    That patch is the same wood-floor mesh as the rest of the shop, but in the hearth
+    view the grain washes out and the boards read as one gray-brown slab.
+    """
+    extras = {"part": "floor", "dressed_trim": True, "whitechapel_hearth_floor": True}
+    wood = mats["wood_floor"]
+    gap = scene.material_pbr("hearth_floor_gap", (0.09, 0.07, 0.045), roughness=0.96, double_sided=True)
+    x0, x1 = -3.05, -0.92
+    z0, z1 = -1.875, -1.02
+    span_x = x1 - x0
+    span_z = z1 - z0
+    cx = (x0 + x1) / 2.0
+    cz = (z0 + z1) / 2.0
+
+    def board(name, size, position):
+        arrays = box_arrays(*size, tile=0.55)
+        positions, normals = transform(arrays[0], arrays[1], position, 0.0)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], wood, extras)
+
+    # Dark bed shows in the joints so each board reads on its own.
+    arrays = box_arrays(span_x, 0.006, span_z, tile=1.2)
+    positions, normals = transform(arrays[0], arrays[1], (cx, 0.003, cz), 0.0)
+    scene.add_mesh("shop_hearth_floor_bed", positions, normals, arrays[2], arrays[3], gap, extras)
+
+    courses = 6
+    gap_z = 0.010
+    board_z = (span_z - gap_z * (courses - 1)) / courses
+    gap_x = 0.008
+    for course in range(courses):
+        z = z0 + board_z / 2.0 + course * (board_z + gap_z)
+        # Stagger the end joints so the courses do not line up as one panel.
+        if course % 2 == 0:
+            cuts = (x0, x0 + span_x / 3.0, x0 + 2.0 * span_x / 3.0, x1)
+        else:
+            cuts = (x0, x0 + span_x / 3.0 - 0.16, x0 + 2.0 * span_x / 3.0 + 0.12, x1)
+        for i in range(3):
+            left = cuts[i] + (gap_x / 2.0 if i else 0.0)
+            right = cuts[i + 1] - (gap_x / 2.0 if i < 2 else 0.0)
+            board(
+                f"shop_hearth_floor_plank_{course}_{i}",
+                (right - left, 0.012, board_z),
+                ((left + right) / 2.0, 0.010, z),
+            )
+
+
+def add_whitechapel_hearth_right_wall(scene: Scene, mats: dict) -> None:
+    """Face only the shop wall to the right of the Whitechapel hearth with shop brick.
+
+    That south-wall face already uses the brick material, but in the hearth view it
+    washes out to pale brick. The left hearth wall and the rest of the shop read as red brick.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_hearth_right_wall": True}
+    # Same brick maps as the shop, darkened so this lit face matches the red hearth wall.
+    diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    # The hearth view lights this south face harder than the left hearth wall, so the brick
+    # is tinted down until it reads as the same red shop brick.
+    brick = scene.material_pbr(
+        "hearth_right_brick",
+        (0.30, 0.18, 0.15),
+        texture=diff,
+        normal=nor,
+        rough_tex=rough,
+        roughness=1,
+        double_sided=True,
+    )
+    # Tuck the facing behind the right jamb so the pale strip beside the stone is covered,
+    # then run it up the lit south-wall face that the hearth view still sees.
+    arrays = box_arrays(2.52, 2.74, 0.024, tile=1.6)
+    positions, normals = transform(arrays[0], arrays[1], (-0.36, 1.37, -2.496), 0.0)
+    scene.add_mesh(
+        "wall_backroom_south_hearth_right_brick",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+
+
+def add_whitechapel_hearth_back_wall(scene: Scene, mats: dict) -> None:
+    """Face only the chimney breast behind and above the Whitechapel hearth with shop brick.
+
+    That breast is the back wall of the hearth in the hearth view, and it still reads as
+    tan stone blocks. The left and right hearth walls now read as red shop brick.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_hearth_back_wall": True}
+    # Same brick maps and tint as the right hearth wall, so this front-lit face matches.
+    diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    brick = scene.material_pbr(
+        "hearth_back_brick",
+        (0.40, 0.24, 0.20),
+        texture=diff,
+        normal=nor,
+        rough_tex=rough,
+        roughness=1,
+        double_sided=True,
+    )
+    # Cover the breast face above the mantel. The stone surround stays in front of this panel.
+    arrays = box_arrays(1.44, 0.36, 0.016, tile=1.6)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.55, -2.248), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+    # The hearth camera sits just above the mantel, so the breast reads as a thin
+    # red strip and the stone face under it fills the view down to the opening.
+    # Face that front only. Jambs, the slab, and the lip over the firebox stay stone.
+    # This face is closer to the camera than the breast strip, so the brick is
+    # tiled tighter until the courses match the strip and the side walls.
+    arrays = box_arrays(1.70, 0.28, 0.012, tile=0.95)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.25, -1.928), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick_face",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+    # The mantel shelf shows as a pale line between the breast strip and this face.
+    arrays = box_arrays(1.70, 0.016, 0.34, tile=0.95)
+    positions, normals = transform(arrays[0], arrays[1], (-2.20, 1.388, -2.08), 0.0)
+    scene.add_mesh(
+        "wall_backroom_hearth_back_brick_shelf",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+
+
+def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
+    """Close the shop faces the blockout leaves open above the dado and beside the window.
+
+    The south wall stops at the brick dado, and the west wall is open around the window.
+    Those gaps show the black background, so the upper shop reads as an untextured panel.
+    Collision stays in the layout. These panels are visual only.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_closure": True}
+    street_extras = {"part": "mass", "dressed_trim": True, "whitechapel_closure": True}
+
+    def panel(name, size, position, material, tile, panel_extras=extras):
+        arrays = box_arrays(*size, tile=tile)
+        positions, normals = transform(arrays[0], arrays[1], position, 0)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, panel_extras)
+
+    # South dado tops out at y=1.045. Carry the same brick up to the ceiling.
+    panel("wall_backroom_south_upper", (6.40, 2.08, 0.18), (0.0, 2.085, -2.60), mats["brick"], 1.6)
+    # West dado tops out at y=1.145 and the head starts at y=2.40. Leave the window opening.
+    panel("wall_backroom_west_window_south", (0.18, 1.30, 1.30), (-3.20, 1.77, -1.95), mats["plaster"], 0.7)
+    # The west return left of the hearth reads as a plain beige panel. Face only that corner with shop brick.
+    panel("wall_backroom_west_hearth_brick", (0.024, 2.42, 1.28), (-3.098, 1.21, -1.94), mats["brick"], 1.6)
+    panel("wall_backroom_west_window_north", (0.18, 1.30, 2.50), (-3.20, 1.77, 1.35), mats["plaster"], 0.7)
+    panel("wall_backroom_west_window_sill", (0.18, 0.12, 1.40), (-3.20, 1.175, -0.60), mats["plaster"], 0.7)
+    panel("wall_backroom_west_window_header", (0.18, 0.08, 1.40), (-3.20, 2.38, -0.60), mats["plaster"], 0.7)
+    # The alley mouth looks through to the far side of the street. The street fronts are closer
+    # and 6.5 m tall, so a matching far wall still leaves a black band of background above it.
+    # Raise that wall, and close the street sides, so the alley end reads as brick.
+    panel("street_back_wall", (14.0, 13.0, 0.28), (0.0, 6.5, 24.86), mats["brick"], 1.6, street_extras)
+    panel("street_side_west", (0.28, 13.0, 6.40), (-7.00, 6.5, 21.86), mats["brick"], 1.6, street_extras)
+    panel("street_side_east", (0.28, 13.0, 6.40), (7.00, 6.5, 21.86), mats["brick"], 1.6, street_extras)
+    # Alley walls stop at 2.6 m, so the upper corners of the alley view were still background.
+    panel("wall_alley_west_upper", (0.22, 9.40, 16.00), (-1.70, 7.30, 10.70), mats["brick"], 1.6)
+    panel("wall_alley_east_upper", (0.22, 9.40, 16.00), (1.70, 7.30, 10.70), mats["brick"], 1.6)
+
+
+# Layout lights stay as point sources. The pale boxes that marked them read as cubes on the alley end.
+WHITECHAPEL_PALE_LIGHTS = {
+    "light_floor_alley",
+    "light_floor_alley_far",
+    "light_floor_street",
+    "light_floor_street_far",
+}
+
+
+def add_whitechapel_lantern(scene: Scene, mats: dict, name: str, wall_point, outward) -> None:
+    """Wall lantern: iron plate, bracket, cap, and a glowing lamp body."""
+    extras = {"part": "prop", "dressed_trim": True, "whitechapel_lantern": True}
+    wx, wy, wz = wall_point
+    ox, oy, oz = outward
+    iron = mats["metal"]
+    lamp = mats["lamp"]
+    brass = mats["brass"]
+
+    def box(part, size, offset):
+        add_box(
+            scene,
+            f"{name}_{part}",
+            size,
+            (wx + ox * offset[0] + oz * offset[2], wy + offset[1], wz + oz * offset[0] - ox * offset[2]),
+            0.0 if abs(ox) > 0.5 else 90.0,
+            lamp if part == "glass" else brass if part == "finial" else iron,
+            extras,
+        )
+
+    # Local offsets: x along the outward normal, z along the wall.
+    box("plate", (0.05, 0.36, 0.20), (0.03, 0.12, 0.0))
+    box("arm", (0.28, 0.045, 0.045), (0.18, 0.24, 0.0))
+    box("hook", (0.035, 0.12, 0.035), (0.32, 0.16, 0.0))
+    box("cap", (0.22, 0.05, 0.22), (0.32, 0.06, 0.0))
+    box("glass", (0.16, 0.24, 0.16), (0.32, -0.10, 0.0))
+    box("base", (0.20, 0.045, 0.20), (0.32, -0.24, 0.0))
+    box("finial", (0.05, 0.06, 0.05), (0.32, 0.11, 0.0))
+    for i, (sx, sz) in enumerate(((-0.07, -0.07), (-0.07, 0.07), (0.07, -0.07), (0.07, 0.07))):
+        box(f"bar_{i}", (0.022, 0.24, 0.022), (0.32 + sx, -0.10, sz))
+
+
+def add_whitechapel_lanterns(scene: Scene, mats: dict) -> None:
+    # Inner faces of the alley walls, and the street end wall, so the fixtures sit on brick.
+    add_whitechapel_lantern(scene, mats, "alley_lantern_near", (-1.59, 2.28, 10.50), (1.0, 0.0, 0.0))
+    add_whitechapel_lantern(scene, mats, "alley_lantern_far", (1.59, 2.28, 15.09), (-1.0, 0.0, 0.0))
+    extras = {"part": "prop", "dressed_trim": True, "whitechapel_lantern": True}
+    add_box(scene, "alley_lamp_post_cap", (0.24, 0.05, 0.24), (-1.35, 2.46, 8.40), 0.0, mats["metal"], extras)
+    add_box(scene, "alley_lamp_post_glass", (0.16, 0.26, 0.16), (-1.35, 2.30, 8.40), 0.0, mats["lamp"], extras)
+    add_box(scene, "alley_lamp_post_base", (0.22, 0.04, 0.22), (-1.35, 2.15, 8.40), 0.0, mats["metal"], extras)
+    add_box(scene, "alley_lamp_post_finial", (0.05, 0.07, 0.05), (-1.35, 2.52, 8.40), 0.0, mats["brass"], extras)
+    add_whitechapel_lantern(scene, mats, "street_lantern_mid", (0.0, 2.42, 24.72), (0.0, 0.0, -1.0))
+    add_whitechapel_lantern(scene, mats, "street_lantern_east", (3.92, 2.42, 24.72), (0.0, 0.0, -1.0))
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
@@ -1348,6 +2169,22 @@ def dress(slug: str) -> None:
         if module["id"] in hidden:
             continue
         if module.get("part") == "step" and str(module["id"]).startswith("stair"):
+            continue
+        if slug == "whitechapel_apothecary" and module["id"] in WHITECHAPEL_PALE_LIGHTS:
+            extras = {
+                "module_id": module["id"],
+                "editable": True,
+                "role": module.get("role", "blockout"),
+                "part": module.get("part"),
+            }
+            light = module.get("light")
+            if light:
+                extras["kind"] = "light"
+                extras["light_kind"] = light.get("kind", "ceiling")
+                extras["intensity"] = light.get("intensity", 1.6)
+                extras["distance"] = light.get("distance", 8.0)
+                extras["color"] = [1.0, 0.84, 0.48]
+            scene.add_empty(module["id"], module["position"], extras)
             continue
         kind = module.get("kind", "box")
         size = module.get("size", [1, 1, 1])
@@ -1380,7 +2217,12 @@ def dress(slug: str) -> None:
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
-        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
+        add_whitechapel_wall_closures(scene, mats)
+        add_whitechapel_lanterns(scene, mats)
+        add_whitechapel_hearth(scene, mats)
+        add_whitechapel_hearth_floor(scene, mats)
+        add_whitechapel_hearth_right_wall(scene, mats)
+        add_whitechapel_hearth_back_wall(scene, mats)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
