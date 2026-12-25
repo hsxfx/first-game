@@ -87,6 +87,7 @@ HIDE = {
         "yard_gate_pier_l",
         "yard_gate_pier_r",
         "yard_gate_lintel",
+        "light_floor_yard",
     },
 }
 
@@ -1136,14 +1137,42 @@ def add_yard_masonry(scene: Scene, modules: list[dict], mats: dict) -> None:
     lintel = by_id["yard_gate_lintel"]
     lx, ly, lz = lintel["position"]
     sx, sy, sz = lintel["size"]
-    add_box(scene, "yard_gate_lintel_mass", (sx, sy, sz), (lx, ly, lz), 0, ashlar, extras)
-    block_w = 0.48
-    count = int(sx / block_w)
-    start = lx - (count * block_w) / 2.0 + block_w / 2.0
-    for i in range(count):
-        add_box(scene, f"yard_gate_lintel_block_{i}", (block_w - 0.03, sy - 0.04, sz + 0.04), (start + i * block_w, ly, lz), 0, stone if i % 2 else ashlar, extras)
-    add_box(scene, "yard_gate_cornice", (sx + 0.24, 0.12, sz + 0.16), (lx, ly + sy / 2.0 + 0.08, lz), 0, ashlar, extras)
-    add_box(scene, "yard_gate_hood", (sx + 0.08, 0.06, sz + 0.08), (lx, ly - sy / 2.0 - 0.02, lz), 0, stone, extras)
+    # Coursed stone, same dark bond as the gate piers, instead of a tan slab.
+    add_box(scene, "yard_gate_lintel_mass", (sx, sy, sz), (lx, ly, lz), 0, mortar, extras)
+    course_h = 0.15
+    rows = max(1, int(round(sy / course_h)))
+    course_h = sy / rows
+    for row in range(rows):
+        cy = ly - sy / 2.0 + course_h * (row + 0.5)
+        block_w = 0.42
+        shift = 0.0 if row % 2 == 0 else block_w * 0.5
+        cursor = -sx / 2.0 - shift
+        index = 0
+        while cursor < sx / 2.0 - 0.02:
+            a0 = max(-sx / 2.0, cursor)
+            a1 = min(sx / 2.0, cursor + block_w)
+            cursor += block_w
+            span = a1 - a0 - 0.025
+            if span < 0.06:
+                continue
+            add_box(
+                scene,
+                f"yard_gate_lintel_block_{row}_{index}",
+                (span, course_h - 0.02, sz + 0.05),
+                (lx + (a0 + a1) / 2.0, cy, lz),
+                0,
+                stone,
+                extras,
+            )
+            index += 1
+    add_box(scene, "yard_gate_cornice", (sx + 0.18, 0.10, sz + 0.12), (lx, ly + sy / 2.0 + 0.06, lz), 0, stone, extras)
+    add_box(scene, "yard_gate_hood", (sx + 0.06, 0.05, sz + 0.06), (lx, ly - sy / 2.0 - 0.02, lz), 0, stone, extras)
+    # Yard lamp moved off the back-door centerline so it no longer hangs in front of Clara.
+    # Left of the opening, clear of the open leaf on the right.
+    lamp_x, lamp_z = -0.78, -7.18
+    add_box(scene, "yard_door_lamp_bracket", (0.05, 0.05, 0.24), (lamp_x, 2.32, lamp_z + 0.06), 0, mats["metal"], extras)
+    add_box(scene, "yard_door_lamp_backplate", (0.14, 0.18, 0.03), (lamp_x, 2.30, -7.38), 0, mats["metal"], extras)
+    append_gltf(scene, MODELS / "vintage_oil_lamp", "yard_door_lamp", (lamp_x, 1.78, lamp_z), 0, (0.72, 0.72, 0.72))
     for wall_id in DADO_WALLS:
         wall = by_id[wall_id]
         sx, sy, sz = wall["size"]
