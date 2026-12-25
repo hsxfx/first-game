@@ -58,7 +58,7 @@ Poly Haven files are CC0 1.0 (`assets/licenses/polyhaven-CC0.txt`). Each row lis
 | Asset | Author | Used for |
 | --- | --- | --- |
 | [Red Brick 03](https://polyhaven.com/a/red_brick_03) | Rob Tuytel | Brick walls |
-| [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls |
+| [Plastered Wall 02](https://polyhaven.com/a/plastered_wall_02) | Charlotte Baglioni | Plaster walls. The 221B parlor walls use a seam-softened sample of the same maps. |
 | [Oak Wood Planks](https://polyhaven.com/a/oak_wood_planks) | Dimitrios Savva | Wood trim, doors, frames, the 221B tea table, and the 221B wall table |
 | [Dark Wooden Planks](https://polyhaven.com/a/dark_wooden_planks) | Amal Kumar | Wood floors |
 | [Cobblestone Floor 04](https://polyhaven.com/a/cobblestone_floor_04) | Rob Tuytel | Stone floors and street |

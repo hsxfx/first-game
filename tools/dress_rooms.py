@@ -11,7 +11,9 @@ import json
 import math
 import os
 import struct
+import subprocess
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -248,16 +250,20 @@ class Scene:
         if key in self.texture_index:
             return self.texture_index[key]
         data = path.read_bytes()
-        digest = data
-        if digest in self.image_index:
-            self.texture_index[key] = self.image_index[digest]
+        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
+        return self.texture_bytes(key, path.stem, data, mime)
+
+    def texture_bytes(self, key: str, name: str, data: bytes, mime: str) -> int:
+        if key in self.texture_index:
+            return self.texture_index[key]
+        if data in self.image_index:
+            self.texture_index[key] = self.image_index[data]
             return self.texture_index[key]
         view = self.add_bytes(data)
-        mime = "image/png" if path.suffix.lower() == ".png" else "image/jpeg"
-        self.images.append({"mimeType": mime, "bufferView": view, "name": path.stem})
+        self.images.append({"mimeType": mime, "bufferView": view, "name": name})
         self.textures.append({"sampler": 0, "source": len(self.images) - 1})
         self.texture_index[key] = len(self.textures) - 1
-        self.image_index[digest] = self.texture_index[key]
+        self.image_index[data] = self.texture_index[key]
         return self.texture_index[key]
 
     def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
@@ -1389,6 +1395,129 @@ def place_books(scene: Scene, item: dict) -> None:
         cursor += 0.036 * scale + gap
 
 
+PARLOR_WALLS = {
+    "wall_parlor_west",
+    "wall_parlor_east",
+    "wall_parlor_back",
+    "wall_parlor_front_l",
+    "wall_parlor_front_r",
+}
+PARLOR_PLASTER_TILE = 2.4
+
+
+def decode_rgb(path: Path) -> tuple[bytes, int, int]:
+    probe = subprocess.check_output(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        text=True,
+    ).strip()
+    width, height = (int(part) for part in probe.split(","))
+    raw = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-i", str(path), "-f", "rawvideo", "-pix_fmt", "rgb24", "pipe:1"]
+    )
+    if len(raw) != width * height * 3:
+        raise RuntimeError(f"could not decode {path}")
+    return raw, width, height
+
+
+def png_rgb(rgb: bytes, width: int, height: int) -> bytes:
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack(">I", len(data)) + tag + data + struct.pack(">I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    rows = b"".join(b"\x00" + rgb[y * width * 3 : (y + 1) * width * 3] for y in range(height))
+    ihdr = struct.pack(">IIBBBBB", width, height, 8, 2, 0, 0, 0)
+    return b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", zlib.compress(rows, 9)) + chunk(b"IEND", b"")
+
+
+def seam_columns(normal: bytes, width: int, height: int) -> list[bool]:
+    """Mark the panel joints in Plastered Wall 02. Those grooves read as hard seams."""
+    scores = []
+    step = 2
+    samples = len(range(0, height, step))
+    for x in range(width):
+        total = 0
+        for y in range(0, height, step):
+            total += abs(normal[(y * width + x) * 3] - 128)
+        scores.append(total / samples)
+    mean = sum(scores) / width
+    marked = [score > max(22.0, mean * 2.2) for score in scores]
+    cleaned = marked[:]
+    radius = 7
+    for x, flag in enumerate(marked):
+        if not flag:
+            continue
+        for col in range(max(0, x - radius), min(width, x + radius + 1)):
+            cleaned[col] = True
+    return cleaned
+
+
+def soften_seams(rgb: bytes, width: int, height: int, marked: list[bool]) -> bytes:
+    src = rgb
+    out = bytearray(rgb)
+    for y in range(height):
+        for x in range(width):
+            if not marked[x]:
+                continue
+            left = x
+            while left > 0 and marked[left]:
+                left -= 1
+            right = x
+            while right < width - 1 and marked[right]:
+                right += 1
+            if marked[left]:
+                left = right
+            if marked[right]:
+                right = left
+            span = max(1, right - left)
+            t = (x - left) / span
+            dst = (y * width + x) * 3
+            src_l = (y * width + left) * 3
+            src_r = (y * width + right) * 3
+            for k in range(3):
+                out[dst + k] = int(src[src_l + k] * (1 - t) + src[src_r + k] * t)
+    return bytes(out)
+
+
+def parlor_plaster_material(scene: Scene) -> int:
+    """Plastered Wall 02 with its panel joints softened, for the 221B parlor walls."""
+    folder = TEX / "plastered_wall_02"
+    diffuse, width, height = decode_rgb(folder / "diff.jpg")
+    normal, nor_w, nor_h = decode_rgb(folder / "nor.jpg")
+    if (nor_w, nor_h) != (width, height):
+        raise RuntimeError("plaster maps differ in size")
+    marked = seam_columns(normal, width, height)
+    diffuse = soften_seams(diffuse, width, height, marked)
+    normal = soften_seams(normal, width, height, marked)
+    diff_tex = scene.texture_bytes("parlor_plaster_diff", "parlor_plaster_diff", png_rgb(diffuse, width, height), "image/png")
+    nor_tex = scene.texture_bytes("parlor_plaster_nor", "parlor_plaster_nor", png_rgb(normal, width, height), "image/png")
+    return scene.material_pbr(
+        "parlor_plaster",
+        (0.92, 0.86, 0.76),
+        texture=diff_tex,
+        normal=nor_tex,
+        roughness=0.92,
+        double_sided=True,
+    )
+
+
+def world_wall_uvs(positions, normals, tile: float, origin) -> list[float]:
+    """Map a wall from world position so neighboring plaster pieces share one grain."""
+    ox, oy, oz = origin
+    uvs = []
+    for i in range(0, len(positions), 3):
+        x = positions[i] + ox
+        y = positions[i + 1] + oy
+        z = positions[i + 2] + oz
+        nx, ny, nz = normals[i], normals[i + 1], normals[i + 2]
+        if abs(nx) >= abs(ny) and abs(nx) >= abs(nz):
+            u, v = z / tile, y / tile
+        elif abs(nz) >= abs(ny):
+            u, v = x / tile, y / tile
+        else:
+            u, v = x / tile, z / tile
+        uvs.extend((u, v))
+    return uvs
+
+
 BAKER_LAMP_CUBES = {
     "light_ceiling_parlor",
     "light_floor_street",
@@ -1398,13 +1527,13 @@ BAKER_LAMP_CUBES = {
 }
 
 
-def add_baker_piece(scene: Scene, name: str, kind: str, size, pos, yaw: float, material: int, extras=None) -> None:
+def add_baker_piece(scene: Scene, name: str, kind: str, size, pos, yaw: float, material: int, extras=None, tile=0.35, uvs=None) -> None:
     if kind == "cylinder":
         arrays = cylinder_arrays(size[0], size[1], segments=16)
     else:
-        arrays = box_arrays(*size, tile=0.35)
+        arrays = box_arrays(*size, tile=tile)
     positions, normals = transform(arrays[0], arrays[1], pos, yaw)
-    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+    scene.add_mesh(name, positions, normals, uvs if uvs is not None else arrays[2], arrays[3], material, extras)
 
 
 def baker_light_extras(module_id: str, kind: str, intensity: float, distance: float) -> dict:
@@ -1480,15 +1609,20 @@ def add_baker_lamps(scene: Scene, mats: dict) -> None:
         double_sided=True,
     )
     # The layout back wall stops at the dado, so the plaster above it is open to the dark background.
+    upper_size = (7.2, 2.16, 0.16)
+    upper_pos = (0.0, 5.02, -10.3)
+    upper_arrays = box_arrays(*upper_size, tile=PARLOR_PLASTER_TILE)
     add_baker_piece(
         scene,
         "wall_parlor_back_upper",
         "box",
-        (7.2, 2.16, 0.16),
-        (0.0, 5.02, -10.3),
+        upper_size,
+        upper_pos,
         0,
-        mats["plaster"],
+        mats["parlor_plaster"],
         {"part": "wall", "dressed_trim": True, "module_id": "wall_parlor_back"},
+        tile=PARLOR_PLASTER_TILE,
+        uvs=world_wall_uvs(upper_arrays[0], upper_arrays[1], PARLOR_PLASTER_TILE, upper_pos),
     )
     # Doorway lanterns sit on the facade, clear of the open leaf and the steps.
     add_wall_lantern(
@@ -1595,6 +1729,8 @@ def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
     mats = build_materials(scene)
+    if slug == "baker_street_221b":
+        mats["parlor_plaster"] = parlor_plaster_material(scene)
     hidden = HIDE[slug]
     for module in layout["modules"]:
         if module["id"] in hidden:
@@ -1609,10 +1745,23 @@ def dress(slug: str) -> None:
             arrays = cylinder_arrays(module.get("radius", size[0] / 2), module.get("height", size[1]))
         else:
             key_now = material_key(module)
-            tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
+            parlor_wall = slug == "baker_street_221b" and module["id"] in PARLOR_WALLS
+            if parlor_wall:
+                tile = PARLOR_PLASTER_TILE
+            else:
+                tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
             arrays = box_arrays(*size, tile=tile)
+            if parlor_wall:
+                arrays = (
+                    arrays[0],
+                    arrays[1],
+                    world_wall_uvs(arrays[0], arrays[1], PARLOR_PLASTER_TILE, module["position"]),
+                    arrays[3],
+                )
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
+        if slug == "baker_street_221b" and module["id"] in PARLOR_WALLS:
+            key = "parlor_plaster"
         extras = {
             "module_id": module["id"],
             "editable": True,
