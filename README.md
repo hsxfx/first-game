@@ -85,6 +85,8 @@ Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_ni
 
 V03–V05 scenes reuse a V01 map when the script names the same place under another id. 221B living-room ids reuse `baker_street_221b`. Harold's pharmacy back room and compounding room reuse `whitechapel_apothecary`. The pharmacy cellar is a separate map. Lestrade study ids reuse `lestrade_study`; the night parlor beat uses `lestrade_parlor`. Mayfair salon inner-room ids reuse `moriarty_salon_inner`. Diogenes annex, side, and outer-room ids reuse `diogenes_annex_parlor`. The night clinic reuses `southbank_clinic`. The opera dressing-room and prop-corridor id reuses `royal_opera_dressing_room`. The Basel and Dover night trains share `night_train_compartment`.
 
+Each new map also carries a few original props for that place, such as a Paddington destination board, a Baskerville gun rack, or a Reichenbach falls sheet. Spawn and stand ids stay the contract with the runtime.
+
 ## Rebuild
 
 ```sh

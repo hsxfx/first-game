@@ -456,6 +456,309 @@ REUSE_SPOTS = {
     },
 }
 
+def location_props(slug: str) -> list[dict]:
+    """Simple original props that make each new room read as its place."""
+    props = {
+        "paddington_station_platform": [
+            box("dest_board", [0.12, 1.15, 2.2], [-5.0, 1.9, 1.9], "paper", "prop"),
+            box("dest_post_l", [0.1, 1.3, 0.1], [-5.0, 0.95, 1.0], "iron", "prop"),
+            box("dest_post_r", [0.1, 1.3, 0.1], [-5.0, 0.95, 2.8], "iron", "prop"),
+            box("luggage_cart", [1.1, 0.7, 0.6], [4.6, 0.65, 1.6], "wood", "prop"),
+            box("platform_no", [0.5, 0.5, 0.08], [6.8, 1.6, 2.5], "lamp", "prop"),
+            cyl("milk_churn", 0.22, 0.7, [-6.4, 0.65, 1.2], "iron", "prop"),
+        ],
+        "paddington_freight_shed": [
+            box("coal_heap", [1.8, 0.7, 1.4], [-2.4, 0.35, 2.4], "slate", "prop"),
+            box("hand_truck", [0.7, 0.9, 0.5], [2.6, 0.45, 1.8], "iron", "prop"),
+            box("signal_lamp", [0.22, 0.4, 0.22], [3.2, 1.4, -2.8], "lamp", "prop"),
+            box("waybill_board", [1.2, 0.8, 0.08], [0.0, 1.7, -3.7], "paper", "prop"),
+        ],
+        "baskerville_hall_parlor": [
+            box("stone_mantel", [2.2, 0.25, 0.4], [0.0, 1.45, -2.7], "stone", "prop"),
+            box("gun_rack", [0.2, 1.4, 0.8], [-3.2, 1.3, -1.6], "wood_dark", "prop"),
+            box("portrait", [0.9, 1.2, 0.08], [2.8, 1.9, -2.85], "cloth", "prop"),
+            box("hound_block", [0.7, 0.55, 0.35], [2.4, 0.28, 1.8], "stone", "prop"),
+        ],
+        "baskerville_guest_room": [
+            box("washstand", [0.7, 0.8, 0.45], [2.1, 0.4, 1.5], "wood", "prop"),
+            box("travel_trunk", [0.9, 0.5, 0.55], [-2.0, 0.25, 1.5], "wood_dark", "prop"),
+            box("oil_lamp_guest", [0.16, 0.35, 0.16], [-1.2, 0.96, -1.3], "lamp", "prop"),
+            box("window_seat", [1.4, 0.4, 0.5], [0.2, 0.2, -2.0], "cloth", "prop"),
+        ],
+        "baskerville_backyard_gate": [
+            box("kennel", [1.3, 0.9, 1.1], [-3.2, 0.45, 2.2], "wood", "prop"),
+            box("water_butt", [0.7, 0.9, 0.7], [3.4, 0.45, 2.0], "wood_dark", "prop"),
+            cyl("hitch_post", 0.1, 1.2, [2.2, 0.6, -2.6], "wood_dark", "prop"),
+            box("drain_grate", [0.8, 0.06, 0.4], [0.4, 0.08, -2.4], "iron", "prop"),
+        ],
+        "baskerville_cellar": [
+            box("wine_rack", [1.6, 1.5, 0.35], [-2.2, 0.75, 1.6], "wood_dark", "prop"),
+            box("plant_pot_a", [0.4, 0.45, 0.4], [2.1, 0.22, 1.5], "brick", "prop"),
+            box("plant_pot_b", [0.35, 0.4, 0.35], [2.5, 0.2, 1.1], "brick", "prop"),
+            box("coal_scuttle", [0.4, 0.35, 0.3], [1.8, 0.18, -1.6], "iron", "prop"),
+        ],
+        "grimpen_mire_wall": [
+            box("warning_post", [0.16, 1.3, 0.16], [2.4, 0.65, 2.2], "wood_dark", "prop"),
+            box("broken_hurdle", [1.6, 0.7, 0.12], [-4.2, 0.4, 2.6], "wood", "prop"),
+            box("bog_marker", [0.3, 0.9, 0.3], [3.6, 0.45, -2.4], "stone", "prop"),
+        ],
+        "grimpen_mire_trail": [
+            box("fork_post", [0.14, 1.5, 0.14], [0.0, 0.75, 0.2], "wood_dark", "prop"),
+            box("fork_arm_l", [0.9, 0.12, 0.08], [-0.45, 1.35, 0.2], "wood", "prop"),
+            box("fork_arm_r", [0.9, 0.12, 0.08], [0.45, 1.2, 0.2], "wood", "prop"),
+            box("stepping_stone", [0.6, 0.12, 0.5], [1.8, 0.06, 2.4], "stone", "prop"),
+        ],
+        "grimpen_causeway": [
+            box("hunter_hide", [1.4, 1.1, 1.0], [-3.6, 0.55, 2.8], "wood_dark", "prop"),
+            box("causeway_gap", [1.2, 0.2, 0.8], [1.6, 0.05, -2.8], "wet", "floor"),
+            box("rifle_rest", [0.8, 0.5, 0.2], [-3.4, 0.7, 2.2], "wood", "prop"),
+        ],
+        "merripit_conservatory": [
+            box("seed_bench", [2.2, 0.7, 0.6], [-2.6, 0.35, 1.8], "wood", "prop"),
+            cyl("watering_can", 0.16, 0.4, [-1.4, 0.85, 1.8], "iron", "prop"),
+            box("orchid_pot", [0.45, 0.5, 0.45], [3.0, 0.25, 1.6], "brick", "prop"),
+            box("bog_mat", [1.6, 0.06, 1.2], [0.2, 0.04, 4.8], "wet", "prop"),
+        ],
+        "black_tor_hut": [
+            box("cold_hearth", [1.1, 0.7, 0.4], [0.0, 0.35, -2.6], "stone", "prop"),
+            box("stone_stack", [0.7, 0.6, 0.5], [-1.4, 0.3, -2.2], "stone", "prop"),
+            box("blanket_roll", [0.7, 0.25, 0.3], [1.3, 0.15, 0.6], "cloth", "prop"),
+        ],
+        "dartmoor_tin_mine": [
+            box("ore_cart", [1.2, 0.7, 0.8], [2.4, 0.4, 1.4], "iron", "prop"),
+            box("rail_stub_l", [0.08, 0.08, 2.4], [2.1, 0.08, 0.2], "iron", "prop"),
+            box("rail_stub_r", [0.08, 0.08, 2.4], [2.7, 0.08, 0.2], "iron", "prop"),
+            box("spoil_heap", [1.6, 0.5, 1.2], [-2.8, 0.25, 1.6], "stone", "prop"),
+        ],
+        "princetown_post": [
+            box("post_box", [0.45, 1.1, 0.4], [-3.4, 0.55, 2.8], "brick", "prop"),
+            box("mail_sack", [0.5, 0.45, 0.4], [2.2, 0.22, 3.2], "cloth", "prop"),
+            box("milestone", [0.35, 0.8, 0.25], [-1.8, 0.4, -2.6], "stone", "prop"),
+        ],
+        "anchor_bell_backroom": [
+            box("inn_board", [1.1, 0.6, 0.08], [2.2, 1.8, -2.25], "wood", "prop"),
+            box("tankard_table", [0.9, 0.7, 0.6], [1.6, 0.35, 1.4], "wood", "prop"),
+            box("door_bar", [1.2, 0.1, 0.1], [0.0, 1.2, 2.25], "iron", "prop"),
+            box("cot", [1.6, 0.4, 0.7], [-1.8, 0.2, 1.4], "cloth", "prop"),
+        ],
+        "mayfair_underground_salon": [
+            box("easel", [0.7, 1.5, 0.12], [-3.6, 0.85, -2.4], "wood", "prop"),
+            box("lot_card", [0.4, 0.5, 0.06], [-3.6, 1.3, -2.3], "paper", "prop"),
+            box("rope_post_l", [0.1, 0.9, 0.1], [-1.6, 0.45, -1.6], "lamp", "prop"),
+            box("rope_post_r", [0.1, 0.9, 0.1], [1.6, 0.45, -1.6], "lamp", "prop"),
+            box("velvet_rope", [3.2, 0.06, 0.06], [0.0, 0.8, -1.6], "cloth", "prop"),
+        ],
+        "mayfair_conservatory_tea": [
+            box("tea_service", [0.5, 0.12, 0.35], [1.4, 0.78, -0.4], "paper", "prop"),
+            box("fern_pot_l", [0.5, 0.7, 0.5], [-3.2, 0.35, -2.2], "brick", "prop"),
+            box("fern_pot_r", [0.5, 0.7, 0.5], [3.2, 0.35, -2.2], "brick", "prop"),
+            box("tea_chair", [0.5, 0.8, 0.5], [2.2, 0.4, 0.4], "cloth", "prop"),
+        ],
+        "mayfair_cellar_ledger": [
+            box("ledger_stack_a", [0.4, 0.25, 0.3], [-0.3, 0.9, -0.2], "paper", "prop"),
+            box("ledger_stack_b", [0.35, 0.18, 0.28], [0.2, 0.86, -0.15], "paper", "prop"),
+            box("iron_safe", [0.9, 1.2, 0.7], [2.2, 0.6, -1.8], "iron", "prop"),
+            box("cold_hearth_ledger", [1.2, 1.0, 0.35], [0.0, 0.5, -2.2], "brick_dark", "prop"),
+        ],
+        "southbank_barge_wharf": [
+            box("berth_board", [1.0, 0.45, 0.08], [-2.2, 1.3, 3.4], "paper", "prop"),
+            cyl("rope_coil", 0.28, 0.18, [2.2, 0.4, 1.6], "cloth", "prop"),
+            box("barge_hull", [3.2, 0.7, 1.4], [0.0, 0.1, -4.4], "wood_dark", "mass"),
+            box("cargo_bale", [0.8, 0.55, 0.6], [-3.4, 0.5, 0.6], "cloth", "prop"),
+        ],
+        "southwark_customs_pier": [
+            box("stamp_desk", [1.2, 0.8, 0.6], [-3.2, 0.4, 2.2], "wood", "prop"),
+            box("seal_press", [0.35, 0.45, 0.3], [-3.2, 1.0, 2.2], "iron", "prop"),
+            box("bonded_crate", [1.0, 0.9, 0.9], [3.4, 0.45, 2.0], "wood", "prop"),
+            box("customs_board", [1.4, 0.6, 0.08], [0.0, 2.0, -3.8], "paper", "prop"),
+        ],
+        "southbank_salt_warehouse": [
+            box("salt_sack_a", [0.7, 0.45, 0.45], [-3.4, 0.22, 2.2], "paper", "prop"),
+            box("salt_sack_b", [0.7, 0.45, 0.45], [-2.6, 0.22, 2.4], "paper", "prop"),
+            box("salt_bin", [1.4, 0.8, 0.8], [3.4, 0.4, 2.2], "wood", "prop"),
+            box("jetty_plank", [1.8, 0.1, 0.4], [4.2, 0.2, -1.6], "wood", "prop"),
+        ],
+        "southbank_print_warehouse": [
+            box("print_press", [1.1, 1.3, 0.8], [-1.8, 0.65, -1.6], "iron", "prop"),
+            cyl("ink_drum", 0.28, 0.7, [2.0, 0.35, -1.6], "iron", "prop"),
+            box("drying_rack", [1.6, 1.4, 0.12], [0.2, 1.0, 1.8], "wood", "prop"),
+            box("type_case", [0.8, 0.2, 0.5], [1.6, 0.9, 0.6], "wood_dark", "prop"),
+        ],
+        "thames_culvert_gate": [
+            cyl("sluice_wheel", 0.45, 0.12, [1.2, 1.5, -3.2], "iron", "prop"),
+            box("channel", [1.2, 0.08, 6.0], [0.0, 0.02, 0.4], "slate", "floor"),
+            box("gauge_board", [0.2, 1.2, 0.08], [-1.3, 0.8, -3.2], "paper", "prop"),
+        ],
+        "scotland_yard_archive": [
+            box("evidence_box_a", [0.5, 0.35, 0.4], [0.8, 0.95, 0.4], "paper", "prop"),
+            box("evidence_box_b", [0.45, 0.3, 0.35], [0.2, 0.92, 0.55], "paper", "prop"),
+            box("tag_board", [1.0, 0.7, 0.06], [3.2, 1.7, -2.8], "paper", "prop"),
+            box("sealed_crate", [0.8, 0.7, 0.6], [-3.0, 0.35, 2.0], "wood", "prop"),
+        ],
+        "scotland_yard_evidence_corridor": [
+            box("registry_counter", [1.4, 0.9, 0.5], [0.0, 0.45, -4.4], "wood", "prop"),
+            box("locker_bank", [0.4, 1.8, 1.6], [-1.3, 0.9, 2.4], "iron", "prop"),
+            box("number_plate", [0.4, 0.25, 0.06], [1.4, 1.8, -4.8], "paper", "prop"),
+        ],
+        "scotland_yard_east_wing": [
+            box("duty_board", [1.3, 0.9, 0.08], [-2.6, 1.8, -2.45], "paper", "prop"),
+            box("nameplate", [0.7, 0.18, 0.06], [0.2, 1.3, -1.2], "lamp", "prop"),
+            box("archive_sill", [1.2, 0.12, 0.3], [3.0, 1.0, -0.4], "wood", "prop"),
+            box("visitor_bench", [1.4, 0.45, 0.4], [-2.2, 0.22, 1.6], "wood", "prop"),
+        ],
+        "scotland_yard_clocktower_vault": [
+            box("clock_case", [0.8, 1.6, 0.4], [-1.8, 0.9, -1.8], "wood_dark", "prop"),
+            cyl("clock_face", 0.28, 0.08, [-1.8, 1.5, -1.55], "paper", "prop"),
+            box("detention_bench", [1.6, 0.45, 0.4], [1.4, 0.22, 1.4], "wood", "prop"),
+            box("check_desk", [1.1, 0.75, 0.6], [0.0, 0.38, -1.4], "wood", "prop"),
+        ],
+        "scotland_yard_record_annex": [
+            box("pigeonholes", [1.8, 1.6, 0.35], [-2.6, 1.0, -2.6], "wood", "prop"),
+            box("card_index", [0.7, 0.4, 0.45], [1.6, 0.98, -1.2], "wood_dark", "prop"),
+            box("bound_volume", [0.3, 0.12, 0.22], [0.4, 0.84, 0.4], "paper", "prop"),
+        ],
+        "covent_garden_box": [
+            box("opera_glass_table", [0.5, 0.55, 0.4], [0.0, 0.28, 0.8], "wood", "prop"),
+            box("programme_stand", [0.3, 0.7, 0.2], [1.5, 0.55, 0.9], "wood", "prop"),
+            box("gilt_trim", [3.4, 0.08, 0.08], [0.0, 1.3, -1.7], "lamp", "prop"),
+            box("box_curtain_r", [0.12, 2.2, 1.4], [1.9, 1.2, 0.4], "cloth", "prop"),
+        ],
+        "opera_cloakroom": [
+            box("coat_hooks", [1.6, 0.12, 0.12], [-1.3, 1.7, 2.4], "wood", "prop"),
+            box("costume_rack", [0.4, 1.6, 1.2], [3.4, 0.8, -2.2], "cloth", "prop"),
+            box("prop_trunk", [0.9, 0.55, 0.6], [2.6, 0.28, -0.4], "wood_dark", "prop"),
+            box("cloak_counter", [1.3, 0.9, 0.45], [0.0, 0.45, 3.6], "wood", "prop"),
+        ],
+        "briony_lodge_upstairs": [
+            box("dressing_mirror", [0.8, 1.4, 0.08], [-2.2, 1.3, -2.2], "glass", "prop"),
+            box("perfume_tray", [0.45, 0.08, 0.25], [-1.2, 0.82, -1.3], "lamp", "prop"),
+            box("vanity_stool", [0.4, 0.45, 0.4], [-2.0, 0.22, -1.4], "cloth", "prop"),
+            box("hat_box", [0.4, 0.3, 0.4], [2.0, 0.55, -0.6], "cloth", "prop"),
+        ],
+        "whitehall_cabinet": [
+            box("dispatch_box", [0.45, 0.25, 0.3], [0.2, 0.92, -1.2], "cloth", "prop"),
+            box("red_box", [0.4, 0.22, 0.28], [0.7, 0.9, -1.15], "brick", "prop"),
+            box("umbrella_stand", [0.3, 0.7, 0.3], [-2.6, 0.35, 1.8], "iron", "prop"),
+            box("archive_closet", [1.0, 2.0, 0.5], [2.6, 1.0, -2.1], "wood_dark", "prop"),
+        ],
+        "whitehall_teahouse": [
+            cyl("tea_urn", 0.18, 0.45, [1.8, 1.0, -1.3], "iron", "prop"),
+            box("folding_screen", [0.12, 1.6, 1.4], [-2.3, 0.8, 0.2], "cloth", "prop"),
+            box("tea_tray", [0.5, 0.08, 0.35], [-1.2, 0.82, -1.3], "paper", "prop"),
+        ],
+        "diogenes_inner_room": [
+            box("silence_board", [1.2, 0.6, 0.08], [0.0, 1.9, -2.85], "paper", "prop"),
+            box("leather_chair_l", [0.7, 0.85, 0.7], [-2.4, 0.42, 1.4], "cloth", "prop"),
+            box("leather_chair_r", [0.7, 0.85, 0.7], [2.4, 0.42, 1.4], "cloth", "prop"),
+            box("club_clock", [0.4, 0.4, 0.1], [2.8, 2.2, -2.8], "lamp", "prop"),
+        ],
+        "diogenes_back_corridor": [
+            box("warming_stove", [0.6, 1.1, 0.5], [3.4, 0.55, -2.2], "iron", "prop"),
+            box("coat_rail", [1.2, 0.1, 0.1], [-1.3, 1.7, 3.2], "wood", "prop"),
+            box("side_tea", [0.6, 0.7, 0.5], [3.0, 0.35, -1.4], "wood", "prop"),
+        ],
+        "diogenes_tea_gallery": [
+            cyl("gallery_urn", 0.2, 0.5, [0.8, 0.7, -3.6], "iron", "prop"),
+            box("gallery_rail", [0.08, 0.8, 4.0], [1.4, 0.6, 0.4], "wood", "prop"),
+            box("tea_tray_gallery", [0.5, 0.08, 0.35], [0.2, 0.5, -3.5], "paper", "prop"),
+            box("silence_plaque", [0.6, 0.35, 0.06], [0.0, 1.8, -4.9], "paper", "prop"),
+        ],
+        "dover_old_customs_shed": [
+            box("customs_stamp", [0.3, 0.25, 0.25], [1.6, 0.95, -0.6], "iron", "prop"),
+            cyl("brine_barrel", 0.35, 0.8, [-3.4, 0.4, 2.2], "wood", "prop"),
+            box("bonded_seal_board", [1.2, 0.6, 0.08], [0.0, 1.9, -3.8], "paper", "prop"),
+            box("rope_fender", [0.8, 0.3, 0.3], [3.4, 0.2, 2.4], "cloth", "prop"),
+        ],
+        "dover_west_breakwater_shed": [
+            box("fog_bell", [0.4, 0.45, 0.4], [-3.8, 2.9, 2.4], "lamp", "prop"),
+            cyl("hawser_coil", 0.32, 0.2, [2.4, 0.4, 1.8], "cloth", "prop"),
+            box("lamp_can", [0.25, 0.35, 0.25], [-3.2, 0.45, 1.6], "iron", "prop"),
+            box("breakwater_block", [1.4, 0.6, 0.8], [3.6, 0.4, -1.2], "stone", "prop"),
+        ],
+        "night_train_compartment": [
+            box("window_blind", [0.06, 0.3, 1.4], [-1.12, 2.05, -0.6], "cloth", "prop"),
+            box("corridor_lamp", [0.16, 0.2, 0.16], [0.0, 2.3, 2.4], "lamp", "prop"),
+            box("valise", [0.5, 0.3, 0.35], [0.7, 2.3, -2.4], "cloth", "prop"),
+            box("ticket_ledge", [0.5, 0.06, 0.2], [0.9, 1.1, 1.4], "wood", "prop"),
+        ],
+        "meiringen_englischer_hof_room": [
+            box("hotel_wardrobe", [1.1, 1.9, 0.5], [2.2, 0.95, -1.8], "wood", "prop"),
+            box("washstand_hof", [0.7, 0.8, 0.45], [-2.1, 0.4, 1.5], "wood", "prop"),
+            box("falls_notice", [0.6, 0.4, 0.06], [0.4, 1.8, -2.25], "paper", "prop"),
+        ],
+        "meiringen_englischer_hof_suite": [
+            box("writing_desk_suite", [1.3, 0.78, 0.65], [-2.4, 0.39, -1.8], "wood", "prop"),
+            box("suite_chair", [0.6, 0.85, 0.6], [-2.4, 0.42, -0.9], "cloth", "prop"),
+            box("balcony_rail", [2.2, 0.7, 0.1], [0.0, 0.9, 2.85], "iron", "prop"),
+            box("hotel_lamp", [0.18, 0.4, 0.18], [0.1, 0.92, -0.4], "lamp", "prop"),
+        ],
+        "meiringen_post_office_loft": [
+            box("hay_bale", [0.9, 0.55, 0.6], [-1.4, 0.28, 0.8], "cloth", "prop"),
+            box("mail_sack_loft", [0.5, 0.45, 0.4], [1.4, 0.22, 0.6], "cloth", "prop"),
+            box("loft_ladder", [0.4, 2.0, 0.12], [1.6, 1.0, -2.4], "wood", "prop"),
+            box("stable_beam", [3.6, 0.16, 0.16], [0.0, 2.1, -1.2], "wood_dark", "prop"),
+        ],
+        "meiringen_chalet_study": [
+            box("alpine_stove", [0.6, 1.2, 0.5], [2.2, 0.6, -1.8], "iron", "prop"),
+            box("map_table", [1.2, 0.75, 0.8], [0.2, 0.38, 1.4], "wood", "prop"),
+            box("map_sheet", [0.9, 0.04, 0.6], [0.2, 0.78, 1.4], "paper", "prop"),
+            box("ski_pair", [0.12, 1.6, 0.08], [-2.3, 0.9, 1.6], "wood_dark", "prop"),
+        ],
+        "meiringen_telegraph_office": [
+            box("telegraph_key", [0.35, 0.12, 0.25], [0.2, 0.9, -1.2], "iron", "prop"),
+            box("pigeonholes_po", [1.4, 1.2, 0.3], [-2.4, 1.4, -2.2], "wood", "prop"),
+            box("stamp_pad", [0.2, 0.06, 0.15], [0.6, 0.84, -1.15], "cloth", "prop"),
+            box("parcel_shelf", [1.2, 0.1, 0.4], [2.4, 1.2, 1.4], "wood", "prop"),
+        ],
+        "meiringen_abbey_inn_attic": [
+            box("attic_trunk", [0.9, 0.5, 0.55], [-1.4, 0.25, 0.6], "wood_dark", "prop"),
+            box("attic_cot", [1.5, 0.35, 0.7], [1.2, 0.18, 0.8], "cloth", "prop"),
+            box("dormer_shelf", [0.8, 0.1, 0.3], [0.0, 1.5, -2.7], "wood", "prop"),
+        ],
+        "reichenbach_north_ridge_shed": [
+            box("firewood", [0.9, 0.5, 0.5], [-1.5, 0.25, 0.8], "wood", "prop"),
+            box("second_pine", [0.25, 2.8, 0.25], [2.6, 1.4, -2.4], "wood_dark", "prop"),
+            box("shed_door_leaf", [0.8, 1.6, 0.08], [1.4, 0.8, 0.4], "wood", "prop"),
+        ],
+        "reichenbach_mule_path": [
+            box("mule_hitch", [0.16, 1.1, 0.16], [-1.2, 0.6, 2.4], "wood_dark", "prop"),
+            box("timber_step", [1.6, 0.12, 0.5], [0.2, 0.2, 3.2], "wood", "prop"),
+            box("path_stone", [0.7, 0.2, 0.5], [0.4, 0.15, -2.8], "stone", "prop"),
+        ],
+        "reichenbach_north_cliff": [
+            box("lookout_stone", [1.0, 0.5, 0.8], [0.2, 0.3, -3.4], "stone", "prop"),
+            box("north_pine_b", [0.25, 2.6, 0.25], [-1.4, 1.4, 2.6], "wood_dark", "prop"),
+            box("ledge_rail", [0.08, 0.8, 2.4], [1.4, 0.6, -2.2], "iron", "prop"),
+        ],
+        "reichenbach_falls_cliff": [
+            box("waterfall_sheet", [0.2, 3.4, 2.4], [3.2, 0.6, -2.4], "glass", "prop"),
+            box("spray_rock", [0.8, 0.5, 0.6], [2.2, -0.4, -1.2], "stone", "prop"),
+            box("rail_stub", [0.08, 0.7, 0.8], [1.5, 0.55, 4.2], "iron", "prop"),
+        ],
+        "zurich_vault_chamber": [
+            box("safe_boxes", [1.6, 1.8, 0.4], [1.8, 0.9, -1.8], "iron", "prop"),
+            box("box_label", [0.4, 0.2, 0.04], [1.8, 1.4, -1.55], "paper", "prop"),
+            box("ledger_vault", [0.4, 0.08, 0.3], [0.4, 0.82, -0.2], "paper", "prop"),
+            box("vault_stool", [0.4, 0.5, 0.4], [-1.6, 0.25, 1.2], "wood", "prop"),
+        ],
+        "paris_gare_du_nord_lounge": [
+            box("timetable", [1.1, 0.8, 0.08], [2.2, 1.8, -2.25], "paper", "prop"),
+            box("station_clock", [0.4, 0.4, 0.08], [-2.2, 2.2, -2.25], "lamp", "prop"),
+            box("valise_paris", [0.55, 0.35, 0.3], [1.8, 0.18, 1.5], "cloth", "prop"),
+            box("waiting_bench", [1.4, 0.45, 0.45], [-1.8, 0.22, 1.5], "wood", "prop"),
+        ],
+        "whitechapel_apothecary_cellar": [
+            box("herb_jar_a", [0.18, 0.28, 0.18], [-1.6, 1.7, -2.1], "glass", "prop"),
+            box("herb_jar_b", [0.18, 0.28, 0.18], [-1.2, 1.7, -2.1], "glass", "prop"),
+            box("strongbox", [0.6, 0.4, 0.4], [2.0, 0.2, 1.5], "iron", "prop"),
+            cyl("mortar", 0.12, 0.16, [0.2, 0.84, -0.2], "stone", "prop"),
+        ],
+    }
+    if slug not in props:
+        raise KeyError(f"missing location props for {slug}")
+    return props[slug]
+
+
 CHAR_LABEL = {
     "char_mc": "player",
     "char_mc_hatless": "player",
@@ -937,7 +1240,7 @@ def new_layout(spec: dict, scenes: list[dict]) -> dict:
         "units": "meters",
         "up": "Y",
         "notes": spec["notes"],
-        "modules": modules_for(spec["kind"]),
+        "modules": modules_for(spec["kind"]) + location_props(slug),
         "markers": markers,
     }
     if spec.get("also_ids"):

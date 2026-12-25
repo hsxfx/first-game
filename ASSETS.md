@@ -77,6 +77,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | Whitechapel apothecary cellar map | Original geometry from `source/layouts/whitechapel_apothecary_cellar.json` and `tools/add_later_blockouts.py` | MIT (`LICENSE`) |
 | V01 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Moriarty and Whitehall clerk placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| V03–V05 location props | Original boxes and cylinders added in `tools/add_later_blockouts.py` so each new room reads as its place | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 
