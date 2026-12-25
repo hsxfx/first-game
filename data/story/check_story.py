@@ -3,7 +3,8 @@
 
 Fails when a converted scene is missing from the manifest, locations.json,
 order.json, or effects.json, or when a dialogue line or choice text differs
-from the stored scene file.
+from the stored scene file. Also fails when the play graph has a gap that
+gaps.json does not record, or when runtime.json disagrees with the catalogs.
 """
 
 from __future__ import annotations
@@ -172,6 +173,165 @@ def check_against_source(scene_id: str, scene: dict, source_dir: Path, failures:
                 )
 
 
+def scene_file_ids() -> set[str]:
+    return {path.stem for path in (STORY / "scenes").glob("*.json")}
+
+
+def play_groups(order: dict) -> tuple[dict[str, str], list[tuple[str, str, str]], list[str]]:
+    group_of: dict[str, str] = {}
+    ends: list[tuple[str, str, str]] = []
+    ordered: list[str] = []
+    for kind, blocks in (("volume", order.get("volumes") or {}), ("route", order.get("routes") or {})):
+        for group_id, block in blocks.items():
+            seq = list(block.get("scene_order") or [])
+            ordered.extend(seq)
+            for scene_id in seq:
+                group_of[scene_id] = group_id
+            if seq:
+                ends.append((group_id, kind, seq[-1]))
+    return group_of, ends, ordered
+
+
+def next_pointers(locations: dict, order: dict, scene_ids: set[str]) -> list[tuple[str, str, str]]:
+    pointers: list[tuple[str, str, str]] = []
+    for row in locations.get("scenes") or []:
+        if row.get("next_scene_id"):
+            pointers.append(("locations.json", row.get("scene_id"), row["next_scene_id"]))
+    for scene_id in sorted(scene_ids):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        if scene.get("next_scene_id"):
+            pointers.append((f"scenes/{scene_id}.json", scene_id, scene["next_scene_id"]))
+    for block in list((order.get("volumes") or {}).values()) + list((order.get("routes") or {}).values()):
+        for link in block.get("links") or []:
+            if link.get("to"):
+                pointers.append(("order.json", link.get("from"), link["to"]))
+            if link.get("script_next_scene_id"):
+                pointers.append(("order.json", link.get("from"), link["script_next_scene_id"]))
+        for row in block.get("scenes") or []:
+            if row.get("script_next_scene_id"):
+                pointers.append(("order.json", row.get("scene_id"), row["script_next_scene_id"]))
+    return pointers
+
+
+def computed_play_gaps(locations: dict, order: dict, runtime: dict, cast: dict) -> list[dict]:
+    scene_ids = scene_file_ids()
+    group_of, ends, ordered = play_groups(order)
+    gaps: list[dict] = []
+
+    def add(row: dict) -> None:
+        if row not in gaps:
+            gaps.append(row)
+
+    pointers = next_pointers(locations, order, scene_ids)
+    missing: dict[tuple[str, str], set[str]] = {}
+    for source, scene_id, next_id in pointers:
+        if next_id not in scene_ids:
+            missing.setdefault((scene_id, next_id), set()).add(source)
+    for (scene_id, next_id), sources in sorted(missing.items()):
+        add({
+            "kind": "next_pointer_missing_scene",
+            "scene_id": scene_id,
+            "next_scene_id": next_id,
+            "sources": sorted(sources),
+            "detail": "A next pointer names a scene id that has no scene file.",
+        })
+
+    for scene_id in sorted(scene_ids - set(ordered)):
+        add({
+            "kind": "scene_unreached_by_play_order",
+            "scene_id": scene_id,
+            "detail": "A scene file is not reached by order.json play order.",
+        })
+
+    for _source, scene_id, next_id in pointers:
+        group = group_of.get(scene_id)
+        if group and group_of.get(next_id) != group:
+            add({
+                "kind": "next_pointer_leaves_group",
+                "scene_id": scene_id,
+                "group": group,
+                "next_scene_id": next_id,
+                "continuation": next_id in scene_ids and group_of.get(next_id) == group,
+                "detail": "A next pointer leaves the volume or route and that target has no continuation in the play order.",
+            })
+
+    location_rows = {row.get("scene_id"): row for row in locations.get("scenes") or []}
+    for group_id, kind, last in ends:
+        scene = load_json(STORY / "scenes" / f"{last}.json")
+        loc_next = (location_rows.get(last) or {}).get("next_scene_id")
+        if not scene.get("next_scene_id") and not loc_next:
+            add({
+                "kind": "group_end_without_continuation",
+                "scene_id": last,
+                "group": group_id,
+                "group_kind": kind,
+                "detail": "Play order ends this volume or route and no next pointer continues it.",
+            })
+
+    cast_ids = {row.get("speaker_id") for row in cast.get("speakers") or []}
+    cast_labels = set()
+    for row in cast.get("speakers") or []:
+        cast_labels.update(row.get("speaker_labels") or [])
+    for row in cast.get("speaker_labels_without_id") or []:
+        if row.get("speaker_label"):
+            cast_labels.add(row["speaker_label"])
+    location_ids = set(locations.get("locations") or {})
+    for scene in runtime.get("scenes") or []:
+        location_id = scene.get("location_id")
+        if location_id and location_id not in location_ids:
+            add({
+                "kind": "runtime_location_missing",
+                "scene_id": scene.get("scene_id"),
+                "location_id": location_id,
+                "detail": "runtime.json references a location id that has no location row.",
+            })
+        for speaker in scene.get("speakers") or []:
+            speaker_id = speaker.get("speaker_id")
+            label = speaker.get("speaker_label")
+            if speaker_id and speaker_id not in cast_ids:
+                add({
+                    "kind": "runtime_speaker_missing",
+                    "scene_id": scene.get("scene_id"),
+                    "speaker_id": speaker_id,
+                    "detail": "runtime.json references a speaker id that has no cast row.",
+                })
+            elif not speaker_id and label and label not in cast_labels:
+                add({
+                    "kind": "runtime_speaker_missing",
+                    "scene_id": scene.get("scene_id"),
+                    "speaker_label": label,
+                    "detail": "runtime.json references a speaker label that has no cast row.",
+                })
+    return gaps
+
+
+def check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures: list[str]) -> None:
+    scene_ids = scene_file_ids()
+    runtime_ids = [row.get("scene_id") for row in runtime.get("scenes") or []]
+    if runtime_ids != list(manifest.get("converted_scene_ids") or []) and set(runtime_ids) != set(manifest.get("converted_scene_ids") or []):
+        failures.append("runtime.json scene ids differ from manifest.json")
+    location_rows = {row.get("scene_id"): row for row in locations.get("scenes") or []}
+    for row in runtime.get("scenes") or []:
+        scene_id = row.get("scene_id")
+        scene_file = row.get("scene_file")
+        expected = f"data/story/scenes/{scene_id}.json"
+        if scene_file != expected or scene_id not in scene_ids:
+            failures.append(f"{scene_id}: runtime.json scene_file does not point at the stored scene file")
+        loc = location_rows.get(scene_id) or {}
+        if row.get("location_id") != loc.get("location_id"):
+            failures.append(f"{scene_id}: runtime.json location_id differs from locations.json")
+        order_row = row.get("order") or {}
+        if order_row.get("next_scene_id") and order_row.get("next_scene_id") not in scene_ids:
+            failures.append(f"{scene_id}: runtime.json next pointer has no scene file")
+
+    recorded = gaps_doc.get("gaps") or []
+    for gap in computed_play_gaps(locations, order, runtime, cast):
+        if gap not in recorded:
+            failures.append(
+                f"{gap.get('scene_id')}: play gap {gap.get('kind')} is missing from gaps.json"
+            )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check converted story catalogs and scene text.")
     parser.add_argument(
@@ -187,6 +347,9 @@ def main() -> int:
     locations = load_json(STORY / "locations.json")
     order = load_json(STORY / "order.json")
     effects = load_json(STORY / "effects.json")
+    runtime = load_json(STORY / "runtime.json")
+    cast = load_json(STORY / "cast.json")
+    gaps_doc = load_json(STORY / "gaps.json")
 
     scene_files = sorted((STORY / "scenes").glob("*.json"))
     file_ids = [path.stem for path in scene_files]
@@ -219,6 +382,8 @@ def main() -> int:
         choice_count += choices
         if args.source is not None:
             check_against_source(scene_id, scene, args.source, failures)
+
+    check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures)
 
     if failures:
         print(f"FAIL {len(failures)}")

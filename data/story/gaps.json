@@ -11017,6 +11017,102 @@
         "V03_S35",
         "V03_S36"
       ]
+    },
+    {
+      "kind": "next_pointer_missing_scene",
+      "scene_id": "R5_S03",
+      "next_scene_id": "R5_S04",
+      "sources": [
+        "locations.json",
+        "order.json",
+        "scenes/R5_S03.json"
+      ],
+      "detail": "A next pointer names a scene id that has no scene file."
+    },
+    {
+      "kind": "next_pointer_leaves_group",
+      "scene_id": "R5_S03",
+      "group": "R5",
+      "next_scene_id": "R5_S04",
+      "continuation": false,
+      "detail": "A next pointer leaves the volume or route and that target has no continuation in the play order."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "V01_S26",
+      "group": "V01",
+      "group_kind": "volume",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "V02_S36",
+      "group": "V02",
+      "group_kind": "volume",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "V03_S36",
+      "group": "V03",
+      "group_kind": "volume",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "V04_S28",
+      "group": "V04",
+      "group_kind": "volume",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "V05_S30",
+      "group": "V05",
+      "group_kind": "volume",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R1_S38",
+      "group": "R1",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R2_S38",
+      "group": "R2",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R3_S38",
+      "group": "R3",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R4_S38",
+      "group": "R4",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R5_S38",
+      "group": "R5",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
+    },
+    {
+      "kind": "group_end_without_continuation",
+      "scene_id": "R6_S38",
+      "group": "R6",
+      "group_kind": "route",
+      "detail": "Play order ends this volume or route and no next pointer continues it."
     }
   ]
 }

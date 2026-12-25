@@ -18,9 +18,9 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `cast_fallback.json` — generic placeholder roles for speaker ids that have no dedicated mesh
 - `runtime.json` — load index for each converted scene: location id, speakers, order, and flag effects, pointing at the scene file
 - `flags.json` — flags and items written by converted choices
-- `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
+- `gaps.json` — missing ledger rows, unnamed next scenes, missing source scenes, and play-graph gaps
 - `scenes/<scene_id>.json` — one released scene
-- `check_story.py` — fails if a converted scene is missing from the catalogs, or if dialogue or choice text differs from the stored scene file
+- `check_story.py` — fails if a converted scene is missing from the catalogs, if dialogue or choice text differs from the stored scene file, or if a play-graph gap is missing from `gaps.json`
 
 ## Start
 
@@ -122,3 +122,9 @@ Dialogue stays in `scenes/<scene_id>.json`. `runtime.json` does not copy line te
 Each speaker with an id records whether a placeholder mesh already exists. If it does not, the speaker records `fallback_role` or `needs_dedicated_placeholder` from `cast_fallback.json`. A label with no speaker id is not given an invented id or role.
 
 `order` is the play order from `order.json`. `flag_effects` are the `effects.json` rows that have a flag id. Other stored effects stay in `other_effects`.
+
+## Play gaps
+
+`gaps.json` also records play-graph gaps: a next pointer that names a scene with no scene file, a scene file that play order does not reach, a next pointer that leaves a volume or route with no continuation, a volume or route whose play order ends with no next pointer, and a speaker or location id in `runtime.json` that has no cast or location row.
+
+`check_story.py` fails when one of those gaps is present and `gaps.json` does not record it, or when `runtime.json` disagrees with the scene files, locations, or manifest.
