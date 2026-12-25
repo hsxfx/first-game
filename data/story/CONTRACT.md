@@ -16,6 +16,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `effects.json` — every converted choice effect, stored as written, with schema variants
 - `cast.json` — every speaker id used by a converted scene, the scenes it appears in, and whether a placeholder mesh exists on the blockout branches
 - `cast_fallback.json` — generic placeholder roles for speaker ids that have no dedicated mesh
+- `runtime.json` — load index for each converted scene: location id, speakers, order, and flag effects, pointing at the scene file
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
@@ -111,3 +112,13 @@ A placeholder mesh counts when `cursor/opening-blockout-maps-5ebf`, `cursor/rout
 A speaker label with no id is listed under `speaker_labels_without_id`. It is not given a new speaker id.
 
 `cast_fallback.json` maps each speaker id that has no dedicated mesh to a generic role when the converted speaker label or the speaker id names a job. The roles are `clerk`, `dockhand`, `guard`, `driver`, `shopkeeper`, and `printer`. `driver` uses the existing `char_npc_coachman` placeholder. A personal-name label does not override a job word in the id. `narrator` and `NARRATOR` have no mesh. A speaker whose label or id is a personal name, or that names a specific figure and no job, is marked `needs_dedicated_placeholder`. No name or dialogue is added.
+
+## Runtime
+
+`runtime.json` is the file a playable client loads. It lists every converted scene with `scene_file`, `location_id`, speakers, play order, and flag effects.
+
+Dialogue stays in `scenes/<scene_id>.json`. `runtime.json` does not copy line text, choice prompts, or option text.
+
+Each speaker with an id records whether a placeholder mesh already exists. If it does not, the speaker records `fallback_role` or `needs_dedicated_placeholder` from `cast_fallback.json`. A label with no speaker id is not given an invented id or role.
+
+`order` is the play order from `order.json`. `flag_effects` are the `effects.json` rows that have a flag id. Other stored effects stay in `other_effects`.
