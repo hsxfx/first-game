@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TEX = ROOT / "assets" / "third_party" / "polyhaven" / "textures"
 MODELS = ROOT / "assets" / "third_party" / "polyhaven" / "models"
 QUATERNIUS = ROOT / "assets" / "third_party" / "quaternius" / "house_interior"
+KENNEY_FLAMES = ROOT / "assets" / "third_party" / "kenney" / "particle_pack"
 # Native sizes of the exported dressing meshes, in metres, Y-up.
 # Door_8 leaf is about 0.22 m thick; the handle reaches 0.221 m.
 DOOR_NATIVE = (1.7398, 4.1977, 0.2210)
@@ -245,7 +246,7 @@ class Scene:
         self.image_index[digest] = self.texture_index[key]
         return self.texture_index[key]
 
-    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
+    def material_pbr(self, name: str, color, *, texture: int | None = None, normal: int | None = None, rough_tex: int | None = None, metallic=0.0, roughness=0.8, alpha=1.0, alpha_mode: str | None = None, emissive=None, emissive_texture: int | None = None, double_sided=False) -> int:
         mat = {
             "name": name,
             "pbrMetallicRoughness": {
@@ -260,7 +261,12 @@ class Scene:
             mat["pbrMetallicRoughness"]["metallicRoughnessTexture"] = {"index": rough_tex}
         if normal is not None:
             mat["normalTexture"] = {"index": normal}
-        if alpha < 1:
+        if alpha_mode:
+            mat["alphaMode"] = alpha_mode
+            mat["doubleSided"] = True
+            if alpha_mode == "MASK":
+                mat["alphaCutoff"] = 0.18
+        elif alpha < 1:
             mat["alphaMode"] = "BLEND"
             mat["doubleSided"] = True
         elif double_sided:
@@ -402,48 +408,59 @@ def capped_cylinder_arrays(radius, height, segments=20, tile=1.2):
     return positions, normals, uvs, indices
 
 
-def flame_card_arrays(width, height):
-    """Crossed flame silhouettes. A cone reads as a spike; this outline reads as a tongue."""
-    outline = (
-        (-0.42, 0.00),
-        (-0.52, 0.14),
-        (-0.36, 0.32),
-        (-0.20, 0.50),
-        (-0.06, 0.72),
-        (0.18, 1.00),
-        (0.08, 0.68),
-        (0.26, 0.46),
-        (0.42, 0.26),
-        (0.48, 0.10),
-        (0.32, 0.00),
-    )
-    positions, normals, uvs, indices = [], [], [], []
-
-    def add_plane(swap):
-        base = len(positions) // 3
-        cx = sum(p[0] for p in outline) / len(outline)
-        cy = sum(p[1] for p in outline) / len(outline)
-        if swap:
-            positions.extend((0.0, cy * height, 0.0))
-            normals.extend((1.0, 0.0, 0.0))
-        else:
-            positions.extend((cx * width, cy * height, 0.0))
-            normals.extend((0.0, 0.0, 1.0))
-        uvs.extend((0.5, cy))
-        for x, y in outline:
-            if swap:
-                positions.extend((0.0, y * height, x * width))
-                normals.extend((1.0, 0.0, 0.0))
-            else:
-                positions.extend((x * width, y * height, 0.0))
-                normals.extend((0.0, 0.0, 1.0))
-            uvs.extend((x + 0.5, y))
-        for i in range(len(outline)):
-            indices.extend((base, base + 1 + i, base + 1 + ((i + 1) % len(outline))))
-
-    add_plane(False)
-    add_plane(True)
+def fire_card_arrays(width, height):
+    """Upright card for a flame sprite. Origin sits at the bottom center."""
+    hw = width / 2.0
+    positions = [-hw, 0.0, 0.0, hw, 0.0, 0.0, hw, height, 0.0, -hw, height, 0.0]
+    normals = [0.0, 0.0, 1.0] * 4
+    # glTF and this viewer sample V=0 at the top of the image.
+    uvs = [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+    indices = [0, 1, 2, 0, 2, 3]
     return positions, normals, uvs, indices
+
+
+def colorize_flame_mask(src: Path, dest: Path) -> float:
+    """Turn a Kenney black-background flame mask into a cropped fire sprite.
+
+    Returns the cropped width divided by height so the card keeps the sprite shape.
+    """
+    from PIL import Image
+
+    image = Image.open(src).convert("RGBA")
+    pixels = image.load()
+    width, height = image.size
+    xs, ys = [], []
+    for y in range(height):
+        for x in range(width):
+            red, green, blue, _alpha = pixels[x, y]
+            lum = max(red, green, blue)
+            if lum < 10:
+                pixels[x, y] = (0, 0, 0, 0)
+                continue
+            xs.append(x)
+            ys.append(y)
+            t = lum / 255.0
+            if t < 0.35:
+                u = t / 0.35
+                color = (int(110 + 110 * u), int(16 + 36 * u), int(4 + 8 * u))
+            elif t < 0.72:
+                u = (t - 0.35) / 0.37
+                color = (int(220 + 30 * u), int(52 + 120 * u), int(12 + 28 * u))
+            else:
+                u = (t - 0.72) / 0.28
+                color = (255, int(172 + 70 * u), int(40 + 170 * u))
+            pixels[x, y] = (*color, min(255, int(40 + lum * 0.84)))
+    pad = 8
+    crop = (
+        max(min(xs) - pad, 0),
+        max(min(ys) - pad, 0),
+        min(max(xs) + pad + 1, width),
+        min(max(ys) + pad + 1, height),
+    )
+    cropped = image.crop(crop)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    cropped.save(dest)
+    return cropped.size[0] / cropped.size[1]
 
 
 def transform(positions, normals, pos, yaw_deg, pitch_deg=0.0):
@@ -534,8 +551,6 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
     mats["hearth_log"] = scene.material_pbr("hearth_log", (0.78, 0.62, 0.46), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.96, emissive=(0.06, 0.03, 0.012), emissive_texture=bark[0], double_sided=True)
     mats["hearth_log_end"] = scene.material_pbr("hearth_log_end", (1.18, 0.98, 0.70), texture=wood[0], normal=wood[1], roughness=0.7, emissive=(0.05, 0.025, 0.01), emissive_texture=wood[0], double_sided=True)
-    mats["flame"] = scene.material_pbr("flame", (0.92, 0.22, 0.03), roughness=0.48, emissive=(0.95, 0.22, 0.02), double_sided=True)
-    mats["flame_core"] = scene.material_pbr("flame_core", (1.0, 0.62, 0.10), roughness=0.36, emissive=(1.0, 0.48, 0.06), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
@@ -735,9 +750,9 @@ def add_round_log(scene: Scene, name: str, radius: float, length: float, positio
         scene.add_mesh(f"{name}_end_{suffix}", cap_pos, cap_nrm, cap[2], cap[3], wood, extras)
 
 
-def add_flame(scene: Scene, name: str, radius: float, height: float, position, material: int, extras, yaw: float = 0.0, pitch: float = 0.0) -> None:
-    arrays = flame_card_arrays(radius * 2.2, height)
-    positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+def add_fire_card(scene: Scene, name: str, width: float, height: float, position, material: int, extras, yaw: float = 0.0) -> None:
+    arrays = fire_card_arrays(width, height)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
 
@@ -1436,13 +1451,29 @@ def place_books(scene: Scene, item: dict) -> None:
 
 
 def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
-    """Stone surround, round logs, and flame tongues for the Whitechapel shop hearth only."""
+    """Stone surround, round logs, and Kenney flame sprites for the Whitechapel shop hearth only."""
     extras = {"part": "fireplace", "dressed_trim": True, "whitechapel_hearth": True}
     stone = mats["stone_brick"]
     brick, ash, coal = mats["firebrick"], mats["ash"], mats["coal"]
     metal, soot = mats["metal"], mats["soot"]
     bark, wood = mats["hearth_log"], mats["hearth_log_end"]
-    flame, core = mats["flame"], mats["flame_core"]
+    fire_dir = Path("/tmp/whitechapel_fire")
+    fire_mats = {}
+    fire_aspects = {}
+    for flame_name in ("flame_05", "flame_06"):
+        dest = fire_dir / f"{flame_name}_fire.png"
+        fire_aspects[flame_name] = colorize_flame_mask(KENNEY_FLAMES / f"{flame_name}.png", dest)
+        fire_tex = scene.texture(dest)
+        fire_mats[flame_name] = scene.material_pbr(
+            f"hearth_{flame_name}",
+            (1, 1, 1),
+            texture=fire_tex,
+            roughness=0.42,
+            emissive=(1.0, 0.48, 0.10),
+            emissive_texture=fire_tex,
+            alpha_mode="BLEND",
+            double_sided=True,
+        )
     cx = -2.20
     back = -2.49
     depth = 0.50
@@ -1486,19 +1517,20 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
     for name, radius, length, position, yaw, pitch in logs:
         add_round_log(scene, name, radius, length, position, bark, wood, extras, yaw, pitch)
 
-    # Flame tongues rise through the logs. Orange bodies with shorter cores.
-    flames = (
-        ("shop_hearth_flame_0", 0.070, 0.38, (cx - 0.12, 0.28, mid_z + 0.01), flame, -16.0, 4.0),
-        ("shop_hearth_flame_1", 0.064, 0.48, (cx + 0.00, 0.29, mid_z - 0.02), flame, 10.0, -3.0),
-        ("shop_hearth_flame_2", 0.056, 0.32, (cx + 0.14, 0.27, mid_z + 0.03), flame, 24.0, 5.0),
-        ("shop_hearth_flame_3", 0.048, 0.28, (cx - 0.20, 0.26, mid_z + 0.04), flame, -30.0, 6.0),
-        ("shop_hearth_flame_4", 0.042, 0.24, (cx + 0.07, 0.28, mid_z + 0.05), flame, 18.0, -4.0),
-        ("shop_hearth_core_0", 0.032, 0.22, (cx - 0.10, 0.30, mid_z + 0.02), core, -12.0, 2.0),
-        ("shop_hearth_core_1", 0.028, 0.28, (cx + 0.01, 0.31, mid_z - 0.01), core, 8.0, -2.0),
-        ("shop_hearth_core_2", 0.022, 0.18, (cx + 0.13, 0.29, mid_z + 0.03), core, 20.0, 3.0),
+    # Kenney flame sprites rise through the logs. Crossed cards keep a tongue from every side.
+    fires = (
+        ("shop_hearth_fire_0", "flame_05", 0.50, (cx - 0.01, 0.27, mid_z + 0.01), 6.0),
+        ("shop_hearth_fire_1", "flame_05", 0.50, (cx - 0.01, 0.27, mid_z + 0.01), 96.0),
+        ("shop_hearth_fire_2", "flame_06", 0.42, (cx - 0.16, 0.26, mid_z + 0.03), -18.0),
+        ("shop_hearth_fire_3", "flame_06", 0.42, (cx - 0.16, 0.26, mid_z + 0.03), 72.0),
+        ("shop_hearth_fire_4", "flame_05", 0.38, (cx + 0.15, 0.26, mid_z + 0.02), 22.0),
+        ("shop_hearth_fire_5", "flame_05", 0.38, (cx + 0.15, 0.26, mid_z + 0.02), 112.0),
+        ("shop_hearth_fire_6", "flame_06", 0.32, (cx + 0.04, 0.28, mid_z - 0.02), -8.0),
+        ("shop_hearth_fire_7", "flame_06", 0.32, (cx + 0.04, 0.28, mid_z - 0.02), 82.0),
     )
-    for name, radius, height, position, material, yaw, pitch in flames:
-        add_flame(scene, name, radius, height, position, material, extras, yaw, pitch)
+    for name, flame_name, height, position, yaw in fires:
+        width = height * fire_aspects[flame_name]
+        add_fire_card(scene, name, width, height, position, fire_mats[flame_name], extras, yaw)
 
 
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
