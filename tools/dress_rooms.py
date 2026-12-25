@@ -170,9 +170,20 @@ PLACEMENTS = {
         {"model": "CoffeeTable_01", "name": "parlor_tea_table", "pos": (-0.20, 2.90, -8.45), "yaw": 0, "scale": (0.72, 0.92, 0.72)},
         {"model": "SchoolDesk_01", "name": "parlor_desk", "pos": (2.45, 2.90, -7.85), "yaw": 90, "scale": (1.15, 0.86, 1)},
         {"model": "wooden_bookshelf_worn", "name": "parlor_shelf", "pos": (2.85, 2.90, -6.35), "yaw": -90, "scale": (1, 1, 1)},
-        {"books": (1, 4, 8, 13, 16), "name": "tea_books", "pos": (-0.34, 3.36, -8.42), "yaw": 198, "gap": 0.008, "lean": 6, "scale": 1.18},
-        {"books": (2, 7, 11, 15, 19), "name": "parlor_shelf_books", "pos": (2.58, 3.62, -6.52), "yaw": -90, "gap": 0.007, "lean": -5, "scale": 1.08},
-        {"books": (18,), "name": "tea_flat_book", "pos": (0.02, 3.36, -8.58), "yaw": 80, "gap": 0.0, "lean": 0, "scale": 1.0, "flat": True},
+        # Covers face the standing approach from the north side of the tea table.
+        {"books": (0, 6, 12), "name": "tea_books", "pos": (-0.48, 3.383, -8.58), "yaw": -90, "gap": 0.028, "lean": 0, "scale": 1.05},
+        {"books": (4,), "name": "tea_book_apart", "pos": (-0.22, 3.383, -8.46), "yaw": -72, "gap": 0.0, "lean": 10, "scale": 1.0},
+        {"books": (9,), "name": "tea_flat_book", "pos": (0.02, 3.383, -8.40), "yaw": 18, "gap": 0.0, "lean": 0, "scale": 1.12, "flat": True, "cover_up": True},
+        {"books": (16,), "name": "tea_flat_book_upper", "pos": (0.04, 3.424, -8.42), "yaw": -8, "gap": 0.0, "lean": 0, "scale": 1.02, "flat": True, "cover_up": True},
+        # Spines face the parlor. Rows fill each shelf and leave the two shelf lamps clear.
+        {"books": (1, 3, 5, 8, 10, 13, 15, 18, 2, 7, 11, 14, 17, 19, 0, 4, 6, 9, 12, 16, 1, 5, 8, 11, 14, 18, 3, 7, 10, 15, 19, 2, 6), "name": "parlor_shelf_books_low", "pos": (2.62, 3.012, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
+        {"books": (2, 5, 8, 11, 14, 17, 0, 3, 6, 9, 12, 15, 18, 1, 4, 7, 10, 13, 16, 19, 2, 6, 9, 13, 17, 0, 4, 8, 12, 16, 1, 5, 9), "name": "parlor_shelf_books_mid", "pos": (2.62, 3.297, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
+        {"books": (3, 7, 11, 15, 19, 1, 5, 9, 13), "name": "parlor_shelf_books_lamp_s", "pos": (2.62, 3.577, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.96},
+        {"books": (6, 10, 14, 18, 2, 7, 11, 15, 19, 0, 4, 8, 12, 16, 3, 7), "name": "parlor_shelf_books_lamp_n", "pos": (2.62, 3.577, -6.34), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.96},
+        {"books": (4, 8, 12, 16, 0, 5, 9, 13, 17, 1, 6, 10, 14, 18, 2, 7, 11, 15, 19, 3, 8, 12, 16, 0, 5, 9, 13, 17, 1, 6, 10, 14), "name": "parlor_shelf_books_upper", "pos": (2.62, 3.866, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.98},
+        {"books": (5, 9, 13, 17, 1, 6, 10, 14, 18), "name": "parlor_shelf_books_lamp2_s", "pos": (2.62, 4.181, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.0},
+        {"books": (18, 2, 7, 11, 15, 19, 3, 8, 12, 16, 0, 4, 9, 13, 17, 1), "name": "parlor_shelf_books_lamp2_n", "pos": (2.62, 4.181, -6.32), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.0},
+        {"books": (6, 10, 14, 18, 2, 7, 11, 15, 19, 0, 3, 8, 12, 16, 1, 4, 9, 13, 17, 5, 10, 14, 18, 2, 7, 11, 15, 19, 0, 4, 8, 12), "name": "parlor_shelf_books_top", "pos": (2.62, 4.569, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 1.02},
         {"model": "mantel_clock_01", "name": "mantel_clock", "pos": (-2.30, 4.52, -9.85), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "vintage_oil_lamp", "name": "parlor_lamp", "pos": (2.55, 3.55, -6.5), "yaw": 0, "scale": (0.7, 0.7, 0.7)},
         {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
@@ -1310,12 +1321,26 @@ def place_books(scene: Scene, item: dict) -> None:
         px = origin[0] + local_x * cy + (depth / 2.0) * sy
         pz = origin[2] - local_x * sy + (depth / 2.0) * cy
         if item.get("flat"):
-            # Lay the volume on its cover so the page block and boards read separately.
+            # Default lays the volume on its side. cover_up turns a board toward the ceiling.
+            if item.get("cover_up"):
+                half = yaw / 2
+                qz = (0.0, 0.0, 0.7071067811865476, 0.7071067811865476)
+                qy = (0.0, math.sin(half), 0.0, math.cos(half))
+                rotation = [
+                    qy[3] * qz[0] + qy[0] * qz[3] + qy[1] * qz[2] - qy[2] * qz[1],
+                    qy[3] * qz[1] - qy[0] * qz[2] + qy[1] * qz[3] + qy[2] * qz[0],
+                    qy[3] * qz[2] + qy[0] * qz[1] - qy[1] * qz[0] + qy[2] * qz[3],
+                    qy[3] * qz[3] - qy[0] * qz[0] - qy[1] * qz[1] - qy[2] * qz[2],
+                ]
+                lift = 0.02 * scale
+            else:
+                rotation = [0.7071067811865476, 0.0, 0.0, 0.7071067811865476]
+                lift = 0.02 * scale
             node = {
                 "name": f"{item['name']}_{n}",
                 "mesh": meshes[index],
-                "translation": [px, origin[1] + 0.02 * scale, pz],
-                "rotation": [0.7071067811865476, 0.0, 0.0, 0.7071067811865476],
+                "translation": [px, origin[1] + lift, pz],
+                "rotation": rotation,
                 "scale": [scale, scale, scale],
                 "extras": {"dressed_prop": True, "source_model": "book_encyclopedia_set_01"},
             }
