@@ -1,0 +1,545 @@
+{
+  "id": "LOC_kings_cross_bookstall",
+  "slug": "kings_cross_bookstall",
+  "title": "King's Cross bookstall and fog coffee shed",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S07. Meg at the bookstall, Judith at the shelf, then Vance by the coffee-shed stove.",
+  "modules": [
+    {
+      "id": "floor_station",
+      "kind": "box",
+      "size": [
+        18.0,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        6.5
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "station_wall_l",
+      "kind": "box",
+      "size": [
+        3.8,
+        6.4,
+        0.4
+      ],
+      "position": [
+        -5.1,
+        3.2,
+        9.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "station_wall_r",
+      "kind": "box",
+      "size": [
+        3.8,
+        6.4,
+        0.4
+      ],
+      "position": [
+        1.1,
+        3.2,
+        9.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "station_arch",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.4,
+        0.2
+      ],
+      "position": [
+        -2.0,
+        3.4,
+        9.35
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "bookstall_counter",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.9,
+        0.8
+      ],
+      "position": [
+        -3.2,
+        0.45,
+        5.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "bookstall_shelf",
+      "kind": "box",
+      "size": [
+        2.4,
+        1.5,
+        0.28
+      ],
+      "position": [
+        -3.2,
+        1.3,
+        4.9
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "book_stack",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.16,
+        0.28
+      ],
+      "position": [
+        -3.0,
+        0.98,
+        5.35
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "stall_awning",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.08,
+        2.2
+      ],
+      "position": [
+        -3.2,
+        2.4,
+        5.6
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "floor_lane",
+      "kind": "box",
+      "size": [
+        4.0,
+        0.1,
+        8.0
+      ],
+      "position": [
+        4.2,
+        -0.05,
+        3.0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "coffee_counter",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.85,
+        0.5
+      ],
+      "position": [
+        4.4,
+        0.42,
+        1.55
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "iron_stove",
+      "kind": "box",
+      "size": [
+        0.55,
+        0.8,
+        0.55
+      ],
+      "position": [
+        3.3,
+        0.4,
+        1.0
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "carriage_block",
+      "kind": "box",
+      "size": [
+        1.6,
+        1.5,
+        3.2
+      ],
+      "position": [
+        6.6,
+        0.75,
+        7.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "carriage_wheel_l",
+      "kind": "cylinder",
+      "radius": 0.38,
+      "height": 0.12,
+      "position": [
+        5.8,
+        0.38,
+        6.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "yaw": 90
+    },
+    {
+      "id": "carriage_wheel_r",
+      "kind": "cylinder",
+      "radius": 0.38,
+      "height": 0.12,
+      "position": [
+        7.4,
+        0.38,
+        6.4
+      ],
+      "color": "iron",
+      "role": "prop",
+      "yaw": 90
+    },
+    {
+      "id": "prop_book_a",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.04,
+        0.22
+      ],
+      "position": [
+        -3.4,
+        1.02,
+        5.3
+      ],
+      "color": "#6a3a28",
+      "role": "prop"
+    },
+    {
+      "id": "prop_book_b",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.04,
+        0.22
+      ],
+      "position": [
+        -3.2,
+        1.06,
+        5.3
+      ],
+      "color": "#2a3a4a",
+      "role": "prop"
+    },
+    {
+      "id": "prop_station_clock",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.4,
+        0.08
+      ],
+      "position": [
+        -2.0,
+        4.4,
+        9.4
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "prop_coffee_pot",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 0.16,
+      "position": [
+        4.6,
+        0.92,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "coffee_shed_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        2.8
+      ],
+      "position": [
+        2.7,
+        1.3,
+        1.2
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        2.8
+      ],
+      "position": [
+        6.1000000000000005,
+        1.3,
+        1.2
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_south",
+      "kind": "box",
+      "size": [
+        3.4,
+        2.6,
+        0.16
+      ],
+      "position": [
+        4.4,
+        1.3,
+        -0.19999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_north_l",
+      "kind": "box",
+      "size": [
+        1.125,
+        2.6,
+        0.16
+      ],
+      "position": [
+        3.2625,
+        1.3,
+        2.5999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_north_r",
+      "kind": "box",
+      "size": [
+        1.125,
+        2.6,
+        0.16
+      ],
+      "position": [
+        5.5375,
+        1.3,
+        2.5999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.05,
+        0.08
+      ],
+      "position": [
+        5.9,
+        1.02,
+        2.62
+      ],
+      "color": "wood_dark",
+      "role": "door",
+      "yaw": 90
+    },
+    {
+      "id": "light_floor_station",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        6.5
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_station_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        5.04,
+        2.35,
+        6.5
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_lane",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.2,
+        2.35,
+        3.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s07_player_stall",
+      "kind": "spawn",
+      "scene_id": "V01_S07",
+      "character_id": "char_mc",
+      "label": "Meg at the King's Cross bookstall",
+      "position": [
+        -3.2,
+        0.0,
+        6.4
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s07_judith_shelf",
+      "kind": "stand",
+      "scene_id": "V01_S07",
+      "character_id": "char_judith",
+      "label": "Judith at the bookstall shelf",
+      "position": [
+        -2.2,
+        0.0,
+        5.5
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s07_player_journal",
+      "kind": "stand",
+      "scene_id": "V01_S07",
+      "character_id": "char_mc",
+      "label": "Meg holds the journal at the stall",
+      "position": [
+        -3.6,
+        0.0,
+        5.6
+      ],
+      "yaw": 20
+    },
+    {
+      "id": "stand_v01_s07_vance_stove",
+      "kind": "stand",
+      "scene_id": "V01_S07",
+      "character_id": "char_npc_vance",
+      "label": "Vance by the coffee-shed stove",
+      "position": [
+        3.5,
+        0.0,
+        1.8
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "stand_v01_s07_judith_carriage",
+      "kind": "stand",
+      "scene_id": "V01_S07",
+      "character_id": "char_judith",
+      "label": "Judith leaves toward the carriage",
+      "position": [
+        5.4,
+        0.0,
+        6.6
+      ],
+      "yaw": 90
+    },
+    {
+      "id": "stand_v01_s07_vance_follow",
+      "kind": "stand",
+      "scene_id": "V01_S07",
+      "character_id": "char_npc_vance",
+      "label": "Vance follows half a step behind",
+      "position": [
+        4.6,
+        0.0,
+        6.2
+      ],
+      "yaw": 80
+    },
+    {
+      "id": "exit_kings_cross_arch",
+      "kind": "exit",
+      "label": "Station arch",
+      "position": [
+        -2.0,
+        0.0,
+        9.45
+      ],
+      "yaw": 0
+    }
+  ]
+}

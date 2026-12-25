@@ -1,0 +1,418 @@
+{
+  "id": "loc_basel_meiringen_night_train",
+  "slug": "night_train_compartment",
+  "title": "Night first-class railway compartment",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Shared compartment blockout for the Basel and Dover night trains.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.1,
+        6.2
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        6.2
+      ],
+      "position": [
+        -1.2,
+        1.25,
+        0
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        2.4,
+        2.5,
+        0.1
+      ],
+      "position": [
+        0,
+        1.25,
+        -3.1
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s",
+      "kind": "box",
+      "size": [
+        2.4,
+        2.5,
+        0.1
+      ],
+      "position": [
+        0,
+        1.25,
+        3.1
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_train",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.08,
+        6.2
+      ],
+      "position": [
+        0,
+        2.54,
+        0
+      ],
+      "color": "wood",
+      "role": "mass"
+    },
+    {
+      "id": "seat_l",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.55,
+        1.6
+      ],
+      "position": [
+        -0.7,
+        0.28,
+        -1.15
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "seat_r",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.55,
+        1.6
+      ],
+      "position": [
+        0.18,
+        0.28,
+        -0.5
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "window",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.9,
+        1.4
+      ],
+      "position": [
+        -1.16,
+        1.5,
+        -0.6
+      ],
+      "color": "glass",
+      "role": "wall"
+    },
+    {
+      "id": "rack",
+      "kind": "box",
+      "size": [
+        2.0,
+        0.08,
+        0.4
+      ],
+      "position": [
+        0,
+        2.15,
+        -2.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "door",
+      "kind": "box",
+      "size": [
+        0.08,
+        2.0,
+        0.8
+      ],
+      "position": [
+        0.78,
+        1.0,
+        2.65
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 8
+    },
+    {
+      "id": "window_blind",
+      "kind": "box",
+      "size": [
+        0.06,
+        0.3,
+        1.4
+      ],
+      "position": [
+        -1.12,
+        2.05,
+        -0.6
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "corridor_lamp",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.2,
+        0.16
+      ],
+      "position": [
+        0.0,
+        2.3,
+        2.4
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "valise",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.3,
+        0.35
+      ],
+      "position": [
+        0.7,
+        2.3,
+        -2.4
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "ticket_ledge",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.06,
+        0.2
+      ],
+      "position": [
+        0.9,
+        1.1,
+        1.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "wall_e_l",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        4.45
+      ],
+      "position": [
+        1.2,
+        1.25,
+        -0.875
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e_r",
+      "kind": "box",
+      "size": [
+        0.1,
+        2.5,
+        0.8500000000000001
+      ],
+      "position": [
+        1.2,
+        1.25,
+        2.675
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e_lintel",
+      "kind": "box",
+      "size": [
+        0.1,
+        0.5,
+        0.8999999999999999
+      ],
+      "position": [
+        1.2,
+        2.25,
+        1.8
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v05_s06_player",
+      "kind": "spawn",
+      "scene_id": "V05_S06",
+      "character_id": "char_judith",
+      "label": "V05_S06 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s06_judith",
+      "kind": "stand",
+      "scene_id": "V05_S06",
+      "character_id": "char_judith",
+      "label": "V05_S06 judith",
+      "position": [
+        0.876,
+        0.0,
+        -0.824
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s06_moran",
+      "kind": "stand",
+      "scene_id": "V05_S06",
+      "character_id": "char_moran",
+      "label": "V05_S06 moran",
+      "position": [
+        -0.024,
+        0.0,
+        -1.624
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v05_s23_player",
+      "kind": "spawn",
+      "scene_id": "V05_S23",
+      "character_id": "char_mc_hatless",
+      "label": "V05_S23 player spawn",
+      "position": [
+        0.08,
+        0.0,
+        2.17
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s23_player",
+      "kind": "stand",
+      "scene_id": "V05_S23",
+      "character_id": "char_mc_hatless",
+      "label": "V05_S23 player",
+      "position": [
+        0.876,
+        0.0,
+        -1.424
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s23_charlotte",
+      "kind": "stand",
+      "scene_id": "V05_S23",
+      "character_id": "char_charlotte",
+      "label": "V05_S23 charlotte",
+      "position": [
+        -0.84,
+        0.0,
+        -0.06
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_night_train_compartment",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Night first-class railway compartment exit",
+      "position": [
+        1.176,
+        0.0,
+        1.776
+      ],
+      "yaw": 0,
+      "radius": 1.6
+    }
+  ],
+  "also_ids": [
+    "loc_dover_london_night_comp"
+  ],
+  "lighting": "night",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 8.0,
+      "lighting": "night"
+    }
+  ]
+}

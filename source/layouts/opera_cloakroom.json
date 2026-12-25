@@ -1,0 +1,394 @@
+{
+  "id": "loc_opera_cloakroom_night",
+  "slug": "opera_cloakroom",
+  "title": "Royal Opera underground cloakroom and prop passage",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Night cloakroom and prop corridor under the opera.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        3.2,
+        3.1,
+        0.16
+      ],
+      "position": [
+        0,
+        1.55,
+        -5.0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_corridor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        3.15,
+        0
+      ],
+      "color": "plaster",
+      "role": "mass"
+    },
+    {
+      "id": "side_room",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.1,
+        2.8
+      ],
+      "position": [
+        2.9,
+        -0.05,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "side_wall",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        2.8
+      ],
+      "position": [
+        4.2,
+        1.5,
+        -2.2
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "bench",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.45,
+        0.4
+      ],
+      "position": [
+        0.2,
+        0.22,
+        -3.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.5,
+        -1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "coat_hooks",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.12,
+        0.12
+      ],
+      "position": [
+        -1.3,
+        1.7,
+        2.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "costume_rack",
+      "kind": "box",
+      "size": [
+        0.4,
+        1.6,
+        1.2
+      ],
+      "position": [
+        3.4,
+        0.8,
+        -2.2
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "prop_trunk",
+      "kind": "box",
+      "size": [
+        0.9,
+        0.55,
+        0.6
+      ],
+      "position": [
+        2.6,
+        0.28,
+        -0.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "cloak_counter",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.9,
+        0.45
+      ],
+      "position": [
+        0.0,
+        0.45,
+        3.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        1.3,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_2",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        1.3,
+        2.15,
+        -2.8
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_3",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        1.3,
+        2.15,
+        2.8
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v04_s09_player",
+      "kind": "spawn",
+      "scene_id": "V04_S09",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S09 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s09_player",
+      "kind": "stand",
+      "scene_id": "V04_S09",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S09 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s09_irene",
+      "kind": "stand",
+      "scene_id": "V04_S09",
+      "character_id": "char_irene",
+      "label": "V04_S09 irene",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s09_vance",
+      "kind": "stand",
+      "scene_id": "V04_S09",
+      "character_id": "char_npc_vance",
+      "label": "V04_S09 vance",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_opera_cloakroom",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Royal Opera underground cloakroom and prop passage exit",
+      "position": [
+        -0.05,
+        0.0,
+        4.65
+      ],
+      "yaw": -45,
+      "radius": 1.6
+    }
+  ],
+  "lighting": "night",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        1.3,
+        2.15,
+        0.0
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 9.0,
+      "lighting": "night"
+    },
+    {
+      "id": "light_2",
+      "kind": "point",
+      "position": [
+        1.3,
+        2.15,
+        -2.8
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 9.0,
+      "lighting": "night"
+    },
+    {
+      "id": "light_3",
+      "kind": "point",
+      "position": [
+        1.3,
+        2.15,
+        2.8
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 9.0,
+      "lighting": "night"
+    }
+  ]
+}

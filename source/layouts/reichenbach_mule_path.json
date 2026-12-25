@@ -1,0 +1,451 @@
+{
+  "id": "loc_reichenbach_mule_path_bend",
+  "slug": "reichenbach_mule_path",
+  "title": "Reichenbach mule path and timber bend",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Wet stone mule path and wooden staging at the bend.",
+  "modules": [
+    {
+      "id": "path",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.18,
+        12.0
+      ],
+      "position": [
+        0,
+        0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "drop",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.2,
+        12.0
+      ],
+      "position": [
+        4.4,
+        -1.4,
+        0
+      ],
+      "color": "slate",
+      "role": "floor"
+    },
+    {
+      "id": "cliff",
+      "kind": "box",
+      "size": [
+        2.4,
+        4.0,
+        12.0
+      ],
+      "position": [
+        -2.6,
+        1.8,
+        0
+      ],
+      "color": "stone",
+      "role": "mass"
+    },
+    {
+      "id": "rail",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.9,
+        8.0
+      ],
+      "position": [
+        1.5,
+        0.7,
+        -0.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "gap",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.9,
+        1.2
+      ],
+      "position": [
+        1.5,
+        0.2,
+        3.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "pine",
+      "kind": "box",
+      "size": [
+        0.3,
+        3.2,
+        0.3
+      ],
+      "position": [
+        -1.6,
+        1.6,
+        -3.5
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        10.0,
+        1.8,
+        12.0
+      ],
+      "position": [
+        0,
+        2.82,
+        0
+      ],
+      "color": "fog",
+      "role": "mass"
+    },
+    {
+      "id": "mule_hitch",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.1,
+        0.16
+      ],
+      "position": [
+        -1.2,
+        0.6,
+        2.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "timber_step",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.12,
+        0.5
+      ],
+      "position": [
+        0.2,
+        0.2,
+        3.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "path_stone",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.2,
+        0.5
+      ],
+      "position": [
+        0.4,
+        0.15,
+        -2.8
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        4.4,
+        0.95,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_2",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        4.4,
+        0.95,
+        -3.36
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_3",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        4.4,
+        0.95,
+        3.36
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_4",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.35,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_5",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.35,
+        -3.36
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_6",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.35,
+        3.36
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v05_s13_player",
+      "kind": "spawn",
+      "scene_id": "V05_S13",
+      "character_id": "char_mc",
+      "label": "V05_S13 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s13_player",
+      "kind": "stand",
+      "scene_id": "V05_S13",
+      "character_id": "char_mc",
+      "label": "V05_S13 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s13_charlotte",
+      "kind": "stand",
+      "scene_id": "V05_S13",
+      "character_id": "char_charlotte",
+      "label": "V05_S13 charlotte",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s13_joan",
+      "kind": "stand",
+      "scene_id": "V05_S13",
+      "character_id": "char_joan",
+      "label": "V05_S13 joan",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_reichenbach_mule_path",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Reichenbach mule path and timber bend exit",
+      "position": [
+        -0.01,
+        0.14,
+        5.59
+      ],
+      "yaw": 0,
+      "radius": 1.6
+    }
+  ],
+  "lighting": "day",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        4.4,
+        0.95,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_2",
+      "kind": "point",
+      "position": [
+        4.4,
+        0.95,
+        -3.36
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_3",
+      "kind": "point",
+      "position": [
+        4.4,
+        0.95,
+        3.36
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_4",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.35,
+        0.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_5",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.35,
+        -3.36
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_6",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.35,
+        3.36
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    }
+  ]
+}

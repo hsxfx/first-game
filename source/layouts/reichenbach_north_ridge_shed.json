@@ -1,0 +1,349 @@
+{
+  "id": "loc_reichenbach_north_ridge_shed",
+  "slug": "reichenbach_north_ridge_shed",
+  "title": "Reichenbach north ridge pines and abandoned shed",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Mountain path, pines, and a ruined wooden shed.",
+  "modules": [
+    {
+      "id": "ground",
+      "kind": "box",
+      "size": [
+        10.0,
+        0.12,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.04,
+        1.0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "hut_floor",
+      "kind": "box",
+      "size": [
+        4.2,
+        0.1,
+        3.6
+      ],
+      "position": [
+        0,
+        -0.02,
+        -1.2
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "hut_w",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.2,
+        3.6
+      ],
+      "position": [
+        -2.1,
+        1.1,
+        -1.2
+      ],
+      "color": "stone",
+      "role": "wall"
+    },
+    {
+      "id": "hut_e",
+      "kind": "box",
+      "size": [
+        0.2,
+        1.4,
+        3.6
+      ],
+      "position": [
+        2.1,
+        0.7,
+        -1.2
+      ],
+      "color": "stone",
+      "role": "wall"
+    },
+    {
+      "id": "hut_n",
+      "kind": "box",
+      "size": [
+        4.2,
+        2.2,
+        0.2
+      ],
+      "position": [
+        0,
+        1.1,
+        -3.0
+      ],
+      "color": "stone",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_hut_roof",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.12,
+        2.4
+      ],
+      "position": [
+        -0.3,
+        2.3,
+        -1.4
+      ],
+      "color": "slate",
+      "role": "mass"
+    },
+    {
+      "id": "crate",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.5,
+        0.7
+      ],
+      "position": [
+        0.8,
+        0.25,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        10.0,
+        1.3,
+        8.0
+      ],
+      "position": [
+        0,
+        2.46,
+        0
+      ],
+      "color": "fog",
+      "role": "mass"
+    },
+    {
+      "id": "firewood",
+      "kind": "box",
+      "size": [
+        0.9,
+        0.5,
+        0.5
+      ],
+      "position": [
+        -1.5,
+        0.25,
+        0.8
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "second_pine",
+      "kind": "box",
+      "size": [
+        0.25,
+        2.8,
+        0.25
+      ],
+      "position": [
+        2.6,
+        1.4,
+        -2.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "shed_door_leaf",
+      "kind": "box",
+      "size": [
+        0.8,
+        1.6,
+        0.08
+      ],
+      "position": [
+        1.4,
+        0.8,
+        0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.06,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_2",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        -2.8,
+        2.06,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_3",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        2.8,
+        2.06,
+        1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v05_s08_player",
+      "kind": "spawn",
+      "scene_id": "V05_S08",
+      "character_id": "char_mc",
+      "label": "V05_S08 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s08_player",
+      "kind": "stand",
+      "scene_id": "V05_S08",
+      "character_id": "char_mc",
+      "label": "V05_S08 player",
+      "position": [
+        1.697,
+        0.03,
+        -1.203
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s08_moran",
+      "kind": "stand",
+      "scene_id": "V05_S08",
+      "character_id": "char_moran",
+      "label": "V05_S08 moran",
+      "position": [
+        -1.703,
+        0.03,
+        -1.203
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_reichenbach_north_ridge_shed",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Reichenbach north ridge pines and abandoned shed exit",
+      "position": [
+        -0.003,
+        0.03,
+        0.597
+      ],
+      "yaw": 0,
+      "radius": 1.6
+    }
+  ],
+  "lighting": "day",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.06,
+        1.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
+    },
+    {
+      "id": "light_2",
+      "kind": "point",
+      "position": [
+        -2.8,
+        2.06,
+        1.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
+    },
+    {
+      "id": "light_3",
+      "kind": "point",
+      "position": [
+        2.8,
+        2.06,
+        1.0
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 9.0,
+      "lighting": "day"
+    }
+  ]
+}

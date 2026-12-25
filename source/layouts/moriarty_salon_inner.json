@@ -1,0 +1,665 @@
+{
+  "id": "LOC_moriarty_salon_inner",
+  "slug": "moriarty_salon_inner",
+  "title": "Moriarty salon inner room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S20. Judith at the writing desk, Vance before the desk, Moran entering by the side door.",
+  "modules": [
+    {
+      "id": "floor_salon",
+      "kind": "box",
+      "size": [
+        6.6,
+        0.1,
+        5.4
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_salon_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        5.4
+      ],
+      "position": [
+        -3.3,
+        1.6,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_salon_back",
+      "kind": "box",
+      "size": [
+        6.6,
+        1.05,
+        0.16
+      ],
+      "position": [
+        0,
+        0.52,
+        -2.7
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_salon",
+      "kind": "box",
+      "size": [
+        6.6,
+        0.1,
+        5.4
+      ],
+      "position": [
+        0,
+        3.25,
+        0
+      ],
+      "color": "plaster",
+      "role": "mass"
+    },
+    {
+      "id": "wall_salon_front_l",
+      "kind": "box",
+      "size": [
+        2.7249999999999996,
+        1.05,
+        0.16
+      ],
+      "position": [
+        -1.9374999999999998,
+        0.52,
+        2.7
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_salon_front_r",
+      "kind": "box",
+      "size": [
+        2.7249999999999996,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.9374999999999998,
+        0.52,
+        2.7
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "door_salon",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        1.2,
+        1.05,
+        2.28
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 82
+    },
+    {
+      "id": "writing_desk",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.78,
+        0.8
+      ],
+      "position": [
+        -0.4,
+        0.39,
+        -1.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "blotter",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.03,
+        0.34
+      ],
+      "position": [
+        -0.3,
+        0.8,
+        -1.35
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "bookshelf",
+      "kind": "box",
+      "size": [
+        0.35,
+        2.2,
+        2.4
+      ],
+      "position": [
+        -3.0,
+        1.1,
+        -0.6
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "side_door",
+      "kind": "box",
+      "size": [
+        0.95,
+        2.1,
+        0.08
+      ],
+      "position": [
+        2.88,
+        1.05,
+        1.25
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 8
+    },
+    {
+      "id": "hearth",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.3,
+        0.45
+      ],
+      "position": [
+        1.8,
+        0.65,
+        -2.4
+      ],
+      "color": "brick_dark",
+      "role": "prop"
+    },
+    {
+      "id": "armchair",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.7,
+        0.8
+      ],
+      "position": [
+        0.8,
+        0.35,
+        0.6
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "wall_salon_east_l",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        2.625
+      ],
+      "position": [
+        3.3,
+        1.6,
+        -1.3875000000000002
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_salon_east_r",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        1.8250000000000002
+      ],
+      "position": [
+        3.3,
+        1.6,
+        1.7875
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_salon_east_lintel",
+      "kind": "box",
+      "size": [
+        0.16,
+        1.1,
+        0.95
+      ],
+      "position": [
+        3.3,
+        2.6500000000000004,
+        0.4
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s20_judith_desk",
+      "kind": "spawn",
+      "scene_id": "V01_S20",
+      "character_id": "char_judith",
+      "label": "Judith at the writing desk",
+      "position": [
+        -0.3,
+        0.0,
+        -0.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s20_vance_desk",
+      "kind": "stand",
+      "scene_id": "V01_S20",
+      "character_id": "char_npc_vance",
+      "label": "Vance before the desk",
+      "position": [
+        0.8,
+        0.0,
+        -1.0
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s20_moran_side",
+      "kind": "stand",
+      "scene_id": "V01_S20",
+      "character_id": "char_moran",
+      "label": "Moran at the side door",
+      "position": [
+        2.4,
+        0.0,
+        0.5
+      ],
+      "yaw": -80
+    },
+    {
+      "id": "stand_v01_s20_moran_leave",
+      "kind": "stand",
+      "scene_id": "V01_S20",
+      "character_id": "char_moran",
+      "label": "Moran leaves by the side door",
+      "position": [
+        2.953,
+        0.0,
+        1.57
+      ],
+      "yaw": 90
+    },
+    {
+      "id": "spawn_v03_s04_player",
+      "kind": "spawn",
+      "scene_id": "V03_S04",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S04 player spawn",
+      "position": [
+        0.1,
+        0.0,
+        1.61
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s04_player",
+      "kind": "stand",
+      "scene_id": "V03_S04",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S04 player",
+      "position": [
+        -0.35,
+        0.0,
+        -0.34
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s04_judith",
+      "kind": "stand",
+      "scene_id": "V03_S04",
+      "character_id": "char_judith",
+      "label": "V03_S04 judith",
+      "position": [
+        0.93,
+        0.0,
+        -0.95
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s04_irene",
+      "kind": "stand",
+      "scene_id": "V03_S04",
+      "character_id": "char_irene",
+      "label": "V03_S04 irene",
+      "position": [
+        2.36,
+        0.0,
+        0.52
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s24_player",
+      "kind": "spawn",
+      "scene_id": "V03_S24",
+      "character_id": "char_moriarty",
+      "label": "V03_S24 player spawn",
+      "position": [
+        0.1,
+        0.0,
+        1.47
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s24_moriarty",
+      "kind": "stand",
+      "scene_id": "V03_S24",
+      "character_id": "char_moriarty",
+      "label": "V03_S24 moriarty",
+      "position": [
+        -0.35,
+        0.0,
+        -0.48
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s24_moran",
+      "kind": "stand",
+      "scene_id": "V03_S24",
+      "character_id": "char_moran",
+      "label": "V03_S24 moran",
+      "position": [
+        0.93,
+        0.0,
+        -0.81
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s34_player",
+      "kind": "spawn",
+      "scene_id": "V03_S34",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S34 player spawn",
+      "position": [
+        0.26,
+        0.0,
+        1.47
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s34_player",
+      "kind": "stand",
+      "scene_id": "V03_S34",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S34 player",
+      "position": [
+        -0.19,
+        0.0,
+        -0.48
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s34_judith",
+      "kind": "stand",
+      "scene_id": "V03_S34",
+      "character_id": "char_judith",
+      "label": "V03_S34 judith",
+      "position": [
+        0.85,
+        0.0,
+        -0.81
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s34_vance",
+      "kind": "stand",
+      "scene_id": "V03_S34",
+      "character_id": "char_npc_vance",
+      "label": "V03_S34 vance",
+      "position": [
+        2.28,
+        0.0,
+        0.66
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s02_player",
+      "kind": "spawn",
+      "scene_id": "V04_S02",
+      "character_id": "char_mc",
+      "label": "V04_S02 player spawn",
+      "position": [
+        0.1,
+        0.0,
+        1.47
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s02_player",
+      "kind": "stand",
+      "scene_id": "V04_S02",
+      "character_id": "char_mc",
+      "label": "V04_S02 player",
+      "position": [
+        -0.35,
+        0.0,
+        -0.48
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s02_judith",
+      "kind": "stand",
+      "scene_id": "V04_S02",
+      "character_id": "char_judith",
+      "label": "V04_S02 judith",
+      "position": [
+        0.93,
+        0.0,
+        -0.81
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s02_vance",
+      "kind": "stand",
+      "scene_id": "V04_S02",
+      "character_id": "char_npc_vance",
+      "label": "V04_S02 vance",
+      "position": [
+        2.36,
+        0.0,
+        0.66
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s11_player",
+      "kind": "spawn",
+      "scene_id": "V04_S11",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S11 player spawn",
+      "position": [
+        0.1,
+        0.0,
+        1.54
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s11_player",
+      "kind": "stand",
+      "scene_id": "V04_S11",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S11 player",
+      "position": [
+        -0.35,
+        0.0,
+        -0.41
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s11_judith",
+      "kind": "stand",
+      "scene_id": "V04_S11",
+      "character_id": "char_judith",
+      "label": "V04_S11 judith",
+      "position": [
+        0.93,
+        0.0,
+        -0.74
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s11_moran",
+      "kind": "stand",
+      "scene_id": "V04_S11",
+      "character_id": "char_moran",
+      "label": "V04_S11 moran",
+      "position": [
+        2.36,
+        0.0,
+        0.45
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s18_player",
+      "kind": "spawn",
+      "scene_id": "V04_S18",
+      "character_id": "char_judith",
+      "label": "V04_S18 player spawn",
+      "position": [
+        0.18,
+        0.0,
+        1.47
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s18_judith",
+      "kind": "stand",
+      "scene_id": "V04_S18",
+      "character_id": "char_judith",
+      "label": "V04_S18 judith",
+      "position": [
+        -0.27,
+        0.0,
+        -0.48
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s18_vance",
+      "kind": "stand",
+      "scene_id": "V04_S18",
+      "character_id": "char_npc_vance",
+      "label": "V04_S18 vance",
+      "position": [
+        1.01,
+        0.0,
+        -0.81
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_moriarty_salon_inner",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Moriarty salon inner room exit",
+      "position": [
+        0.036,
+        0.0,
+        2.636
+      ],
+      "yaw": 30,
+      "radius": 1.6
+    }
+  ],
+  "also_ids": [
+    "LOC_moriarty_salon",
+    "loc_mayfair_salon_inner",
+    "LOC_MAYFAIR_SALON_STUDY"
+  ],
+  "lighting": "night",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        0.0
+      ],
+      "color": [
+        0.92,
+        0.62,
+        0.32
+      ],
+      "intensity": 9.0,
+      "range": 8.0,
+      "lighting": "night"
+    }
+  ]
+}

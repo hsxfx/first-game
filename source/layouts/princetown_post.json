@@ -1,0 +1,446 @@
+{
+  "id": "LOC_PRINCETOWN_POST",
+  "slug": "princetown_post",
+  "title": "Princetown stone bridge and post office",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Town bridge and the small post office.",
+  "modules": [
+    {
+      "id": "road",
+      "kind": "box",
+      "size": [
+        12.0,
+        0.12,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.04,
+        1.5
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "bridge",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.35,
+        2.4
+      ],
+      "position": [
+        0,
+        0.12,
+        -1.2
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "rail_l",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.7,
+        0.12
+      ],
+      "position": [
+        0,
+        0.7,
+        -2.3
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "rail_r",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.7,
+        0.12
+      ],
+      "position": [
+        0.175,
+        0.7,
+        0.203
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "post_office_l",
+      "kind": "box",
+      "size": [
+        1.6,
+        3.2,
+        3.4
+      ],
+      "position": [
+        2.3,
+        1.6,
+        2.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "post_office_r",
+      "kind": "box",
+      "size": [
+        1.6,
+        3.2,
+        3.4
+      ],
+      "position": [
+        4.9,
+        1.6,
+        2.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "post_office_lintel",
+      "kind": "box",
+      "size": [
+        1.0,
+        1.05,
+        3.4
+      ],
+      "position": [
+        3.6,
+        2.675,
+        2.6
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "po_door",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        4.55,
+        1.05,
+        4.7
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 82
+    },
+    {
+      "id": "lamp",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.6,
+        0.12
+      ],
+      "position": [
+        -2.4,
+        1.3,
+        2.2
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.3,
+        0.28
+      ],
+      "position": [
+        -2.4,
+        2.7,
+        2.2
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        12.0,
+        1.3,
+        8.0
+      ],
+      "position": [
+        0,
+        2.45,
+        1.0
+      ],
+      "color": "fog",
+      "role": "mass"
+    },
+    {
+      "id": "post_box",
+      "kind": "box",
+      "size": [
+        0.45,
+        1.1,
+        0.4
+      ],
+      "position": [
+        -3.4,
+        0.55,
+        2.8
+      ],
+      "color": "brick",
+      "role": "prop"
+    },
+    {
+      "id": "mail_sack",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.45,
+        0.4
+      ],
+      "position": [
+        2.2,
+        0.22,
+        3.2
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "milestone",
+      "kind": "box",
+      "size": [
+        0.35,
+        0.8,
+        0.25
+      ],
+      "position": [
+        -1.8,
+        0.4,
+        -2.6
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_1",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.15,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_2",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        -3.36,
+        2.15,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_3",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        3.36,
+        2.15,
+        1.5
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "light_fixture_4",
+      "kind": "cylinder",
+      "size": [
+        0.16,
+        0.08,
+        0.16
+      ],
+      "radius": 0.08,
+      "height": 0.08,
+      "position": [
+        0.0,
+        2.35,
+        -1.2
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v03_s25_player",
+      "kind": "spawn",
+      "scene_id": "V03_S25",
+      "character_id": "char_mc",
+      "label": "V03_S25 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s25_player",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_mc",
+      "label": "V03_S25 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s25_charlotte",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_charlotte",
+      "label": "V03_S25 charlotte",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s25_joan",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_joan",
+      "label": "V03_S25 joan",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_princetown_post",
+      "kind": "exit",
+      "scene_id": null,
+      "character_id": null,
+      "label": "Princetown stone bridge and post office exit",
+      "position": [
+        3.589,
+        0.02,
+        4.689
+      ],
+      "yaw": -178,
+      "radius": 1.6
+    }
+  ],
+  "lighting": "day",
+  "lights": [
+    {
+      "id": "light_1",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.15,
+        1.5
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_2",
+      "kind": "point",
+      "position": [
+        -3.36,
+        2.15,
+        1.5
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_3",
+      "kind": "point",
+      "position": [
+        3.36,
+        2.15,
+        1.5
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 10.8,
+      "lighting": "day"
+    },
+    {
+      "id": "light_4",
+      "kind": "point",
+      "position": [
+        0.0,
+        2.35,
+        -1.2
+      ],
+      "color": [
+        1.0,
+        0.9,
+        0.74
+      ],
+      "intensity": 16.0,
+      "range": 8.0,
+      "lighting": "day"
+    }
+  ]
+}
