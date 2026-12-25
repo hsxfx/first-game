@@ -92,7 +92,11 @@ def clusters(layout: dict) -> list[dict]:
     for floor in floors:
         key = round(floor_top(floor) * 5) / 5
         groups.setdefault(key, []).append(floor)
-    ceilings = [m for m in layout["modules"] if m.get("role") == "ceiling"]
+    ceilings = [
+        m
+        for m in layout["modules"]
+        if m.get("role") == "ceiling" or str(m.get("id", "")).startswith("ceiling")
+    ]
     out = []
     for top, members in sorted(groups.items()):
         min_x = min(m["position"][0] - half_extent(m)[0] for m in members)
@@ -147,7 +151,7 @@ def fixture(light_id: str, position: tuple[float, float, float]) -> dict:
         "height": 0.08,
         "position": [round(position[0], 3), round(position[1], 3), round(position[2], 3)],
         "color": "lamp",
-        "role": "light",
+        "role": "prop",
     }
 
 

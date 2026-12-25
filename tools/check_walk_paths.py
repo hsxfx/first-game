@@ -22,6 +22,16 @@ MIN_DOOR_H = 1.80
 TALK_RADIUS = 2.4
 WALK_ROLES = {"floor", "step"}
 BLOCK_ROLES = {"wall", "prop", "mass", "door"}
+
+
+def unmarked_modules(layout):
+    """A module must be a walkable floor or stair, or a blocking solid."""
+    issues = []
+    for module in layout.get("modules") or []:
+        role = module.get("role")
+        if role not in WALK_ROLES and role not in BLOCK_ROLES:
+            issues.append(f"unmarked module {module.get('id')} role {role!r}")
+    return issues
 WATER_IDS = {"water", "drop"}
 
 
@@ -334,8 +344,13 @@ def main():
     door_fails = []
     marker_fails = []
     exit_fails = []
+    role_fails = []
+    marked = 0
     for slug, scenes in sorted(by_slug.items()):
         layout = layouts[slug]
+        for issue in unmarked_modules(layout):
+            role_fails.append(f"{slug}: {issue}")
+        marked += len(layout.get("modules") or [])
         grid = build_walk(layout)
         markers = {m["id"]: m for m in layout["markers"]}
         exits = [m for m in layout["markers"] if m.get("kind") == "exit"]
@@ -404,6 +419,10 @@ def main():
                     )
 
     print(f"maps checked: {len(by_slug)} scenes: {len(staging)}")
+    print(f"modules marked: {marked}")
+    print(f"role fails: {len(role_fails)}")
+    for line in role_fails:
+        print(" ", line)
     print(f"path fails: {len(path_fails)}")
     for line in path_fails:
         print(" ", line)
@@ -416,7 +435,7 @@ def main():
     print(f"exit fails: {len(exit_fails)}")
     for line in exit_fails:
         print(" ", line)
-    if path_fails or marker_fails or door_fails or exit_fails:
+    if path_fails or marker_fails or door_fails or exit_fails or role_fails:
         sys.exit(1)
     print("ok")
 

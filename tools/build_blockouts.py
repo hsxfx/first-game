@@ -102,8 +102,9 @@ def build_map(layout: dict, out_glb: str, out_obj: str) -> dict:
     named = []
     for module in layout["modules"]:
         mesh = transform_mesh(mesh_for(module), module["position"], module.get("yaw", 0))
-        emissive = (0.55, 0.38, 0.12) if module.get("role") == "light" else None
-        if module.get("role") == "light" and layout.get("lighting") == "night":
+        fixture = module.get("role") == "light" or str(module.get("id", "")).startswith("light_fixture_")
+        emissive = (0.55, 0.38, 0.12) if fixture else None
+        if fixture and layout.get("lighting") == "night":
             emissive = (0.36, 0.20, 0.06)
         mat = scene.material(color_of(module.get("color", "plaster")), module["id"], emissive)
         extras = {

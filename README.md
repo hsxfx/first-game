@@ -92,6 +92,8 @@ Each V03–V05 map has one exit marker, `exit_<map>`, in a doorway the player ca
 
 Each V03–V05 map also carries original point lights and small lamp fixtures so the room reads in the viewer. A map whose converted scenes all start at night uses a darker, warmer light. Maps used by both a day scene and a night scene keep the day light.
 
+Every module on those maps is marked in the layout role field. A floor, stair, or landing is walkable (`floor` or `step`). A wall, closed door leaf, window, ceiling, lamp fixture, or other solid prop is blocking (`wall`, `door`, `prop`, or `mass`). Door gaps stay open.
+
 The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless indoor figure distinct from the generic clerk.
 
 ## Rebuild
@@ -100,6 +102,7 @@ The night confidential clerk in V04_S24 uses `char_npc_night_clerk`, a hatless i
 python3 tools/add_later_blockouts.py
 python3 tools/place_exits.py
 python3 tools/add_later_lights.py
+python3 tools/mark_later_roles.py
 python3 tools/build_blockouts.py
 python3 tools/write_later_maps.py
 python3 tools/check_assets.py
