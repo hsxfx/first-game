@@ -1782,6 +1782,90 @@ def add_study_door_handle(scene: Scene, mats: dict) -> None:
     face_quad("study_door_handle_shadow_lever", -0.138, 0.980, -0.038, 1.000, -10.670, handle_shadow)
 
 
+def add_hall_left_pier(scene: Scene, mats: dict) -> None:
+    """Give the pale pier between the glazed tile and the far door block relief.
+
+    The far-wall courses on that pier read as flat stacked slabs. Proud blocks,
+    recessed joints, and a side return use the stone and plaster already there.
+    The far door, tile wall, and hall brick stay where they are.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "module_id": "passage_far_wall"}
+    stone, plaster, mortar = mats["stone_brick"], mats["plaster"], mats["mortar"]
+    # Pier face sits between the west tile wall and the far-door casing.
+    # The casing stands in front of the old far-wall courses, so the pier has to
+    # come forward or its return stays hidden and the blocks read as flat slabs.
+    x0, x1 = -0.800, -0.452
+    bed_front = -10.860
+    add_box(
+        scene,
+        "hall_left_pier_bed",
+        (x1 - x0, 2.70, 0.030),
+        ((x0 + x1) / 2, 1.36, bed_front - 0.015),
+        0,
+        mortar,
+        extras,
+    )
+
+    body_depth = 0.070
+    body_front = -10.748
+    body_z = body_front - body_depth / 2.0
+    face_depth = 0.022
+    face_front = -10.722
+    face_z = face_front - face_depth / 2.0
+    joint = 0.034
+
+    def course(prefix, y0, y1, block_h, material):
+        row = 0
+        y = y0 + block_h / 2
+        while y + block_h / 2 <= y1 + 0.01:
+            shift = 0.0 if row % 2 == 0 else 0.10
+            cursor = x0 - shift
+            index = 0
+            while cursor < x1 - 0.02:
+                a0 = max(x0, cursor)
+                a1 = min(x1, cursor + 0.20)
+                cursor += 0.20
+                span = a1 - a0 - joint
+                height = block_h - joint
+                if span < 0.05:
+                    continue
+                cx = (a0 + a1) / 2
+                # Body is the block thickness. The inset face leaves a rim so the edge reads.
+                add_box(scene, f"{prefix}_{row}_{index}", (span, height, body_depth), (cx, y, body_z), 0, material, extras)
+                face_span = span - 0.022
+                face_h = height - 0.022
+                if face_span > 0.03 and face_h > 0.03:
+                    add_box(
+                        scene,
+                        f"{prefix}_{row}_{index}_face",
+                        (face_span, face_h, face_depth),
+                        (cx, y, face_z),
+                        0,
+                        material,
+                        extras,
+                    )
+                index += 1
+            y += block_h
+            row += 1
+
+    course("hall_left_pier_dado", 0.03, 1.45, 0.21, stone)
+    add_box(
+        scene,
+        "hall_left_pier_rail",
+        (x1 - x0 - 0.016, 0.058, body_depth + 0.016),
+        ((x0 + x1) / 2, 1.50, body_z + 0.006),
+        0,
+        stone,
+        extras,
+    )
+    course("hall_left_pier_upper", 1.56, 2.70, 0.23, plaster)
+    # Door-side return faces the hall camera. Stop short of the casing.
+    add_box(scene, "hall_left_pier_edge_door", (0.034, 1.44, 0.150), (x1 - 0.008, 0.74, -10.790), 0, stone, extras)
+    add_box(scene, "hall_left_pier_edge_door_upper", (0.032, 1.12, 0.142), (x1 - 0.008, 2.12, -10.786), 0, plaster, extras)
+    add_box(scene, "hall_left_pier_edge_tile", (0.028, 1.44, 0.140), (x0 + 0.008, 0.74, -10.792), 0, stone, extras)
+    add_box(scene, "hall_left_pier_edge_tile_upper", (0.026, 1.12, 0.132), (x0 + 0.008, 2.12, -10.788), 0, plaster, extras)
+
+
 def add_hall_side_panel(scene: Scene, mats: dict) -> None:
     """Finish the plain panel beside the far door as a framed paneled wood door.
 
@@ -1972,6 +2056,7 @@ def dress(slug: str) -> None:
         add_yard_masonry(scene, layout["modules"], mats)
         add_back_door_closure(scene, mats)
         add_hall_right_wall(scene, mats)
+        add_hall_left_pier(scene, mats)
         add_back_door_leaf_face(scene, mats)
         add_study_door_leaf_face(scene, mats)
         add_study_door_handle(scene, mats)
