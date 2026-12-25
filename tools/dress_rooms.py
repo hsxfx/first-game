@@ -458,7 +458,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["leaf_panel"] = scene.material_pbr("leaf_panel", (0.62, 0.50, 0.38), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.08, 0.045, 0.022), emissive_texture=wood[0], double_sided=True)
     mats["leaf_groove"] = scene.material_pbr("leaf_groove", (0.22, 0.13, 0.07), texture=wood[0], roughness=1, emissive=(0.035, 0.02, 0.01), emissive_texture=wood[0], double_sided=True)
     mats["leaf_edge"] = scene.material_pbr("leaf_edge", (1, 1, 1), texture=wood[0], normal=wood[1], rough_tex=wood[2], roughness=1, emissive=(0.34, 0.20, 0.10), emissive_texture=wood[0], double_sided=True)
-    mats["leaf_brass"] = scene.material_pbr("leaf_brass", (0.80, 0.62, 0.28), metallic=0.55, roughness=0.32, emissive=(0.22, 0.14, 0.04), double_sided=True)
+    mats["leaf_brass"] = scene.material_pbr("leaf_brass", (0.86, 0.66, 0.28), metallic=0.68, roughness=0.30, emissive=(0.16, 0.10, 0.03), double_sided=True)
+    mats["leaf_brass_edge"] = scene.material_pbr("leaf_brass_edge", (0.48, 0.32, 0.12), metallic=0.58, roughness=0.40, emissive=(0.07, 0.042, 0.012), double_sided=True)
+    mats["leaf_handle_shadow"] = scene.material_pbr("leaf_handle_shadow", (0.12, 0.07, 0.03), roughness=1, emissive=(0.018, 0.01, 0.004), double_sided=True)
     # The yard wall edge beside that jamb also turns away from the key. Light only that return.
     mats["yard_edge_brick"] = scene.material_pbr("yard_edge_brick", (1.05, 0.94, 0.84), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(1.15, 0.68, 0.42), emissive_texture=brick[0], double_sided=True)
     mats["plaster"] = scene.material_pbr("plaster", (0.92, 0.86, 0.76), texture=plaster[0], normal=plaster[1], roughness=0.92, double_sided=True)
@@ -1571,7 +1573,8 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
     """
     extras = {"part": "door_leaf", "dressed_trim": True, "module_id": "back_door"}
     wood = mats["hall_wood"]
-    recess, groove, edge, brass = mats["leaf_panel"], mats["leaf_groove"], mats["leaf_edge"], mats["leaf_brass"]
+    recess, groove, edge = mats["leaf_panel"], mats["leaf_groove"], mats["leaf_edge"]
+    brass, brass_edge, handle_shadow = mats["leaf_brass"], mats["leaf_brass_edge"], mats["leaf_handle_shadow"]
 
     def face_quad(name, x0, y0, z0, x1, y1, z1, material):
         # Hall-facing chamfer. Left edge sits back on the leaf, right edge meets the raised front.
@@ -1585,7 +1588,7 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
             extras,
         )
 
-    def brass_bar(name, radius, length, position, yaw, pitch):
+    def brass_bar(name, radius, length, position, yaw, pitch, material):
         arrays = cylinder_arrays(radius, length, 16)
         positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
         # Close the open ends so the rose and the lever read as solid metal.
@@ -1614,7 +1617,7 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
                     arrays[3].extend((base, a, b))
                 else:
                     arrays[3].extend((base, b, a))
-        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], brass, extras)
+        scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
     # Hall face of the leaf is about z=-7.273. The recess is a hall-facing sheet,
     # so it has no side that can open a dark strip beside the brick.
@@ -1654,12 +1657,18 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
     face_quad("back_door_leaf_panel_upper_edge", 1.028, 1.158, -7.262, 1.072, 1.898, panel_front, edge)
     face_quad("back_door_leaf_panel_lower_edge", 1.028, 0.232, -7.262, 1.072, 0.992, panel_front, edge)
 
-    # Lever handle on the visible stile. The rose faces the hall, and the lever stands off it.
-    brass_bar("back_door_leaf_handle_rose", 0.028, 0.016, (0.968, 1.205, -7.186), 0, 90)
-    brass_bar("back_door_leaf_handle_neck", 0.010, 0.030, (0.968, 1.205, -7.168), 0, 90)
-    brass_bar("back_door_leaf_handle_lever", 0.011, 0.108, (1.028, 1.188, -7.156), 90, 90)
-    brass_bar("back_door_leaf_handle_tip", 0.016, 0.018, (1.086, 1.188, -7.156), 0, 90)
-    add_box(scene, "back_door_leaf_handle_shadow", (0.10, 0.008, 0.010), (1.030, 1.172, -7.168), 0, groove, extras)
+    # Lever handle on the visible stile. A darker rim and a shadow on the leaf
+    # give the rose and lever thickness. The lever stands off the rose.
+    brass_bar("back_door_leaf_handle_rose_rim", 0.034, 0.028, (0.968, 1.205, -7.184), 0, 90, brass_edge)
+    brass_bar("back_door_leaf_handle_rose", 0.026, 0.012, (0.968, 1.205, -7.168), 0, 90, brass)
+    brass_bar("back_door_leaf_handle_neck", 0.012, 0.034, (0.968, 1.205, -7.152), 0, 90, brass_edge)
+    brass_bar("back_door_leaf_handle_lever", 0.015, 0.112, (1.030, 1.186, -7.142), 90, 90, brass)
+    brass_bar("back_door_leaf_handle_lever_edge", 0.016, 0.104, (1.028, 1.174, -7.152), 90, 90, brass_edge)
+    brass_bar("back_door_leaf_handle_tip", 0.019, 0.016, (1.090, 1.186, -7.142), 0, 90, brass)
+    brass_bar("back_door_leaf_handle_tip_rim", 0.021, 0.010, (1.090, 1.186, -7.150), 0, 90, brass_edge)
+    # Flat shadow on the leaf. A box side read as a pale tab beside the rose.
+    face_quad("back_door_leaf_handle_shadow_rose", 0.930, 1.164, -7.198, 0.992, 1.190, -7.198, handle_shadow)
+    face_quad("back_door_leaf_handle_shadow_lever", 0.986, 1.148, -7.198, 1.086, 1.168, -7.198, handle_shadow)
 
 
 def add_hall_side_panel(scene: Scene, mats: dict) -> None:
