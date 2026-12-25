@@ -32,6 +32,7 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | Lestrade parlor night map | Original geometry from `source/layouts/lestrade_parlor_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Southbank clinic night map | Original geometry from `source/layouts/southbank_clinic_night.json` and `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | V01 and V02 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
+| Location props on every map | Original boxes and cylinders added in `source/layouts/*.json` | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 
