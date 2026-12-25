@@ -31,19 +31,58 @@ const fill = new THREE.DirectionalLight(0xd5deea, 0.0);
 fill.position.set(-5, 4, -3);
 scene.add(fill, fill.target);
 
+function attachMapLights(mapScene, night, dressed) {
+  mapScene.traverse((obj) => {
+    const extras = obj.userData || {};
+    if (extras.kind !== "light") return;
+    const color = extras.color || [1, 0.84, 0.48];
+    const base = extras.intensity || 1.6;
+    // Dressed fixtures sit inside their own mesh, centimetres from the ceiling.
+    // Hang the lamp into the room and lower the candela so the fixture and the
+    // plaster around it stay short of clipping.
+    const ceiling = extras.light_kind === "ceiling";
+    const intensity = dressed
+      ? Math.min(base, ceiling ? 0.55 : 0.85) * (night ? 0.45 : 1)
+      : base * (night ? 0.45 : 1);
+    const distance = extras.distance || 8;
+    const lamp = new THREE.PointLight(
+      new THREE.Color(color[0], color[1], color[2]),
+      intensity,
+      distance,
+      dressed ? 2 : 1.6
+    );
+    const local = new THREE.Vector3(0, -0.05, 0);
+    if (dressed && obj.isMesh && obj.geometry) {
+      obj.geometry.computeBoundingBox();
+      obj.geometry.boundingBox.getCenter(local);
+      local.y -= ceiling ? 0.72 : 0.12;
+    }
+    lamp.position.copy(local);
+    obj.add(lamp);
+  });
+}
+
 function applyRoomLights(mapScene, night, dressed) {
+  hemi.intensity = night ? 0.14 : 0.42;
+  hemi.color.set(0xc9d2dc);
+  hemi.groundColor.set(0x3a2a20);
   if (dressed) {
-    // One key and one fill. Point lamps stay in the mesh but do not add light.
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = night ? 1.05 : 1.18;
+    renderer.toneMappingExposure = night ? 1.0 : 1.08;
     scene.fog.near = 40;
     scene.fog.far = 80;
-    hemi.intensity = 0;
-    key.intensity = night ? 1.2 : 1.55;
+    // Downward faces miss the key and the camera fill. The hemisphere ground
+    // term is the only shared light that reaches a ceiling underside, so keep
+    // that bounce bright enough for plaster, wood, and stone.
+    hemi.color.set(0xdce4ec);
+    hemi.groundColor.set(0xf2e6d4);
+    hemi.intensity = night ? 0.42 : 1.35;
+    key.intensity = night ? 0.95 : 1.35;
     key.color.set(night ? 0xb7c4d6 : 0xffe1c2);
     key.position.set(4.5, 7.5, 3.2);
-    fill.intensity = night ? 0.7 : 1.05;
+    fill.intensity = night ? 0.55 : 0.88;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
+    attachMapLights(mapScene, night, true);
     return;
   }
   renderer.toneMapping = THREE.NoToneMapping;
@@ -51,25 +90,10 @@ function applyRoomLights(mapScene, night, dressed) {
   scene.fog.near = 18;
   scene.fog.far = 42;
   fill.intensity = 0;
-  hemi.intensity = night ? 0.14 : 0.42;
   key.intensity = night ? 0.16 : 0.48;
   key.color.set(night ? 0x8ea0b8 : 0xffe2b8);
   key.position.set(6, 10, 4);
-  mapScene.traverse((obj) => {
-    const extras = obj.userData || {};
-    if (extras.kind !== "light") return;
-    const color = extras.color || [1, 0.84, 0.48];
-    const intensity = (extras.intensity || 1.6) * (night ? 0.45 : 1);
-    const distance = extras.distance || 8;
-    const lamp = new THREE.PointLight(
-      new THREE.Color(color[0], color[1], color[2]),
-      intensity,
-      distance,
-      1.6
-    );
-    lamp.position.set(0, -0.05, 0);
-    obj.add(lamp);
-  });
+  attachMapLights(mapScene, night, false);
 }
 
 const loader = new GLTFLoader();
