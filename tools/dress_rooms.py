@@ -584,6 +584,24 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     scene.nodes.append(holder)
 
 
+def dress_tea_table_wood(scene: Scene, wood_material: int) -> None:
+    """CoffeeTable_01 ships black vertex colors, which hide its texture in the viewer.
+
+    Keep the modeled top and legs, and cover them with the room oak so the table reads as wood.
+    """
+    holder = next(node for node in scene.nodes if node.get("name") == "parlor_tea_table")
+    stack = list(holder.get("children") or [])
+    while stack:
+        node = scene.nodes[stack.pop()]
+        stack.extend(node.get("children") or [])
+        if "mesh" not in node:
+            continue
+        for prim in scene.meshes[node["mesh"]]["primitives"]:
+            prim["material"] = wood_material
+            prim["attributes"].pop("COLOR_0", None)
+            prim["attributes"].pop("COLOR_1", None)
+
+
 def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
     arrays = box_arrays(*size, tile=1.2)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
@@ -1625,6 +1643,8 @@ def dress(slug: str) -> None:
             place_books(scene, item)
         else:
             append_gltf(scene, model_folder(item), item["name"], item["pos"], item["yaw"], item["scale"])
+    if slug == "baker_street_221b":
+        dress_tea_table_wood(scene, mats["wood"])
     for marker in layout["markers"]:
         extras = {
             "marker_id": marker["id"],
