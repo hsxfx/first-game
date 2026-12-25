@@ -1849,19 +1849,49 @@ def add_hall_left_pier(scene: Scene, mats: dict) -> None:
             row += 1
 
     course("hall_left_pier_dado", 0.03, 1.45, 0.21, stone)
-    add_box(
-        scene,
-        "hall_left_pier_rail",
-        (x1 - x0 - 0.016, 0.058, body_depth + 0.016),
-        ((x0 + x1) / 2, 1.50, body_z + 0.006),
-        0,
-        stone,
-        extras,
-    )
+    # The last dado course stops short of the rail, and the rail itself was one slab.
+    # Fill that gray band with the same proud blocks and joints as the courses above.
+    course("hall_left_pier_band", 1.28, 1.46, 0.18, stone)
+    rail_y = 1.528
+    rail_h = 0.078
+    rail_joint = 0.028
+    shift = 0.10
+    cursor = x0 - shift
+    rail_i = 0
+    while cursor < x1 - 0.02:
+        a0 = max(x0, cursor)
+        a1 = min(x1, cursor + 0.20)
+        cursor += 0.20
+        span = a1 - a0 - rail_joint
+        if span < 0.05:
+            continue
+        cx = (a0 + a1) / 2
+        add_box(
+            scene,
+            f"hall_left_pier_rail_{rail_i}",
+            (span, rail_h - 0.012, body_depth + 0.010),
+            (cx, rail_y, body_z + 0.004),
+            0,
+            stone,
+            extras,
+        )
+        face_span = span - 0.018
+        if face_span > 0.03:
+            add_box(
+                scene,
+                f"hall_left_pier_rail_{rail_i}_face",
+                (face_span, rail_h - 0.024, face_depth),
+                (cx, rail_y, face_z),
+                0,
+                stone,
+                extras,
+            )
+        rail_i += 1
     course("hall_left_pier_upper", 1.56, 2.70, 0.23, plaster)
     # Door-side return faces the hall camera. Stop short of the casing.
     add_box(scene, "hall_left_pier_edge_door", (0.034, 1.44, 0.150), (x1 - 0.008, 0.74, -10.790), 0, stone, extras)
     add_box(scene, "hall_left_pier_edge_door_upper", (0.032, 1.12, 0.142), (x1 - 0.008, 2.12, -10.786), 0, plaster, extras)
+    add_box(scene, "hall_left_pier_edge_band", (0.032, 0.22, 0.146), (x1 - 0.008, 1.42, -10.788), 0, stone, extras)
     add_box(scene, "hall_left_pier_edge_tile", (0.028, 1.44, 0.140), (x0 + 0.008, 0.74, -10.792), 0, stone, extras)
     add_box(scene, "hall_left_pier_edge_tile_upper", (0.026, 1.12, 0.132), (x0 + 0.008, 2.12, -10.788), 0, plaster, extras)
 
