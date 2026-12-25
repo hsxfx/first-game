@@ -1749,6 +1749,24 @@ def add_study_door_leaf_face(scene: Scene, mats: dict) -> None:
     add_box(scene, "study_door_leaf_panel_lower", (0.62, 0.76, panel_depth), (0.200, 0.612, panel_z), 0, wood, extras)
 
 
+def add_study_door_stile_joints(scene: Scene, mats: dict) -> None:
+    """Light the far-door joints so they read as recessed wood, not black gaps.
+
+    The jamb sides that face the leaf, and the casing sides that face the jambs,
+    turn away from the key and fall to black. A hall-wood skin sits only on
+    those reveals. Stiles, panels, the handle, and the side door stay where they are.
+    """
+    extras = {"part": "door_frame", "dressed_trim": True, "module_id": "study_door"}
+    wood = mats["hall_wood"]
+    # Jamb inner faces: left x=-0.255, right x=0.655. Keep the skin in the reveal,
+    # short of the stile, and carry it up to the head so the joint does not open.
+    add_box(scene, "study_door_jamb_l_joint", (0.008, 2.18, 0.168), (-0.251, 1.09, -10.778), 0, wood, extras)
+    add_box(scene, "study_door_jamb_r_joint", (0.008, 2.18, 0.168), (0.651, 1.09, -10.778), 0, wood, extras)
+    # Casing inner faces stand proud of the jambs: left x=-0.380, right x=0.780.
+    add_box(scene, "study_door_case_l_joint", (0.006, 2.24, 0.040), (-0.377, 1.12, -10.670), 0, wood, extras)
+    add_box(scene, "study_door_case_r_joint", (0.006, 2.24, 0.040), (0.777, 1.12, -10.670), 0, wood, extras)
+
+
 def add_study_door_handle(scene: Scene, mats: dict) -> None:
     """Replace the far door's flat plate with a lever handle that has thickness.
 
@@ -2086,6 +2104,7 @@ def dress(slug: str) -> None:
         add_back_door_leaf_face(scene, mats)
         add_study_door_leaf_face(scene, mats)
         add_study_door_handle(scene, mats)
+        add_study_door_stile_joints(scene, mats)
         add_hall_side_panel(scene, mats)
         add_duty_desk_drawers(scene, mats)
     for item in PLACEMENTS[slug]:
