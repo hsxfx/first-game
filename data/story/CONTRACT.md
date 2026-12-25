@@ -13,6 +13,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `manifest.json` — entry scene, converted scene paths, location aliases
 - `locations.json` — script `location_id` values and the aliases `whitechapel` and `221b`
 - `order.json` — play order of converted scenes inside each volume and each route
+- `effects.json` — every converted choice effect, stored as written, with schema variants
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
@@ -83,6 +84,14 @@ Some released scenes store `location_id` on the scene object instead of `meta`. 
 Each location lists the converted scenes that use it, with that scene's own `location`, `time`, and `bg_asset_id`.
 
 `locations.json` also has a `scenes` list with every converted scene id, its `location_id`, speakers copied from the script, and `next_scene_id` when the source names one. Scenes with no `location_id` are still in that list.
+
+## Effects
+
+`effects.json` lists every converted scene and each choice effect exactly as that scene file stores it. Each row names the node, the choice, the flag id and value when the stored effect has them, and the stored effect itself.
+
+Schema variants stay distinct. A flag id in `key` is not rewritten to `flag_id`. A map is not rewritten into a list. A string effect keeps its stored text, including a `flag:`, `clue:`, `item:`, or `risk:` prefix. When the stored effect has no value, `value` is null and `value_present` is false.
+
+No converted node stores its own `effects` field. Effects are on choice options. The `choices` array repeats the same options as `nodes`, and `effects.json` counts each option once.
 
 ## Flags
 
