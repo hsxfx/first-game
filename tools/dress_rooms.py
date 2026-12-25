@@ -70,6 +70,7 @@ HIDE = {
         "tea_table",
         "prop_teapot",
         "vials_delivered",
+        "newspaper_pile",
         "fireplace",
         "fire",
         "mantel",
@@ -175,6 +176,10 @@ PLACEMENTS = {
         {"books": (4,), "name": "tea_book_apart", "pos": (-0.22, 3.383, -8.46), "yaw": -72, "gap": 0.0, "lean": 10, "scale": 1.0},
         {"books": (9,), "name": "tea_flat_book", "pos": (0.02, 3.383, -8.40), "yaw": 18, "gap": 0.0, "lean": 0, "scale": 1.12, "flat": True, "cover_up": True},
         {"books": (16,), "name": "tea_flat_book_upper", "pos": (0.04, 3.424, -8.42), "yaw": -8, "gap": 0.0, "lean": 0, "scale": 1.02, "flat": True, "cover_up": True},
+        # Floor volumes replace the newspaper-pile cube in front of the tea table.
+        {"books": (2, 7, 11, 15, 19), "name": "floor_books_stand", "pos": (1.16, 2.90, -8.16), "yaw": 12, "gap": 0.01, "lean": 8, "scale": 1.08},
+        {"books": (5,), "name": "floor_books_flat", "pos": (1.46, 2.90, -8.02), "yaw": -18, "gap": 0.0, "lean": 0, "scale": 1.12, "flat": True, "cover_up": True},
+        {"books": (13,), "name": "floor_books_flat_upper", "pos": (1.47, 2.934, -8.01), "yaw": 6, "gap": 0.0, "lean": 0, "scale": 1.04, "flat": True, "cover_up": True},
         # Spines face the parlor. Rows fill each shelf and leave the two shelf lamps clear.
         {"books": (1, 3, 5, 8, 10, 13, 15, 18, 2, 7, 11, 14, 17, 19, 0, 4, 6, 9, 12, 16, 1, 5, 8, 11, 14, 18, 3, 7, 10, 15, 19, 2, 6), "name": "parlor_shelf_books_low", "pos": (2.62, 3.012, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
         {"books": (2, 5, 8, 11, 14, 17, 0, 3, 6, 9, 12, 15, 18, 1, 4, 7, 10, 13, 16, 19, 2, 6, 9, 13, 17, 0, 4, 8, 12, 16, 1, 5, 9), "name": "parlor_shelf_books_mid", "pos": (2.62, 3.297, -6.94), "yaw": -90, "gap": 0.002, "lean": 0, "scale": 0.94},
