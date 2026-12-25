@@ -85,10 +85,16 @@ function applyRoomLights(mapScene, night, dressed, mapUrl) {
     if (mapUrl === "assets/maps/whitechapel_apothecary.glb") {
       if (!scene.environment) {
         const envScene = new THREE.Scene();
-        envScene.background = new THREE.Color(0x6d736e);
-        envScene.add(new THREE.HemisphereLight(0xd8e0e2, 0x6a5844, 1.15));
+        envScene.background = new THREE.Color(0x4e5652);
+        envScene.add(new THREE.HemisphereLight(0xe4ecee, 0x6a5844, 0.85));
+        const envKey = new THREE.DirectionalLight(0xfff1d8, 2.6);
+        envKey.position.set(-2.4, 3.2, 1.1);
+        envScene.add(envKey);
+        const envCool = new THREE.DirectionalLight(0xd2dee6, 1.5);
+        envCool.position.set(-4.2, 2.1, -0.6);
+        envScene.add(envCool);
         const pmrem = new THREE.PMREMGenerator(renderer);
-        scene.environment = pmrem.fromScene(envScene, 0.08).texture;
+        scene.environment = pmrem.fromScene(envScene, 0.04).texture;
         pmrem.dispose();
       }
       // The plate room is dim: warm lamp, cool fogged glass, small stove fire.
@@ -106,7 +112,7 @@ function applyRoomLights(mapScene, night, dressed, mapUrl) {
       const lamp = new THREE.PointLight(0xffb15a, night ? 0.34 : 0.46, 3.6, 2);
       lamp.position.set(0.16, 1.32, 0.50);
       mapScene.add(lamp);
-      const windowLight = new THREE.PointLight(0xd5dee0, night ? 0.28 : 0.40, 4.2, 2);
+      const windowLight = new THREE.PointLight(0xd5dee0, night ? 0.22 : 0.30, 4.2, 2);
       windowLight.position.set(-2.42, 1.74, -0.60);
       mapScene.add(windowLight);
       const stoveLight = new THREE.PointLight(0xff6a28, night ? 0.10 : 0.14, 0.55, 2);

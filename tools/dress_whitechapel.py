@@ -33,11 +33,11 @@ CHEM_BOTTLES = (
     ("chemistry_set_bottle_clear_b", "chemistry_set_bottle_clear_b_cork", "chemistry_set_bottle_label_g", 2.10),
 )
 CHEM_TINTS = (
-    (0.46, 0.22, 0.07),
-    (0.30, 0.14, 0.05),
-    (0.58, 0.62, 0.52),
-    (0.20, 0.36, 0.32),
-    (0.50, 0.28, 0.08),
+    (0.46, 0.22, 0.06),
+    (0.28, 0.12, 0.04),
+    (0.42, 0.48, 0.40),
+    (0.14, 0.28, 0.22),
+    (0.40, 0.18, 0.05),
 )
 WINE = MODELS / "wine_bottles_01"
 WINE_BOTTLES = (
@@ -86,27 +86,26 @@ def add_apothecary_materials(scene, mats: dict) -> None:
     )
     mats["cast_iron"] = scene.material_pbr(
         "cast_iron",
-        (0.78, 0.80, 0.84),
+        (0.62, 0.63, 0.66),
         texture=scene.texture(ART / "soot_iron.jpg"),
-        metallic=0.42,
-        roughness=0.58,
+        metallic=0.62,
+        roughness=0.46,
         double_sided=True,
     )
     mats["apothecary_brass"] = scene.material_pbr(
         "apothecary_brass",
-        (0.72, 0.56, 0.28),
+        (0.78, 0.60, 0.28),
         texture=scene.texture(ART / "worn_brass.jpg"),
-        metallic=0.36,
-        roughness=0.42,
-        emissive=(0.012, 0.007, 0.002),
+        metallic=0.72,
+        roughness=0.32,
         double_sided=True,
     )
     mats["mortar_brass"] = scene.material_pbr(
         "mortar_brass",
-        (0.74, 0.56, 0.26),
+        (0.80, 0.60, 0.26),
         texture=scene.texture(ART / "worn_brass.jpg"),
-        metallic=0.48,
-        roughness=0.38,
+        metallic=0.74,
+        roughness=0.30,
         double_sided=True,
     )
     mats["mortar_inside"] = scene.material_pbr(
@@ -119,29 +118,29 @@ def add_apothecary_materials(scene, mats: dict) -> None:
     )
     mats["fog_glass"] = scene.material_pbr(
         "fog_glass",
-        (0.86, 0.88, 0.90),
+        (0.96, 0.97, 0.98),
         texture=scene.texture(ART / "fogged_glass.jpg"),
-        metallic=0.04,
-        roughness=0.48,
-        emissive=(0.006, 0.007, 0.008),
+        metallic=0.0,
+        roughness=0.34,
+        emissive=(0.070, 0.076, 0.078),
         double_sided=True,
     )
     mats["fog_blank"] = scene.material_pbr(
         "fog_blank", (0.62, 0.64, 0.66), texture=scene.texture(ART / "fog_pane.jpg"), roughness=1, emissive=(0.03, 0.032, 0.034), double_sided=True
     )
-    mats["lead_came"] = scene.material_pbr("lead_came", (0.07, 0.07, 0.065), metallic=0.12, roughness=0.70, double_sided=True)
+    mats["lead_came"] = scene.material_pbr("lead_came", (0.045, 0.044, 0.040), metallic=0.28, roughness=0.62, double_sided=True)
     mats["window_rebate"] = scene.material_pbr("window_rebate", (0.08, 0.07, 0.06), roughness=0.92, double_sided=True)
     mats["aged_paper"] = scene.material_pbr(
-        "aged_paper", (0.98, 0.94, 0.84), texture=scene.texture(ART / "aged_paper.jpg"), roughness=0.88, double_sided=True
+        "aged_paper", (0.90, 0.86, 0.76), texture=scene.texture(ART / "aged_paper.jpg"), roughness=0.92, double_sided=True
     )
     mats["wall_paper_a"] = scene.material_pbr(
-        "wall_paper_a", (1, 1, 1), texture=scene.texture(ART / "wall_paper_a.jpg"), roughness=0.88, double_sided=True
+        "wall_paper_a", (0.90, 0.86, 0.76), texture=scene.texture(ART / "wall_paper_a.jpg"), roughness=0.92, double_sided=True
     )
     mats["wall_paper_b"] = scene.material_pbr(
-        "wall_paper_b", (1, 1, 1), texture=scene.texture(ART / "wall_paper_b.jpg"), roughness=0.88, double_sided=True
+        "wall_paper_b", (0.90, 0.86, 0.76), texture=scene.texture(ART / "wall_paper_b.jpg"), roughness=0.92, double_sided=True
     )
     mats["wall_paper_c"] = scene.material_pbr(
-        "wall_paper_c", (1, 1, 1), texture=scene.texture(ART / "wall_paper_c.jpg"), roughness=0.88, double_sided=True
+        "wall_paper_c", (0.90, 0.86, 0.76), texture=scene.texture(ART / "wall_paper_c.jpg"), roughness=0.92, double_sided=True
     )
     mats["curtain"] = scene.material_pbr(
         "curtain",
@@ -161,40 +160,28 @@ def add_apothecary_materials(scene, mats: dict) -> None:
         "book_red", (0.52, 0.18, 0.13), texture=scene.texture(TEX / "brown_leather" / "diff.jpg"), roughness=0.68, double_sided=True
     )
     mats["page_block"] = scene.material_pbr("page_block", (0.80, 0.74, 0.60), roughness=0.86, double_sided=True)
-    mats["amber_glass"] = scene.material_pbr("amber_glass", (0.46, 0.22, 0.06), metallic=0.08, roughness=0.16, emissive=(0.03, 0.012, 0.003))
-    mats["amber_fill"] = scene.material_pbr("amber_fill", (0.36, 0.14, 0.04), roughness=0.42, emissive=(0.018, 0.007, 0.002), double_sided=True)
-    mats["clear_glass"] = scene.material_pbr("clear_glass", (0.62, 0.66, 0.60), metallic=0.06, roughness=0.14, emissive=(0.02, 0.022, 0.02))
-    mats["blue_glass"] = scene.material_pbr("blue_glass", (0.28, 0.46, 0.42), metallic=0.06, roughness=0.14, emissive=(0.016, 0.028, 0.026))
-    mats["brown_glass"] = scene.material_pbr("brown_glass", (0.28, 0.12, 0.05), metallic=0.06, roughness=0.16, emissive=(0.022, 0.01, 0.004))
-    mats["cork"] = scene.material_pbr("cork", (0.54, 0.40, 0.22), roughness=0.9, double_sided=True)
     mats["bottle_label"] = scene.material_pbr(
         "bottle_label", (0.86, 0.78, 0.60), texture=scene.texture(ART / "bottle_label.jpg"), roughness=0.86, double_sided=True
     )
     mats["dull_tin"] = scene.material_pbr("dull_tin", (0.42, 0.40, 0.36), metallic=0.34, roughness=0.50, double_sided=True)
     mats["root_wood"] = scene.material_pbr("root_wood", (0.40, 0.28, 0.15), roughness=0.90, emissive=(0.02, 0.012, 0.006), double_sided=True)
     mats["dried_goods"] = scene.material_pbr("dried_goods", (0.52, 0.40, 0.20), texture=leaves[0], roughness=0.94, double_sided=True)
-    mats["herb_leaf"] = _mask_material(scene, "herb_leaf", scene.texture(ART / "herb_bunch.png"), (0.48, 0.44, 0.26))
-    mats["herb_seed"] = _mask_material(scene, "herb_seed", scene.texture(ART / "herb_seed.png"), (0.56, 0.48, 0.26))
-    mats["herb_stem"] = scene.material_pbr("herb_stem", (0.34, 0.30, 0.16), roughness=0.92, double_sided=True)
-    mats["paper_edge"] = scene.material_pbr("paper_edge", (0.78, 0.70, 0.52), roughness=0.90, double_sided=True)
-
-
-def _mask_material(scene, name: str, mask_tex: int, color) -> int:
-    scene.materials.append(
-        {
-            "name": name,
-            "pbrMetallicRoughness": {
-                "baseColorFactor": [color[0], color[1], color[2], 1.0],
-                "baseColorTexture": {"index": mask_tex},
-                "metallicFactor": 0.0,
-                "roughnessFactor": 0.94,
-            },
-            "alphaMode": "MASK",
-            "alphaCutoff": 0.22,
-            "doubleSided": True,
-        }
+    mats["herb_leaf"] = scene.material_pbr(
+        "herb_leaf",
+        (0.70, 0.66, 0.46),
+        texture=scene.texture(ART / "herb_leaf.jpg"),
+        roughness=0.88,
+        double_sided=True,
     )
-    return len(scene.materials) - 1
+    mats["herb_seed"] = scene.material_pbr(
+        "herb_seed",
+        (0.82, 0.74, 0.50),
+        texture=scene.texture(ART / "herb_seed.jpg"),
+        roughness=0.84,
+        double_sided=True,
+    )
+    mats["herb_stem"] = scene.material_pbr("herb_stem", (0.34, 0.28, 0.16), roughness=0.90, double_sided=True)
+    mats["paper_edge"] = scene.material_pbr("paper_edge", (0.78, 0.70, 0.52), roughness=0.90, double_sided=True)
 
 
 def dress_apothecary(scene, layout: dict, mats: dict) -> None:
@@ -385,21 +372,30 @@ def _load_gltf_library(scene, folder: Path, prefix: str):
 
 
 def _tint_glass(scene, index: int, color, alpha: float = 1.0) -> None:
-    """Shade real bottle meshes as medicine glass the room lights can model.
-
-    Blend and transmission both flattened these meshes into pale sprites in
-    this viewer, so the bottle keeps its cork and label and the glass stays
-    opaque enough for the round body to catch light.
-    """
+    """Keep the bottle mesh as transmitting glass. An opaque tint reads as a painted sprite."""
     mat = scene.materials[index]
     pbr = mat.setdefault("pbrMetallicRoughness", {})
-    pbr["baseColorTexture"] = {"index": scene.texture(ART / "bottle_glass.jpg")}
+    pbr.pop("baseColorTexture", None)
+    pbr.pop("metallicRoughnessTexture", None)
     pbr["baseColorFactor"] = [color[0], color[1], color[2], 1.0]
-    pbr["metallicFactor"] = 0.04
-    pbr["roughnessFactor"] = 0.22
-    mat.pop("extensions", None)
+    pbr["metallicFactor"] = 0.0
+    pbr["roughnessFactor"] = 0.06
+    mat["extensions"] = {
+        "KHR_materials_transmission": {"transmissionFactor": 0.88},
+        "KHR_materials_ior": {"ior": 1.48},
+        "KHR_materials_volume": {
+            "thicknessFactor": 0.028,
+            "attenuationColor": [max(0.04, color[0]), max(0.03, color[1]), max(0.02, color[2])],
+            "attenuationDistance": 0.055,
+        },
+    }
     mat.pop("alphaMode", None)
+    mat.pop("alphaCutoff", None)
+    mat.pop("normalTexture", None)
     mat["doubleSided"] = True
+    for extension in ("KHR_materials_transmission", "KHR_materials_ior", "KHR_materials_volume"):
+        if extension not in scene.extensions_used:
+            scene.extensions_used.append(extension)
 
 
 class StockLibrary:
@@ -432,20 +428,17 @@ class StockLibrary:
                 parts[part_name] = len(scene.meshes) - 1
             self.chem_parts.append(parts)
         wine_colors = {
-            "wine_bottles_01_glass_orange": (0.48, 0.24, 0.07),
-            "wine_bottles_01_glass_yellow": (0.46, 0.30, 0.10),
-            "wine_bottles_01_glass_clear": (0.52, 0.56, 0.48),
-            "wine_bottles_01_glass_green": (0.18, 0.32, 0.26),
-            "wine_bottles_01_wine_red": (0.36, 0.14, 0.06),
-            "wine_bottles_01_wine_clear": (0.40, 0.24, 0.10),
-            "wine_bottles_01_wine_light_red": (0.34, 0.16, 0.07),
+            "wine_bottles_01_glass_orange": (0.42, 0.18, 0.05),
+            "wine_bottles_01_glass_yellow": (0.38, 0.22, 0.06),
+            "wine_bottles_01_glass_clear": (0.46, 0.50, 0.42),
+            "wine_bottles_01_glass_green": (0.12, 0.26, 0.18),
+            "wine_bottles_01_wine_red": (0.28, 0.08, 0.04),
+            "wine_bottles_01_wine_clear": (0.34, 0.16, 0.05),
+            "wine_bottles_01_wine_light_red": (0.30, 0.10, 0.05),
         }
         for index, name in zip(self.wine["mat_map"], self.wine["mat_names"]):
             if name in wine_colors:
                 _tint_glass(scene, index, wine_colors[name])
-            elif "label" in name or name.endswith(("ftero_vinea_01", "ftero_vinea_02", "clearwater", "intertwine")) or "ftero" in name or "clearwater" in name or "intertwine" in name:
-                scene.materials[index] = json.loads(json.dumps(scene.materials[mats["bottle_label"]]))
-                scene.materials[index]["name"] = name
         self.book_names = sorted(name for name in self.books["parts"] if name.startswith("book_encyclopedia_set_01_book"))
 
     def place_chem(self, scene, name: str, pos, yaw: float, kind_index: int, scale_mul: float = 1.0) -> None:
@@ -679,39 +672,41 @@ def _pack_unit(scene, mats, extras, name: str, origin, yaw, width: float) -> Non
     )
     count = 0
     for y, height, kind in rows:
-        step = 0.062 if kind != "small" else 0.054
+        # Wine-bottle meshes are about 7.5 cm across. A tighter pitch fuses the row into a painted strip.
+        step = 0.078 if kind != "small" else 0.062
         span = width - 0.16
-        n = max(12, int(span / step))
+        n = max(10, int(span / step))
         start = -((n - 1) * step) / 2
-        for depth_i, local_z in enumerate((0.055, -0.055)):
+        for depth_i, local_z in enumerate((0.055, -0.050)):
             for i in range(n):
                 if depth_i == 1 and kind in ("jars", "mixed") and i % 3 == 1:
                     continue
                 local_x = start + i * step + (0.02 if depth_i else 0.0)
                 pos = _yaw_point((origin[0], y, origin[2]), yaw, (local_x, 0, local_z))
                 facing = yaw + ((i * 17) % 11) - 5
+                bottle_scale = 0.54 + 0.03 * (i % 3)
                 if depth_i == 0 and kind == "mixed" and i % 4 == 3:
                     STOCK.place_book(scene, f"{name}_book_{count}", pos, yaw, count, 1.08)
                 elif depth_i == 0 and kind == "jars" and i % 3 == 1:
-                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 0.58 + 0.04 * (i % 3), large=True)
+                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 0.72 + 0.04 * (i % 3), large=True)
                 elif depth_i == 0 and kind == "jars" and i % 4 == 0:
                     _tin(scene, mats, extras, f"{name}_tin_{count}", pos)
                 elif kind == "jars":
-                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 1.45 + 0.08 * (i % 3))
+                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 1.55 + 0.08 * (i % 3))
                 elif depth_i == 0 and kind == "small" and i % 5 == 0:
                     _tin(scene, mats, extras, f"{name}_tin_{count}", pos)
                 elif kind == "small":
-                    STOCK.place_chem(scene, f"{name}_small_{count}", pos, facing, i + depth_i, 1.55)
+                    STOCK.place_wine(scene, f"{name}_small_{count}", pos, facing, i + depth_i, 0.42)
                 elif depth_i == 0 and kind == "bottles" and i % 7 == 6:
                     STOCK.place_book(scene, f"{name}_book_{count}", pos, yaw, count + 3, 1.02)
                 elif kind == "bottles" and i % 6 == 5:
-                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 1.12)
+                    STOCK.place_beaker(scene, f"{name}_jar_{count}", pos, facing, 1.22)
                 elif depth_i == 0 and kind == "mixed" and i % 5 == 0:
-                    STOCK.place_beaker(scene, f"{name}_beaker_{count}", pos, facing, 1.22)
-                elif i % 2 == 0:
-                    STOCK.place_wine(scene, f"{name}_wine_{count}", pos, facing, i + int(y * 7), 0.78 + 0.04 * (i % 3))
+                    STOCK.place_beaker(scene, f"{name}_beaker_{count}", pos, facing, 1.28)
+                elif i % 5 == 0:
+                    STOCK.place_chem(scene, f"{name}_chem_{count}", pos, facing, i + depth_i + int(y * 3), 2.35)
                 else:
-                    STOCK.place_chem(scene, f"{name}_chem_{count}", pos, facing, i + depth_i + int(y * 3), 2.05)
+                    STOCK.place_wine(scene, f"{name}_wine_{count}", pos, facing, i + int(y * 7), bottle_scale)
                 count += 1
     book_x = width * 0.32
     for i in range(4):
@@ -726,7 +721,7 @@ def _pack_unit(scene, mats, extras, name: str, origin, yaw, width: float) -> Non
         (0.16, 0.08, 0.10),
         _yaw_point((origin[0], 2.418, origin[2]), yaw, (width * 0.18, 0.0, 0.03)),
         yaw,
-        mats["aged_paper"],
+        mats["shop_wood"],
         extras,
     )
     if name == "left_unit":
@@ -742,24 +737,21 @@ def _pack_brackets(scene, mats, extras) -> None:
     for shelf, y in enumerate((1.398, 1.818)):
         for i in range(8):
             pos = (-2.90, y, -1.84 + i * 0.078)
-            if i % 2 == 0:
-                STOCK.place_chem(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 1.85)
+            if i % 3 == 0:
+                STOCK.place_chem(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 2.20)
             else:
-                STOCK.place_wine(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 0.62)
+                STOCK.place_wine(scene, f"wall_shelf_{shelf}_bottle_{i}", pos, 90, i + shelf, 0.50)
     _tin(scene, mats, extras, "wall_shelf_tin", (-2.90, 1.398, -1.14))
     STOCK.place_beaker(scene, "wall_shelf_jar", (-2.90, 1.818, -1.14), 90, 0.92)
     from dress_rooms import add_box
 
-    add_box(scene, "wall_shelf_box", (0.12, 0.07, 0.09), (-2.90, 1.433, -1.08), 90, mats["aged_paper"], extras)
+    add_box(scene, "wall_shelf_box", (0.12, 0.07, 0.09), (-2.90, 1.433, -1.08), 90, mats["shop_wood"], extras)
 
 
 def _left_counter_row(scene, mats, extras) -> None:
     for i in range(10):
         pos = (-2.54, 0.86, 0.52 + i * 0.118)
-        if i % 2 == 0:
-            STOCK.place_wine(scene, f"left_counter_bottle_{i}", pos, 90, i, 0.78)
-        else:
-            STOCK.place_chem(scene, f"left_counter_bottle_{i}", pos, 90, i, 2.15)
+        STOCK.place_wine(scene, f"left_counter_bottle_{i}", pos, 90, i, 0.56 + 0.02 * (i % 3))
     _paper_sheet(scene, mats, extras, "left_counter_paper", (0.20, 0.15), (-2.48, 0.868, 1.98), 8, mats["aged_paper"], lying=True)
 
 
@@ -820,56 +812,6 @@ def _tin(scene, mats, extras, name, pos) -> None:
     _cyl(scene, f"{name}_lid", 0.043, 0.012, (pos[0], pos[1] + 0.072, pos[2]), mats["dull_tin"], extras, segments=14)
 
 
-def _bottle(scene, mats, extras, name, pos, height: float, glass: str) -> None:
-    radius = 0.032 if height > 0.16 else 0.027
-    _lathe(
-        scene,
-        name,
-        (
-            (0.0, 0.0),
-            (radius * 0.92, 0.0),
-            (radius, height * 0.08),
-            (radius, height * 0.62),
-            (radius * 0.96, height * 0.70),
-            (radius * 0.62, height * 0.80),
-            (radius * 0.34, height * 0.88),
-            (radius * 0.30, height * 0.96),
-            (radius * 0.36, height),
-            (0.0, height),
-        ),
-        pos,
-        mats[glass],
-        extras,
-        16,
-    )
-    if glass in ("amber_glass", "brown_glass"):
-        _cyl(scene, f"{name}_fill", radius * 0.68, height * 0.46, (pos[0], pos[1] + height * 0.28, pos[2]), mats["amber_fill"] if glass == "amber_glass" else mats["brown_glass"], extras, segments=12)
-    _cyl(scene, f"{name}_label", radius * 1.04, height * 0.22, (pos[0], pos[1] + height * 0.32, pos[2]), mats["bottle_label"], extras, segments=14)
-    _cyl(scene, f"{name}_cork", radius * 0.32, height * 0.10, (pos[0], pos[1] + height + height * 0.03, pos[2]), mats["cork"], extras, segments=10)
-
-
-def _jar(scene, mats, extras, name, pos, radius, height, glass: str) -> None:
-    _lathe(
-        scene,
-        name,
-        (
-            (0.0, 0.0),
-            (radius * 0.92, 0.0),
-            (radius, height * 0.10),
-            (radius, height * 0.82),
-            (radius * 0.88, height * 0.92),
-            (radius * 0.70, height),
-            (0.0, height),
-        ),
-        pos,
-        mats[glass],
-        extras,
-        14,
-    )
-    _cyl(scene, f"{name}_contents", radius * 0.72, height * 0.52, (pos[0], pos[1] + height * 0.30, pos[2]), mats["dried_goods"], extras, segments=12)
-    _cyl(scene, f"{name}_lid", radius * 0.78, 0.012, (pos[0], pos[1] + height + 0.006, pos[2]), mats["cork"], extras, segments=12)
-
-
 def _stone_mortar(scene, mats, extras, pos) -> None:
     _lathe(
         scene,
@@ -910,25 +852,24 @@ def _stone_mortar(scene, mats, extras, pos) -> None:
 
 
 def _metal_mortar(scene, mats, extras, pos) -> None:
-    brass = mats["apothecary_brass"]
+    brass = mats["mortar_brass"]
     _lathe(
         scene,
         "counter_mortar",
         (
             (0.0, 0.0),
-            (0.046, 0.0),
-            (0.052, 0.010),
-            (0.040, 0.022),
-            (0.058, 0.034),
-            (0.086, 0.052),
-            (0.108, 0.078),
-            (0.118, 0.104),
-            (0.112, 0.118),
-            (0.096, 0.122),
-            (0.090, 0.108),
-            (0.078, 0.070),
-            (0.052, 0.040),
-            (0.0, 0.034),
+            (0.052, 0.0),
+            (0.060, 0.014),
+            (0.044, 0.030),
+            (0.066, 0.048),
+            (0.086, 0.086),
+            (0.098, 0.128),
+            (0.104, 0.154),
+            (0.094, 0.168),
+            (0.078, 0.158),
+            (0.062, 0.122),
+            (0.046, 0.082),
+            (0.0, 0.064),
         ),
         pos,
         brass,
@@ -939,34 +880,34 @@ def _metal_mortar(scene, mats, extras, pos) -> None:
         scene,
         "counter_mortar_inside",
         (
-            (0.0, 0.046),
-            (0.056, 0.050),
-            (0.080, 0.092),
-            (0.094, 0.136),
-            (0.0, 0.136),
+            (0.0, 0.068),
+            (0.042, 0.074),
+            (0.060, 0.114),
+            (0.074, 0.154),
+            (0.0, 0.154),
         ),
         pos,
         mats["mortar_inside"],
         extras,
         40,
     )
-    _cyl(scene, "counter_mortar_foot_ring", 0.050, 0.012, (pos[0], pos[1] + 0.016, pos[2]), brass, extras, segments=28, caps=False)
-    _cyl(scene, "counter_mortar_rim", 0.116, 0.010, (pos[0], pos[1] + 0.116, pos[2]), brass, extras, segments=32, caps=False)
+    _cyl(scene, "counter_mortar_foot_ring", 0.052, 0.016, (pos[0], pos[1] + 0.020, pos[2]), brass, extras, segments=32, caps=False)
+    _cyl(scene, "counter_mortar_rim", 0.100, 0.014, (pos[0], pos[1] + 0.160, pos[2]), brass, extras, segments=40, caps=False)
     _lathe(
         scene,
         "counter_pestle",
         (
             (0.0, 0.0),
-            (0.028, 0.0),
-            (0.036, 0.018),
-            (0.030, 0.042),
-            (0.014, 0.070),
-            (0.012, 0.168),
-            (0.018, 0.196),
-            (0.016, 0.214),
-            (0.0, 0.220),
+            (0.022, 0.0),
+            (0.028, 0.016),
+            (0.020, 0.040),
+            (0.012, 0.078),
+            (0.011, 0.168),
+            (0.016, 0.198),
+            (0.014, 0.216),
+            (0.0, 0.222),
         ),
-        (pos[0] + 0.018, pos[1] + 0.048, pos[2] + 0.006),
+        (pos[0] + 0.012, pos[1] + 0.070, pos[2] - 0.004),
         brass,
         extras,
         28,
@@ -997,7 +938,7 @@ def _root_bundle(scene, mats, extras, pos) -> None:
     leaves = ([], [], [], [])
     for i in range(18):
         ang = i * 20
-        _leaf_mesh(
+        _leaflet(
             leaves,
             (x + 0.02 * math.cos(math.radians(ang)), y + 0.05 + 0.01 * (i % 3), z + 0.02 * math.sin(math.radians(ang))),
             ang,
@@ -1030,54 +971,65 @@ def _stove(scene, mats, extras) -> None:
         scene,
         "stove_body",
         (
-            (0.0, 0.12),
-            (0.16, 0.12),
-            (0.22, 0.16),
-            (0.28, 0.24),
-            (0.318, 0.36),
-            (0.332, 0.50),
-            (0.324, 0.62),
-            (0.292, 0.74),
-            (0.230, 0.84),
-            (0.150, 0.90),
-            (0.0, 0.90),
+            (0.0, 0.14),
+            (0.188, 0.14),
+            (0.206, 0.18),
+            (0.228, 0.28),
+            (0.246, 0.46),
+            (0.238, 0.64),
+            (0.214, 0.80),
+            (0.168, 0.92),
+            (0.112, 0.98),
+            (0.0, 0.98),
         ),
         (x, 0.0, z),
         iron,
         extras,
         48,
     )
-    _cyl(scene, "stove_band_low", 0.336, 0.028, (x, 0.34, z), iron, extras, segments=40)
-    _cyl(scene, "stove_band_high", 0.318, 0.026, (x, 0.66, z), iron, extras, segments=40)
+    _cyl(scene, "stove_band_low", 0.252, 0.030, (x, 0.30, z), iron, extras, segments=40)
+    _cyl(scene, "stove_band_high", 0.228, 0.026, (x, 0.76, z), iron, extras, segments=40)
+    for i, ang in enumerate((0.4, 1.2, 2.0, 2.8, 3.6, 4.4, 5.2)):
+        _cyl(
+            scene,
+            f"stove_rivet_{i}",
+            0.012,
+            0.016,
+            (x + math.cos(ang) * 0.250, 0.52, z + math.sin(ang) * 0.250),
+            iron,
+            extras,
+            pitch=90,
+            segments=8,
+        )
     _cyl(scene, "stove_ash", 0.20, 0.07, (x, 0.165, z), iron, extras, segments=28)
-    add_box(scene, "stove_ash_drawer", (0.22, 0.065, 0.055), (x, 0.20, z + 0.275), 0, iron, extras)
-    add_box(scene, "stove_ash_pull", (0.06, 0.014, 0.018), (x, 0.20, z + 0.312), 0, iron, extras)
-    _cyl(scene, "stove_door_ring", 0.158, 0.036, (x, 0.49, z + 0.292), iron, extras, pitch=90, segments=36)
-    add_box(scene, "stove_firebox", (0.22, 0.24, 0.03), (x, 0.48, z + 0.258), 0, iron, extras)
+    add_box(scene, "stove_ash_drawer", (0.20, 0.065, 0.050), (x, 0.22, z + 0.236), 0, iron, extras)
+    add_box(scene, "stove_ash_pull", (0.06, 0.014, 0.018), (x, 0.22, z + 0.268), 0, iron, extras)
+    _cyl(scene, "stove_door_ring", 0.156, 0.040, (x, 0.50, z + 0.248), iron, extras, pitch=90, segments=36)
+    add_box(scene, "stove_firebox", (0.22, 0.24, 0.034), (x, 0.50, z + 0.228), 0, iron, extras)
     _lathe(
         scene,
         "stove_fire",
         ((0.0, 0.0), (0.055, 0.0), (0.070, 0.04), (0.048, 0.09), (0.0, 0.12)),
-        (x, 0.40, z + 0.250),
+        (x, 0.42, z + 0.230),
         mats["stove_fire"],
         extras,
         16,
     )
-    for i, dx in enumerate((-0.084, -0.042, 0.0, 0.042, 0.084)):
-        _cyl(scene, f"stove_bar_{i}", 0.008, 0.26, (x + dx, 0.49, z + 0.328), iron, extras, segments=10)
-    add_box(scene, "stove_handle", (0.078, 0.018, 0.028), (x + 0.175, 0.49, z + 0.318), 0, iron, extras)
-    _cyl(scene, "stove_handle_knob", 0.016, 0.022, (x + 0.214, 0.49, z + 0.318), iron, extras, pitch=90, segments=12)
+    for i, dx in enumerate((-0.072, -0.036, 0.0, 0.036, 0.072)):
+        _cyl(scene, f"stove_bar_{i}", 0.007, 0.18, (x + dx, 0.50, z + 0.268), iron, extras, segments=10)
+    add_box(scene, "stove_handle", (0.078, 0.018, 0.028), (x + 0.162, 0.50, z + 0.264), 0, iron, extras)
+    _cyl(scene, "stove_handle_knob", 0.016, 0.022, (x + 0.200, 0.50, z + 0.264), iron, extras, pitch=90, segments=12)
     _lathe(
         scene,
         "stove_lid",
         ((0.0, 0.0), (0.168, 0.0), (0.176, 0.012), (0.150, 0.028), (0.070, 0.036), (0.0, 0.036)),
-        (x, 0.90, z),
+        (x, 0.96, z),
         iron,
         extras,
         36,
     )
-    _cyl(scene, "stove_collar", 0.108, 0.080, (x, 0.948, z - 0.02), iron, extras, segments=28)
-    _cyl(scene, "stove_flue", 0.112, 0.96, (x, 1.46, z - 0.04), iron, extras, segments=32)
+    _cyl(scene, "stove_collar", 0.108, 0.080, (x, 1.008, z - 0.02), iron, extras, segments=28)
+    _cyl(scene, "stove_flue", 0.112, 0.92, (x, 1.50, z - 0.04), iron, extras, segments=32)
     _cyl(scene, "stove_flue_joint", 0.142, 0.14, (x, 1.98, z - 0.04), iron, extras, segments=32)
     _cyl(scene, "stove_flue_collar_b", 0.128, 0.05, (x, 2.08, z - 0.08), iron, extras, segments=28)
     _cyl(scene, "stove_flue_elbow", 0.118, 0.30, (x, 2.16, z - 0.16), iron, extras, pitch=90, segments=28)
@@ -1092,7 +1044,7 @@ def _window_dress(scene, mats, extras) -> None:
     half_h, half_w = WINDOW["h"] / 2, WINDOW["w"] / 2
     _yz_panel(scene, "window_fog_far", (1.90, 1.64), (wx - 0.62, wy, wz), mats["fog_blank"], extras)
     _yz_panel(scene, "window_fog_near", (1.64, 1.40), (wx - 0.28, wy, wz), mats["fog_blank"], extras)
-    # Each sash light is one fogged glass slab. Lead cames sit in front of that glass.
+    # Each diamond is fogged glass. Lead cames sit in front of those panes.
     lights = (
         ("bl", wy - half_h + 0.028, wy - 0.026, wz - half_w + 0.028, wz - 0.030),
         ("br", wy - half_h + 0.028, wy - 0.026, wz + 0.030, wz + half_w - 0.028),
@@ -1101,7 +1053,7 @@ def _window_dress(scene, mats, extras) -> None:
     )
     for name, y0, y1, z0, z1 in lights:
         _yz_panel(scene, f"window_rebate_{name}", (z1 - z0 + 0.01, y1 - y0 + 0.01), (wx - 0.018, (y0 + y1) / 2, (z0 + z1) / 2), mats["window_rebate"], extras)
-        _glass_slab(scene, f"window_glass_{name}", wx - 0.004, y0, y1, z0, z1, 0.010, mats["fog_glass"], extras)
+        _diamond_panes(scene, mats, extras, wx - 0.004, y0, y1, z0, z1)
     add_box(scene, "window_backroom_case_l", (0.20, 1.48, 0.16), (wx + 0.06, wy, wz - half_w - 0.09), 0, mats["beam_wood"], extras)
     add_box(scene, "window_backroom_case_r", (0.20, 1.48, 0.16), (wx + 0.06, wy, wz + half_w + 0.09), 0, mats["beam_wood"], extras)
     add_box(scene, "window_backroom_sill", (0.28, 0.10, 1.66), (wx + 0.11, wy - half_h - 0.06, wz), 0, mats["beam_wood"], extras)
@@ -1150,7 +1102,9 @@ def _clip_poly_rect(poly, y0, y1, z0, z1):
 
 
 def _diamond_panes(scene, mats, extras, x, y0, y1, z0, z1) -> None:
+    """Each diamond is a fogged glass solid. Lead cames sit in front of these panes."""
     spacing = 0.118
+    thickness = 0.008
     c0 = math.floor((z0 - y1) / spacing) * spacing
     d0 = math.floor((z0 + y0) / spacing) * spacing
     n = 0
@@ -1166,24 +1120,64 @@ def _diamond_panes(scene, mats, extras, x, y0, y1, z0, z1) -> None:
                 positions, normals, uvs, indices = [], [], [], []
                 cy = sum(p[0] for p in clipped) / len(clipped)
                 cz = sum(p[1] for p in clipped) / len(clipped)
-                positions.extend((x, cy, cz))
+                u_off = ((n * 0.37) % 1.0)
+                v_off = ((n * 0.19) % 1.0)
+
+                def pane_uv(py, pz):
+                    return (((pz - z0) / max(1e-4, z1 - z0) + u_off) % 1.0, ((py - y0) / max(1e-4, y1 - y0) + v_off) % 1.0)
+
+                front_x = x + thickness * 0.5
+                back_x = x - thickness * 0.5
+                front_center = len(positions) // 3
+                positions.extend((front_x, cy, cz))
                 normals.extend((1.0, 0.0, 0.0))
-                uvs.extend(((cz - z0) / max(1e-4, z1 - z0), (cy - y0) / max(1e-4, y1 - y0)))
-                ring = []
+                uvs.extend(pane_uv(cy, cz))
+                front_ring = []
                 for py, pz in clipped:
-                    ring.append(len(positions) // 3)
-                    positions.extend((x, py, pz))
+                    front_ring.append(len(positions) // 3)
+                    positions.extend((front_x, py, pz))
                     normals.extend((1.0, 0.0, 0.0))
-                    uvs.extend(((pz - z0) / max(1e-4, z1 - z0), (py - y0) / max(1e-4, y1 - y0)))
-                for i in range(len(ring)):
-                    indices.extend((0, ring[i], ring[(i + 1) % len(ring)]))
+                    uvs.extend(pane_uv(py, pz))
+                for i in range(len(front_ring)):
+                    indices.extend((front_center, front_ring[i], front_ring[(i + 1) % len(front_ring)]))
+                back_center = len(positions) // 3
+                positions.extend((back_x, cy, cz))
+                normals.extend((-1.0, 0.0, 0.0))
+                uvs.extend(pane_uv(cy, cz))
+                back_ring = []
+                for py, pz in clipped:
+                    back_ring.append(len(positions) // 3)
+                    positions.extend((back_x, py, pz))
+                    normals.extend((-1.0, 0.0, 0.0))
+                    uvs.extend(pane_uv(py, pz))
+                for i in range(len(back_ring)):
+                    indices.extend((back_center, back_ring[(i + 1) % len(back_ring)], back_ring[i]))
+                for i in range(len(clipped)):
+                    j = (i + 1) % len(clipped)
+                    fy0, fz0 = clipped[i]
+                    fy1, fz1 = clipped[j]
+                    base = len(positions) // 3
+                    edge = (
+                        (front_x, fy0, fz0),
+                        (front_x, fy1, fz1),
+                        (back_x, fy1, fz1),
+                        (back_x, fy0, fz0),
+                    )
+                    ny, nz = fz1 - fz0, fy0 - fy1
+                    length = math.hypot(ny, nz) or 1.0
+                    normal = (0.0, ny / length, nz / length)
+                    for p in edge:
+                        positions.extend(p)
+                        normals.extend(normal)
+                        uvs.extend((0.0, 0.0))
+                    indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
                 scene.add_mesh(
                     f"window_diamond_{int(y0 * 100)}_{int(z0 * 100)}_{n}",
                     positions,
                     normals,
                     uvs,
                     indices,
-                    mats[("fog_glass", "fog_glass_b", "fog_glass_c")[n % 3]],
+                    mats["fog_glass"],
                     extras,
                 )
                 n += 1
@@ -1210,17 +1204,7 @@ def _diamond_cames(scene, mats, extras, x, y0, y1, z0, z1) -> None:
                     add_box(
                         scene,
                         f"window_came_{family}_{int(y0 * 100)}_{int(z0 * 100)}_{n}",
-                        (0.018, length, 0.016),
-                        (x, cy, cz),
-                        0,
-                        mats["lead_came"],
-                        extras,
-                        pitch=pitch,
-                    )
-                    add_box(
-                        scene,
-                        f"window_came_cap_{family}_{int(y0 * 100)}_{int(z0 * 100)}_{n}",
-                        (0.008, length, 0.022),
+                        (0.008, length, 0.007),
                         (x + 0.010, cy, cz),
                         0,
                         mats["lead_came"],
@@ -1282,41 +1266,48 @@ def _hanging_herbs(scene, mats, extras) -> None:
 def _herb_bunch(scene, mats, extras, name, pos, length, seed: bool) -> None:
     x, y, z = pos
     hang = max(0.56, min(length, 0.78))
-    _cyl(scene, f"{name}_tie", 0.016, 0.050, (x, y, z), mats["beam_wood"], extras, segments=12)
-    _cyl(scene, f"{name}_twine", 0.005, 0.10, (x, y + 0.04, z), mats["beam_wood"], extras, segments=8)
+    _cyl(scene, f"{name}_tie", 0.022, 0.046, (x, y - 0.01, z), mats["beam_wood"], extras, segments=14)
+    _cyl(scene, f"{name}_twine", 0.006, 0.12, (x, y + 0.05, z), mats["beam_wood"], extras, segments=8)
     stems = ([], [], [], [])
     leaves = ([], [], [], [])
     heads = ([], [], [], [])
-    stem_count = 22 if not seed else 16
+    stem_count = 34 if not seed else 26
     for i in range(stem_count):
-        ang = (i / stem_count) * math.tau
-        spread = 0.008 + 0.046 * ((i % 6) / 5)
-        sx = x + math.cos(ang) * spread
-        sz = z + math.sin(ang) * spread
-        stem_len = hang * (0.78 + 0.20 * ((i * 3) % 5) / 4)
-        _stem_mesh(stems, (sx, y - 0.02, sz), stem_len, 0.0034, ang)
-        leaf_n = 14 if not seed else 7
+        ang = (i / stem_count) * math.tau + 0.17 * (i % 3)
+        crown = 0.010 + 0.046 * ((i % 7) / 6)
+        sx = x + math.cos(ang) * crown
+        sz = z + math.sin(ang) * crown
+        stem_len = hang * (0.70 + 0.26 * ((i * 3) % 5) / 4)
+        _stem_mesh(stems, (sx, y - 0.03, sz), stem_len, 0.0028, ang)
+        leaf_n = 9 if not seed else 5
         for k in range(leaf_n):
-            t = 0.10 + 0.82 * (k / max(1, leaf_n - 1))
-            for side, twist in ((0, 0.55), (1, -0.62), (2, 1.15)):
-                if seed and side == 2:
-                    continue
-                fan = ang + twist + 0.18 * ((k + side) % 3)
-                reach = 0.012 + 0.028 * t + 0.008 * side
-                lx = sx + math.cos(fan) * reach
-                lz = sz + math.sin(fan) * reach
-                ly = y - 0.03 - stem_len * t - 0.006 * side
-                _leaf_mesh(
-                    leaves,
-                    (lx, ly, lz),
-                    math.degrees(fan),
-                    54 + (k % 4) * 10 + side * 8,
-                    0.034 + 0.010 * (k % 3),
-                    0.014 + 0.004 * (side % 2),
-                )
+            t = 0.08 + 0.84 * (k / max(1, leaf_n - 1))
+            side = -1.0 if (k + i) % 2 == 0 else 1.0
+            fan = ang + side * (0.78 + 0.22 * (k % 3))
+            reach = 0.018 + 0.062 * t
+            lx = sx + math.cos(fan) * reach
+            lz = sz + math.sin(fan) * reach
+            ly = y - 0.036 - stem_len * t
+            _leaflet(
+                leaves,
+                (lx, ly, lz),
+                math.degrees(fan),
+                28 + (k % 4) * 11,
+                0.058 + 0.012 * (k % 3),
+                0.022 + 0.005 * (k % 2),
+            )
         if seed:
-            _leaf_mesh(heads, (sx, y - 0.01 - stem_len, sz), math.degrees(ang), 78, 0.070, 0.036)
-            _leaf_mesh(heads, (sx + 0.008, y - 0.03 - stem_len, sz - 0.006), math.degrees(ang) + 40, 70, 0.058, 0.030)
+            for p in range(8):
+                pang = ang + p * 0.78
+                _seed_pod(
+                    heads,
+                    (
+                        sx + math.cos(pang) * 0.012,
+                        y - 0.05 - stem_len - 0.012 * (p % 3),
+                        sz + math.sin(pang) * 0.012,
+                    ),
+                    0.007 + 0.002 * (p % 2),
+                )
     _emit_mesh(scene, f"{name}_stems", stems, mats["herb_stem"], extras)
     _emit_mesh(scene, f"{name}_leaves", leaves, mats["herb_leaf"], extras)
     if seed:
@@ -1327,15 +1318,15 @@ def _papers_and_curtain(scene, mats, extras) -> None:
     from dress_rooms import add_box
 
     # Papers sit on the plaster between the window and the stove, readable from the room.
-    _paper_sheet(scene, mats, extras, "wall_paper_a", (0.46, 0.62), (-3.000, 1.82, -1.42), 3, mats["wall_paper_a"], lying=False, wall=True)
-    _paper_sheet(scene, mats, extras, "wall_paper_b", (0.42, 0.56), (-3.000, 1.28, -1.52), -5, mats["wall_paper_b"], lying=False, wall=True)
-    _paper_sheet(scene, mats, extras, "wall_paper_c", (0.44, 0.58), (-3.000, 2.28, -1.36), 4, mats["wall_paper_c"], lying=False, wall=True)
-    _paper_sheet(scene, mats, extras, "wall_paper_d", (0.40, 0.54), (-3.000, 1.66, 0.18), -4, mats["wall_paper_b"], lying=False, wall=True)
-    _paper_sheet(scene, mats, extras, "wall_paper_e", (0.38, 0.50), (-2.55, 1.78, -2.442), 90, mats["wall_paper_a"], lying=False, wall=True)
-    add_box(scene, "wall_paper_pin_a", (0.018, 0.018, 0.018), (-2.985, 2.07, -1.38), 0, mats["apothecary_brass"], extras)
-    add_box(scene, "wall_paper_pin_b", (0.018, 0.018, 0.018), (-2.985, 1.57, -1.46), 0, mats["apothecary_brass"], extras)
-    add_box(scene, "wall_paper_pin_c", (0.018, 0.018, 0.018), (-2.985, 2.50, -1.34), 0, mats["apothecary_brass"], extras)
-    add_box(scene, "wall_paper_pin_d", (0.018, 0.018, 0.018), (-2.985, 1.89, 0.22), 0, mats["apothecary_brass"], extras)
+    _paper_sheet(scene, mats, extras, "wall_paper_a", (0.36, 0.40), (-2.955, 1.56, -1.08), 3, mats["wall_paper_a"], lying=False, wall=True)
+    _paper_sheet(scene, mats, extras, "wall_paper_b", (0.34, 0.38), (-2.955, 1.12, -1.06), -5, mats["wall_paper_b"], lying=False, wall=True)
+    _paper_sheet(scene, mats, extras, "wall_paper_c", (0.36, 0.40), (-2.955, 2.16, -1.10), 4, mats["wall_paper_c"], lying=False, wall=True)
+    _paper_sheet(scene, mats, extras, "wall_paper_d", (0.30, 0.46), (-2.955, 1.64, 0.18), -4, mats["wall_paper_b"], lying=False, wall=True)
+    _paper_sheet(scene, mats, extras, "wall_paper_e", (0.38, 0.50), (-2.55, 1.78, -2.442), -90, mats["wall_paper_a"], lying=False, wall=True)
+    add_box(scene, "wall_paper_pin_a", (0.018, 0.018, 0.018), (-2.940, 1.73, -1.06), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_b", (0.018, 0.018, 0.018), (-2.940, 1.28, -1.04), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_c", (0.018, 0.018, 0.018), (-2.940, 2.33, -1.08), 0, mats["apothecary_brass"], extras)
+    add_box(scene, "wall_paper_pin_d", (0.018, 0.018, 0.018), (-2.940, 1.84, 0.18), 0, mats["apothecary_brass"], extras)
     add_box(scene, "shop_curtain", (1.35, 2.15, 0.04), (0.15, 1.15, -2.42), 0, mats["curtain"], extras)
     add_box(scene, "shop_curtain_fold", (0.18, 2.15, 0.06), (-0.52, 1.15, -2.40), 0, mats["curtain"], extras)
     add_box(scene, "shop_curtain_fold_b", (0.14, 2.15, 0.05), (-0.28, 1.15, -2.39), 8, mats["curtain"], extras)
@@ -1351,91 +1342,128 @@ def _play_furniture(scene, mats) -> None:
     append_gltf(scene, MODEL_ROOT / "fishermans_hat", "chair_hat", (-0.70, 0.48, -1.85), 20, (1, 1, 1))
 
 
-def _balance(scene, mats, extras, pos) -> None:
-    from dress_rooms import add_box
+def _balance_beam(scene, name, pos, yaw, material, extras) -> None:
+    """A tapered brass beam. A flat bar reads as a card at counter distance."""
+    from dress_rooms import transform
 
+    length, height, depth = 0.46, 0.014, 0.018
+    positions, normals, uvs, indices = [], [], [], []
+    stations = 9
+    rings = []
+    for i in range(stations):
+        t = i / (stations - 1)
+        x = (t - 0.5) * length
+        taper = 0.62 + 0.38 * math.sin(t * math.pi)
+        hy, hz = height * 0.5 * taper, depth * 0.5 * taper
+        ring = (
+            (x, -hy, -hz),
+            (x, -hy, hz),
+            (x, hy, hz),
+            (x, hy, -hz),
+        )
+        rings.append(ring)
+    for i in range(stations - 1):
+        for c in range(4):
+            a = rings[i][c]
+            b = rings[i][(c + 1) % 4]
+            d = rings[i + 1][c]
+            e = rings[i + 1][(c + 1) % 4]
+            nx = 0.0
+            ny = (a[1] + b[1]) * 0.5
+            nz = (a[2] + b[2]) * 0.5
+            length_n = math.hypot(ny, nz) or 1.0
+            base = len(positions) // 3
+            for p in (a, b, e, d):
+                positions.extend(p)
+                normals.extend((nx, ny / length_n, nz / length_n))
+                uvs.extend((0.0, 0.0))
+            indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    for end, sign in ((rings[0], -1.0), (rings[-1], 1.0)):
+        base = len(positions) // 3
+        for p in end:
+            positions.extend(p)
+            normals.extend((sign, 0.0, 0.0))
+            uvs.extend((0.0, 0.0))
+        if sign < 0:
+            indices.extend((base, base + 2, base + 1, base, base + 3, base + 2))
+        else:
+            indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    positions, normals = transform(positions, normals, pos, yaw, 0)
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def _balance(scene, mats, extras, pos) -> None:
     x, y, z = pos
     brass = mats["apothecary_brass"]
     wood = mats["shop_wood"]
-    add_box(scene, "balance_base", (0.28, 0.028, 0.14), (x, y + 0.014, z), 8, wood, extras)
-    add_box(scene, "balance_base_lip", (0.30, 0.010, 0.16), (x, y + 0.032, z), 8, wood, extras)
+    _lathe(
+        scene,
+        "balance_base",
+        ((0.0, 0.0), (0.168, 0.0), (0.176, 0.012), (0.162, 0.028), (0.0, 0.028)),
+        (x, y, z),
+        wood,
+        extras,
+        28,
+    )
     _lathe(
         scene,
         "balance_column",
         (
             (0.0, 0.0),
-            (0.028, 0.0),
-            (0.022, 0.018),
-            (0.014, 0.070),
-            (0.018, 0.150),
-            (0.012, 0.230),
-            (0.016, 0.268),
-            (0.0, 0.276),
+            (0.034, 0.0),
+            (0.028, 0.018),
+            (0.016, 0.070),
+            (0.022, 0.150),
+            (0.014, 0.230),
+            (0.020, 0.310),
+            (0.012, 0.348),
+            (0.0, 0.356),
         ),
-        (x, y + 0.036, z),
+        (x, y + 0.028, z),
         brass,
         extras,
-        28,
+        32,
     )
-    add_box(scene, "balance_beam", (0.34, 0.012, 0.016), (x, y + 0.318, z), 8, brass, extras)
-    add_box(scene, "balance_pointer", (0.006, 0.070, 0.006), (x, y + 0.278, z), 8, brass, extras)
-    _cyl(scene, "balance_fulcrum", 0.012, 0.028, (x, y + 0.312, z), brass, extras, pitch=90, segments=16)
-    for side, sx in (("l", -0.145), ("r", 0.145)):
+    _balance_beam(scene, "balance_beam", (x, y + 0.404, z), 8, brass, extras)
+    _cyl(scene, "balance_pointer", 0.0035, 0.108, (x, y + 0.348, z), brass, extras, segments=10)
+    _cyl(scene, "balance_fulcrum", 0.016, 0.038, (x, y + 0.396, z), brass, extras, pitch=90, segments=18)
+    for side, sx in (("l", -0.196), ("r", 0.196)):
         px = x + sx * math.cos(math.radians(8))
         pz = z - sx * math.sin(math.radians(8))
-        _cyl(scene, f"balance_hook_{side}", 0.006, 0.018, (px, y + 0.304, pz), brass, extras, segments=10)
-        for link in range(5):
-            _cyl(
-                scene,
-                f"balance_chain_{side}_{link}",
-                0.0035,
-                0.022,
-                (px, y + 0.286 - link * 0.020, pz),
-                brass,
-                extras,
-                segments=8,
-            )
+        _cyl(scene, f"balance_hook_{side}", 0.007, 0.024, (px, y + 0.388, pz), brass, extras, segments=12)
+        for chain, offset in enumerate((-0.018, 0.0, 0.018)):
+            cx = px + offset * math.cos(math.radians(8))
+            cz = pz - offset * math.sin(math.radians(8))
+            for link in range(8):
+                ly = y + 0.366 - link * 0.018
+                _ring(
+                    scene,
+                    f"balance_chain_{side}_{chain}_{link}",
+                    0.009,
+                    0.0022,
+                    (cx, ly, cz),
+                    brass,
+                    extras,
+                    yaw=(8 if link % 2 == 0 else 98),
+                )
         _lathe(
             scene,
             f"balance_pan_{side}",
             (
                 (0.0, 0.0),
-                (0.048, 0.0),
-                (0.056, 0.008),
-                (0.052, 0.014),
-                (0.0, 0.006),
+                (0.062, 0.0),
+                (0.074, 0.012),
+                (0.070, 0.026),
+                (0.054, 0.020),
+                (0.0, 0.008),
             ),
-            (px, y + 0.176, pz),
+            (px, y + 0.210, pz),
             brass,
             extras,
             28,
         )
     for i, dx in enumerate((-0.08, -0.04, 0.05)):
         _cyl(scene, f"balance_weight_{i}", 0.012 + 0.003 * i, 0.016 + 0.004 * i, (x + dx, y + 0.046, z + 0.04), brass, extras, segments=14)
-
-
-def _glass_slab(scene, name, x, y0, y1, z0, z1, thickness, material, extras) -> None:
-    y = (y0 + y1) / 2
-    z = (z0 + z1) / 2
-    hy, hz = (y1 - y0) / 2, (z1 - z0) / 2
-    hx = thickness / 2
-    faces = (
-        ((x + hx, y - hy, z - hz), (x + hx, y - hy, z + hz), (x + hx, y + hy, z + hz), (x + hx, y + hy, z - hz), (1, 0, 0)),
-        ((x - hx, y - hy, z + hz), (x - hx, y - hy, z - hz), (x - hx, y + hy, z - hz), (x - hx, y + hy, z + hz), (-1, 0, 0)),
-        ((x - hx, y + hy, z - hz), (x + hx, y + hy, z - hz), (x + hx, y + hy, z + hz), (x - hx, y + hy, z + hz), (0, 1, 0)),
-        ((x - hx, y - hy, z + hz), (x + hx, y - hy, z + hz), (x + hx, y - hy, z - hz), (x - hx, y - hy, z - hz), (0, -1, 0)),
-        ((x - hx, y - hy, z + hz), (x - hx, y + hy, z + hz), (x + hx, y + hy, z + hz), (x + hx, y - hy, z + hz), (0, 0, 1)),
-        ((x + hx, y - hy, z - hz), (x + hx, y + hy, z - hz), (x - hx, y + hy, z - hz), (x - hx, y - hy, z - hz), (0, 0, -1)),
-    )
-    positions, normals, uvs, indices = [], [], [], []
-    for a, b, c, d, n in faces:
-        base = len(positions) // 3
-        for p, uv in zip((a, b, c, d), ((0, 0), (1, 0), (1, 1), (0, 1))):
-            positions.extend(p)
-            normals.extend(n)
-            uvs.extend(uv)
-        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
-    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
 
 
 def _paper_sheet(scene, mats, extras, name, size, pos, yaw, material, lying=False, wall=False) -> None:
@@ -1487,7 +1515,15 @@ def _paper_sheet(scene, mats, extras, name, size, pos, yaw, material, lying=Fals
                 if not front:
                     normal = (-normal[0], -normal[1], -normal[2])
                 row.append(len(positions) // 3)
-                add_vert(local, normal, (u, 1.0 - v if not lying else v))
+                if wall:
+                    uv = (1.0 - u, 1.0 - v)
+                elif lying:
+                    uv = (u, v)
+                else:
+                    uv = (u, 1.0 - v)
+                if not front:
+                    uv = (1.0 - uv[0], uv[1])
+                add_vert(local, normal, uv)
             grid.append(row)
         for j in range(rows):
             for i in range(cols):
@@ -1536,58 +1572,106 @@ def _paper_sheet(scene, mats, extras, name, size, pos, yaw, material, lying=Fals
     scene.add_mesh(f"{name}_edge", edge_pos, edge_nrm, edge_uv, edge_idx, edge_mat, extras)
 
 
-def _leaf_mesh(buf, pos, yaw, pitch, length, width) -> None:
-    positions, normals, uvs, indices = buf
+def _orient_leaf(local, yaw, pitch):
     yaw_r, pitch_r = math.radians(yaw), math.radians(pitch)
     cy, sy = math.cos(yaw_r), math.sin(yaw_r)
     cp, sp = math.cos(pitch_r), math.sin(pitch_r)
-    local = (
-        (0.0, 0.0, 0.0),
-        (-width * 0.48, -length * 0.28, 0.010),
-        (width * 0.48, -length * 0.28, 0.010),
-        (-width * 0.58, -length * 0.62, 0.004),
-        (width * 0.58, -length * 0.62, 0.004),
-        (0.0, -length, -0.006),
-        (0.0, -length * 0.48, 0.018),
-    )
-    # glTF textures load with flipY false, so v=0 is the top of the atlas.
-    uvs_local = ((0.50, 0.06), (0.30, 0.30), (0.70, 0.30), (0.26, 0.58), (0.74, 0.58), (0.50, 0.92), (0.50, 0.48))
-    base = len(positions) // 3
-    nx, ny, nz = sy, 0.18, cy
+    lx, ly, lz = local
+    y1 = ly * cp - lz * sp
+    z1 = ly * sp + lz * cp
+    return (lx * cy + z1 * sy, y1, -lx * sy + z1 * cy)
+
+
+def _leaflet(buf, pos, yaw, pitch, length, width) -> None:
+    """Solid dried leaflet: curved strip with thickness, not an alpha card."""
+    positions, normals, uvs, indices = buf
+    stations = 6
+    thick = 0.0032
+    front = []
+    for s in range(stations):
+        t = s / (stations - 1)
+        half = width * 0.5 * (math.sin(min(1.0, t * 1.08) * math.pi) ** 0.62)
+        if s == 0:
+            half = width * 0.10
+        if s == stations - 1:
+            half = width * 0.06
+        curl = 0.010 * math.sin(t * math.pi) + 0.006 * math.sin(t * math.tau)
+        y = -length * t
+        row = []
+        for side, u in ((-1.0, 0.18), (0.0, 0.50), (1.0, 0.82)):
+            local = (side * half, y, curl + (0.005 if side == 0.0 else 0.0))
+            row.append((_orient_leaf(local, yaw, pitch), (u, 0.06 + 0.88 * t)))
+        front.append(row)
+    nx, ny, nz = _orient_leaf((0.0, 0.18, 1.0), yaw, pitch)
     nlen = math.sqrt(nx * nx + ny * ny + nz * nz) or 1.0
     nx, ny, nz = nx / nlen, ny / nlen, nz / nlen
-    for (lx, ly, lz), uv in zip(local, uvs_local):
-        y1 = ly * cp - lz * sp
-        z1 = ly * sp + lz * cp
-        x2 = lx * cy + z1 * sy
-        z2 = -lx * sy + z1 * cy
-        positions.extend((x2 + pos[0], y1 + pos[1], z2 + pos[2]))
-        normals.extend((nx, ny, nz))
-        uvs.extend(uv)
-    front = (
-        base + 0, base + 1, base + 6,
-        base + 0, base + 6, base + 2,
-        base + 1, base + 3, base + 6,
-        base + 2, base + 6, base + 4,
-        base + 3, base + 5, base + 6,
-        base + 4, base + 6, base + 5,
-    )
-    indices.extend(front)
+    base = len(positions) // 3
+    for row in front:
+        for (lx, ly, lz), uv in row:
+            positions.extend((lx + pos[0], ly + pos[1], lz + pos[2]))
+            normals.extend((nx, ny, nz))
+            uvs.extend(uv)
+    for s in range(stations - 1):
+        for c in range(2):
+            a = base + s * 3 + c
+            b = a + 1
+            d = a + 3
+            e = d + 1
+            indices.extend((a, d, b, b, d, e))
     back = len(positions) // 3
-    for i in range(7):
-        positions.extend((positions[(base + i) * 3] - nx * 0.004, positions[(base + i) * 3 + 1] - ny * 0.004, positions[(base + i) * 3 + 2] - nz * 0.004))
-        normals.extend((-nx, -ny, -nz))
-        uvs.extend(uvs_local[i])
-    indices.extend(
-        (
-            back + 0, back + 6, back + 1,
-            back + 0, back + 2, back + 6,
-            back + 1, back + 6, back + 3,
-            back + 2, back + 4, back + 6,
-            back + 3, back + 6, back + 5,
-            back + 4, back + 5, back + 6,
-        )
-    )
+    for s in range(stations):
+        for c in range(3):
+            src = base + s * 3 + c
+            positions.extend(
+                (
+                    positions[src * 3] - nx * thick,
+                    positions[src * 3 + 1] - ny * thick,
+                    positions[src * 3 + 2] - nz * thick,
+                )
+            )
+            normals.extend((-nx, -ny, -nz))
+            uvs.extend(uvs[src * 2 : src * 2 + 2])
+    for s in range(stations - 1):
+        for c in range(2):
+            a = back + s * 3 + c
+            b = a + 1
+            d = a + 3
+            e = d + 1
+            indices.extend((a, b, d, b, e, d))
+    # Side walls so a leaflet keeps a silhouette when seen edge-on.
+    for s in range(stations - 1):
+        for c in (0, 2):
+            a = base + s * 3 + c
+            b = base + (s + 1) * 3 + c
+            d = back + s * 3 + c
+            e = back + (s + 1) * 3 + c
+            if c == 0:
+                indices.extend((a, b, d, b, e, d))
+            else:
+                indices.extend((a, d, b, b, d, e))
+
+
+def _seed_pod(buf, pos, radius) -> None:
+    positions, normals, uvs, indices = buf
+    rings = 4
+    segs = 6
+    base = len(positions) // 3
+    for r in range(rings + 1):
+        v = r / rings
+        y = (0.5 - v) * radius * 2.2
+        rad = radius * math.sin(v * math.pi)
+        for s in range(segs):
+            a = (s / segs) * math.tau
+            positions.extend((pos[0] + math.cos(a) * rad, pos[1] + y, pos[2] + math.sin(a) * rad))
+            normals.extend((math.cos(a), 0.2, math.sin(a)))
+            uvs.extend((s / segs, v))
+    for r in range(rings):
+        for s in range(segs):
+            a = base + r * segs + s
+            b = base + r * segs + (s + 1) % segs
+            c = base + (r + 1) * segs + (s + 1) % segs
+            d = base + (r + 1) * segs + s
+            indices.extend((a, b, c, a, c, d))
 
 
 def _stem_mesh(buf, pos, length, radius, ang) -> None:
@@ -1648,7 +1732,7 @@ def _lathe(scene, name, profile, pos, material, extras, segments=14) -> None:
             dy, dr = y1 - y0, r1 - r0
             nx, ny = dy, -dr
             length = math.hypot(nx, ny) or 1.0
-            nx, ny = -nx / length, -ny / length
+            nx, ny = nx / length, ny / length
             base = len(positions) // 3
             for p, uv, ang in (
                 (pts[0], (i / segments, r / rings), a0),
@@ -1660,6 +1744,35 @@ def _lathe(scene, name, profile, pos, material, extras, segments=14) -> None:
                 normals.extend((math.cos(ang) * nx, ny, math.sin(ang) * nx))
                 uvs.extend(uv)
             indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
+
+
+def _ring(scene, name, radius, tube, position, material, extras, yaw=0.0, segments=12, tube_segments=6) -> None:
+    """A closed brass link. Flat boxes disappear at counter distance."""
+    from dress_rooms import transform
+
+    positions, normals, uvs, indices = [], [], [], []
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        for j in range(tube_segments):
+            b0 = (j / tube_segments) * math.tau
+            b1 = ((j + 1) / tube_segments) * math.tau
+            corners = []
+            for a, b in ((a0, b0), (a1, b0), (a1, b1), (a0, b1)):
+                cx, sx = math.cos(a), math.sin(a)
+                cb, sb = math.cos(b), math.sin(b)
+                corners.append(((radius + tube * cb) * cx, tube * sb, (radius + tube * cb) * sx))
+            nx = math.cos((a0 + a1) / 2) * math.cos((b0 + b1) / 2)
+            ny = math.sin((b0 + b1) / 2)
+            nz = math.sin((a0 + a1) / 2) * math.cos((b0 + b1) / 2)
+            base = len(positions) // 3
+            for p in corners:
+                positions.extend(p)
+                normals.extend((nx, ny, nz))
+                uvs.extend((0.0, 0.0))
+            indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    positions, normals = transform(positions, normals, position, yaw, 90)
     scene.add_mesh(name, positions, normals, uvs, indices, material, extras)
 
 
@@ -1720,28 +1833,5 @@ def _yz_panel(scene, name, size, pos, material, extras, yaw=0.0) -> None:
         rz = -x * sy + z * cy
         positions.extend((rx + pos[0], y + pos[1], rz + pos[2]))
         normals.extend((cy, 0.0, -sy))
-        uvs.extend(tex)
-    scene.add_mesh(name, positions, normals, uvs, [0, 1, 2, 0, 2, 3], material, extras)
-
-
-def _card(scene, name, size, pos, yaw, material, extras, upright=True) -> None:
-    w, h = size
-    if upright:
-        corners = [(-w / 2, -h / 2, 0), (w / 2, -h / 2, 0), (w / 2, h / 2, 0), (-w / 2, h / 2, 0)]
-        normal = (0, 0, 1)
-    else:
-        corners = [(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)]
-        normal = (0, 1, 0)
-    yaw_r = math.radians(yaw or 0)
-    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
-    positions, normals, uvs = [], [], []
-    uv = ((0, 0), (1, 0), (1, 1), (0, 1))
-    for (x, y, z), tex in zip(corners, uv):
-        rx = x * cy + z * sy
-        rz = -x * sy + z * cy
-        positions.extend((rx + pos[0], y + pos[1], rz + pos[2]))
-        nx = normal[0] * cy + normal[2] * sy
-        nz = -normal[0] * sy + normal[2] * cy
-        normals.extend((nx, normal[1], nz))
         uvs.extend(tex)
     scene.add_mesh(name, positions, normals, uvs, [0, 1, 2, 0, 2, 3], material, extras)

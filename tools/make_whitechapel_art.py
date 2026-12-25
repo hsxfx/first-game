@@ -13,6 +13,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 ART = ROOT / "assets" / "original" / "whitechapel"
+HAND_FONT = Path("/usr/share/fonts/truetype/noto/NotoSerif-Italic.ttf")
 
 
 def write_png(path: Path, rgba: np.ndarray) -> None:
@@ -102,9 +103,9 @@ def fogged_glass() -> np.ndarray:
     mist = 0.40 * _noise(h, w, 90, rng) + 0.35 * _noise(h, w, 28, rng) + 0.25 * _noise(h, w, 9, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
     # Fogged pane only. Lead cames are geometry in front of this glass, not lines in the texture.
-    rgb[..., 0] = 118 + 36 * mist
-    rgb[..., 1] = 126 + 34 * mist
-    rgb[..., 2] = 132 + 32 * mist
+    rgb[..., 0] = 148 + 58 * mist
+    rgb[..., 1] = 156 + 54 * mist
+    rgb[..., 2] = 162 + 50 * mist
     yy, xx = np.mgrid[0:h, 0:w]
     for _ in range(220):
         cx, cy = rng.integers(12, w - 12), rng.integers(12, h - 12)
@@ -135,14 +136,24 @@ def fogged_glass() -> np.ndarray:
 
 def _stroke(rgb: np.ndarray, x0: float, y0: float, x1: float, y1: float, ink, thickness: float) -> None:
     h, w = rgb.shape[:2]
-    steps = max(2, int(math.hypot(x1 - x0, y1 - y0) * 1.6))
-    rad = max(1, int(round(thickness)))
-    for i in range(steps + 1):
-        t = i / steps
-        x = x0 + (x1 - x0) * t
-        y = y0 + (y1 - y0) * t
-        xi, yi = int(round(x)), int(round(y))
-        rgb[max(0, yi - rad) : min(h, yi + rad + 1), max(0, xi - rad) : min(w, xi + rad + 1)] = ink
+    rad = max(1.15, float(thickness))
+    pad = int(math.ceil(rad + 1.5))
+    xa, xb = max(0, int(min(x0, x1) - pad)), min(w, int(max(x0, x1) + pad) + 1)
+    ya, yb = max(0, int(min(y0, y1) - pad)), min(h, int(max(y0, y1) + pad) + 1)
+    if xa >= xb or ya >= yb:
+        return
+    yy, xx = np.mgrid[ya:yb, xa:xb]
+    vx, vy = x1 - x0, y1 - y0
+    span = vx * vx + vy * vy
+    if span < 1e-6:
+        dist = np.hypot(xx - x0, yy - y0)
+    else:
+        t = np.clip(((xx - x0) * vx + (yy - y0) * vy) / span, 0.0, 1.0)
+        dist = np.hypot(xx - (x0 + t * vx), yy - (y0 + t * vy))
+    cover = np.clip(rad + 0.65 - dist, 0.0, 1.0)
+    patch = rgb[ya:yb, xa:xb]
+    ink_rgb = np.asarray(ink, dtype=np.float32)
+    patch[:] = patch * (1.0 - cover[..., None]) + ink_rgb * cover[..., None]
 
 
 _HAND = {
@@ -201,7 +212,7 @@ def _hand_char(rgb: np.ndarray, ch: str, x: float, y: float, size: float, ink, r
             y0 = y - stroke[i][1] * size
             x1 = x + (stroke[i + 1][0] + lean * stroke[i + 1][1]) * size
             y1 = y - stroke[i + 1][1] * size
-            _stroke(rgb, x0, y0, x1, y1, ink, 2.3)
+            _stroke(rgb, x0, y0, x1, y1, ink, 3.2)
     return size * rng.uniform(0.54, 0.66)
 
 
@@ -256,6 +267,8 @@ _PAPER_NOTES = {
         "window fogged",
         "stove banked",
         "receipts filed",
+        "pestle dried",
+        "scale at rest",
     ),
     13: (
         "orders for the day",
@@ -266,6 +279,8 @@ _PAPER_NOTES = {
         "alum and rose",
         "call after dusk",
         "leave by the sill",
+        "lamp oil, one tin",
+        "paid in coin",
     ),
     19: (
         "stock list",
@@ -276,6 +291,8 @@ _PAPER_NOTES = {
         "twine for herbs",
         "castor oil",
         "witch hazel",
+        "empty jars, six",
+        "labels gummed",
     ),
     29: (
         "notes on the fog",
@@ -285,6 +302,8 @@ _PAPER_NOTES = {
         "herbs hang dry",
         "keep the lamp low",
         "back room locked",
+        "sill wiped again",
+        "fog on the glass",
     ),
 }
 
@@ -295,30 +314,24 @@ def aged_paper(seed: int, lines: int = 16) -> np.ndarray:
     stain = _noise(h, w, 48, rng)
     fiber = _noise(h, w, 3.5, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
-    rgb[..., 0] = 208 + 16 * stain + 8 * fiber
-    rgb[..., 1] = 192 + 14 * stain + 6 * fiber
-    rgb[..., 2] = 154 + 12 * stain + 4 * fiber
+    rgb[..., 0] = 198 + 12 * stain + 6 * fiber
+    rgb[..., 1] = 182 + 10 * stain + 5 * fiber
+    rgb[..., 2] = 142 + 8 * stain + 4 * fiber
     yy, xx = np.mgrid[0:h, 0:w]
     laid = 0.5 + 0.5 * np.sin(yy * 0.55)
     rgb -= (laid * 5)[..., None]
     edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
     rgb *= (0.74 + 0.26 * np.clip(edge / 22.0, 0, 1))[..., None]
     blot = _noise(h, w, 90, rng)
-    rgb -= ((blot > 0.80) * 16)[..., None]
+    rgb -= ((blot > 0.88) * 10)[..., None]
     crease = np.exp(-((yy - h * 0.52) ** 2) / 18.0)
     rgb -= crease[..., None] * 10
     fox = _noise(h, w, 28, rng)
     rgb[..., 0] += (fox > 0.86) * 8
     rgb[..., 1] -= (fox > 0.86) * 6
-    ink = np.array([32, 22, 16], dtype=np.float32)
+    ink = np.array([28, 18, 12], dtype=np.float32)
     notes = _PAPER_NOTES.get(seed) or _PAPER_NOTES[7]
-    _write_line(rgb, notes[0], 62, 78, 28, ink, rng)
-    _stroke(rgb, 58, 92, w - 90, 88, ink * 0.7, 1.4)
-    for i, line in enumerate(notes[1:]):
-        y = 132 + i * 52
-        if y > h - 70:
-            break
-        _write_line(rgb, line, 58 + float(rng.integers(0, 10)), y, 24, ink, rng)
+    _stroke(rgb, 40, 118, w - 42, 114, ink * 0.45, 1.6)
     pin_x, pin_y = w // 2, 36
     rgb[pin_y - 7 : pin_y + 8, pin_x - 7 : pin_x + 8] *= 0.55
     rgb[pin_y - 4 : pin_y + 5, pin_x - 4 : pin_x + 5] = (118, 72, 38)
@@ -354,87 +367,60 @@ def bottle_label() -> np.ndarray:
     rgb[h - 12 : h - 8, 16 : w - 16] = (92, 62, 36)
     rgb[16 : h - 16, 8:12] = (92, 62, 36)
     rgb[16 : h - 16, w - 12 : w - 8] = (92, 62, 36)
-    ink = np.array([52, 38, 26], dtype=np.float32)
+    ink = np.array([42, 28, 18], dtype=np.float32)
     rgb[40:52, 28 : w - 28] = (118, 78, 42)
-    for i, y in enumerate((78, 108, 138, 168)):
-        x = 32.0
-        while x < w - 36:
-            run = float(rng.integers(10, 26))
-            _stroke(rgb, x, y, x + run, y + rng.uniform(-1.5, 1.5), ink, 1.3)
-            x += run + float(rng.integers(4, 10))
     return np.clip(rgb, 0, 255).astype(np.uint8)
 
 
-def _stamp_leaf(rgba: np.ndarray, cx: float, cy: float, length: float, width: float, angle: float, color, rng) -> None:
-    h, w = rgba.shape[:2]
-    rad = math.radians(angle)
-    ca, sa = math.cos(rad), math.sin(rad)
-    reach = int(length + width + 3)
-    x0, x1 = max(0, int(cx - reach)), min(w, int(cx + reach))
-    y0, y1 = max(0, int(cy - reach)), min(h, int(cy + reach))
-    if x0 >= x1 or y0 >= y1:
-        return
-    yy, xx = np.mgrid[y0:y1, x0:x1]
-    dx = xx - cx
-    dy = yy - cy
-    lx = dx * ca + dy * sa
-    ly = -dx * sa + dy * ca
-    taper = np.clip(1.0 - (ly / length), 0, 1)
-    half = width * (0.16 + 0.84 * np.sin(np.clip(taper, 0, 1) * math.pi) ** 0.7)
-    mask = (ly > 0) & (ly < length) & (np.abs(lx) < half)
-    if not np.any(mask):
-        return
-    vein = np.abs(lx) < 0.7
-    shade = 0.76 + 0.24 * (1.0 - np.abs(lx) / np.maximum(half, 1e-3))
-    patch = rgba[y0:y1, x0:x1]
-    for c in range(3):
-        channel = color[c] * shade
-        channel = np.where(vein, channel * 0.70, channel)
-        patch[..., c] = np.where(mask, channel, patch[..., c])
-    patch[..., 3] = np.where(mask, 255, patch[..., 3])
-    edge = mask & (np.abs(lx) > half * 0.84) & (rng.random(mask.shape) > 0.62)
-    patch[..., 3] = np.where(edge, 0, patch[..., 3])
+def _drawtext_escape(text: str) -> str:
+    return text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'").replace("%", "\\%")
 
 
-def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
-    """One dried leaflet or seed cluster for small herb meshes, not a hanging card."""
-    rng = np.random.default_rng(seed)
-    h, w = 512, 512
-    rgba = np.zeros((h, w, 4), dtype=np.uint8)
-    if seed_heads:
-        cx = w // 2
-        rgba[70:210, cx - 6 : cx + 6] = (92, 70, 38, 255)
-        for i in range(48):
-            t = i / 47
-            ang = rng.uniform(0, math.tau)
-            rad = 16 + 70 * math.sin(t * math.pi)
-            px = cx + math.cos(ang) * rad * 0.55
-            py = 120 + t * 280
-            dried = (
-                int(rng.integers(128, 162)),
-                int(rng.integers(108, 140)),
-                int(rng.integers(54, 80)),
-            )
-            _stamp_leaf(rgba, px, py, rng.uniform(28, 48), rng.uniform(8, 14), math.degrees(ang) + 90, dried, rng)
-            for _ in range(5):
-                bx = int(px + rng.normal(0, 7))
-                by = int(py + rng.normal(0, 8))
-                if 2 <= bx < w - 3 and 2 <= by < h - 3:
-                    rgba[by : by + 3, bx : bx + 3] = (
-                        154 + int(rng.integers(0, 22)),
-                        126 + int(rng.integers(0, 16)),
-                        64,
-                        255,
-                    )
-    else:
-        dried = (
-            int(rng.integers(78, 108)),
-            int(rng.integers(86, 116)),
-            int(rng.integers(38, 58)),
+def ink_sheet(path: Path, rgb: np.ndarray, lines: tuple[str, ...], title_size: int, body_size: int, top: int, step: int) -> None:
+    """Print real letterforms onto aged paper. Stroke scribbles read as cards."""
+    tmp = path.with_suffix(".base.jpg")
+    write_jpg(tmp, rgb)
+    filters = []
+    rng = np.random.default_rng(sum(path.name.encode("utf-8")))
+    y = top
+    for i, line in enumerate(lines):
+        size = title_size if i == 0 else body_size
+        x = 34 + int(rng.integers(0, 8))
+        filters.append(
+            "drawtext="
+            f"fontfile={HAND_FONT}:text='{_drawtext_escape(line)}':"
+            f"fontsize={size}:fontcolor=0x1c120c:x={x}:y={y}"
         )
-        _stamp_leaf(rgba, w * 0.50, 70, 360, 92, 0, dried, rng)
-        _stamp_leaf(rgba, w * 0.48, 150, 220, 58, 8, (dried[0] - 10, dried[1] - 8, dried[2] - 2), rng)
-    return rgba
+        y += step if i else step + 8
+    subprocess.check_call(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp), "-vf", ",".join(filters), "-q:v", "3", str(path)]
+    )
+    tmp.unlink()
+
+
+def herb_leaf(seed: int, seed_heads: bool) -> np.ndarray:
+    """Opaque dried-leaf colour for solid leaflets. Silhouette comes from the mesh."""
+    rng = np.random.default_rng(seed)
+    h = w = 512
+    vein = _noise(h, w, 6, rng)
+    mottle = _noise(h, w, 22, rng)
+    rgb = np.zeros((h, w, 3), dtype=np.float32)
+    if seed_heads:
+        rgb[..., 0] = 132 + 24 * mottle + 8 * vein
+        rgb[..., 1] = 112 + 18 * mottle + 6 * vein
+        rgb[..., 2] = 62 + 12 * mottle
+    else:
+        rgb[..., 0] = 78 + 22 * mottle + 6 * vein
+        rgb[..., 1] = 74 + 18 * mottle + 6 * vein
+        rgb[..., 2] = 42 + 10 * mottle
+    yy, xx = np.mgrid[0:h, 0:w]
+    mid = np.exp(-((xx - w * 0.5) ** 2) / (2 * 7.0 ** 2))
+    rgb *= (0.78 + 0.22 * (1.0 - mid))[..., None]
+    side = 0.5 + 0.5 * np.sin((xx / w) * math.pi)
+    rgb *= (0.88 + 0.12 * side)[..., None]
+    speck = _noise(h, w, 3.2, rng)
+    rgb -= ((speck > 0.78) * 16)[..., None]
+    return np.clip(rgb, 0, 255).astype(np.uint8)
 
 
 def main() -> None:
@@ -443,14 +429,14 @@ def main() -> None:
     write_jpg(ART / "worn_brass.jpg", worn_brass())
     write_jpg(ART / "fog_pane.jpg", fog_pane())
     write_jpg(ART / "fogged_glass.jpg", fogged_glass())
-    write_jpg(ART / "aged_paper.jpg", aged_paper(7, 18))
-    write_jpg(ART / "wall_paper_a.jpg", aged_paper(13, 15))
-    write_jpg(ART / "wall_paper_b.jpg", aged_paper(19, 13))
-    write_jpg(ART / "wall_paper_c.jpg", aged_paper(29, 16))
-    write_jpg(ART / "bottle_label.jpg", bottle_label())
+    ink_sheet(ART / "aged_paper.jpg", aged_paper(7, 18), _PAPER_NOTES[7][:8], 54, 40, 56, 78)
+    ink_sheet(ART / "wall_paper_a.jpg", aged_paper(13, 15), _PAPER_NOTES[13][:8], 52, 40, 56, 78)
+    ink_sheet(ART / "wall_paper_b.jpg", aged_paper(19, 13), _PAPER_NOTES[19][:8], 52, 40, 56, 78)
+    ink_sheet(ART / "wall_paper_c.jpg", aged_paper(29, 16), _PAPER_NOTES[29][:8], 52, 40, 56, 78)
+    ink_sheet(ART / "bottle_label.jpg", bottle_label(), ("tincture", "whitechapel", "chest draught"), 28, 22, 58, 52)
     write_jpg(ART / "bottle_glass.jpg", bottle_glass())
-    write_png(ART / "herb_bunch.png", herb_sprite(3, False))
-    write_png(ART / "herb_seed.png", herb_sprite(9, True))
+    write_jpg(ART / "herb_leaf.jpg", herb_leaf(3, False))
+    write_jpg(ART / "herb_seed.jpg", herb_leaf(9, True))
     print(f"wrote textures in {ART}")
 
 
