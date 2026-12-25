@@ -1,0 +1,1574 @@
+{
+  "scene_id": "V04_S14",
+  "title": "煤气表与黑油布包：帕廷顿货运站的凌晨换签",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S14_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S14_N033：1882年4月11日05:15，梅格压低深灰旧羊毛圆帽藏严暗赤铜长发，黑羊皮长手套攥着斗篷内袋里梅费尔沙龙半枚未盖全戳的回执硬纸签退出帕廷顿西区转运货棚，左手套断线仍留在转经维多利亚/查令十字赴多佛渡轮再往巴塞尔的铁箱扣上，被莫兰留作把柄。",
+  "location_id": "loc_paddington_freight_shed",
+  "meta": {
+    "time": "1882-04-11 04:20-05:15",
+    "location": "帕廷顿火车站西侧货运货棚与煤烟月台（室外转半开放货棚）",
+    "location_id": "loc_paddington_freight_shed",
+    "bg_asset_id": "BG_PADDINGTON_FREIGHT_SHED_V1",
+    "cast": [
+      "char_mc",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_paddington_steam_fog",
+    "hat_state_log": {
+      "char_mc": "全程严守室外及半开放货棚绝不摘帽铁律，深灰旧羊毛圆帽压低、暗赤铜长发严密藏于帽檐与深色毛呢斗篷高领内，黑羊皮长手套遮掩右腕旧疤",
+      "char_moran": "着深色猎装厚呢大衣与旧鸭舌帽，立于煤气灯死角"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S14_01",
+      "glossary_id": "GL_V04_GAS_METER_BLINDSPOT",
+      "term": "煤气表与气灯死角",
+      "category": "场景机关",
+      "unlock_node_id": "V04_S14_N003",
+      "short_def": "帕廷顿西侧半开放货棚木柱上的计费煤气表与黄绿气灯，灯光在第三排枕木与铁箱间切出大面积阴影死角。",
+      "protagonist_note": "灯越亮，边上藏着的刀口就越难瞧见。"
+    },
+    {
+      "tooltip_id": "TT_V04_S14_02",
+      "glossary_id": "GL_V04_DOUBLE_LEAD_SEALS",
+      "term": "真假封铅与底签错号",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S14_N016",
+      "short_def": "莫兰掌心对比的两枚铅封：左枚带梅费尔沙龙老钳齿轮缺口，右枚铅质发软边缘模糊；货单号为G-419而铁箱底牌刻着B-07。",
+      "protagonist_note": "有人比我先一步进了货棚，这局账早被人搅乱了。"
+    },
+    {
+      "tooltip_id": "TT_V04_S14_03",
+      "glossary_id": "GL_V04_OILCLOTH_CIPHER_PACKET",
+      "term": "黑油布包与伯尔斯通伪码账页",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S14_C1_C1",
+      "short_def": "梅格随身潜入的防水油布包，内藏承接梅费尔密账错位(V04_S02)与221B残码对表(V04_S08)改写而成的伯尔斯通伪码账页，原计划趁装车前调包进经西区转运货棚转多佛赴巴塞尔的铁箱夹层。",
+      "protagonist_note": "这包纸要是落错地方，明早泰晤士河就得多个漂着的红毛丫头。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S14_N001",
+      "type": "narration",
+      "text": "一八八二年四月十一日，星期二，凌晨四点二十分。帕廷顿站西区转运货棚浸在冷湿煤烟里，铁皮棚顶漏下几声闷汽笛。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S14_N002"
+    },
+    {
+      "node_id": "V04_S14_N002",
+      "type": "action",
+      "text": "我进棚时顺眼扫过门口钉板，上头挂着干药材货号G-419。深灰旧羊毛圆帽压低到眉骨，暗赤铜长发严密塞进深色毛呢斗篷高领，两只黑羊皮长手套遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N003"
+    },
+    {
+      "node_id": "V04_S14_N003",
+      "type": "action",
+      "text": "木柱上的煤气表咔哒跳着字，头顶黄绿气灯在货堆间切出大片死角。第三排枕木上码着一只铆钉黑铁箱，角牌写着先转维多利亚或查令十字，经多佛渡轮再赴巴塞尔；箱底铁牌刻着B-07，侧边铅封带一道新刮痕。我摸出怀里的黑油布包——里头装着从梅费尔密账错位和221B残码对表里改出来的伯尔斯通伪码账页，刚想靠近，侧门就响了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N004"
+    },
+    {
+      "node_id": "V04_S14_N004",
+      "type": "action",
+      "text": "一截抹了枪油的猎刀刃口从暗处探过来，稳稳抵住铅封铁丝。深色猎装厚呢大衣裹着烟草和铁锈味，莫兰上校压着旧鸭舌帽，正好立在气灯光圈外头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N005"
+    },
+    {
+      "node_id": "V04_S14_N005",
+      "type": "dialogue",
+      "text": "「早了四十分钟，红毛丫头。手里那包黑油布，挺趁手。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N006"
+    },
+    {
+      "node_id": "V04_S14_N006",
+      "type": "dialogue",
+      "text": "「上校这把刀凉得像泰晤士河水。我怕赶不上五点一刻装车，先替教授看一眼铅封。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N007"
+    },
+    {
+      "node_id": "V04_S14_N007",
+      "type": "dialogue",
+      "text": "「看铅封需要躲着煤气灯走？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N008"
+    },
+    {
+      "node_id": "V04_S14_N008",
+      "type": "dialogue",
+      "text": "「灯底下全是煤灰，斗篷沾了油烟，去梅费尔交差失礼。倒是上校，这么早蹲在西区转运货棚吹风？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N009"
+    },
+    {
+      "node_id": "V04_S14_N009",
+      "type": "dialogue",
+      "text": "「我蹲哪儿轮不到你打听。你右腕手套绷得太紧，指头缝还沾着新煤灰。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N010"
+    },
+    {
+      "node_id": "V04_S14_N010",
+      "type": "thought",
+      "text": "（这老家伙早认得我的底细，帽子压再低他也叫得出那绰号。手套缝里的灰是爬棚梯蹭的，他在试我有没有碰过别的箱子。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S14_N011"
+    },
+    {
+      "node_id": "V04_S14_N011",
+      "type": "dialogue",
+      "text": "「夜里霜重，手套戴紧才不冻手。南岸转来的货要经这儿南下多佛渡轮，我替教授核一遍单号，免得巴塞尔那头收了空箱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N012"
+    },
+    {
+      "node_id": "V04_S14_N012",
+      "type": "dialogue",
+      "text": "「货单挂在棚口钉板上。你刚才扫了一眼，怎么不先去对单，直奔铁箱了？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N013"
+    },
+    {
+      "node_id": "V04_S14_N013",
+      "type": "action",
+      "text": "他把猎刀贴着铁箱边沿往前送了一截，刀背轻敲铆钉，声音在空货棚里格外刺耳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N014"
+    },
+    {
+      "node_id": "V04_S14_N014",
+      "type": "dialogue",
+      "text": "「我没耐性听你绕圈子。摊开黑油布包，或者交代谁放你进的西区货棚。我数到三。一。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1"
+    },
+    {
+      "node_id": "V04_S14_C1_A1",
+      "type": "dialogue",
+      "text": "「先别数二。四月六日梅费尔沙龙留下的那半枚未盖全戳的回执边角，还在我袋里。这箱子的号，差了一位。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_A2"
+    },
+    {
+      "node_id": "V04_S14_C1_A2",
+      "type": "dialogue",
+      "text": "「拿教授压我？梅费尔的规矩，出了西区未必管用。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_A3"
+    },
+    {
+      "node_id": "V04_S14_C1_A3",
+      "type": "dialogue",
+      "text": "「我不敢压您。可五点一刻先发往维多利亚和查令十字，再转多佛渡轮赴巴塞尔。贴错签上了车，白厅查下来，您和我都脱不了干系。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_A4"
+    },
+    {
+      "node_id": "V04_S14_C1_A4",
+      "type": "dialogue",
+      "text": "「算你懂利害。刀先收着，账没完。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N015"
+    },
+    {
+      "node_id": "V04_S14_C1_B1",
+      "type": "dialogue",
+      "text": "「上校，南华克的书办嫌冷，给了两先令叫我在转运前再核一遍单号。这油布包里只是防潮蜡纸。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_B2"
+    },
+    {
+      "node_id": "V04_S14_C1_B2",
+      "type": "dialogue",
+      "text": "「两先令就肯钻西区转运货棚？你当我是刚进伦敦的乡下巡警？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_B3"
+    },
+    {
+      "node_id": "V04_S14_C1_B3",
+      "type": "dialogue",
+      "text": "「灯照不到这儿，我还当棚里没人看着。穷人挣点跑腿钱，总得挑个早。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_B4"
+    },
+    {
+      "node_id": "V04_S14_C1_B4",
+      "type": "dialogue",
+      "text": "「嘴碎。蜡纸还是账页，验过铅封再说。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N015"
+    },
+    {
+      "node_id": "V04_S14_C1_C1",
+      "type": "dialogue",
+      "text": "「别数三了，看箱底那枚封铅——新刮的痕。没有我手里这叠伯尔斯通伪码账页，明早巴塞尔开箱，这笔错账算谁的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_C2"
+    },
+    {
+      "node_id": "V04_S14_C1_C2",
+      "type": "dialogue",
+      "text": "「伯尔斯通？谁准你提这三个字的？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_C3"
+    },
+    {
+      "node_id": "V04_S14_C1_C3",
+      "type": "dialogue",
+      "text": "「字是我认得的，刮痕也是刚才进棚时看见的。您现在动手，五点一刻的转运箱子谁替您向教授交代？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C1_C4"
+    },
+    {
+      "node_id": "V04_S14_C1_C4",
+      "type": "dialogue",
+      "text": "「好大的胆子。站直，手别往斗篷里缩。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N015"
+    },
+    {
+      "node_id": "V04_S14_N015",
+      "type": "action",
+      "text": "莫兰上校往前挪了半步，旧鸭舌帽檐下露出一双冷眼。他空着的左手从厚呢大衣袋里摸出两枚拇指大的铅封，摊在掌心往灯下递。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N016"
+    },
+    {
+      "node_id": "V04_S14_N016",
+      "type": "dialogue",
+      "text": "「看清楚。这枚是梅费尔老钳子压的，边角带齿口；另一枚铅软，印子发糊。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N017"
+    },
+    {
+      "node_id": "V04_S14_N017",
+      "type": "dialogue",
+      "text": "「上校倒备得齐全。棚口钉板写的是干药材G-419，这箱底铁牌却刻着B-07。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N018"
+    },
+    {
+      "node_id": "V04_S14_N018",
+      "type": "dialogue",
+      "text": "「我半小时前进棚时，铁箱上压的就是这枚软铅。有人比你更早换了底签。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N019"
+    },
+    {
+      "node_id": "V04_S14_N019",
+      "type": "thought",
+      "text": "（有意思。要么是教授自己留了后手拿假封试探莫兰，要么白厅早有人摸进转运货棚动过手脚。无论哪一头，我手里这包从梅费尔错位账和221B残码对表里改出的伪码账页要是塞错地方，今早连站台都走不出去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S14_N020"
+    },
+    {
+      "node_id": "V04_S14_N020",
+      "type": "dialogue",
+      "text": "「这么说，您不只是来堵我的。您自己也在怕装车前，赴巴塞尔的线头被人掐断。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N021"
+    },
+    {
+      "node_id": "V04_S14_N021",
+      "type": "dialogue",
+      "text": "「我只管箱子准点从西区转运货棚发走，封铅一个不错。谁在背后动的手，查出来自有一枪。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N022"
+    },
+    {
+      "node_id": "V04_S14_N022",
+      "type": "narration",
+      "text": "东侧调车场忽然拉响一声长汽笛，铁轨传来车钩撞击的闷响。离装卸工拎着提灯进棚，满打满算只剩不到一刻钟。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S14_N023"
+    },
+    {
+      "node_id": "V04_S14_N023",
+      "type": "action",
+      "text": "莫兰把那枚发软的假铅封丢在铁箱盖上，发出清脆一跳。刀尖顺着我的袖口扫下来，停在黑羊皮长手套边缘。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N024"
+    },
+    {
+      "node_id": "V04_S14_N024",
+      "type": "dialogue",
+      "text": "「装卸班快来了。黑油布包归哪只夹层，用哪枚铅封，你拿主意。选错了我当场划开你的斗篷。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2"
+    },
+    {
+      "node_id": "V04_S14_C2_A1",
+      "type": "dialogue",
+      "text": "「上校，钉板底下那张附页掉了角，您不看一眼车皮号？我顺手把箱扣替您按严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_A2"
+    },
+    {
+      "node_id": "V04_S14_C2_A2",
+      "type": "action",
+      "text": "他侧目扫向钉板，肩头刚偏开一点，我掀开暗扣把黑油布包滑进夹层，按回软铅封。指腹蹭上厚厚一层新铅灰，左手手套缝还被铁扣毛刺勾断了半截黑线。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_C2_A3"
+    },
+    {
+      "node_id": "V04_S14_C2_A3",
+      "type": "dialogue",
+      "text": "「手挺快，红毛丫头。铅灰蹭到手套上了，擦不干净。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_A4"
+    },
+    {
+      "node_id": "V04_S14_C2_A4",
+      "type": "dialogue",
+      "text": "「蹭上就蹭上。箱子准点发车、封铅齐全，教授要的就是这个。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N025"
+    },
+    {
+      "node_id": "V04_S14_C2_B1",
+      "type": "dialogue",
+      "text": "「躲着没意思，一块儿验吧。您用刀挑开夹层，我把油布包搁里头。外头留着那枚软铅，白厅查车时自然会先疑心自家暗哨。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_B2"
+    },
+    {
+      "node_id": "V04_S14_C2_B2",
+      "type": "dialogue",
+      "text": "「你想拉我一起沾这趟烂账？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_B3"
+    },
+    {
+      "node_id": "V04_S14_C2_B3",
+      "type": "dialogue",
+      "text": "「这叫替教授保住退路。装卸工还有几分钟进棚，您自己权衡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_B4"
+    },
+    {
+      "node_id": "V04_S14_C2_B4",
+      "type": "action",
+      "text": "他冷嗤一声，用刀尖撬开夹层缝隙。我将黑油布包推平并伸左手按紧箱扣，手套缝被铁扣勾断了半截黑线，他随即一脚踩严箱盖。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N025"
+    },
+    {
+      "node_id": "V04_S14_C2_C1",
+      "type": "dialogue",
+      "text": "「这箱子既已换过底签，把真账全塞进去，半路被劫算谁的？不如塞半叠废抄页进去压真铅封，正本我先替教授贴身留着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_C2"
+    },
+    {
+      "node_id": "V04_S14_C2_C2",
+      "type": "dialogue",
+      "text": "「好算计。真账留在你怀里，哪天你打算拿它卖个好价钱？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_C3"
+    },
+    {
+      "node_id": "V04_S14_C2_C3",
+      "type": "dialogue",
+      "text": "「我这点分量，不敢打教授的主意。装卸灯快过来了，空箱子还是压了封铅的箱子，您挑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_C2_C4"
+    },
+    {
+      "node_id": "V04_S14_C2_C4",
+      "type": "action",
+      "text": "我抽出油布包外层的旧抄纸塞进箱缝，顺手按了一下铁扣，左手套缝被毛刺勾断半截黑线。真正的伪码账页滑回斗篷内袋，莫兰把梅费尔旧钳压的真铅封扣了上去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N025"
+    },
+    {
+      "node_id": "V04_S14_N025",
+      "type": "action",
+      "text": "木柱上的煤气表咔哒跳了一格。莫兰低头扫了一眼怀表，指针已过了五点零五；远端月台传来铁皮提灯碰响和搬运工粗哑的吆喝，白光贴着湿枕木晃了过来。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N026"
+    },
+    {
+      "node_id": "V04_S14_N026",
+      "type": "dialogue",
+      "text": "「装卸班过来了，这儿不能见血误了装车。箱子五点一刻先从西区转运货棚发往维多利亚和查令十字，再转多佛渡轮赴巴塞尔。我得先保它准点上车，再回梅费尔交账。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N027"
+    },
+    {
+      "node_id": "V04_S14_N027",
+      "type": "dialogue",
+      "text": "「赶得上转运就好。上校忙着监装，我先走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N028"
+    },
+    {
+      "node_id": "V04_S14_N028",
+      "type": "dialogue",
+      "text": "「慢着。你左手那只手套，断了半截黑线卡在箱扣上。线头我留着，不急着动你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N029"
+    },
+    {
+      "node_id": "V04_S14_N029",
+      "type": "dialogue",
+      "text": "「等箱子转过渡轮、在巴塞尔开了封，要是数对不上，这根线会一路牵回帕廷顿。我回梅费尔自会交账，你也别想赖。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N030"
+    },
+    {
+      "node_id": "V04_S14_N030",
+      "type": "dialogue",
+      "text": "「上校留着就是。别把教授的账本弄散，回见。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S14_N031"
+    },
+    {
+      "node_id": "V04_S14_N031",
+      "type": "action",
+      "text": "我按了按帽檐，贴着煤烟弥漫的货棚外墙快步退向石阶。黑羊皮手套紧攥着斗篷内袋里梅费尔沙龙那半枚未盖全戳的回执硬纸签，右腕旧疤在袖口下隐隐发烫。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S14_N032"
+    },
+    {
+      "node_id": "V04_S14_N032",
+      "type": "thought",
+      "text": "（手套断线扣在他手里了。得赶在箱子转赴多佛登船前，借伦敦电报线查清是谁先换了B-07的底签。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S14_N033"
+    },
+    {
+      "node_id": "V04_S14_N033",
+      "type": "narration",
+      "text": "五点十五分，帕廷顿西侧月台响起闷重的机车喷汽声，装卸工的提灯正照向第三排枕木。我拉紧斗篷领口，顺着湿滑石阶快步扎进了黎明前的煤烟里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S14_C1",
+      "prompt": "猎刀抵在铁箱铅封上，莫兰已经报出一声。我得立刻接住这记杀招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S14_C1_A",
+          "text": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_cite_salon_receipt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_A1",
+          "label": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。",
+          "source_text": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。"
+        },
+        {
+          "choice_id": "V04_S14_C1_B",
+          "text": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_blame_freight_clerk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_B1",
+          "label": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。",
+          "source_text": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。"
+        },
+        {
+          "choice_id": "V04_S14_C1_C",
+          "text": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_call_out_seal_mismatch",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_C1",
+          "label": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。",
+          "source_text": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。"
+        }
+      ],
+      "choice_group": "V04_S14_C1"
+    },
+    {
+      "node_id": "V04_S14_C2",
+      "prompt": "调车场的汽笛还在回响，真假铅封就搁在铁箱盖上。我怎么完成这最后一次换签：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S14_C2_A",
+          "text": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_slip_packet_in_blindspot",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_A1",
+          "label": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。",
+          "source_text": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。"
+        },
+        {
+          "choice_id": "V04_S14_C2_B",
+          "text": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_co_inspect_and_deflect",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_B1",
+          "label": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。",
+          "source_text": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。"
+        },
+        {
+          "choice_id": "V04_S14_C2_C",
+          "text": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_keep_real_cipher_hidden",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_C1",
+          "label": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。",
+          "source_text": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。"
+        }
+      ],
+      "choice_group": "V04_S14_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S14_N001",
+      "type": "narration",
+      "next_node_id": "V04_S14_N002",
+      "text": "一八八二年四月十一日，星期二，凌晨四点二十分。帕廷顿站西区转运货棚浸在冷湿煤烟里，铁皮棚顶漏下几声闷汽笛。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S14_N002",
+      "type": "action",
+      "next_node_id": "V04_S14_N003",
+      "text": "我进棚时顺眼扫过门口钉板，上头挂着干药材货号G-419。深灰旧羊毛圆帽压低到眉骨，暗赤铜长发严密塞进深色毛呢斗篷高领，两只黑羊皮长手套遮住右腕旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N003",
+      "type": "action",
+      "next_node_id": "V04_S14_N004",
+      "text": "木柱上的煤气表咔哒跳着字，头顶黄绿气灯在货堆间切出大片死角。第三排枕木上码着一只铆钉黑铁箱，角牌写着先转维多利亚或查令十字，经多佛渡轮再赴巴塞尔；箱底铁牌刻着B-07，侧边铅封带一道新刮痕。我摸出怀里的黑油布包——里头装着从梅费尔密账错位和221B残码对表里改出来的伯尔斯通伪码账页，刚想靠近，侧门就响了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N004",
+      "type": "action",
+      "next_node_id": "V04_S14_N005",
+      "text": "一截抹了枪油的猎刀刃口从暗处探过来，稳稳抵住铅封铁丝。深色猎装厚呢大衣裹着烟草和铁锈味，莫兰上校压着旧鸭舌帽，正好立在气灯光圈外头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N006",
+      "text": "「早了四十分钟，红毛丫头。手里那包黑油布，挺趁手。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N007",
+      "text": "「上校这把刀凉得像泰晤士河水。我怕赶不上五点一刻装车，先替教授看一眼铅封。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N008",
+      "text": "「看铅封需要躲着煤气灯走？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N009",
+      "text": "「灯底下全是煤灰，斗篷沾了油烟，去梅费尔交差失礼。倒是上校，这么早蹲在西区转运货棚吹风？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N010",
+      "text": "「我蹲哪儿轮不到你打听。你右腕手套绷得太紧，指头缝还沾着新煤灰。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N010",
+      "type": "thought",
+      "next_node_id": "V04_S14_N011",
+      "text": "（这老家伙早认得我的底细，帽子压再低他也叫得出那绰号。手套缝里的灰是爬棚梯蹭的，他在试我有没有碰过别的箱子。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S14_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N012",
+      "text": "「夜里霜重，手套戴紧才不冻手。南岸转来的货要经这儿南下多佛渡轮，我替教授核一遍单号，免得巴塞尔那头收了空箱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N013",
+      "text": "「货单挂在棚口钉板上。你刚才扫了一眼，怎么不先去对单，直奔铁箱了？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N013",
+      "type": "action",
+      "next_node_id": "V04_S14_N014",
+      "text": "他把猎刀贴着铁箱边沿往前送了一截，刀背轻敲铆钉，声音在空货棚里格外刺耳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1",
+      "text": "「我没耐性听你绕圈子。摊开黑油布包，或者交代谁放你进的西区货棚。我数到三。一。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1",
+      "type": "choice",
+      "prompt": "猎刀抵在铁箱铅封上，莫兰已经报出一声。我得立刻接住这记杀招：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S14_C1_A",
+          "text": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_cite_salon_receipt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_A1",
+          "label": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。",
+          "source_text": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。"
+        },
+        {
+          "choice_id": "V04_S14_C1_B",
+          "text": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_blame_freight_clerk",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_B1",
+          "label": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。",
+          "source_text": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。"
+        },
+        {
+          "choice_id": "V04_S14_C1_C",
+          "text": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c1_call_out_seal_mismatch",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C1_C1",
+          "label": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。",
+          "source_text": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。"
+        }
+      ],
+      "choice_group": "V04_S14_C1"
+    },
+    {
+      "node_id": "V04_S14_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_A2",
+      "text": "「先别数二。四月六日梅费尔沙龙留下的那半枚未盖全戳的回执边角，还在我袋里。这箱子的号，差了一位。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_A3",
+      "text": "「拿教授压我？梅费尔的规矩，出了西区未必管用。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_A4",
+      "text": "「我不敢压您。可五点一刻先发往维多利亚和查令十字，再转多佛渡轮赴巴塞尔。贴错签上了车，白厅查下来，您和我都脱不了干系。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N015",
+      "text": "「算你懂利害。刀先收着，账没完。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_B2",
+      "text": "「上校，南华克的书办嫌冷，给了两先令叫我在转运前再核一遍单号。这油布包里只是防潮蜡纸。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_B3",
+      "text": "「两先令就肯钻西区转运货棚？你当我是刚进伦敦的乡下巡警？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_B4",
+      "text": "「灯照不到这儿，我还当棚里没人看着。穷人挣点跑腿钱，总得挑个早。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N015",
+      "text": "「嘴碎。蜡纸还是账页，验过铅封再说。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_C2",
+      "text": "「别数三了，看箱底那枚封铅——新刮的痕。没有我手里这叠伯尔斯通伪码账页，明早巴塞尔开箱，这笔错账算谁的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_C3",
+      "text": "「伯尔斯通？谁准你提这三个字的？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C1_C4",
+      "text": "「字是我认得的，刮痕也是刚才进棚时看见的。您现在动手，五点一刻的转运箱子谁替您向教授交代？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N015",
+      "text": "「好大的胆子。站直，手别往斗篷里缩。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N015",
+      "type": "action",
+      "next_node_id": "V04_S14_N016",
+      "text": "莫兰上校往前挪了半步，旧鸭舌帽檐下露出一双冷眼。他空着的左手从厚呢大衣袋里摸出两枚拇指大的铅封，摊在掌心往灯下递。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N016",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N017",
+      "text": "「看清楚。这枚是梅费尔老钳子压的，边角带齿口；另一枚铅软，印子发糊。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N018",
+      "text": "「上校倒备得齐全。棚口钉板写的是干药材G-419，这箱底铁牌却刻着B-07。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N019",
+      "text": "「我半小时前进棚时，铁箱上压的就是这枚软铅。有人比你更早换了底签。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N019",
+      "type": "thought",
+      "next_node_id": "V04_S14_N020",
+      "text": "（有意思。要么是教授自己留了后手拿假封试探莫兰，要么白厅早有人摸进转运货棚动过手脚。无论哪一头，我手里这包从梅费尔错位账和221B残码对表里改出的伪码账页要是塞错地方，今早连站台都走不出去。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S14_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N021",
+      "text": "「这么说，您不只是来堵我的。您自己也在怕装车前，赴巴塞尔的线头被人掐断。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N022",
+      "text": "「我只管箱子准点从西区转运货棚发走，封铅一个不错。谁在背后动的手，查出来自有一枪。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N022",
+      "type": "narration",
+      "next_node_id": "V04_S14_N023",
+      "text": "东侧调车场忽然拉响一声长汽笛，铁轨传来车钩撞击的闷响。离装卸工拎着提灯进棚，满打满算只剩不到一刻钟。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S14_N023",
+      "type": "action",
+      "next_node_id": "V04_S14_N024",
+      "text": "莫兰把那枚发软的假铅封丢在铁箱盖上，发出清脆一跳。刀尖顺着我的袖口扫下来，停在黑羊皮长手套边缘。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N024",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2",
+      "text": "「装卸班快来了。黑油布包归哪只夹层，用哪枚铅封，你拿主意。选错了我当场划开你的斗篷。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2",
+      "type": "choice",
+      "prompt": "调车场的汽笛还在回响，真假铅封就搁在铁箱盖上。我怎么完成这最后一次换签：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S14_C2_A",
+          "text": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_slip_packet_in_blindspot",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_A1",
+          "label": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。",
+          "source_text": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。"
+        },
+        {
+          "choice_id": "V04_S14_C2_B",
+          "text": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_co_inspect_and_deflect",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_B1",
+          "label": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。",
+          "source_text": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。"
+        },
+        {
+          "choice_id": "V04_S14_C2_C",
+          "text": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s14_c2_keep_real_cipher_hidden",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S14_C2_C1",
+          "label": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。",
+          "source_text": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。"
+        }
+      ],
+      "choice_group": "V04_S14_C2"
+    },
+    {
+      "node_id": "V04_S14_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_A2",
+      "text": "「上校，钉板底下那张附页掉了角，您不看一眼车皮号？我顺手把箱扣替您按严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_A2",
+      "type": "action",
+      "next_node_id": "V04_S14_C2_A3",
+      "text": "他侧目扫向钉板，肩头刚偏开一点，我掀开暗扣把黑油布包滑进夹层，按回软铅封。指腹蹭上厚厚一层新铅灰，左手手套缝还被铁扣毛刺勾断了半截黑线。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_A4",
+      "text": "「手挺快，红毛丫头。铅灰蹭到手套上了，擦不干净。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N025",
+      "text": "「蹭上就蹭上。箱子准点发车、封铅齐全，教授要的就是这个。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_B2",
+      "text": "「躲着没意思，一块儿验吧。您用刀挑开夹层，我把油布包搁里头。外头留着那枚软铅，白厅查车时自然会先疑心自家暗哨。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_B3",
+      "text": "「你想拉我一起沾这趟烂账？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_B4",
+      "text": "「这叫替教授保住退路。装卸工还有几分钟进棚，您自己权衡。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S14_N025",
+      "text": "他冷嗤一声，用刀尖撬开夹层缝隙。我将黑油布包推平并伸左手按紧箱扣，手套缝被铁扣勾断了半截黑线，他随即一脚踩严箱盖。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_C2",
+      "text": "「这箱子既已换过底签，把真账全塞进去，半路被劫算谁的？不如塞半叠废抄页进去压真铅封，正本我先替教授贴身留着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_C3",
+      "text": "「好算计。真账留在你怀里，哪天你打算拿它卖个好价钱？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_C2_C4",
+      "text": "「我这点分量，不敢打教授的主意。装卸灯快过来了，空箱子还是压了封铅的箱子，您挑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_C2_C4",
+      "type": "action",
+      "next_node_id": "V04_S14_N025",
+      "text": "我抽出油布包外层的旧抄纸塞进箱缝，顺手按了一下铁扣，左手套缝被毛刺勾断半截黑线。真正的伪码账页滑回斗篷内袋，莫兰把梅费尔旧钳压的真铅封扣了上去。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N025",
+      "type": "action",
+      "next_node_id": "V04_S14_N026",
+      "text": "木柱上的煤气表咔哒跳了一格。莫兰低头扫了一眼怀表，指针已过了五点零五；远端月台传来铁皮提灯碰响和搬运工粗哑的吆喝，白光贴着湿枕木晃了过来。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N027",
+      "text": "「装卸班过来了，这儿不能见血误了装车。箱子五点一刻先从西区转运货棚发往维多利亚和查令十字，再转多佛渡轮赴巴塞尔。我得先保它准点上车，再回梅费尔交账。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N028",
+      "text": "「赶得上转运就好。上校忙着监装，我先走了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N029",
+      "text": "「慢着。你左手那只手套，断了半截黑线卡在箱扣上。线头我留着，不急着动你。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N030",
+      "text": "「等箱子转过渡轮、在巴塞尔开了封，要是数对不上，这根线会一路牵回帕廷顿。我回梅费尔自会交账，你也别想赖。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S14_N031",
+      "text": "「上校留着就是。别把教授的账本弄散，回见。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S14_N031",
+      "type": "action",
+      "next_node_id": "V04_S14_N032",
+      "text": "我按了按帽檐，贴着煤烟弥漫的货棚外墙快步退向石阶。黑羊皮手套紧攥着斗篷内袋里梅费尔沙龙那半枚未盖全戳的回执硬纸签，右腕旧疤在袖口下隐隐发烫。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S14_N032",
+      "type": "thought",
+      "next_node_id": "V04_S14_N033",
+      "text": "（手套断线扣在他手里了。得赶在箱子转赴多佛登船前，借伦敦电报线查清是谁先换了B-07的底签。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S14_N033",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "五点十五分，帕廷顿西侧月台响起闷重的机车喷汽声，装卸工的提灯正照向第三排枕木。我拉紧斗篷领口，顺着湿滑石阶快步扎进了黎明前的煤烟里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

@@ -1,0 +1,1622 @@
+{
+  "scene_id": "V04_S15",
+  "title": "冷红茶与反剪电报：第欧根尼侧廊的项圈反咬",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S15_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S15_N035：1882年4月12日17:35，梅格复戴黑丝绒面纱女帽压严暗赤铜发髻，黑羊皮长手套攥紧装有外围豁免号抄件的油纸包，退出第欧根尼俱乐部后廊暖阁与侧室。",
+  "location_id": "loc_diogenes_corridor_night",
+  "meta": {
+    "time": "1882-04-12 16:40-17:35",
+    "location": "第欧根尼俱乐部后廊暖阁与侧室（室内）",
+    "location_id": "loc_diogenes_corridor_night",
+    "bg_asset_id": "BG_DIOGENES_CORRIDOR_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_mycroft"
+    ],
+    "bgm_id": "bgm_diogenes_cold_tea",
+    "hat_state_log": {
+      "char_mc": "帕尔默街室外戴黑丝绒面纱女帽，入暖阁依礼摘帽垂手，暗赤铜长发挽紧成髻（离室前复戴压严）；黑羊皮长手套全程不脱遮右腕旧疤",
+      "char_mycroft": "室内免帽，深灰礼帽与长柄黑伞搁于扶手旁"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S15_01",
+      "glossary_id": "GL_V04_CLIPPED_CABLE",
+      "term": "商栈反剪电报",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S15_N008",
+      "short_def": "一八八二年四月十二日清晨由南岸商栈转往多佛电报局的短报，右上角呈双刃压刀斜切痕，反剪掉三个关键货号字眼。",
+      "protagonist_note": "切口齐得不像商栈掌柜的铜刀，倒像白厅转接台半夜动过手脚。"
+    },
+    {
+      "tooltip_id": "TT_V04_S15_02",
+      "glossary_id": "GL_V04_WITHHELD_FREIGHT_STUBS",
+      "term": "电报局私扣货单实据",
+      "category": "黑市暗线",
+      "unlock_node_id": "V04_S15_N019",
+      "short_def": "梅格结合雷宅旧档财政部豁免抄件与帕廷顿货棚现场抄录的错号货单，拼出帕尔默街转接台私扣商栈单据的漏洞，并在城外留有备份。",
+      "protagonist_note": "项圈勒得再紧，总得留一张能让牵绳人也肉疼的蓝戳纸。"
+    },
+    {
+      "tooltip_id": "TT_V04_S15_03",
+      "glossary_id": "GL_V04_48H_GRACE_DEAL",
+      "term": "四十八小时宽限期",
+      "category": "白厅暗约",
+      "unlock_node_id": "V04_S15_N027",
+      "short_def": "迈克罗夫特被迫默许的暂缓执行窗口，自四月十二日下午五点三十五分起至四月十四日星期五傍晚五点半，换取瑞士真名单。",
+      "protagonist_note": "两天换一线生机，少一分钟都不算赢。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S15_N001",
+      "type": "narration",
+      "text": "一八八二年四月十二日，星期三，下午四点四十。第欧根尼俱乐部后廊暖阁拉紧了绿呢暗帘，煤炉压着火，挂钟隔着板墙慢吞吞地敲响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S15_N002"
+    },
+    {
+      "node_id": "V04_S15_N002",
+      "type": "action",
+      "text": "我掩上了侧室的厚门，依礼摘下黑丝绒面纱女帽垂在左手边，暗赤铜长发在脑后挽成紧实的低髻。两只黑羊皮长手套紧贴着腕骨，遮住了右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N003"
+    },
+    {
+      "node_id": "V04_S15_N003",
+      "type": "action",
+      "text": "迈克罗夫特·福尔摩斯坐在宽扶手椅里，深灰礼帽和长柄黑伞搁在扶手旁。矮几上摆了两盏发暗的红茶，中间压着一张缺了角的电报纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N004"
+    },
+    {
+      "node_id": "V04_S15_N004",
+      "type": "dialogue",
+      "text": "「请坐，凯恩小姐。帕尔默街外头起了雾，帽子沾了潮，搁门边就行。这间侧室是我偶尔清静的地方，不碍前厅的规矩。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N005"
+    },
+    {
+      "node_id": "V04_S15_N005",
+      "type": "dialogue",
+      "text": "「多谢先生。帽纱蹭了煤灰，我攥在手里省得弄脏了贵处的垫子。先生叫得急，我还当三月二十七那笔账已经核销了呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N006"
+    },
+    {
+      "node_id": "V04_S15_N006",
+      "type": "dialogue",
+      "text": "「白厅的账没有结清，只有搁置和核销。这壶红茶泡过四十分钟，早已凉透。喝不喝随你。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N007"
+    },
+    {
+      "node_id": "V04_S15_N007",
+      "type": "dialogue",
+      "text": "「冷茶省口舌，也省得喝急了烫嘴。先生向来算得清损耗，总不会平白请我闻这杯凉茶的香气。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N008"
+    },
+    {
+      "node_id": "V04_S15_N008",
+      "type": "action",
+      "text": "他指尖一推，矮几上的淡黄电报纸滑过了铜盘。纸面右上角斜斜剪掉了一截三角，裁口利落得很。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N009"
+    },
+    {
+      "node_id": "V04_S15_N009",
+      "type": "dialogue",
+      "text": "「清晨七点多，南岸商栈转往多佛电报局的一封短报。发报栏反剪掉三个字，只剩货号与船期。昨夜帕廷顿西侧货棚恰好异常调过货单，调度簿却没记。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N010"
+    },
+    {
+      "node_id": "V04_S15_N010",
+      "type": "dialogue",
+      "text": "「凯恩小姐，三月二十七日我给过你期限。今天是四月十二日了。你若把白厅停泊令的换防钟点递给了梅费尔那位教授，我得按坏账处理。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N011"
+    },
+    {
+      "node_id": "V04_S15_N011",
+      "type": "thought",
+      "text": "（帕廷顿凌晨的换签果然惊动了这间侧室。他嘴上说着坏账，连那三个反剪掉的字是谁动的手，也想从我嘴里套实。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S15_N012"
+    },
+    {
+      "node_id": "V04_S15_N012",
+      "type": "dialogue",
+      "text": "「先生这话吓人。商栈天天发报关电报，剪刀走偏一点也算罪过？我一个东区跑账的女人，哪够得着白厅停泊令原件。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N013"
+    },
+    {
+      "node_id": "V04_S15_N013",
+      "type": "dialogue",
+      "text": "「用不着原件。只在梅费尔客厅多说了一句换班时刻，河口的三艘巡艇就会白烧一夜煤。这笔煤钱，我会算在你的项圈上。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N014"
+    },
+    {
+      "node_id": "V04_S15_N014",
+      "type": "dialogue",
+      "text": "「先生既然摊开了电报，不妨再看仔细了。那道缺口齐整得很，乡下剪子哪裁得出这样利落的斜角。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1"
+    },
+    {
+      "node_id": "V04_S15_C1_A1",
+      "type": "dialogue",
+      "text": "「先生请瞧那道斜切口，纸边带着细微毛刺，是双刃压刀连叠三张电报纸一齐切下来的印子。商栈掌柜只有一把裁信铜刀，裁不出这种官局制式。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_A2"
+    },
+    {
+      "node_id": "V04_S15_C1_A2",
+      "type": "dialogue",
+      "text": "「你认得帕尔默街转接台的压刀规格。这说明你平时没少替人盯电报房。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_A3"
+    },
+    {
+      "node_id": "V04_S15_C1_A3",
+      "type": "dialogue",
+      "text": "「东区做生意的，连官局切错纸头都要认赔，不认得怎么成？先生要找漏风口子，不妨先查查是谁半夜在转接台动了压刀。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_A4"
+    },
+    {
+      "node_id": "V04_S15_C1_A4",
+      "type": "action",
+      "text": "他没再碰那张电报纸，目光静静落在我搭在帽带上的黑羊皮手套上。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N015"
+    },
+    {
+      "node_id": "V04_S15_C1_B1",
+      "type": "dialogue",
+      "text": "「先生上回扣着白厅停泊令，只肯给我半句期限，连哪艘巡艇几点起锚都不曾透底。我就算想拿去卖个好价钱，手里也没有货啊。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_B2"
+    },
+    {
+      "node_id": "V04_S15_C1_B2",
+      "type": "dialogue",
+      "text": "「消息不必由你亲口递。你只需要在周二晚间见过梅费尔的管家，风向就会自己拐弯。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_B3"
+    },
+    {
+      "node_id": "V04_S15_C1_B3",
+      "type": "dialogue",
+      "text": "「这么说来，白厅自家书吏抄错三份调令，也能算在我这身灰呢子大衣头上？那这笔官差可真够省本钱的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_B4"
+    },
+    {
+      "node_id": "V04_S15_C1_B4",
+      "type": "thought",
+      "text": "（他连我见没见管家都只靠推算，说明帕尔默街外头那几双眼睛并没摸进沙龙内室。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S15_N015"
+    },
+    {
+      "node_id": "V04_S15_C1_C1",
+      "type": "dialogue",
+      "text": "「先生说是，那就是。我这颗脑袋本就在您账簿里记着。可水警署就在河边，真握实铁证，今天来请我的该是手铐，不会是这盏凉茶。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_C2"
+    },
+    {
+      "node_id": "V04_S15_C1_C2",
+      "type": "dialogue",
+      "text": "「苏格兰场办案太吵了，惊动议会还得写三份备忘录。我更喜欢在侧室里把账核清楚。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_C3"
+    },
+    {
+      "node_id": "V04_S15_C1_C3",
+      "type": "dialogue",
+      "text": "「既要省纸笔，又要留余地。先生今天召我进来，想必也不打算光听我认错。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C1_C4"
+    },
+    {
+      "node_id": "V04_S15_C1_C4",
+      "type": "action",
+      "text": "壁炉里掉了块烧红的煤渣，轻响了一声，侧室静得能听见街上的马车轮压过石缝。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N015"
+    },
+    {
+      "node_id": "V04_S15_N015",
+      "type": "dialogue",
+      "text": "「凯恩小姐，少作无用的辩白。你的名字还在白厅待签的停泊令副页上。只要我今晚蘸了红墨水，明午之前，东区和南岸的落脚点都会贴上封条。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N016"
+    },
+    {
+      "node_id": "V04_S15_N016",
+      "type": "action",
+      "text": "他摸出马甲袋里的黄铜怀表，拇指搭在表盖扣上，没掀开，也没抬高一点儿声调。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N017"
+    },
+    {
+      "node_id": "V04_S15_N017",
+      "type": "dialogue",
+      "text": "「规矩照旧。收紧项圈，交出莫里亚蒂本周去瑞士的船期和名单。给你二十四小时，明晚我不想再见着电报上的缺口了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N018"
+    },
+    {
+      "node_id": "V04_S15_N018",
+      "type": "dialogue",
+      "text": "「先生急着收紧项圈，倒忘了摸摸绳子另一头拴着什么。凉茶伤胃，账本若是泡潮，霉味同样难散。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N019"
+    },
+    {
+      "node_id": "V04_S15_N019",
+      "type": "action",
+      "text": "我隔着黑羊皮手套从内衬抽出了折得严实的油纸包，轻轻搁在矮几上，压住了反剪电报的边角。纸页摊开，露出了三张盖着淡蓝驿戳的复写抄件。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N020"
+    },
+    {
+      "node_id": "V04_S15_N020",
+      "type": "dialogue",
+      "text": "「两张是雷宅旧档里未烧净的财政部外围豁免抄件，第三张是昨夜我在帕廷顿货棚亲手抄下的错号货单。连贯对下来，帕尔默街转接台有人暗中压过四天商栈单据。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N021"
+    },
+    {
+      "node_id": "V04_S15_N021",
+      "type": "dialogue",
+      "text": "「最底下那组编号一模一样。帕廷顿转运往多佛的无主木箱，走的就是白厅外围私扣的豁免号。原件备份我已托人寄存在城外，先生要查坏账，先看看自家篱笆漏了多大的洞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N022"
+    },
+    {
+      "node_id": "V04_S15_N022",
+      "type": "action",
+      "text": "迈克罗夫特垂眼扫过了三张复写单据，没伸手碰，肩背却略略坐正了。黄铜怀表仍稳稳停在他的掌心。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N023"
+    },
+    {
+      "node_id": "V04_S15_N023",
+      "type": "dialogue",
+      "text": "「外围豁免号向来归财政部暗室过账。雷宅旧抄件没烧干净，偏巧又让你在帕廷顿撞上尾号。你手脚比我想的利索，还懂得留城外备份。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N024"
+    },
+    {
+      "node_id": "V04_S15_N024",
+      "type": "dialogue",
+      "text": "「过奖，先生。东区捡废纸过活，见着蓝戳总舍不得扔。万一明天舰队街报馆主编瞧见白厅豁免号，只怕比巡艇烧煤还费英镑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N025"
+    },
+    {
+      "node_id": "V04_S15_N025",
+      "type": "dialogue",
+      "text": "「拿财政部家丑换喘息余地，凯恩小姐，算盘打太响，容易把手指夹进木框。不过——你确实比白厅那些蠢货更靠近梅费尔。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N026"
+    },
+    {
+      "node_id": "V04_S15_N026",
+      "type": "dialogue",
+      "text": "「那也比把脖子递到墨水笔底下强多了。先生是做大买卖的人，我只开个公道的价。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2"
+    },
+    {
+      "node_id": "V04_S15_C2_A1",
+      "type": "dialogue",
+      "text": "「我要四十八小时的宽限。停泊令先搁在您的抽屉里，别沾那滴红墨水。东区的铺子照常走账，报馆那边绝见不着一点儿蓝戳的影儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_A2"
+    },
+    {
+      "node_id": "V04_S15_C2_A2",
+      "type": "dialogue",
+      "text": "「四十八小时太长了，够一艘货船漂出海峡。我凭什么替你留这两天？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_A3"
+    },
+    {
+      "node_id": "V04_S15_C2_A3",
+      "type": "dialogue",
+      "text": "「凭您也想要瑞士的真名单呀。二十四小时只够逼我抄几个假名字交差。给了我两天，连巴塞尔接应人的舱号我都给您核实了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_A4"
+    },
+    {
+      "node_id": "V04_S15_C2_A4",
+      "type": "dialogue",
+      "text": "「还算懂行情的。假名单连我的废纸篓都不配进。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N027"
+    },
+    {
+      "node_id": "V04_S15_C2_B1",
+      "type": "dialogue",
+      "text": "「帕廷顿凌晨那张豁免号的抄件，我留在矮几上供先生核查。原件存根仍留在雷宅的旧渠道里。请先生撤掉帕尔默街口的两个暗哨，给我两天清净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_B2"
+    },
+    {
+      "node_id": "V04_S15_C2_B2",
+      "type": "dialogue",
+      "text": "「撤哨容易，怕的是凯恩小姐转过街角就忘了归期。到时我该去哪条暗巷找你讨债？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_B3"
+    },
+    {
+      "node_id": "V04_S15_C2_B3",
+      "type": "dialogue",
+      "text": "「先生放心。伦敦还有几笔账没收尾，我不会丢下筹码跑路。四十八小时后，瑞士真名单自然送进俱乐部旧信箱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_B4"
+    },
+    {
+      "node_id": "V04_S15_C2_B4",
+      "type": "action",
+      "text": "他垂眼瞧了瞧那张留下的复写抄件，右手拇指缓缓地摩挲着光滑的怀表铜壳。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N027"
+    },
+    {
+      "node_id": "V04_S15_C2_C1",
+      "type": "dialogue",
+      "text": "「各退一步，省得两败俱伤。蓝戳抄件我今天压回箱底，城外备份也不动。换先生把项圈死期挪后一天，满打满算四十八小时。周五傍晚前，巴塞尔真名单送到案头。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_C2"
+    },
+    {
+      "node_id": "V04_S15_C2_C2",
+      "type": "dialogue",
+      "text": "「拿我本就该收的账来买一天宽限，凯恩小姐倒很懂白厅的折价买卖。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_C3"
+    },
+    {
+      "node_id": "V04_S15_C2_C3",
+      "type": "dialogue",
+      "text": "「白厅向来最重实效。您要准信，我要周转工夫。各取所需，免得大家都亏本，先生说对吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_C2_C4"
+    },
+    {
+      "node_id": "V04_S15_C2_C4",
+      "type": "thought",
+      "text": "（只要他肯把死期挪到了周五傍晚，我就赶得及抢在教授收网前把真名单剥出来。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S15_N027"
+    },
+    {
+      "node_id": "V04_S15_N027",
+      "type": "dialogue",
+      "text": "「可以。我放你四十八小时的线，图的是你替我去撬莫里亚蒂的真底牌。四月十四日星期五傍晚五点半前，停泊令留在白厅的暗档里不动。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N028"
+    },
+    {
+      "node_id": "V04_S15_N028",
+      "type": "dialogue",
+      "text": "「但你记清楚，周五五点半一过，桌上若不见瑞士真名单，财政部立刻核销蓝戳存根，你的城外备份也会变成伪造官文铁证。损益怎么算，不用我教。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N029"
+    },
+    {
+      "node_id": "V04_S15_N029",
+      "type": "action",
+      "text": "他咔哒一声合严了黄铜怀表的铜盖，放回了背心口袋。矮几上的两盏红茶一点没动，茶面浮着冷清清的反光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N030"
+    },
+    {
+      "node_id": "V04_S15_N030",
+      "type": "dialogue",
+      "text": "「先生爽快。周五五点半前，准信一定送到。那盏冷茶我就留着了，省得浪费了贵处的好茶叶。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N031"
+    },
+    {
+      "node_id": "V04_S15_N031",
+      "type": "action",
+      "text": "我用黑羊皮手套收拢了油纸包塞回内袋，起身重新戴上黑丝绒面纱女帽，把暗赤铜发髻严实罩进了帽檐底下，理平了黑纱。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S15_N032"
+    },
+    {
+      "node_id": "V04_S15_N032",
+      "type": "dialogue",
+      "text": "「走前门不妥，顺着后廊的拐角出去吧。帕尔默街雾浓，凯恩小姐多留意脚下的路。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N033"
+    },
+    {
+      "node_id": "V04_S15_N033",
+      "type": "dialogue",
+      "text": "「托先生吉言。雾再浓，只要手里攥紧灯火，总摔不着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S15_N034"
+    },
+    {
+      "node_id": "V04_S15_N034",
+      "type": "thought",
+      "text": "（四十八小时。足够查清帕廷顿那箱货究竟压着谁的命门，也够掂量瑞士名单上究竟写着几个活人。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S15_N035"
+    },
+    {
+      "node_id": "V04_S15_N035",
+      "type": "narration",
+      "text": "下午五点三十五分，侧室厚门在身后轻合。第欧根尼后廊煤气灯发出细弱嘶鸣，我按住帽檐，步入走廊阴影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S15_C1",
+      "prompt": "迈克罗夫特盯着冷茶盏沿，等我自辩。第一轮过招，我怎么接这张反剪电报：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S15_C1_A",
+          "text": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_dissect_cable_cut",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_A1",
+          "label": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。",
+          "source_text": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。"
+        },
+        {
+          "choice_id": "V04_S15_C1_B",
+          "text": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_challenge_mooring_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_B1",
+          "label": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。",
+          "source_text": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。"
+        },
+        {
+          "choice_id": "V04_S15_C1_C",
+          "text": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_feign_defer_test",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_C1",
+          "label": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。",
+          "source_text": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。"
+        }
+      ],
+      "choice_group": "V04_S15_C1"
+    },
+    {
+      "node_id": "V04_S15_C2",
+      "prompt": "油纸包摊在冷茶旁，迈克罗夫特等着我开价。第二轮交锋，我怎么逼他让步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S15_C2_A",
+          "text": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_demand_48h_truce",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_A1",
+          "label": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。",
+          "source_text": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。"
+        },
+        {
+          "choice_id": "V04_S15_C2_B",
+          "text": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_split_ledger_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_B1",
+          "label": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。",
+          "source_text": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。"
+        },
+        {
+          "choice_id": "V04_S15_C2_C",
+          "text": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_swap_swiss_list_deadline",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_C1",
+          "label": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。",
+          "source_text": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。"
+        }
+      ],
+      "choice_group": "V04_S15_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S15_N001",
+      "type": "narration",
+      "next_node_id": "V04_S15_N002",
+      "text": "一八八二年四月十二日，星期三，下午四点四十。第欧根尼俱乐部后廊暖阁拉紧了绿呢暗帘，煤炉压着火，挂钟隔着板墙慢吞吞地敲响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S15_N002",
+      "type": "action",
+      "next_node_id": "V04_S15_N003",
+      "text": "我掩上了侧室的厚门，依礼摘下黑丝绒面纱女帽垂在左手边，暗赤铜长发在脑后挽成紧实的低髻。两只黑羊皮长手套紧贴着腕骨，遮住了右腕的旧疤。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N003",
+      "type": "action",
+      "next_node_id": "V04_S15_N004",
+      "text": "迈克罗夫特·福尔摩斯坐在宽扶手椅里，深灰礼帽和长柄黑伞搁在扶手旁。矮几上摆了两盏发暗的红茶，中间压着一张缺了角的电报纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N005",
+      "text": "「请坐，凯恩小姐。帕尔默街外头起了雾，帽子沾了潮，搁门边就行。这间侧室是我偶尔清静的地方，不碍前厅的规矩。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N006",
+      "text": "「多谢先生。帽纱蹭了煤灰，我攥在手里省得弄脏了贵处的垫子。先生叫得急，我还当三月二十七那笔账已经核销了呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N007",
+      "text": "「白厅的账没有结清，只有搁置和核销。这壶红茶泡过四十分钟，早已凉透。喝不喝随你。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N008",
+      "text": "「冷茶省口舌，也省得喝急了烫嘴。先生向来算得清损耗，总不会平白请我闻这杯凉茶的香气。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N008",
+      "type": "action",
+      "next_node_id": "V04_S15_N009",
+      "text": "他指尖一推，矮几上的淡黄电报纸滑过了铜盘。纸面右上角斜斜剪掉了一截三角，裁口利落得很。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N010",
+      "text": "「清晨七点多，南岸商栈转往多佛电报局的一封短报。发报栏反剪掉三个字，只剩货号与船期。昨夜帕廷顿西侧货棚恰好异常调过货单，调度簿却没记。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N011",
+      "text": "「凯恩小姐，三月二十七日我给过你期限。今天是四月十二日了。你若把白厅停泊令的换防钟点递给了梅费尔那位教授，我得按坏账处理。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N011",
+      "type": "thought",
+      "next_node_id": "V04_S15_N012",
+      "text": "（帕廷顿凌晨的换签果然惊动了这间侧室。他嘴上说着坏账，连那三个反剪掉的字是谁动的手，也想从我嘴里套实。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S15_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N013",
+      "text": "「先生这话吓人。商栈天天发报关电报，剪刀走偏一点也算罪过？我一个东区跑账的女人，哪够得着白厅停泊令原件。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N014",
+      "text": "「用不着原件。只在梅费尔客厅多说了一句换班时刻，河口的三艘巡艇就会白烧一夜煤。这笔煤钱，我会算在你的项圈上。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1",
+      "text": "「先生既然摊开了电报，不妨再看仔细了。那道缺口齐整得很，乡下剪子哪裁得出这样利落的斜角。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1",
+      "type": "choice",
+      "prompt": "迈克罗夫特盯着冷茶盏沿，等我自辩。第一轮过招，我怎么接这张反剪电报：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S15_C1_A",
+          "text": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_dissect_cable_cut",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_A1",
+          "label": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。",
+          "source_text": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。"
+        },
+        {
+          "choice_id": "V04_S15_C1_B",
+          "text": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_challenge_mooring_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_B1",
+          "label": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。",
+          "source_text": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。"
+        },
+        {
+          "choice_id": "V04_S15_C1_C",
+          "text": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c1_feign_defer_test",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C1_C1",
+          "label": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。",
+          "source_text": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。"
+        }
+      ],
+      "choice_group": "V04_S15_C1"
+    },
+    {
+      "node_id": "V04_S15_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_A2",
+      "text": "「先生请瞧那道斜切口，纸边带着细微毛刺，是双刃压刀连叠三张电报纸一齐切下来的印子。商栈掌柜只有一把裁信铜刀，裁不出这种官局制式。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_A3",
+      "text": "「你认得帕尔默街转接台的压刀规格。这说明你平时没少替人盯电报房。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_A4",
+      "text": "「东区做生意的，连官局切错纸头都要认赔，不认得怎么成？先生要找漏风口子，不妨先查查是谁半夜在转接台动了压刀。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_A4",
+      "type": "action",
+      "next_node_id": "V04_S15_N015",
+      "text": "他没再碰那张电报纸，目光静静落在我搭在帽带上的黑羊皮手套上。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_B2",
+      "text": "「先生上回扣着白厅停泊令，只肯给我半句期限，连哪艘巡艇几点起锚都不曾透底。我就算想拿去卖个好价钱，手里也没有货啊。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_B3",
+      "text": "「消息不必由你亲口递。你只需要在周二晚间见过梅费尔的管家，风向就会自己拐弯。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_B4",
+      "text": "「这么说来，白厅自家书吏抄错三份调令，也能算在我这身灰呢子大衣头上？那这笔官差可真够省本钱的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_B4",
+      "type": "thought",
+      "next_node_id": "V04_S15_N015",
+      "text": "（他连我见没见管家都只靠推算，说明帕尔默街外头那几双眼睛并没摸进沙龙内室。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S15_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_C2",
+      "text": "「先生说是，那就是。我这颗脑袋本就在您账簿里记着。可水警署就在河边，真握实铁证，今天来请我的该是手铐，不会是这盏凉茶。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_C3",
+      "text": "「苏格兰场办案太吵了，惊动议会还得写三份备忘录。我更喜欢在侧室里把账核清楚。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C1_C4",
+      "text": "「既要省纸笔，又要留余地。先生今天召我进来，想必也不打算光听我认错。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C1_C4",
+      "type": "action",
+      "next_node_id": "V04_S15_N015",
+      "text": "壁炉里掉了块烧红的煤渣，轻响了一声，侧室静得能听见街上的马车轮压过石缝。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N016",
+      "text": "「凯恩小姐，少作无用的辩白。你的名字还在白厅待签的停泊令副页上。只要我今晚蘸了红墨水，明午之前，东区和南岸的落脚点都会贴上封条。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N016",
+      "type": "action",
+      "next_node_id": "V04_S15_N017",
+      "text": "他摸出马甲袋里的黄铜怀表，拇指搭在表盖扣上，没掀开，也没抬高一点儿声调。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N018",
+      "text": "「规矩照旧。收紧项圈，交出莫里亚蒂本周去瑞士的船期和名单。给你二十四小时，明晚我不想再见着电报上的缺口了。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N019",
+      "text": "「先生急着收紧项圈，倒忘了摸摸绳子另一头拴着什么。凉茶伤胃，账本若是泡潮，霉味同样难散。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N019",
+      "type": "action",
+      "next_node_id": "V04_S15_N020",
+      "text": "我隔着黑羊皮手套从内衬抽出了折得严实的油纸包，轻轻搁在矮几上，压住了反剪电报的边角。纸页摊开，露出了三张盖着淡蓝驿戳的复写抄件。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N021",
+      "text": "「两张是雷宅旧档里未烧净的财政部外围豁免抄件，第三张是昨夜我在帕廷顿货棚亲手抄下的错号货单。连贯对下来，帕尔默街转接台有人暗中压过四天商栈单据。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N022",
+      "text": "「最底下那组编号一模一样。帕廷顿转运往多佛的无主木箱，走的就是白厅外围私扣的豁免号。原件备份我已托人寄存在城外，先生要查坏账，先看看自家篱笆漏了多大的洞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N022",
+      "type": "action",
+      "next_node_id": "V04_S15_N023",
+      "text": "迈克罗夫特垂眼扫过了三张复写单据，没伸手碰，肩背却略略坐正了。黄铜怀表仍稳稳停在他的掌心。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N024",
+      "text": "「外围豁免号向来归财政部暗室过账。雷宅旧抄件没烧干净，偏巧又让你在帕廷顿撞上尾号。你手脚比我想的利索，还懂得留城外备份。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N024",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N025",
+      "text": "「过奖，先生。东区捡废纸过活，见着蓝戳总舍不得扔。万一明天舰队街报馆主编瞧见白厅豁免号，只怕比巡艇烧煤还费英镑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N026",
+      "text": "「拿财政部家丑换喘息余地，凯恩小姐，算盘打太响，容易把手指夹进木框。不过——你确实比白厅那些蠢货更靠近梅费尔。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2",
+      "text": "「那也比把脖子递到墨水笔底下强多了。先生是做大买卖的人，我只开个公道的价。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2",
+      "type": "choice",
+      "prompt": "油纸包摊在冷茶旁，迈克罗夫特等着我开价。第二轮交锋，我怎么逼他让步：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S15_C2_A",
+          "text": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_demand_48h_truce",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_A1",
+          "label": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。",
+          "source_text": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。"
+        },
+        {
+          "choice_id": "V04_S15_C2_B",
+          "text": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_split_ledger_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_B1",
+          "label": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。",
+          "source_text": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。"
+        },
+        {
+          "choice_id": "V04_S15_C2_C",
+          "text": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s15_c2_swap_swiss_list_deadline",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S15_C2_C1",
+          "label": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。",
+          "source_text": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。"
+        }
+      ],
+      "choice_group": "V04_S15_C2"
+    },
+    {
+      "node_id": "V04_S15_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_A2",
+      "text": "「我要四十八小时的宽限。停泊令先搁在您的抽屉里，别沾那滴红墨水。东区的铺子照常走账，报馆那边绝见不着一点儿蓝戳的影儿。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_A3",
+      "text": "「四十八小时太长了，够一艘货船漂出海峡。我凭什么替你留这两天？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_A4",
+      "text": "「凭您也想要瑞士的真名单呀。二十四小时只够逼我抄几个假名字交差。给了我两天，连巴塞尔接应人的舱号我都给您核实了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N027",
+      "text": "「还算懂行情的。假名单连我的废纸篓都不配进。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_B2",
+      "text": "「帕廷顿凌晨那张豁免号的抄件，我留在矮几上供先生核查。原件存根仍留在雷宅的旧渠道里。请先生撤掉帕尔默街口的两个暗哨，给我两天清净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_B3",
+      "text": "「撤哨容易，怕的是凯恩小姐转过街角就忘了归期。到时我该去哪条暗巷找你讨债？」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_B4",
+      "text": "「先生放心。伦敦还有几笔账没收尾，我不会丢下筹码跑路。四十八小时后，瑞士真名单自然送进俱乐部旧信箱。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_B4",
+      "type": "action",
+      "next_node_id": "V04_S15_N027",
+      "text": "他垂眼瞧了瞧那张留下的复写抄件，右手拇指缓缓地摩挲着光滑的怀表铜壳。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_C2",
+      "text": "「各退一步，省得两败俱伤。蓝戳抄件我今天压回箱底，城外备份也不动。换先生把项圈死期挪后一天，满打满算四十八小时。周五傍晚前，巴塞尔真名单送到案头。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_C3",
+      "text": "「拿我本就该收的账来买一天宽限，凯恩小姐倒很懂白厅的折价买卖。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_C2_C4",
+      "text": "「白厅向来最重实效。您要准信，我要周转工夫。各取所需，免得大家都亏本，先生说对吗？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_C2_C4",
+      "type": "thought",
+      "next_node_id": "V04_S15_N027",
+      "text": "（只要他肯把死期挪到了周五傍晚，我就赶得及抢在教授收网前把真名单剥出来。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S15_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N028",
+      "text": "「可以。我放你四十八小时的线，图的是你替我去撬莫里亚蒂的真底牌。四月十四日星期五傍晚五点半前，停泊令留在白厅的暗档里不动。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N029",
+      "text": "「但你记清楚，周五五点半一过，桌上若不见瑞士真名单，财政部立刻核销蓝戳存根，你的城外备份也会变成伪造官文铁证。损益怎么算，不用我教。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N029",
+      "type": "action",
+      "next_node_id": "V04_S15_N030",
+      "text": "他咔哒一声合严了黄铜怀表的铜盖，放回了背心口袋。矮几上的两盏红茶一点没动，茶面浮着冷清清的反光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N031",
+      "text": "「先生爽快。周五五点半前，准信一定送到。那盏冷茶我就留着了，省得浪费了贵处的好茶叶。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N031",
+      "type": "action",
+      "next_node_id": "V04_S15_N032",
+      "text": "我用黑羊皮手套收拢了油纸包塞回内袋，起身重新戴上黑丝绒面纱女帽，把暗赤铜发髻严实罩进了帽檐底下，理平了黑纱。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S15_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N033",
+      "text": "「走前门不妥，顺着后廊的拐角出去吧。帕尔默街雾浓，凯恩小姐多留意脚下的路。」",
+      "speaker_label": "迈克罗夫特·福尔摩斯",
+      "speaker_id": "char_mycroft",
+      "speaker_name": "迈克罗夫特·福尔摩斯",
+      "speaker": "char_mycroft",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S15_N034",
+      "text": "「托先生吉言。雾再浓，只要手里攥紧灯火，总摔不着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S15_N034",
+      "type": "thought",
+      "next_node_id": "V04_S15_N035",
+      "text": "（四十八小时。足够查清帕廷顿那箱货究竟压着谁的命门，也够掂量瑞士名单上究竟写着几个活人。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S15_N035",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "下午五点三十五分，侧室厚门在身后轻合。第欧根尼后廊煤气灯发出细弱嘶鸣，我按住帽檐，步入走廊阴影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

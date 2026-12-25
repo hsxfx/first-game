@@ -1,0 +1,1618 @@
+{
+  "scene_id": "V04_S07",
+  "title": "四月排班表与蓝黑药膏：白教堂药房的早春暗哨",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_mc",
+  "entry_node_id": "V04_S07_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S07_N041：1882年4月2日20:10，莫兰留下一枚雪茄烟蒂隐入白教堂夜雾，梅格在后库重新插死门栓、摘下深灰旧羊毛圆帽，指尖黑羊皮手套按紧了四月巡防排班抄件与蓝黑药膏底账。",
+  "location_id": "loc_harold_apothecary_backroom",
+  "meta": {
+    "time": "1882-04-02 19:20-20:10",
+    "location": "白教堂老哈罗德药房后库（室内）",
+    "location_id": "loc_harold_apothecary_backroom",
+    "bg_asset_id": "BG_HAROLD_BACKROOM_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_npc_harold",
+      "char_moran"
+    ],
+    "bgm_id": "bgm_whitechapel_backroom_tension",
+    "hat_state_log": {
+      "char_mc": "入室反栓后摘下深灰旧羊毛圆帽露暗赤铜长发；莫兰叩门前重新戴帽遮发；莫兰离去并插死门栓后再次摘帽；全程严戴黑羊皮长手套遮右腕旧疤。",
+      "char_npc_harold": "室内未戴帽，系沾满药渍的粗麻围裙。",
+      "char_moran": "叩门入室时压低黑呢硬檐礼帽遮住眉眼，全程未摘帽，离库前按正帽檐。"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S07_01",
+      "glossary_id": "GL_V04_CUSTOM_OPIUM_PASTE",
+      "term": "蓝黑定制烟膏",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S07_N008",
+      "short_def": "经老哈罗德药房后库中转的特殊鸦片烟膏，呈暗青蓝黑色，平时以薄荷压味，眼下这罐分量发沉，疑有受潮变质风险。",
+      "protagonist_note": "老头子一听查罐就发虚，待会儿得挑开蜡封闻个明白。"
+    },
+    {
+      "tooltip_id": "TT_V04_S07_02",
+      "glossary_id": "GL_V04_CHLOROFORM_DEFICIT",
+      "term": "氯仿残账缺口",
+      "category": "毒账暗线",
+      "unlock_node_id": "V04_S07_N012",
+      "short_def": "白教堂药房后库上周入账十二瓶氯仿，四月二日清点时仅剩不足九瓶，三瓶缺口恰好在三月二十八日暗渠出事当夜流出。",
+      "protagonist_note": "老头子嘴里的瘸腿脚夫靠不住，那两张旧钞得好好查查来路。"
+    },
+    {
+      "tooltip_id": "TT_V04_S07_03",
+      "glossary_id": "GL_V04_THAMES_LEAD_BOX",
+      "term": "泰晤士暗渠加铅账盒",
+      "category": "警政情报",
+      "unlock_node_id": "V04_S07_N015",
+      "short_def": "一八八二年三月二十八日夜，梅格与艾琳在泰晤士河暗渠铁闸口用铁钩整只截走的四十磅密封加铅账盒，铜锁与157号红火漆均完好无损。",
+      "protagonist_note": "莫兰当场认出了我，如今顺藤摸瓜追到东区药房，看来他背后的金主比我想的还急。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S07_N001",
+      "type": "narration",
+      "text": "一八八二年四月二日，星期日，晚七点二十分。白教堂老哈罗德药房早已落锁，后库只点了一盏压低灯芯的煤油灯，草药苦味混着潮湿木箱气味在屋里打转。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S07_N002"
+    },
+    {
+      "node_id": "V04_S07_N002",
+      "type": "action",
+      "text": "我反手插上后门木栓，摘下深灰旧羊毛圆帽挂在钉子上，暗赤铜长发滑到肩头。两只黑羊皮长手套贴紧桌沿，遮住右腕旧疤，从内袋抽出那张折成三角的薄棉纸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N003"
+    },
+    {
+      "node_id": "V04_S07_N003",
+      "type": "dialogue",
+      "text": "「咳……门栓插两道了吗？礼拜天晚上最容易撞见游荡的醉汉和巡警，灯油别拨太亮。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N004"
+    },
+    {
+      "node_id": "V04_S07_N004",
+      "type": "dialogue",
+      "text": "「插死了，老头。拨暗了怎么对账？把底层黄皮册子拿出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N005"
+    },
+    {
+      "node_id": "V04_S07_N005",
+      "type": "action",
+      "text": "老哈罗德搓着沾满药渍的粗麻围裙，挪到木架旁掀开旧布，抱出一本边角起毛的账册和一只蓝瓷小罐，轻手轻脚搁在秤盘旁边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N006"
+    },
+    {
+      "node_id": "V04_S07_N006",
+      "type": "dialogue",
+      "text": "「三十号你从西边带回来的排班抄件，真没露馅？这两天连卖鱼的都在传苏格兰场查南岸货栈。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N007"
+    },
+    {
+      "node_id": "V04_S07_N007",
+      "type": "dialogue",
+      "text": "「雷斯垂德家偏厅里温着姜茶呢，哪有人盯我一只干货信封。你看这张纸，克勒肯维尔西口四月头三晚的夜巡全被抽空了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N008"
+    },
+    {
+      "node_id": "V04_S07_N008",
+      "type": "dialogue",
+      "text": "「空了？邪门！往年哪有月初撤岗的道理。小姐，这批蓝黑药膏压在后库，明早巡警踹门算谁的？」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N009"
+    },
+    {
+      "node_id": "V04_S07_N009",
+      "type": "dialogue",
+      "text": "「算你头上啊，不然算我的？少哭穷，把烟膏底料账翻出来。这罐分量不对，谁动过秤？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N010"
+    },
+    {
+      "node_id": "V04_S07_N010",
+      "type": "action",
+      "text": "我挑开蓝瓷罐上的蜡封，指尖蘸了一点暗沉发青的膏体凑近灯焰。甜腻里裹着一股发涩的草木焦气，比往常少了一分薄荷，多了一股湿霉味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N011"
+    },
+    {
+      "node_id": "V04_S07_N011",
+      "type": "dialogue",
+      "text": "「我发誓，连蜡封都没碰过！前天驳船送来就是这成色，受潮压秤的亏我还自己吞着呢。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N012"
+    },
+    {
+      "node_id": "V04_S07_N012",
+      "type": "dialogue",
+      "text": "「少来这套。氯仿呢？上周记着十二瓶，今天架上怎么不到九瓶？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N013"
+    },
+    {
+      "node_id": "V04_S07_N013",
+      "type": "dialogue",
+      "text": "「那、那三瓶氯仿……二十八号夜里南岸那边闹得慌，有个瘸腿脚夫拿两张旧钞硬换走的，说是治牙疼。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N014"
+    },
+    {
+      "node_id": "V04_S07_N014",
+      "type": "dialogue",
+      "text": "「三瓶氯仿治牙疼，他长了一嘴河马牙？别拿我当傻子糊弄。那两张旧钞拿来瞧编号。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N015"
+    },
+    {
+      "node_id": "V04_S07_N015",
+      "type": "thought",
+      "text": "（三月二十八号——正是我和艾琳在泰晤士暗渠铁闸口钩走那只四十磅加铅账盒的当夜。那晚药房偏偏流出三瓶氯仿，连蓝黑药膏都带了河水霉味，莫非暗渠那边还有别条线在动？）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S07_N016"
+    },
+    {
+      "node_id": "V04_S07_N016",
+      "type": "narration",
+      "text": "后门木板咚咚咚响了三声，力道沉闷，隔得不快不慢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S07_N017"
+    },
+    {
+      "node_id": "V04_S07_N017",
+      "type": "dialogue",
+      "text": "「糟了！礼拜天这会儿谁敲后门？会不会是暗渠那件事查到我们这条巷子来了？」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N018"
+    },
+    {
+      "node_id": "V04_S07_N018",
+      "type": "action",
+      "text": "我两步扫拢桌上的三角排班抄件塞进内袖，一把抓过深灰旧羊毛圆帽扣回脑袋，把暗赤铜长发全掖进帽檐底下，抬脚踢了踢老哈罗德的小腿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N019"
+    },
+    {
+      "node_id": "V04_S07_N019",
+      "type": "dialogue",
+      "text": "「站直了去开门。巡警不会敲三下这么客气，躲着不开，明早门板就得碎。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N020"
+    },
+    {
+      "node_id": "V04_S07_N020",
+      "type": "action",
+      "text": "门栓一滑开，冷风裹着劣质雪茄和枪油味挤进后库。一个穿黑呢大衣的高大男人跨进门槛，帽檐压得极低，靴底还粘着灰褐河泥。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N021"
+    },
+    {
+      "node_id": "V04_S07_N021",
+      "type": "dialogue",
+      "text": "「灯点得挺暗。老头，关门。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N022"
+    },
+    {
+      "node_id": "V04_S07_N022",
+      "type": "dialogue",
+      "text": "「哎、哎！莫兰上校，您怎么亲自摸到东区来了？铺子早打烊了，没备茶……」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N023"
+    },
+    {
+      "node_id": "V04_S07_N023",
+      "type": "dialogue",
+      "text": "「不喝茶。红毛丫头，帽檐压那么低干什么？抬头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N024"
+    },
+    {
+      "node_id": "V04_S07_N024",
+      "type": "dialogue",
+      "text": "「上校亲自登门，我这破后库可受不起。东区夜风硬，不压帽檐吹得头疼。您有货要谈？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N025"
+    },
+    {
+      "node_id": "V04_S07_N025",
+      "type": "dialogue",
+      "text": "「少装傻。二十八号夜里，泰晤士暗渠铁闸口，那只四十磅的加铅账盒是你勾走的。东西吐出来没有？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N026"
+    },
+    {
+      "node_id": "V04_S07_N026",
+      "type": "dialogue",
+      "text": "「还有你铺子那三瓶氯仿。二十八号夜里，有个瘸腿脚夫在南岸旧船坞倒腾了三瓶贴着你封签的货。帕丁顿停泊令刚漏风声，你就急着两头倒货？说清楚。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1"
+    },
+    {
+      "node_id": "V04_S07_C1_A1",
+      "type": "dialogue",
+      "text": "「上校这罪名我可担不起。暗渠里雾大灯黑，您准是认错了红毛影子。至于三瓶氯仿，二十八号夜里让南岸瘸腿脚夫拿两张旧钞买走了，账上白纸黑字记着呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_A2"
+    },
+    {
+      "node_id": "V04_S07_C1_A2",
+      "type": "dialogue",
+      "text": "「是、是！那人浑身一股咸鱼味，掏钱就跑，老头子哪敢拦他！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_A3"
+    },
+    {
+      "node_id": "V04_S07_C1_A3",
+      "type": "dialogue",
+      "text": "「瘸腿脚夫。编得挺顺。可惜他靴底沾着旧船坞的铁锈泥，不是过路人。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N027"
+    },
+    {
+      "node_id": "V04_S07_C1_B1",
+      "type": "dialogue",
+      "text": "「两头倒货？真要卖您，这后库早空了，还留这罐药膏等您闻？氯仿断了三瓶，催货的人快急疯了。上校先说清楚，您替哪位主顾跑这趟？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_B2"
+    },
+    {
+      "node_id": "V04_S07_C1_B2",
+      "type": "dialogue",
+      "text": "「嘴挺硬。少打听不该问的名字。货短了成色，先倒霉的是你这破屋。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_B3"
+    },
+    {
+      "node_id": "V04_S07_C1_B3",
+      "type": "action",
+      "text": "他指尖弹落一截雪茄灰，正好掉在蓝瓷罐旁边的旧木板上，没再顺着金主的话题接下去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N027"
+    },
+    {
+      "node_id": "V04_S07_C1_C1",
+      "type": "dialogue",
+      "text": "「上校别吓唬人，账本就在这儿，您尽管翻。我听说帕丁顿停泊令改了日子，怕货砸手里才多打听两句。二十八号的底账全摊开了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_C2"
+    },
+    {
+      "node_id": "V04_S07_C1_C2",
+      "type": "dialogue",
+      "text": "「哼。停泊令压到四月五号了，少不了你那两桶货。收起这副装乖的脸，我不吃这套。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C1_C3"
+    },
+    {
+      "node_id": "V04_S07_C1_C3",
+      "type": "thought",
+      "text": "（四月五号。正好踩在克勒肯维尔西口夜巡空窗的后一天，时间全对上了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S07_N027"
+    },
+    {
+      "node_id": "V04_S07_N027",
+      "type": "action",
+      "text": "莫兰跨前两步，黑色呢料大衣几乎擦着柜台木边。他低头嗅了嗅蓝瓷罐，又瞥向我一直戴着的黑羊皮长手套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N028"
+    },
+    {
+      "node_id": "V04_S07_N028",
+      "type": "dialogue",
+      "text": "「屋里暖和还戴黑羊皮手套。你这双手，挺金贵。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N029"
+    },
+    {
+      "node_id": "V04_S07_N029",
+      "type": "dialogue",
+      "text": "「药房里酸水焦油到处都是，手腌糙了还怎么招呼西区主顾？上校嫌手套碍眼？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N030"
+    },
+    {
+      "node_id": "V04_S07_N030",
+      "type": "dialogue",
+      "text": "「省省吧。我的人三十号傍晚亲眼见你从雷斯垂德侧门出来，衣襟鼓得像藏了折纸。我不管警长宅子里那位小姐给了你什么。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N031"
+    },
+    {
+      "node_id": "V04_S07_N031",
+      "type": "thought",
+      "text": "（他果然知道我三十号去过雷宅！好在他没摸清克拉拉塞给我的三角抄件写了什么。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S07_N032"
+    },
+    {
+      "node_id": "V04_S07_N032",
+      "type": "dialogue",
+      "text": "「明晚起，后巷多两双眼睛。四月头三晚巡防空着，把定制烟膏和缺的三瓶氯仿补齐。说，怎么交？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N033"
+    },
+    {
+      "node_id": "V04_S07_N033",
+      "type": "dialogue",
+      "text": "「上校，两天凑不齐三瓶氯仿啊……海关查得死紧，价钱翻了三倍……」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N034"
+    },
+    {
+      "node_id": "V04_S07_N034",
+      "type": "dialogue",
+      "text": "「闭嘴，老东西。我在问她。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2"
+    },
+    {
+      "node_id": "V04_S07_C2_A1",
+      "type": "dialogue",
+      "text": "「好呀，既然上校急着赶这批停泊令，后天夜里三点，我让人把货摇到南华克旧栈桥北口。您派个嘴严腿快的来接，别闹出动静招来海关巡船。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_A2"
+    },
+    {
+      "node_id": "V04_S07_C2_A2",
+      "type": "dialogue",
+      "text": "「南华克北口。行，我亲自盯着。船上要是空木桶，你自己掂量。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_A3"
+    },
+    {
+      "node_id": "V04_S07_C2_A3",
+      "type": "action",
+      "text": "我弯起眼角朝他点了点头，左手却在内袖里悄悄把克勒肯维尔西口那行字折进了最里层。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N035"
+    },
+    {
+      "node_id": "V04_S07_C2_B1",
+      "type": "dialogue",
+      "text": "「上校这买卖不公道。后巷堵着暗哨，巡警顺着烟味一抓一个准。先把哨子撤半条街，我拿半截旧货单换您的帕丁顿抄号，谁都别耍滑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_B2"
+    },
+    {
+      "node_id": "V04_S07_C2_B2",
+      "type": "dialogue",
+      "text": "「小狐狸挺会讲条件。行，哨子退到转角油灯外。抄号给你一半，货齐再给另一半。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_B3"
+    },
+    {
+      "node_id": "V04_S07_C2_B3",
+      "type": "action",
+      "text": "他撕下半张带火漆印边角的粗黄纸拍在桌上，纸面还沾着股淡淡的火药灰气味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N035"
+    },
+    {
+      "node_id": "V04_S07_C2_C1",
+      "type": "dialogue",
+      "text": "「我一个跑腿算账的，扛不起这么大交割。明面收货找老哈罗德就行，铺子和药罐都是他的，出了差池您直接敲他的门。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_C2"
+    },
+    {
+      "node_id": "V04_S07_C2_C2",
+      "type": "dialogue",
+      "text": "「梅格！你这小滑头……行、行，我接！上校放心，老骨头一定按时备齐！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_C2_C3"
+    },
+    {
+      "node_id": "V04_S07_C2_C3",
+      "type": "dialogue",
+      "text": "「推得倒是干净。老头，盯紧了。少半盎司，我先点着你这屋顶。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N035"
+    },
+    {
+      "node_id": "V04_S07_N035",
+      "type": "action",
+      "text": "莫兰转身扯开后门，冷湿的夜雾立刻扑进来。他把吸剩的雪茄烟蒂摁灭在门框铁皮上，按正黑呢硬檐礼帽的帽檐，回头冷冷扫了我们一眼。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N036"
+    },
+    {
+      "node_id": "V04_S07_N036",
+      "type": "dialogue",
+      "text": "「四月头三晚，别乱跑。暗渠账盒的事没完，上头盯得紧。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N037"
+    },
+    {
+      "node_id": "V04_S07_N037",
+      "type": "action",
+      "text": "重靴声顺着碎石后巷渐远，很快被白教堂夜里的雾气吞没。老哈罗德瘫坐在空药箱边上，抖着手爬过去把木栓重新插死。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S07_N038"
+    },
+    {
+      "node_id": "V04_S07_N038",
+      "type": "dialogue",
+      "text": "「咳咳……吓死我了！那股枪油味直往鼻子里钻，我还以为他今晚就要掏家伙呢！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N039"
+    },
+    {
+      "node_id": "V04_S07_N039",
+      "type": "dialogue",
+      "text": "「放心，他真要动粗，连门都不敲。那两张买氯仿的旧钞今晚拿来瞧瞧，敢藏私，下回我不替你挡着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N040"
+    },
+    {
+      "node_id": "V04_S07_N040",
+      "type": "dialogue",
+      "text": "「给、给，全在灶膛砖缝里呢！小姐你拿去，往后东区这条线全听你的！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S07_N041"
+    },
+    {
+      "node_id": "V04_S07_N041",
+      "type": "action",
+      "text": "我摘下深灰旧羊毛圆帽搁回桌角，暗赤铜长发散下来贴着衣领。煤油灯火苗晃了两下，黑羊皮长手套按紧了那张四月巡防排班抄件和蓝黑药膏底账。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S07_C1",
+      "prompt": "莫兰紧盯着柜台上的蓝瓷罐与黑皮账册，冷冷等你交代暗渠账盒与氯仿缺口。你打算怎么应付？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S07_C1_A",
+          "text": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_blame_dock_runners",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_A1",
+          "label": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。",
+          "source_text": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。"
+        },
+        {
+          "choice_id": "V04_S07_C1_B",
+          "text": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_counter_price_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_B1",
+          "label": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。",
+          "source_text": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。"
+        },
+        {
+          "choice_id": "V04_S07_C1_C",
+          "text": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_fake_compliance_slip",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_C1",
+          "label": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。",
+          "source_text": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S07_C2",
+      "prompt": "莫兰借着帕丁顿停泊令的风声与白教堂后巷暗哨，逼你在四月头三晚巡防空窗里交个准话。你打算怎么押这一注？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S07_C2_A",
+          "text": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_route_southwark_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_A1",
+          "label": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。",
+          "source_text": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。"
+        },
+        {
+          "choice_id": "V04_S07_C2_B",
+          "text": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_split_ledger_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_B1",
+          "label": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。",
+          "source_text": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。"
+        },
+        {
+          "choice_id": "V04_S07_C2_C",
+          "text": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_harold_as_buffer",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_C1",
+          "label": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。",
+          "source_text": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S07_N001",
+      "type": "narration",
+      "next_node_id": "V04_S07_N002",
+      "text": "一八八二年四月二日，星期日，晚七点二十分。白教堂老哈罗德药房早已落锁，后库只点了一盏压低灯芯的煤油灯，草药苦味混着潮湿木箱气味在屋里打转。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S07_N002",
+      "type": "action",
+      "next_node_id": "V04_S07_N003",
+      "text": "我反手插上后门木栓，摘下深灰旧羊毛圆帽挂在钉子上，暗赤铜长发滑到肩头。两只黑羊皮长手套贴紧桌沿，遮住右腕旧疤，从内袋抽出那张折成三角的薄棉纸。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N003",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N004",
+      "text": "「咳……门栓插两道了吗？礼拜天晚上最容易撞见游荡的醉汉和巡警，灯油别拨太亮。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N005",
+      "text": "「插死了，老头。拨暗了怎么对账？把底层黄皮册子拿出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N005",
+      "type": "action",
+      "next_node_id": "V04_S07_N006",
+      "text": "老哈罗德搓着沾满药渍的粗麻围裙，挪到木架旁掀开旧布，抱出一本边角起毛的账册和一只蓝瓷小罐，轻手轻脚搁在秤盘旁边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N007",
+      "text": "「三十号你从西边带回来的排班抄件，真没露馅？这两天连卖鱼的都在传苏格兰场查南岸货栈。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N008",
+      "text": "「雷斯垂德家偏厅里温着姜茶呢，哪有人盯我一只干货信封。你看这张纸，克勒肯维尔西口四月头三晚的夜巡全被抽空了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N008",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N009",
+      "text": "「空了？邪门！往年哪有月初撤岗的道理。小姐，这批蓝黑药膏压在后库，明早巡警踹门算谁的？」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N010",
+      "text": "「算你头上啊，不然算我的？少哭穷，把烟膏底料账翻出来。这罐分量不对，谁动过秤？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N010",
+      "type": "action",
+      "next_node_id": "V04_S07_N011",
+      "text": "我挑开蓝瓷罐上的蜡封，指尖蘸了一点暗沉发青的膏体凑近灯焰。甜腻里裹着一股发涩的草木焦气，比往常少了一分薄荷，多了一股湿霉味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N012",
+      "text": "「我发誓，连蜡封都没碰过！前天驳船送来就是这成色，受潮压秤的亏我还自己吞着呢。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N013",
+      "text": "「少来这套。氯仿呢？上周记着十二瓶，今天架上怎么不到九瓶？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N014",
+      "text": "「那、那三瓶氯仿……二十八号夜里南岸那边闹得慌，有个瘸腿脚夫拿两张旧钞硬换走的，说是治牙疼。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N015",
+      "text": "「三瓶氯仿治牙疼，他长了一嘴河马牙？别拿我当傻子糊弄。那两张旧钞拿来瞧编号。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N015",
+      "type": "thought",
+      "next_node_id": "V04_S07_N016",
+      "text": "（三月二十八号——正是我和艾琳在泰晤士暗渠铁闸口钩走那只四十磅加铅账盒的当夜。那晚药房偏偏流出三瓶氯仿，连蓝黑药膏都带了河水霉味，莫非暗渠那边还有别条线在动？）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S07_N016",
+      "type": "narration",
+      "next_node_id": "V04_S07_N017",
+      "text": "后门木板咚咚咚响了三声，力道沉闷，隔得不快不慢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S07_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N018",
+      "text": "「糟了！礼拜天这会儿谁敲后门？会不会是暗渠那件事查到我们这条巷子来了？」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N018",
+      "type": "action",
+      "next_node_id": "V04_S07_N019",
+      "text": "我两步扫拢桌上的三角排班抄件塞进内袖，一把抓过深灰旧羊毛圆帽扣回脑袋，把暗赤铜长发全掖进帽檐底下，抬脚踢了踢老哈罗德的小腿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N019",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N020",
+      "text": "「站直了去开门。巡警不会敲三下这么客气，躲着不开，明早门板就得碎。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N020",
+      "type": "action",
+      "next_node_id": "V04_S07_N021",
+      "text": "门栓一滑开，冷风裹着劣质雪茄和枪油味挤进后库。一个穿黑呢大衣的高大男人跨进门槛，帽檐压得极低，靴底还粘着灰褐河泥。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N022",
+      "text": "「灯点得挺暗。老头，关门。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N023",
+      "text": "「哎、哎！莫兰上校，您怎么亲自摸到东区来了？铺子早打烊了，没备茶……」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N024",
+      "text": "「不喝茶。红毛丫头，帽檐压那么低干什么？抬头。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N024",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N025",
+      "text": "「上校亲自登门，我这破后库可受不起。东区夜风硬，不压帽檐吹得头疼。您有货要谈？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N026",
+      "text": "「少装傻。二十八号夜里，泰晤士暗渠铁闸口，那只四十磅的加铅账盒是你勾走的。东西吐出来没有？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1",
+      "text": "「还有你铺子那三瓶氯仿。二十八号夜里，有个瘸腿脚夫在南岸旧船坞倒腾了三瓶贴着你封签的货。帕丁顿停泊令刚漏风声，你就急着两头倒货？说清楚。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1",
+      "type": "choice",
+      "prompt": "莫兰紧盯着柜台上的蓝瓷罐与黑皮账册，冷冷等你交代暗渠账盒与氯仿缺口。你打算怎么应付？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S07_C1_A",
+          "text": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_blame_dock_runners",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_A1",
+          "label": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。",
+          "source_text": "推给码头脚夫：咬死氯仿卖给了南岸生面孔，暗渠的事跟我这小药铺无关。"
+        },
+        {
+          "choice_id": "V04_S07_C1_B",
+          "text": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_counter_price_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_B1",
+          "label": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。",
+          "source_text": "反将一军抬价：暗示蓝黑药膏底料断供，问他背后的金主急不急着用货。"
+        },
+        {
+          "choice_id": "V04_S07_C1_C",
+          "text": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c1_fake_compliance_slip",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C1_C1",
+          "label": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。",
+          "source_text": "顺从递出残账：装作认怂摊开旧账页，趁机套他手头帕丁顿停泊令的日期。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S07_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_A2",
+      "text": "「上校这罪名我可担不起。暗渠里雾大灯黑，您准是认错了红毛影子。至于三瓶氯仿，二十八号夜里让南岸瘸腿脚夫拿两张旧钞买走了，账上白纸黑字记着呢。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_A3",
+      "text": "「是、是！那人浑身一股咸鱼味，掏钱就跑，老头子哪敢拦他！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N027",
+      "text": "「瘸腿脚夫。编得挺顺。可惜他靴底沾着旧船坞的铁锈泥，不是过路人。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_B2",
+      "text": "「两头倒货？真要卖您，这后库早空了，还留这罐药膏等您闻？氯仿断了三瓶，催货的人快急疯了。上校先说清楚，您替哪位主顾跑这趟？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_B3",
+      "text": "「嘴挺硬。少打听不该问的名字。货短了成色，先倒霉的是你这破屋。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_B3",
+      "type": "action",
+      "next_node_id": "V04_S07_N027",
+      "text": "他指尖弹落一截雪茄灰，正好掉在蓝瓷罐旁边的旧木板上，没再顺着金主的话题接下去。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_C2",
+      "text": "「上校别吓唬人，账本就在这儿，您尽管翻。我听说帕丁顿停泊令改了日子，怕货砸手里才多打听两句。二十八号的底账全摊开了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C1_C3",
+      "text": "「哼。停泊令压到四月五号了，少不了你那两桶货。收起这副装乖的脸，我不吃这套。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C1_C3",
+      "type": "thought",
+      "next_node_id": "V04_S07_N027",
+      "text": "（四月五号。正好踩在克勒肯维尔西口夜巡空窗的后一天，时间全对上了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S07_N027",
+      "type": "action",
+      "next_node_id": "V04_S07_N028",
+      "text": "莫兰跨前两步，黑色呢料大衣几乎擦着柜台木边。他低头嗅了嗅蓝瓷罐，又瞥向我一直戴着的黑羊皮长手套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N029",
+      "text": "「屋里暖和还戴黑羊皮手套。你这双手，挺金贵。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N030",
+      "text": "「药房里酸水焦油到处都是，手腌糙了还怎么招呼西区主顾？上校嫌手套碍眼？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N031",
+      "text": "「省省吧。我的人三十号傍晚亲眼见你从雷斯垂德侧门出来，衣襟鼓得像藏了折纸。我不管警长宅子里那位小姐给了你什么。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N031",
+      "type": "thought",
+      "next_node_id": "V04_S07_N032",
+      "text": "（他果然知道我三十号去过雷宅！好在他没摸清克拉拉塞给我的三角抄件写了什么。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S07_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N033",
+      "text": "「明晚起，后巷多两双眼睛。四月头三晚巡防空着，把定制烟膏和缺的三瓶氯仿补齐。说，怎么交？」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N034",
+      "text": "「上校，两天凑不齐三瓶氯仿啊……海关查得死紧，价钱翻了三倍……」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N034",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2",
+      "text": "「闭嘴，老东西。我在问她。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2",
+      "type": "choice",
+      "prompt": "莫兰借着帕丁顿停泊令的风声与白教堂后巷暗哨，逼你在四月头三晚巡防空窗里交个准话。你打算怎么押这一注？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S07_C2_A",
+          "text": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_route_southwark_decoy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_A1",
+          "label": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。",
+          "source_text": "虚指城南水路：答应把货移到南华克旧栈桥交割，给自己留出克勒肯维尔后手。"
+        },
+        {
+          "choice_id": "V04_S07_C2_B",
+          "text": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_split_ledger_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_B1",
+          "label": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。",
+          "source_text": "对押半截货单：要他先撤走后巷暗哨，双方各押凭证才肯松口交出烟膏底料。"
+        },
+        {
+          "choice_id": "V04_S07_C2_C",
+          "text": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s07_c2_harold_as_buffer",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S07_C2_C1",
+          "label": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。",
+          "source_text": "推老头顶在前头：让老哈罗德当明面联系人，自己退到账面后面摘清手脚。"
+        }
+      ]
+    },
+    {
+      "node_id": "V04_S07_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_A2",
+      "text": "「好呀，既然上校急着赶这批停泊令，后天夜里三点，我让人把货摇到南华克旧栈桥北口。您派个嘴严腿快的来接，别闹出动静招来海关巡船。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_A3",
+      "text": "「南华克北口。行，我亲自盯着。船上要是空木桶，你自己掂量。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_A3",
+      "type": "action",
+      "next_node_id": "V04_S07_N035",
+      "text": "我弯起眼角朝他点了点头，左手却在内袖里悄悄把克勒肯维尔西口那行字折进了最里层。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_B2",
+      "text": "「上校这买卖不公道。后巷堵着暗哨，巡警顺着烟味一抓一个准。先把哨子撤半条街，我拿半截旧货单换您的帕丁顿抄号，谁都别耍滑。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_B3",
+      "text": "「小狐狸挺会讲条件。行，哨子退到转角油灯外。抄号给你一半，货齐再给另一半。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_B3",
+      "type": "action",
+      "next_node_id": "V04_S07_N035",
+      "text": "他撕下半张带火漆印边角的粗黄纸拍在桌上，纸面还沾着股淡淡的火药灰气味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_C2",
+      "text": "「我一个跑腿算账的，扛不起这么大交割。明面收货找老哈罗德就行，铺子和药罐都是他的，出了差池您直接敲他的门。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_C2_C3",
+      "text": "「梅格！你这小滑头……行、行，我接！上校放心，老骨头一定按时备齐！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N035",
+      "text": "「推得倒是干净。老头，盯紧了。少半盎司，我先点着你这屋顶。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N035",
+      "type": "action",
+      "next_node_id": "V04_S07_N036",
+      "text": "莫兰转身扯开后门，冷湿的夜雾立刻扑进来。他把吸剩的雪茄烟蒂摁灭在门框铁皮上，按正黑呢硬檐礼帽的帽檐，回头冷冷扫了我们一眼。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N036",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N037",
+      "text": "「四月头三晚，别乱跑。暗渠账盒的事没完，上头盯得紧。」",
+      "speaker_label": "塞巴斯蒂安·莫兰上校",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰上校",
+      "speaker": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N037",
+      "type": "action",
+      "next_node_id": "V04_S07_N038",
+      "text": "重靴声顺着碎石后巷渐远，很快被白教堂夜里的雾气吞没。老哈罗德瘫坐在空药箱边上，抖着手爬过去把木栓重新插死。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S07_N038",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N039",
+      "text": "「咳咳……吓死我了！那股枪油味直往鼻子里钻，我还以为他今晚就要掏家伙呢！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N039",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N040",
+      "text": "「放心，他真要动粗，连门都不敲。那两张买氯仿的旧钞今晚拿来瞧瞧，敢藏私，下回我不替你挡着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N040",
+      "type": "dialogue",
+      "next_node_id": "V04_S07_N041",
+      "text": "「给、给，全在灶膛砖缝里呢！小姐你拿去，往后东区这条线全听你的！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S07_N041",
+      "type": "action",
+      "end_type": "scene_end",
+      "text": "我摘下深灰旧羊毛圆帽搁回桌角，暗赤铜长发散下来贴着衣领。煤油灯火苗晃了两下，黑羊皮长手套按紧了那张四月巡防排班抄件和蓝黑药膏底账。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    }
+  ]
+}

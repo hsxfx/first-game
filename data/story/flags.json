@@ -176,6 +176,46 @@
         "status": "RELEASED"
       }
     },
+    "clara_yard_share_half": {
+      "flag_id": "clara_yard_share_half",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "clara_yard_share_half",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "clara_yard_share_half",
+            "value": true
+          }
+        },
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "clara_yard_share_half",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
     "counter_leveraged_charlotte": {
       "flag_id": "counter_leveraged_charlotte",
       "writes": [
@@ -11439,6 +11479,3348 @@
         "flag_id": "v03_s36_c2_warn_mycroft_backchannel",
         "status": "ACTIVE",
         "description": "暗线预警迈克罗夫特：只递出一五七蜡纹编号与返程异常，借白厅暗网兜底。"
+      }
+    },
+    "v04_s01_c1_bluff_post_delay_innocence": {
+      "flag_id": "v04_s01_c1_bluff_post_delay_innocence",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C1",
+          "choice_id": "V04_S01_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c1_bluff_post_delay_innocence",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c1_bluff_post_delay_innocence",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "装糊涂推干净：咬死自己只替药房跑腿，邮路晚点算不到我头上。",
+        "default": false
+      }
+    },
+    "v04_s01_c1_deflect_to_birlstone_cipher": {
+      "flag_id": "v04_s01_c1_deflect_to_birlstone_cipher",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C1",
+          "choice_id": "V04_S01_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c1_deflect_to_birlstone_cipher",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c1_deflect_to_birlstone_cipher",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "拿暗码岔开话头：假装不懂火漆，反手挑出伯尔斯通纸条折痕太新的破绽。",
+        "default": false
+      }
+    },
+    "v04_s01_c1_trade_wax_lead_for_leverage": {
+      "flag_id": "v04_s01_c1_trade_wax_lead_for_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C1",
+          "choice_id": "V04_S01_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c1_trade_wax_lead_for_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c1_trade_wax_lead_for_leverage",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "吐露半个线头：提一嘴南岸驳船码头夜里有人混搬一五七火漆染料，先把水搅浑，好趁乱换点主动权。",
+        "default": false
+      }
+    },
+    "v04_s01_c2_demand_clear_price_for_cipher": {
+      "flag_id": "v04_s01_c2_demand_clear_price_for_cipher",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C2",
+          "choice_id": "V04_S01_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c2_demand_clear_price_for_cipher",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c2_demand_clear_price_for_cipher",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "当面开价立规：不肯白干苦活，要求现钱和免受苏格兰场盘查的保障才肯去查暗码。",
+        "default": false
+      }
+    },
+    "v04_s01_c2_memorize_blueprint_corner": {
+      "flag_id": "v04_s01_c2_memorize_blueprint_corner",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C2",
+          "choice_id": "V04_S01_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c2_memorize_blueprint_corner",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c2_memorize_blueprint_corner",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "暗记蓝图边缘：假装顺从端茶低头，把潜艇残页的铆钉刻度与编号牢牢背在心里。",
+        "default": false
+      }
+    },
+    "v04_s01_c2_probe_joan_military_eye": {
+      "flag_id": "v04_s01_c2_probe_joan_military_eye",
+      "writes": [
+        {
+          "scene_id": "V04_S01",
+          "choice_node_id": "V04_S01_C2",
+          "choice_id": "V04_S01_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s01_c2_probe_joan_military_eye",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s01_c2_probe_joan_military_eye",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "反探军医立场：故意借着回话向琼发问，摸清她对夏洛蒂执意拉我入局的真实态度。",
+        "default": false
+      }
+    },
+    "v04_s02_c1_ask_price_and_blame": {
+      "flag_id": "v04_s02_c1_ask_price_and_blame",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C1",
+          "choice_id": "V04_S02_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c1_ask_price_and_blame",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c1_ask_price_and_blame",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "反问价码：不评算式真假，先问漏风后谁来兜底。",
+        "default": false
+      }
+    },
+    "v04_s02_c1_play_dumb_apothecary": {
+      "flag_id": "v04_s02_c1_play_dumb_apothecary",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C1",
+          "choice_id": "V04_S02_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c1_play_dumb_apothecary",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c1_play_dumb_apothecary",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "装傻示弱：推说不懂高等算学，只认秤星真假。",
+        "default": false
+      }
+    },
+    "v04_s02_c1_point_out_blank_column": {
+      "flag_id": "v04_s02_c1_point_out_blank_column",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C1",
+          "choice_id": "V04_S02_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c1_point_out_blank_column",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c1_point_out_blank_column",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "顺势点破：指出第三栏借贷余数与账期对不上口。",
+        "default": false
+      }
+    },
+    "v04_s02_c2_accept_with_clean_exit": {
+      "flag_id": "v04_s02_c2_accept_with_clean_exit",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C2",
+          "choice_id": "V04_S02_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c2_accept_with_clean_exit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c2_accept_with_clean_exit",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "应差留退路：接下差事，当场讨要撤身暗号与不记名车资。",
+        "default": false
+      }
+    },
+    "v04_s02_c2_demand_vance_escort": {
+      "flag_id": "v04_s02_c2_demand_vance_escort",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C2",
+          "choice_id": "V04_S02_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c2_demand_vance_escort",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c2_demand_vance_escort",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "拉万斯绑船：请万斯亲自去渡口压阵验货，明守规矩暗盯破绽。",
+        "default": false
+      }
+    },
+    "v04_s02_c2_test_swiss_key_weight": {
+      "flag_id": "v04_s02_c2_test_swiss_key_weight",
+      "writes": [
+        {
+          "scene_id": "V04_S02",
+          "choice_node_id": "V04_S02_C2",
+          "choice_id": "V04_S02_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s02_c2_test_swiss_key_weight",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s02_c2_test_swiss_key_weight",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "试探铜匙成色：隔着黑羊皮手套掂量样匙齿纹，探真匙虚实。",
+        "default": false
+      }
+    },
+    "v04_s03_c1_challenge_brick_arch": {
+      "flag_id": "v04_s03_c1_challenge_brick_arch",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C1",
+          "choice_id": "V04_S03_C1_B",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c1_challenge_brick_arch",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c1_challenge_brick_arch",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "直指砖拱巷旧案缺实证，反问他为何不动用苏格兰场。",
+        "default": false
+      }
+    },
+    "v04_s03_c1_probe_chloroform_ledger": {
+      "flag_id": "v04_s03_c1_probe_chloroform_ledger",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C1",
+          "choice_id": "V04_S03_C1_A",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c1_probe_chloroform_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c1_probe_chloroform_ledger",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "挑开氯仿赤字账目，装作替白厅核对转运损耗。",
+        "default": false
+      }
+    },
+    "v04_s03_c1_test_blueprint_gap": {
+      "flag_id": "v04_s03_c1_test_blueprint_gap",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C1",
+          "choice_id": "V04_S03_C1_C",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c1_test_blueprint_gap",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c1_test_blueprint_gap",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "盯住三页图纸编号，试探白厅真正漏掉的究竟是哪份附表。",
+        "default": false
+      }
+    },
+    "v04_s03_c2_accept_collar_for_pass": {
+      "flag_id": "v04_s03_c2_accept_collar_for_pass",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C2",
+          "choice_id": "V04_S03_C2_A",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c2_accept_collar_for_pass",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c2_accept_collar_for_pass",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "先接下项圈，但强行索要一处免留复写底纸的电报暗格。",
+        "default": false
+      }
+    },
+    "v04_s03_c2_leverage_charlotte_supply": {
+      "flag_id": "v04_s03_c2_leverage_charlotte_supply",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C2",
+          "choice_id": "V04_S03_C2_C",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c2_leverage_charlotte_supply",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c2_leverage_charlotte_supply",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "抬出夏洛蒂的定制药管缺口，逼他承诺不查封白教堂旧药房。",
+        "default": false
+      }
+    },
+    "v04_s03_c2_limit_scope_ship_dates": {
+      "flag_id": "v04_s03_c2_limit_scope_ship_dates",
+      "writes": [
+        {
+          "scene_id": "V04_S03",
+          "choice_node_id": "V04_S03_C2",
+          "choice_id": "V04_S03_C2_B",
+          "effect": {
+            "type": "set_flag",
+            "key": "v04_s03_c2_limit_scope_ship_dates",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s03_c2_limit_scope_ship_dates",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "划死差事边界，只递莫里亚蒂船期，绝不碰东区线人与贝克街。",
+        "default": false
+      }
+    },
+    "v04_s04_c1_decoy_west_drain": {
+      "flag_id": "v04_s04_c1_decoy_west_drain",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C1",
+          "choice_id": "V04_S04_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c1_decoy_west_drain",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c1_decoy_west_drain",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "让艾琳引开哨兵：借西侧泄水口回声丢碎石造动静，我独留闸边摸盒。",
+        "default": false
+      }
+    },
+    "v04_s04_c1_feign_errand_girl": {
+      "flag_id": "v04_s04_c1_feign_errand_girl",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C1",
+          "choice_id": "V04_S04_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c1_feign_errand_girl",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c1_feign_errand_girl",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "迎光装傻周旋：压帽蹲在排水口装作拾荒药徒，先骗莫兰放轻戒心。",
+        "default": false
+      }
+    },
+    "v04_s04_c1_hook_box_blind": {
+      "flag_id": "v04_s04_c1_hook_box_blind",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C1",
+          "choice_id": "V04_S04_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c1_hook_box_blind",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c1_hook_box_blind",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "借潮声落钩盲截：抢在灯束扫过闸底前甩出铁钩，把加铅账盒拖进暗槽。",
+        "default": false
+      }
+    },
+    "v04_s04_c2_bluff_dover_tally": {
+      "flag_id": "v04_s04_c2_bluff_dover_tally",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C2",
+          "choice_id": "V04_S04_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c2_bluff_dover_tally",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c2_bluff_dover_tally",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "虚报一五七欠数：拿多佛账目亏空诈他一下，趁他疑心内鬼时卡死闸轮逃走。",
+        "default": false
+      }
+    },
+    "v04_s04_c2_break_ampoule_smoke": {
+      "flag_id": "v04_s04_c2_break_ampoule_smoke",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C2",
+          "choice_id": "V04_S04_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c2_break_ampoule_smoke",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c2_break_ampoule_smoke",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "砸碎药管制造呛雾：甩出内袋里的硫磺药管扑灭灯影，趁黑拎盒翻上暗梯。",
+        "default": false
+      }
+    },
+    "v04_s04_c2_cut_buoy_flood_gate": {
+      "flag_id": "v04_s04_c2_cut_buoy_flood_gate",
+      "writes": [
+        {
+          "scene_id": "V04_S04",
+          "choice_node_id": "V04_S04_C2",
+          "choice_id": "V04_S04_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s04_c2_cut_buoy_flood_gate",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "flag_id": "v04_s04_c2_cut_buoy_flood_gate",
+        "type": "bool",
+        "status": "RELEASED",
+        "description": "斩绳借潮反扣铁闸：让艾琳用银戒薄片割断浮标绳，借涨潮暗流撞响铁栅脱身。",
+        "default": false
+      }
+    },
+    "v04_s05_c1_feed_gregson_bait": {
+      "flag_id": "v04_s05_c1_feed_gregson_bait",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C1",
+          "choice_id": "V04_S05_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c1_feed_gregson_bait",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s05_c1_offer_dock_scapegoat": {
+      "flag_id": "v04_s05_c1_offer_dock_scapegoat",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C1",
+          "choice_id": "V04_S05_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c1_offer_dock_scapegoat",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s05_c1_shield_clara_accounts": {
+      "flag_id": "v04_s05_c1_shield_clara_accounts",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C1",
+          "choice_id": "V04_S05_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c1_shield_clara_accounts",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s05_c2_pact_ledger_cutout": {
+      "flag_id": "v04_s05_c2_pact_ledger_cutout",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C2",
+          "choice_id": "V04_S05_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c2_pact_ledger_cutout",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s05_c2_pact_leverage_stamp": {
+      "flag_id": "v04_s05_c2_pact_leverage_stamp",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C2",
+          "choice_id": "V04_S05_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c2_pact_leverage_stamp",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s05_c2_pact_patrol_signal": {
+      "flag_id": "v04_s05_c2_pact_patrol_signal",
+      "writes": [
+        {
+          "scene_id": "V04_S05",
+          "choice_node_id": "V04_S05_C2",
+          "choice_id": "V04_S05_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s05_c2_pact_patrol_signal",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c1_keep_meg_off_ledger": {
+      "flag_id": "v04_s06_c1_keep_meg_off_ledger",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C1",
+          "choice_id": "V04_S06_C1_C",
+          "flag_id": "v04_s06_c1_keep_meg_off_ledger",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c1_keep_meg_off_ledger": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c1_list_meg_leverage": {
+      "flag_id": "v04_s06_c1_list_meg_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C1",
+          "choice_id": "V04_S06_C1_A",
+          "flag_id": "v04_s06_c1_list_meg_leverage",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c1_list_meg_leverage": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c1_mark_meg_threat": {
+      "flag_id": "v04_s06_c1_mark_meg_threat",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C1",
+          "choice_id": "V04_S06_C1_B",
+          "flag_id": "v04_s06_c1_mark_meg_threat",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c1_mark_meg_threat": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c2_share_cipher_channel": {
+      "flag_id": "v04_s06_c2_share_cipher_channel",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C2",
+          "choice_id": "V04_S06_C2_C",
+          "flag_id": "v04_s06_c2_share_cipher_channel",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c2_share_cipher_channel": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c2_tighten_dover_berth": {
+      "flag_id": "v04_s06_c2_tighten_dover_berth",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C2",
+          "choice_id": "V04_S06_C2_B",
+          "flag_id": "v04_s06_c2_tighten_dover_berth",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c2_tighten_dover_berth": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s06_c2_watch_meiringen_draft": {
+      "flag_id": "v04_s06_c2_watch_meiringen_draft",
+      "writes": [
+        {
+          "scene_id": "V04_S06",
+          "choice_node_id": "V04_S06_C2",
+          "choice_id": "V04_S06_C2_A",
+          "flag_id": "v04_s06_c2_watch_meiringen_draft",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s06_c2_watch_meiringen_draft": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c1_blame_dock_runners": {
+      "flag_id": "v04_s07_c1_blame_dock_runners",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C1",
+          "choice_id": "V04_S07_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c1_blame_dock_runners",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c1_counter_price_probe": {
+      "flag_id": "v04_s07_c1_counter_price_probe",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C1",
+          "choice_id": "V04_S07_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c1_counter_price_probe",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c1_fake_compliance_slip": {
+      "flag_id": "v04_s07_c1_fake_compliance_slip",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C1",
+          "choice_id": "V04_S07_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c1_fake_compliance_slip",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c2_harold_as_buffer": {
+      "flag_id": "v04_s07_c2_harold_as_buffer",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C2",
+          "choice_id": "V04_S07_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c2_harold_as_buffer",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c2_route_southwark_decoy": {
+      "flag_id": "v04_s07_c2_route_southwark_decoy",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C2",
+          "choice_id": "V04_S07_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c2_route_southwark_decoy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s07_c2_split_ledger_leverage": {
+      "flag_id": "v04_s07_c2_split_ledger_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S07",
+          "choice_node_id": "V04_S07_C2",
+          "choice_id": "V04_S07_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s07_c2_split_ledger_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c1_dose_measured_drop": {
+      "flag_id": "v04_s08_c1_dose_measured_drop",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C1",
+          "choice_id": "V04_S08_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c1_dose_measured_drop",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c1_swap_bitter_quinine": {
+      "flag_id": "v04_s08_c1_swap_bitter_quinine",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C1",
+          "choice_id": "V04_S08_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c1_swap_bitter_quinine",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c1_tease_charlotte_hold": {
+      "flag_id": "v04_s08_c1_tease_charlotte_hold",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C1",
+          "choice_id": "V04_S08_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c1_tease_charlotte_hold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c2_blame_harold_freight": {
+      "flag_id": "v04_s08_c2_blame_harold_freight",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C2",
+          "choice_id": "V04_S08_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c2_blame_harold_freight",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c2_cite_army_chemistry": {
+      "flag_id": "v04_s08_c2_cite_army_chemistry",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C2",
+          "choice_id": "V04_S08_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c2_cite_army_chemistry",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s08_c2_trade_hint_with_joan": {
+      "flag_id": "v04_s08_c2_trade_hint_with_joan",
+      "writes": [
+        {
+          "scene_id": "V04_S08",
+          "choice_node_id": "V04_S08_C2",
+          "choice_id": "V04_S08_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s08_c2_trade_hint_with_joan",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "RELEASED"
+      }
+    },
+    "v04_s09_c1_bait_bohemia_alley": {
+      "flag_id": "v04_s09_c1_bait_bohemia_alley",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C1",
+          "choice_id": "V04_S09_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c1_bait_bohemia_alley",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "放假戏单诱敌：让女工把滴了旧火漆的空礼盒丢去西侧马棚，引走外头的人。"
+      }
+    },
+    "v04_s09_c1_pressure_vance_audit": {
+      "flag_id": "v04_s09_c1_pressure_vance_audit",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C1",
+          "choice_id": "V04_S09_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c1_pressure_vance_audit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "逼万斯交实底：揪住副联的蓝黑墨水改痕，追问泊位到底替哪位雇主挪的。"
+      }
+    },
+    "v04_s09_c1_split_dover_code": {
+      "flag_id": "v04_s09_c1_split_dover_code",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C1",
+          "choice_id": "V04_S09_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c1_split_dover_code",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拆抄编号留底：副联留给万斯压箱，改过的尾码抄下来塞进我的手套里。"
+      }
+    },
+    "v04_s09_c2_joint_barge_raid": {
+      "flag_id": "v04_s09_c2_joint_barge_raid",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C2",
+          "choice_id": "V04_S09_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c2_joint_barge_raid",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "痛快联手截船：接过空白通行证，约定七日夜半路截下波西米亚外围分船，清关戳记归我补。"
+      }
+    },
+    "v04_s09_c2_keep_vance_watchdog": {
+      "flag_id": "v04_s09_c2_keep_vance_watchdog",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C2",
+          "choice_id": "V04_S09_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c2_keep_vance_watchdog",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拉万斯作中保：通行证一人一张，请万斯按换班钟点报信，各留一手。"
+      }
+    },
+    "v04_s09_c2_lock_surrey_exit": {
+      "flag_id": "v04_s09_c2_lock_surrey_exit",
+      "writes": [
+        {
+          "scene_id": "V04_S09",
+          "choice_node_id": "V04_S09_C2",
+          "choice_id": "V04_S09_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s09_c2_lock_surrey_exit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "借退路互保：答应七日夜出手，但要艾琳留一张萨里郡的便条给我压箱底。"
+      }
+    },
+    "v04_s10_c1_blame_gregson_memo": {
+      "flag_id": "v04_s10_c1_blame_gregson_memo",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C1",
+          "choice_id": "V04_S10_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c1_blame_gregson_memo",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "借同僚催办条：把格雷格森署名的便条挪到最上头，拿他的名头盖住咱们动过的痕迹。"
+      }
+    },
+    "v04_s10_c1_swap_shift_ink": {
+      "flag_id": "v04_s10_c1_swap_shift_ink",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C1",
+          "choice_id": "V04_S10_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c1_swap_shift_ink",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "补注交接记录：用蓝黑墨水在空行补签延迟返岗时辰，替咱们遮掩动过的痕迹。"
+      }
+    },
+    "v04_s10_c1_wedge_brass_bell": {
+      "flag_id": "v04_s10_c1_wedge_brass_bell",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C1",
+          "choice_id": "V04_S10_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c1_wedge_brass_bell",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "垫住门框铜铃：折起干帕子塞进铜铃簧片里，先断了推门发声的麻烦。"
+      }
+    },
+    "v04_s10_c2_fake_clerk_errand": {
+      "flag_id": "v04_s10_c2_fake_clerk_errand",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C2",
+          "choice_id": "V04_S10_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c2_fake_clerk_errand",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "装迷路跑腿：拎起空藤篮主动推门出去，拿几句无辜软话把警长哄回去。"
+      }
+    },
+    "v04_s10_c2_hide_coat_rack": {
+      "flag_id": "v04_s10_c2_hide_coat_rack",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C2",
+          "choice_id": "V04_S10_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c2_hide_coat_rack",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "隐入大衣架：贴墙钻进挂满湿大衣的木架后头，由克拉拉迎出门引开他。"
+      }
+    },
+    "v04_s10_c2_spill_broth_cover": {
+      "flag_id": "v04_s10_c2_spill_broth_cover",
+      "writes": [
+        {
+          "scene_id": "V04_S10",
+          "choice_node_id": "V04_S10_C2",
+          "choice_id": "V04_S10_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s10_c2_spill_broth_cover",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "泼汤遮视线：故意打翻半碗热汤在门槛外，借擦地和道歉拦住警长脚步。"
+      }
+    },
+    "v04_s11_c1_accept_southbank_run": {
+      "flag_id": "v04_s11_c1_accept_southbank_run",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C1",
+          "choice_id": "V04_S11_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c1_accept_southbank_run",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "接南岸末批押运：替她压阵过桥，顺手把最后那批货的流向握进自己手里。"
+      }
+    },
+    "v04_s11_c1_demand_swiss_counter_token": {
+      "flag_id": "v04_s11_c1_demand_swiss_counter_token",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C1",
+          "choice_id": "V04_S11_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c1_demand_swiss_counter_token",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "反敲瑞士信物：先逼她交出联票另一半暗记，否则绝不白跑明夜这一趟。"
+      }
+    },
+    "v04_s11_c1_feign_paddington_bait": {
+      "flag_id": "v04_s11_c1_feign_paddington_bait",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C1",
+          "choice_id": "V04_S11_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c1_feign_paddington_bait",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "假应承帕廷顿诱饵：先嘴上接下引开夏洛蒂的活儿，留出明天转圜的空档。"
+      }
+    },
+    "v04_s11_c2_hold_silence_leave_margin": {
+      "flag_id": "v04_s11_c2_hold_silence_leave_margin",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C2",
+          "choice_id": "V04_S11_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c2_hold_silence_leave_margin",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "留半截实账不松口：收笑划清界线，只允明夜九点前按原约递回执，不交现底。"
+      }
+    },
+    "v04_s11_c2_pin_ledger_on_diogenes": {
+      "flag_id": "v04_s11_c2_pin_ledger_on_diogenes",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C2",
+          "choice_id": "V04_S11_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c2_pin_ledger_on_diogenes",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "把毒账尾差推向第欧根尼线：借后廊见过的白厅跑腿痕，把风声往帕尔默街口烟丝铺引。"
+      }
+    },
+    "v04_s11_c2_sell_aurora_clearance_copy": {
+      "flag_id": "v04_s11_c2_sell_aurora_clearance_copy",
+      "writes": [
+        {
+          "scene_id": "V04_S11",
+          "choice_node_id": "V04_S11_C2",
+          "choice_id": "V04_S11_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s11_c2_sell_aurora_clearance_copy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "交出极光号真通关核验底抄：补上海关夜班差额，换明天白天一整天不被盯梢的缓冲。"
+      }
+    },
+    "v04_s12_c1_burn_bohemia_copy": {
+      "flag_id": "v04_s12_c1_burn_bohemia_copy",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C1",
+          "choice_id": "V04_S12_C1_A",
+          "flag_id": "v04_s12_c1_burn_bohemia_copy",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c1_burn_bohemia_copy": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s12_c1_route_surrey_drop": {
+      "flag_id": "v04_s12_c1_route_surrey_drop",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C1",
+          "choice_id": "V04_S12_C1_C",
+          "flag_id": "v04_s12_c1_route_surrey_drop",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c1_route_surrey_drop": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s12_c1_seal_hatbox_decoy": {
+      "flag_id": "v04_s12_c1_seal_hatbox_decoy",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C1",
+          "choice_id": "V04_S12_C1_B",
+          "flag_id": "v04_s12_c1_seal_hatbox_decoy",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c1_seal_hatbox_decoy": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s12_c2_hold_ticket_with_vance": {
+      "flag_id": "v04_s12_c2_hold_ticket_with_vance",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C2",
+          "choice_id": "V04_S12_C2_C",
+          "flag_id": "v04_s12_c2_hold_ticket_with_vance",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c2_hold_ticket_with_vance": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s12_c2_keep_opera_stub_only": {
+      "flag_id": "v04_s12_c2_keep_opera_stub_only",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C2",
+          "choice_id": "V04_S12_C2_B",
+          "flag_id": "v04_s12_c2_keep_opera_stub_only",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c2_keep_opera_stub_only": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s12_c2_leave_ferry_ticket": {
+      "flag_id": "v04_s12_c2_leave_ferry_ticket",
+      "writes": [
+        {
+          "scene_id": "V04_S12",
+          "choice_node_id": "V04_S12_C2",
+          "choice_id": "V04_S12_C2_A",
+          "flag_id": "v04_s12_c2_leave_ferry_ticket",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s12_c2_leave_ferry_ticket": true
+            }
+          }
+        }
+      ],
+      "ledger": null
+    },
+    "v04_s13_c1_leverage_strand_draft": {
+      "flag_id": "v04_s13_c1_leverage_strand_draft",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C1",
+          "choice_id": "V04_S13_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c1_leverage_strand_draft",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。"
+      }
+    },
+    "v04_s13_c1_probe_dover_telegram": {
+      "flag_id": "v04_s13_c1_probe_dover_telegram",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C1",
+          "choice_id": "V04_S13_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c1_probe_dover_telegram",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。"
+      }
+    },
+    "v04_s13_c1_reveal_alkaloid_ratio": {
+      "flag_id": "v04_s13_c1_reveal_alkaloid_ratio",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C1",
+          "choice_id": "V04_S13_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c1_reveal_alkaloid_ratio",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。"
+      }
+    },
+    "v04_s13_c2_conceal_paddington_count": {
+      "flag_id": "v04_s13_c2_conceal_paddington_count",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C2",
+          "choice_id": "V04_S13_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c2_conceal_paddington_count",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。"
+      }
+    },
+    "v04_s13_c2_force_joan_own_signature": {
+      "flag_id": "v04_s13_c2_force_joan_own_signature",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C2",
+          "choice_id": "V04_S13_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c2_force_joan_own_signature",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。"
+      }
+    },
+    "v04_s13_c2_split_autopsy_archive": {
+      "flag_id": "v04_s13_c2_split_autopsy_archive",
+      "writes": [
+        {
+          "scene_id": "V04_S13",
+          "choice_node_id": "V04_S13_C2",
+          "choice_id": "V04_S13_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s13_c2_split_autopsy_archive",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。"
+      }
+    },
+    "v04_s14_c1_blame_freight_clerk": {
+      "flag_id": "v04_s14_c1_blame_freight_clerk",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C1",
+          "choice_id": "V04_S14_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c1_blame_freight_clerk",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "装糊涂甩锅货运书办：自称接了临时换签的杂活，借煤气灯死角岔开他对油布包的盯梢。"
+      }
+    },
+    "v04_s14_c1_call_out_seal_mismatch": {
+      "flag_id": "v04_s14_c1_call_out_seal_mismatch",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C1",
+          "choice_id": "V04_S14_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c1_call_out_seal_mismatch",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "直接戳破双炉次铅封：点明巴塞尔铁箱底下的暗签有异，用伯尔斯通伪码账页的利害钓住他。"
+      }
+    },
+    "v04_s14_c1_cite_salon_receipt": {
+      "flag_id": "v04_s14_c1_cite_salon_receipt",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C1",
+          "choice_id": "V04_S14_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c1_cite_salon_receipt",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "借梅费尔回执硬顶：亮出沙龙那半枚未盖全戳的回执边角，点破棚口货单编号不对。"
+      }
+    },
+    "v04_s14_c2_co_inspect_and_deflect": {
+      "flag_id": "v04_s14_c2_co_inspect_and_deflect",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C2",
+          "choice_id": "V04_S14_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c2_co_inspect_and_deflect",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "摊开错号货单逼他验箱：拉莫兰一起开夹层查验，借机把换签嫌疑引向白厅外围。"
+      }
+    },
+    "v04_s14_c2_keep_real_cipher_hidden": {
+      "flag_id": "v04_s14_c2_keep_real_cipher_hidden",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C2",
+          "choice_id": "V04_S14_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c2_keep_real_cipher_hidden",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拿旧抄纸充数留住真账：只塞半叠废抄页进去压封，把真正的伪码账页扣在斗篷暗袋里。"
+      }
+    },
+    "v04_s14_c2_slip_packet_in_blindspot": {
+      "flag_id": "v04_s14_c2_slip_packet_in_blindspot",
+      "writes": [
+        {
+          "scene_id": "V04_S14",
+          "choice_node_id": "V04_S14_C2",
+          "choice_id": "V04_S14_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s14_c2_slip_packet_in_blindspot",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "借煤气灯死角暗中调包：趁他盯住钉板货号时塞进油布包并压上假封铅，硬吃手套沾灰的风险。"
+      }
+    },
+    "v04_s15_c1_challenge_mooring_leak": {
+      "flag_id": "v04_s15_c1_challenge_mooring_leak",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C1",
+          "choice_id": "V04_S15_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c1_challenge_mooring_leak",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "借停泊令反诘：追问水警换班钟点为何先从白厅自家抄件里走漏。"
+      }
+    },
+    "v04_s15_c1_dissect_cable_cut": {
+      "flag_id": "v04_s15_c1_dissect_cable_cut",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C1",
+          "choice_id": "V04_S15_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c1_dissect_cable_cut",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拆解剪痕来路：点破反剪缺口出自白厅转接台压刀，并非商栈内鬼。"
+      }
+    },
+    "v04_s15_c1_feign_defer_test": {
+      "flag_id": "v04_s15_c1_feign_defer_test",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C1",
+          "choice_id": "V04_S15_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c1_feign_defer_test",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "谦辞软顶试探：顺口认下嫌疑，反问他若握有铁证何必独召我喝冷茶。"
+      }
+    },
+    "v04_s15_c2_demand_48h_truce": {
+      "flag_id": "v04_s15_c2_demand_48h_truce",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C2",
+          "choice_id": "V04_S15_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c2_demand_48h_truce",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "硬要四十八小时的宽限：暂扣停泊令，我替他换回瑞士的真名单。"
+      }
+    },
+    "v04_s15_c2_split_ledger_leverage": {
+      "flag_id": "v04_s15_c2_split_ledger_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C2",
+          "choice_id": "V04_S15_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c2_split_ledger_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "分半押注留了后手：交出凌晨车皮的抄件，原件留在雷宅逼他撤哨。"
+      }
+    },
+    "v04_s15_c2_swap_swiss_list_deadline": {
+      "flag_id": "v04_s15_c2_swap_swiss_list_deadline",
+      "writes": [
+        {
+          "scene_id": "V04_S15",
+          "choice_node_id": "V04_S15_C2",
+          "choice_id": "V04_S15_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s15_c2_swap_swiss_list_deadline",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "拿名单直接改了契：承诺四十八小时交出巴塞尔名单，延后死期。"
+      }
+    },
+    "v04_s16_c1_hint_voucher_leak": {
+      "flag_id": "v04_s16_c1_hint_voucher_leak",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C1",
+          "choice_id": "V04_S16_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c1_hint_voucher_leak",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。"
+      }
+    },
+    "v04_s16_c1_leverage_promotion": {
+      "flag_id": "v04_s16_c1_leverage_promotion",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C1",
+          "choice_id": "V04_S16_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c1_leverage_promotion",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。"
+      }
+    },
+    "v04_s16_c1_scapegoat_peddler": {
+      "flag_id": "v04_s16_c1_scapegoat_peddler",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C1",
+          "choice_id": "V04_S16_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c1_scapegoat_peddler",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。"
+      }
+    },
+    "v04_s16_c2_frame_gregson_bag": {
+      "flag_id": "v04_s16_c2_frame_gregson_bag",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C2",
+          "choice_id": "V04_S16_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c2_frame_gregson_bag",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。"
+      }
+    },
+    "v04_s16_c2_keep_voucher_leverage": {
+      "flag_id": "v04_s16_c2_keep_voucher_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C2",
+          "choice_id": "V04_S16_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c2_keep_voucher_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。"
+      }
+    },
+    "v04_s16_c2_reroute_dover_patrol": {
+      "flag_id": "v04_s16_c2_reroute_dover_patrol",
+      "writes": [
+        {
+          "scene_id": "V04_S16",
+          "choice_node_id": "V04_S16_C2",
+          "choice_id": "V04_S16_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s16_c2_reroute_dover_patrol",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "RELEASED",
+        "description": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。"
+      }
+    },
+    "v04_s17_c1_admit_mayfair_bargain": {
+      "flag_id": "v04_s17_c1_admit_mayfair_bargain",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C1",
+          "choice_id": "V04_S17_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c1_admit_mayfair_bargain",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s17_c1_blame_whitehall_warrant": {
+      "flag_id": "v04_s17_c1_blame_whitehall_warrant",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C1",
+          "choice_id": "V04_S17_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c1_blame_whitehall_warrant",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s17_c1_mock_violin_and_dose": {
+      "flag_id": "v04_s17_c1_mock_violin_and_dose",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C1",
+          "choice_id": "V04_S17_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c1_mock_violin_and_dose",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s17_c2_leak_swiss_departure_date": {
+      "flag_id": "v04_s17_c2_leak_swiss_departure_date",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C2",
+          "choice_id": "V04_S17_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c2_leak_swiss_departure_date",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s17_c2_throttle_alkaloid_dose": {
+      "flag_id": "v04_s17_c2_throttle_alkaloid_dose",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C2",
+          "choice_id": "V04_S17_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c2_throttle_alkaloid_dose",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s17_c2_trade_partial_transfer_time": {
+      "flag_id": "v04_s17_c2_trade_partial_transfer_time",
+      "writes": [
+        {
+          "scene_id": "V04_S17",
+          "choice_node_id": "V04_S17_C2",
+          "choice_id": "V04_S17_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s17_c2_trade_partial_transfer_time",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c1_backfeed_ledger": {
+      "flag_id": "v04_s18_c1_backfeed_ledger",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C1",
+          "choice_id": "V04_S18_C1_A",
+          "flag_id": "v04_s18_c1_backfeed_ledger",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c1_backfeed_ledger": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c1_freeze_branch": {
+      "flag_id": "v04_s18_c1_freeze_branch",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C1",
+          "choice_id": "V04_S18_C1_B",
+          "flag_id": "v04_s18_c1_freeze_branch",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c1_freeze_branch": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c1_split_vault": {
+      "flag_id": "v04_s18_c1_split_vault",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C1",
+          "choice_id": "V04_S18_C1_C",
+          "flag_id": "v04_s18_c1_split_vault",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c1_split_vault": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c2_bait_cipher_route": {
+      "flag_id": "v04_s18_c2_bait_cipher_route",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C2",
+          "choice_id": "V04_S18_C2_A",
+          "flag_id": "v04_s18_c2_bait_cipher_route",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c2_bait_cipher_route": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c2_dual_decoy_london": {
+      "flag_id": "v04_s18_c2_dual_decoy_london",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C2",
+          "choice_id": "V04_S18_C2_B",
+          "flag_id": "v04_s18_c2_dual_decoy_london",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c2_dual_decoy_london": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s18_c2_split_swiss_key": {
+      "flag_id": "v04_s18_c2_split_swiss_key",
+      "writes": [
+        {
+          "scene_id": "V04_S18",
+          "choice_node_id": "V04_S18_C2",
+          "choice_id": "V04_S18_C2_C",
+          "flag_id": "v04_s18_c2_split_swiss_key",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s18_c2_split_swiss_key": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c1_blame_cheap_stitch": {
+      "flag_id": "v04_s19_c1_blame_cheap_stitch",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C1",
+          "choice_id": "V04_S19_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c1_blame_cheap_stitch",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c1_challenge_north_seal": {
+      "flag_id": "v04_s19_c1_challenge_north_seal",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C1",
+          "choice_id": "V04_S19_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c1_challenge_north_seal",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c1_deflect_to_dockhands": {
+      "flag_id": "v04_s19_c1_deflect_to_dockhands",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C1",
+          "choice_id": "V04_S19_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c1_deflect_to_dockhands",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c2_bite_paddington_oilcloth": {
+      "flag_id": "v04_s19_c2_bite_paddington_oilcloth",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C2",
+          "choice_id": "V04_S19_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c2_bite_paddington_oilcloth",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c2_drop_whitehall_warning": {
+      "flag_id": "v04_s19_c2_drop_whitehall_warning",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C2",
+          "choice_id": "V04_S19_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c2_drop_whitehall_warning",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s19_c2_hit_north_weight_gap": {
+      "flag_id": "v04_s19_c2_hit_north_weight_gap",
+      "writes": [
+        {
+          "scene_id": "V04_S19",
+          "choice_node_id": "V04_S19_C2",
+          "choice_id": "V04_S19_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s19_c2_hit_north_weight_gap",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c1_challenge_unburned_tide": {
+      "flag_id": "v04_s20_c1_challenge_unburned_tide",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C1",
+          "choice_id": "V04_S20_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c1_challenge_unburned_tide",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c1_expose_bohemian_mole": {
+      "flag_id": "v04_s20_c1_expose_bohemian_mole",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C1",
+          "choice_id": "V04_S20_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c1_expose_bohemian_mole",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c1_show_diogenes_clip": {
+      "flag_id": "v04_s20_c1_show_diogenes_clip",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C1",
+          "choice_id": "V04_S20_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c1_show_diogenes_clip",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c2_bait_yard_on_moran": {
+      "flag_id": "v04_s20_c2_bait_yard_on_moran",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C2",
+          "choice_id": "V04_S20_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c2_bait_yard_on_moran",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c2_hijack_black_gold": {
+      "flag_id": "v04_s20_c2_hijack_black_gold",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C2",
+          "choice_id": "V04_S20_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c2_hijack_black_gold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s20_c2_protect_irene_kin": {
+      "flag_id": "v04_s20_c2_protect_irene_kin",
+      "writes": [
+        {
+          "scene_id": "V04_S20",
+          "choice_node_id": "V04_S20_C2",
+          "choice_id": "V04_S20_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s20_c2_protect_irene_kin",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c1_army_surgeon_license": {
+      "flag_id": "v04_s21_c1_army_surgeon_license",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C1",
+          "choice_id": "V04_S21_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c1_army_surgeon_license",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c1_paddington_ledger_code": {
+      "flag_id": "v04_s21_c1_paddington_ledger_code",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C1",
+          "choice_id": "V04_S21_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c1_paddington_ledger_code",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c1_river_police_whistle": {
+      "flag_id": "v04_s21_c1_river_police_whistle",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C1",
+          "choice_id": "V04_S21_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c1_river_police_whistle",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c2_alter_batch_tail_digit": {
+      "flag_id": "v04_s21_c2_alter_batch_tail_digit",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C2",
+          "choice_id": "V04_S21_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c2_alter_batch_tail_digit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c2_invoke_charlotte_safety": {
+      "flag_id": "v04_s21_c2_invoke_charlotte_safety",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C2",
+          "choice_id": "V04_S21_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c2_invoke_charlotte_safety",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s21_c2_meg_takes_fingerprint_stain": {
+      "flag_id": "v04_s21_c2_meg_takes_fingerprint_stain",
+      "writes": [
+        {
+          "scene_id": "V04_S21",
+          "choice_node_id": "V04_S21_C2",
+          "choice_id": "V04_S21_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s21_c2_meg_takes_fingerprint_stain",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c1_extinguish_lamp_vent": {
+      "flag_id": "v04_s22_c1_extinguish_lamp_vent",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C1",
+          "choice_id": "V04_S22_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c1_extinguish_lamp_vent",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c1_hide_rack_tea": {
+      "flag_id": "v04_s22_c1_hide_rack_tea",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C1",
+          "choice_id": "V04_S22_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c1_hide_rack_tea",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c1_slip_gregson_iou": {
+      "flag_id": "v04_s22_c1_slip_gregson_iou",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C1",
+          "choice_id": "V04_S22_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c1_slip_gregson_iou",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c2_burn_secret_report": {
+      "flag_id": "v04_s22_c2_burn_secret_report",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c2_burn_secret_report",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c2_copy_whitehall_leverage": {
+      "flag_id": "v04_s22_c2_copy_whitehall_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c2_copy_whitehall_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s22_c2_forge_moran_note": {
+      "flag_id": "v04_s22_c2_forge_moran_note",
+      "writes": [
+        {
+          "scene_id": "V04_S22",
+          "choice_node_id": "V04_S22_C2",
+          "choice_id": "V04_S22_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s22_c2_forge_moran_note",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c1_point_gall_ink": {
+      "flag_id": "v04_s23_c1_point_gall_ink",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C1",
+          "choice_id": "V04_S23_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c1_point_gall_ink",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c1_pour_bitter_tea": {
+      "flag_id": "v04_s23_c1_pour_bitter_tea",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C1",
+          "choice_id": "V04_S23_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c1_pour_bitter_tea",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c1_spill_sugar_bowl": {
+      "flag_id": "v04_s23_c1_spill_sugar_bowl",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C1",
+          "choice_id": "V04_S23_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c1_spill_sugar_bowl",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c2_return_both_keys": {
+      "flag_id": "v04_s23_c2_return_both_keys",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C2",
+          "choice_id": "V04_S23_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c2_return_both_keys",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c2_slide_fake_key": {
+      "flag_id": "v04_s23_c2_slide_fake_key",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C2",
+          "choice_id": "V04_S23_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c2_slide_fake_key",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s23_c2_swap_true_key": {
+      "flag_id": "v04_s23_c2_swap_true_key",
+      "writes": [
+        {
+          "scene_id": "V04_S23",
+          "choice_node_id": "V04_S23_C2",
+          "choice_id": "V04_S23_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s23_c2_swap_true_key",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c1_clerkenwell_probe": {
+      "flag_id": "v04_s24_c1_clerkenwell_probe",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C1",
+          "choice_id": "V04_S24_C1_A",
+          "flag_id": "v04_s24_c1_clerkenwell_probe",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c1_clerkenwell_probe": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c1_daughter_warning": {
+      "flag_id": "v04_s24_c1_daughter_warning",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C1",
+          "choice_id": "V04_S24_C1_C",
+          "flag_id": "v04_s24_c1_daughter_warning",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c1_daughter_warning": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c1_dover_fake_order": {
+      "flag_id": "v04_s24_c1_dover_fake_order",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C1",
+          "choice_id": "V04_S24_C1_B",
+          "flag_id": "v04_s24_c1_dover_fake_order",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c1_dover_fake_order": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c2_bait_swiss_vault": {
+      "flag_id": "v04_s24_c2_bait_swiss_vault",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C2",
+          "choice_id": "V04_S24_C2_A",
+          "flag_id": "v04_s24_c2_bait_swiss_vault",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c2_bait_swiss_vault": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c2_kent_sanatorium_bed": {
+      "flag_id": "v04_s24_c2_kent_sanatorium_bed",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C2",
+          "choice_id": "V04_S24_C2_B",
+          "flag_id": "v04_s24_c2_kent_sanatorium_bed",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c2_kent_sanatorium_bed": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s24_c2_lock_whitechapel_ledger": {
+      "flag_id": "v04_s24_c2_lock_whitechapel_ledger",
+      "writes": [
+        {
+          "scene_id": "V04_S24",
+          "choice_node_id": "V04_S24_C2",
+          "choice_id": "V04_S24_C2_C",
+          "flag_id": "v04_s24_c2_lock_whitechapel_ledger",
+          "value": true,
+          "effect": {
+            "flags": {
+              "v04_s24_c2_lock_whitechapel_ledger": true
+            }
+          }
+        }
+      ],
+      "ledger": {
+        "type": "boolean",
+        "status": "ACTIVE",
+        "default": false
+      }
+    },
+    "v04_s25_c1_check_dover_signal": {
+      "flag_id": "v04_s25_c1_check_dover_signal",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C1",
+          "choice_id": "V04_S25_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c1_check_dover_signal",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "先停手核对西堤窗框外的煤灰暗号与渡轮钟点，确认老鲍伯没被截下。"
+      }
+    },
+    "v04_s25_c1_pry_false_bottom": {
+      "flag_id": "v04_s25_c1_pry_false_bottom",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C1",
+          "choice_id": "V04_S25_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c1_pry_false_bottom",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "绕开正面红火漆，用黄铜别针沿侧面铅焊缝撬开双层夹底。"
+      }
+    },
+    "v04_s25_c1_test_seal_wax": {
+      "flag_id": "v04_s25_c1_test_seal_wax",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C1",
+          "choice_id": "V04_S25_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c1_test_seal_wax",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "借艾琳的银柄小剪刮验一五七号红火漆，核对松香与蜡色是否被重封过。"
+      }
+    },
+    "v04_s25_c2_bluff_mycroft_raid": {
+      "flag_id": "v04_s25_c2_bluff_mycroft_raid",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C2",
+          "choice_id": "V04_S25_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c2_bluff_mycroft_raid",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "抛出白厅海关稽查将至的真假口风：逼莫兰分神北口，拉艾琳借吊货滑轮脱身。"
+      }
+    },
+    "v04_s25_c2_decoy_steam_valve": {
+      "flag_id": "v04_s25_c2_decoy_steam_valve",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C2",
+          "choice_id": "V04_S25_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c2_decoy_steam_valve",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "拧开侧墙排汽铁阀并踢翻煤油桶：借白雾油火盲区冲入西堤海堤暗渠。"
+      }
+    },
+    "v04_s25_c2_smash_lead_decoy": {
+      "flag_id": "v04_s25_c2_smash_lead_decoy",
+      "writes": [
+        {
+          "scene_id": "V04_S25",
+          "choice_node_id": "V04_S25_C2",
+          "choice_id": "V04_S25_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s25_c2_smash_lead_decoy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "把外层空铅壳推进墙角水井制造坠箱声：诱暗哨回头捞箱，贴潮壁滑出暗槽。"
+      }
+    },
+    "v04_s26_c1_admit_wax_probe_trade": {
+      "flag_id": "v04_s26_c1_admit_wax_probe_trade",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C1",
+          "choice_id": "V04_S26_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c1_admit_wax_probe_trade",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "半真半假承认蜡屑确系梅费尔花房残迹，顺手反问帕廷顿缺口来路。"
+      }
+    },
+    "v04_s26_c1_blame_bohemia_decoy": {
+      "flag_id": "v04_s26_c1_blame_bohemia_decoy",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C1",
+          "choice_id": "V04_S26_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c1_blame_bohemia_decoy",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "把票根往歌剧院旧戏票与波西米亚盯梢上引，装成替人跑腿探假线。"
+      }
+    },
+    "v04_s26_c1_turn_dover_black_gold": {
+      "flag_id": "v04_s26_c1_turn_dover_black_gold",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C1",
+          "choice_id": "V04_S26_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c1_turn_dover_black_gold",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "反压筹码，点破票根硝烟味与一五七号蜡屑全指着莫兰上校。"
+      }
+    },
+    "v04_s26_c2_demand_mutual_ledger": {
+      "flag_id": "v04_s26_c2_demand_mutual_ledger",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C2",
+          "choice_id": "V04_S26_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c2_demand_mutual_ledger",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "接下夏洛蒂的破局邀约，但硬要求三方把彼此的底账摊开一些、互留退路。"
+      }
+    },
+    "v04_s26_c2_keep_hat_and_half_chip": {
+      "flag_id": "v04_s26_c2_keep_hat_and_half_chip",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C2",
+          "choice_id": "V04_S26_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c2_keep_hat_and_half_chip",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "收笑留底，只允诺在月底死线前递出南岸对账口子，绝不交全副老底。"
+      }
+    },
+    "v04_s26_c2_reassure_joan_frontline": {
+      "flag_id": "v04_s26_c2_reassure_joan_frontline",
+      "writes": [
+        {
+          "scene_id": "V04_S26",
+          "choice_node_id": "V04_S26_C2",
+          "choice_id": "V04_S26_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s26_c2_reassure_joan_frontline",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "先回应琼的担忧，借南岸铅皮挂牌立规矩：只查毒货铁道，不拖她再淌泥。"
+      }
+    },
+    "v04_s27_c1_blame_vance": {
+      "flag_id": "v04_s27_c1_blame_vance",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C1",
+          "choice_id": "V04_S27_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c1_blame_vance",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "借刀把火引回万斯身上：直指代办所改口令与尾差漏记同出一手，把账扣回副官头顶。"
+      }
+    },
+    "v04_s27_c1_counter_quote": {
+      "flag_id": "v04_s27_c1_counter_quote",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C1",
+          "choice_id": "V04_S27_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c1_counter_quote",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "不替谁背也不白咬人，直接反向报价：开价接手核清帕尔迈尔截流尾差。"
+      }
+    },
+    "v04_s27_c1_take_blame_for_vance": {
+      "flag_id": "v04_s27_c1_take_blame_for_vance",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C1",
+          "choice_id": "V04_S27_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c1_take_blame_for_vance",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "替万斯背下这笔疏漏：称是我改慢了帕尔迈尔报信钟点，先卖万斯一个冷人情。"
+      }
+    },
+    "v04_s27_c2_accept_with_hedge": {
+      "flag_id": "v04_s27_c2_accept_with_hedge",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C2",
+          "choice_id": "V04_S27_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c2_accept_with_hedge",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "半真半假接下差事：点头愿替她跑一趟巴塞尔试水，暗地把退路与联络权留在自己手里。"
+      }
+    },
+    "v04_s27_c2_demand_leverage": {
+      "flag_id": "v04_s27_c2_demand_leverage",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C2",
+          "choice_id": "V04_S27_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c2_demand_leverage",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "冷脸讨价索要实权：想让我做共犯，就得先交出缺齿暗匙的配锁原图和独立汇兑签字权。"
+      }
+    },
+    "v04_s27_c2_stay_and_audit": {
+      "flag_id": "v04_s27_c2_stay_and_audit",
+      "writes": [
+        {
+          "scene_id": "V04_S27",
+          "choice_node_id": "V04_S27_C2",
+          "choice_id": "V04_S27_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s27_c2_stay_and_audit",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "暂拒赴欧陆：咬定帕尔迈尔反向截流未清，先留在伦敦把内鬼拔掉再谈巴塞尔。"
+      }
+    },
+    "v04_s28_c1_bait_gregson_rival": {
+      "flag_id": "v04_s28_c1_bait_gregson_rival",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C1",
+          "choice_id": "V04_S28_C1_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c1_bait_gregson_rival",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "轻声透出「方才在廊口瞧见格雷格森的人往钟楼探头」，把警长火气引向同僚。"
+      }
+    },
+    "v04_s28_c1_feint_spill_ink": {
+      "flag_id": "v04_s28_c1_feint_spill_ink",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C1",
+          "choice_id": "V04_S28_C1_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c1_feint_spill_ink",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "假装手滑打翻案边冷墨水碟，借俯身擦拭挡住视线并顺势压近底单。"
+      }
+    },
+    "v04_s28_c1_quote_old_tom": {
+      "flag_id": "v04_s28_c1_quote_old_tom",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C1",
+          "choice_id": "V04_S28_C1_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c1_quote_old_tom",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "报出老汤姆腿疾与街口药膏铺熟话，主动晃晃空袖袋装傻求检。"
+      }
+    },
+    "v04_s28_c2_clara_alter_date": {
+      "flag_id": "v04_s28_c2_clara_alter_date",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C2",
+          "choice_id": "V04_S28_C2_A",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c2_clara_alter_date",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "点头让克拉拉亲手蘸蓝黑墨改写骑缝日期，彻底与我共沉一艘暗船。"
+      }
+    },
+    "v04_s28_c2_clara_steam_smear": {
+      "flag_id": "v04_s28_c2_clara_steam_smear",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C2",
+          "choice_id": "V04_S28_C2_B",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c2_clara_steam_smear",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "不留字迹，让她借热茶水汽与旧铜别针挑晕骑缝墨迹，伪装成雨夜受潮。"
+      }
+    },
+    "v04_s28_c2_meg_spare_clara": {
+      "flag_id": "v04_s28_c2_meg_spare_clara",
+      "writes": [
+        {
+          "scene_id": "V04_S28",
+          "choice_node_id": "V04_S28_C2",
+          "choice_id": "V04_S28_C2_C",
+          "effect": {
+            "type": "flag",
+            "flag_id": "v04_s28_c2_meg_spare_clara",
+            "value": true
+          }
+        }
+      ],
+      "ledger": {
+        "status": "ACTIVE",
+        "description": "轻轻按住她的手背自己硬撑画掉页脚，不逼她亲笔脏了名册。"
       }
     },
     "warned_joan_tin_box": {

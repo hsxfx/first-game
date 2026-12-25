@@ -1,0 +1,1526 @@
+{
+  "scene_id": "V04_S16",
+  "title": "火漆印与旧铜锁：雷宅偏厅的警署调令分账",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S16_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S16_N037：1882年4月13日22:05，梅格复戴黑丝绒面纱女帽压严暗赤铜发髻，黑羊皮长手套按紧袖口里的旧核销单副本与多佛港草图边角，离开雷斯垂德府邸。",
+  "location_id": "loc_lestrade_study_night",
+  "meta": {
+    "time": "1882-04-13 21:10-22:05",
+    "location": "雷斯垂德府邸深夜偏厅与暗门书房（室内）",
+    "location_id": "loc_lestrade_study_night",
+    "bg_asset_id": "BG_LESTRADE_STUDY_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": "bgm_lestrade_house_rain",
+    "hat_state_log": {
+      "char_mc": "入偏厅依礼摘黑丝绒面纱女帽搁于门边椅背，暗赤铜长发挽紧成髻未散，离室前复戴压严；全程黑羊皮长手套遮右腕旧疤",
+      "char_clara": "室内着素色居家裙装免帽",
+      "char_lestrade": "晚归脱下警用礼帽与湿大衣挂于门廊帽钩"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S16_01",
+      "glossary_id": "GL_V04_LESTRADE_VOUCHER_COPY",
+      "term": "警长亲签旧核销单副本",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S16_N007",
+      "short_def": "克拉拉暗中从父亲书房抄录并趁沏茶塞给梅格的核销单副本，留有雷斯垂德亲笔批示与四月五日夜班日期，可随时掣肘苏格兰场查账。",
+      "protagonist_note": "警长嘴上喊着抓东区线人顶缸，自家抽屉里却锁着最烫手的一张字据。"
+    },
+    {
+      "tooltip_id": "TT_V04_S16_02",
+      "glossary_id": "GL_V04_BRASS_LOCK_AND_SEAL",
+      "term": "暗门书房旧铜锁与火漆印",
+      "category": "情报暗线",
+      "unlock_node_id": "V04_S16_N021",
+      "short_def": "雷宅偏厅挂钟后暗门书房内的旧铜锁暗格与警用黄铜火漆印章，克拉拉已提前上油防响，用于私下拓印与签发假换防便签。",
+      "protagonist_note": "铜锁防得了外人，防不住天天端茶递水的自家女儿。"
+    },
+    {
+      "tooltip_id": "TT_V04_S16_03",
+      "glossary_id": "GL_V04_DOVER_BLIND_SPOT",
+      "term": "多佛港三号栈桥布控盲区",
+      "category": "行动线",
+      "unlock_node_id": "V04_S16_N025",
+      "short_def": "四月十六至十八日警署原定派遣六名便衣蹲守三号栈桥，经暗门书房分账调令后形成可借机穿行的夜间空窗。",
+      "protagonist_note": "把便衣全支去西码头吹海风，三号栈桥那两夜就归我们管了。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S16_N001",
+      "type": "narration",
+      "text": "一八八二年四月十三日，星期四，晚九点十分。威斯敏斯特一带又飘了细雨，偏厅的壁炉燃着煤块，窗外有巡警踏过湿石板路。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S16_N002"
+    },
+    {
+      "node_id": "V04_S16_N002",
+      "type": "action",
+      "text": "我跨进偏厅，依礼摘下了黑丝绒面纱女帽搁在门边的椅背上，暗赤铜长发在脑后挽成了紧实的发髻。两只黑羊皮长手套扣紧腕口，把右腕的旧疤严严实实遮住了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N003"
+    },
+    {
+      "node_id": "V04_S16_N003",
+      "type": "action",
+      "text": "门廊外头传来挂衣声。雷斯垂德警长晚归进屋，摘下警用礼帽甩在门边的帽钩上，又脱掉滴水的湿大衣搭在椅背，袖口沾了红泥。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N004"
+    },
+    {
+      "node_id": "V04_S16_N004",
+      "type": "dialogue",
+      "text": "「又是一场烂雨！苏格兰场督察科这帮闲人，白天喝着红茶吹牛皮，到了晚上倒想起要清点停泊令去向！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N005"
+    },
+    {
+      "node_id": "V04_S16_N005",
+      "type": "action",
+      "text": "克拉拉穿一身素色居家裙装，没戴帽子，安静地端起锡壶，替父亲斟满滚烫的红茶，又给我添了半杯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N006"
+    },
+    {
+      "node_id": "V04_S16_N006",
+      "type": "dialogue",
+      "text": "「父亲，茶温刚刚好，您先润润嗓子。凯恩小姐晚饭后就把南岸药铺结清票据送来了，一直在偏厅等着您呢。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N007"
+    },
+    {
+      "node_id": "V04_S16_N007",
+      "type": "action",
+      "text": "她放茶碟的时候，帕角在我手腕边极轻地扫过，一枚叠成窄条的硬纸片顺势滑进了黑羊皮手套掌心。我低头端杯的工夫，余光瞥见折角露出的『四月五日夜班』日期和警长的蓝黑批字。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N008"
+    },
+    {
+      "node_id": "V04_S16_N008",
+      "type": "thought",
+      "text": "（纸边沾着旧铜锁锈味，日期和蓝黑批字都在折角露着，正是警长亲签的旧核销单副本。克拉拉当着父亲的面递东西，手稳得茶碟都没响。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S16_N009"
+    },
+    {
+      "node_id": "V04_S16_N009",
+      "type": "dialogue",
+      "text": "「警长晚安。瞧您一身湿寒气，今天署里查账紧吧？上个月那几箱止咳糖浆的票据我全带齐了，一便士不差。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N010"
+    },
+    {
+      "node_id": "V04_S16_N010",
+      "type": "dialogue",
+      "text": "「少跟我打哈哈！药铺那点碎账谁稀罕看？我问你，三月里流出去的停泊令抄件，还有港务署催查的走私货单，你最近在东区听到什么风声没有？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N011"
+    },
+    {
+      "node_id": "V04_S16_N011",
+      "type": "dialogue",
+      "text": "「父亲，您慢点喝，别烫着舌头。东区那帮苦力嘴碎，凯恩小姐常去那边收干货，总能听见几句真话。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N012"
+    },
+    {
+      "node_id": "V04_S16_N012",
+      "type": "dialogue",
+      "text": "「还是克拉拉懂事。白厅催得紧，格雷格森又老挑我的毛病。上面限我明早之前交出协查名单，总得挑个东区不老实线人先押进来顶一阵。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N013"
+    },
+    {
+      "node_id": "V04_S16_N013",
+      "type": "dialogue",
+      "text": "「警长打算拿东区跑腿的填窟窿？话不能乱说，真抓个替罪羊进署里，明早审出岔子，反倒给格雷格森递刀子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N014"
+    },
+    {
+      "node_id": "V04_S16_N014",
+      "type": "dialogue",
+      "text": "「哼，我办差还轮得到你来教？苏格兰场讲的是呈文漂亮，讲的是先交差！你若给不出像样的人头，明早这本协查簿上，可就要添上你的名字了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N015"
+    },
+    {
+      "node_id": "V04_S16_N015",
+      "type": "action",
+      "text": "雷斯垂德抓起桌角那根短铅笔，在黄纸封皮上重重顿了两下。克拉拉垂着眼站在父亲肩后，双手交叠在素色裙摆前，一声不吭。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_C1"
+    },
+    {
+      "node_id": "V04_S16_C1_A1",
+      "type": "dialogue",
+      "text": "「警长说得在理。东区真要挑人，不如报白教堂那个倒卖假怀表的跛脚约翰。上礼拜他搭货船溜去利物浦了，人抓不着，案卷倒能先体面结一页。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_A2"
+    },
+    {
+      "node_id": "V04_S16_C1_A2",
+      "type": "dialogue",
+      "text": "「溜去利物浦？那倒省事了！督察科查不着活口，总不能让我游海去捞人。不过梅格，你得替我打听清楚他最后经手的货箱号！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_A3"
+    },
+    {
+      "node_id": "V04_S16_C1_A3",
+      "type": "dialogue",
+      "text": "「没问题，明早我就去酒馆帮您摸底。只是旧核销单没人翻账，警长晚上也能睡得踏实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N016"
+    },
+    {
+      "node_id": "V04_S16_C1_B1",
+      "type": "dialogue",
+      "text": "「警长急着写我名字，我哪敢拦。只是听说四月五日夜班那本旧核销单上，还留着您亲笔批过的小字。真闹到督察科翻原件，怕是小线人扛不住。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_B2"
+    },
+    {
+      "node_id": "V04_S16_C1_B2",
+      "type": "dialogue",
+      "text": "「你……你从哪儿听来的这些胡话！那单子不过是临时周转的废纸，早该按例归档烧掉了！谁准你打听警署的内务？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_B3"
+    },
+    {
+      "node_id": "V04_S16_C1_B3",
+      "type": "dialogue",
+      "text": "「别急，警长。我也是听酒馆醉鬼胡说一句，特来提个醒。真叫人抢先递到格雷格森案头，那才冤枉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N016"
+    },
+    {
+      "node_id": "V04_S16_C1_C1",
+      "type": "dialogue",
+      "text": "「警长别气糊涂了。白厅这回盯着多佛港调令，连封口红漆印都要逐张核对。您这会儿拿东区小线人顶缸，局长只会觉得您急着撇清，督察升迁怕是要往后推半年。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_C2"
+    },
+    {
+      "node_id": "V04_S16_C1_C2",
+      "type": "dialogue",
+      "text": "「推半年？哼，格雷格森正巴不得我出错好抢下督察衔呢！梅格，你既然替我着想，那你说眼下该把名单押到什么时候？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C1_C3"
+    },
+    {
+      "node_id": "V04_S16_C1_C3",
+      "type": "dialogue",
+      "text": "「压过四月中旬的风头。等格雷格森踩进多佛泥坑里，您再稳稳递呈文，功劳还不全记在您名下？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N016"
+    },
+    {
+      "node_id": "V04_S16_N016",
+      "type": "action",
+      "text": "雷斯垂德的手指在黄纸封皮上敲得越来越急，喉间干咳了一声。就在这个时候，前门的铜铃急响了两下，门外传来了苏格兰场传令警员粗声的禀报。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N017"
+    },
+    {
+      "node_id": "V04_S16_N017",
+      "type": "dialogue",
+      "text": "「见鬼，督察科连夜派警员送来排查清册，非要当面逐页核对签收不可！克拉拉，好好陪凯恩小姐坐着，别让她乱碰书桌公文！我出去核完这份清册就回来，少说得耽误一刻钟。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N018"
+    },
+    {
+      "node_id": "V04_S16_N018",
+      "type": "dialogue",
+      "text": "「是，父亲。您慢点走，门廊的地上滑，别忘了披件干外衣。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N019"
+    },
+    {
+      "node_id": "V04_S16_N019",
+      "type": "action",
+      "text": "沉重靴声刚消失在门厅拐角，克拉拉脸上乖顺的神情就散得干干净净了。她走到偏厅书柜旁，拨开挂钟边一块松动护墙板，露出一把暗黄旧铜锁。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N020"
+    },
+    {
+      "node_id": "V04_S16_N020",
+      "type": "dialogue",
+      "text": "「梅格，进来吧。锁芯我傍晚刚滴过茶油，转起来不会响。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N021"
+    },
+    {
+      "node_id": "V04_S16_N021",
+      "type": "action",
+      "text": "我跟着她闪进了暗门书房，反手扣了木门。狭小的书房里堆满过期警署账册，桌心摆着一枚黄铜火漆印章、一只蜡烛浅盘，还有半卷多佛港四月中旬夜巡草图。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N022"
+    },
+    {
+      "node_id": "V04_S16_N022",
+      "type": "dialogue",
+      "text": "「好手段，克拉拉。你连父亲的旧铜锁钥匙都能悄无声息摸出来，火漆印也提前摆好了，不怕明早他发觉少了半截蜡？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N023"
+    },
+    {
+      "node_id": "V04_S16_N023",
+      "type": "dialogue",
+      "text": "「父亲只会记得哪个抽屉装升迁公文，哪还记得蜡条长短呢？梅格需要的，这间书房全替你留着。方才塞给你的那张核销单副本，日期和签押全对得上。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N024"
+    },
+    {
+      "node_id": "V04_S16_N024",
+      "type": "action",
+      "text": "她的语调极其轻柔平和，指尖点着多佛港夜巡草图上靠近三号栈桥的那处空白，唇角噙着极浅的笑意。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N025"
+    },
+    {
+      "node_id": "V04_S16_N025",
+      "type": "dialogue",
+      "text": "「那两夜，警署本打算调六名便衣去三号栈桥蹲点的。你要是愿意，我现在就能替父亲把那份换防便签重新盖上火漆印，让他们全去西码头吹海风。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N026"
+    },
+    {
+      "node_id": "V04_S16_N026",
+      "type": "dialogue",
+      "text": "「你这主意够狠。拿父亲的火漆印坑苏格兰场，就不怕哪天查到你头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N027"
+    },
+    {
+      "node_id": "V04_S16_N027",
+      "type": "dialogue",
+      "text": "「我什么也不怕，梅格。能替你把后路理干净，比守着父亲那些虚名体面踏实得多。你说怎么分账，我就照办。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2"
+    },
+    {
+      "node_id": "V04_S16_C2_A1",
+      "type": "dialogue",
+      "text": "「就改换防便签。拿他的那枚黄铜印重重压一道火漆，写明线报有误，把三号栈桥的六名便衣全挪去西码头守空船。字迹我来模，你盯紧了蜡色。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_A2"
+    },
+    {
+      "node_id": "V04_S16_C2_A2",
+      "type": "dialogue",
+      "text": "「好。明早我顺手塞进父亲的大衣外袋，值班巡警见了火漆印只会照办，谁都不会多问一句的。三号栈桥的那两夜，安静得能听见浪声。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_A3"
+    },
+    {
+      "node_id": "V04_S16_C2_A3",
+      "type": "action",
+      "text": "融化的红蜡落进了便签右下角，铜印稳稳地按了下去，纹路清晰。克拉拉顺手推开了高窗一条细缝，借着夜风散去残余的蜡味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N028"
+    },
+    {
+      "node_id": "V04_S16_C2_B1",
+      "type": "dialogue",
+      "text": "「原件别动，锁回你父亲的旧铜锁里。我只拿副本走，等哪天多佛港真有人查下来，你只需露一角原件出来，警长自己就会替我们把门关严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_B2"
+    },
+    {
+      "node_id": "V04_S16_C2_B2",
+      "type": "dialogue",
+      "text": "「还是梅格想得周全。火漆印我先收好，钥匙依旧挂在老地方。等风声真紧了，我替你给父亲递杯热茶，再陪他慢慢算清旧账。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_B3"
+    },
+    {
+      "node_id": "V04_S16_C2_B3",
+      "type": "action",
+      "text": "她把那份亲签的原件叠齐，放进暗格夹层，轻手扣上旧铜锁，手脚利落得像收针线筐。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N028"
+    },
+    {
+      "node_id": "V04_S16_C2_C1",
+      "type": "dialogue",
+      "text": "「躲着警署，哪有看他们自己咬起来痛快？你书房里仿拓的那片红蜡残痕，明早顺手塞进警长带去署里给格雷格森交接的协查袋里，多佛港那边自然没工夫再盯我们。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_C2"
+    },
+    {
+      "node_id": "V04_S16_C2_C2",
+      "type": "dialogue",
+      "text": "「父亲恨极了格雷格森抢功，明早署里一翻出那片红蜡碎屑，两人必定先闹到局长屋里。多佛港那几班夜巡，多半会被叫回伦敦听训。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_C2_C3"
+    },
+    {
+      "node_id": "V04_S16_C2_C3",
+      "type": "action",
+      "text": "克拉拉将油纸裹好的仿拓红蜡碎屑仔细收进自己裙袋，我朝她一点头，把夜巡草图折进袖口内袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N028"
+    },
+    {
+      "node_id": "V04_S16_N028",
+      "type": "action",
+      "text": "前门传来了门闩落锁的响动。克拉拉吹熄了烛台，推拢暗门的护墙板，旧铜锁扣合了。两人回到偏厅茶几旁时，红茶还冒着薄薄白气。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N029"
+    },
+    {
+      "node_id": "V04_S16_N029",
+      "type": "dialogue",
+      "text": "「见鬼，督察科送了催办便函来！明早九点前非要交排查说明不可。梅格，东区那边你到底有没有准信？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N030"
+    },
+    {
+      "node_id": "V04_S16_N030",
+      "type": "dialogue",
+      "text": "「父亲，快坐下歇口气吧。刚才凯恩小姐跟我说，这两天码头风紧，她明早去打听消息，绝不耽误交差的。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N031"
+    },
+    {
+      "node_id": "V04_S16_N031",
+      "type": "dialogue",
+      "text": "「失陪了，警长。夜深，我得先回东区盯风声。这两天我绕开苏格兰场正门，免得有人嚼舌根坏您名声。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N032"
+    },
+    {
+      "node_id": "V04_S16_N032",
+      "type": "dialogue",
+      "text": "「嗯，算你懂事！这几日嘴严实点，别扯到旧停泊令的账上。等这阵风头过去了，升迁批文下来，少不了你的茶钱。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N033"
+    },
+    {
+      "node_id": "V04_S16_N033",
+      "type": "dialogue",
+      "text": "「先谢过警长了。克拉拉，这壶红茶泡得真舒坦，下回我再带些新到的干货来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N034"
+    },
+    {
+      "node_id": "V04_S16_N034",
+      "type": "dialogue",
+      "text": "「好，我随时温着茶等您。外头雨凉，出门戴稳帽子。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S16_N035"
+    },
+    {
+      "node_id": "V04_S16_N035",
+      "type": "action",
+      "text": "我从门边的椅背取回了黑丝绒面纱女帽重新戴上，把暗赤铜的发髻严实压进了帽檐底下。黑羊皮手套按了按袖口里的副本和草图边角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S16_N036"
+    },
+    {
+      "node_id": "V04_S16_N036",
+      "type": "thought",
+      "text": "（警长还忙着保住他的督察晋升批文，压根没察觉门厅那一刻钟里，三号栈桥的换防已经改了道。离四月十六日只剩三天，明天得把草图送到码头口子。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S16_N037"
+    },
+    {
+      "node_id": "V04_S16_N037",
+      "type": "narration",
+      "text": "十点零五分，雷宅的侧门在我身后合拢了。冷雨打湿了面纱，我按紧袖口的纸角，走进了夜雾里。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S16_C1",
+      "prompt": "雷斯垂德攥紧铅笔准备拿东区线人顶缸，我掌心藏着旧核销单副本。第一轮交锋，我怎么应付警长：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S16_C1_A",
+          "text": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_scapegoat_peddler",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_A1",
+          "label": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。",
+          "source_text": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。"
+        },
+        {
+          "choice_id": "V04_S16_C1_B",
+          "text": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_hint_voucher_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_B1",
+          "label": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。",
+          "source_text": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。"
+        },
+        {
+          "choice_id": "V04_S16_C1_C",
+          "text": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_leverage_promotion",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_C1",
+          "label": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。",
+          "source_text": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。"
+        }
+      ],
+      "choice_group": "V04_S16_C1"
+    },
+    {
+      "node_id": "V04_S16_C2",
+      "prompt": "暗门书房里烛火摇曳，火漆印和旧铜锁近在手边。第二轮抉择，我怎么和克拉拉分账：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S16_C2_A",
+          "text": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_reroute_dover_patrol",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_A1",
+          "label": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。",
+          "source_text": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。"
+        },
+        {
+          "choice_id": "V04_S16_C2_B",
+          "text": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_keep_voucher_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_B1",
+          "label": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。",
+          "source_text": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。"
+        },
+        {
+          "choice_id": "V04_S16_C2_C",
+          "text": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_frame_gregson_bag",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_C1",
+          "label": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。",
+          "source_text": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。"
+        }
+      ],
+      "choice_group": "V04_S16_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S16_N001",
+      "type": "narration",
+      "next_node_id": "V04_S16_N002",
+      "text": "一八八二年四月十三日，星期四，晚九点十分。威斯敏斯特一带又飘了细雨，偏厅的壁炉燃着煤块，窗外有巡警踏过湿石板路。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S16_N002",
+      "type": "action",
+      "next_node_id": "V04_S16_N003",
+      "text": "我跨进偏厅，依礼摘下了黑丝绒面纱女帽搁在门边的椅背上，暗赤铜长发在脑后挽成了紧实的发髻。两只黑羊皮长手套扣紧腕口，把右腕的旧疤严严实实遮住了。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N003",
+      "type": "action",
+      "next_node_id": "V04_S16_N004",
+      "text": "门廊外头传来挂衣声。雷斯垂德警长晚归进屋，摘下警用礼帽甩在门边的帽钩上，又脱掉滴水的湿大衣搭在椅背，袖口沾了红泥。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N005",
+      "text": "「又是一场烂雨！苏格兰场督察科这帮闲人，白天喝着红茶吹牛皮，到了晚上倒想起要清点停泊令去向！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N005",
+      "type": "action",
+      "next_node_id": "V04_S16_N006",
+      "text": "克拉拉穿一身素色居家裙装，没戴帽子，安静地端起锡壶，替父亲斟满滚烫的红茶，又给我添了半杯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N007",
+      "text": "「父亲，茶温刚刚好，您先润润嗓子。凯恩小姐晚饭后就把南岸药铺结清票据送来了，一直在偏厅等着您呢。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N007",
+      "type": "action",
+      "next_node_id": "V04_S16_N008",
+      "text": "她放茶碟的时候，帕角在我手腕边极轻地扫过，一枚叠成窄条的硬纸片顺势滑进了黑羊皮手套掌心。我低头端杯的工夫，余光瞥见折角露出的『四月五日夜班』日期和警长的蓝黑批字。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N008",
+      "type": "thought",
+      "next_node_id": "V04_S16_N009",
+      "text": "（纸边沾着旧铜锁锈味，日期和蓝黑批字都在折角露着，正是警长亲签的旧核销单副本。克拉拉当着父亲的面递东西，手稳得茶碟都没响。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S16_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N010",
+      "text": "「警长晚安。瞧您一身湿寒气，今天署里查账紧吧？上个月那几箱止咳糖浆的票据我全带齐了，一便士不差。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N011",
+      "text": "「少跟我打哈哈！药铺那点碎账谁稀罕看？我问你，三月里流出去的停泊令抄件，还有港务署催查的走私货单，你最近在东区听到什么风声没有？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N012",
+      "text": "「父亲，您慢点喝，别烫着舌头。东区那帮苦力嘴碎，凯恩小姐常去那边收干货，总能听见几句真话。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N013",
+      "text": "「还是克拉拉懂事。白厅催得紧，格雷格森又老挑我的毛病。上面限我明早之前交出协查名单，总得挑个东区不老实线人先押进来顶一阵。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N014",
+      "text": "「警长打算拿东区跑腿的填窟窿？话不能乱说，真抓个替罪羊进署里，明早审出岔子，反倒给格雷格森递刀子。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N015",
+      "text": "「哼，我办差还轮得到你来教？苏格兰场讲的是呈文漂亮，讲的是先交差！你若给不出像样的人头，明早这本协查簿上，可就要添上你的名字了。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N015",
+      "type": "action",
+      "next_node_id": "V04_S16_C1",
+      "text": "雷斯垂德抓起桌角那根短铅笔，在黄纸封皮上重重顿了两下。克拉拉垂着眼站在父亲肩后，双手交叠在素色裙摆前，一声不吭。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_C1",
+      "type": "choice",
+      "prompt": "雷斯垂德攥紧铅笔准备拿东区线人顶缸，我掌心藏着旧核销单副本。第一轮交锋，我怎么应付警长：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S16_C1_A",
+          "text": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_scapegoat_peddler",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_A1",
+          "label": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。",
+          "source_text": "顺着官腔递假靶：提议把锅甩给白教堂已溜走的假货贩子，先把火引开。"
+        },
+        {
+          "choice_id": "V04_S16_C1_B",
+          "text": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_hint_voucher_leak",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_B1",
+          "label": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。",
+          "source_text": "暗敲旧核销漏洞：点出四月五日夜班的签字，提醒他抓错了人反会露底。"
+        },
+        {
+          "choice_id": "V04_S16_C1_C",
+          "text": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c1_leverage_promotion",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C1_C1",
+          "label": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。",
+          "source_text": "搬出升迁与多佛账：提醒他多佛港调令牵连红漆封印，压住名单才保得住督察晋升。"
+        }
+      ],
+      "choice_group": "V04_S16_C1"
+    },
+    {
+      "node_id": "V04_S16_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_A2",
+      "text": "「警长说得在理。东区真要挑人，不如报白教堂那个倒卖假怀表的跛脚约翰。上礼拜他搭货船溜去利物浦了，人抓不着，案卷倒能先体面结一页。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_A3",
+      "text": "「溜去利物浦？那倒省事了！督察科查不着活口，总不能让我游海去捞人。不过梅格，你得替我打听清楚他最后经手的货箱号！」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N016",
+      "text": "「没问题，明早我就去酒馆帮您摸底。只是旧核销单没人翻账，警长晚上也能睡得踏实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_B2",
+      "text": "「警长急着写我名字，我哪敢拦。只是听说四月五日夜班那本旧核销单上，还留着您亲笔批过的小字。真闹到督察科翻原件，怕是小线人扛不住。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_B3",
+      "text": "「你……你从哪儿听来的这些胡话！那单子不过是临时周转的废纸，早该按例归档烧掉了！谁准你打听警署的内务？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N016",
+      "text": "「别急，警长。我也是听酒馆醉鬼胡说一句，特来提个醒。真叫人抢先递到格雷格森案头，那才冤枉。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_C2",
+      "text": "「警长别气糊涂了。白厅这回盯着多佛港调令，连封口红漆印都要逐张核对。您这会儿拿东区小线人顶缸，局长只会觉得您急着撇清，督察升迁怕是要往后推半年。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C1_C3",
+      "text": "「推半年？哼，格雷格森正巴不得我出错好抢下督察衔呢！梅格，你既然替我着想，那你说眼下该把名单押到什么时候？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N016",
+      "text": "「压过四月中旬的风头。等格雷格森踩进多佛泥坑里，您再稳稳递呈文，功劳还不全记在您名下？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N016",
+      "type": "action",
+      "next_node_id": "V04_S16_N017",
+      "text": "雷斯垂德的手指在黄纸封皮上敲得越来越急，喉间干咳了一声。就在这个时候，前门的铜铃急响了两下，门外传来了苏格兰场传令警员粗声的禀报。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N018",
+      "text": "「见鬼，督察科连夜派警员送来排查清册，非要当面逐页核对签收不可！克拉拉，好好陪凯恩小姐坐着，别让她乱碰书桌公文！我出去核完这份清册就回来，少说得耽误一刻钟。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N018",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N019",
+      "text": "「是，父亲。您慢点走，门廊的地上滑，别忘了披件干外衣。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N019",
+      "type": "action",
+      "next_node_id": "V04_S16_N020",
+      "text": "沉重靴声刚消失在门厅拐角，克拉拉脸上乖顺的神情就散得干干净净了。她走到偏厅书柜旁，拨开挂钟边一块松动护墙板，露出一把暗黄旧铜锁。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N021",
+      "text": "「梅格，进来吧。锁芯我傍晚刚滴过茶油，转起来不会响。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N021",
+      "type": "action",
+      "next_node_id": "V04_S16_N022",
+      "text": "我跟着她闪进了暗门书房，反手扣了木门。狭小的书房里堆满过期警署账册，桌心摆着一枚黄铜火漆印章、一只蜡烛浅盘，还有半卷多佛港四月中旬夜巡草图。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N023",
+      "text": "「好手段，克拉拉。你连父亲的旧铜锁钥匙都能悄无声息摸出来，火漆印也提前摆好了，不怕明早他发觉少了半截蜡？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N024",
+      "text": "「父亲只会记得哪个抽屉装升迁公文，哪还记得蜡条长短呢？梅格需要的，这间书房全替你留着。方才塞给你的那张核销单副本，日期和签押全对得上。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N024",
+      "type": "action",
+      "next_node_id": "V04_S16_N025",
+      "text": "她的语调极其轻柔平和，指尖点着多佛港夜巡草图上靠近三号栈桥的那处空白，唇角噙着极浅的笑意。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N026",
+      "text": "「那两夜，警署本打算调六名便衣去三号栈桥蹲点的。你要是愿意，我现在就能替父亲把那份换防便签重新盖上火漆印，让他们全去西码头吹海风。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N027",
+      "text": "「你这主意够狠。拿父亲的火漆印坑苏格兰场，就不怕哪天查到你头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2",
+      "text": "「我什么也不怕，梅格。能替你把后路理干净，比守着父亲那些虚名体面踏实得多。你说怎么分账，我就照办。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2",
+      "type": "choice",
+      "prompt": "暗门书房里烛火摇曳，火漆印和旧铜锁近在手边。第二轮抉择，我怎么和克拉拉分账：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S16_C2_A",
+          "text": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_reroute_dover_patrol",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_A1",
+          "label": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。",
+          "source_text": "盖印改道布控：用火漆印发出假换防条，把三号栈桥的便衣全调往西码头。"
+        },
+        {
+          "choice_id": "V04_S16_C2_B",
+          "text": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_keep_voucher_leverage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_B1",
+          "label": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。",
+          "source_text": "留原件锁死旧账：只带走副本，把亲签的核销原件压回旧铜锁暗格长久捏着。"
+        },
+        {
+          "choice_id": "V04_S16_C2_C",
+          "text": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s16_c2_frame_gregson_bag",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S16_C2_C1",
+          "label": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。",
+          "source_text": "嫁祸格雷格森：让克拉拉明早把仿拓红蜡残痕塞进交接协查袋，叫两派警长先内耗。"
+        }
+      ],
+      "choice_group": "V04_S16_C2"
+    },
+    {
+      "node_id": "V04_S16_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_A2",
+      "text": "「就改换防便签。拿他的那枚黄铜印重重压一道火漆，写明线报有误，把三号栈桥的六名便衣全挪去西码头守空船。字迹我来模，你盯紧了蜡色。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_A3",
+      "text": "「好。明早我顺手塞进父亲的大衣外袋，值班巡警见了火漆印只会照办，谁都不会多问一句的。三号栈桥的那两夜，安静得能听见浪声。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_A3",
+      "type": "action",
+      "next_node_id": "V04_S16_N028",
+      "text": "融化的红蜡落进了便签右下角，铜印稳稳地按了下去，纹路清晰。克拉拉顺手推开了高窗一条细缝，借着夜风散去残余的蜡味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_B2",
+      "text": "「原件别动，锁回你父亲的旧铜锁里。我只拿副本走，等哪天多佛港真有人查下来，你只需露一角原件出来，警长自己就会替我们把门关严实。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_B3",
+      "text": "「还是梅格想得周全。火漆印我先收好，钥匙依旧挂在老地方。等风声真紧了，我替你给父亲递杯热茶，再陪他慢慢算清旧账。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_B3",
+      "type": "action",
+      "next_node_id": "V04_S16_N028",
+      "text": "她把那份亲签的原件叠齐，放进暗格夹层，轻手扣上旧铜锁，手脚利落得像收针线筐。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_C2",
+      "text": "「躲着警署，哪有看他们自己咬起来痛快？你书房里仿拓的那片红蜡残痕，明早顺手塞进警长带去署里给格雷格森交接的协查袋里，多佛港那边自然没工夫再盯我们。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_C2_C3",
+      "text": "「父亲恨极了格雷格森抢功，明早署里一翻出那片红蜡碎屑，两人必定先闹到局长屋里。多佛港那几班夜巡，多半会被叫回伦敦听训。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_C2_C3",
+      "type": "action",
+      "next_node_id": "V04_S16_N028",
+      "text": "克拉拉将油纸裹好的仿拓红蜡碎屑仔细收进自己裙袋，我朝她一点头，把夜巡草图折进袖口内袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N028",
+      "type": "action",
+      "next_node_id": "V04_S16_N029",
+      "text": "前门传来了门闩落锁的响动。克拉拉吹熄了烛台，推拢暗门的护墙板，旧铜锁扣合了。两人回到偏厅茶几旁时，红茶还冒着薄薄白气。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N030",
+      "text": "「见鬼，督察科送了催办便函来！明早九点前非要交排查说明不可。梅格，东区那边你到底有没有准信？」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N031",
+      "text": "「父亲，快坐下歇口气吧。刚才凯恩小姐跟我说，这两天码头风紧，她明早去打听消息，绝不耽误交差的。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N032",
+      "text": "「失陪了，警长。夜深，我得先回东区盯风声。这两天我绕开苏格兰场正门，免得有人嚼舌根坏您名声。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N033",
+      "text": "「嗯，算你懂事！这几日嘴严实点，别扯到旧停泊令的账上。等这阵风头过去了，升迁批文下来，少不了你的茶钱。」",
+      "speaker_label": "雷斯垂德警长",
+      "speaker_id": "char_lestrade",
+      "speaker_name": "雷斯垂德警长",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N033",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N034",
+      "text": "「先谢过警长了。克拉拉，这壶红茶泡得真舒坦，下回我再带些新到的干货来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N034",
+      "type": "dialogue",
+      "next_node_id": "V04_S16_N035",
+      "text": "「好，我随时温着茶等您。外头雨凉，出门戴稳帽子。」",
+      "speaker_label": "克拉拉·雷斯垂德",
+      "speaker_id": "char_clara",
+      "speaker_name": "克拉拉·雷斯垂德",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S16_N035",
+      "type": "action",
+      "next_node_id": "V04_S16_N036",
+      "text": "我从门边的椅背取回了黑丝绒面纱女帽重新戴上，把暗赤铜的发髻严实压进了帽檐底下。黑羊皮手套按了按袖口里的副本和草图边角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S16_N036",
+      "type": "thought",
+      "next_node_id": "V04_S16_N037",
+      "text": "（警长还忙着保住他的督察晋升批文，压根没察觉门厅那一刻钟里，三号栈桥的换防已经改了道。离四月十六日只剩三天，明天得把草图送到码头口子。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S16_N037",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十点零五分，雷宅的侧门在我身后合拢了。冷雨打湿了面纱，我按紧袖口的纸角，走进了夜雾里。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

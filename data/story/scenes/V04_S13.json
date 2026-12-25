@@ -1,0 +1,1528 @@
+{
+  "scene_id": "V04_S13",
+  "title": "蓝封药单与断档密电：南岸诊所的午夜对账",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S13_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S13_N034：1882年4月9日23:10，梅格复戴深灰旧羊毛圆帽压严暗赤铜色发髻，黑羊皮长手套揣着电报抄纸，带严南岸夜诊所后门步入雨夜（身后室内铁栓扣死），并立下明早八点前查明多佛十二小时断档去向的限期。",
+  "location_id": "loc_southbank_clinic_night",
+  "meta": {
+    "time": "1882-04-09 22:15-23:10",
+    "location": "泰晤士南岸夜诊所后间与配药台（室内）",
+    "location_id": "loc_southbank_clinic_night",
+    "bg_asset_id": "BG_SOUTHBANK_CLINIC_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_joan"
+    ],
+    "bgm_id": "bgm_southbank_clinic_rain",
+    "hat_state_log": {
+      "char_mc": "入室确认门栓落锁后摘深灰旧羊毛圆帽露盘紧的暗赤铜色发髻与鬓角碎发，离室前复戴压严发髻；全程黑色羊皮长手套遮掩右腕内侧酸蚀旧疤",
+      "char_joan": "室内免帽，白衬衫挽袖核账配药"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S13_01",
+      "glossary_id": "GL_V04_BLUE_SEAL_PRESCRIPTION",
+      "term": "蓝封药单",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S13_N011",
+      "short_def": "南岸夜诊所用于登记麻醉剂与特效药大宗调拨的蓝色封皮账册，三批流向帕廷顿与多佛的氯仿和奎宁记录均存在异常。",
+      "protagonist_note": "账册封皮越规整，底下漏的窟窿往往越难补。"
+    },
+    {
+      "tooltip_id": "TT_V04_S13_02",
+      "glossary_id": "GL_V04_SLOW_RELEASE_ALKALOID",
+      "term": "掺假缓释生物碱",
+      "category": "毒理线索",
+      "unlock_node_id": "V04_S13_N020",
+      "short_def": "东区药行流出的隐蔽底料，将苦味生物碱掺入奎宁制成缓释粉，服后发作慢并呈窒息假象，遇酸检试剂两滴即浮起琥珀色环。",
+      "protagonist_note": "杀人不见血，外行验尸官看一眼就会填意外。"
+    },
+    {
+      "tooltip_id": "TT_V04_S13_03",
+      "glossary_id": "GL_V04_DOVER_TRUNCATED_TELEGRAM",
+      "term": "断档密电",
+      "category": "情报暗线",
+      "unlock_node_id": "V04_S13_N013",
+      "short_def": "往返帕廷顿与多佛货运线的夜间电报副联，中间缺失整整十二小时记录，与琼·华生手稿中记录的七日午夜多佛潮汐夜班发车前停检时间冲突。",
+      "protagonist_note": "少掉的十二小时，是有人把整节车皮藏进黑夜里了。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S13_N001",
+      "type": "narration",
+      "text": "一八八二年四月九日，夜里十点一刻。南岸夜诊所前堂早已熄灯，后间只剩铜罩煤油灯透出一点微光，满屋石炭酸味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S13_N002"
+    },
+    {
+      "node_id": "V04_S13_N002",
+      "type": "action",
+      "text": "我闪进后门，反手拨落铁门栓，确认扣死了才转身。摘下深灰旧羊毛圆帽挟在臂弯里，脑后盘紧的暗赤铜色发髻只松出一缕碎发。两只黑色羊皮长手套贴紧腕骨，把右腕内侧那道酸蚀旧疤遮在袖边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N003"
+    },
+    {
+      "node_id": "V04_S13_N003",
+      "type": "action",
+      "text": "琼·华生没戴帽，白衬衫挽袖到手肘。配药台上摊着三册蓝封药单、一叠断角的电报副联，还有一本包牛皮纸的旧稿簿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N004"
+    },
+    {
+      "node_id": "V04_S13_N004",
+      "type": "dialogue",
+      "text": "「门栓推严实了？教区钟楼刚敲过十点一刻，提灯巡警也才转过街角。前门灯早就熄了，我可不想半夜再开门添麻烦。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N005"
+    },
+    {
+      "node_id": "V04_S13_N005",
+      "type": "dialogue",
+      "text": "「推严实了，医生。门缝里钻进来的河雾都挡在外头。这么晚还挽袖子清点三本药账，南岸夜诊忙到要熬夜对册子？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N006"
+    },
+    {
+      "node_id": "V04_S13_N006",
+      "type": "dialogue",
+      "text": "「坐下，别往配药台边蹭。进屋这么闷还戴着黑皮手套，潮天捂久了伤处容易发炎——还是不想让我瞧见腕子？药柜第二格有镇痛膏，临走拿一支。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N007"
+    },
+    {
+      "node_id": "V04_S13_N007",
+      "type": "dialogue",
+      "text": "「劳医生挂心。我们东区跑街的手早就磨粗了，戴着还挡风。倒是您桌上摊得齐整，还当是在查谁的私账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N008"
+    },
+    {
+      "node_id": "V04_S13_N008",
+      "type": "thought",
+      "text": "（她眼神直直扫过我的右手腕，军医挑破绽的毛病一点没改。还好刚才落栓用的是左手，没露出避力的角度。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S13_N009"
+    },
+    {
+      "node_id": "V04_S13_N009",
+      "type": "dialogue",
+      "text": "「少跟我绕弯子，梅格。上回深夜对完表，我心里就一直不踏实。今晚把诊所三批蓝封药单全翻了出来，氯仿和奎宁的出库数根本对不上。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N010"
+    },
+    {
+      "node_id": "V04_S13_N010",
+      "type": "dialogue",
+      "text": "「南岸的氯仿还能半夜自己长腿跑了不成？那倒是件新鲜事。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N011"
+    },
+    {
+      "node_id": "V04_S13_N011",
+      "type": "dialogue",
+      "text": "「两批挂在帕廷顿货运线名下，一批记成多佛港船医急调，账面多出整整三箱。最古怪的，是验尸房周五混进调拨底册里的这张假尸检附页。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N012"
+    },
+    {
+      "node_id": "V04_S13_N012",
+      "type": "action",
+      "text": "她把发黄附页推到灯影底下，指尖压住涂改过的钟点。旁边摊着几张断续的电报副联，和一张折成小块的旧便条。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N013"
+    },
+    {
+      "node_id": "V04_S13_N013",
+      "type": "dialogue",
+      "text": "「附页上记着死者六日夜里死亡，死因填着意外吸入煤气。可我备着连载的手稿里记得清楚——从急诊船工嘴里核过，七日午夜多佛潮汐夜班发车前才停检换班。这几张电报副联偏偏也断了十二小时。梅格，你今晚上门，不会只为替我落门栓吧？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N014"
+    },
+    {
+      "node_id": "V04_S13_N014",
+      "type": "dialogue",
+      "text": "「医生这双眼睛真是毒。既然蓝封账摊开了，我也不兜圈子。」我从袖袋摸出折成方角的小药笺搁在桌沿，「折角里包了点药行流出来的灰粉样品，旁边记着配比。至于夏洛蒂那边的近况，您想先看哪一样？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N015"
+    },
+    {
+      "node_id": "V04_S13_N015",
+      "type": "dialogue",
+      "text": "「先说夏洛蒂。她留了张只写着‘帕廷顿查’四个字的便条，到现在也没回贝克街。她人到底怎么样？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N016"
+    },
+    {
+      "node_id": "V04_S13_N016",
+      "type": "dialogue",
+      "text": "「人还全乎，就是脸白得快赶上您这件白衬衫了。昨天傍晚我顺路去河边踩点，隔着雾看见她盯着货船记号，外套纽扣都系错了一颗，眼圈底下青黑一片。东区报童也学舌，说她熬了两宿没挪窝。再不理顺这本账，那位大侦探怕是要自己往枪口上撞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N017"
+    },
+    {
+      "node_id": "V04_S13_N017",
+      "type": "thought",
+      "text": "（琼捏笔的手停住了。她嘴上嫌我麻烦，一提夏洛蒂，那层军医的硬壳立刻就松了缝。该先推药笺，还是先拿贝克街敲她一下？）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S13_C1"
+    },
+    {
+      "node_id": "V04_S13_C1_A1",
+      "type": "dialogue",
+      "text": "「死因跟煤气沾不上边。药笺折角里的灰粉是东区药行流出来的底料——奎宁里掺了缓释苦碱，发作慢，天亮看着像窒息。帕廷顿北侧那起可疑死亡，就是拿这批异常出库的药压进假附页里的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C1_A2"
+    },
+    {
+      "node_id": "V04_S13_C1_A2",
+      "type": "action",
+      "text": "琼抽过小笺扫了两眼，脸色沉下去，手里沾着蓝墨水的钢笔慢慢搁回瓶沿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_C1_A3"
+    },
+    {
+      "node_id": "V04_S13_C1_A3",
+      "type": "dialogue",
+      "text": "「掺了苦碱的奎宁。难怪那起案子的传闻里，尸检指尖青紫退得那么慢。你在东区早就见过这种路数，一直瞒到现在？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N018"
+    },
+    {
+      "node_id": "V04_S13_C1_B1",
+      "type": "dialogue",
+      "text": "「医生别急着板脸。连载稿确实体面，可真账和手稿上的时间差一块儿递进苏格兰场，白厅头一个传唤的，就是刚在帕廷顿熬了两宿的夏洛蒂。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C1_B2"
+    },
+    {
+      "node_id": "V04_S13_C1_B2",
+      "type": "dialogue",
+      "text": "「你在威胁我，梅格。手稿是我自己的笔记，苏格兰场无权拿杂志连载去传唤一个顾问。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C1_B3"
+    },
+    {
+      "node_id": "V04_S13_C1_B3",
+      "type": "dialogue",
+      "text": "「明面上当然不传唤小说。可上头只要问一句停检换班的钟点从哪儿弄来的，再顺手查查谁半夜翻北侧货箱，她那副身子骨撑得住几轮？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N018"
+    },
+    {
+      "node_id": "V04_S13_C1_C1",
+      "type": "dialogue",
+      "text": "「配比纸我搁这儿了，折角里还有灰粉，您随时能验。倒是这叠断档密电少了整十二小时。南岸的蓝封药单没盖红戳，怎么就发往帕廷顿和多佛了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C1_C2"
+    },
+    {
+      "node_id": "V04_S13_C1_C2",
+      "type": "dialogue",
+      "text": "「放行戳是前任代班留下的旧印模，上周就被理事会封箱了。今晚查到电报断档，我才知道有人偷盖了两批货。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C1_C3"
+    },
+    {
+      "node_id": "V04_S13_C1_C3",
+      "type": "dialogue",
+      "text": "「这么说，是有人借您的名头放了货。现在拿着残缺密电去报案，雷斯垂德是先抓偷印模的人，还是先封您这间诊所？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N018"
+    },
+    {
+      "node_id": "V04_S13_N018",
+      "type": "narration",
+      "text": "煤油灯芯噼啪炸了个灯花。窗外涨潮，河水拍岸声隔着厚木窗棂隐隐透进后间。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S13_N019"
+    },
+    {
+      "node_id": "V04_S13_N019",
+      "type": "action",
+      "text": "琼冷着脸抽过桌沿那张折叠药笺，取来滴管与瓷碟，抖落折角里的淡灰粉末，滴了两滴试剂。碟底很快浮起一圈发暗的琥珀色纹。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N020"
+    },
+    {
+      "node_id": "V04_S13_N020",
+      "type": "dialogue",
+      "text": "「琥珀环。确实是野战医院那路慢毒——难怪外行只当窒息。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N021"
+    },
+    {
+      "node_id": "V04_S13_N021",
+      "type": "dialogue",
+      "text": "「行家就是行家，两滴试剂就断了案。这下医生总信我没拿假账糊弄您了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N022"
+    },
+    {
+      "node_id": "V04_S13_N022",
+      "type": "dialogue",
+      "text": "「我信，但我更不能签假附页。梅格，帕廷顿死的是活生生的人，家里有妻儿等着领养家钱。我改了时间线，跟帮凶有什么区别？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N023"
+    },
+    {
+      "node_id": "V04_S13_N023",
+      "type": "dialogue",
+      "text": "「医生这话说得体面，可体面救不了贝克街那位。明早真尸检进了苏格兰场，白厅只会压住丑闻。附页上压着的那条命照样讨不到公道，先被掀底的反倒是夏洛蒂和您这间诊所。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N024"
+    },
+    {
+      "node_id": "V04_S13_N024",
+      "type": "action",
+      "text": "我收起笑意，戴着黑羊皮手套的双手按住桌沿，皮面发出一声轻擦。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N025"
+    },
+    {
+      "node_id": "V04_S13_N025",
+      "type": "dialogue",
+      "text": "「明早头班邮车经过南岸之前，话我就撂在这儿。这批氯仿和奎宁的账真进了苏格兰场，夏洛蒂和您的诊所谁也别想摘干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N026"
+    },
+    {
+      "node_id": "V04_S13_N026",
+      "type": "dialogue",
+      "text": "琼的目光扫过桌上那张只写了‘帕廷顿查’的便条，指节叩了叩桌沿，声音低下去：「你年纪轻轻，算盘怎么打得这么冷。连退路都替别人算死了。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2"
+    },
+    {
+      "node_id": "V04_S13_C2_A1",
+      "type": "dialogue",
+      "text": "「改吧，医生。手稿记的是七日午夜多佛潮汐夜班发车前停检，附页时间就顺延半天，挂个氯仿意外渗漏。真记录锁进暗屉，等这阵风波过去再掀出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_A2"
+    },
+    {
+      "node_id": "V04_S13_C2_A2",
+      "type": "action",
+      "text": "琼把那张‘帕廷顿查’的便条压在左手底下，盯着空白栏站了许久，终于俯身落下钢笔，笔尖在纸面刮出涩响。签完，她掌心紧压着桌面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_C2_A3"
+    },
+    {
+      "node_id": "V04_S13_C2_A3",
+      "type": "dialogue",
+      "text": "「写好了。从今晚起，这双写过假死因的手，再也没法轻轻松松给连载收尾了。梅格，你记着，这是为了夏洛蒂。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_A4"
+    },
+    {
+      "node_id": "V04_S13_C2_A4",
+      "type": "dialogue",
+      "text": "「我记着，医生。今晚先压在抽屉里，总比明早把贝克街拖下水强。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N027"
+    },
+    {
+      "node_id": "V04_S13_C2_B1",
+      "type": "dialogue",
+      "text": "「瞧您那副快把笔杆捏断的模样，各退半步吧。真尸检签完名，火漆封进底下的锌铁药匣。明早递给苏格兰场的，只写那两批氯仿和奎宁账目失窃。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_B2"
+    },
+    {
+      "node_id": "V04_S13_C2_B2",
+      "type": "action",
+      "text": "琼摸出暗红火漆与铜印，利落地封好真记录，锁进角落的锌铁药匣。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_C2_B3"
+    },
+    {
+      "node_id": "V04_S13_C2_B3",
+      "type": "dialogue",
+      "text": "「这样只能拖三天。三天之后，不管帕廷顿和多佛查出什么结果，我都亲手拆匣送到雷斯垂德桌上。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_B4"
+    },
+    {
+      "node_id": "V04_S13_C2_B4",
+      "type": "dialogue",
+      "text": "「三天够办不少事了，医生。钥匙您贴身收好，免得回头说我占便宜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N027"
+    },
+    {
+      "node_id": "V04_S13_C2_C1",
+      "type": "dialogue",
+      "text": "「别这么瞪我。我一字不替您写，免得往后怨我逼您作伪。笔在您手里，护夏洛蒂还是守医规，您亲手落笔，落完别后悔就行。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_C2"
+    },
+    {
+      "node_id": "V04_S13_C2_C2",
+      "type": "dialogue",
+      "text": "「你倒是撇得干净。把刀塞到别人手里，还偏偏要人亲口认这笔账。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_C2_C3"
+    },
+    {
+      "node_id": "V04_S13_C2_C3",
+      "type": "action",
+      "text": "她没再看我，在蓝封附页右下角签下潦草缩写；另一张真数副纸，她折好塞进胸前口袋。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_C2_C4"
+    },
+    {
+      "node_id": "V04_S13_C2_C4",
+      "type": "dialogue",
+      "text": "「够了，别再劝。我签的是我自己认下的账，跟你无关。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N027"
+    },
+    {
+      "node_id": "V04_S13_N027",
+      "type": "narration",
+      "text": "挂钟敲过十一点零五分。灯火跳了两下，把蓝封账册拉出斜影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S13_N028"
+    },
+    {
+      "node_id": "V04_S13_N028",
+      "type": "dialogue",
+      "text": "「那叠断档密电，你顺手抄了哪一段走？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N029"
+    },
+    {
+      "node_id": "V04_S13_N029",
+      "type": "dialogue",
+      "text": "「只记了多佛站长签收的那组电报尾号。明早头班邮车经过南岸之前，我替您摸清那空出来的十二小时里，是谁把车皮调去了货运北侧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N030"
+    },
+    {
+      "node_id": "V04_S13_N030",
+      "type": "dialogue",
+      "text": "「梅格，记住你今晚的话。下回再碰诊所的药单，提前给我留个信。茶凉了，你走吧，别在门口逗留。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N031"
+    },
+    {
+      "node_id": "V04_S13_N031",
+      "type": "action",
+      "text": "她低头用帕子擦拭拇指上的蓝墨。我没再多嘴逗她，把深灰旧羊毛圆帽重新扣回头顶，仔细压严盘紧的暗赤铜色发髻，又扯紧黑色羊皮长手套。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S13_N032"
+    },
+    {
+      "node_id": "V04_S13_N032",
+      "type": "dialogue",
+      "text": "「晚安，华生医生。尾号的着落会按时塞进诊所信箱。您早点歇着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S13_N033"
+    },
+    {
+      "node_id": "V04_S13_N033",
+      "type": "thought",
+      "text": "（门栓一松，湿冷河雾扑进来。多佛电报站那头的空窗，只怕早有人先一步盯上了——赶在风声反扑前，得把那段尾号撬出来。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S13_N034"
+    },
+    {
+      "node_id": "V04_S13_N034",
+      "type": "narration",
+      "text": "十一点十分，我带严后门，听着里头铁栓轻轻扣死。按紧帽檐，怀揣那角电报抄纸，快步走进南岸雨夜。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S13_C1",
+      "prompt": "煤油灯芯轻响一声，琼盯着我手边的折叠药笺。第一轮交锋，我怎么亮出底牌：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S13_C1_A",
+          "text": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_reveal_alkaloid_ratio",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_A1",
+          "label": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。",
+          "source_text": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。"
+        },
+        {
+          "choice_id": "V04_S13_C1_B",
+          "text": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_leverage_strand_draft",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_B1",
+          "label": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。",
+          "source_text": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。"
+        },
+        {
+          "choice_id": "V04_S13_C1_C",
+          "text": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_probe_dover_telegram",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_C1",
+          "label": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。",
+          "source_text": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。"
+        }
+      ],
+      "choice_group": "V04_S13_C1"
+    },
+    {
+      "node_id": "V04_S13_C2",
+      "prompt": "琼的手掌悬在蓝封附页与空白信封之间。最后一笔账，我怎么钉死：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S13_C2_A",
+          "text": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_conceal_paddington_count",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_A1",
+          "label": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。",
+          "source_text": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。"
+        },
+        {
+          "choice_id": "V04_S13_C2_B",
+          "text": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_split_autopsy_archive",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_B1",
+          "label": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。",
+          "source_text": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。"
+        },
+        {
+          "choice_id": "V04_S13_C2_C",
+          "text": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_force_joan_own_signature",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_C1",
+          "label": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。",
+          "source_text": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。"
+        }
+      ],
+      "choice_group": "V04_S13_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S13_N001",
+      "type": "narration",
+      "next_node_id": "V04_S13_N002",
+      "text": "一八八二年四月九日，夜里十点一刻。南岸夜诊所前堂早已熄灯，后间只剩铜罩煤油灯透出一点微光，满屋石炭酸味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S13_N002",
+      "type": "action",
+      "next_node_id": "V04_S13_N003",
+      "text": "我闪进后门，反手拨落铁门栓，确认扣死了才转身。摘下深灰旧羊毛圆帽挟在臂弯里，脑后盘紧的暗赤铜色发髻只松出一缕碎发。两只黑色羊皮长手套贴紧腕骨，把右腕内侧那道酸蚀旧疤遮在袖边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N003",
+      "type": "action",
+      "next_node_id": "V04_S13_N004",
+      "text": "琼·华生没戴帽，白衬衫挽袖到手肘。配药台上摊着三册蓝封药单、一叠断角的电报副联，还有一本包牛皮纸的旧稿簿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N005",
+      "text": "「门栓推严实了？教区钟楼刚敲过十点一刻，提灯巡警也才转过街角。前门灯早就熄了，我可不想半夜再开门添麻烦。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N006",
+      "text": "「推严实了，医生。门缝里钻进来的河雾都挡在外头。这么晚还挽袖子清点三本药账，南岸夜诊忙到要熬夜对册子？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N007",
+      "text": "「坐下，别往配药台边蹭。进屋这么闷还戴着黑皮手套，潮天捂久了伤处容易发炎——还是不想让我瞧见腕子？药柜第二格有镇痛膏，临走拿一支。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N008",
+      "text": "「劳医生挂心。我们东区跑街的手早就磨粗了，戴着还挡风。倒是您桌上摊得齐整，还当是在查谁的私账。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N008",
+      "type": "thought",
+      "next_node_id": "V04_S13_N009",
+      "text": "（她眼神直直扫过我的右手腕，军医挑破绽的毛病一点没改。还好刚才落栓用的是左手，没露出避力的角度。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S13_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N010",
+      "text": "「少跟我绕弯子，梅格。上回深夜对完表，我心里就一直不踏实。今晚把诊所三批蓝封药单全翻了出来，氯仿和奎宁的出库数根本对不上。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N010",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N011",
+      "text": "「南岸的氯仿还能半夜自己长腿跑了不成？那倒是件新鲜事。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N011",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N012",
+      "text": "「两批挂在帕廷顿货运线名下，一批记成多佛港船医急调，账面多出整整三箱。最古怪的，是验尸房周五混进调拨底册里的这张假尸检附页。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N012",
+      "type": "action",
+      "next_node_id": "V04_S13_N013",
+      "text": "她把发黄附页推到灯影底下，指尖压住涂改过的钟点。旁边摊着几张断续的电报副联，和一张折成小块的旧便条。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N013",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N014",
+      "text": "「附页上记着死者六日夜里死亡，死因填着意外吸入煤气。可我备着连载的手稿里记得清楚——从急诊船工嘴里核过，七日午夜多佛潮汐夜班发车前才停检换班。这几张电报副联偏偏也断了十二小时。梅格，你今晚上门，不会只为替我落门栓吧？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N015",
+      "text": "「医生这双眼睛真是毒。既然蓝封账摊开了，我也不兜圈子。」我从袖袋摸出折成方角的小药笺搁在桌沿，「折角里包了点药行流出来的灰粉样品，旁边记着配比。至于夏洛蒂那边的近况，您想先看哪一样？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N016",
+      "text": "「先说夏洛蒂。她留了张只写着‘帕廷顿查’四个字的便条，到现在也没回贝克街。她人到底怎么样？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N016",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N017",
+      "text": "「人还全乎，就是脸白得快赶上您这件白衬衫了。昨天傍晚我顺路去河边踩点，隔着雾看见她盯着货船记号，外套纽扣都系错了一颗，眼圈底下青黑一片。东区报童也学舌，说她熬了两宿没挪窝。再不理顺这本账，那位大侦探怕是要自己往枪口上撞。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N017",
+      "type": "thought",
+      "next_node_id": "V04_S13_C1",
+      "text": "（琼捏笔的手停住了。她嘴上嫌我麻烦，一提夏洛蒂，那层军医的硬壳立刻就松了缝。该先推药笺，还是先拿贝克街敲她一下？）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S13_C1",
+      "type": "choice",
+      "prompt": "煤油灯芯轻响一声，琼盯着我手边的折叠药笺。第一轮交锋，我怎么亮出底牌：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S13_C1_A",
+          "text": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_reveal_alkaloid_ratio",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_A1",
+          "label": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。",
+          "source_text": "摊开药笺配比：点破帕廷顿那起可疑中毒死亡与奎宁异常账目有关。"
+        },
+        {
+          "choice_id": "V04_S13_C1_B",
+          "text": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_leverage_strand_draft",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_B1",
+          "label": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。",
+          "source_text": "拿《斯特兰德》手稿施压：点破真账进苏格兰场后，夏洛蒂会被卷进审讯。"
+        },
+        {
+          "choice_id": "V04_S13_C1_C",
+          "text": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c1_probe_dover_telegram",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C1_C1",
+          "label": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。",
+          "source_text": "反敲多佛断档密电：绕开配比，追问蓝封药单是谁盖的放行戳。"
+        }
+      ],
+      "choice_group": "V04_S13_C1"
+    },
+    {
+      "node_id": "V04_S13_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C1_A2",
+      "text": "「死因跟煤气沾不上边。药笺折角里的灰粉是东区药行流出来的底料——奎宁里掺了缓释苦碱，发作慢，天亮看着像窒息。帕廷顿北侧那起可疑死亡，就是拿这批异常出库的药压进假附页里的。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_A2",
+      "type": "action",
+      "next_node_id": "V04_S13_C1_A3",
+      "text": "琼抽过小笺扫了两眼，脸色沉下去，手里沾着蓝墨水的钢笔慢慢搁回瓶沿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N018",
+      "text": "「掺了苦碱的奎宁。难怪那起案子的传闻里，尸检指尖青紫退得那么慢。你在东区早就见过这种路数，一直瞒到现在？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C1_B2",
+      "text": "「医生别急着板脸。连载稿确实体面，可真账和手稿上的时间差一块儿递进苏格兰场，白厅头一个传唤的，就是刚在帕廷顿熬了两宿的夏洛蒂。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C1_B3",
+      "text": "「你在威胁我，梅格。手稿是我自己的笔记，苏格兰场无权拿杂志连载去传唤一个顾问。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N018",
+      "text": "「明面上当然不传唤小说。可上头只要问一句停检换班的钟点从哪儿弄来的，再顺手查查谁半夜翻北侧货箱，她那副身子骨撑得住几轮？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C1_C2",
+      "text": "「配比纸我搁这儿了，折角里还有灰粉，您随时能验。倒是这叠断档密电少了整十二小时。南岸的蓝封药单没盖红戳，怎么就发往帕廷顿和多佛了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C1_C3",
+      "text": "「放行戳是前任代班留下的旧印模，上周就被理事会封箱了。今晚查到电报断档，我才知道有人偷盖了两批货。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N018",
+      "text": "「这么说，是有人借您的名头放了货。现在拿着残缺密电去报案，雷斯垂德是先抓偷印模的人，还是先封您这间诊所？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N018",
+      "type": "narration",
+      "next_node_id": "V04_S13_N019",
+      "text": "煤油灯芯噼啪炸了个灯花。窗外涨潮，河水拍岸声隔着厚木窗棂隐隐透进后间。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S13_N019",
+      "type": "action",
+      "next_node_id": "V04_S13_N020",
+      "text": "琼冷着脸抽过桌沿那张折叠药笺，取来滴管与瓷碟，抖落折角里的淡灰粉末，滴了两滴试剂。碟底很快浮起一圈发暗的琥珀色纹。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N020",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N021",
+      "text": "「琥珀环。确实是野战医院那路慢毒——难怪外行只当窒息。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N022",
+      "text": "「行家就是行家，两滴试剂就断了案。这下医生总信我没拿假账糊弄您了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N022",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N023",
+      "text": "「我信，但我更不能签假附页。梅格，帕廷顿死的是活生生的人，家里有妻儿等着领养家钱。我改了时间线，跟帮凶有什么区别？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N024",
+      "text": "「医生这话说得体面，可体面救不了贝克街那位。明早真尸检进了苏格兰场，白厅只会压住丑闻。附页上压着的那条命照样讨不到公道，先被掀底的反倒是夏洛蒂和您这间诊所。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N024",
+      "type": "action",
+      "next_node_id": "V04_S13_N025",
+      "text": "我收起笑意，戴着黑羊皮手套的双手按住桌沿，皮面发出一声轻擦。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N025",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N026",
+      "text": "「明早头班邮车经过南岸之前，话我就撂在这儿。这批氯仿和奎宁的账真进了苏格兰场，夏洛蒂和您的诊所谁也别想摘干净。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N026",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2",
+      "text": "琼的目光扫过桌上那张只写了‘帕廷顿查’的便条，指节叩了叩桌沿，声音低下去：「你年纪轻轻，算盘怎么打得这么冷。连退路都替别人算死了。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2",
+      "type": "choice",
+      "prompt": "琼的手掌悬在蓝封附页与空白信封之间。最后一笔账，我怎么钉死：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S13_C2_A",
+          "text": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_conceal_paddington_count",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_A1",
+          "label": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。",
+          "source_text": "逼她隐瞒真因：按手稿补齐假附页，真实记录压进诊所暗屉。"
+        },
+        {
+          "choice_id": "V04_S13_C2_B",
+          "text": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_split_autopsy_archive",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_B1",
+          "label": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。",
+          "source_text": "拆封留存折中：真尸检锁进南岸铁匣，明早只向苏格兰场递氯仿异常单。"
+        },
+        {
+          "choice_id": "V04_S13_C2_C",
+          "text": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s13_c2_force_joan_own_signature",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S13_C2_C1",
+          "label": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。",
+          "source_text": "原样摔回抉择：不替她落一字，逼她自己签下保护夏洛蒂的代价。"
+        }
+      ],
+      "choice_group": "V04_S13_C2"
+    },
+    {
+      "node_id": "V04_S13_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_A2",
+      "text": "「改吧，医生。手稿记的是七日午夜多佛潮汐夜班发车前停检，附页时间就顺延半天，挂个氯仿意外渗漏。真记录锁进暗屉，等这阵风波过去再掀出来。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_A2",
+      "type": "action",
+      "next_node_id": "V04_S13_C2_A3",
+      "text": "琼把那张‘帕廷顿查’的便条压在左手底下，盯着空白栏站了许久，终于俯身落下钢笔，笔尖在纸面刮出涩响。签完，她掌心紧压着桌面。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_A4",
+      "text": "「写好了。从今晚起，这双写过假死因的手，再也没法轻轻松松给连载收尾了。梅格，你记着，这是为了夏洛蒂。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N027",
+      "text": "「我记着，医生。今晚先压在抽屉里，总比明早把贝克街拖下水强。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_B2",
+      "text": "「瞧您那副快把笔杆捏断的模样，各退半步吧。真尸检签完名，火漆封进底下的锌铁药匣。明早递给苏格兰场的，只写那两批氯仿和奎宁账目失窃。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_B2",
+      "type": "action",
+      "next_node_id": "V04_S13_C2_B3",
+      "text": "琼摸出暗红火漆与铜印，利落地封好真记录，锁进角落的锌铁药匣。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_B4",
+      "text": "「这样只能拖三天。三天之后，不管帕廷顿和多佛查出什么结果，我都亲手拆匣送到雷斯垂德桌上。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N027",
+      "text": "「三天够办不少事了，医生。钥匙您贴身收好，免得回头说我占便宜。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_C2",
+      "text": "「别这么瞪我。我一字不替您写，免得往后怨我逼您作伪。笔在您手里，护夏洛蒂还是守医规，您亲手落笔，落完别后悔就行。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_C2_C3",
+      "text": "「你倒是撇得干净。把刀塞到别人手里，还偏偏要人亲口认这笔账。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_C2_C3",
+      "type": "action",
+      "next_node_id": "V04_S13_C2_C4",
+      "text": "她没再看我，在蓝封附页右下角签下潦草缩写；另一张真数副纸，她折好塞进胸前口袋。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N027",
+      "text": "「够了，别再劝。我签的是我自己认下的账，跟你无关。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N027",
+      "type": "narration",
+      "next_node_id": "V04_S13_N028",
+      "text": "挂钟敲过十一点零五分。灯火跳了两下，把蓝封账册拉出斜影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S13_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N029",
+      "text": "「那叠断档密电，你顺手抄了哪一段走？」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N029",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N030",
+      "text": "「只记了多佛站长签收的那组电报尾号。明早头班邮车经过南岸之前，我替您摸清那空出来的十二小时里，是谁把车皮调去了货运北侧。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N031",
+      "text": "「梅格，记住你今晚的话。下回再碰诊所的药单，提前给我留个信。茶凉了，你走吧，别在门口逗留。」",
+      "speaker_label": "琼·H·华生",
+      "speaker_id": "char_joan",
+      "speaker_name": "琼·H·华生",
+      "speaker": "char_joan",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N031",
+      "type": "action",
+      "next_node_id": "V04_S13_N032",
+      "text": "她低头用帕子擦拭拇指上的蓝墨。我没再多嘴逗她，把深灰旧羊毛圆帽重新扣回头顶，仔细压严盘紧的暗赤铜色发髻，又扯紧黑色羊皮长手套。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S13_N032",
+      "type": "dialogue",
+      "next_node_id": "V04_S13_N033",
+      "text": "「晚安，华生医生。尾号的着落会按时塞进诊所信箱。您早点歇着。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S13_N033",
+      "type": "thought",
+      "next_node_id": "V04_S13_N034",
+      "text": "（门栓一松，湿冷河雾扑进来。多佛电报站那头的空窗，只怕早有人先一步盯上了——赶在风声反扑前，得把那段尾号撬出来。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S13_N034",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十一点十分，我带严后门，听着里头铁栓轻轻扣死。按紧帽檐，怀揣那角电报抄纸，快步走进南岸雨夜。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

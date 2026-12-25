@@ -1,0 +1,1566 @@
+{
+  "scene_id": "V04_S19",
+  "title": "蓝铅封与空药屉：白教堂药房的断货暗盘",
+  "volume_id": "V04",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person",
+  "entry_node_id": "V04_S19_N001",
+  "next_scene_id": null,
+  "ending_anchor": "V04_S19_N033：1882年4月16日22:05，万斯退走后，梅格确认白教堂药房后巷铁门栓落死，按紧黑羊皮手套并摩挲左手粗黑缝线，锁定四天后（4月20日）梅费尔温室或瑞士车厢线异动的行动钩子。",
+  "location_id": "loc_whitechapel_apothecary_backroom",
+  "meta": {
+    "time": "1882-04-16 21:10-22:05",
+    "location": "白教堂老哈罗德药房后院配药室（室内）",
+    "location_id": "loc_whitechapel_apothecary_backroom",
+    "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1",
+    "cast": [
+      "char_mc",
+      "char_npc_harold",
+      "char_npc_vance"
+    ],
+    "bgm_id": "bgm_whitechapel_apothecary_night",
+    "hat_state_log": {
+      "char_mc": "入室落栓后仍戴深灰旧羊毛圆帽压严暗赤铜长发，仅略微压低或抬高帽檐防备万斯；黑羊皮长手套严遮右腕旧疤，左手套指缝留新缝粗黑线",
+      "char_npc_harold": "油渍鸭舌帽全程不摘，紧张时干咳敲黄铜天平、拧低风灯芯、抱紧旧账本",
+      "char_npc_vance": "深灰小礼帽，领口别磨徽旧铜针，动作克制精准，习惯对齐账册边角"
+    },
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V04_S19_01",
+      "glossary_id": "GL_V04_BLACK_KIDSKIN_THREAD",
+      "term": "黑羊皮断线",
+      "category": "核心证物",
+      "unlock_node_id": "V04_S19_N017",
+      "short_def": "四月十一日凌晨梅格潜入帕廷顿西侧货棚时，左手黑羊皮手套在巴塞尔铁箱扣上勾断的半截黑线，经莫兰上校派人封袋送回梅费尔，被万斯带到白教堂作为试探筹码。",
+      "protagonist_note": "一只破手套能扯出一整条帕廷顿到白教堂的线，下回缝线可得换结实点的。"
+    },
+    {
+      "tooltip_id": "TT_V04_S19_02",
+      "glossary_id": "GL_V04_EMPTY_MEDICINE_DRAWER",
+      "term": "空药屉与多佛暗账",
+      "category": "情报暗线",
+      "unlock_node_id": "V04_S19_N007",
+      "short_def": "白教堂老哈罗德药房柜台底层的空木屉，表面存放干薄荷，暗地残留海盐与潮墨味，夹藏多佛港断档货运暗账。",
+      "protagonist_note": "老头子藏东西的手艺还不如他敲天平利索，差一点就叫万斯一锅端了。"
+    },
+    {
+      "tooltip_id": "TT_V04_S19_03",
+      "glossary_id": "GL_V04_APRIL_20_SWISS_WINDOW",
+      "term": "四月二十日瑞士窗口",
+      "category": "时限钩子",
+      "unlock_node_id": "V04_S19_N027",
+      "short_def": "万斯临行前点出的结账期限：梅费尔温室与内账房须在下周四（四月二十日）前清点旧数，直指朱迪丝筹备离城前往瑞士的节点。",
+      "protagonist_note": "只剩四天了，不管梅费尔温室还是瑞士车厢，总得抢在她关门前摸清底细。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V04_S19_N001",
+      "type": "narration",
+      "text": "一八八二年四月十六日，星期日，夜里九点十分。白教堂老哈罗德药房早已落了前门木板，后院配药室里只有一盏拧低芯子的黄铜风灯，把满架琥珀色药管照出浑黄的影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S19_N002"
+    },
+    {
+      "node_id": "V04_S19_N002",
+      "type": "action",
+      "text": "我侧身挤进后巷木门，反手拨落铁栓，指腹确认扣严了才松开手。深灰旧羊毛圆帽依旧压低到眉骨，把暗赤铜长发牢牢收在领口里；黑羊皮长手套贴紧腕骨，藏着右腕那道酸蚀旧疤，左手指缝新缝的那道粗黑线蹭过木门框，涩得发痒。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N003"
+    },
+    {
+      "node_id": "V04_S19_N003",
+      "type": "action",
+      "text": "老哈罗德扣着那顶油渍发亮的鸭舌帽，缩在铸铁炉边干咳两声，枯瘦的指节敲响柜台上的黄铜天平，怀里还抱紧那本翘了角的旧账本。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N004"
+    },
+    {
+      "node_id": "V04_S19_N004",
+      "type": "dialogue",
+      "text": "「咳、咳……梅格，你进门能不能把门板带轻点？后巷巡警的耳朵尖得很，我这把老骨头可禁不起半夜被敲门查牌照。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N005"
+    },
+    {
+      "node_id": "V04_S19_N005",
+      "type": "dialogue",
+      "text": "「哎哟，哈罗德老头，您那盏风灯再往下拧两圈，屋里就快跟泰晤士河底一样黑了。省那两滴煤油能攒出您的棺材本呀？还是先把这月的奎宁断货账给我瞅瞅。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N006"
+    },
+    {
+      "node_id": "V04_S19_N006",
+      "type": "dialogue",
+      "text": "「什么断货账，我是正经配药房，卖的是治咳嗽的糖浆和擦冻疮的药膏！B-319号那批货前两天就让南岸扣着了，我上哪儿变给你去？」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N007"
+    },
+    {
+      "node_id": "V04_S19_N007",
+      "type": "dialogue",
+      "text": "「少在我跟前装糊涂，老抠门。柜台底下第三格那个空药屉，上礼拜还塞着两瓶干薄荷，今晚怎么股股都是海盐跟潮墨水的味儿？多佛港的暗账塞哪儿去了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N008"
+    },
+    {
+      "node_id": "V04_S19_N008",
+      "type": "action",
+      "text": "老哈罗德脸色一紧，赶紧把怀里的旧账本往胸口多抱了两寸，另一只手伸到风灯钮边，又想把火苗掐小一截。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N009"
+    },
+    {
+      "node_id": "V04_S19_N009",
+      "type": "dialogue",
+      "text": "「小点声！隔墙有耳的道理你还不懂？那格抽屉里头空着呢，我下午刚擦干净……不对，我根本没往里塞过船单！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N010"
+    },
+    {
+      "node_id": "V04_S19_N010",
+      "type": "thought",
+      "text": "（老头子一撒谎就敲天平，这回连语序都乱了。多佛港那几张断档货单肯定还压在空药屉的夹板底下，没来得及转移。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S19_N011"
+    },
+    {
+      "node_id": "V04_S19_N011",
+      "type": "narration",
+      "text": "话音未落，后巷木门外响起三声叩门。力道匀称，间隔规整，听不出一点东区酒鬼的散漫。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S19_N012"
+    },
+    {
+      "node_id": "V04_S19_N012",
+      "type": "dialogue",
+      "text": "「别发抖呀老头，天平都要叫你晃散架了。把你那本破账本抱紧了，嘴缝严实，我来拉门栓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N013"
+    },
+    {
+      "node_id": "V04_S19_N013",
+      "type": "action",
+      "text": "我顺手将羊毛圆帽的帽檐再压低一格，拉开铁栓。门缝里先钻进一股冷湿的雾气，紧接着跨进一只擦得干净的黑色短靴。伊芙琳·万斯戴着深灰小礼帽，领口别着那枚磨平徽记的旧铜针，站在昏黄灯影边沿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N014"
+    },
+    {
+      "node_id": "V04_S19_N014",
+      "type": "dialogue",
+      "text": "「哈罗德先生，凯恩小姐。梅费尔内账房抽检北仓蓝铅封退货。把上月的进出簿摊上台面，若有缺页，今晚一并报清。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N015"
+    },
+    {
+      "node_id": "V04_S19_N015",
+      "type": "dialogue",
+      "text": "「哎呀，万斯小姐怎么大晚上亲自往白教堂的泥巷子里钻？沾湿了靴底多心疼。我们这儿只卖苦药水，哪有值得您跑一趟的蓝铅封？您要歇脚，我叫老哈罗德给您倒杯热水。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N016"
+    },
+    {
+      "node_id": "V04_S19_N016",
+      "type": "action",
+      "text": "万斯没有接我的玩笑。她走近柜台，伸出两指轻轻推齐了角落里一册旧药单的边角，又从呢子口袋里拈出一截半指长的黑羊皮断线，端端正正摆在黄铜天平底座旁边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N017"
+    },
+    {
+      "node_id": "V04_S19_N017",
+      "type": "dialogue",
+      "text": "「退货账稍后再核。四月十一日凌晨，帕廷顿发往巴塞尔的铁箱扣上勾着这半截黑线，是莫兰上校派人连夜送回梅费尔的。抬起你的左手，这蜡光你认得吗？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N018"
+    },
+    {
+      "node_id": "V04_S19_N018",
+      "type": "thought",
+      "text": "（糟糕，莫兰上校那天早上没把线头扫干净，竟真叫她一路摸到了白教堂！左手套指缝里那道粗黑缝线还在袖边压着，绝不能先露怯。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S19_C1"
+    },
+    {
+      "node_id": "V04_S19_C1_A1",
+      "type": "dialogue",
+      "text": "「哟，万斯小姐连这种黑线头都宝贝似的收着？您瞧我左手这只，指缝刚补过一道粗线，前几天在旧货摊三便士淘的次品，走两步就崩线。全伦敦戴黑羊皮手套跑腿的姑娘少说几十个，这半截断线怎么就能算我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_A2"
+    },
+    {
+      "node_id": "V04_S19_C1_A2",
+      "type": "action",
+      "text": "万斯垂眼扫过我刻意抬起的左手指缝，没有伸手碰，只是把小礼帽下的下巴抬高了些许。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_C1_A3"
+    },
+    {
+      "node_id": "V04_S19_C1_A3",
+      "type": "dialogue",
+      "text": "「三便士淘的旧货，用得着藏得这么严实？梅格，这截线头浸过煤烟和机油，跟你袖口一个味儿。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_A4"
+    },
+    {
+      "node_id": "V04_S19_C1_A4",
+      "type": "dialogue",
+      "text": "「白教堂哪条巷子不飘煤烟呀？您要是嫌味道冲，我回头借老哈罗德一勺熏衣草水泼在门框上呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N019"
+    },
+    {
+      "node_id": "V04_S19_C1_B1",
+      "type": "dialogue",
+      "text": "「帕廷顿西侧货棚凌晨四点黑得伸手不见五指，押车的、搬货的、查票的，哪个手里没副旧皮手套？您拿着半截黑线跑白教堂来问罪，倒不如先查查南岸扣下的B-319号，那批奎宁怎么还没送回架子上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_B2"
+    },
+    {
+      "node_id": "V04_S19_C1_B2",
+      "type": "dialogue",
+      "text": "「搬运工戴粗帆布，不戴上蜡细羊皮。你提B-319号，是替药房喊冤，还是知道这批货改过批号？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_B3"
+    },
+    {
+      "node_id": "V04_S19_C1_B3",
+      "type": "dialogue",
+      "text": "「我哪懂什么改批号，我只听老哈罗德天天念叨缺货、连几个便士都赚不到。您说是吧，老哈罗德？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_B4"
+    },
+    {
+      "node_id": "V04_S19_C1_B4",
+      "type": "dialogue",
+      "text": "「啊？是、是！咳……B-319号还没进门，我这儿真是空架子。」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N019"
+    },
+    {
+      "node_id": "V04_S19_C1_C1",
+      "type": "dialogue",
+      "text": "「线头我可不认得，万斯小姐。不过您既然说抽检北仓蓝铅封退货，那我倒想请教：B-07箱口压的软铅封刮了斜痕，究竟是不是梅费尔老钳子的齿口？要是封铅自己漏了号，可别叫底下跑腿的替人担责。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_C2"
+    },
+    {
+      "node_id": "V04_S19_C1_C2",
+      "type": "action",
+      "text": "万斯指尖搭在账册边缘的手停顿了一拍。灯影底下，她领口那枚旧铜针闪过一点冷暗的光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_C1_C3"
+    },
+    {
+      "node_id": "V04_S19_C1_C3",
+      "type": "dialogue",
+      "text": "「老钳子的齿口只有内账房经手人清楚。你没进过北仓，倒记得很准。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C1_C4"
+    },
+    {
+      "node_id": "V04_S19_C1_C4",
+      "type": "dialogue",
+      "text": "「茶馆里耳朵长的人多着呢，您要觉得我多嘴，只管拿账本说话呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N019"
+    },
+    {
+      "node_id": "V04_S19_N019",
+      "type": "narration",
+      "text": "墙上的老挂钟闷响了九点三十五分。铸铁炉里的残炭噼啪爆开一颗火星，屋里的石炭酸气味压得发闷。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S19_N020"
+    },
+    {
+      "node_id": "V04_S19_N020",
+      "type": "action",
+      "text": "万斯没有继续逼问那半截黑线，视线越过黄铜天平，径直落向柜台最底下那个半掩的空药屉。木缝边缘还粘着一星发暗的湿泥。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N021"
+    },
+    {
+      "node_id": "V04_S19_N021",
+      "type": "dialogue",
+      "text": "「线头暂且记下。哈罗德先生，既然架子空着，请拉开底下那格药屉。风灯再暗，也盖不住海盐和潮墨味。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N022"
+    },
+    {
+      "node_id": "V04_S19_N022",
+      "type": "action",
+      "text": "老哈罗德慌了神，抱紧旧账本往后一退，膝盖重重磕在柜台底层半掩的空药屉拉手上。木屉被磕出一道缝，他肘弯又撞响黄铜天平托盘，一页折得皱巴巴的灰纸从账本夹层滑出来，飘到台面边，纸角露出「多佛」两个潦草钢笔字。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N023"
+    },
+    {
+      "node_id": "V04_S19_N023",
+      "type": "dialogue",
+      "text": "「哎呀！那是、那是去年进的鱼肝油旧单子，风大吹散了……咳咳！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N024"
+    },
+    {
+      "node_id": "V04_S19_N024",
+      "type": "thought",
+      "text": "（要命，老东西手脚一抖险些把底牌全抖出去！万斯的手已经朝那页纸压过去了，再不抢先反咬她一口、把她注意力掀开，今晚这间破药房和我都得叫人端了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S19_C2"
+    },
+    {
+      "node_id": "V04_S19_C2_A1",
+      "type": "action",
+      "text": "我抢先半步按住那张皱灰纸，顺手滑回老哈罗德袖边，笑着迎上万斯的目光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_C2_A2"
+    },
+    {
+      "node_id": "V04_S19_C2_A2",
+      "type": "dialogue",
+      "text": "「鱼肝油旧账有什么好看的，万斯小姐？您真要查亏空，先替内账房核核帕廷顿B-07那批铅封吧，软铅齿口刮得那么浅，G-419的货号都快对不上。您这么急着连夜平账，梅费尔那头是赶着封库房了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_A3"
+    },
+    {
+      "node_id": "V04_S19_C2_A3",
+      "type": "dialogue",
+      "text": "「少打听小姐的日程。铅封刮痕是南岸搬运的事，轮不到你拿来替药房挡箭。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_A4"
+    },
+    {
+      "node_id": "V04_S19_C2_A4",
+      "type": "dialogue",
+      "text": "「我哪敢挡箭，只是好心提醒您，封铅和货号都对不上，再逼急了老哈罗德，回头把缺页簿子直接交给巡警，谁也落不着好。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N025"
+    },
+    {
+      "node_id": "V04_S19_C2_B1",
+      "type": "action",
+      "text": "我装作替老哈罗德扶正天平，腕子一斜就把那角灰纸扫回账本底下，嘴角扬起一点狡黠的笑。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_C2_B2"
+    },
+    {
+      "node_id": "V04_S19_C2_B2",
+      "type": "dialogue",
+      "text": "「多佛的旧单子算什么稀罕物？万斯小姐，帕廷顿西侧货棚那几只发往巴塞尔的铁箱，B-07调包的事内账房真查清了？您这么急着闯进白教堂，是梅费尔赶着往瑞士发下一趟车皮了吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_B3"
+    },
+    {
+      "node_id": "V04_S19_C2_B3",
+      "type": "dialogue",
+      "text": "「方才你说不认得西侧货棚的线头，这会儿又提巴塞尔铁箱和B-07，话前后打架，你心里有数吗？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_B4"
+    },
+    {
+      "node_id": "V04_S19_C2_B4",
+      "type": "dialogue",
+      "text": "「打架不打架的，您自己心里有数。要真赶着在瑞士车皮发车前清干净伦敦的尾巴，今晚可不该耗在这间药房里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N025"
+    },
+    {
+      "node_id": "V04_S19_C2_C1",
+      "type": "action",
+      "text": "我顺手将旧账本往老哈罗德怀里推了推，压住那张滑出来的灰纸，身子凑近柜台压低嗓音。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_C2_C2"
+    },
+    {
+      "node_id": "V04_S19_C2_C2",
+      "type": "dialogue",
+      "text": "「万斯小姐，您别光盯着空药屉。昨晚我听南岸报童议论，白厅和苏格兰场近两晚也在暗查药商批号。您今晚闹出动静，惊动了西区巡警，耽误了朱迪丝小姐近日离城，这笔账算谁的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_C3"
+    },
+    {
+      "node_id": "V04_S19_C2_C3",
+      "type": "dialogue",
+      "text": "「报童的风声也能信？不过你说对了一半，苏格兰场确实爱在雾天凑热闹。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_C2_C4"
+    },
+    {
+      "node_id": "V04_S19_C2_C4",
+      "type": "dialogue",
+      "text": "「可不是么。翻老哈罗德的旧药屉多费工夫，早些回梅费尔盯着小姐的行囊，才省得节外生枝。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N025"
+    },
+    {
+      "node_id": "V04_S19_N025",
+      "type": "narration",
+      "text": "灯芯轻爆出一星油花。巷口忽然传来两声短促的巡警铜哨，伴着靴底踩过湿石板的闷响，墙上老挂钟的铜摆正好走向十点。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V04_S19_N026"
+    },
+    {
+      "node_id": "V04_S19_N026",
+      "type": "action",
+      "text": "万斯听见哨声，眼神往后巷门缝略一沉。她没有再伸手去拽药屉，沉默两息后，拈起黄铜天平旁那半截黑羊皮断线收进呢子口袋，顺手把柜台边的旧药单对齐边角。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N027"
+    },
+    {
+      "node_id": "V04_S19_N027",
+      "type": "dialogue",
+      "text": "「哈罗德先生，下周四前理顺断货单，梅费尔温室和内账房要结清旧数。凯恩小姐，四月二十日一过，发往瑞士的车厢不会等人，你那副手套该补就补紧些。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N028"
+    },
+    {
+      "node_id": "V04_S19_N028",
+      "type": "dialogue",
+      "text": "「托万斯小姐的福，我这双手套耐穿得很。后巷雾滑，您慢走呀，回头替我向朱迪丝小姐问个好，顺带提醒一句，下回查北仓账记得先把老钳子的铅印对准了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N029"
+    },
+    {
+      "node_id": "V04_S19_N029",
+      "type": "action",
+      "text": "万斯只微一点头，转身拉开后巷木门，深灰小礼帽很快融进白教堂潮湿的黑雾里。脚步声走远，直到巷口听不见一点响动。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V04_S19_N030"
+    },
+    {
+      "node_id": "V04_S19_N030",
+      "type": "dialogue",
+      "text": "「咳、咳……梅格，我的腿都要软了！那女人真是梅费尔来的煞星，说话连大气都不喘一下！多佛那页暗账……你刚才差点没按住，要是叫她瞧见，明早白教堂这条巷子就得贴封条！」",
+      "speaker_label": "老哈罗德",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N031"
+    },
+    {
+      "node_id": "V04_S19_N031",
+      "type": "dialogue",
+      "text": "「行啦老抠门，天没塌呢。多佛的暗账明早换个干地方藏，别再塞空药屉，连潮味都盖不住。今晚吹灯歇着吧，四月二十日前，我还得去梅费尔摸清她那趟瑞士车皮。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V04_S19_N032"
+    },
+    {
+      "node_id": "V04_S19_N032",
+      "type": "thought",
+      "text": "（只剩四天。万斯临走自己漏出了梅费尔温室和四月二十日瑞士车厢的死线。她把那半截黑线收走了，下回照面，绝不会再客气地对齐账册边角。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V04_S19_N033"
+    },
+    {
+      "node_id": "V04_S19_N033",
+      "type": "narration",
+      "text": "十点零五分，我拨死后巷铁门栓，按紧黑羊皮手套遮严右腕旧疤，左手指腹摩挲过那道粗黑缝线，听着窗外沉沉夜雾。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": null,
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V04_S19_C1",
+      "prompt": "那半截黑羊皮断线静静搁在黄铜天平旁，万斯正等我接话。这一关我怎么顶回去：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S19_C1_A",
+          "text": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_blame_cheap_stitch",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_A1",
+          "label": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。",
+          "source_text": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。"
+        },
+        {
+          "choice_id": "V04_S19_C1_B",
+          "text": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_deflect_to_dockhands",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_B1",
+          "label": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。",
+          "source_text": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。"
+        },
+        {
+          "choice_id": "V04_S19_C1_C",
+          "text": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_challenge_north_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_C1",
+          "label": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。",
+          "source_text": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。"
+        }
+      ],
+      "choice_group": "V04_S19_C1"
+    },
+    {
+      "node_id": "V04_S19_C2",
+      "prompt": "那页沾着「多佛」字迹的断档账页就贴在柜台边，万斯的指尖离它只差一掌。我怎么反咬她并套出朱迪丝的窗口：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S19_C2_A",
+          "text": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_hit_north_weight_gap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_A1",
+          "label": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。",
+          "source_text": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。"
+        },
+        {
+          "choice_id": "V04_S19_C2_B",
+          "text": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_bite_paddington_oilcloth",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_B1",
+          "label": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。",
+          "source_text": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。"
+        },
+        {
+          "choice_id": "V04_S19_C2_C",
+          "text": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_drop_whitehall_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_C1",
+          "label": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。",
+          "source_text": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。"
+        }
+      ],
+      "choice_group": "V04_S19_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V04_S19_N001",
+      "type": "narration",
+      "next_node_id": "V04_S19_N002",
+      "text": "一八八二年四月十六日，星期日，夜里九点十分。白教堂老哈罗德药房早已落了前门木板，后院配药室里只有一盏拧低芯子的黄铜风灯，把满架琥珀色药管照出浑黄的影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S19_N002",
+      "type": "action",
+      "next_node_id": "V04_S19_N003",
+      "text": "我侧身挤进后巷木门，反手拨落铁栓，指腹确认扣严了才松开手。深灰旧羊毛圆帽依旧压低到眉骨，把暗赤铜长发牢牢收在领口里；黑羊皮长手套贴紧腕骨，藏着右腕那道酸蚀旧疤，左手指缝新缝的那道粗黑线蹭过木门框，涩得发痒。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N003",
+      "type": "action",
+      "next_node_id": "V04_S19_N004",
+      "text": "老哈罗德扣着那顶油渍发亮的鸭舌帽，缩在铸铁炉边干咳两声，枯瘦的指节敲响柜台上的黄铜天平，怀里还抱紧那本翘了角的旧账本。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N004",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N005",
+      "text": "「咳、咳……梅格，你进门能不能把门板带轻点？后巷巡警的耳朵尖得很，我这把老骨头可禁不起半夜被敲门查牌照。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N005",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N006",
+      "text": "「哎哟，哈罗德老头，您那盏风灯再往下拧两圈，屋里就快跟泰晤士河底一样黑了。省那两滴煤油能攒出您的棺材本呀？还是先把这月的奎宁断货账给我瞅瞅。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N006",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N007",
+      "text": "「什么断货账，我是正经配药房，卖的是治咳嗽的糖浆和擦冻疮的药膏！B-319号那批货前两天就让南岸扣着了，我上哪儿变给你去？」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N007",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N008",
+      "text": "「少在我跟前装糊涂，老抠门。柜台底下第三格那个空药屉，上礼拜还塞着两瓶干薄荷，今晚怎么股股都是海盐跟潮墨水的味儿？多佛港的暗账塞哪儿去了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N008",
+      "type": "action",
+      "next_node_id": "V04_S19_N009",
+      "text": "老哈罗德脸色一紧，赶紧把怀里的旧账本往胸口多抱了两寸，另一只手伸到风灯钮边，又想把火苗掐小一截。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N009",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N010",
+      "text": "「小点声！隔墙有耳的道理你还不懂？那格抽屉里头空着呢，我下午刚擦干净……不对，我根本没往里塞过船单！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N010",
+      "type": "thought",
+      "next_node_id": "V04_S19_N011",
+      "text": "（老头子一撒谎就敲天平，这回连语序都乱了。多佛港那几张断档货单肯定还压在空药屉的夹板底下，没来得及转移。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S19_N011",
+      "type": "narration",
+      "next_node_id": "V04_S19_N012",
+      "text": "话音未落，后巷木门外响起三声叩门。力道匀称，间隔规整，听不出一点东区酒鬼的散漫。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S19_N012",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N013",
+      "text": "「别发抖呀老头，天平都要叫你晃散架了。把你那本破账本抱紧了，嘴缝严实，我来拉门栓。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N013",
+      "type": "action",
+      "next_node_id": "V04_S19_N014",
+      "text": "我顺手将羊毛圆帽的帽檐再压低一格，拉开铁栓。门缝里先钻进一股冷湿的雾气，紧接着跨进一只擦得干净的黑色短靴。伊芙琳·万斯戴着深灰小礼帽，领口别着那枚磨平徽记的旧铜针，站在昏黄灯影边沿。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N014",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N015",
+      "text": "「哈罗德先生，凯恩小姐。梅费尔内账房抽检北仓蓝铅封退货。把上月的进出簿摊上台面，若有缺页，今晚一并报清。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N015",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N016",
+      "text": "「哎呀，万斯小姐怎么大晚上亲自往白教堂的泥巷子里钻？沾湿了靴底多心疼。我们这儿只卖苦药水，哪有值得您跑一趟的蓝铅封？您要歇脚，我叫老哈罗德给您倒杯热水。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N016",
+      "type": "action",
+      "next_node_id": "V04_S19_N017",
+      "text": "万斯没有接我的玩笑。她走近柜台，伸出两指轻轻推齐了角落里一册旧药单的边角，又从呢子口袋里拈出一截半指长的黑羊皮断线，端端正正摆在黄铜天平底座旁边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N017",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N018",
+      "text": "「退货账稍后再核。四月十一日凌晨，帕廷顿发往巴塞尔的铁箱扣上勾着这半截黑线，是莫兰上校派人连夜送回梅费尔的。抬起你的左手，这蜡光你认得吗？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N018",
+      "type": "thought",
+      "next_node_id": "V04_S19_C1",
+      "text": "（糟糕，莫兰上校那天早上没把线头扫干净，竟真叫她一路摸到了白教堂！左手套指缝里那道粗黑缝线还在袖边压着，绝不能先露怯。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S19_C1",
+      "type": "choice",
+      "prompt": "那半截黑羊皮断线静静搁在黄铜天平旁，万斯正等我接话。这一关我怎么顶回去：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S19_C1_A",
+          "text": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_blame_cheap_stitch",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_A1",
+          "label": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。",
+          "source_text": "摊开左手粗线装穷：自认手套在旧货摊淘的，顺嘴骂白教堂裁缝手艺烂。"
+        },
+        {
+          "choice_id": "V04_S19_C1_B",
+          "text": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_deflect_to_dockhands",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_B1",
+          "label": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。",
+          "source_text": "甩锅码头杂役与夜雾：咬定帕廷顿搬运工多有黑皮手套，扯开话题到B-319号。"
+        },
+        {
+          "choice_id": "V04_S19_C1_C",
+          "text": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c1_challenge_north_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C1_C1",
+          "label": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。",
+          "source_text": "反查北仓铅封漏号：绕开断线，追问退货单上的软铅封究竟漏了哪个编号。"
+        }
+      ],
+      "choice_group": "V04_S19_C1"
+    },
+    {
+      "node_id": "V04_S19_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_A2",
+      "text": "「哟，万斯小姐连这种黑线头都宝贝似的收着？您瞧我左手这只，指缝刚补过一道粗线，前几天在旧货摊三便士淘的次品，走两步就崩线。全伦敦戴黑羊皮手套跑腿的姑娘少说几十个，这半截断线怎么就能算我头上？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_A2",
+      "type": "action",
+      "next_node_id": "V04_S19_C1_A3",
+      "text": "万斯垂眼扫过我刻意抬起的左手指缝，没有伸手碰，只是把小礼帽下的下巴抬高了些许。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_A4",
+      "text": "「三便士淘的旧货，用得着藏得这么严实？梅格，这截线头浸过煤烟和机油，跟你袖口一个味儿。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N019",
+      "text": "「白教堂哪条巷子不飘煤烟呀？您要是嫌味道冲，我回头借老哈罗德一勺熏衣草水泼在门框上呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_B2",
+      "text": "「帕廷顿西侧货棚凌晨四点黑得伸手不见五指，押车的、搬货的、查票的，哪个手里没副旧皮手套？您拿着半截黑线跑白教堂来问罪，倒不如先查查南岸扣下的B-319号，那批奎宁怎么还没送回架子上。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_B3",
+      "text": "「搬运工戴粗帆布，不戴上蜡细羊皮。你提B-319号，是替药房喊冤，还是知道这批货改过批号？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_B4",
+      "text": "「我哪懂什么改批号，我只听老哈罗德天天念叨缺货、连几个便士都赚不到。您说是吧，老哈罗德？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N019",
+      "text": "「啊？是、是！咳……B-319号还没进门，我这儿真是空架子。」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_C2",
+      "text": "「线头我可不认得，万斯小姐。不过您既然说抽检北仓蓝铅封退货，那我倒想请教：B-07箱口压的软铅封刮了斜痕，究竟是不是梅费尔老钳子的齿口？要是封铅自己漏了号，可别叫底下跑腿的替人担责。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_C2",
+      "type": "action",
+      "next_node_id": "V04_S19_C1_C3",
+      "text": "万斯指尖搭在账册边缘的手停顿了一拍。灯影底下，她领口那枚旧铜针闪过一点冷暗的光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C1_C4",
+      "text": "「老钳子的齿口只有内账房经手人清楚。你没进过北仓，倒记得很准。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C1_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N019",
+      "text": "「茶馆里耳朵长的人多着呢，您要觉得我多嘴，只管拿账本说话呗。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N019",
+      "type": "narration",
+      "next_node_id": "V04_S19_N020",
+      "text": "墙上的老挂钟闷响了九点三十五分。铸铁炉里的残炭噼啪爆开一颗火星，屋里的石炭酸气味压得发闷。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S19_N020",
+      "type": "action",
+      "next_node_id": "V04_S19_N021",
+      "text": "万斯没有继续逼问那半截黑线，视线越过黄铜天平，径直落向柜台最底下那个半掩的空药屉。木缝边缘还粘着一星发暗的湿泥。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N021",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N022",
+      "text": "「线头暂且记下。哈罗德先生，既然架子空着，请拉开底下那格药屉。风灯再暗，也盖不住海盐和潮墨味。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N022",
+      "type": "action",
+      "next_node_id": "V04_S19_N023",
+      "text": "老哈罗德慌了神，抱紧旧账本往后一退，膝盖重重磕在柜台底层半掩的空药屉拉手上。木屉被磕出一道缝，他肘弯又撞响黄铜天平托盘，一页折得皱巴巴的灰纸从账本夹层滑出来，飘到台面边，纸角露出「多佛」两个潦草钢笔字。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N023",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N024",
+      "text": "「哎呀！那是、那是去年进的鱼肝油旧单子，风大吹散了……咳咳！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N024",
+      "type": "thought",
+      "next_node_id": "V04_S19_C2",
+      "text": "（要命，老东西手脚一抖险些把底牌全抖出去！万斯的手已经朝那页纸压过去了，再不抢先反咬她一口、把她注意力掀开，今晚这间破药房和我都得叫人端了。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S19_C2",
+      "type": "choice",
+      "prompt": "那页沾着「多佛」字迹的断档账页就贴在柜台边，万斯的指尖离它只差一掌。我怎么反咬她并套出朱迪丝的窗口：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V04_S19_C2_A",
+          "text": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_hit_north_weight_gap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_A1",
+          "label": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。",
+          "source_text": "砸帕廷顿铅封刮痕：抖出B-07与G-419货号漏洞，逼她露梅费尔关账期限。"
+        },
+        {
+          "choice_id": "V04_S19_C2_B",
+          "text": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_bite_paddington_oilcloth",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_B1",
+          "label": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。",
+          "source_text": "咬巴塞尔铁箱调包：点破B-07货箱异动，试探瑞士发车日子。"
+        },
+        {
+          "choice_id": "V04_S19_C2_C",
+          "text": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v04_s19_c2_drop_whitehall_warning",
+              "value": true
+            }
+          ],
+          "next_node_id": "V04_S19_C2_C1",
+          "label": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。",
+          "source_text": "抛白厅盯梢风声：点出苏格兰场正查药商批号，吓她收手并套离城时间。"
+        }
+      ],
+      "choice_group": "V04_S19_C2"
+    },
+    {
+      "node_id": "V04_S19_C2_A1",
+      "type": "action",
+      "next_node_id": "V04_S19_C2_A2",
+      "text": "我抢先半步按住那张皱灰纸，顺手滑回老哈罗德袖边，笑着迎上万斯的目光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_A3",
+      "text": "「鱼肝油旧账有什么好看的，万斯小姐？您真要查亏空，先替内账房核核帕廷顿B-07那批铅封吧，软铅齿口刮得那么浅，G-419的货号都快对不上。您这么急着连夜平账，梅费尔那头是赶着封库房了？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_A4",
+      "text": "「少打听小姐的日程。铅封刮痕是南岸搬运的事，轮不到你拿来替药房挡箭。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N025",
+      "text": "「我哪敢挡箭，只是好心提醒您，封铅和货号都对不上，再逼急了老哈罗德，回头把缺页簿子直接交给巡警，谁也落不着好。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_B1",
+      "type": "action",
+      "next_node_id": "V04_S19_C2_B2",
+      "text": "我装作替老哈罗德扶正天平，腕子一斜就把那角灰纸扫回账本底下，嘴角扬起一点狡黠的笑。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_B3",
+      "text": "「多佛的旧单子算什么稀罕物？万斯小姐，帕廷顿西侧货棚那几只发往巴塞尔的铁箱，B-07调包的事内账房真查清了？您这么急着闯进白教堂，是梅费尔赶着往瑞士发下一趟车皮了吧？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_B4",
+      "text": "「方才你说不认得西侧货棚的线头，这会儿又提巴塞尔铁箱和B-07，话前后打架，你心里有数吗？」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N025",
+      "text": "「打架不打架的，您自己心里有数。要真赶着在瑞士车皮发车前清干净伦敦的尾巴，今晚可不该耗在这间药房里。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_C1",
+      "type": "action",
+      "next_node_id": "V04_S19_C2_C2",
+      "text": "我顺手将旧账本往老哈罗德怀里推了推，压住那张滑出来的灰纸，身子凑近柜台压低嗓音。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_C3",
+      "text": "「万斯小姐，您别光盯着空药屉。昨晚我听南岸报童议论，白厅和苏格兰场近两晚也在暗查药商批号。您今晚闹出动静，惊动了西区巡警，耽误了朱迪丝小姐近日离城，这笔账算谁的？」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_C2_C4",
+      "text": "「报童的风声也能信？不过你说对了一半，苏格兰场确实爱在雾天凑热闹。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N025",
+      "text": "「可不是么。翻老哈罗德的旧药屉多费工夫，早些回梅费尔盯着小姐的行囊，才省得节外生枝。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N025",
+      "type": "narration",
+      "next_node_id": "V04_S19_N026",
+      "text": "灯芯轻爆出一星油花。巷口忽然传来两声短促的巡警铜哨，伴着靴底踩过湿石板的闷响，墙上老挂钟的铜摆正好走向十点。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V04_S19_N026",
+      "type": "action",
+      "next_node_id": "V04_S19_N027",
+      "text": "万斯听见哨声，眼神往后巷门缝略一沉。她没有再伸手去拽药屉，沉默两息后，拈起黄铜天平旁那半截黑羊皮断线收进呢子口袋，顺手把柜台边的旧药单对齐边角。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N027",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N028",
+      "text": "「哈罗德先生，下周四前理顺断货单，梅费尔温室和内账房要结清旧数。凯恩小姐，四月二十日一过，发往瑞士的车厢不会等人，你那副手套该补就补紧些。」",
+      "speaker_label": "伊芙琳·万斯",
+      "speaker_id": "char_npc_vance",
+      "speaker_name": "伊芙琳·万斯",
+      "speaker": "char_npc_vance",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N028",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N029",
+      "text": "「托万斯小姐的福，我这双手套耐穿得很。后巷雾滑，您慢走呀，回头替我向朱迪丝小姐问个好，顺带提醒一句，下回查北仓账记得先把老钳子的铅印对准了。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N029",
+      "type": "action",
+      "next_node_id": "V04_S19_N030",
+      "text": "万斯只微一点头，转身拉开后巷木门，深灰小礼帽很快融进白教堂潮湿的黑雾里。脚步声走远，直到巷口听不见一点响动。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V04_S19_N030",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N031",
+      "text": "「咳、咳……梅格，我的腿都要软了！那女人真是梅费尔来的煞星，说话连大气都不喘一下！多佛那页暗账……你刚才差点没按住，要是叫她瞧见，明早白教堂这条巷子就得贴封条！」",
+      "speaker_label": "老哈罗德",
+      "speaker_id": "char_npc_harold",
+      "speaker_name": "老哈罗德",
+      "speaker": "char_npc_harold",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N031",
+      "type": "dialogue",
+      "next_node_id": "V04_S19_N032",
+      "text": "「行啦老抠门，天没塌呢。多佛的暗账明早换个干地方藏，别再塞空药屉，连潮味都盖不住。今晚吹灯歇着吧，四月二十日前，我还得去梅费尔摸清她那趟瑞士车皮。」",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V04_S19_N032",
+      "type": "thought",
+      "next_node_id": "V04_S19_N033",
+      "text": "（只剩四天。万斯临走自己漏出了梅费尔温室和四月二十日瑞士车厢的死线。她把那半截黑线收走了，下回照面，绝不会再客气地对齐账册边角。）",
+      "speaker_label": "梅格·凯恩",
+      "speaker_id": "char_mc",
+      "speaker_name": "梅格·凯恩",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V04_S19_N033",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "十点零五分，我拨死后巷铁门栓，按紧黑羊皮手套遮严右腕旧疤，左手指腹摩挲过那道粗黑缝线，听着窗外沉沉夜雾。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}
