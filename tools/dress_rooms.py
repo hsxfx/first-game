@@ -1641,6 +1641,43 @@ def add_whitechapel_hearth_floor(scene: Scene, mats: dict) -> None:
             )
 
 
+def add_whitechapel_hearth_right_wall(scene: Scene, mats: dict) -> None:
+    """Face only the shop wall to the right of the Whitechapel hearth with shop brick.
+
+    That south-wall face already uses the brick material, but in the hearth view it
+    washes out to pale brick. The left hearth wall and the rest of the shop read as red brick.
+    """
+    extras = {"part": "wall", "dressed_trim": True, "whitechapel_hearth_right_wall": True}
+    # Same brick maps as the shop, darkened so this lit face matches the red hearth wall.
+    diff = scene.texture(TEX / "red_brick_03" / "diff.jpg")
+    nor = scene.texture(TEX / "red_brick_03" / "nor.jpg")
+    rough = scene.texture(TEX / "red_brick_03" / "rough.jpg")
+    # The hearth view lights this south face harder than the left hearth wall, so the brick
+    # is tinted down until it reads as the same red shop brick.
+    brick = scene.material_pbr(
+        "hearth_right_brick",
+        (0.30, 0.18, 0.15),
+        texture=diff,
+        normal=nor,
+        rough_tex=rough,
+        roughness=1,
+        double_sided=True,
+    )
+    # Tuck the facing behind the right jamb so the pale strip beside the stone is covered,
+    # then run it up the lit south-wall face that the hearth view still sees.
+    arrays = box_arrays(2.52, 2.74, 0.024, tile=1.6)
+    positions, normals = transform(arrays[0], arrays[1], (-0.36, 1.37, -2.496), 0.0)
+    scene.add_mesh(
+        "wall_backroom_south_hearth_right_brick",
+        positions,
+        normals,
+        arrays[2],
+        arrays[3],
+        brick,
+        extras,
+    )
+
+
 def add_whitechapel_wall_closures(scene: Scene, mats: dict) -> None:
     """Close the shop faces the blockout leaves open above the dado and beside the window.
 
@@ -1791,6 +1828,7 @@ def dress(slug: str) -> None:
         add_whitechapel_lanterns(scene, mats)
         add_whitechapel_hearth(scene, mats)
         add_whitechapel_hearth_floor(scene, mats)
+        add_whitechapel_hearth_right_wall(scene, mats)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
