@@ -470,6 +470,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["stone_brick"] = scene.material_pbr("stone_brick", (1, 1, 1), texture=stone_brick[0], normal=stone_brick[1], rough_tex=stone_brick[2], roughness=1, double_sided=True)
     mats["ashlar_joint"] = scene.material_pbr("ashlar_joint", (0.28, 0.25, 0.21), roughness=0.98, double_sided=True)
     mats["marble"] = scene.material_pbr("marble", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, double_sided=True)
+    # The lintel soffit faces down and drops to near black. A little emissive keeps the same pale stone readable from the hearth camera.
+    mats["lintel_soffit"] = scene.material_pbr("lintel_soffit", (1, 1, 1), texture=marble[0], normal=marble[1], rough_tex=marble[2], roughness=0.55, emissive=(0.46, 0.38, 0.26), emissive_texture=marble[0], double_sided=True)
+    mats["lintel_soffit_joint"] = scene.material_pbr("lintel_soffit_joint", (0.28, 0.25, 0.21), roughness=0.98, emissive=(0.07, 0.06, 0.045), double_sided=True)
     mats["bark"] = scene.material_pbr("bark", (1, 1, 1), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=1, double_sided=True)
     mats["log"] = scene.material_pbr("log", (1.20, 1.08, 0.92), texture=bark[0], normal=bark[1], rough_tex=bark[2], roughness=0.92, emissive=(0.38, 0.24, 0.12), emissive_texture=bark[0], double_sided=True)
     mats["log_end"] = scene.material_pbr("log_end", (1.15, 1.02, 0.82), texture=wood[0], normal=wood[1], roughness=0.78, emissive=(0.22, 0.14, 0.07), emissive_texture=wood[0], double_sided=True)
@@ -1334,6 +1337,34 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
         (0.070, 0.038),
         gap=0.011,
         proud=0.018,
+    )
+    # Soffit under the accepted lintel face. Sit it on the underside of that face and bring the lower edge forward.
+    soffit_y = floor_y + 1.828 * scale
+    panel(
+        "lintel_soffit",
+        (cx - jamb_in + 0.028, soffit_y, cz),
+        0,
+        2,
+        0.0,
+        jamb_in * 2.0 - 0.056,
+        0.150 * scale,
+        0.206 * scale,
+        (0.070, 0.056),
+        proud_dir=-1.0,
+        gap=0.010,
+        proud=0.003,
+        stone=mats["lintel_soffit"],
+        joint=mats["lintel_soffit_joint"],
+    )
+    # Lower edge of the soffit, flush under the lintel face and inside the jambs.
+    add_box(
+        scene,
+        f"{name}_lintel_soffit_edge",
+        (jamb_in * 2.0 - 0.056, 0.010, 0.010),
+        (cx, soffit_y + 0.001, front[2] + 0.018),
+        yaw,
+        mats["lintel_soffit"],
+        extras,
     )
     # Hearth shelf face and top lip. The shelf nose sits in front of the marble face at z = 0.16.
     shelf_front = world(0.0, 0.0, 0.236)[2]
