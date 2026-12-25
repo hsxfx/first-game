@@ -20,7 +20,8 @@
         6.0
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "telegraph_front_l",
@@ -36,7 +37,8 @@
         3.4
       ],
       "color": "brick",
-      "role": "mass"
+      "role": "blocking",
+      "part": "mass"
     },
     {
       "id": "telegraph_front_r",
@@ -52,7 +54,8 @@
         3.4
       ],
       "color": "brick",
-      "role": "mass"
+      "role": "blocking",
+      "part": "mass"
     },
     {
       "id": "telegraph_door",
@@ -68,8 +71,9 @@
         3.62
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "colonnade_floor",
@@ -85,7 +89,8 @@
         4.6
       ],
       "color": "stone",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "column_a",
@@ -101,7 +106,8 @@
         5.4
       ],
       "color": "stone",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "column_b",
@@ -117,7 +123,8 @@
         5.4
       ],
       "color": "stone",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "club_front",
@@ -133,7 +140,8 @@
         3.2
       ],
       "color": "brick_dark",
-      "role": "mass"
+      "role": "blocking",
+      "part": "mass"
     },
     {
       "id": "club_steps",
@@ -149,7 +157,8 @@
         3.7
       ],
       "color": "stone",
-      "role": "step"
+      "role": "walkable",
+      "part": "step"
     },
     {
       "id": "rain_canopy",
@@ -165,7 +174,8 @@
         6.2
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "canopy_post_l",
@@ -181,7 +191,8 @@
         7.1
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "canopy_post_r",
@@ -197,7 +208,8 @@
         7.1
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_telegraph_sign",
@@ -213,7 +225,8 @@
         3.6
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_umbrella_stand",
@@ -229,7 +242,8 @@
         4.3
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_club_plaque",
@@ -245,7 +259,8 @@
         3.4
       ],
       "color": "stone",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_floor_street",
@@ -262,12 +277,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_street_far",
@@ -284,12 +300,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_colonnade_floor",
@@ -306,12 +323,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

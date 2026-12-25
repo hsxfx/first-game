@@ -20,7 +20,8 @@
         6.0
       ],
       "color": "stone",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "arch_left",
@@ -36,7 +37,8 @@
         2.2
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "arch_right",
@@ -52,7 +54,8 @@
         2.2
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "arch_lintel",
@@ -68,7 +71,8 @@
         2.2
       ],
       "color": "brick_dark",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "chalk_mark",
@@ -84,7 +88,8 @@
         3.6
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "floor_lane",
@@ -100,7 +105,8 @@
         -2.4
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "lane_west",
@@ -116,7 +122,8 @@
         -2.4
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "lane_east",
@@ -132,7 +139,8 @@
         -2.4
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "floor_river",
@@ -148,7 +156,8 @@
         8.5
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "river_rail",
@@ -164,7 +173,8 @@
         8.5
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_floor",
@@ -180,7 +190,8 @@
         7.6
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "shed_post_a",
@@ -196,7 +207,8 @@
         6.0
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_post_b",
@@ -212,7 +224,8 @@
         6.0
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_post_c",
@@ -228,7 +241,8 @@
         9.2
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_post_d",
@@ -244,7 +258,8 @@
         9.2
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "ceiling_shed_roof",
@@ -260,7 +275,8 @@
         7.6
       ],
       "color": "cloth",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "shed_stove",
@@ -276,7 +292,8 @@
         8.6
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "corner_table",
@@ -292,7 +309,8 @@
         8.5
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "side_table",
@@ -308,7 +326,8 @@
         7.0
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_tea_urn",
@@ -321,7 +340,8 @@
         8.55
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_cup_a",
@@ -334,7 +354,8 @@
         8.4
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_cup_b",
@@ -347,7 +368,8 @@
         6.9
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_police_lamp",
@@ -363,7 +385,8 @@
         3.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "cordon_rope_l",
@@ -379,7 +402,8 @@
         3.3
       ],
       "color": "#8a7a4a",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "cordon_rope_r",
@@ -395,7 +419,8 @@
         3.3
       ],
       "color": "#8a7a4a",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_shed_roof",
@@ -412,12 +437,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_street",
@@ -434,12 +460,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_street_far",
@@ -456,12 +483,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_lane",
@@ -478,12 +506,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_river",
@@ -500,12 +529,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

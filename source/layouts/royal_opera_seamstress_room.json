@@ -20,7 +20,8 @@
         0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_seam_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_seam_east_l",
@@ -52,7 +54,8 @@
         -1.375
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_seam_east_r",
@@ -68,7 +71,8 @@
         1.575
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_seam_back",
@@ -84,7 +88,8 @@
         -2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_seam",
@@ -100,7 +105,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "wall_seam_front_l",
@@ -116,7 +122,8 @@
         2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_seam_front_r",
@@ -132,7 +139,8 @@
         2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "door_seam",
@@ -148,8 +156,9 @@
         2.52
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "cutting_table",
@@ -165,7 +174,8 @@
         -0.8
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "cloth_bolts",
@@ -181,7 +191,8 @@
         -1.9
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "dress_form",
@@ -197,7 +208,8 @@
         -1.6
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "stool",
@@ -213,7 +225,8 @@
         0.8
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "hat_box",
@@ -229,7 +242,8 @@
         -0.8
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "side_door",
@@ -245,8 +259,9 @@
         0.2
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "prop_flatiron",
@@ -262,7 +277,8 @@
         -0.7
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_scissors",
@@ -278,7 +294,8 @@
         -0.7
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_pin_cushion",
@@ -294,7 +311,8 @@
         -0.55
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_seam",
@@ -311,12 +329,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

@@ -20,7 +20,8 @@
         8.0
       ],
       "color": "stone",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "side_door",
@@ -36,8 +37,9 @@
         6.1
       ],
       "color": "wood_dark",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "flower_box",
@@ -53,7 +55,8 @@
         6.4
       ],
       "color": "brick_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "floor_corridor",
@@ -69,7 +72,8 @@
         0.0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_corridor_west",
@@ -85,7 +89,8 @@
         0.0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_corridor_east",
@@ -101,7 +106,8 @@
         0.0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "gas_lamp_a",
@@ -117,7 +123,8 @@
         2.0
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "gas_lamp_b",
@@ -133,7 +140,8 @@
         -2.0
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_crate",
@@ -149,7 +157,8 @@
         3.2
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "costume_rail",
@@ -165,7 +174,8 @@
         1.4
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "floor_dressing",
@@ -181,7 +191,8 @@
         -7.4
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_dressing_west",
@@ -197,7 +208,8 @@
         -7.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_dressing_east",
@@ -213,7 +225,8 @@
         -7.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_dressing_back",
@@ -229,7 +242,8 @@
         -9.7
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "dressing_door",
@@ -246,7 +260,8 @@
       ],
       "yaw": 90,
       "color": "wood",
-      "role": "door"
+      "role": "blocking",
+      "part": "door"
     },
     {
       "id": "vanity",
@@ -262,7 +277,8 @@
         -9.1
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "mirror",
@@ -278,7 +294,8 @@
         -9.35
       ],
       "color": "glass",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "chaise",
@@ -294,7 +311,8 @@
         -8.4
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "ledger_desk",
@@ -310,7 +328,8 @@
         -6.3
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_costume_trunk",
@@ -326,7 +345,8 @@
         3.6
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_makeup_pots",
@@ -342,7 +362,8 @@
         -8.95
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_powder_tin",
@@ -355,7 +376,8 @@
         -8.9
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_rope_coil",
@@ -371,7 +393,8 @@
         2.2
       ],
       "color": "#6a5a40",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_floor_side",
@@ -388,12 +411,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_corridor",
@@ -410,12 +434,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_corridor_far",
@@ -432,12 +457,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_dressing",
@@ -454,12 +480,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

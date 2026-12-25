@@ -20,7 +20,8 @@
         0
       ],
       "color": "floor",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_backroom_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_backroom_east",
@@ -52,7 +54,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_backroom_back_l",
@@ -68,7 +71,8 @@
         -2.5
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_backroom_back_r",
@@ -84,7 +88,8 @@
         -2.5
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_backroom_front_l",
@@ -100,7 +105,8 @@
         2.5
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_backroom_front_r",
@@ -116,7 +122,8 @@
         2.5
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_backroom",
@@ -132,7 +139,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "counter",
@@ -148,7 +156,8 @@
         0.3
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "scale",
@@ -164,7 +173,8 @@
         0.25
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "hidden_door",
@@ -180,8 +190,9 @@
         -2.4
       ],
       "color": "wood_dark",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "hearth",
@@ -197,7 +208,8 @@
         -1.8
       ],
       "color": "brick_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "back_door",
@@ -213,8 +225,9 @@
         2.45
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "lamp",
@@ -230,7 +243,8 @@
         0.85
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "snow_lane",
@@ -246,7 +260,8 @@
         3.8
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "prop_hidden_latch",
@@ -262,7 +277,8 @@
         -2.35
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_jar",
@@ -275,7 +291,8 @@
         0.25
       ],
       "color": "glass",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_snow_scrape",
@@ -291,7 +308,8 @@
         3.5
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_backroom",
@@ -308,12 +326,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_snow_lane",
@@ -330,12 +349,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

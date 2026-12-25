@@ -20,7 +20,8 @@
         4.0
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "warehouse_wall_l",
@@ -36,7 +37,8 @@
         0.4
       ],
       "color": "brick_dark",
-      "role": "mass"
+      "role": "blocking",
+      "part": "mass"
     },
     {
       "id": "warehouse_wall_r",
@@ -52,7 +54,8 @@
         0.4
       ],
       "color": "brick_dark",
-      "role": "mass"
+      "role": "blocking",
+      "part": "mass"
     },
     {
       "id": "warehouse_door",
@@ -68,7 +71,8 @@
         0.65
       ],
       "color": "wood_dark",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "gallery_floor",
@@ -84,7 +88,8 @@
         1.6
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "gallery_post_a",
@@ -100,7 +105,8 @@
         2.6
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "gallery_post_b",
@@ -116,7 +122,8 @@
         2.6
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "gallery_post_c",
@@ -132,7 +139,8 @@
         2.6
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "iron_table",
@@ -148,7 +156,8 @@
         1.7
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "crate_stack",
@@ -164,7 +173,8 @@
         2.5
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "lamp_post",
@@ -180,7 +190,8 @@
         3.4
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "lamp_head",
@@ -196,7 +207,8 @@
         3.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_barrel",
@@ -209,7 +221,8 @@
         3.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_rope_coil",
@@ -225,7 +238,8 @@
         2.8
       ],
       "color": "#6a5a40",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_waybill",
@@ -241,7 +255,8 @@
         1.65
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_hook",
@@ -257,7 +272,8 @@
         0.7
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_floor_quay",
@@ -274,12 +290,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_quay_far",
@@ -296,12 +313,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_gallery_floor",
@@ -318,12 +336,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_gallery_floor_far",
@@ -340,12 +359,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

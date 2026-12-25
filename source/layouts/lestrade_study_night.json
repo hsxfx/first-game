@@ -20,7 +20,8 @@
         0.6
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_side_west",
@@ -36,7 +37,8 @@
         0.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_side_east_l",
@@ -52,7 +54,8 @@
         -1.1375
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_side_east_r",
@@ -68,7 +71,8 @@
         1.5375
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_side_back",
@@ -84,7 +88,8 @@
         -1.5
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_side_front",
@@ -100,7 +105,8 @@
         2.7
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_side",
@@ -116,7 +122,8 @@
         0.6
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "floor_rear",
@@ -132,7 +139,8 @@
         -1.4
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_rear_west_l",
@@ -148,7 +156,8 @@
         -2.4375
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_rear_west_r",
@@ -164,7 +173,8 @@
         0.8375
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_rear_east",
@@ -180,7 +190,8 @@
         -1.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_rear_back_l",
@@ -196,7 +207,8 @@
         -4.1
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_rear_back_r",
@@ -212,7 +224,8 @@
         -4.1
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_rear_front",
@@ -228,7 +241,8 @@
         1.3000000000000003
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_rear",
@@ -244,7 +258,8 @@
         -1.4
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "tea_table",
@@ -260,7 +275,8 @@
         0.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "sewing_basket",
@@ -276,7 +292,8 @@
         0.8
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "study_door",
@@ -292,8 +309,9 @@
         -3.9
       ],
       "color": "wood_dark",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "corridor_lamp",
@@ -309,7 +327,8 @@
         -2.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_wax_mold",
@@ -325,7 +344,8 @@
         0.75
       ],
       "color": "#d8c8a0",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_gas_lamp",
@@ -341,7 +361,8 @@
         -3.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_runner",
@@ -357,7 +378,8 @@
         -1.2
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_side",
@@ -374,12 +396,13 @@
       ],
       "color": "lamp_night",
       "emissive": "lamp_night_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 0.65,
         "distance": 7.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_ceiling_rear",
@@ -396,12 +419,13 @@
       ],
       "color": "lamp_night",
       "emissive": "lamp_night_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 0.65,
         "distance": 7.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

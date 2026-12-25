@@ -20,7 +20,8 @@
         0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_corridor_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_corridor_east_l",
@@ -52,7 +54,8 @@
         -2.7875
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_corridor_east_r",
@@ -68,7 +71,8 @@
         1.7875
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_corridor_back_l",
@@ -84,7 +88,8 @@
         -4.0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_corridor_back_r",
@@ -100,7 +105,8 @@
         -4.0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_corridor",
@@ -116,7 +122,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "wall_corridor_front",
@@ -132,7 +139,8 @@
         4.0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "side_hall_floor",
@@ -148,7 +156,8 @@
         -1.2
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "side_hall_east",
@@ -164,7 +173,8 @@
         -1.2
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "long_window",
@@ -180,7 +190,8 @@
         1.4
       ],
       "color": "glass",
-      "role": "window"
+      "role": "blocking",
+      "part": "window"
     },
     {
       "id": "study_door",
@@ -196,8 +207,9 @@
         -3.9
       ],
       "color": "wood_dark",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "clock_case",
@@ -213,7 +225,8 @@
         -2.6
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "window_sill_bottle",
@@ -229,7 +242,8 @@
         1.4
       ],
       "color": "glass",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_picture",
@@ -245,7 +259,8 @@
         -1.2
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_runner",
@@ -261,7 +276,8 @@
         0.2
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_side_table",
@@ -277,7 +293,8 @@
         -0.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_corridor",
@@ -294,12 +311,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_side_hall_floor",
@@ -316,12 +334,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

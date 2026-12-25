@@ -20,7 +20,8 @@
         0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_dressing_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_dressing_east",
@@ -52,7 +54,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_dressing_back",
@@ -68,7 +71,8 @@
         -2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_dressing",
@@ -84,7 +88,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "wall_dressing_front_l",
@@ -100,7 +105,8 @@
         2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_dressing_front_r",
@@ -116,7 +122,8 @@
         2.4
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "door_dressing",
@@ -132,8 +139,9 @@
         2.52
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "vanity",
@@ -149,7 +157,8 @@
         -1.9
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "mirror",
@@ -165,7 +174,8 @@
         -2.15
       ],
       "color": "glass",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "hat_stand",
@@ -181,7 +191,8 @@
         -1.8
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "hat_brim",
@@ -197,7 +208,8 @@
         -1.8
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "wall_hook",
@@ -213,7 +225,8 @@
         1.6
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "chaise",
@@ -229,7 +242,8 @@
         0.4
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_powder_box",
@@ -245,7 +259,8 @@
         -1.75
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_scissors",
@@ -261,7 +276,8 @@
         -1.7
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_costume_rail",
@@ -277,7 +293,8 @@
         0.6
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_dressing",
@@ -294,12 +311,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

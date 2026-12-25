@@ -20,7 +20,8 @@
         -1.2
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_back_west",
@@ -36,7 +37,8 @@
         -1.2
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_back_east",
@@ -52,7 +54,8 @@
         -1.2
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_back_back",
@@ -68,7 +71,8 @@
         -3.4000000000000004
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_back",
@@ -84,7 +88,8 @@
         -1.2
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "floor_porch",
@@ -100,7 +105,8 @@
         2.6
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "porch_rail",
@@ -116,7 +122,8 @@
         4.1
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "back_door",
@@ -132,8 +139,9 @@
         1.05
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "desk",
@@ -149,7 +157,8 @@
         -2.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "medicine_shelf",
@@ -165,7 +174,8 @@
         -3.1
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "stove",
@@ -181,7 +191,8 @@
         -0.4
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "umbrella_stand",
@@ -197,7 +208,8 @@
         2.4
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_bottle_a",
@@ -210,7 +222,8 @@
         -3.05
       ],
       "color": "glass",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_bottle_b",
@@ -223,7 +236,8 @@
         -3.05
       ],
       "color": "#6a4a28",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_exam_cot",
@@ -239,7 +253,8 @@
         -2.6
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_enamel_tray",
@@ -255,7 +270,8 @@
         -2.25
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_back",
@@ -272,12 +288,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_porch",
@@ -294,12 +311,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

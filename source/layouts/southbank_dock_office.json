@@ -20,7 +20,8 @@
         0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_office_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_office_east",
@@ -52,7 +54,8 @@
         0
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_office_back",
@@ -68,7 +71,8 @@
         -2.3
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_office_front_l",
@@ -84,7 +88,8 @@
         2.3
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_office_front_r",
@@ -100,7 +105,8 @@
         2.3
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_office",
@@ -116,7 +122,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "oak_desk",
@@ -132,7 +139,8 @@
         -1.2
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "window_sill",
@@ -148,7 +156,8 @@
         -2.1
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "office_door",
@@ -164,8 +173,9 @@
         2.25
       ],
       "color": "wood_dark",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "gas_lamp",
@@ -181,7 +191,8 @@
         -0.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "yard_floor",
@@ -197,7 +208,8 @@
         4.2
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "prop_shipping_bill",
@@ -213,7 +225,8 @@
         -1.15
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_inkwell",
@@ -226,7 +239,8 @@
         -1.25
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_wall_hook",
@@ -242,7 +256,8 @@
         -2.15
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_office",
@@ -259,12 +274,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_yard_floor",
@@ -281,12 +297,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

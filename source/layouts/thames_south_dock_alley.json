@@ -20,7 +20,8 @@
         4.0
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "water",
@@ -36,7 +37,8 @@
         9.2
       ],
       "color": "glass",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "pier",
@@ -52,7 +54,8 @@
         7.2
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "bollard",
@@ -68,7 +71,8 @@
         8.4
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_wall_l",
@@ -84,7 +88,8 @@
         1.2
       ],
       "color": "wood_dark",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "shed_wall_r",
@@ -100,7 +105,8 @@
         1.2
       ],
       "color": "wood_dark",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "crate_a",
@@ -116,7 +122,8 @@
         2.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "crate_b",
@@ -132,7 +139,8 @@
         2.5
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "crate_c",
@@ -148,7 +156,8 @@
         2.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "alley_floor",
@@ -164,7 +173,8 @@
         -1.2
       ],
       "color": "wet",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "alley_wall",
@@ -180,7 +190,8 @@
         -1.2
       ],
       "color": "brick",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "stone_steps",
@@ -196,7 +207,8 @@
         -3.6
       ],
       "color": "stone",
-      "role": "step"
+      "role": "walkable",
+      "part": "step"
     },
     {
       "id": "prop_anchor",
@@ -212,7 +224,8 @@
         6.6
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_barrel",
@@ -225,7 +238,8 @@
         2.6
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_rope_coil",
@@ -241,7 +255,8 @@
         7.4
       ],
       "color": "#6a5a40",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_bollard_lamp",
@@ -257,7 +272,8 @@
         8.2
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "shed_door",
@@ -274,7 +290,8 @@
       ],
       "yaw": 90,
       "color": "wood_dark",
-      "role": "door"
+      "role": "blocking",
+      "part": "door"
     },
     {
       "id": "light_floor_dock",
@@ -291,12 +308,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_dock_far",
@@ -313,12 +331,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_alley_floor",
@@ -335,12 +354,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_pier",
@@ -357,12 +377,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

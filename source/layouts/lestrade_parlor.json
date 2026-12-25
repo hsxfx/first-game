@@ -20,7 +20,8 @@
         0
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_parlor_west",
@@ -36,7 +37,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_parlor_east",
@@ -52,7 +54,8 @@
         0
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_parlor_back",
@@ -68,7 +71,8 @@
         -2.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_parlor",
@@ -84,7 +88,8 @@
         0
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "wall_parlor_front_l",
@@ -100,7 +105,8 @@
         2.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_parlor_front_r",
@@ -116,7 +122,8 @@
         2.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "door_parlor",
@@ -132,8 +139,9 @@
         2.72
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "fireplace",
@@ -149,7 +157,8 @@
         -2.3
       ],
       "color": "brick_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "fire",
@@ -165,7 +174,8 @@
         -2.15
       ],
       "color": "ember",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "tea_table",
@@ -181,7 +191,8 @@
         -0.4
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "armchair",
@@ -197,7 +208,8 @@
         -0.25
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "side_chair",
@@ -213,7 +225,8 @@
         -0.2
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "sugar_bowl",
@@ -229,7 +242,8 @@
         -0.35
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_teapot",
@@ -242,7 +256,8 @@
         -0.35
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_teacup",
@@ -255,7 +270,8 @@
         -0.25
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_picture_frame",
@@ -271,7 +287,8 @@
         -2.5
       ],
       "color": "wood_dark",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_rug",
@@ -287,7 +304,8 @@
         0.2
       ],
       "color": "cloth",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_parlor",
@@ -304,12 +322,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

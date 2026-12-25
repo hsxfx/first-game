@@ -20,7 +20,8 @@
         -0.6
       ],
       "color": "wood",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "wall_study_west",
@@ -36,7 +37,8 @@
         -0.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_study_east",
@@ -52,7 +54,8 @@
         -0.6
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_study_back",
@@ -68,7 +71,8 @@
         -2.9
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "ceiling_study",
@@ -84,7 +88,8 @@
         -0.6
       ],
       "color": "plaster",
-      "role": "ceiling"
+      "role": "blocking",
+      "part": "ceiling"
     },
     {
       "id": "wall_study_front_l",
@@ -100,7 +105,8 @@
         1.6999999999999997
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "wall_study_front_r",
@@ -116,7 +122,8 @@
         1.6999999999999997
       ],
       "color": "plaster",
-      "role": "wall"
+      "role": "blocking",
+      "part": "wall"
     },
     {
       "id": "door_study",
@@ -132,8 +139,9 @@
         1.8199999999999998
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "floor_stair",
@@ -149,7 +157,8 @@
         2.8
       ],
       "color": "stone",
-      "role": "floor"
+      "role": "walkable",
+      "part": "floor"
     },
     {
       "id": "stair_1",
@@ -165,7 +174,8 @@
         3.5
       ],
       "color": "stone",
-      "role": "step"
+      "role": "walkable",
+      "part": "step"
     },
     {
       "id": "stair_2",
@@ -181,7 +191,8 @@
         3.2
       ],
       "color": "stone",
-      "role": "step"
+      "role": "walkable",
+      "part": "step"
     },
     {
       "id": "back_door",
@@ -197,8 +208,9 @@
         1.75
       ],
       "color": "wood",
-      "role": "door",
-      "yaw": 90
+      "role": "blocking",
+      "yaw": 90,
+      "part": "door"
     },
     {
       "id": "writing_desk",
@@ -214,7 +226,8 @@
         -1.6
       ],
       "color": "wood",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "ink_bottle",
@@ -230,7 +243,8 @@
         -1.5
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "kitchen_window",
@@ -246,7 +260,8 @@
         0.6
       ],
       "color": "glass",
-      "role": "window"
+      "role": "blocking",
+      "part": "window"
     },
     {
       "id": "candle",
@@ -262,7 +277,8 @@
         0.4
       ],
       "color": "lamp",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_blotter",
@@ -278,7 +294,8 @@
         -1.55
       ],
       "color": "paper",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_ink",
@@ -291,7 +308,8 @@
         -1.45
       ],
       "color": "iron",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "prop_case_file",
@@ -307,7 +325,8 @@
         -1.5
       ],
       "color": "#6a3030",
-      "role": "prop"
+      "role": "blocking",
+      "part": "prop"
     },
     {
       "id": "light_ceiling_study",
@@ -324,12 +343,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "ceiling",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     },
     {
       "id": "light_floor_stair",
@@ -346,12 +366,13 @@
       ],
       "color": "lamp",
       "emissive": "lamp_glow",
-      "role": "light",
+      "role": "blocking",
       "light": {
         "kind": "window",
         "intensity": 1.85,
         "distance": 9.0
-      }
+      },
+      "part": "light"
     }
   ],
   "markers": [

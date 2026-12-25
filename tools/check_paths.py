@@ -39,6 +39,7 @@ def footprint(module):
             "y0": py - height / 2,
             "y1": py + height / 2,
             "role": module.get("role", ""),
+            "part": module.get("part", ""),
             "id": module["id"],
         }
     sx, sy, sz = module["size"]
@@ -52,6 +53,7 @@ def footprint(module):
         "y0": py - sy / 2,
         "y1": py + sy / 2,
         "role": module.get("role", ""),
+        "part": module.get("part", ""),
         "id": module["id"],
     }
 
@@ -63,20 +65,26 @@ def contains(fp, x, z, pad=0.0):
     return abs(lx) <= fp["hx"] + pad and abs(lz) <= fp["hz"] + pad
 
 
+MARKED_ROLES = ("walkable", "blocking")
+
+
 def walk_surface(fp):
-    return fp["role"] in ("floor", "step") or fp["id"].startswith(("stair", "step", "landing"))
+    return fp["role"] == "walkable"
 
 
 def blocks(fp, walk_y):
-    if fp["role"] in ("floor", "ceiling", "step", "window", "light"):
+    if fp["role"] == "walkable":
         return False
-    if fp["id"].startswith(("stair", "ceiling", "gizmo", "door_jamb", "door_lintel")):
+    # Ceilings, windows, and light fixtures stay solid marks, and they do not close a walk.
+    if fp.get("part") in ("ceiling", "window", "light"):
+        return False
+    if fp["id"].startswith(("gizmo", "door_jamb", "door_lintel")):
         return False
     if fp["y1"] <= walk_y + 0.30:
         return False
     if fp["y0"] >= walk_y + PERSON_H:
         return False
-    return True
+    return fp["role"] == "blocking"
 
 
 class Walk:
@@ -176,7 +184,7 @@ class Walk:
     def can_reach(self, seen, goal):
         gx, gy, gz = goal
         for fp in self.fps:
-            if fp["role"] in ("wall", "mass") and blocks(fp, gy) and contains(fp, gx, gz, 0.02):
+            if fp.get("part") in ("wall", "mass") and blocks(fp, gy) and contains(fp, gx, gz, 0.02):
                 return False, "marker inside " + fp["id"]
         for (cx, cz), heights in seen.items():
             x, z = cx * STEP, cz * STEP
@@ -195,7 +203,7 @@ def door_gaps(layout):
     for module in layout["modules"]:
         if module["id"] in skip or module.get("kind", "box") != "box":
             continue
-        if module.get("role") != "door" and "door" not in module["id"]:
+        if module.get("part") != "door" and module.get("role") != "door" and "door" not in module["id"]:
             continue
         fp = footprint(module)
         if fp["y0"] > 2.0:
@@ -204,7 +212,7 @@ def door_gaps(layout):
         nearby = [
             other
             for other in fps
-            if other["role"] in ("wall", "mass")
+            if other.get("part") in ("wall", "mass")
             and other["kind"] == "box"
             and (other["x"] - cx) ** 2 + (other["z"] - cz) ** 2 < 2.6 ** 2
             and other["y0"] < 2.0
@@ -229,7 +237,7 @@ def door_gaps(layout):
             z = origin[1] + direction[1] * i * 0.05
             blocked = False
             for other in fps:
-                if other["role"] not in ("wall", "mass"):
+                if other.get("part") not in ("wall", "mass"):
                     continue
                 if other["y0"] > 2.0 or not blocks(other, 0.0):
                     continue
@@ -265,6 +273,10 @@ def main():
             layouts[layout["slug"]] = layout
 
     failures = []
+    for slug, layout in sorted(layouts.items()):
+        for module in layout["modules"]:
+            if module.get("role") not in MARKED_ROLES:
+                failures.append(f"{slug} unmarked module {module['id']}")
     staging_dir = os.path.join(ROOT, "data", "staging")
     for name in sorted(os.listdir(staging_dir)):
         if not name.endswith(".json"):
