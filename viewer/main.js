@@ -16,10 +16,31 @@ scene.background = new THREE.Color(0x1a1816);
 scene.fog = new THREE.Fog(0x1a1816, 18, 42);
 
 const camera = new THREE.PerspectiveCamera(55, 1, 0.05, 120);
-const hemi = new THREE.HemisphereLight(0xc9d2dc, 0x3a2a20, 0.85);
-const key = new THREE.DirectionalLight(0xffe2b8, 1.15);
+const hemi = new THREE.HemisphereLight(0xc9d2dc, 0x3a2a20, 0.42);
+const key = new THREE.DirectionalLight(0xffe2b8, 0.48);
 key.position.set(6, 10, 4);
 scene.add(hemi, key);
+
+function applyRoomLights(mapScene, night) {
+  hemi.intensity = night ? 0.14 : 0.42;
+  key.intensity = night ? 0.16 : 0.48;
+  key.color.set(night ? 0x8ea0b8 : 0xffe2b8);
+  mapScene.traverse((obj) => {
+    const extras = obj.userData || {};
+    if (extras.kind !== "light") return;
+    const color = extras.color || [1, 0.84, 0.48];
+    const intensity = (extras.intensity || 1.6) * (night ? 0.45 : 1);
+    const distance = extras.distance || 8;
+    const lamp = new THREE.PointLight(
+      new THREE.Color(color[0], color[1], color[2]),
+      intensity,
+      distance,
+      1.6
+    );
+    lamp.position.set(0, -0.05, 0);
+    obj.add(lamp);
+  });
+}
 
 const loader = new GLTFLoader();
 const root = new THREE.Group();
@@ -126,6 +147,8 @@ async function showScene(sceneId, beatId) {
   clearRoot();
   const mapGltf = await loadGltf("../" + currentScene.map);
   root.add(mapGltf.scene);
+  const night = String(currentScene.location_id || "").includes("night");
+  applyRoomLights(mapGltf.scene, night);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers

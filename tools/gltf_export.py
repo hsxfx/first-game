@@ -114,24 +114,26 @@ class GltfScene:
         self.buffer_views: list[dict] = []
         self.accessors: list[dict] = []
 
-    def material(self, color: Iterable[float], name: str = "") -> int:
+    def material(self, color: Iterable[float], name: str = "", emissive=None) -> int:
         rgba = tuple(float(c) for c in color)
         if len(rgba) == 3:
             rgba = rgba + (1.0,)
-        key = (rgba, name)
+        glow = tuple(float(c) for c in emissive) if emissive else None
+        key = (rgba, name, glow)
         if key in self._mat_index:
             return self._mat_index[key]
         idx = len(self.materials)
-        self.materials.append(
-            {
-                "name": name or f"mat_{idx}",
-                "pbrMetallicRoughness": {
-                    "baseColorFactor": list(rgba),
-                    "metallicFactor": 0.0,
-                    "roughnessFactor": 0.86,
-                },
-            }
-        )
+        material = {
+            "name": name or f"mat_{idx}",
+            "pbrMetallicRoughness": {
+                "baseColorFactor": list(rgba),
+                "metallicFactor": 0.0,
+                "roughnessFactor": 0.86,
+            },
+        }
+        if glow:
+            material["emissiveFactor"] = list(glow)
+        self.materials.append(material)
         self._mat_index[key] = idx
         return idx
 

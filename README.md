@@ -40,7 +40,7 @@ This repository holds original blockout geometry only. It does not include majo-
 
 Night Baker Street scenes use the same 221B mesh under `LOC_baker_street_221b_night`.
 
-Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Spawn and stand marker ids stay unchanged. Each map also has an exit marker in a doorway, kept clear of stand talk positions. `data/maps/opening.json` lists the glb, spawn, stands, exits, and character mesh for every converted V01 and V02 scene.
+Each map includes simple original props, such as counters, lamps, ledgers, and furniture, so the rooms read as their locations. Each map also has an original ceiling or window light. The three night maps use a darker light. Night Baker Street reuses the 221B mesh, and the viewer dims that scene. Spawn and stand marker ids stay unchanged. Each map also has an exit marker in a doorway, kept clear of stand talk positions. `data/maps/opening.json` lists the glb, spawn, stands, exits, and character mesh for every converted V01 and V02 scene.
 
 ## Rebuild
 

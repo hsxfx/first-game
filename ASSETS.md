@@ -34,6 +34,8 @@ Every mesh in this repository is listed in `assets/manifest.json`.
 | V01 and V02 character placeholders | Original mannequin geometry in `tools/build_blockouts.py` | MIT (`LICENSE`) |
 | Location props on every map | Original boxes and cylinders added in `source/layouts/*.json` | MIT (`LICENSE`) |
 | Exit markers on every V01 and V02 map | Original layout markers in `source/layouts/*.json` | MIT (`LICENSE`) |
+| Ceiling and window lights on every V01 and V02 map | Original light boxes in `source/layouts/*.json`, emissive materials from `tools/gltf_export.py` | MIT (`LICENSE`) |
+| Night lights on Lestrade study night, Lestrade parlor night, and Southbank clinic night | Darker original light boxes in those night layouts | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 

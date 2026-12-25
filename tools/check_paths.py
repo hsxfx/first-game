@@ -68,7 +68,7 @@ def walk_surface(fp):
 
 
 def blocks(fp, walk_y):
-    if fp["role"] in ("floor", "ceiling", "step", "window"):
+    if fp["role"] in ("floor", "ceiling", "step", "window", "light"):
         return False
     if fp["id"].startswith(("stair", "ceiling", "gizmo", "door_jamb", "door_lintel")):
         return False

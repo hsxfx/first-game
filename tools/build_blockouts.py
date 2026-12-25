@@ -36,6 +36,9 @@ PALETTE = {
     "slate": (0.22, 0.24, 0.28),
     "iron": (0.18, 0.18, 0.20),
     "lamp": (0.78, 0.62, 0.28),
+    "lamp_glow": (1.0, 0.84, 0.48),
+    "lamp_night": (0.46, 0.30, 0.12),
+    "lamp_night_glow": (0.42, 0.26, 0.10),
     "ember": (0.72, 0.32, 0.12),
     "glass": (0.55, 0.62, 0.66, 0.45),
     "paper": (0.72, 0.68, 0.58),
@@ -99,12 +102,23 @@ def build_map(layout: dict, out_glb: str, out_obj: str) -> dict:
     named = []
     for module in layout["modules"]:
         mesh = transform_mesh(mesh_for(module), module["position"], module.get("yaw", 0))
-        mat = scene.material(color_of(module.get("color", "plaster")), module["id"])
+        light = module.get("light")
+        emissive = None
+        if light:
+            glow = module.get("emissive", "lamp_glow")
+            emissive = color_of(glow)[:3]
+        mat = scene.material(color_of(module.get("color", "plaster")), module["id"], emissive)
         extras = {
             "module_id": module["id"],
             "editable": True,
             "role": module.get("role", "blockout"),
         }
+        if light:
+            extras["kind"] = "light"
+            extras["light_kind"] = light.get("kind", "ceiling")
+            extras["intensity"] = light.get("intensity", 1.6)
+            extras["distance"] = light.get("distance", 8.0)
+            extras["color"] = list(color_of(module.get("emissive", "lamp_glow"))[:3])
         scene.add_mesh_node(module["id"], mesh, mat, extras)
         named.append((module["id"], mesh))
     marker_ids = []

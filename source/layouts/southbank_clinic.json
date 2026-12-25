@@ -256,6 +256,50 @@
       ],
       "color": "paper",
       "role": "prop"
+    },
+    {
+      "id": "light_ceiling_back",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        0,
+        3.12,
+        -1.2
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_porch",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        2.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
