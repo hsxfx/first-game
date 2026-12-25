@@ -1,0 +1,34 @@
+{
+  "aliases": {
+    "whitechapel": "LOC_whitechapel_apothecary",
+    "221b": "LOC_baker_street_221b"
+  },
+  "notes": {
+    "whitechapel": "Alias for the opening Whitechapel pharmacy location id used by V01_S01.",
+    "221b": "Alias for the opening Baker Street visit location id used by V01_S02. LOC_baker_street_221b_night is a separate script id and is not this alias."
+  },
+  "locations": {
+    "LOC_whitechapel_apothecary": {
+      "location_id": "LOC_whitechapel_apothecary",
+      "appearances": [
+        {
+          "scene_id": "V01_S01",
+          "location": "白教堂后巷老哈罗德黑市药房后间 → 药房后门湿雾砖巷",
+          "time": "1881年11月4日（星期五）06:40–07:05",
+          "bg_asset_id": "BG_whitechapel_apothecary_backroom"
+        }
+      ]
+    },
+    "LOC_baker_street_221b": {
+      "location_id": "LOC_baker_street_221b",
+      "appearances": [
+        {
+          "scene_id": "V01_S02",
+          "location": "贝克街 221B 一楼门廊 → 二楼起居室 → 贝克街门口",
+          "time": "1881年11月4日（星期五）07:45–08:20",
+          "bg_asset_id": "BG_baker_street_221b_parlor"
+        }
+      ]
+    }
+  }
+}
