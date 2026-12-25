@@ -2,6 +2,25 @@
 
 Runtime files for 《雾都暗蚀：绯烬共犯》 v2.2. Load `manifest.json` first.
 
+## Client load
+
+The playable client reads these files in this order. Paths are under `data/story/`. After `runtime.json`, open the scene file named by that scene's `scene_file`. Dialogue, choice prompts, and option text stay in `scenes/<scene_id>.json`.
+
+`R5_S04` and `R6_S05` are stops. Neither has a scene file. Three flags are read and never written: `r3_s08_fold_clue_found`, `r3_s08_grey_wax_note`, and `r3_s09_hijack_confirmed`. Those stops are in `play_stops.json`.
+
+1. `manifest.json` — `schema`, `project_code`, `entry_scene_id`, `first_choice_node_id`, `location_aliases`, `converted_scene_ids`, `scenes`, and `files` (`runtime`, `locations`, `order`, `effects`, `cast`, `cast_fallback`, `flags`, `gaps`, `scenes_dir`, `contract`, `checker`). Start at `entry_scene_id`.
+2. `runtime.json` — `entry_scene_id`, `first_choice_node_id`, `location_aliases`, `scene_count`, `play_order` (`group`, `kind`, `scene_ids`), and `scenes`. Each scene uses `scene_id`, `scene_file`, `location_id`, `speakers`, `order`, `flag_effects`, and `other_effects`. Each speaker uses `speaker_id`, `speaker_label`, `placeholder_mesh`, `mesh_id`, `fallback_role`, `generic_mesh_id`, `needs_dedicated_placeholder`, and `mesh_status`. `order` uses `group`, `kind`, `position`, `next_scene_id`, and `link_basis`. Each effect row uses `node_id`, `choice_id`, `flag_id`, `flag_id_field`, `value`, `value_present`, `schema_variant`, and `stored`. Open `scene_file` for `entry_node_id`, `nodes`, `lines`, `choices`, and `next_scene_id`. A node uses `node_id`, `type`, `text`, `next_node_id`, `speaker_id`, `speaker_label`, `options`, and `prompt`. An option uses `choice_id`, `text`, `conditions`, `effects`, and `next_node_id`.
+3. `locations.json` — `aliases`, `scenes`, and `locations`. Each scene row uses `scene_id`, `location_id`, `location`, `speakers`, and `next_scene_id`. Each location uses `location_id` and `appearances` (`scene_id`, `location`, `time`, `bg_asset_id`). A scene with no `location_id` stays in `scenes`.
+4. `order.json` — `ordered_scene_count`, `volumes`, and `routes`. Each group uses `id`, `kind`, `scene_order`, and `links`. Each link uses `from`, `to`, `basis`, and `script_next_scene_id`. A `script` link is the only order link the converted scene itself names.
+5. `links.json` — `link_count` and `links`. Each row uses `scene_id`, `node_id`, `choice_id`, `link_kind`, and either `next_node_id` with `next_node_present`, or `next_scene_id`. `link_kind` is `node`, `choice`, or `scene`.
+6. `conditions.json` — `condition_count` and `conditions`. Each row uses `scene_id`, `node_id`, `choice_id`, `owner`, and `conditions`, copied as the scene file stores it.
+7. `actions.json` — `action_count`, `action_keys`, and `actions`. Each row uses `scene_id`, `node_id`, `choice_id`, `action_key`, and `action_value`. A scene with no stored action key is omitted.
+8. `effects.json` — `scene_count`, `effect_count`, `schema_variants`, and `scenes`. Each scene uses `scene_id`, `effect_count`, and `effects`. Each effect row uses `scene_id`, `node_id`, `choice_id`, `flag_id`, `flag_id_field`, `value`, `value_present`, `schema_variant`, and `stored`. Apply `stored` as written.
+9. `cast.json` — `speaker_count`, `speakers`, and `speaker_labels_without_id`. Each speaker uses `speaker_id`, `speaker_labels`, `scenes`, `placeholder_mesh`, and `meshes`. A mesh uses `mesh_id`, `branch`, and `file`.
+10. `cast_fallback.json` — `generic_roles`, `speakers`, and `dedicated_mesh_speaker_ids`. Each generic role uses `role`, `generic_mesh_id`, and `branches` (`branch`, `file`). Each speaker uses `speaker_id`, `role`, `placeholder_mesh`, `generic_mesh_id`, `generic_mesh_branches`, and `needs_dedicated_placeholder`.
+11. `play_stops.json` — `counts` and `stops`. Each stop uses `kind`. A `missing_scene` stop uses `scene_id` and `pointed_by`. An `unwritten_flag_read` stop uses `flag_id`, `scene_id`, `node_id`, `choice_id`, and `read_field`. A `group_end` stop uses `scene_id`, `group`, and `group_kind`.
+12. `save_schema.json` — `fields`, `flag_id`, and `item_id`. Each field uses `field`, `persist`, `source_key`, and, for `flags` and `items`, `id_key`. The client persists `scene_id`, `node_id`, `flags`, `items`, `scene_ids`, and `choice_ids`. `flag_id` and `item_id` list the ids a save may store. The file does not store current story values.
+
 A volume scene is converted only when its release JSON `status` is `RELEASED`.
 
 A route scene is converted when its file `status` is `RELEASED`, or when `00_PROJECT_INDEX.json` lists it in `released_scenes` or `released_route_scenes` and the file is not `PENDING_QA` and not a draft. If a listed route file has no `status` field, `qa_status` `RELEASED` is kept on the runtime scene. `PENDING_QA`, drafts, and route files the index does not list are recorded in `gaps.json` and are not converted.
