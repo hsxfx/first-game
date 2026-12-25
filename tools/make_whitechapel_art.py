@@ -74,13 +74,16 @@ def worn_brass() -> np.ndarray:
 def soot_iron() -> np.ndarray:
     rng = np.random.default_rng(5)
     h = w = 768
-    n = 0.45 * _noise(h, w, 70, rng) + 0.35 * _noise(h, w, 18, rng) + 0.20 * _noise(h, w, 5, rng)
-    base = 36 + 18 * n
-    rgb = np.dstack((base * 0.94, base * 0.96, base * 1.04))
-    scratch = _noise(h, w, 3, rng)
-    rgb += ((scratch > 0.82) * 10)[..., None]
-    pit = _noise(h, w, 9, rng)
-    rgb -= ((pit < 0.18) * 8)[..., None]
+    n = 0.25 * _noise(h, w, 28, rng) + 0.35 * _noise(h, w, 8, rng) + 0.40 * _noise(h, w, 2.4, rng)
+    # Dull cast iron: fine casting grain, dark enough for soot, light enough for the body to read.
+    base = 74 + 22 * n
+    rgb = np.dstack((base * 0.93, base * 0.95, base * 1.01))
+    scratch = _noise(h, w, 2.0, rng)
+    rgb += ((scratch > 0.88) * 10)[..., None]
+    pit = _noise(h, w, 4.5, rng)
+    rgb -= ((pit < 0.14) * 12)[..., None]
+    soot = _noise(h, w, 18, rng)
+    rgb -= ((soot < 0.22) * 10)[..., None]
     return np.clip(rgb, 0, 255).astype(np.uint8)
 
 
@@ -96,38 +99,37 @@ def fog_pane() -> np.ndarray:
 def fogged_glass() -> np.ndarray:
     rng = np.random.default_rng(23)
     h = w = 768
-    mist = 0.34 * _noise(h, w, 92, rng) + 0.36 * _noise(h, w, 26, rng) + 0.30 * _noise(h, w, 8, rng)
+    mist = 0.40 * _noise(h, w, 90, rng) + 0.35 * _noise(h, w, 28, rng) + 0.25 * _noise(h, w, 9, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
-    # Uneven fogged glass: cloudy milk over a cooler grey, bright enough to read as the window.
-    rgb[..., 0] = 118 + 62 * mist
-    rgb[..., 1] = 124 + 60 * mist
-    rgb[..., 2] = 128 + 58 * mist
+    # Fogged pane only. Lead cames are geometry in front of this glass, not lines in the texture.
+    rgb[..., 0] = 118 + 36 * mist
+    rgb[..., 1] = 126 + 34 * mist
+    rgb[..., 2] = 132 + 32 * mist
     yy, xx = np.mgrid[0:h, 0:w]
-    for _ in range(240):
+    for _ in range(220):
         cx, cy = rng.integers(12, w - 12), rng.integers(12, h - 12)
-        rx, ry = rng.uniform(8, 42), rng.uniform(10, 56)
+        rx, ry = rng.uniform(14, 70), rng.uniform(16, 84)
         blob = np.exp(-(((xx - cx) / rx) ** 2 + ((yy - cy) / ry) ** 2))
-        lift = rng.uniform(10, 36)
-        rgb += blob[..., None] * lift
+        rgb += blob[..., None] * rng.uniform(-18, 22)
     for _ in range(48):
         x = int(rng.integers(18, w - 18))
         width = int(rng.integers(2, 6))
-        length = int(rng.integers(70, 300))
+        length = int(rng.integers(90, 320))
         y0 = int(rng.integers(8, h - length - 8))
-        fade = np.linspace(0.08, 0.86, length)[:, None]
+        fade = np.linspace(0.15, 0.85, length)[:, None]
         rgb[y0 : y0 + length, x : x + width] += (18 * fade)[..., None]
         rgb[y0 : y0 + length, x : x + width, 2] += 6 * fade
-    wipe = _noise(h, w, 54, rng)
+    wipe = _noise(h, w, 42, rng)
     rgb += ((wipe - 0.5) * 36)[..., None]
-    dirt_cloud = _noise(h, w, 18, rng)
-    rgb -= ((dirt_cloud > 0.62) * 28)[..., None]
-    sheen = np.clip(1.0 - ((xx - w * 0.34) ** 2 / (w * 0.28) ** 2 + (yy - h * 0.28) ** 2 / (h * 0.34) ** 2), 0, 1)
+    dirt_cloud = _noise(h, w, 16, rng)
+    rgb -= ((dirt_cloud > 0.62) * 22)[..., None]
+    sheen = np.clip(1.0 - ((xx - w * 0.38) ** 2 / (w * 0.30) ** 2 + (yy - h * 0.30) ** 2 / (h * 0.36) ** 2), 0, 1)
     rgb += sheen[..., None] * np.array([10, 12, 14], dtype=np.float32)
     edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
     grime = np.clip(1.0 - edge / 56.0, 0, 1)
-    rgb *= (1.0 - 0.42 * grime)[..., None]
-    dirt = _noise(h, w, 5, rng)
-    rgb -= (dirt * 16)[..., None]
+    rgb *= (1.0 - 0.34 * grime)[..., None]
+    dirt = _noise(h, w, 4.5, rng)
+    rgb -= (dirt * 12)[..., None]
     return np.clip(rgb, 0, 255).astype(np.uint8)
 
 
@@ -143,44 +145,200 @@ def _stroke(rgb: np.ndarray, x0: float, y0: float, x1: float, y1: float, ink, th
         rgb[max(0, yi - rad) : min(h, yi + rad + 1), max(0, xi - rad) : min(w, xi + rad + 1)] = ink
 
 
+_HAND = {
+    "a": (((0.15, 0.42), (0.55, 0.55), (0.82, 0.38), (0.70, 0.12), (0.28, 0.10), (0.18, 0.36), (0.78, 0.18)),),
+    "b": (((0.18, 0.92), (0.16, 0.08), (0.18, 0.40), (0.62, 0.52), (0.78, 0.28), (0.58, 0.08), (0.20, 0.12)),),
+    "c": (((0.78, 0.48), (0.52, 0.58), (0.22, 0.40), (0.28, 0.14), (0.62, 0.08), (0.80, 0.18)),),
+    "d": (((0.78, 0.92), (0.74, 0.08), (0.70, 0.42), (0.32, 0.52), (0.16, 0.28), (0.34, 0.08), (0.72, 0.12)),),
+    "e": (((0.20, 0.32), (0.74, 0.36), (0.62, 0.54), (0.28, 0.50), (0.22, 0.22), (0.48, 0.08), (0.78, 0.16)),),
+    "f": (((0.62, 0.88), (0.40, 0.96), (0.28, 0.70), (0.30, 0.08)), ((0.16, 0.52), (0.58, 0.54))),
+    "g": (((0.74, 0.48), (0.42, 0.56), (0.18, 0.36), (0.34, 0.12), (0.70, 0.16), (0.76, 0.42), (0.70, -0.18), (0.28, -0.22)),),
+    "h": (((0.18, 0.94), (0.16, 0.08), (0.20, 0.42), (0.52, 0.52), (0.72, 0.34), (0.70, 0.08)),),
+    "i": (((0.42, 0.52), (0.40, 0.10)), ((0.42, 0.70), (0.44, 0.74))),
+    "j": (((0.52, 0.52), (0.50, 0.02), (0.28, -0.16)), ((0.52, 0.70), (0.54, 0.74))),
+    "k": (((0.20, 0.94), (0.18, 0.08), (0.22, 0.36), (0.70, 0.54)), ((0.34, 0.34), (0.74, 0.08))),
+    "l": (((0.42, 0.94), (0.36, 0.12), (0.52, 0.08)),),
+    "m": (((0.12, 0.50), (0.14, 0.10), (0.16, 0.42), (0.36, 0.52), (0.48, 0.28), (0.50, 0.10), (0.52, 0.42), (0.74, 0.50), (0.86, 0.26), (0.84, 0.08)),),
+    "n": (((0.16, 0.50), (0.18, 0.10), (0.20, 0.42), (0.50, 0.52), (0.70, 0.30), (0.68, 0.08)),),
+    "o": (((0.48, 0.54), (0.22, 0.40), (0.24, 0.16), (0.50, 0.08), (0.76, 0.18), (0.74, 0.42), (0.48, 0.54)),),
+    "p": (((0.20, 0.52), (0.18, -0.22), (0.22, 0.40), (0.58, 0.52), (0.76, 0.30), (0.58, 0.10), (0.22, 0.14)),),
+    "q": (((0.70, 0.50), (0.68, -0.22), (0.66, 0.40), (0.32, 0.52), (0.16, 0.28), (0.34, 0.08), (0.68, 0.12)),),
+    "r": (((0.20, 0.50), (0.22, 0.08), (0.24, 0.40), (0.52, 0.52), (0.70, 0.42)),),
+    "s": (((0.72, 0.48), (0.40, 0.56), (0.22, 0.42), (0.40, 0.30), (0.68, 0.22), (0.58, 0.08), (0.24, 0.12)),),
+    "t": (((0.40, 0.78), (0.36, 0.10), (0.56, 0.08)), ((0.18, 0.52), (0.64, 0.54))),
+    "u": (((0.18, 0.52), (0.20, 0.18), (0.42, 0.08), (0.68, 0.18), (0.72, 0.52), (0.70, 0.10)),),
+    "v": (((0.14, 0.52), (0.42, 0.08), (0.76, 0.52)),),
+    "w": (((0.08, 0.52), (0.26, 0.10), (0.44, 0.40), (0.62, 0.10), (0.84, 0.52)),),
+    "x": (((0.16, 0.52), (0.74, 0.08)), ((0.72, 0.52), (0.18, 0.08))),
+    "y": (((0.16, 0.52), (0.40, 0.16), (0.74, 0.52), (0.46, 0.08), (0.28, -0.18)),),
+    "z": (((0.18, 0.50), (0.74, 0.52), (0.20, 0.10), (0.76, 0.08)),),
+    "0": (((0.48, 0.78), (0.22, 0.58), (0.24, 0.22), (0.50, 0.08), (0.76, 0.24), (0.74, 0.58), (0.48, 0.78)),),
+    "1": (((0.30, 0.62), (0.46, 0.78), (0.44, 0.08)),),
+    "2": (((0.22, 0.62), (0.42, 0.78), (0.70, 0.62), (0.28, 0.10), (0.76, 0.08)),),
+    "3": (((0.24, 0.70), (0.62, 0.76), (0.70, 0.56), (0.42, 0.42), (0.72, 0.28), (0.58, 0.08), (0.24, 0.14)),),
+    "4": (((0.62, 0.78), (0.22, 0.32), (0.78, 0.30), (0.64, 0.78), (0.62, 0.08)),),
+    "5": (((0.70, 0.76), (0.26, 0.74), (0.24, 0.46), (0.62, 0.42), (0.72, 0.22), (0.48, 0.08), (0.22, 0.16)),),
+    "6": (((0.66, 0.72), (0.32, 0.62), (0.22, 0.28), (0.46, 0.08), (0.72, 0.22), (0.58, 0.42), (0.26, 0.36)),),
+    "7": (((0.20, 0.74), (0.76, 0.76), (0.40, 0.08)),),
+    "8": (((0.48, 0.78), (0.26, 0.64), (0.46, 0.46), (0.70, 0.60), (0.50, 0.78)), ((0.46, 0.46), (0.24, 0.26), (0.48, 0.08), (0.74, 0.26), (0.50, 0.46))),
+    "9": (((0.30, 0.16), (0.62, 0.28), (0.72, 0.56), (0.48, 0.78), (0.24, 0.60), (0.40, 0.42), (0.70, 0.50)),),
+    ".": (((0.40, 0.10), (0.46, 0.12)),),
+    ",": (((0.42, 0.12), (0.34, -0.08)),),
+    "-": (((0.18, 0.32), (0.72, 0.34)),),
+}
+
+
+def _hand_char(rgb: np.ndarray, ch: str, x: float, y: float, size: float, ink, rng) -> float:
+    if ch == " ":
+        return size * rng.uniform(0.32, 0.42)
+    strokes = _HAND.get(ch.lower())
+    if not strokes:
+        return size * 0.40
+    lean = rng.uniform(-0.04, 0.05)
+    for stroke in strokes:
+        for i in range(len(stroke) - 1):
+            x0 = x + (stroke[i][0] + lean * stroke[i][1]) * size
+            y0 = y - stroke[i][1] * size
+            x1 = x + (stroke[i + 1][0] + lean * stroke[i + 1][1]) * size
+            y1 = y - stroke[i + 1][1] * size
+            _stroke(rgb, x0, y0, x1, y1, ink, 2.3)
+    return size * rng.uniform(0.54, 0.66)
+
+
+def _write_line(rgb: np.ndarray, text: str, x: float, y: float, size: float, ink, rng) -> None:
+    cursor = x
+    for ch in text:
+        cursor += _hand_char(rgb, ch, cursor, y + rng.uniform(-0.8, 0.8), size, ink * rng.uniform(0.90, 1.05), rng)
+
+
+def _glyph(rgb: np.ndarray, x: float, y: float, size: float, kind: int, ink, rng) -> float:
+    lean = rng.uniform(-0.18, 0.12)
+    w = size * rng.uniform(0.55, 0.95)
+    if kind % 7 == 0:
+        _stroke(rgb, x, y + size * 0.15, x + w * 0.15, y - size * 0.85, ink, 1.35)
+        _stroke(rgb, x + w * 0.15, y - size * 0.85, x + w, y + size * 0.10, ink, 1.25)
+    elif kind % 7 == 1:
+        _stroke(rgb, x, y - size * 0.15, x + w * 0.45, y - size * 0.70, ink, 1.3)
+        _stroke(rgb, x + w * 0.45, y - size * 0.70, x + w, y - size * 0.10, ink, 1.25)
+        _stroke(rgb, x + w, y - size * 0.10, x + w * 0.55, y + size * 0.20, ink, 1.2)
+        _stroke(rgb, x + w * 0.55, y + size * 0.20, x + w * 0.08, y - size * 0.05, ink, 1.2)
+    elif kind % 7 == 2:
+        _stroke(rgb, x + w * 0.1, y + size * 0.15, x + w * 0.2, y - size * 0.95, ink, 1.35)
+        _stroke(rgb, x + w * 0.2, y - size * 0.35, x + w * 0.85, y - size * 0.55, ink, 1.15)
+    elif kind % 7 == 3:
+        _stroke(rgb, x, y - size * 0.05, x + w * 0.5, y - size * 0.55, ink, 1.25)
+        _stroke(rgb, x + w * 0.5, y - size * 0.55, x + w, y - size * 0.08, ink, 1.25)
+        _stroke(rgb, x + w * 0.18, y - size * 0.22, x + w * 0.78, y - size * 0.22, ink, 1.1)
+    elif kind % 7 == 4:
+        _stroke(rgb, x + w * 0.15, y - size * 0.7, x + w * 0.9, y - size * 0.62, ink, 1.2)
+        _stroke(rgb, x + w * 0.5, y - size * 0.7, x + w * 0.42, y + size * 0.25, ink, 1.3)
+    elif kind % 7 == 5:
+        _stroke(rgb, x, y + size * 0.1, x + w * 0.35, y - size * 0.55, ink, 1.25)
+        _stroke(rgb, x + w * 0.35, y - size * 0.55, x + w * 0.7, y + size * 0.08, ink, 1.2)
+        _stroke(rgb, x + w * 0.7, y + size * 0.08, x + w, y - size * 0.35, ink, 1.15)
+    else:
+        _stroke(rgb, x, y - size * 0.1, x + w, y - size * 0.18 + lean * size, ink, 1.25)
+        _stroke(rgb, x + w * 0.15, y - size * 0.1, x + w * 0.2, y + size * 0.28, ink, 1.1)
+    if rng.random() > 0.78:
+        rgb[int(y - size * 1.05) : int(y - size * 1.05) + 2, int(x + w * 0.4) : int(x + w * 0.4) + 2] = ink
+    return w + rng.uniform(1.5, 3.5)
+
+
+_PAPER_NOTES = {
+    7: (
+        "shop ledger",
+        "willow bark dried",
+        "nettle leaf, tied",
+        "laudanum, locked",
+        "camphor jar, two",
+        "mortar washed",
+        "balance checked",
+        "window fogged",
+        "stove banked",
+        "receipts filed",
+    ),
+    13: (
+        "orders for the day",
+        "fever tea, three",
+        "liniment, small",
+        "cough syrup",
+        "senna pods",
+        "alum and rose",
+        "call after dusk",
+        "leave by the sill",
+    ),
+    19: (
+        "stock list",
+        "amber bottles",
+        "green bottles",
+        "corks and labels",
+        "paper, quires",
+        "twine for herbs",
+        "castor oil",
+        "witch hazel",
+    ),
+    29: (
+        "notes on the fog",
+        "glass wiped once",
+        "lead still sound",
+        "sill damp again",
+        "herbs hang dry",
+        "keep the lamp low",
+        "back room locked",
+    ),
+}
+
+
 def aged_paper(seed: int, lines: int = 16) -> np.ndarray:
     rng = np.random.default_rng(seed)
     h, w = 768, 576
     stain = _noise(h, w, 48, rng)
+    fiber = _noise(h, w, 3.5, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
-    rgb[..., 0] = 214 + 18 * stain
-    rgb[..., 1] = 198 + 16 * stain
-    rgb[..., 2] = 162 + 14 * stain
+    rgb[..., 0] = 208 + 16 * stain + 8 * fiber
+    rgb[..., 1] = 192 + 14 * stain + 6 * fiber
+    rgb[..., 2] = 154 + 12 * stain + 4 * fiber
     yy, xx = np.mgrid[0:h, 0:w]
+    laid = 0.5 + 0.5 * np.sin(yy * 0.55)
+    rgb -= (laid * 5)[..., None]
     edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
-    rgb *= (0.78 + 0.22 * np.clip(edge / 26.0, 0, 1))[..., None]
+    rgb *= (0.74 + 0.26 * np.clip(edge / 22.0, 0, 1))[..., None]
     blot = _noise(h, w, 90, rng)
-    rgb -= ((blot > 0.78) * 18)[..., None]
-    ink = np.array([28, 18, 12], dtype=np.float32)
-    _stroke(rgb, 54, 58, w - 78, 56, ink, 4.0)
-    _stroke(rgb, 54, 70, w - 140, 71, ink * 0.9, 2.2)
-    for i in range(lines):
-        y = 102 + i * ((h - 150) / max(1, lines - 1))
-        x = 52 + rng.integers(0, 16)
-        end = w - 48 - rng.integers(0, 40)
-        while x < end:
-            word = float(rng.integers(28, 78))
-            x_word = min(end, x + word)
-            while x < x_word:
-                run = float(rng.integers(8, 18))
-                x1 = min(x_word, x + run)
-                mid = (x + x1) / 2
-                amp = rng.uniform(3.2, 8.4)
-                rise = rng.choice((-1.0, 1.0))
-                _stroke(rgb, x, y + rng.uniform(-1.0, 1.0), mid, y + rise * amp, ink * rng.uniform(0.82, 1.05), 1.9)
-                _stroke(rgb, mid, y + rise * amp, x1, y + rng.uniform(-1.2, 1.6), ink * rng.uniform(0.82, 1.05), 2.0)
-                if rng.random() > 0.62:
-                    _stroke(rgb, mid, y, mid + 1.5, y + rng.uniform(5, 12), ink, 1.15)
-                x = x1 + float(rng.integers(1, 4))
-            x = x_word + float(rng.integers(10, 22))
-    for _ in range(18):
-        cx, cy = int(rng.integers(40, w - 40)), int(rng.integers(90, h - 40))
-        rgb[cy : cy + 2, cx : cx + 3] = ink
+    rgb -= ((blot > 0.80) * 16)[..., None]
+    crease = np.exp(-((yy - h * 0.52) ** 2) / 18.0)
+    rgb -= crease[..., None] * 10
+    fox = _noise(h, w, 28, rng)
+    rgb[..., 0] += (fox > 0.86) * 8
+    rgb[..., 1] -= (fox > 0.86) * 6
+    ink = np.array([32, 22, 16], dtype=np.float32)
+    notes = _PAPER_NOTES.get(seed) or _PAPER_NOTES[7]
+    _write_line(rgb, notes[0], 62, 78, 28, ink, rng)
+    _stroke(rgb, 58, 92, w - 90, 88, ink * 0.7, 1.4)
+    for i, line in enumerate(notes[1:]):
+        y = 132 + i * 52
+        if y > h - 70:
+            break
+        _write_line(rgb, line, 58 + float(rng.integers(0, 10)), y, 24, ink, rng)
+    pin_x, pin_y = w // 2, 36
+    rgb[pin_y - 7 : pin_y + 8, pin_x - 7 : pin_x + 8] *= 0.55
+    rgb[pin_y - 4 : pin_y + 5, pin_x - 4 : pin_x + 5] = (118, 72, 38)
+    return np.clip(rgb, 0, 255).astype(np.uint8)
+
+
+def bottle_glass() -> np.ndarray:
+    rng = np.random.default_rng(53)
+    h, w = 512, 256
+    n = _noise(h, w, 18, rng)
+    rgb = np.zeros((h, w, 3), dtype=np.float32)
+    rgb[..., 0] = 148 + 22 * n
+    rgb[..., 1] = 142 + 18 * n
+    rgb[..., 2] = 128 + 16 * n
+    yy, xx = np.mgrid[0:h, 0:w]
+    highlight = np.exp(-((xx - w * 0.32) ** 2) / (2 * (w * 0.08) ** 2))
+    shade = 0.72 + 0.28 * np.cos((xx / w - 0.5) * math.pi)
+    rgb *= shade[..., None]
+    rgb += highlight[..., None] * np.array([28, 26, 18], dtype=np.float32)
+    rgb[int(h * 0.18) : int(h * 0.22), :] *= 0.92
     return np.clip(rgb, 0, 255).astype(np.uint8)
 
 
@@ -239,63 +397,43 @@ def _stamp_leaf(rgba: np.ndarray, cx: float, cy: float, length: float, width: fl
 
 
 def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
+    """One dried leaflet or seed cluster for small herb meshes, not a hanging card."""
     rng = np.random.default_rng(seed)
-    h, w = 920, 680
+    h, w = 512, 512
     rgba = np.zeros((h, w, 4), dtype=np.uint8)
-    cx = w // 2
-    rgba[8:46, cx - 22 : cx + 22] = (112, 84, 44, 255)
-    rgba[40:78, cx - 12 : cx + 12] = (86, 62, 34, 255)
-    rgba[28:40, cx - 28 : cx + 28] = (96, 70, 38, 255)
-    stems = 28 if not seed_heads else 22
-    for i in range(stems):
-        spread = (i - (stems - 1) / 2) * rng.uniform(12.0, 18.0)
-        x = cx + spread * 0.48 + rng.normal(0, 6)
-        length = rng.uniform(560, 880)
-        lean = spread * 0.55 + rng.uniform(-12, 12)
-        steps = int(length)
-        for s in range(steps):
-            t = s / steps
-            px = int(x + math.sin(t * 2.4 + i) * 8 + lean * t)
-            py = int(62 + s)
-            if 0 <= px < w - 2 and 0 <= py < h:
-                tone = 78 + int(22 * t)
-                rgba[py, px : px + 2] = (tone - 8, tone + 6, 42, 255)
-        leaves = 22 if not seed_heads else 12
-        for k in range(leaves):
-            t = 0.08 + 0.86 * (k / max(1, leaves - 1)) + rng.uniform(-0.03, 0.03)
-            px = x + math.sin(t * 2.4 + i) * 8 + lean * t
-            py = 62 + t * length
-            side = -1 if k % 2 == 0 else 1
-            angle = 96 + side * rng.uniform(18, 58) + lean * 0.15
-            if seed_heads:
-                dried = (
-                    int(rng.integers(86, 118)),
-                    int(rng.integers(92, 124)),
-                    int(rng.integers(42, 64)),
-                )
-                _stamp_leaf(rgba, px, py, rng.uniform(36, 68), rng.uniform(10, 18), angle, dried, rng)
-                for b in range(22):
-                    bx = int(px + rng.normal(0, 10))
-                    by = int(py + 8 + rng.normal(0, 12))
-                    if 1 <= bx < w - 3 and 1 <= by < h - 3:
-                        col = (118 + int(rng.integers(0, 22)), 108 + int(rng.integers(0, 16)), 52, 255)
-                        rgba[by : by + 3, bx : bx + 3] = col
-            else:
-                dried = (
-                    int(rng.integers(72, 112)),
-                    int(rng.integers(86, 124)),
-                    int(rng.integers(38, 62)),
-                )
-                _stamp_leaf(
-                    rgba,
-                    px,
-                    py,
-                    rng.uniform(52, 108),
-                    rng.uniform(16, 32),
-                    angle,
-                    dried,
-                    rng,
-                )
+    if seed_heads:
+        cx = w // 2
+        rgba[70:210, cx - 6 : cx + 6] = (92, 70, 38, 255)
+        for i in range(48):
+            t = i / 47
+            ang = rng.uniform(0, math.tau)
+            rad = 16 + 70 * math.sin(t * math.pi)
+            px = cx + math.cos(ang) * rad * 0.55
+            py = 120 + t * 280
+            dried = (
+                int(rng.integers(128, 162)),
+                int(rng.integers(108, 140)),
+                int(rng.integers(54, 80)),
+            )
+            _stamp_leaf(rgba, px, py, rng.uniform(28, 48), rng.uniform(8, 14), math.degrees(ang) + 90, dried, rng)
+            for _ in range(5):
+                bx = int(px + rng.normal(0, 7))
+                by = int(py + rng.normal(0, 8))
+                if 2 <= bx < w - 3 and 2 <= by < h - 3:
+                    rgba[by : by + 3, bx : bx + 3] = (
+                        154 + int(rng.integers(0, 22)),
+                        126 + int(rng.integers(0, 16)),
+                        64,
+                        255,
+                    )
+    else:
+        dried = (
+            int(rng.integers(78, 108)),
+            int(rng.integers(86, 116)),
+            int(rng.integers(38, 58)),
+        )
+        _stamp_leaf(rgba, w * 0.50, 70, 360, 92, 0, dried, rng)
+        _stamp_leaf(rgba, w * 0.48, 150, 220, 58, 8, (dried[0] - 10, dried[1] - 8, dried[2] - 2), rng)
     return rgba
 
 
@@ -310,6 +448,7 @@ def main() -> None:
     write_jpg(ART / "wall_paper_b.jpg", aged_paper(19, 13))
     write_jpg(ART / "wall_paper_c.jpg", aged_paper(29, 16))
     write_jpg(ART / "bottle_label.jpg", bottle_label())
+    write_jpg(ART / "bottle_glass.jpg", bottle_glass())
     write_png(ART / "herb_bunch.png", herb_sprite(3, False))
     write_png(ART / "herb_seed.png", herb_sprite(9, True))
     print(f"wrote textures in {ART}")
