@@ -1256,11 +1256,127 @@ def parlor_flame_materials(scene: Scene) -> list[int]:
     return materials
 
 
+def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: float, floor_y: float, scale: float, yaw: float) -> None:
+    """Cover the pale parlor surround with coursed stone. The firebox stays untouched."""
+    extras = {"part": "fireplace", "dressed_trim": True}
+    stone, joint = mats["marble"], mats["ashlar_joint"]
+    gap = 0.012
+    proud = 0.008
+
+    def world(nx, ny, nz):
+        return (cx + nx * scale, floor_y + ny * scale, cz + nz * scale)
+
+    def panel(tag, origin, axis_u, axis_v, u0, u1, v0, v1, block, proud_dir=1.0):
+        # Joint bed, then running-bond blocks proud of the marble face.
+        u_mid = (u0 + u1) / 2.0
+        v_mid = (v0 + v1) / 2.0
+        span_u = u1 - u0
+        span_v = v1 - v0
+        bed = [0.0, 0.0, 0.0]
+        bed[axis_u] = span_u
+        bed[axis_v] = span_v
+        bed_axis = 3 - axis_u - axis_v
+        bed[bed_axis] = 0.006
+        bed_pos = list(origin)
+        bed_pos[axis_u] += u_mid
+        bed_pos[axis_v] += v_mid
+        bed_pos[bed_axis] += proud_dir * proud * 0.45
+        add_box(scene, f"{name}_{tag}_joints", tuple(bed), tuple(bed_pos), yaw, joint, extras)
+        course = 0
+        v = v0
+        while v < v1 - 0.01:
+            v_next = min(v1, v + block[1])
+            height = v_next - v - gap
+            if height < 0.02:
+                break
+            shift = 0.0 if course % 2 == 0 else block[0] * 0.5
+            u = u0 - shift
+            piece = 0
+            while u < u1 - 0.008:
+                u_a = max(u0, u)
+                u_b = min(u1, u + block[0])
+                width = u_b - u_a - gap
+                if width >= 0.025:
+                    size = [0.0, 0.0, 0.0]
+                    size[axis_u] = width
+                    size[axis_v] = height
+                    size[bed_axis] = 0.012
+                    pos = list(origin)
+                    pos[axis_u] += (u_a + u_b) / 2.0
+                    pos[axis_v] += (v + v_next) / 2.0
+                    pos[bed_axis] += proud_dir * proud
+                    add_box(scene, f"{name}_{tag}_{course}_{piece}", tuple(size), tuple(pos), yaw, stone, extras)
+                    piece += 1
+                u += block[0]
+            v = v_next
+            course += 1
+
+    # Front jambs, lintel, and hearth sill. Native marble face sits at z = 0.16.
+    front = world(0.0, 0.0, 0.168)
+    jamb_in = 0.890 * scale
+    jamb_out = 1.145 * scale
+    outer = 1.58 * scale
+    sill_y0 = 0.50 * scale
+    sill_y1 = 0.722 * scale
+    lintel_y0 = 1.879 * scale
+    lintel_y1 = 2.46 * scale
+    panel("jamb_l", (cx - jamb_out, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
+    panel("jamb_r", (cx + jamb_in, floor_y, front[2]), 0, 1, 0.0, jamb_out - jamb_in, sill_y1, lintel_y0, (0.070, 0.105))
+    panel("lintel", (cx - outer, floor_y, front[2]), 0, 1, 0.0, outer * 2.0, lintel_y0, lintel_y1, (0.20, 0.11))
+    panel("sill", (cx - outer, floor_y, front[2]), 0, 1, 0.0, outer * 2.0, sill_y0, sill_y1, (0.20, 0.10))
+
+    # Outer pilasters and the projecting plinth still read as plain marble slabs.
+    pier_front = world(0.0, 0.0, 0.256)[2]
+    panel("pier_l", (cx - outer, floor_y, pier_front), 0, 1, 0.0, outer - jamb_out + 0.01, 0.50 * scale, 2.10 * scale, (0.12, 0.11))
+    panel("pier_r", (cx + jamb_out - 0.01, floor_y, pier_front), 0, 1, 0.0, outer - jamb_out + 0.01, 0.50 * scale, 2.10 * scale, (0.12, 0.11))
+    plinth_front = world(0.0, 0.0, 0.414)[2]
+    panel("plinth", (cx - outer, floor_y, plinth_front), 0, 1, 0.0, outer * 2.0, 0.28 * scale, 0.52 * scale, (0.20, 0.10))
+    panel("base", (cx - outer, floor_y, plinth_front), 0, 1, 0.0, outer * 2.0, 0.0, 0.30 * scale, (0.22, 0.12))
+    # Horizontal shelf tops still read as plain marble lips in front of the firebox floor.
+    panel("shelf_top", (cx - 1.14 * scale, floor_y + 0.616 * scale, cz), 0, 2, 0.0, 2.28 * scale, 0.10 * scale, 0.230 * scale, (0.18, 0.08))
+    panel("step_top", (cx - outer, floor_y + 0.504 * scale, cz), 0, 2, 0.0, outer * 2.0, 0.22 * scale, 0.328 * scale, (0.18, 0.07))
+    panel("base_top", (cx - 1.63 * scale, floor_y + 0.298 * scale, cz), 0, 2, 0.0, 3.26 * scale, 0.30 * scale, 0.414 * scale, (0.20, 0.08))
+    for side, sign in (("l", -1.0), ("r", 1.0)):
+        panel(
+            f"outer_{side}",
+            (cx + sign * (outer + 0.004), floor_y, cz),
+            2,
+            1,
+            -0.20 * scale,
+            0.26 * scale,
+            0.30 * scale,
+            2.20 * scale,
+            (0.12, 0.11),
+            proud_dir=sign,
+        )
+
+    # Inner jamb reveals face the firebox. Keep them outside the brick lining.
+    reveal_z0 = -0.42 * scale
+    reveal_z1 = 0.175 * scale
+    for side, sign in (("l", -1.0), ("r", 1.0)):
+        face_x = cx + sign * (jamb_in - 0.002)
+        origin = (face_x, floor_y, cz)
+        panel(
+            f"reveal_{side}",
+            origin,
+            2,
+            1,
+            reveal_z0,
+            reveal_z1,
+            sill_y1,
+            lintel_y0,
+            (0.11, 0.105),
+            proud_dir=-sign,
+        )
+
+
 def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
     extras = {"part": "fireplace", "dressed_trim": True}
     cx, cz = center
     scale = width / FIREPLACE_NATIVE[0]
     append_gltf(scene, QUATERNIUS / "fireplace", name, (cx, floor_y, cz), yaw, (scale, scale, scale))
+    if name == "parlor_hearth":
+        add_parlor_surround(scene, mats, name, cx, cz, floor_y, scale, yaw)
     metal, coal, ember, soot = mats["metal"], mats["coal"], mats["ember"], mats["soot"]
     brick, ash, log, log_end = mats["firebrick"], mats["ash"], mats["log"], mats["log_end"]
     opening = FIREPLACE_OPENING
