@@ -536,6 +536,18 @@ def build_materials(scene: Scene) -> dict[str, int]:
     log_end_tex = scene.texture_bytes("parlor-log-end-grain", "log_end_grain", log_end_grain_png(), "image/png")
     mats["log_end"] = scene.material_pbr("log_end", (1, 1, 1), texture=log_end_tex, roughness=0.82, emissive=(0.18, 0.12, 0.06), emissive_texture=log_end_tex, double_sided=True)
     mats["firebrick"] = scene.material_pbr("firebrick", (0.86, 0.70, 0.58), texture=brick[0], normal=brick[1], rough_tex=brick[2], roughness=1, emissive=(0.16, 0.08, 0.04), emissive_texture=brick[0], double_sided=True)
+    # The dentil-shelf underside faces down and reads as a near-black strip. Lift the same brick without washing it to white.
+    mats["shelf_underside"] = scene.material_pbr(
+        "shelf_underside",
+        (0.92, 0.74, 0.60),
+        texture=brick[0],
+        normal=brick[1],
+        rough_tex=brick[2],
+        roughness=1,
+        emissive=(0.42, 0.26, 0.14),
+        emissive_texture=brick[0],
+        double_sided=True,
+    )
     mats["mortar"] = scene.material_pbr("mortar", (0.33, 0.30, 0.26), roughness=0.96, double_sided=True)
     mats["panel"] = scene.material_pbr("panel", (0.55, 0.40, 0.26), texture=wood[0], normal=wood[1], roughness=0.72, double_sided=True)
     mats["coal"] = scene.material_pbr("coal", (0.22, 0.14, 0.10), roughness=0.92, emissive=(0.06, 0.02, 0.008), double_sided=True)
@@ -1509,6 +1521,19 @@ def add_parlor_surround(scene: Scene, mats: dict, name: str, cx: float, cz: floa
         (cx, soffit_y + 0.001, front[2] + 0.018),
         yaw,
         mats["lintel_soffit"],
+        extras,
+    )
+    # The visible band under the dentil shelf is the down-facing throat brick, which reads near black.
+    # Cover only that band, in front of the deeper throat and behind the accepted soffit.
+    under_front = cz + 0.108 * scale
+    under_back = cz - 0.210 * scale
+    add_box(
+        scene,
+        f"{name}_shelf_underside",
+        (jamb_in * 2.0 - 0.12, 0.004, under_front - under_back),
+        (cx, floor_y + 1.824 * scale, (under_front + under_back) / 2.0),
+        yaw,
+        mats["shelf_underside"],
         extras,
     )
     # Hearth shelf face and top lip. The shelf nose sits in front of the marble face at z = 0.16.
