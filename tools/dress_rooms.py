@@ -1671,6 +1671,53 @@ def add_back_door_leaf_face(scene: Scene, mats: dict) -> None:
     face_quad("back_door_leaf_handle_shadow_lever", 0.986, 1.148, -7.198, 1.086, 1.168, -7.198, handle_shadow)
 
 
+def add_study_door_leaf_face(scene: Scene, mats: dict) -> None:
+    """Dress the far-door leaf with the same raised frame as the swung leaf.
+
+    The Door_8 panels are only shallow lines from the hall. A recessed face,
+    raised stiles, rails, and panels sit on that leaf. The handle stays in
+    front, and the frame, side door, and swung leaf stay where they are.
+    """
+    extras = {"part": "door_leaf", "dressed_trim": True, "module_id": "study_door"}
+    wood, recess, groove = mats["hall_wood"], mats["leaf_panel"], mats["leaf_groove"]
+
+    def face_quad(name, x0, y0, x1, y1, z, material):
+        scene.add_mesh(
+            name,
+            [x0, y0, z, x1, y0, z, x1, y1, z, x0, y1, z],
+            [0, 0, 1] * 4,
+            [0, 0, 1, 0, 1, 1, 0, 1],
+            [0, 1, 2, 0, 2, 3],
+            material,
+            extras,
+        )
+
+    # Hall face of the far leaf is about z=-10.733. Keep the relief behind the handle cover.
+    leaf_x0, leaf_x1 = -0.246, 0.646
+    recess_z = -10.728
+    face_quad("study_door_leaf_recess", leaf_x0, 0.02, leaf_x1, 2.08, recess_z, recess)
+
+    stile_z = -10.704
+    stile_depth = 0.040
+    add_box(scene, "study_door_leaf_stile_l", (0.086, 2.02, stile_depth), (-0.195, 1.05, stile_z), 0, wood, extras)
+    add_box(scene, "study_door_leaf_stile_r", (0.078, 2.02, stile_depth), (0.599, 1.05, stile_z), 0, wood, extras)
+    add_box(scene, "study_door_leaf_rail_top", (0.70, 0.09, stile_depth), (0.200, 1.985, stile_z), 0, wood, extras)
+    add_box(scene, "study_door_leaf_rail_lock", (0.70, 0.085, stile_depth), (0.200, 1.085, stile_z), 0, wood, extras)
+    add_box(scene, "study_door_leaf_rail_bot", (0.70, 0.11, stile_depth), (0.200, 0.145, stile_z), 0, wood, extras)
+
+    add_box(scene, "study_door_leaf_groove_l", (0.016, 1.78, 0.006), (-0.140, 1.05, -10.724), 0, groove, extras)
+    add_box(scene, "study_door_leaf_groove_r", (0.016, 1.78, 0.006), (0.540, 1.05, -10.724), 0, groove, extras)
+    add_box(scene, "study_door_leaf_groove_upper", (0.64, 0.014, 0.006), (0.200, 1.918, -10.724), 0, groove, extras)
+    add_box(scene, "study_door_leaf_groove_lock_u", (0.64, 0.014, 0.006), (0.200, 1.138, -10.724), 0, groove, extras)
+    add_box(scene, "study_door_leaf_groove_lock_d", (0.64, 0.014, 0.006), (0.200, 1.032, -10.724), 0, groove, extras)
+    add_box(scene, "study_door_leaf_groove_bot", (0.64, 0.014, 0.006), (0.200, 0.214, -10.724), 0, groove, extras)
+
+    panel_z = -10.714
+    panel_depth = 0.024
+    add_box(scene, "study_door_leaf_panel_upper", (0.62, 0.74, panel_depth), (0.200, 1.528, panel_z), 0, wood, extras)
+    add_box(scene, "study_door_leaf_panel_lower", (0.62, 0.76, panel_depth), (0.200, 0.612, panel_z), 0, wood, extras)
+
+
 def add_study_door_handle(scene: Scene, mats: dict) -> None:
     """Replace the far door's flat plate with a lever handle that has thickness.
 
@@ -1926,6 +1973,7 @@ def dress(slug: str) -> None:
         add_back_door_closure(scene, mats)
         add_hall_right_wall(scene, mats)
         add_back_door_leaf_face(scene, mats)
+        add_study_door_leaf_face(scene, mats)
         add_study_door_handle(scene, mats)
         add_hall_side_panel(scene, mats)
         add_duty_desk_drawers(scene, mats)
