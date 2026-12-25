@@ -62,6 +62,11 @@ HIDE = {
         "hearth_ember",
         "door_back",
         "prop_ledger_open",
+        "hidden_drawer",
+        "prop_mortar",
+        "prop_herb_bundle",
+        "gas_lamp_alley",
+        "gas_lamp_head",
     },
     "baker_street_221b": {
         "armchair",
@@ -151,18 +156,32 @@ FACADE_WINDOWS = {
 # Furniture sits on the walking surface. Scale is metres / native size, applied in model space.
 PLACEMENTS = {
     "whitechapel_apothecary": [
-        {"model": "painted_wooden_table", "name": "shop_counter", "pos": (0.85, 0.0, 0.70), "yaw": 0, "scale": (0.92, 0.99, 0.44)},
+        {"model": "ClassicConsole_01", "name": "shop_counter", "pos": (0.85, 0.0, 0.62), "yaw": 0, "scale": (1.42, 1.0, 0.92)},
+        {"model": "painted_wooden_nightstand", "name": "counter_drawer", "pos": (-0.55, 0.0, 0.62), "yaw": 0, "scale": (1, 1, 1)},
         {"model": "dining_chair_02", "name": "hearth_chair", "pos": (-0.70, 0.0, -1.85), "yaw": 20, "scale": (1, 1, 1)},
-        {"model": "wooden_stool_01", "name": "hearth_stool", "pos": (-2.05, 0.0, -0.85), "yaw": 0, "scale": (1, 1, 1)},
+        {"model": "fishermans_hat", "name": "chair_hat", "pos": (-0.70, 0.48, -1.85), "yaw": 20, "scale": (1, 1, 1)},
+        {"model": "painted_wooden_stool", "name": "hearth_stool", "pos": (-2.05, 0.0, -0.85), "yaw": 15, "scale": (1, 1, 1)},
         {"model": "wooden_bookshelf_worn", "name": "shop_shelf", "pos": (-2.55, 0.0, 1.35), "yaw": 90, "scale": (1, 1, 1)},
-        {"model": "vintage_oil_lamp", "name": "counter_lamp", "pos": (0.15, 0.95, 0.62), "yaw": 0, "scale": (0.55, 0.55, 0.55)},
-        {"model": "wine_bottles_01", "name": "counter_bottle_a", "pos": (0.42, 0.95, 0.62), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "wine_bottles_01", "name": "counter_bottle_b", "pos": (0.55, 0.95, 0.70), "yaw": 40, "scale": (1, 1, 1)},
-        {"books": (0, 3, 6, 9, 12), "name": "counter_books", "pos": (0.70, 0.95, 0.58), "yaw": 188, "gap": 0.008, "lean": 0, "scale": 1.22},
-        {"books": (14,), "name": "counter_open_book", "pos": (1.08, 0.95, 0.62), "yaw": 100, "gap": 0.0, "lean": 0, "scale": 1.05, "flat": True},
+        {"model": "vintage_oil_lamp", "name": "counter_lamp", "pos": (0.22, 0.95, 0.58), "yaw": 0, "scale": (0.55, 0.55, 0.55)},
+        {"model": "wine_bottles_01", "name": "counter_bottle_a", "pos": (0.48, 0.95, 0.58), "yaw": 0, "scale": (1, 1, 1)},
+        {"model": "wine_bottles_01", "name": "counter_bottle_b", "pos": (0.62, 0.95, 0.66), "yaw": 40, "scale": (1, 1, 1)},
+        {"model": "ceramic_vase_01", "name": "counter_jar_a", "pos": (0.36, 0.95, 0.70), "yaw": 0, "scale": (0.42, 0.42, 0.42)},
+        {"model": "antique_ceramic_vase_01", "name": "counter_jar_b", "pos": (0.50, 0.95, 0.72), "yaw": 25, "scale": (0.38, 0.38, 0.38)},
+        {"model": "wooden_bowl_01", "name": "counter_mortar", "pos": (1.12, 0.95, 0.58), "yaw": 15, "scale": (0.72, 0.85, 0.72)},
+        {"books": (0, 3, 6, 9, 12), "name": "counter_books", "pos": (0.78, 0.95, 0.54), "yaw": 188, "gap": 0.008, "lean": 0, "scale": 1.22},
+        {"books": (14,), "name": "counter_open_book", "pos": (1.22, 0.95, 0.56), "yaw": 100, "gap": 0.0, "lean": 0, "scale": 1.05, "flat": True},
         {"books": (2, 5, 8, 11, 15, 17), "name": "shelf_books", "pos": (-2.28, 0.78, 1.18), "yaw": 90, "gap": 0.007, "lean": 4, "scale": 1.05},
-        {"model": "chemistry_set", "name": "counter_chemistry", "pos": (1.18, 0.95, 0.86), "yaw": 20, "scale": (1, 1, 1)},
-        {"model": "painted_wooden_cabinet", "name": "shop_cabinet", "pos": (-2.72, 0.38, -0.15), "yaw": 90, "scale": (1, 1, 1)},
+        {"model": "chemistry_set", "name": "counter_chemistry", "pos": (1.28, 0.95, 0.78), "yaw": 20, "scale": (0.82, 0.82, 0.82)},
+        {"model": "painted_wooden_cabinet", "name": "shop_cabinet", "pos": (-2.72, 0.0, -0.15), "yaw": 90, "scale": (1, 1, 1)},
+        {"model": "wicker_basket_01", "name": "herb_basket", "pos": (-2.42, 0.78, 1.55), "yaw": 90, "scale": (0.85, 0.85, 0.85)},
+        {"model": "nettle_plant", "name": "herb_bundle", "pos": (-2.55, 0.86, 1.55), "yaw": 90, "scale": (0.28, 0.55, 0.28)},
+        {"model": "lantern_chandelier_01", "name": "shop_ceiling_lamp", "pos": (0.0, 3.09, 0.0), "yaw": 0, "scale": (1, 1, 1)},
+        {"model": "street_lamp_01", "name": "alley_gas_lamp", "pos": (-1.35, 0.0, 8.4), "yaw": 90, "scale": (0.62, 0.62, 0.62)},
+        {"model": "wooden_lantern_01", "name": "alley_lantern_a", "pos": (0.0, 2.12, 10.5), "yaw": 0, "scale": (1.15, 1.15, 1.15)},
+        {"model": "wooden_lantern_01", "name": "alley_lantern_b", "pos": (0.0, 2.12, 15.09), "yaw": 20, "scale": (1.15, 1.15, 1.15)},
+        {"model": "wooden_lantern_01", "name": "upstairs_lantern", "pos": (0.0, 5.22, 0.0), "yaw": 0, "scale": (1.2, 1.2, 1.2)},
+        {"model": "street_lamp_01", "name": "street_lamp_a", "pos": (-2.4, 0.0, 21.6), "yaw": 0, "scale": (0.78, 0.78, 0.78)},
+        {"model": "street_lamp_01", "name": "street_lamp_b", "pos": (2.4, 0.0, 24.4), "yaw": 180, "scale": (0.78, 0.78, 0.78)},
     ],
     "baker_street_221b": [
         {"model": "ArmChair_01", "name": "parlor_armchair", "pos": (-1.30, 2.90, -9.35), "yaw": 200, "scale": (1, 1, 1)},
@@ -354,6 +373,39 @@ def box_arrays(sx, sy, sz, tile=1.6):
     return positions, normals, uvs, indices
 
 
+def flame_arrays(radius, height, segments=14):
+    rings = (
+        (0.00, 0.62),
+        (0.16, 1.00),
+        (0.38, 0.82),
+        (0.62, 0.48),
+        (0.82, 0.20),
+        (1.00, 0.03),
+    )
+    positions, normals, uvs, indices = [], [], [], []
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        nx = math.cos((a0 + a1) / 2.0)
+        nz = math.sin((a0 + a1) / 2.0)
+        for r in range(len(rings) - 1):
+            y0, s0 = rings[r]
+            y1, s1 = rings[r + 1]
+            corners = (
+                (math.cos(a0) * radius * s0, y0 * height, math.sin(a0) * radius * s0),
+                (math.cos(a1) * radius * s0, y0 * height, math.sin(a1) * radius * s0),
+                (math.cos(a1) * radius * s1, y1 * height, math.sin(a1) * radius * s1),
+                (math.cos(a0) * radius * s1, y1 * height, math.sin(a0) * radius * s1),
+            )
+            base = len(positions) // 3
+            for corner, uv in zip(corners, ((i / segments, y0), ((i + 1) / segments, y0), ((i + 1) / segments, y1), (i / segments, y1))):
+                positions.extend(corner)
+                normals.extend((nx, 0.25, nz))
+                uvs.extend(uv)
+            indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    return positions, normals, uvs, indices
+
+
 def cylinder_arrays(radius, height, segments=14, tile=1.2):
     positions, normals, uvs, indices = [], [], [], []
     hy = height / 2
@@ -463,6 +515,9 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
     mats["ember"] = scene.material_pbr("ember", (0.70, 0.26, 0.06), roughness=0.58, emissive=(0.78, 0.24, 0.05), double_sided=True)
     mats["glass"] = scene.material_pbr("glass", (0.78, 0.86, 0.88), metallic=0.05, roughness=0.08, alpha=0.22)
+    mats["window_glass"] = scene.material_pbr("window_glass", (0.72, 0.82, 0.84), metallic=0.18, roughness=0.03, alpha=0.18)
+    mats["flame_outer"] = scene.material_pbr("flame_outer", (0.86, 0.28, 0.05), roughness=0.48, emissive=(0.62, 0.18, 0.03), double_sided=True)
+    mats["flame_inner"] = scene.material_pbr("flame_inner", (0.96, 0.62, 0.16), roughness=0.40, emissive=(0.78, 0.40, 0.08), double_sided=True)
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
     mats["marker_exit"] = scene.material_pbr("marker_exit", (0.25, 0.55, 0.85))
@@ -935,7 +990,37 @@ def add_fire_log(scene: Scene, name: str, radius: float, length: float, position
         add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
 
 
-def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
+def add_hearth_flames(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0) -> None:
+    extras = {"part": "fireplace", "dressed_trim": True, "flame": True}
+    cx, cz = center
+    scale = width / FIREPLACE_NATIVE[0]
+    opening = FIREPLACE_OPENING
+    y0 = floor_y + opening["y0"] * scale
+    back = cz + opening["back_z"] * scale
+    front = cz + opening["front_z"] * scale
+    mid_z = (back + front) / 2.0
+    flames = (
+        (0.00, -0.04, 0.00, 0.105, 0.40, 4, -3),
+        (-0.09, -0.03, 0.02, 0.082, 0.34, -8, 6),
+        (0.10, -0.035, -0.01, 0.078, 0.33, 10, -6),
+        (-0.04, -0.02, -0.03, 0.070, 0.36, -3, 9),
+        (0.05, -0.025, 0.03, 0.066, 0.32, 7, -8),
+        (-0.14, -0.02, 0.01, 0.055, 0.28, -14, 5),
+        (0.15, -0.02, 0.00, 0.052, 0.26, 13, -7),
+        (0.00, -0.01, -0.02, 0.048, 0.30, 0, 4),
+    )
+    yaw_r = math.radians(yaw or 0)
+    cy, sy = math.cos(yaw_r), math.sin(yaw_r)
+    for i, (dx, lift, dz, radius, height, flame_yaw, pitch) in enumerate(flames):
+        material = mats["flame_inner"] if i % 2 else mats["flame_outer"]
+        arrays = flame_arrays(radius * (width / 1.42), height * (width / 1.42), 16)
+        px = cx + dx * cy + dz * sy
+        pz = mid_z - dx * sy + dz * cy
+        positions, normals = transform(arrays[0], arrays[1], (px, y0 + 0.06 + lift, pz), yaw + flame_yaw, pitch)
+        scene.add_mesh(f"{name}_flame_{i}", positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, width: float, yaw: float = 0.0, flames: bool = False) -> None:
     extras = {"part": "fireplace", "dressed_trim": True}
     cx, cz = center
     scale = width / FIREPLACE_NATIVE[0]
@@ -987,6 +1072,9 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             log_yaw,
             pitch,
         )
+    if flames:
+        add_hearth_flames(scene, mats, name, center, floor_y, width, yaw)
+        return
     # Small ember lumps sit under the logs, behind the grate, not as a front bar.
     chunks = (
         (-0.12, 0.010, -0.01, 0.055, 0.022, 0.040),
@@ -2260,6 +2348,62 @@ def close_visible_shell(scene: Scene, layout: dict, mats: dict) -> None:
     _close_connectors(scene, modules, connectors, regions, mats, extras, ceiling_extras)
 
 
+def add_whitechapel_windows(scene: Scene, layout: dict, mats: dict) -> None:
+    extras = {"part": "window_frame", "dressed_trim": True}
+    for module in layout["modules"]:
+        if module.get("part") != "window":
+            continue
+        sx, sy, sz = module["size"]
+        yaw = module.get("yaw", 0) or 0
+        if sx <= sz:
+            bars = [
+                ("h", (min(sx, sz) + 0.03, 0.028, sz * 0.92), (0, 0, 0)),
+                ("v1", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, -sz * 0.25)),
+                ("v2", (min(sx, sz) + 0.03, sy * 0.92, 0.028), (0, 0, sz * 0.25)),
+            ]
+            outward = (-0.42, 0, 0)
+            backdrop = (0.08, sy + 0.7, sz + 0.9)
+        else:
+            bars = [
+                ("h", (sx * 0.92, 0.028, min(sx, sz) + 0.03), (0, 0, 0)),
+                ("v1", (0.028, sy * 0.92, min(sx, sz) + 0.03), (-sx * 0.25, 0, 0)),
+                ("v2", (0.028, sy * 0.92, min(sx, sz) + 0.03), (sx * 0.25, 0, 0)),
+            ]
+            outward = (0, 0, 0.42)
+            backdrop = (sx + 0.9, sy + 0.7, 0.08)
+        for suffix, size, local in bars:
+            add_box(scene, f"{module['id']}_muntin_{suffix}", size, module_point(module, local), yaw, mats["wood"], extras)
+        back_pos = (
+            module["position"][0] + outward[0],
+            module["position"][1],
+            module["position"][2] + outward[2],
+        )
+        add_box(scene, f"{module['id']}_outside", backdrop, back_pos, yaw, mats["brick"], {"part": "window_view", "dressed_trim": True})
+
+
+def add_whitechapel_light_anchors(scene: Scene, layout: dict) -> None:
+    for module in layout["modules"]:
+        light = module.get("light")
+        if not light:
+            continue
+        extras = {
+            "module_id": module["id"],
+            "editable": True,
+            "role": module.get("role", "blockout"),
+            "part": module.get("part"),
+            "kind": "light",
+            "light_kind": light.get("kind", "ceiling"),
+            "intensity": light.get("intensity", 1.6),
+            "distance": light.get("distance", 8.0),
+            "color": [1.0, 0.84, 0.48],
+        }
+        # Keep the accepted dressed lamp height: ceiling fixtures previously sat
+        # 0.72 m below the cube centre, other fixtures 0.12 m below it.
+        drop = 0.67 if extras["light_kind"] == "ceiling" else 0.07
+        pos = module["position"]
+        scene.add_empty(module["id"], (pos[0], pos[1] - drop, pos[2]), extras)
+
+
 def dress(slug: str) -> None:
     layout = json.loads((ROOT / "source" / "layouts" / f"{slug}.json").read_text())
     scene = Scene(layout["id"])
@@ -2267,6 +2411,8 @@ def dress(slug: str) -> None:
     hidden = HIDE[slug]
     for module in layout["modules"]:
         if module["id"] in hidden:
+            continue
+        if slug == "whitechapel_apothecary" and module.get("part") == "light":
             continue
         if module.get("part") == "step" and str(module["id"]).startswith("stair"):
             continue
@@ -2280,6 +2426,8 @@ def dress(slug: str) -> None:
             arrays = box_arrays(*size, tile=tile)
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
+        if slug == "whitechapel_apothecary" and key == "glass":
+            key = "window_glass"
         extras = {
             "module_id": module["id"],
             "editable": True,
@@ -2301,7 +2449,9 @@ def dress(slug: str) -> None:
         add_paneled_door(scene, by_id[door_id], mats["wood"], mats["brass"])
     add_closed_stairs(scene, layout["modules"], mats["wood"], mats["stone"], slug)
     if slug == "whitechapel_apothecary":
-        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0)
+        add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0, flames=True)
+        add_whitechapel_windows(scene, layout, mats)
+        add_whitechapel_light_anchors(scene, layout)
     elif slug == "baker_street_221b":
         add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
