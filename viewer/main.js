@@ -31,7 +31,7 @@ const fill = new THREE.DirectionalLight(0xd5deea, 0.0);
 fill.position.set(-5, 4, -3);
 scene.add(fill, fill.target);
 
-function attachMapLights(mapScene, night, dressed) {
+function attachMapLights(mapScene, night, dressed, baker=false) {
   mapScene.traverse((obj) => {
     const extras = obj.userData || {};
     if (extras.kind !== "light") return;
@@ -41,8 +41,9 @@ function attachMapLights(mapScene, night, dressed) {
     // Hang the lamp into the room and lower the candela so the fixture and the
     // plaster around it stay short of clipping.
     const ceiling = extras.light_kind === "ceiling";
+    const cap = baker ? 3.4 : 0.85;
     const intensity = dressed
-      ? Math.min(base, ceiling ? 0.55 : 0.85) * (night ? 0.45 : 1)
+      ? Math.min(base, ceiling ? 0.55 : cap) * (night ? 0.45 : 1)
       : base * (night ? 0.45 : 1);
     const distance = extras.distance || 8;
     const lamp = new THREE.PointLight(
@@ -62,7 +63,7 @@ function attachMapLights(mapScene, night, dressed) {
   });
 }
 
-function applyRoomLights(mapScene, night, dressed) {
+function applyRoomLights(mapScene, night, dressed, baker) {
   hemi.intensity = night ? 0.14 : 0.42;
   hemi.color.set(0xc9d2dc);
   hemi.groundColor.set(0x3a2a20);
@@ -82,7 +83,22 @@ function applyRoomLights(mapScene, night, dressed) {
     key.position.set(4.5, 7.5, 3.2);
     fill.intensity = night ? 0.55 : 0.88;
     fill.color.set(night ? 0x8ea0b8 : 0xd5deea);
-    attachMapLights(mapScene, night, true);
+    if (baker) {
+      // 221B keeps the dressed-room bounce so leather, books, wood, and paper
+      // stay readable. The key is cool window light. Fire, sconces, and the
+      // desk lamp add the warm pools. Whitechapel and Scotland Yard keep the
+      // shared dressed-room fill.
+      renderer.toneMappingExposure = night ? 1.00 : 1.10;
+      hemi.color.set(0xdce4ec);
+      hemi.intensity = night ? 0.48 : 1.24;
+      hemi.groundColor.set(0xe6d2ba);
+      key.intensity = night ? 0.18 : 0.28;
+      key.color.set(night ? 0x8ea0b8 : 0xa9bacb);
+      key.position.set(6.3, 5.7, -6.7);
+      fill.intensity = night ? 0.10 : 0.22;
+      fill.color.set(0x9aadc0);
+    }
+    attachMapLights(mapScene, night, true, baker);
     return;
   }
   renderer.toneMapping = THREE.NoToneMapping;
@@ -227,7 +243,8 @@ async function showScene(sceneId, beatId) {
   root.add(mapGltf.scene);
   const night = String(currentScene.location_id || "").includes("night");
   const dressed = DRESSED_MAPS.has(currentScene.map);
-  applyRoomLights(mapGltf.scene, night, dressed);
+  const baker = currentScene.map === "assets/maps/baker_street_221b.glb";
+  applyRoomLights(mapGltf.scene, night, dressed, baker);
 
   const markers = markerNodes(mapGltf.scene);
   markerList.innerHTML = markers

@@ -46,6 +46,9 @@ MATERIAL_FOR_COLOR = {
     "paper": "paper",
     "cloth": "leather",
     "ember": "ember",
+    "wallpaper": "wallpaper",
+    "ceiling_dark": "ceiling_dark",
+    "parlor_floor": "parlor_floor",
 }
 
 HIDE = {
@@ -80,6 +83,14 @@ HIDE = {
         "fire",
         "mantel",
         "door_leaf",
+        "sovereign_block",
+        "newspaper_pile",
+        "matches",
+        "prop_violin_case",
+        "prop_pipe_rack",
+        "prop_gas_lamp_parlor",
+        "light_ceiling_parlor",
+        "wall_parlor_east",
     },
     "scotland_yard": {
         "duty_desk",
@@ -192,19 +203,7 @@ PLACEMENTS = {
         {"model": "street_lamp_01", "name": "street_lamp_a", "pos": (-2.4, 0.0, 21.6), "yaw": 0, "scale": (0.78, 0.78, 0.78)},
         {"model": "street_lamp_01", "name": "street_lamp_b", "pos": (2.4, 0.0, 24.4), "yaw": 180, "scale": (0.78, 0.78, 0.78)},
     ],
-    "baker_street_221b": [
-        {"model": "ArmChair_01", "name": "parlor_armchair", "pos": (-1.30, 2.90, -9.35), "yaw": 200, "scale": (1, 1, 1)},
-        {"model": "Sofa_01", "name": "parlor_sofa", "pos": (1.75, 2.90, -8.85), "yaw": 180, "scale": (1.05, 1, 1)},
-        {"model": "CoffeeTable_01", "name": "parlor_tea_table", "pos": (-0.20, 2.90, -8.45), "yaw": 0, "scale": (0.72, 0.92, 0.72)},
-        {"model": "SchoolDesk_01", "name": "parlor_desk", "pos": (2.45, 2.90, -7.85), "yaw": 90, "scale": (1.15, 0.86, 1)},
-        {"model": "wooden_bookshelf_worn", "name": "parlor_shelf", "pos": (2.85, 2.90, -6.35), "yaw": -90, "scale": (1, 1, 1)},
-        {"books": (1, 4, 8, 13, 16), "name": "tea_books", "pos": (-0.34, 3.36, -8.42), "yaw": 198, "gap": 0.008, "lean": 6, "scale": 1.18},
-        {"books": (2, 7, 11, 15, 19), "name": "parlor_shelf_books", "pos": (2.58, 3.62, -6.52), "yaw": -90, "gap": 0.007, "lean": -5, "scale": 1.08},
-        {"books": (18,), "name": "tea_flat_book", "pos": (0.02, 3.36, -8.58), "yaw": 80, "gap": 0.0, "lean": 0, "scale": 1.0, "flat": True},
-        {"model": "mantel_clock_01", "name": "mantel_clock", "pos": (-2.30, 4.52, -9.85), "yaw": 0, "scale": (1, 1, 1)},
-        {"model": "vintage_oil_lamp", "name": "parlor_lamp", "pos": (2.55, 3.55, -6.5), "yaw": 0, "scale": (0.7, 0.7, 0.7)},
-        {"model": "painted_wooden_cabinet", "name": "parlor_cabinet", "pos": (-2.95, 3.28, -6.15), "yaw": 90, "scale": (1, 1, 1)},
-    ],
+    "baker_street_221b": [],
     "scotland_yard": [
         {"model": "painted_wooden_table", "name": "duty_desk_mesh", "pos": (1.32, 0.0, 6.15), "yaw": 0, "scale": (0.70, 0.82, 0.78)},
         {"model": "street_lamp_01", "name": "yard_street_lamp", "pos": (2.60, 0.0, 9.40), "yaw": 0, "scale": (0.72, 0.72, 0.72)},
@@ -560,10 +559,22 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["marker_spawn"] = scene.material_pbr("marker_spawn", (0.20, 0.70, 0.35))
     mats["marker_stand"] = scene.material_pbr("marker_stand", (0.85, 0.55, 0.15))
     mats["marker_exit"] = scene.material_pbr("marker_exit", (0.25, 0.55, 0.85))
+    from dress_baker_street import add_baker_materials
+
+    add_baker_materials(scene, mats)
     return mats
 
 
-def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: float, scale) -> None:
+_GLTF_IMPORTS: dict[tuple[int, str], dict] = {}
+BAKER_IMPORT = False
+
+
+def _import_gltf(scene: Scene, folder: Path) -> dict:
+    """Copy one glTF into the scene once. Later placements reuse its meshes."""
+    key = (id(scene), str(folder.resolve()))
+    cached = _GLTF_IMPORTS.get(key)
+    if cached is not None:
+        return cached
     gltf_path = next(folder.glob("*.gltf"))
     gltf = json.loads(gltf_path.read_text())
     blob = (gltf_path.parent / gltf["buffers"][0]["uri"]).read_bytes()
@@ -571,7 +582,12 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
     for view in gltf["bufferViews"]:
         start = view.get("byteOffset", 0)
         data = blob[start : start + view["byteLength"]]
-        view_map.append(scene.add_bytes(data, view.get("target")))
+        index = scene.add_bytes(data, view.get("target"))
+        # Interleaved Mint buffers store position, normal, and uv in one stride.
+        # Dropping byteStride makes the viewer read those records as loose floats.
+        if view.get("byteStride"):
+            scene.views[index]["byteStride"] = view["byteStride"]
+        view_map.append(index)
     acc_map = []
     for acc in gltf["accessors"]:
         copied = dict(acc)
@@ -624,11 +640,107 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
             copied["occlusionTexture"] = remap_tex(copied["occlusionTexture"])
         if "emissiveTexture" in copied:
             copied["emissiveTexture"] = remap_tex(copied["emissiveTexture"])
+        # Several Mint furniture maps mark leather and wood as fully metallic.
+        if folder.name in {"leather_armchair", "wingback_armchair", "writing_desk"}:
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            if folder.name == "wingback_armchair":
+                # Brown leather grain, not the glossy vinyl the metallic atlas produced.
+                pbr["roughnessFactor"] = 0.70
+                pbr["baseColorFactor"] = [1.06, 0.96, 0.86, 1.0]
+                pbr.pop("metallicRoughnessTexture", None)
+                if "normalTexture" in copied:
+                    copied["normalTexture"]["scale"] = 1.35
+            elif pbr.get("roughnessFactor", 1) > 0.85:
+                pbr["roughnessFactor"] = 0.58
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "tufted_leather_sofa":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.66
+            pbr["baseColorFactor"] = [1.02, 0.90, 0.76, 1.0]
+            pbr.pop("metallicRoughnessTexture", None)
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "window_curtains":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.92
+            copied["pbrMetallicRoughness"] = pbr
+        # Baker-only: Poly Haven maps omit metallicFactor, which defaults to metal
+        # and turns the worn cases and round tables black under room lights.
+        if BAKER_IMPORT and folder.name == "wooden_bookshelf_worn":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.72
+            pbr["baseColorFactor"] = [0.72, 0.54, 0.38, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "sofa_02":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            pbr["baseColorFactor"] = [1.28, 1.16, 1.04, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "round_wooden_table_02":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            pbr["baseColorFactor"] = [1.55, 1.28, 1.02, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "book_encyclopedia_set_01":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.62
+            # Keep the encyclopedia leather dark. A heavy lift turns every spine into the same tan strip.
+            pbr["baseColorFactor"] = [1.22, 1.10, 0.96, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+        if BAKER_IMPORT and folder.name == "vintage_oil_lamp":
+            # The shade atlas is a floral print. The plate lamp is brass, cream glass, and a flame.
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            name = copied.get("name") or ""
+            pbr.pop("baseColorTexture", None)
+            pbr["metallicFactor"] = 0.0
+            if "glass" in name:
+                pbr["baseColorFactor"] = [0.92, 0.86, 0.68, 0.38]
+                pbr["roughnessFactor"] = 0.08
+                copied["alphaMode"] = "BLEND"
+                copied["doubleSided"] = True
+                copied["emissiveFactor"] = [0.28, 0.16, 0.05]
+            elif "flame" in name:
+                pbr["baseColorFactor"] = [1.0, 0.72, 0.28, 0.9]
+                pbr["roughnessFactor"] = 0.4
+                copied["emissiveFactor"] = [0.95, 0.48, 0.10]
+                copied["alphaMode"] = "BLEND"
+            else:
+                pbr["baseColorFactor"] = [0.62, 0.44, 0.18, 1.0]
+                pbr["metallicFactor"] = 0.78
+                pbr["roughnessFactor"] = 0.32
+            copied["pbrMetallicRoughness"] = pbr
+        # Mint tube glass is an opaque pale atlas, which hides the amber dose.
+        if BAKER_IMPORT and folder.name == "glass_test_tube":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr.pop("baseColorTexture", None)
+            pbr["baseColorFactor"] = [0.78, 0.86, 0.84, 0.16]
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.04
+            pbr.pop("metallicRoughnessTexture", None)
+            copied["pbrMetallicRoughness"] = pbr
+            copied["alphaMode"] = "BLEND"
+            copied["doubleSided"] = True
+        if BAKER_IMPORT and folder.name == "coal_ore_rock":
+            pbr = copied.setdefault("pbrMetallicRoughness", {})
+            pbr["metallicFactor"] = 0.0
+            pbr["roughnessFactor"] = 0.94
+            pbr.pop("metallicRoughnessTexture", None)
+            # Dark coal. The roughness atlas otherwise leaves the lumps glossy
+            # enough to read as pale chips under the fire.
+            pbr["baseColorFactor"] = [0.34, 0.18, 0.10, 1.0]
+            copied["pbrMetallicRoughness"] = pbr
+            copied["emissiveFactor"] = [0.28, 0.08, 0.015]
         scene.materials.append(copied)
         mat_map.append(len(scene.materials) - 1)
     mesh_map = []
     for mesh in gltf.get("meshes", []):
-        copied = {"name": f"{name}_{mesh.get('name', 'mesh')}", "primitives": []}
+        copied = {"name": f"{folder.name}_{mesh.get('name', 'mesh')}", "primitives": []}
         for prim in mesh["primitives"]:
             attrs = {key: acc_map[idx] for key, idx in prim["attributes"].items()}
             item = {"attributes": attrs, "material": mat_map[prim["material"]] if "material" in prim else 0}
@@ -637,24 +749,38 @@ def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: flo
             copied["primitives"].append(item)
         scene.meshes.append(copied)
         mesh_map.append(len(scene.meshes) - 1)
+    cached = {
+        "nodes": gltf.get("nodes", []),
+        "mesh_map": mesh_map,
+        "roots": gltf["scenes"][gltf.get("scene", 0)]["nodes"],
+    }
+    _GLTF_IMPORTS[key] = cached
+    return cached
+
+
+def append_gltf(scene: Scene, folder: Path, name: str, translation, yaw_deg: float, scale, pitch_deg: float = 0.0) -> None:
+    imported = _import_gltf(scene, folder)
+    mesh_map = imported["mesh_map"]
     node_base = len(scene.nodes)
-    child_nodes = []
-    for node in gltf.get("nodes", []):
+    for node in imported["nodes"]:
         copied = {k: v for k, v in node.items() if k not in ("mesh", "children", "camera")}
         if "mesh" in node:
             copied["mesh"] = mesh_map[node["mesh"]]
         scene.nodes.append(copied)
-        child_nodes.append(node_base + len(child_nodes))
     # Remap children after all nodes exist.
-    for i, node in enumerate(gltf.get("nodes", [])):
+    for i, node in enumerate(imported["nodes"]):
         if "children" in node:
             scene.nodes[node_base + i]["children"] = [node_base + c for c in node["children"]]
-    roots = gltf["scenes"][gltf.get("scene", 0)]["nodes"]
+    roots = imported["roots"]
     yaw = math.radians(yaw_deg or 0)
+    pitch = math.radians(pitch_deg or 0)
+    # Pitch around X, then yaw around Y, matching transform().
+    cy, sy = math.cos(yaw / 2), math.sin(yaw / 2)
+    cp, sp = math.cos(pitch / 2), math.sin(pitch / 2)
     holder = {
         "name": name,
         "translation": [float(translation[0]), float(translation[1]), float(translation[2])],
-        "rotation": [0.0, math.sin(yaw / 2), 0.0, math.cos(yaw / 2)],
+        "rotation": [cy * sp, sy * cp, -sy * sp, cy * cp],
         "scale": [float(scale[0]), float(scale[1]), float(scale[2])],
         "children": [node_base + r for r in roots],
         "extras": {"dressed_prop": True, "source_model": folder.name},
@@ -2480,10 +2606,18 @@ def dress(slug: str) -> None:
             arrays = cylinder_arrays(module.get("radius", size[0] / 2), module.get("height", size[1]))
         else:
             key_now = material_key(module)
-            tile = 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
+            if slug == "baker_street_221b":
+                from dress_baker_street import baker_material_key
+
+                key_now = baker_material_key(module, key_now)
+            tile = 0.62 if key_now == "wallpaper" else 0.7 if key_now == "plaster" else 1.05 if key_now == "ashlar" else 1.6
             arrays = box_arrays(*size, tile=tile)
         positions, normals = transform(arrays[0], arrays[1], module["position"], module.get("yaw", 0))
         key = material_key(module)
+        if slug == "baker_street_221b":
+            from dress_baker_street import baker_material_key
+
+            key = baker_material_key(module, key)
         if slug == "whitechapel_apothecary" and key == "glass":
             key = "window_glass"
         extras = {
@@ -2510,11 +2644,17 @@ def dress(slug: str) -> None:
         add_fireplace(scene, mats, "shop_hearth", (-2.2, hearth_center_z(-2.51, 1.42)), 0.0, 1.42, 0.0, flames=True)
         add_whitechapel_windows(scene, layout, mats)
         add_whitechapel_light_anchors(scene, layout)
-    elif slug == "baker_street_221b":
-        add_fireplace(scene, mats, "parlor_hearth", (-2.3, hearth_center_z(-10.22, 1.88)), 2.90, 1.88, 0.0)
     elif slug == "scotland_yard":
         add_yard_masonry(scene, layout["modules"], mats)
+    if slug == "baker_street_221b":
+        from dress_baker_street import prepare_baker_layout
+
+        prepare_baker_layout(layout)
     close_visible_shell(scene, layout, mats)
+    if slug == "baker_street_221b":
+        from dress_baker_street import add_baker_street_room
+
+        add_baker_street_room(scene, layout, mats)
     for item in PLACEMENTS[slug]:
         if "books" in item:
             place_books(scene, item)
