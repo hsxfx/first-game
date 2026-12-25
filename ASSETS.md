@@ -19,7 +19,7 @@ Copied from `cursor/opening-blockout-maps-5ebf`. Same original meshes, MIT (`LIC
 
 | Asset | Source | License |
 | --- | --- | --- |
-| New route maps and location props | Original geometry from `source/layouts`, `tools/route_props.py`, and `tools/build_route_maps.py` | MIT (`LICENSE`) |
+| New route maps and location props | Original geometry from `source/layouts`, `tools/route_props.py`, and `tools/build_route_maps.py`. Each new-map module is marked walkable floor or blocking solid. | MIT (`LICENSE`) |
 | New route map lights | Original point lights from `tools/route_lights.py`, stored on the 98 new maps. Night maps use a darker lamp. | MIT (`LICENSE`) |
 | New character placeholders | Original mannequin geometry in `tools/build_route_maps.py` | MIT (`LICENSE`) |
 | Named route cast placeholders | Original mannequins for converted-scene cast not in the opening set | MIT (`LICENSE`) |

@@ -97,11 +97,18 @@ def build_map(layout, out_glb, out_obj):
     for module in layout["modules"]:
         mesh = transform_mesh(mesh_for(module), module["position"], module.get("yaw", 0))
         mat = scene.material(color_of(module.get("color", "plaster")), module["id"])
+        extras = {
+            "module_id": module["id"],
+            "editable": True,
+            "role": module.get("role", "blockout"),
+        }
+        if module.get("walk"):
+            extras["walk"] = module["walk"]
         scene.add_mesh_node(
             module["id"],
             mesh,
             mat,
-            {"module_id": module["id"], "editable": True, "role": module.get("role", "blockout")},
+            extras,
         )
         named.append((module["id"], mesh))
     lights = layout.get("lights") or []
@@ -365,6 +372,10 @@ DOOR_GAP = 0.9
 PATH_STEP = 0.1
 TALK_RADIUS = 2.4
 EXIT_GAP = 1.2
+WALK_FLOOR = "floor"
+WALK_SOLID = "solid"
+WALK_MARKS = (WALK_FLOOR, WALK_SOLID)
+WALKABLE_ROLES = ("floor", "water")
 
 
 def module_bounds(module):
@@ -391,9 +402,37 @@ def module_bounds(module):
     )
 
 
-def blocks_walk(module):
+def walk_mark_for(module):
+    """Walkable floor for ground and water. Every other module is a blocking solid."""
     role = module.get("role") or ""
-    if role in ("floor", "water"):
+    return WALK_FLOOR if role in WALKABLE_ROLES else WALK_SOLID
+
+
+def mark_walk(module):
+    module["walk"] = walk_mark_for(module)
+    return module
+
+
+def mark_modules(modules):
+    for module in modules:
+        mark_walk(module)
+    return modules
+
+
+def unmarked_walk(module):
+    return module.get("walk") not in WALK_MARKS
+
+
+def blocks_walk(module):
+    mark = module.get("walk")
+    if mark == WALK_FLOOR:
+        return False
+    if mark == WALK_SOLID or mark:
+        _x0, _x1, y0, y1, _z0, _z1 = module_bounds(module)
+        return y1 > 0.28 and y0 < 1.7
+    # Copied opening maps have no walk mark. Keep the role rule for those meshes.
+    role = module.get("role") or ""
+    if role in WALKABLE_ROLES:
         return False
     _x0, _x1, y0, y1, _z0, _z1 = module_bounds(module)
     return y1 > 0.28 and y0 < 1.7
@@ -553,6 +592,9 @@ def cell_of(x, z, bounds, step=PATH_STEP):
 
 
 def scene_failures(modules, markers, ignore_ids=None):
+    unmarked = [module.get("id") for module in modules if unmarked_walk(module)]
+    if unmarked and any(not unmarked_walk(module) for module in modules):
+        return [(None, "unmarked module", unmarked[0])]
     bounds = walk_bounds(modules)
     blocked, nx, nz = blocked_cells(modules, bounds, PATH_STEP, PERSON_RADIUS, ignore_ids)
     scenes = {}
@@ -1151,6 +1193,7 @@ def main():
                 "position": exit_marker["position"],
             })
         modules = clear_blocking_props(modules, clearance_markers)
+        mark_modules(modules)
         layout = {
             "id": place["id"],
             "slug": place["slug"],

@@ -40,7 +40,10 @@ Named opening cast placeholders are reused the same way. Route maps carry simple
 ```sh
 ROUTE_STORY_SCENES=/path/to/story/scenes python3 tools/build_route_maps.py
 python3 tools/check_assets.py
+python3 tools/check_paths.py
 ```
+
+Each module on a new route map is marked `walk` as `floor` or `solid`. A path check fails if a new-map module has no mark. Door gaps stay walkable.
 
 `ROUTE_STORY_SCENES` is optional. When set, speaker ids from the converted route scenes choose which placeholder stands on each map. Story text is not copied.
 
