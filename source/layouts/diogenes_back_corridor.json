@@ -1,0 +1,250 @@
+{
+  "id": "LOC_DIOGENES_BACK_CORRIDOR",
+  "slug": "diogenes_back_corridor",
+  "title": "Diogenes Club back corridor and warm side room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Back corridor warming room used by day and night ids.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        10.0
+      ],
+      "position": [
+        -1.6,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        10.0
+      ],
+      "position": [
+        1.6,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        3.2,
+        3.1,
+        0.16
+      ],
+      "position": [
+        0,
+        1.55,
+        -5.0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_corridor",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.1,
+        10.0
+      ],
+      "position": [
+        0,
+        3.15,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "side_room",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.1,
+        2.8
+      ],
+      "position": [
+        2.9,
+        -0.05,
+        -2.2
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "side_wall",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.0,
+        2.8
+      ],
+      "position": [
+        4.2,
+        1.5,
+        -2.2
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "bench",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.45,
+        0.4
+      ],
+      "position": [
+        0.2,
+        0.22,
+        -3.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.5,
+        -1.0
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v03_s29_player",
+      "kind": "spawn",
+      "scene_id": "V03_S29",
+      "character_id": "char_mc",
+      "label": "V03_S29 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s29_player",
+      "kind": "stand",
+      "scene_id": "V03_S29",
+      "character_id": "char_mc",
+      "label": "V03_S29 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s29_mycroft",
+      "kind": "stand",
+      "scene_id": "V03_S29",
+      "character_id": "char_mycroft",
+      "label": "V03_S29 mycroft",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s29_irene",
+      "kind": "stand",
+      "scene_id": "V03_S29",
+      "character_id": "char_irene",
+      "label": "V03_S29 irene",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s15_player",
+      "kind": "spawn",
+      "scene_id": "V04_S15",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S15 player spawn",
+      "position": [
+        0.08,
+        0.0,
+        2.17
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s15_player",
+      "kind": "stand",
+      "scene_id": "V04_S15",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S15 player",
+      "position": [
+        0.98,
+        0.0,
+        -0.33
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s15_mycroft",
+      "kind": "stand",
+      "scene_id": "V04_S15",
+      "character_id": "char_mycroft",
+      "label": "V04_S15 mycroft",
+      "position": [
+        -0.84,
+        0.0,
+        -0.06
+      ],
+      "yaw": 0
+    }
+  ],
+  "also_ids": [
+    "loc_diogenes_corridor_night"
+  ]
+}

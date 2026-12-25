@@ -1,0 +1,176 @@
+{
+  "id": "loc_reichenbach_falls_cliff_gap",
+  "slug": "reichenbach_falls_cliff",
+  "title": "Reichenbach falls narrow cliff and broken rail",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Narrow cliff path and the gap in the iron rail.",
+  "modules": [
+    {
+      "id": "path",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.18,
+        12.0
+      ],
+      "position": [
+        0,
+        0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "drop",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.2,
+        12.0
+      ],
+      "position": [
+        4.4,
+        -1.4,
+        0
+      ],
+      "color": "slate",
+      "role": "floor"
+    },
+    {
+      "id": "cliff",
+      "kind": "box",
+      "size": [
+        2.4,
+        4.0,
+        12.0
+      ],
+      "position": [
+        -2.6,
+        1.8,
+        0
+      ],
+      "color": "stone",
+      "role": "mass"
+    },
+    {
+      "id": "rail",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.9,
+        8.0
+      ],
+      "position": [
+        1.5,
+        0.7,
+        -0.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "gap",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.9,
+        1.2
+      ],
+      "position": [
+        1.5,
+        0.2,
+        3.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "pine",
+      "kind": "box",
+      "size": [
+        0.3,
+        3.2,
+        0.3
+      ],
+      "position": [
+        -1.6,
+        1.6,
+        -3.5
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        10.0,
+        1.8,
+        12.0
+      ],
+      "position": [
+        0,
+        1.2,
+        0
+      ],
+      "color": "fog",
+      "role": "fog"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v05_s15_player",
+      "kind": "spawn",
+      "scene_id": "V05_S15",
+      "character_id": "char_mc",
+      "label": "V05_S15 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s15_player",
+      "kind": "stand",
+      "scene_id": "V05_S15",
+      "character_id": "char_mc",
+      "label": "V05_S15 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s15_charlotte",
+      "kind": "stand",
+      "scene_id": "V05_S15",
+      "character_id": "char_charlotte",
+      "label": "V05_S15 charlotte",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s15_judith",
+      "kind": "stand",
+      "scene_id": "V05_S15",
+      "character_id": "char_judith",
+      "label": "V05_S15 judith",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    }
+  ]
+}

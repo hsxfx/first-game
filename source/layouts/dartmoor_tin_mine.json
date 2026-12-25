@@ -1,0 +1,176 @@
+{
+  "id": "LOC_DARTMOOR_TIN_MINE",
+  "slug": "dartmoor_tin_mine",
+  "title": "Abandoned Dartmoor tin-mine mouth",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Mine mouth above the Grimpen mire.",
+  "modules": [
+    {
+      "id": "ground",
+      "kind": "box",
+      "size": [
+        12.0,
+        0.14,
+        10.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        1.0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "hill",
+      "kind": "box",
+      "size": [
+        8.0,
+        3.2,
+        3.0
+      ],
+      "position": [
+        0,
+        1.5,
+        -3.4
+      ],
+      "color": "stone",
+      "role": "mass"
+    },
+    {
+      "id": "mouth",
+      "kind": "box",
+      "size": [
+        2.2,
+        2.0,
+        1.4
+      ],
+      "position": [
+        0,
+        1.0,
+        -2.2
+      ],
+      "color": "brick_dark",
+      "role": "door"
+    },
+    {
+      "id": "timber_l",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.2,
+        0.2
+      ],
+      "position": [
+        -1.2,
+        1.1,
+        -1.6
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "timber_r",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.2,
+        0.2
+      ],
+      "position": [
+        1.2,
+        1.1,
+        -1.6
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "spoil",
+      "kind": "box",
+      "size": [
+        2.4,
+        0.6,
+        1.6
+      ],
+      "position": [
+        2.6,
+        0.25,
+        -0.4
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        12.0,
+        1.4,
+        10.0
+      ],
+      "position": [
+        0,
+        1.0,
+        0
+      ],
+      "color": "fog",
+      "role": "fog"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v03_s20_player",
+      "kind": "spawn",
+      "scene_id": "V03_S20",
+      "character_id": "char_mc",
+      "label": "V03_S20 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s20_player",
+      "kind": "stand",
+      "scene_id": "V03_S20",
+      "character_id": "char_mc",
+      "label": "V03_S20 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s20_charlotte",
+      "kind": "stand",
+      "scene_id": "V03_S20",
+      "character_id": "char_charlotte",
+      "label": "V03_S20 charlotte",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s20_moran",
+      "kind": "stand",
+      "scene_id": "V03_S20",
+      "character_id": "char_moran",
+      "label": "V03_S20 moran",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    }
+  ]
+}

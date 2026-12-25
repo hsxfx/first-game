@@ -1,0 +1,208 @@
+{
+  "id": "LOC_PRINCETOWN_POST",
+  "slug": "princetown_post",
+  "title": "Princetown stone bridge and post office",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Town bridge and the small post office.",
+  "modules": [
+    {
+      "id": "road",
+      "kind": "box",
+      "size": [
+        12.0,
+        0.12,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.04,
+        1.5
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "bridge",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.35,
+        2.4
+      ],
+      "position": [
+        0,
+        0.12,
+        -1.2
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "rail_l",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.7,
+        0.12
+      ],
+      "position": [
+        0,
+        0.7,
+        -2.3
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "rail_r",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.7,
+        0.12
+      ],
+      "position": [
+        0,
+        0.7,
+        -0.1
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "post_office",
+      "kind": "box",
+      "size": [
+        4.2,
+        3.2,
+        3.4
+      ],
+      "position": [
+        3.6,
+        1.6,
+        2.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "po_door",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        3.6,
+        1.05,
+        4.35
+      ],
+      "color": "wood",
+      "role": "door"
+    },
+    {
+      "id": "lamp",
+      "kind": "box",
+      "size": [
+        0.12,
+        2.6,
+        0.12
+      ],
+      "position": [
+        -2.4,
+        1.3,
+        2.2
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "lamp_head",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.3,
+        0.28
+      ],
+      "position": [
+        -2.4,
+        2.7,
+        2.2
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "fog",
+      "kind": "box",
+      "size": [
+        12.0,
+        1.3,
+        8.0
+      ],
+      "position": [
+        0,
+        1.0,
+        1.0
+      ],
+      "color": "fog",
+      "role": "fog"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v03_s25_player",
+      "kind": "spawn",
+      "scene_id": "V03_S25",
+      "character_id": "char_mc",
+      "label": "V03_S25 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s25_player",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_mc",
+      "label": "V03_S25 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s25_charlotte",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_charlotte",
+      "label": "V03_S25 charlotte",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s25_joan",
+      "kind": "stand",
+      "scene_id": "V03_S25",
+      "character_id": "char_joan",
+      "label": "V03_S25 joan",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    }
+  ]
+}

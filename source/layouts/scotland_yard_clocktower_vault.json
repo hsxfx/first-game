@@ -1,0 +1,273 @@
+{
+  "id": "loc_scotland_yard_clocktower_vault",
+  "slug": "scotland_yard_clocktower_vault",
+  "title": "Scotland Yard clock-tower detention check room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Ground room under the old clock tower.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        5.4,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.8,
+        4.6
+      ],
+      "position": [
+        -2.7,
+        1.4,
+        0
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.8,
+        4.6
+      ],
+      "position": [
+        2.7,
+        1.4,
+        0
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        5.4,
+        2.8,
+        0.16
+      ],
+      "position": [
+        0,
+        1.4,
+        -2.3
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_l",
+      "kind": "box",
+      "size": [
+        2.052,
+        2.8,
+        0.16
+      ],
+      "position": [
+        -1.6740000000000002,
+        1.4,
+        2.3
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_r",
+      "kind": "box",
+      "size": [
+        2.052,
+        2.8,
+        0.16
+      ],
+      "position": [
+        1.6740000000000002,
+        1.4,
+        2.3
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "lintel",
+      "kind": "box",
+      "size": [
+        1.5120000000000002,
+        0.4,
+        0.16
+      ],
+      "position": [
+        0,
+        2.5999999999999996,
+        2.3
+      ],
+      "color": "iron",
+      "role": "wall"
+    },
+    {
+      "id": "door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.15,
+        0.08
+      ],
+      "position": [
+        0.35,
+        1.08,
+        2.38
+      ],
+      "color": "wood_dark",
+      "role": "door",
+      "yaw": 18
+    },
+    {
+      "id": "window",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.3,
+        0.08
+      ],
+      "position": [
+        -1.5120000000000002,
+        1.7,
+        -2.1999999999999997
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "ceiling_room",
+      "kind": "box",
+      "size": [
+        5.4,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        2.8499999999999996,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "safe",
+      "kind": "box",
+      "size": [
+        1.4,
+        1.8,
+        0.7
+      ],
+      "position": [
+        -1.5,
+        0.9,
+        -1.6
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.3,
+        0.78,
+        0.7
+      ],
+      "position": [
+        0.4,
+        0.39,
+        -0.2
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "grille",
+      "kind": "box",
+      "size": [
+        1.6,
+        2.0,
+        0.08
+      ],
+      "position": [
+        1.6,
+        1.0,
+        2.2
+      ],
+      "color": "iron",
+      "role": "door"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v04_s28_player",
+      "kind": "spawn",
+      "scene_id": "V04_S28",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S28 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s28_player",
+      "kind": "stand",
+      "scene_id": "V04_S28",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S28 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s28_clara",
+      "kind": "stand",
+      "scene_id": "V04_S28",
+      "character_id": "char_clara",
+      "label": "V04_S28 clara",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s28_lestrade",
+      "kind": "stand",
+      "scene_id": "V04_S28",
+      "character_id": "char_lestrade",
+      "label": "V04_S28 lestrade",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    }
+  ]
+}

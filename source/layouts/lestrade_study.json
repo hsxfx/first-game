@@ -1,0 +1,521 @@
+{
+  "id": "LOC_lestrade_study",
+  "slug": "lestrade_study",
+  "title": "Lestrade study and back stair",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S22. Meg at the back stair, Clara at the door with a candle, then the writing desk.",
+  "modules": [
+    {
+      "id": "floor_study",
+      "kind": "box",
+      "size": [
+        5.8,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        -0.05,
+        -0.6
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_study_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        4.6
+      ],
+      "position": [
+        -2.9,
+        1.6,
+        -0.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_study_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        4.6
+      ],
+      "position": [
+        2.9,
+        1.6,
+        -0.6
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_study_back",
+      "kind": "box",
+      "size": [
+        5.8,
+        1.05,
+        0.16
+      ],
+      "position": [
+        0,
+        0.52,
+        -2.9
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_study",
+      "kind": "box",
+      "size": [
+        5.8,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        3.25,
+        -0.6
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "wall_study_front_l",
+      "kind": "box",
+      "size": [
+        2.325,
+        1.05,
+        0.16
+      ],
+      "position": [
+        -1.7375,
+        0.52,
+        1.6999999999999997
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_study_front_r",
+      "kind": "box",
+      "size": [
+        2.325,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.7375,
+        0.52,
+        1.6999999999999997
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "door_study",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        0.35,
+        1.05,
+        1.8199999999999998
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 24
+    },
+    {
+      "id": "floor_stair",
+      "kind": "box",
+      "size": [
+        2.2,
+        0.1,
+        2.6
+      ],
+      "position": [
+        0.0,
+        -0.05,
+        2.8
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "stair_1",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.16,
+        0.32
+      ],
+      "position": [
+        0.0,
+        0.08,
+        3.5
+      ],
+      "color": "stone",
+      "role": "step"
+    },
+    {
+      "id": "stair_2",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.16,
+        0.32
+      ],
+      "position": [
+        0.0,
+        0.24,
+        3.2
+      ],
+      "color": "stone",
+      "role": "step"
+    },
+    {
+      "id": "back_door",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        0.25,
+        1.05,
+        1.75
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 18
+    },
+    {
+      "id": "writing_desk",
+      "kind": "box",
+      "size": [
+        1.6,
+        0.78,
+        0.75
+      ],
+      "position": [
+        -0.2,
+        0.39,
+        -1.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "ink_bottle",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.12,
+        0.08
+      ],
+      "position": [
+        0.3,
+        0.84,
+        -1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "kitchen_window",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.7,
+        0.8
+      ],
+      "position": [
+        -2.7,
+        1.6,
+        0.6
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "candle",
+      "kind": "box",
+      "size": [
+        0.06,
+        0.18,
+        0.06
+      ],
+      "position": [
+        1.5,
+        0.9,
+        0.4
+      ],
+      "color": "lamp",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s22_player_stair",
+      "kind": "spawn",
+      "scene_id": "V01_S22",
+      "character_id": "char_mc",
+      "label": "Meg on the back stair",
+      "position": [
+        0.0,
+        0.2,
+        3.3
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s22_clara_door",
+      "kind": "stand",
+      "scene_id": "V01_S22",
+      "character_id": "char_clara",
+      "label": "Clara behind the back door",
+      "position": [
+        0.2,
+        0.0,
+        1.2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v01_s22_player_desk",
+      "kind": "stand",
+      "scene_id": "V01_S22",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the study desk",
+      "position": [
+        -0.2,
+        0.0,
+        -0.8
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s22_clara_stair",
+      "kind": "stand",
+      "scene_id": "V01_S22",
+      "character_id": "char_clara",
+      "label": "Clara at the stair turn",
+      "position": [
+        1.2,
+        0.0,
+        1.5
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "spawn_v03_s05_player",
+      "kind": "spawn",
+      "scene_id": "V03_S05",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S05 player spawn",
+      "position": [
+        0.08,
+        0.15,
+        3.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s05_player",
+      "kind": "stand",
+      "scene_id": "V03_S05",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S05 player",
+      "position": [
+        0.28,
+        0.0,
+        1.15
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s05_clara",
+      "kind": "stand",
+      "scene_id": "V03_S05",
+      "character_id": "char_clara",
+      "label": "V03_S05 clara",
+      "position": [
+        -0.09,
+        0.0,
+        -0.68
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s05_lestrade",
+      "kind": "stand",
+      "scene_id": "V03_S05",
+      "character_id": "char_lestrade",
+      "label": "V03_S05 lestrade",
+      "position": [
+        1.15,
+        0.0,
+        1.54
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s12_player",
+      "kind": "spawn",
+      "scene_id": "V03_S12",
+      "character_id": "char_clara",
+      "label": "V03_S12 player spawn",
+      "position": [
+        0.16,
+        0.15,
+        3.31
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s12_clara",
+      "kind": "stand",
+      "scene_id": "V03_S12",
+      "character_id": "char_clara",
+      "label": "V03_S12 clara",
+      "position": [
+        0.36,
+        0.0,
+        1.36
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s12_lestrade",
+      "kind": "stand",
+      "scene_id": "V03_S12",
+      "character_id": "char_lestrade",
+      "label": "V03_S12 lestrade",
+      "position": [
+        -0.25,
+        0.0,
+        -0.75
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s27_player",
+      "kind": "spawn",
+      "scene_id": "V03_S27",
+      "character_id": "char_mc",
+      "label": "V03_S27 player spawn",
+      "position": [
+        0.0,
+        0.15,
+        3.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s27_player",
+      "kind": "stand",
+      "scene_id": "V03_S27",
+      "character_id": "char_mc",
+      "label": "V03_S27 player",
+      "position": [
+        0.2,
+        0.0,
+        1.15
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s27_clara",
+      "kind": "stand",
+      "scene_id": "V03_S27",
+      "character_id": "char_clara",
+      "label": "V03_S27 clara",
+      "position": [
+        -0.17,
+        0.0,
+        -0.68
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s27_lestrade",
+      "kind": "stand",
+      "scene_id": "V03_S27",
+      "character_id": "char_lestrade",
+      "label": "V03_S27 lestrade",
+      "position": [
+        1.31,
+        0.0,
+        1.54
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s16_player",
+      "kind": "spawn",
+      "scene_id": "V04_S16",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S16 player spawn",
+      "position": [
+        0.16,
+        0.15,
+        3.31
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s16_player",
+      "kind": "stand",
+      "scene_id": "V04_S16",
+      "character_id": "char_mc_hatless",
+      "label": "V04_S16 player",
+      "position": [
+        0.36,
+        0.0,
+        1.36
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s16_clara",
+      "kind": "stand",
+      "scene_id": "V04_S16",
+      "character_id": "char_clara",
+      "label": "V04_S16 clara",
+      "position": [
+        -0.25,
+        0.0,
+        -0.75
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v04_s16_lestrade",
+      "kind": "stand",
+      "scene_id": "V04_S16",
+      "character_id": "char_lestrade",
+      "label": "V04_S16 lestrade",
+      "position": [
+        1.23,
+        0.0,
+        1.47
+      ],
+      "yaw": 0
+    }
+  ],
+  "also_ids": [
+    "LOC_LESTRADE_STUDY",
+    "loc_lestrade_study_night"
+  ]
+}

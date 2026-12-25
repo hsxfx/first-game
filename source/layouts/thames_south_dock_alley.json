@@ -1,0 +1,253 @@
+{
+  "id": "LOC_thames_south_dock_alley",
+  "slug": "thames_south_dock_alley",
+  "title": "Thames south pier and shed alley",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S24. Moran at the mooring post, Meg and Harold against the shed, then the alley steps.",
+  "modules": [
+    {
+      "id": "floor_dock",
+      "kind": "box",
+      "size": [
+        16.0,
+        0.1,
+        8.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        4.0
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "water",
+      "kind": "box",
+      "size": [
+        16.0,
+        0.08,
+        4.0
+      ],
+      "position": [
+        0,
+        -0.2,
+        9.2
+      ],
+      "color": "glass",
+      "role": "floor"
+    },
+    {
+      "id": "pier",
+      "kind": "box",
+      "size": [
+        3.2,
+        0.16,
+        5.0
+      ],
+      "position": [
+        -4.0,
+        0.0,
+        7.2
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "bollard",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.7,
+        0.28
+      ],
+      "position": [
+        -3.2,
+        0.35,
+        8.4
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "shed_wall",
+      "kind": "box",
+      "size": [
+        6.0,
+        3.2,
+        0.3
+      ],
+      "position": [
+        2.4,
+        1.6,
+        1.2
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "crate_a",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.9,
+        0.9
+      ],
+      "position": [
+        1.2,
+        0.45,
+        2.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "crate_b",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.9,
+        0.9
+      ],
+      "position": [
+        2.4,
+        0.45,
+        2.5
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "crate_c",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.7,
+        0.9
+      ],
+      "position": [
+        1.8,
+        1.25,
+        2.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "alley_floor",
+      "kind": "box",
+      "size": [
+        2.6,
+        0.1,
+        6.0
+      ],
+      "position": [
+        5.4,
+        -0.05,
+        -1.2
+      ],
+      "color": "wet",
+      "role": "floor"
+    },
+    {
+      "id": "alley_wall",
+      "kind": "box",
+      "size": [
+        0.2,
+        2.8,
+        6.0
+      ],
+      "position": [
+        6.8,
+        1.4,
+        -1.2
+      ],
+      "color": "brick",
+      "role": "wall"
+    },
+    {
+      "id": "stone_steps",
+      "kind": "box",
+      "size": [
+        2.0,
+        0.2,
+        0.8
+      ],
+      "position": [
+        5.2,
+        0.1,
+        -3.6
+      ],
+      "color": "stone",
+      "role": "step"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s24_player_shed",
+      "kind": "spawn",
+      "scene_id": "V01_S24",
+      "character_id": "char_mc",
+      "label": "Meg at the shed crates",
+      "position": [
+        1.4,
+        0.0,
+        3.4
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s24_moran_bollard",
+      "kind": "stand",
+      "scene_id": "V01_S24",
+      "character_id": "char_moran",
+      "label": "Moran at the mooring post",
+      "position": [
+        -3.2,
+        0.0,
+        7.6
+      ],
+      "yaw": 160
+    },
+    {
+      "id": "stand_v01_s24_harold_shed",
+      "kind": "stand",
+      "scene_id": "V01_S24",
+      "character_id": "char_npc_harold",
+      "label": "Harold against the shed wall",
+      "position": [
+        2.4,
+        0.0,
+        3.2
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s24_player_alley",
+      "kind": "stand",
+      "scene_id": "V01_S24",
+      "character_id": "char_mc",
+      "label": "Meg draws Harold into the alley",
+      "position": [
+        5.2,
+        0.0,
+        0.2
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s24_harold_steps",
+      "kind": "stand",
+      "scene_id": "V01_S24",
+      "character_id": "char_npc_harold",
+      "label": "Harold on the wet steps",
+      "position": [
+        5.2,
+        0.0,
+        -2.8
+      ],
+      "yaw": 180
+    }
+  ]
+}

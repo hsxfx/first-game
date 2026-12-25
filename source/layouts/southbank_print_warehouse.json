@@ -1,0 +1,276 @@
+{
+  "id": "loc_southbank_print_warehouse",
+  "slug": "southbank_print_warehouse",
+  "title": "South bank print-works dark room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Closed dark room inside the old print warehouse.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.0
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "stone",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        5.0
+      ],
+      "position": [
+        -3.0,
+        1.3,
+        0
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        5.0
+      ],
+      "position": [
+        3.0,
+        1.3,
+        0
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        6.0,
+        2.6,
+        0.16
+      ],
+      "position": [
+        0,
+        1.3,
+        -2.5
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_l",
+      "kind": "box",
+      "size": [
+        2.2800000000000002,
+        2.6,
+        0.16
+      ],
+      "position": [
+        -1.8599999999999999,
+        1.3,
+        2.5
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_r",
+      "kind": "box",
+      "size": [
+        2.2800000000000002,
+        2.6,
+        0.16
+      ],
+      "position": [
+        1.8599999999999999,
+        1.3,
+        2.5
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "lintel",
+      "kind": "box",
+      "size": [
+        1.6800000000000002,
+        0.4,
+        0.16
+      ],
+      "position": [
+        0,
+        2.4,
+        2.5
+      ],
+      "color": "brick_dark",
+      "role": "wall"
+    },
+    {
+      "id": "door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.15,
+        0.08
+      ],
+      "position": [
+        0.35,
+        1.08,
+        2.58
+      ],
+      "color": "wood_dark",
+      "role": "door",
+      "yaw": 18
+    },
+    {
+      "id": "window",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.3,
+        0.08
+      ],
+      "position": [
+        -1.6800000000000002,
+        1.7,
+        -2.4
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "ceiling_room",
+      "kind": "box",
+      "size": [
+        6.0,
+        0.1,
+        5.0
+      ],
+      "position": [
+        0,
+        2.65,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "shelf",
+      "kind": "box",
+      "size": [
+        2.2,
+        1.6,
+        0.4
+      ],
+      "position": [
+        -1.5,
+        0.8,
+        -2.1
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "crate",
+      "kind": "box",
+      "size": [
+        0.7,
+        0.55,
+        0.7
+      ],
+      "position": [
+        1.6,
+        0.28,
+        -1.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "table",
+      "kind": "box",
+      "size": [
+        1.2,
+        0.75,
+        0.7
+      ],
+      "position": [
+        0.2,
+        0.38,
+        -0.2
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "iron_door",
+      "kind": "box",
+      "size": [
+        1.1,
+        2.1,
+        0.1
+      ],
+      "position": [
+        0.2,
+        1.05,
+        2.55
+      ],
+      "color": "iron",
+      "role": "door"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v05_s22_player",
+      "kind": "spawn",
+      "scene_id": "V05_S22",
+      "character_id": "char_npc_vance",
+      "label": "V05_S22 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v05_s22_vance",
+      "kind": "stand",
+      "scene_id": "V05_S22",
+      "character_id": "char_npc_vance",
+      "label": "V05_S22 vance",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v05_s22_moran",
+      "kind": "stand",
+      "scene_id": "V05_S22",
+      "character_id": "char_moran",
+      "label": "V05_S22 moran",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    }
+  ]
+}

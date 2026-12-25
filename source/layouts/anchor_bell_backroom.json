@@ -1,0 +1,289 @@
+{
+  "id": "LOC_anchor_bell_backroom",
+  "slug": "anchor_bell_backroom",
+  "title": "Anchor and Bell inn upstairs back room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "Locked upstairs room at the south-bank inn.",
+  "modules": [
+    {
+      "id": "floor",
+      "kind": "box",
+      "size": [
+        5.6,
+        0.1,
+        4.8
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_w",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        4.8
+      ],
+      "position": [
+        -2.8,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_e",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.1,
+        4.8
+      ],
+      "position": [
+        2.8,
+        1.55,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_n",
+      "kind": "box",
+      "size": [
+        5.6,
+        3.1,
+        0.16
+      ],
+      "position": [
+        0,
+        1.55,
+        -2.4
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_l",
+      "kind": "box",
+      "size": [
+        2.1279999999999997,
+        3.1,
+        0.16
+      ],
+      "position": [
+        -1.736,
+        1.55,
+        2.4
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_s_r",
+      "kind": "box",
+      "size": [
+        2.1279999999999997,
+        3.1,
+        0.16
+      ],
+      "position": [
+        1.736,
+        1.55,
+        2.4
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "lintel",
+      "kind": "box",
+      "size": [
+        1.568,
+        0.4,
+        0.16
+      ],
+      "position": [
+        0,
+        2.9,
+        2.4
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.15,
+        0.08
+      ],
+      "position": [
+        0.35,
+        1.08,
+        2.48
+      ],
+      "color": "wood_dark",
+      "role": "door",
+      "yaw": 18
+    },
+    {
+      "id": "window",
+      "kind": "box",
+      "size": [
+        1.2,
+        1.3,
+        0.08
+      ],
+      "position": [
+        -1.568,
+        1.7,
+        -2.3
+      ],
+      "color": "glass",
+      "role": "window"
+    },
+    {
+      "id": "ceiling_room",
+      "kind": "box",
+      "size": [
+        5.6,
+        0.1,
+        4.8
+      ],
+      "position": [
+        0,
+        3.15,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "desk",
+      "kind": "box",
+      "size": [
+        1.4,
+        0.78,
+        0.7
+      ],
+      "position": [
+        -1.2,
+        0.39,
+        -1.3
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "chair",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.9,
+        0.5
+      ],
+      "position": [
+        -1.2,
+        0.45,
+        -0.5
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "lamp",
+      "kind": "box",
+      "size": [
+        0.18,
+        0.42,
+        0.18
+      ],
+      "position": [
+        -1.2,
+        0.99,
+        -1.3
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "bed",
+      "kind": "box",
+      "size": [
+        1.8,
+        0.45,
+        2.1
+      ],
+      "position": [
+        1.5,
+        0.22,
+        -0.8
+      ],
+      "color": "cloth",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v03_s10_player",
+      "kind": "spawn",
+      "scene_id": "V03_S10",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S10 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        2.1
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s10_player",
+      "kind": "stand",
+      "scene_id": "V03_S10",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S10 player",
+      "position": [
+        0.9,
+        0.0,
+        -0.4
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s10_irene",
+      "kind": "stand",
+      "scene_id": "V03_S10",
+      "character_id": "char_irene",
+      "label": "V03_S10 irene",
+      "position": [
+        -0.92,
+        0.0,
+        -0.13
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s10_vance",
+      "kind": "stand",
+      "scene_id": "V03_S10",
+      "character_id": "char_npc_vance",
+      "label": "V03_S10 vance",
+      "position": [
+        0.36,
+        0.0,
+        -1.06
+      ],
+      "yaw": 0
+    }
+  ]
+}

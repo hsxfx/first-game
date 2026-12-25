@@ -1,0 +1,448 @@
+{
+  "id": "LOC_diogenes_annex_parlor",
+  "slug": "diogenes_annex_parlor",
+  "title": "Diogenes Club annex sitting room",
+  "units": "meters",
+  "up": "Y",
+  "notes": "V01_S23. Meg at the coat rack, Mycroft in the annex chair.",
+  "modules": [
+    {
+      "id": "floor_annex",
+      "kind": "box",
+      "size": [
+        5.2,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        -0.05,
+        0
+      ],
+      "color": "wood",
+      "role": "floor"
+    },
+    {
+      "id": "wall_annex_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        4.6
+      ],
+      "position": [
+        -2.6,
+        1.6,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        3.2,
+        4.6
+      ],
+      "position": [
+        2.6,
+        1.6,
+        0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_back",
+      "kind": "box",
+      "size": [
+        5.2,
+        1.05,
+        0.16
+      ],
+      "position": [
+        0,
+        0.52,
+        -2.3
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "ceiling_annex",
+      "kind": "box",
+      "size": [
+        5.2,
+        0.1,
+        4.6
+      ],
+      "position": [
+        0,
+        3.25,
+        0
+      ],
+      "color": "plaster",
+      "role": "ceiling"
+    },
+    {
+      "id": "wall_annex_front_l",
+      "kind": "box",
+      "size": [
+        2.0250000000000004,
+        1.05,
+        0.16
+      ],
+      "position": [
+        -1.5875000000000001,
+        0.52,
+        2.3
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_annex_front_r",
+      "kind": "box",
+      "size": [
+        2.0250000000000004,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.5875000000000001,
+        0.52,
+        2.3
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "door_annex",
+      "kind": "box",
+      "size": [
+        1.0,
+        2.1,
+        0.08
+      ],
+      "position": [
+        0.35,
+        1.05,
+        2.42
+      ],
+      "color": "wood",
+      "role": "door",
+      "yaw": 24
+    },
+    {
+      "id": "armchair",
+      "kind": "box",
+      "size": [
+        0.85,
+        0.7,
+        0.8
+      ],
+      "position": [
+        1.2,
+        0.35,
+        -0.8
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "side_table",
+      "kind": "box",
+      "size": [
+        0.55,
+        0.6,
+        0.55
+      ],
+      "position": [
+        0.4,
+        0.3,
+        -0.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "coat_rack",
+      "kind": "box",
+      "size": [
+        0.2,
+        1.7,
+        0.2
+      ],
+      "position": [
+        -1.8,
+        0.85,
+        1.5
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "tax_papers",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.03,
+        0.28
+      ],
+      "position": [
+        0.4,
+        0.62,
+        -0.55
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "tea_cup",
+      "kind": "box",
+      "size": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "position": [
+        1.15,
+        0.74,
+        -0.7
+      ],
+      "color": "paper",
+      "role": "prop"
+    }
+  ],
+  "markers": [
+    {
+      "id": "spawn_v01_s23_player_door",
+      "kind": "spawn",
+      "scene_id": "V01_S23",
+      "character_id": "char_mc",
+      "label": "Meg enters the annex room",
+      "position": [
+        0.0,
+        0.0,
+        1.6
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v01_s23_mycroft_chair",
+      "kind": "stand",
+      "scene_id": "V01_S23",
+      "character_id": "char_mycroft",
+      "label": "Mycroft in the annex chair",
+      "position": [
+        1.15,
+        0.0,
+        -0.2
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v01_s23_player_rack",
+      "kind": "stand",
+      "scene_id": "V01_S23",
+      "character_id": "char_mc_hatless",
+      "label": "Meg at the coat rack",
+      "position": [
+        -1.5,
+        0.0,
+        1.1
+      ],
+      "yaw": 40
+    },
+    {
+      "id": "stand_v01_s23_player_leave",
+      "kind": "stand",
+      "scene_id": "V01_S23",
+      "character_id": "char_mc",
+      "label": "Meg leaves by the annex door",
+      "position": [
+        0.1,
+        0.0,
+        1.8
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s09_player",
+      "kind": "spawn",
+      "scene_id": "V03_S09",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S09 player spawn",
+      "position": [
+        0.16,
+        0.0,
+        1.5
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s09_player",
+      "kind": "stand",
+      "scene_id": "V03_S09",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S09 player",
+      "position": [
+        1.26,
+        0.0,
+        -0.15
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s09_mycroft",
+      "kind": "stand",
+      "scene_id": "V03_S09",
+      "character_id": "char_mycroft",
+      "label": "V03_S09 mycroft",
+      "position": [
+        -1.4,
+        0.0,
+        1.07
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s15_player",
+      "kind": "spawn",
+      "scene_id": "V03_S15",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S15 player spawn",
+      "position": [
+        0.16,
+        0.0,
+        1.64
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s15_player",
+      "kind": "stand",
+      "scene_id": "V03_S15",
+      "character_id": "char_mc_hatless",
+      "label": "V03_S15 player",
+      "position": [
+        1.26,
+        0.0,
+        -0.01
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s15_mycroft",
+      "kind": "stand",
+      "scene_id": "V03_S15",
+      "character_id": "char_mycroft",
+      "label": "V03_S15 mycroft",
+      "position": [
+        -1.4,
+        0.0,
+        1.21
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "stand_v03_s15_clara",
+      "kind": "stand",
+      "scene_id": "V03_S15",
+      "character_id": "char_clara",
+      "label": "V03_S15 clara",
+      "position": [
+        0.23,
+        0.0,
+        -0.7
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v03_s30_player",
+      "kind": "spawn",
+      "scene_id": "V03_S30",
+      "character_id": "char_mycroft",
+      "label": "V03_S30 player spawn",
+      "position": [
+        0.0,
+        0.0,
+        1.71
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s30_mycroft",
+      "kind": "stand",
+      "scene_id": "V03_S30",
+      "character_id": "char_mycroft",
+      "label": "V03_S30 mycroft",
+      "position": [
+        1.1,
+        0.0,
+        0.06
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v03_s30_lestrade",
+      "kind": "stand",
+      "scene_id": "V03_S30",
+      "character_id": "char_lestrade",
+      "label": "V03_S30 lestrade",
+      "position": [
+        -1.32,
+        0.0,
+        1.0
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v04_s03_player",
+      "kind": "spawn",
+      "scene_id": "V04_S03",
+      "character_id": "char_mc",
+      "label": "V04_S03 player spawn",
+      "position": [
+        0.08,
+        0.0,
+        1.64
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s03_player",
+      "kind": "stand",
+      "scene_id": "V04_S03",
+      "character_id": "char_mc",
+      "label": "V04_S03 player",
+      "position": [
+        1.18,
+        0.0,
+        -0.01
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "stand_v04_s03_mycroft",
+      "kind": "stand",
+      "scene_id": "V04_S03",
+      "character_id": "char_mycroft",
+      "label": "V04_S03 mycroft",
+      "position": [
+        -1.24,
+        0.0,
+        1.21
+      ],
+      "yaw": 0
+    }
+  ],
+  "also_ids": [
+    "LOC_diogenes_annex",
+    "LOC_DIOGENES_ANNEX",
+    "LOC_diogenes_side_room",
+    "loc_diogenes_outer_room"
+  ]
+}
