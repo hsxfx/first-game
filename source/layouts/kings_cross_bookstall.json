@@ -23,15 +23,31 @@
       "role": "floor"
     },
     {
-      "id": "station_wall",
+      "id": "station_wall_l",
       "kind": "box",
       "size": [
-        10.0,
+        3.8,
         6.4,
         0.4
       ],
       "position": [
-        -2.0,
+        -5.1,
+        3.2,
+        9.6
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "station_wall_r",
+      "kind": "box",
+      "size": [
+        3.8,
+        6.4,
+        0.4
+      ],
+      "position": [
+        1.1,
         3.2,
         9.6
       ],
@@ -43,16 +59,16 @@
       "kind": "box",
       "size": [
         2.4,
-        3.2,
+        0.4,
         0.2
       ],
       "position": [
         -2.0,
-        1.6,
+        3.4,
         9.35
       ],
       "color": "brick_dark",
-      "role": "door"
+      "role": "wall"
     },
     {
       "id": "bookstall_counter",
@@ -135,22 +151,6 @@
       "role": "floor"
     },
     {
-      "id": "coffee_shed",
-      "kind": "box",
-      "size": [
-        3.4,
-        2.6,
-        2.8
-      ],
-      "position": [
-        4.4,
-        1.3,
-        1.2
-      ],
-      "color": "wood",
-      "role": "mass"
-    },
-    {
       "id": "coffee_counter",
       "kind": "box",
       "size": [
@@ -161,7 +161,7 @@
       "position": [
         4.4,
         0.42,
-        2.3
+        1.55
       ],
       "color": "wood_dark",
       "role": "prop"
@@ -225,6 +225,230 @@
       "color": "iron",
       "role": "prop",
       "yaw": 90
+    },
+    {
+      "id": "prop_book_a",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.04,
+        0.22
+      ],
+      "position": [
+        -3.4,
+        1.02,
+        5.3
+      ],
+      "color": "#6a3a28",
+      "role": "prop"
+    },
+    {
+      "id": "prop_book_b",
+      "kind": "box",
+      "size": [
+        0.16,
+        0.04,
+        0.22
+      ],
+      "position": [
+        -3.2,
+        1.06,
+        5.3
+      ],
+      "color": "#2a3a4a",
+      "role": "prop"
+    },
+    {
+      "id": "prop_station_clock",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.4,
+        0.08
+      ],
+      "position": [
+        -2.0,
+        4.4,
+        9.4
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "prop_coffee_pot",
+      "kind": "cylinder",
+      "radius": 0.07,
+      "height": 0.16,
+      "position": [
+        4.6,
+        0.92,
+        1.5
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "coffee_shed_west",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        2.8
+      ],
+      "position": [
+        2.7,
+        1.3,
+        1.2
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_east",
+      "kind": "box",
+      "size": [
+        0.16,
+        2.6,
+        2.8
+      ],
+      "position": [
+        6.1000000000000005,
+        1.3,
+        1.2
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_south",
+      "kind": "box",
+      "size": [
+        3.4,
+        2.6,
+        0.16
+      ],
+      "position": [
+        4.4,
+        1.3,
+        -0.19999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_north_l",
+      "kind": "box",
+      "size": [
+        1.125,
+        2.6,
+        0.16
+      ],
+      "position": [
+        3.2625,
+        1.3,
+        2.5999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_north_r",
+      "kind": "box",
+      "size": [
+        1.125,
+        2.6,
+        0.16
+      ],
+      "position": [
+        5.5375,
+        1.3,
+        2.5999999999999996
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "coffee_shed_door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.05,
+        0.08
+      ],
+      "position": [
+        5.9,
+        1.02,
+        2.62
+      ],
+      "color": "wood_dark",
+      "role": "door",
+      "yaw": 90
+    },
+    {
+      "id": "light_floor_station",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        6.5
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_station_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        5.04,
+        2.35,
+        6.5
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_lane",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.2,
+        2.35,
+        3.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
@@ -305,6 +529,17 @@
         6.2
       ],
       "yaw": 80
+    },
+    {
+      "id": "exit_kings_cross_arch",
+      "kind": "exit",
+      "label": "Station arch",
+      "position": [
+        -2.0,
+        0.0,
+        9.45
+      ],
+      "yaw": 0
     }
   ]
 }

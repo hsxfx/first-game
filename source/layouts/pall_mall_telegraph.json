@@ -23,15 +23,31 @@
       "role": "floor"
     },
     {
-      "id": "telegraph_front",
+      "id": "telegraph_front_l",
       "kind": "box",
       "size": [
-        6.4,
+        2.55,
         5.6,
         0.35
       ],
       "position": [
-        -3.2,
+        -5.125,
+        2.8,
+        3.4
+      ],
+      "color": "brick",
+      "role": "mass"
+    },
+    {
+      "id": "telegraph_front_r",
+      "kind": "box",
+      "size": [
+        2.55,
+        5.6,
+        0.35
+      ],
+      "position": [
+        -1.275,
         2.8,
         3.4
       ],
@@ -47,12 +63,13 @@
         0.08
       ],
       "position": [
-        -3.2,
+        -2.35,
         1.15,
         3.62
       ],
       "color": "wood",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "colonnade_floor",
@@ -181,6 +198,120 @@
       ],
       "color": "iron",
       "role": "prop"
+    },
+    {
+      "id": "prop_telegraph_sign",
+      "kind": "box",
+      "size": [
+        1.1,
+        0.28,
+        0.06
+      ],
+      "position": [
+        -3.2,
+        2.7,
+        3.6
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "prop_umbrella_stand",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.55,
+        0.22
+      ],
+      "position": [
+        -4.6,
+        0.28,
+        4.3
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "prop_club_plaque",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.22,
+        0.05
+      ],
+      "position": [
+        4.4,
+        2.4,
+        3.4
+      ],
+      "color": "stone",
+      "role": "prop"
+    },
+    {
+      "id": "light_floor_street",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_street_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.48,
+        2.35,
+        6.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_colonnade_floor",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        -3.2,
+        2.38,
+        4.6
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
@@ -261,6 +392,17 @@
         6.8
       ],
       "yaw": 20
+    },
+    {
+      "id": "exit_pall_mall_telegraph_door",
+      "kind": "exit",
+      "label": "Telegraph office door",
+      "position": [
+        -3.2,
+        0.0,
+        3.45
+      ],
+      "yaw": 0
     }
   ]
 }

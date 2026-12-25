@@ -71,15 +71,31 @@
       "role": "prop"
     },
     {
-      "id": "shed_wall",
+      "id": "shed_wall_l",
       "kind": "box",
       "size": [
-        6.0,
+        1.425,
         3.2,
         0.3
       ],
       "position": [
-        2.4,
+        0.1125,
+        1.6,
+        1.2
+      ],
+      "color": "wood_dark",
+      "role": "wall"
+    },
+    {
+      "id": "shed_wall_r",
+      "kind": "box",
+      "size": [
+        3.425,
+        3.2,
+        0.3
+      ],
+      "position": [
+        3.6875,
         1.6,
         1.2
       ],
@@ -181,6 +197,172 @@
       ],
       "color": "stone",
       "role": "step"
+    },
+    {
+      "id": "prop_anchor",
+      "kind": "box",
+      "size": [
+        0.5,
+        0.08,
+        0.7
+      ],
+      "position": [
+        -4.6,
+        0.12,
+        6.6
+      ],
+      "color": "iron",
+      "role": "prop"
+    },
+    {
+      "id": "prop_barrel",
+      "kind": "cylinder",
+      "radius": 0.28,
+      "height": 0.6,
+      "position": [
+        3.4,
+        0.3,
+        2.6
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "prop_rope_coil",
+      "kind": "box",
+      "size": [
+        0.32,
+        0.08,
+        0.32
+      ],
+      "position": [
+        -3.6,
+        0.1,
+        7.4
+      ],
+      "color": "#6a5a40",
+      "role": "prop"
+    },
+    {
+      "id": "prop_bollard_lamp",
+      "kind": "box",
+      "size": [
+        0.12,
+        0.2,
+        0.12
+      ],
+      "position": [
+        -2.6,
+        1.1,
+        8.2
+      ],
+      "color": "lamp",
+      "role": "prop"
+    },
+    {
+      "id": "shed_door",
+      "kind": "box",
+      "size": [
+        1.05,
+        2.1,
+        0.08
+      ],
+      "position": [
+        2.15,
+        1.05,
+        1.38
+      ],
+      "yaw": 90,
+      "color": "wood_dark",
+      "role": "door"
+    },
+    {
+      "id": "light_floor_dock",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0,
+        2.35,
+        4.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_floor_dock_far",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        4.48,
+        2.35,
+        4.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_alley_floor",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        5.4,
+        2.35,
+        -1.2
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_pier",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        0.0,
+        2.4,
+        0.0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
@@ -246,6 +428,56 @@
         5.2,
         0.0,
         -2.8
+      ],
+      "yaw": 180
+    },
+    {
+      "id": "exit_thames_dock_shed_door",
+      "kind": "exit",
+      "label": "Shed doorway",
+      "position": [
+        1.4,
+        0.0,
+        1.2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "spawn_v02_s30_moran_bollard",
+      "kind": "spawn",
+      "scene_id": "V02_S30",
+      "character_id": "char_moran",
+      "label": "Moran at the mooring post",
+      "position": [
+        -3.2,
+        0.0,
+        7.6
+      ],
+      "yaw": 160
+    },
+    {
+      "id": "stand_v02_s30_vance_shed",
+      "kind": "stand",
+      "scene_id": "V02_S30",
+      "character_id": "char_npc_vance",
+      "label": "Vance by the shed wall",
+      "position": [
+        0.2,
+        0.0,
+        3.6
+      ],
+      "yaw": 200
+    },
+    {
+      "id": "stand_v02_s30_moran_alley",
+      "kind": "stand",
+      "scene_id": "V02_S30",
+      "character_id": "char_moran",
+      "label": "Moran in the dock alley",
+      "position": [
+        5.2,
+        0.0,
+        0.2
       ],
       "yaw": 180
     }

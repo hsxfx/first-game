@@ -39,31 +39,63 @@
       "role": "wall"
     },
     {
-      "id": "wall_corridor_east",
+      "id": "wall_corridor_east_l",
       "kind": "box",
       "size": [
         0.16,
         1.15,
-        8.0
+        2.425
       ],
       "position": [
         1.6,
         0.57,
-        0
+        -2.7875
       ],
       "color": "plaster",
       "role": "wall"
     },
     {
-      "id": "wall_corridor_back",
+      "id": "wall_corridor_east_r",
       "kind": "box",
       "size": [
-        3.2,
+        0.16,
+        1.15,
+        4.425
+      ],
+      "position": [
+        1.6,
+        0.57,
+        1.7875
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_corridor_back_l",
+      "kind": "box",
+      "size": [
+        1.025,
         1.05,
         0.16
       ],
       "position": [
-        0,
+        -1.0875,
+        0.52,
+        -4.0
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_corridor_back_r",
+      "kind": "box",
+      "size": [
+        1.025,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.0875,
         0.52,
         -4.0
       ],
@@ -159,12 +191,13 @@
         0.08
       ],
       "position": [
-        0.0,
+        0.7,
         1.05,
         -3.9
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "clock_case",
@@ -197,6 +230,98 @@
       ],
       "color": "glass",
       "role": "prop"
+    },
+    {
+      "id": "prop_picture",
+      "kind": "box",
+      "size": [
+        0.4,
+        0.5,
+        0.04
+      ],
+      "position": [
+        1.45,
+        1.7,
+        -1.2
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "prop_runner",
+      "kind": "box",
+      "size": [
+        0.8,
+        0.02,
+        3.2
+      ],
+      "position": [
+        0.0,
+        0.02,
+        0.2
+      ],
+      "color": "cloth",
+      "role": "prop"
+    },
+    {
+      "id": "prop_side_table",
+      "kind": "box",
+      "size": [
+        0.45,
+        0.6,
+        0.35
+      ],
+      "position": [
+        3.6,
+        0.3,
+        -0.4
+      ],
+      "color": "wood",
+      "role": "prop"
+    },
+    {
+      "id": "light_ceiling_corridor",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        0,
+        3.12,
+        0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
+    },
+    {
+      "id": "light_side_hall_floor",
+      "kind": "box",
+      "size": [
+        0.22,
+        0.3,
+        0.16
+      ],
+      "position": [
+        3.2,
+        2.35,
+        -1.2
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "window",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
@@ -251,6 +376,17 @@
         -1.0
       ],
       "yaw": -90
+    },
+    {
+      "id": "exit_lestrade_corridor_study_door",
+      "kind": "exit",
+      "label": "Study door",
+      "position": [
+        0.0,
+        0.0,
+        -3.85
+      ],
+      "yaw": 0
     }
   ]
 }

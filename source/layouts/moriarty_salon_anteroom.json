@@ -55,15 +55,31 @@
       "role": "wall"
     },
     {
-      "id": "wall_anteroom_back",
+      "id": "wall_anteroom_back_l",
       "kind": "box",
       "size": [
-        5.4,
+        2.1,
         1.05,
         0.16
       ],
       "position": [
-        0,
+        -1.65,
+        0.52,
+        -2.5
+      ],
+      "color": "plaster",
+      "role": "wall"
+    },
+    {
+      "id": "wall_anteroom_back_r",
+      "kind": "box",
+      "size": [
+        2.1,
+        1.05,
+        0.16
+      ],
+      "position": [
+        1.65,
         0.52,
         -2.5
       ],
@@ -127,13 +143,13 @@
         0.08
       ],
       "position": [
-        0.35,
+        1.05,
         1.05,
         2.62
       ],
       "color": "wood",
       "role": "door",
-      "yaw": 24
+      "yaw": 90
     },
     {
       "id": "inner_door",
@@ -144,12 +160,13 @@
         0.08
       ],
       "position": [
-        0.0,
+        0.75,
         1.1,
         -2.4
       ],
       "color": "wood_dark",
-      "role": "door"
+      "role": "door",
+      "yaw": 90
     },
     {
       "id": "hat_hooks",
@@ -214,6 +231,73 @@
       ],
       "color": "cloth",
       "role": "prop"
+    },
+    {
+      "id": "prop_card_tray",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.03,
+        0.18
+      ],
+      "position": [
+        1.15,
+        0.76,
+        -0.35
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "prop_cold_cup",
+      "kind": "cylinder",
+      "radius": 0.04,
+      "height": 0.06,
+      "position": [
+        1.45,
+        0.78,
+        -0.3
+      ],
+      "color": "paper",
+      "role": "prop"
+    },
+    {
+      "id": "prop_wall_clock",
+      "kind": "box",
+      "size": [
+        0.28,
+        0.28,
+        0.06
+      ],
+      "position": [
+        0.0,
+        2.2,
+        -2.4
+      ],
+      "color": "wood_dark",
+      "role": "prop"
+    },
+    {
+      "id": "light_ceiling_anteroom",
+      "kind": "box",
+      "size": [
+        0.34,
+        0.08,
+        0.34
+      ],
+      "position": [
+        0,
+        3.12,
+        0
+      ],
+      "color": "lamp",
+      "emissive": "lamp_glow",
+      "role": "light",
+      "light": {
+        "kind": "ceiling",
+        "intensity": 1.85,
+        "distance": 9.0
+      }
     }
   ],
   "markers": [
@@ -268,6 +352,17 @@
         -0.2
       ],
       "yaw": 40
+    },
+    {
+      "id": "exit_salon_anteroom_door",
+      "kind": "exit",
+      "label": "Anteroom door",
+      "position": [
+        0.0,
+        0.0,
+        2.5
+      ],
+      "yaw": 0
     }
   ]
 }
