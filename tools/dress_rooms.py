@@ -1676,22 +1676,50 @@ def add_whitechapel_hearth(scene: Scene, mats: dict) -> None:
                 1.0,
             )
     # The right firebox cheek top catches the key light and clips to a white strip
-    # where the pier meets the brick. A tan cap covers only that top face. The stone
-    # normal clips on this upward face, so the cap uses the grain without the normal.
+    # where the pier meets the brick. The cap covers only that top face. Two tan
+    # stones and a dark joint read as the coursed pier top. The jamb stone clips
+    # this upward face to white, so the cap uses a darker factor and stronger grain.
+    cap_diff = grain_sandstone_diff(
+        TEX / "sandstone_blocks_08" / "diff.jpg",
+        Path("/tmp/hearth_cap_grain.jpg"),
+        contrast=5.2,
+    )
     pier_cap = scene.material_pbr(
         "hearth_pier_cap",
         (0.240, 0.208, 0.164),
-        texture=ashlar_maps[0],
+        texture=scene.texture(cap_diff),
+        normal=ashlar_maps[1],
         roughness=1,
         double_sided=True,
     )
+    # Full-strength stone normals clip this upward face to white.
+    scene.materials[pier_cap]["normalTexture"]["scale"] = 0.35
+    # Brick covers the rear of this top. A joint at mid depth sits on that
+    # hidden edge, so the joint crosses the visible half of the cap.
+    cap_gap = 0.036
+    cap_back = mid_z - 0.184
+    cap_front = mid_z + 0.184
+    joint_z = mid_z + 0.062
+    back_len = joint_z - cap_gap / 2.0 - cap_back
+    front_len = cap_front - (joint_z + cap_gap / 2.0)
+    for name, length, z, face in (
+        ("shop_hearth_jamb_r_top_cap_0", back_len, cap_back + back_len / 2.0, 0),
+        ("shop_hearth_jamb_r_top_cap_1", front_len, cap_front - front_len / 2.0, 1),
+    ):
+        block(
+            name,
+            (0.048, 0.014, length),
+            (cx + 0.46, 1.018, z),
+            pier_cap,
+            1.0,
+            cut_face(face),
+        )
     block(
-        "shop_hearth_jamb_r_top_cap",
-        (0.048, 0.014, 0.368),
-        (cx + 0.46, 1.018, mid_z),
-        pier_cap,
+        "shop_hearth_jamb_r_top_cap_joint",
+        (0.050, 0.016, cap_gap),
+        (cx + 0.46, 1.019, joint_z),
+        joint_face,
         1.0,
-        cut_face(1),
     )
     slab_front = back + 0.31 + 0.295
     slab_gap = 0.014
