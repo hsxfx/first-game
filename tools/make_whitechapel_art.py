@@ -75,7 +75,7 @@ def soot_iron() -> np.ndarray:
     rng = np.random.default_rng(5)
     h = w = 768
     n = 0.45 * _noise(h, w, 70, rng) + 0.35 * _noise(h, w, 18, rng) + 0.20 * _noise(h, w, 5, rng)
-    base = 28 + 22 * n
+    base = 58 + 26 * n
     rgb = np.dstack((base * 0.96, base * 0.97, base * 1.02))
     scratch = _noise(h, w, 3, rng)
     rgb += ((scratch > 0.82) * 10)[..., None]
@@ -98,10 +98,10 @@ def fogged_glass() -> np.ndarray:
     h = w = 768
     mist = 0.34 * _noise(h, w, 92, rng) + 0.36 * _noise(h, w, 26, rng) + 0.30 * _noise(h, w, 8, rng)
     rgb = np.zeros((h, w, 3), dtype=np.float32)
-    # Dim, uneven fogged glass: cloudy milk over a cooler grey, not a flat card.
-    rgb[..., 0] = 128 + 62 * mist
-    rgb[..., 1] = 132 + 60 * mist
-    rgb[..., 2] = 136 + 58 * mist
+    # Uneven fogged glass: cloudy milk over a cooler grey, bright enough to read as the window.
+    rgb[..., 0] = 142 + 70 * mist
+    rgb[..., 1] = 146 + 68 * mist
+    rgb[..., 2] = 148 + 64 * mist
     yy, xx = np.mgrid[0:h, 0:w]
     for _ in range(240):
         cx, cy = rng.integers(12, w - 12), rng.integers(12, h - 12)
@@ -118,7 +118,9 @@ def fogged_glass() -> np.ndarray:
         rgb[y0 : y0 + length, x : x + width] += (18 * fade)[..., None]
         rgb[y0 : y0 + length, x : x + width, 2] += 6 * fade
     wipe = _noise(h, w, 54, rng)
-    rgb += ((wipe - 0.5) * 22)[..., None]
+    rgb += ((wipe - 0.5) * 36)[..., None]
+    dirt_cloud = _noise(h, w, 18, rng)
+    rgb -= ((dirt_cloud > 0.62) * 28)[..., None]
     sheen = np.clip(1.0 - ((xx - w * 0.34) ** 2 / (w * 0.28) ** 2 + (yy - h * 0.28) ** 2 / (h * 0.34) ** 2), 0, 1)
     rgb += sheen[..., None] * np.array([10, 12, 14], dtype=np.float32)
     edge = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)).astype(np.float32)
@@ -256,8 +258,8 @@ def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
             px = int(x + math.sin(t * 2.4 + i) * 9 + lean * t)
             py = int(62 + s)
             if 0 <= px < w - 2 and 0 <= py < h:
-                tone = 78 + int(34 * t)
-                rgba[py, px : px + 2] = (tone, tone - 16, 38, 255)
+                tone = 92 + int(28 * t)
+                rgba[py, px : px + 2] = (tone, tone - 22, 48, 255)
         leaves = 16 if not seed_heads else 8
         for k in range(leaves):
             t = 0.10 + 0.84 * (k / max(1, leaves - 1)) + rng.uniform(-0.03, 0.03)
@@ -267,7 +269,7 @@ def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
             angle = 96 + side * rng.uniform(22, 64) + lean * 0.15
             if seed_heads:
                 if k < 4:
-                    dried = (int(rng.integers(108, 138)), int(rng.integers(96, 122)), int(rng.integers(52, 74)))
+                    dried = (int(rng.integers(132, 162)), int(rng.integers(114, 140)), int(rng.integers(68, 90)))
                     _stamp_leaf(rgba, px, py, rng.uniform(30, 54), rng.uniform(8, 15), angle, dried, rng)
                 for b in range(16):
                     bx = int(px + rng.normal(0, 8))
@@ -277,9 +279,9 @@ def herb_sprite(seed: int, seed_heads: bool) -> np.ndarray:
                         rgba[by : by + 3, bx : bx + 3] = col
             else:
                 dried = (
-                    int(rng.integers(62, 96)),
-                    int(rng.integers(70, 98)),
-                    int(rng.integers(32, 52)),
+                    int(rng.integers(108, 142)),
+                    int(rng.integers(92, 122)),
+                    int(rng.integers(48, 72)),
                 )
                 _stamp_leaf(
                     rgba,

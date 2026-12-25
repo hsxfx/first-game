@@ -2446,7 +2446,7 @@ def add_whitechapel_light_anchors(scene: Scene, layout: dict) -> None:
             extras["intensity"] = 0.48
             extras["distance"] = 4.2
             extras["color"] = [1.0, 0.72, 0.38]
-            scene.add_empty(module["id"], (0.18, 1.22, 0.48), extras)
+            scene.add_empty(module["id"], (0.34, 1.16, 0.40), extras)
             continue
         # Keep the accepted dressed lamp height: ceiling fixtures previously sat
         # 0.72 m below the cube centre, other fixtures 0.12 m below it.
