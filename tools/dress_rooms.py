@@ -1072,6 +1072,64 @@ def add_fire_log(scene: Scene, name: str, radius: float, length: float, position
         add_cylinder(scene, f"{name}_end_{suffix}", radius * 0.92, 0.014, end, wood, extras, yaw=yaw, pitch=pitch)
 
 
+def parlor_log_side_arrays(radius: float, length: float, segments: int = 20, tile: float = 0.42):
+    """Smooth bark cylinder. Grain runs along the log, and the silhouette stays round."""
+    positions, normals, uvs, indices = [], [], [], []
+    hy = length / 2.0
+    v_max = length / tile
+    for i in range(segments):
+        a0 = (i / segments) * math.tau
+        a1 = ((i + 1) / segments) * math.tau
+        corners = (
+            (math.cos(a0) * radius, -hy, math.sin(a0) * radius, math.cos(a0), 0.0, math.sin(a0), i / segments, 0.0),
+            (math.cos(a1) * radius, -hy, math.sin(a1) * radius, math.cos(a1), 0.0, math.sin(a1), (i + 1) / segments, 0.0),
+            (math.cos(a1) * radius, hy, math.sin(a1) * radius, math.cos(a1), 0.0, math.sin(a1), (i + 1) / segments, v_max),
+            (math.cos(a0) * radius, hy, math.sin(a0) * radius, math.cos(a0), 0.0, math.sin(a0), i / segments, v_max),
+        )
+        base = len(positions) // 3
+        for x, y, z, nx, ny, nz, u, v in corners:
+            positions.extend((x, y, z))
+            normals.extend((nx, ny, nz))
+            uvs.extend((u, v))
+        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+    return positions, normals, uvs, indices
+
+
+def parlor_log_cap_arrays(radius: float, length: float, segments: int = 20):
+    """Pale cut faces on both ends, so each log reads as a round billet."""
+    positions, normals, uvs, indices = [], [], [], []
+    hy = length / 2.0
+    for sign, ny in ((-1.0, -1.0), (1.0, 1.0)):
+        center = len(positions) // 3
+        positions.extend((0.0, sign * hy, 0.0))
+        normals.extend((0.0, ny, 0.0))
+        uvs.extend((0.5, 0.5))
+        ring = []
+        for i in range(segments):
+            angle = (i / segments) * math.tau
+            ring.append(len(positions) // 3)
+            positions.extend((math.cos(angle) * radius, sign * hy, math.sin(angle) * radius))
+            normals.extend((0.0, ny, 0.0))
+            uvs.extend((0.5 + 0.48 * math.cos(angle), 0.5 + 0.48 * math.sin(angle)))
+        for i in range(segments):
+            a = ring[i]
+            b = ring[(i + 1) % segments]
+            if sign > 0:
+                indices.extend((center, a, b))
+            else:
+                indices.extend((center, b, a))
+    return positions, normals, uvs, indices
+
+
+def add_parlor_fire_log(scene: Scene, name: str, radius: float, length: float, position, bark: int, wood: int, extras, yaw: float, pitch: float) -> None:
+    side = parlor_log_side_arrays(radius, length)
+    side_pos, side_n = transform(side[0], side[1], position, yaw, pitch)
+    scene.add_mesh(name, side_pos, side_n, side[2], side[3], bark, extras)
+    cap = parlor_log_cap_arrays(radius * 0.98, length)
+    cap_pos, cap_n = transform(cap[0], cap[1], position, yaw, pitch)
+    scene.add_mesh(f"{name}_end", cap_pos, cap_n, cap[2], cap[3], wood, extras)
+
+
 def add_flame_card(scene: Scene, name: str, width: float, height: float, position, yaw: float, material: int, extras, flip: bool = False) -> None:
     """Upright flame sprite. The card base sits on position and faces local +Z."""
     hw = width / 2.0
@@ -1232,13 +1290,23 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
     # Thick bark logs with pale cut ends, stacked so they fill the opening.
     size = width / 1.42
     log_r = 0.050 * size
-    logs = (
-        (0.00, log_r * 1.20, -depth * 0.08, 90, 90, half_w * 1.72, 1.05),
-        (-0.02 * size, log_r * 2.45, depth * 0.06, 78, 88, half_w * 1.55, 0.96),
-        (0.03 * size, log_r * 3.55, -depth * 0.01, 100, 78, half_w * 1.32, 0.84),
-    )
+    if name == "parlor_hearth":
+        # Separate round billets, crossed so the cut ends and curved sides read from the room.
+        logs = (
+            (-0.07, log_r * 1.10, -depth * 0.14, 112, 90, half_w * 0.86, 1.04),
+            (0.03, log_r * 1.16, -depth * 0.18, 24, 90, half_w * 0.68, 1.00),
+            (0.07, log_r * 2.30, -depth * 0.12, 58, 90, half_w * 0.80, 0.96),
+            (-0.02, log_r * 3.05, -depth * 0.16, 96, 86, half_w * 0.78, 0.88),
+        )
+    else:
+        logs = (
+            (0.00, log_r * 1.20, -depth * 0.08, 90, 90, half_w * 1.72, 1.05),
+            (-0.02 * size, log_r * 2.45, depth * 0.06, 78, 88, half_w * 1.55, 0.96),
+            (0.03 * size, log_r * 3.55, -depth * 0.01, 100, 78, half_w * 1.32, 0.84),
+        )
     for i, (dx, lift, dz, log_yaw, pitch, length, radius_scale) in enumerate(logs):
-        add_fire_log(
+        place_log = add_parlor_fire_log if name == "parlor_hearth" else add_fire_log
+        place_log(
             scene,
             f"{name}_log_{i}",
             log_r * radius_scale,
