@@ -14,6 +14,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 - `locations.json` — script `location_id` values and the aliases `whitechapel` and `221b`
 - `order.json` — play order of converted scenes inside each volume and each route
 - `effects.json` — every converted choice effect, stored as written, with schema variants
+- `cast.json` — every speaker id used by a converted scene, the scenes it appears in, and whether a placeholder mesh exists on the blockout branches
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
@@ -99,3 +100,11 @@ No converted node stores its own `effects` field. Effects are on choice options.
 ## Flags
 
 `flags.json` lists every flag or item written by a converted choice. If `ledger` is null, the flag id still comes from the script, and `gaps.json` records that `flag_tracking_table.json` had no row for it.
+
+## Cast
+
+`cast.json` lists every speaker id stored on a converted scene node or in that scene's `meta.cast`, the scenes where that id appears, and whether a placeholder mesh already exists.
+
+A placeholder mesh counts when `cursor/opening-blockout-maps-5ebf`, `cursor/route-blockout-maps-f723`, or `cursor/v03-v05-blockout-maps-7476` has a `character_placeholder` whose id equals the speaker id. It also counts when the route branch `tools/route_places.py` `SPEAKERS` map explicitly assigns that speaker id to an existing placeholder. The route branch hint rules and clerk fallback are not a mesh for that speaker id.
+
+A speaker label with no id is listed under `speaker_labels_without_id`. It is not given a new speaker id.

@@ -1,0 +1,4059 @@
+{
+  "schema": "fog-scarlet-runtime-1",
+  "project_code": "FOG_SCARLET_V22",
+  "scene_count": 276,
+  "speaker_count": 174,
+  "speakers_with_mesh": 33,
+  "speakers_without_mesh": [
+    "AUDIT_CLERK",
+    "BARGE_HAND",
+    "BUYER_A",
+    "BUYER_B",
+    "ESCORT",
+    "FOREMAN",
+    "GATE_KEEPER",
+    "GREGSON",
+    "GUARD_1",
+    "GUARD_2",
+    "HOME_OFFICE_CLERK",
+    "LAUNDRESS",
+    "LOOKOUT",
+    "NARRATOR",
+    "NPC_AUDITOR",
+    "NPC_BARGEMAN",
+    "NPC_BARGE_MASTER",
+    "NPC_BARGE_SKIPPER",
+    "NPC_BLACKCAR_MAN",
+    "NPC_BOATMAN",
+    "NPC_BROKER",
+    "NPC_CABINET_CLERK",
+    "NPC_CARTER",
+    "NPC_CART_ESCORT",
+    "NPC_CLERK",
+    "NPC_CLERK_W",
+    "NPC_COACHMAN",
+    "NPC_CONDUCTOR",
+    "NPC_CONSTABLE",
+    "NPC_COUNCILOR",
+    "NPC_COURIER",
+    "NPC_COURIER_MATE",
+    "NPC_DEPUTY_OFFICIAL",
+    "NPC_DOCK_FOREMAN",
+    "NPC_ENVOY",
+    "NPC_FOREMAN",
+    "NPC_FRENCH_TAIL",
+    "NPC_GAS_INSPECTOR",
+    "NPC_GAS_WATCHMAN",
+    "NPC_GENDARME",
+    "NPC_GREY_COAT",
+    "NPC_HARBOR_GUARD",
+    "NPC_INSPECTOR",
+    "NPC_INSPECTOR_GREY",
+    "NPC_INSPECTOR_WH",
+    "NPC_LAUNCH_LOOKOUT",
+    "NPC_LOOKOUT",
+    "NPC_MAIL_ESCORT",
+    "NPC_MAIL_GUARD",
+    "NPC_MESSENGER",
+    "NPC_MORAN_SCOUT",
+    "NPC_NIGHT_FERRYMAN",
+    "NPC_NIGHT_WATCH",
+    "NPC_PAWNBROKER",
+    "NPC_PAWN_LAWYER",
+    "NPC_PILOT",
+    "NPC_POST_GUARD",
+    "NPC_PRINTER_BOSS",
+    "NPC_RIVER_POLICE",
+    "NPC_SEAL_COURIER",
+    "NPC_SECRETARY",
+    "NPC_SEWER_GUARD",
+    "NPC_SLUICE_KEEPER",
+    "NPC_STAGEHAND",
+    "NPC_STATIONER_CLERK",
+    "NPC_STEWARD",
+    "NPC_TELEGRAPH_CLERK",
+    "NPC_TICKET_MASTER",
+    "NPC_TRACKER",
+    "NPC_TUG_CAPTAIN",
+    "NPC_TYPESETTER",
+    "NPC_UMBRELLA_GENT",
+    "NPC_WAREHOUSE_FOREMAN",
+    "NPC_WAREHOUSE_GUARD",
+    "NPC_WATCHER",
+    "NPC_WATCHMAKER",
+    "NPC_WEST_WING_CLERK",
+    "NPC_WHARF_BUYER",
+    "NPC_WHARF_CLERK",
+    "NPC_WHITEHALL_COURIER",
+    "PATROL_NPC",
+    "PORTER",
+    "RED_GUARD",
+    "RUNNER",
+    "SCRIBE_DEPUTY",
+    "SHOPKEEPER",
+    "STALLHOLDER",
+    "STATION_CLERK",
+    "TRACKER_NPC",
+    "VANGUARD",
+    "WATCHMAN",
+    "bookkeeper",
+    "captain",
+    "char_agent_a",
+    "char_agent_b",
+    "char_billy",
+    "char_bookseller",
+    "char_carriage_broker",
+    "char_city_clerk",
+    "char_clerk",
+    "char_clerk_whitehall",
+    "char_courier",
+    "char_debt_boss",
+    "char_depot_steward",
+    "char_dock_hand",
+    "char_lookout_a",
+    "char_lookout_b",
+    "char_medical_clerk",
+    "char_milkboy",
+    "char_moran_lookout",
+    "char_north_watchman",
+    "char_opera_steward",
+    "char_pier_clerk",
+    "char_port_clerk",
+    "char_porter",
+    "char_registrar",
+    "char_rival_official",
+    "char_shadow",
+    "char_tea_sentry",
+    "char_vance_agent",
+    "char_weighmaster",
+    "checker",
+    "coachman",
+    "customs_inspector",
+    "customs_officer",
+    "dock_lookout",
+    "ferryman",
+    "first_mate",
+    "french_inspector",
+    "french_merchant",
+    "hans",
+    "keeper",
+    "mole",
+    "narrator",
+    "npc_conductor",
+    "npc_envoy",
+    "porter",
+    "receiver",
+    "steward",
+    "ticket_conductor",
+    "ticket_sentry"
+  ],
+  "rules": {
+    "speaker_id": "A speaker id is a non-empty speaker_id or actor_id on a converted scene node, or an id stored in that scene's meta.cast. A speaker label with no id is not given an invented id.",
+    "scenes": "scenes lists every converted scene where that speaker id appears on a node or in meta.cast, in manifest order.",
+    "mesh": "A placeholder mesh exists when a listed blockout branch has a character_placeholder whose id equals the speaker id, or when cursor/route-blockout-maps-f723 tools/route_places.py SPEAKERS explicitly maps that speaker id to an existing placeholder.",
+    "route_fallback": "The route branch hint rules and clerk fallback are not treated as a mesh for that speaker id.",
+    "no_invention": "No character was added. Speaker ids are copied from the converted scenes."
+  },
+  "mesh_branches": [
+    {
+      "branch": "cursor/opening-blockout-maps-5ebf",
+      "placeholder_ids": [
+        "char_charlotte",
+        "char_clara",
+        "char_irene",
+        "char_joan",
+        "char_judith",
+        "char_lestrade",
+        "char_mc",
+        "char_mc_hatless",
+        "char_moran",
+        "char_mycroft",
+        "char_npc_harold",
+        "char_npc_martha",
+        "char_npc_vance"
+      ]
+    },
+    {
+      "branch": "cursor/route-blockout-maps-f723",
+      "placeholder_ids": [
+        "char_charlotte",
+        "char_clara",
+        "char_irene",
+        "char_joan",
+        "char_judith",
+        "char_lestrade",
+        "char_mc",
+        "char_mc_hatless",
+        "char_moran",
+        "char_mycroft",
+        "char_npc_clerk",
+        "char_npc_coachman",
+        "char_npc_dockhand",
+        "char_npc_guard",
+        "char_npc_harold",
+        "char_npc_hudson",
+        "char_npc_printer",
+        "char_npc_shopkeeper",
+        "char_npc_vance"
+      ]
+    },
+    {
+      "branch": "cursor/v03-v05-blockout-maps-7476",
+      "placeholder_ids": [
+        "char_charlotte",
+        "char_clara",
+        "char_irene",
+        "char_joan",
+        "char_judith",
+        "char_lestrade",
+        "char_mc",
+        "char_mc_hatless",
+        "char_moran",
+        "char_moriarty",
+        "char_mycroft",
+        "char_npc_clerk",
+        "char_npc_harold",
+        "char_npc_vance"
+      ]
+    }
+  ],
+  "speakers": [
+    {
+      "speaker_id": "AUDIT_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "BARGE_HAND",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "BUYER_A",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "BUYER_B",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "CHARLOTTE",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "夏洛蒂"
+      ],
+      "scenes": [
+        "R1_S06",
+        "R1_S07",
+        "R1_S08",
+        "R1_S09",
+        "R1_S10",
+        "R1_S11",
+        "R1_S13",
+        "R1_S14",
+        "R1_S17",
+        "R1_S18",
+        "R1_S20",
+        "R1_S22",
+        "R1_S37",
+        "R1_S38"
+      ],
+      "scene_count": 14,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_charlotte",
+          "file": "assets/characters/char_charlotte.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "CLARA",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06",
+        "R5_S07",
+        "R5_S08",
+        "R5_S09",
+        "R5_S10",
+        "R5_S11",
+        "R5_S13",
+        "R5_S14",
+        "R5_S17",
+        "R5_S18",
+        "R5_S19",
+        "R5_S21",
+        "R5_S24",
+        "R5_S27",
+        "R5_S29",
+        "R5_S33",
+        "R5_S36",
+        "R5_S37",
+        "R5_S38"
+      ],
+      "scene_count": 19,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_clara",
+          "file": "assets/characters/char_clara.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "ESCORT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "煤车押运人"
+      ],
+      "scenes": [
+        "R1_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "EVELYN",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "伊芙琳"
+      ],
+      "scenes": [
+        "R2_S06",
+        "R2_S07",
+        "R2_S08",
+        "R2_S37",
+        "R2_S38"
+      ],
+      "scene_count": 5,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_vance",
+          "file": "assets/characters/char_npc_vance.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "FOREMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "货栈监工",
+        "转运棚监工"
+      ],
+      "scenes": [
+        "R1_S09",
+        "R1_S10"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "GATE_KEEPER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "GREGSON",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "GUARD_1",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "GUARD_2",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "HOME_OFFICE_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "IRENE",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S17",
+        "R4_S18"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_irene",
+          "file": "assets/characters/char_irene.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "JOAN",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "琼"
+      ],
+      "scenes": [
+        "R1_S07",
+        "R1_S08",
+        "R1_S09",
+        "R1_S10",
+        "R1_S11",
+        "R1_S13",
+        "R1_S14",
+        "R1_S17",
+        "R1_S18",
+        "R1_S20",
+        "R1_S22",
+        "R3_S17",
+        "R3_S18",
+        "R3_S21",
+        "R3_S22",
+        "R3_S33",
+        "R3_S37",
+        "R3_S38"
+      ],
+      "scene_count": 18,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_joan",
+          "file": "assets/characters/char_joan.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "JUDITH",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "朱迪丝·莫里亚蒂"
+      ],
+      "scenes": [
+        "R2_S06",
+        "R2_S07",
+        "R2_S08",
+        "R2_S10",
+        "R2_S11",
+        "R2_S13",
+        "R2_S14",
+        "R2_S17",
+        "R2_S18",
+        "R2_S20",
+        "R2_S22",
+        "R2_S33",
+        "R2_S37",
+        "R2_S38"
+      ],
+      "scene_count": 14,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_judith",
+          "file": "assets/characters/char_judith.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "LAUNDRESS",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "LESTRADE",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S06",
+        "R5_S07",
+        "R5_S18",
+        "R5_S19",
+        "R5_S21",
+        "R5_S24",
+        "R5_S27",
+        "R5_S29",
+        "R5_S33",
+        "R5_S36",
+        "R5_S37",
+        "R5_S38"
+      ],
+      "scene_count": 12,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_lestrade",
+          "file": "assets/characters/char_lestrade.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "LOOKOUT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "MEG",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "梅格",
+        "梅格·凯恩"
+      ],
+      "scenes": [
+        "R1_S06",
+        "R1_S07",
+        "R1_S08",
+        "R1_S09",
+        "R1_S10",
+        "R1_S11",
+        "R1_S13",
+        "R1_S14",
+        "R1_S17",
+        "R1_S18",
+        "R1_S20",
+        "R1_S22",
+        "R1_S37",
+        "R1_S38",
+        "R2_S06",
+        "R2_S07",
+        "R2_S08",
+        "R2_S09",
+        "R2_S10",
+        "R2_S11",
+        "R2_S13",
+        "R2_S14",
+        "R2_S17",
+        "R2_S18",
+        "R2_S20",
+        "R2_S22",
+        "R2_S33",
+        "R2_S37",
+        "R2_S38",
+        "R3_S17",
+        "R3_S18",
+        "R3_S21",
+        "R3_S22",
+        "R3_S33",
+        "R3_S37",
+        "R3_S38",
+        "R4_S17",
+        "R4_S18",
+        "R4_S37",
+        "R4_S38",
+        "R5_S06",
+        "R5_S07",
+        "R5_S08",
+        "R5_S09",
+        "R5_S10",
+        "R5_S11",
+        "R5_S13",
+        "R5_S14",
+        "R5_S17",
+        "R5_S18",
+        "R5_S19",
+        "R5_S21",
+        "R5_S24",
+        "R5_S27",
+        "R5_S29",
+        "R5_S33",
+        "R5_S36",
+        "R5_S37",
+        "R5_S38",
+        "R6_S14",
+        "R6_S17",
+        "R6_S18",
+        "R6_S19",
+        "R6_S21",
+        "R6_S22",
+        "R6_S33",
+        "R6_S36",
+        "R6_S37",
+        "R6_S38"
+      ],
+      "scene_count": 69,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mc",
+          "file": "assets/characters/char_mc.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "MORAN",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S37",
+        "R4_S38"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_moran",
+          "file": "assets/characters/char_moran.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "MYCROFT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "迈克罗夫特·福尔摩斯"
+      ],
+      "scenes": [
+        "R6_S19",
+        "R6_S21",
+        "R6_S22",
+        "R6_S33",
+        "R6_S36",
+        "R6_S37",
+        "R6_S38"
+      ],
+      "scene_count": 7,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mycroft",
+          "file": "assets/characters/char_mycroft.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "NARRATOR",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18",
+        "R2_S38",
+        "R3_S17",
+        "R4_S17",
+        "R4_S18",
+        "R4_S38",
+        "R5_S18"
+      ],
+      "scene_count": 7,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_AUDITOR",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BARGEMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BARGE_MASTER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S20"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BARGE_SKIPPER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BLACKCAR_MAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BOATMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_BROKER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CABINET_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "巴恩斯文书"
+      ],
+      "scenes": [
+        "R6_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CARTER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CART_ESCORT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "书记员"
+      ],
+      "scenes": [
+        "R1_S14",
+        "R1_S17",
+        "R5_S14"
+      ],
+      "scene_count": 3,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CLERK_W",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S27"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_COACHMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S19"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CONDUCTOR",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_CONSTABLE",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_COUNCILOR",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S18",
+        "R6_S19"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_COURIER",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S17",
+        "R5_S36",
+        "R6_S19"
+      ],
+      "scene_count": 3,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_COURIER_MATE",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_DEPUTY_OFFICIAL",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S29"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_DOCK_FOREMAN",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "船坞外闸工头"
+      ],
+      "scenes": [
+        "R2_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_ENVOY",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_FOREMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_FRENCH_TAIL",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S21"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_GAS_INSPECTOR",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_GAS_WATCHMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S20"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_GENDARME",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_GREY_COAT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "灰呢送信人"
+      ],
+      "scenes": [
+        "R6_S36",
+        "R6_S37"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_HARBOR_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17",
+        "R6_S14"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR_GREY",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_INSPECTOR_WH",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_LAUNCH_LOOKOUT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S20"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_LOOKOUT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_MAIL_ESCORT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_MAIL_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_MESSENGER",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S37",
+        "R1_S38",
+        "R6_S17"
+      ],
+      "scene_count": 3,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_MORAN_SCOUT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_NIGHT_FERRYMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_NIGHT_WATCH",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_PAWNBROKER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_PAWN_LAWYER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S21"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_PILOT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S17",
+        "R3_S18"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_POST_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S36"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_PRINTER_BOSS",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_RIVER_POLICE",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_SEAL_COURIER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_SECRETARY",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S17",
+        "R6_S18"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_SEWER_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_SLUICE_KEEPER",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_STAGEHAND",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_STATIONER_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_STEWARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_TELEGRAPH_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S33",
+        "R5_S19"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_TICKET_MASTER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S21"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_TRACKER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S17"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_TUG_CAPTAIN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S37",
+        "R3_S38"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_TYPESETTER",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_UMBRELLA_GENT",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WAREHOUSE_FOREMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S33"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WAREHOUSE_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S21"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WATCHER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WATCHMAKER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S18"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WEST_WING_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S37"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WHARF_BUYER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WHARF_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S38"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "NPC_WHITEHALL_COURIER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S22"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "OLD_HAROLD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "老哈罗德"
+      ],
+      "scenes": [
+        "R1_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "PATROL_NPC",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "PORTER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "搬运工"
+      ],
+      "scenes": [
+        "R1_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "RED_GUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "红灯追兵"
+      ],
+      "scenes": [
+        "R1_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "RUNNER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "SCRIBE_DEPUTY",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "SHOPKEEPER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "老霍金斯"
+      ],
+      "scenes": [
+        "R1_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "STALLHOLDER",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "STATION_CLERK",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "货站分拣员"
+      ],
+      "scenes": [
+        "R1_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "TRACKER_NPC",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R5_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "VANGUARD",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "WATCHMAN",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "bookkeeper",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "captain",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_agent_a",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S03",
+        "R1_S04"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_agent_b",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_billy",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_bookseller",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_carriage_broker",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "马丁·霍尔斯"
+      ],
+      "scenes": [
+        "R6_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_charlotte",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_charlotte",
+        "夏洛蒂",
+        "夏洛蒂·福尔摩斯",
+        "我"
+      ],
+      "scenes": [
+        "V01_S02",
+        "V01_S06",
+        "V01_S08",
+        "V01_S14",
+        "V01_S15",
+        "V01_S25",
+        "V01_S26",
+        "V02_S01",
+        "V02_S07",
+        "V02_S09",
+        "V02_S12",
+        "V02_S16",
+        "V02_S21",
+        "V02_S25",
+        "V02_S36",
+        "V03_S01",
+        "V03_S02",
+        "V03_S03",
+        "V03_S06",
+        "V03_S07",
+        "V03_S08",
+        "V03_S13",
+        "V03_S14",
+        "V03_S18",
+        "V03_S19",
+        "V03_S20",
+        "V03_S25",
+        "V03_S26",
+        "V03_S36",
+        "V04_S01",
+        "V04_S06",
+        "V04_S08",
+        "V04_S17",
+        "V04_S23",
+        "V04_S26",
+        "V05_S07",
+        "V05_S11",
+        "V05_S13",
+        "V05_S15",
+        "V05_S23",
+        "R2_S01",
+        "R2_S03",
+        "R2_S04",
+        "V05_S30"
+      ],
+      "scene_count": 44,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_charlotte",
+          "file": "assets/characters/char_charlotte.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_charlotte",
+          "file": "assets/characters/char_charlotte.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_charlotte",
+          "file": "assets/characters/char_charlotte.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_city_clerk",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_clara",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_clara",
+        "克拉拉",
+        "克拉拉·雷斯垂德"
+      ],
+      "scenes": [
+        "V01_S03",
+        "V01_S10",
+        "V01_S16",
+        "V01_S22",
+        "V02_S02",
+        "V02_S10",
+        "V02_S13",
+        "V02_S18",
+        "V02_S23",
+        "V02_S29",
+        "V02_S35",
+        "V03_S05",
+        "V03_S12",
+        "V03_S15",
+        "V03_S21",
+        "V03_S27",
+        "V03_S33",
+        "V04_S05",
+        "V04_S10",
+        "V04_S16",
+        "V04_S22",
+        "V04_S28",
+        "V05_S04",
+        "V05_S12",
+        "V05_S16",
+        "V05_S20",
+        "R5_S03"
+      ],
+      "scene_count": 27,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_clara",
+          "file": "assets/characters/char_clara.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_clara",
+          "file": "assets/characters/char_clara.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_clara",
+          "file": "assets/characters/char_clara.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_clerk",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "老书吏"
+      ],
+      "scenes": [
+        "R3_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_clerk_whitehall",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "白厅内务部文书官"
+      ],
+      "scenes": [
+        "R5_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_courier",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "白厅信差"
+      ],
+      "scenes": [
+        "R3_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_debt_boss",
+      "id_fields": [
+        "actor_id",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "科尔"
+      ],
+      "scenes": [
+        "R6_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_depot_steward",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_dock_hand",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R1_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_harold",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "老哈罗德"
+      ],
+      "scenes": [
+        "R6_S03",
+        "R6_S04"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_irene",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_irene",
+        "艾琳·艾德勒",
+        "艾琳·阿德勒"
+      ],
+      "scenes": [
+        "V01_S04",
+        "V01_S11",
+        "V01_S17",
+        "V01_S21",
+        "V02_S03",
+        "V02_S06",
+        "V02_S07",
+        "V02_S14",
+        "V02_S22",
+        "V02_S27",
+        "V02_S33",
+        "V03_S04",
+        "V03_S10",
+        "V03_S16",
+        "V03_S17",
+        "V03_S29",
+        "V03_S35",
+        "V04_S04",
+        "V04_S09",
+        "V04_S12",
+        "V04_S20",
+        "V04_S25",
+        "V05_S05",
+        "V05_S09",
+        "V05_S17",
+        "V05_S19",
+        "R4_S01",
+        "R4_S03",
+        "R4_S04"
+      ],
+      "scene_count": 29,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_irene",
+          "file": "assets/characters/char_irene.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_irene",
+          "file": "assets/characters/char_irene.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_irene",
+          "file": "assets/characters/char_irene.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_joan",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_joan",
+        "我",
+        "琼",
+        "琼·H·华生",
+        "琼·华生"
+      ],
+      "scenes": [
+        "V01_S02",
+        "V01_S06",
+        "V01_S12",
+        "V01_S14",
+        "V01_S15",
+        "V01_S19",
+        "V01_S25",
+        "V01_S26",
+        "V02_S01",
+        "V02_S09",
+        "V02_S15",
+        "V02_S16",
+        "V02_S21",
+        "V02_S25",
+        "V02_S26",
+        "V02_S32",
+        "V02_S36",
+        "V03_S01",
+        "V03_S02",
+        "V03_S06",
+        "V03_S07",
+        "V03_S13",
+        "V03_S18",
+        "V03_S19",
+        "V03_S25",
+        "V03_S36",
+        "V04_S01",
+        "V04_S08",
+        "V04_S13",
+        "V04_S21",
+        "V04_S26",
+        "V05_S07",
+        "V05_S11",
+        "V05_S13",
+        "V05_S17",
+        "V05_S21",
+        "R3_S08",
+        "R3_S09",
+        "R3_S10",
+        "R3_S11",
+        "R3_S13",
+        "R3_S14"
+      ],
+      "scene_count": 42,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_joan",
+          "file": "assets/characters/char_joan.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_joan",
+          "file": "assets/characters/char_joan.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_joan",
+          "file": "assets/characters/char_joan.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_judith",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_judith",
+        "我",
+        "暗帽女士",
+        "朱迪丝·莫里亚蒂",
+        "莫里亚蒂小姐"
+      ],
+      "scenes": [
+        "V01_S07",
+        "V01_S18",
+        "V01_S20",
+        "V02_S05",
+        "V02_S11",
+        "V02_S17",
+        "V02_S24",
+        "V02_S28",
+        "V02_S34",
+        "V03_S04",
+        "V03_S11",
+        "V03_S34",
+        "V04_S02",
+        "V04_S11",
+        "V04_S18",
+        "V04_S23",
+        "V04_S27",
+        "V05_S06",
+        "V05_S10",
+        "V05_S15",
+        "V05_S18",
+        "V05_S24",
+        "R1_S01",
+        "R1_S03",
+        "V05_S29"
+      ],
+      "scene_count": 25,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_judith",
+          "file": "assets/characters/char_judith.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_judith",
+          "file": "assets/characters/char_judith.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_judith",
+          "file": "assets/characters/char_judith.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_lestrade",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_lestrade",
+        "旁白",
+        "雷斯垂德",
+        "雷斯垂德警长"
+      ],
+      "scenes": [
+        "V01_S03",
+        "V01_S10",
+        "V01_S14",
+        "V01_S16",
+        "V01_S22",
+        "V01_S25",
+        "V02_S02",
+        "V02_S10",
+        "V02_S13",
+        "V02_S18",
+        "V02_S23",
+        "V02_S29",
+        "V02_S35",
+        "V03_S05",
+        "V03_S12",
+        "V03_S17",
+        "V03_S21",
+        "V03_S27",
+        "V03_S30",
+        "V03_S33",
+        "V04_S05",
+        "V04_S10",
+        "V04_S16",
+        "V04_S22",
+        "V04_S24",
+        "V04_S28",
+        "V05_S04",
+        "V05_S12",
+        "V05_S16",
+        "V05_S20"
+      ],
+      "scene_count": 30,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_lestrade",
+          "file": "assets/characters/char_lestrade.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_lestrade",
+          "file": "assets/characters/char_lestrade.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_lestrade",
+          "file": "assets/characters/char_lestrade.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_lookout_a",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_lookout_b",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_mc",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_mc",
+        "我",
+        "旁白",
+        "梅格",
+        "梅格·凯恩"
+      ],
+      "scenes": [
+        "V01_S01",
+        "V01_S02",
+        "V01_S03",
+        "V01_S04",
+        "V01_S05",
+        "V01_S06",
+        "V01_S07",
+        "V01_S08",
+        "V01_S09",
+        "V01_S10",
+        "V01_S11",
+        "V01_S12",
+        "V01_S13",
+        "V01_S15",
+        "V01_S16",
+        "V01_S17",
+        "V01_S18",
+        "V01_S19",
+        "V01_S21",
+        "V01_S22",
+        "V01_S23",
+        "V01_S24",
+        "V01_S25",
+        "V02_S01",
+        "V02_S02",
+        "V02_S03",
+        "V02_S04",
+        "V02_S05",
+        "V02_S07",
+        "V02_S08",
+        "V02_S09",
+        "V02_S10",
+        "V02_S11",
+        "V02_S13",
+        "V02_S14",
+        "V02_S15",
+        "V02_S16",
+        "V02_S17",
+        "V02_S19",
+        "V02_S20",
+        "V02_S21",
+        "V02_S22",
+        "V02_S23",
+        "V02_S25",
+        "V02_S26",
+        "V02_S27",
+        "V02_S28",
+        "V02_S29",
+        "V02_S31",
+        "V02_S32",
+        "V02_S33",
+        "V02_S34",
+        "V02_S35",
+        "V03_S01",
+        "V03_S02",
+        "V03_S03",
+        "V03_S04",
+        "V03_S05",
+        "V03_S07",
+        "V03_S08",
+        "V03_S09",
+        "V03_S10",
+        "V03_S11",
+        "V03_S13",
+        "V03_S14",
+        "V03_S15",
+        "V03_S16",
+        "V03_S17",
+        "V03_S19",
+        "V03_S20",
+        "V03_S21",
+        "V03_S25",
+        "V03_S26",
+        "V03_S27",
+        "V03_S28",
+        "V03_S29",
+        "V03_S33",
+        "V03_S34",
+        "V03_S35",
+        "V04_S01",
+        "V04_S02",
+        "V04_S03",
+        "V04_S04",
+        "V04_S05",
+        "V04_S07",
+        "V04_S08",
+        "V04_S09",
+        "V04_S10",
+        "V04_S11",
+        "V04_S13",
+        "V04_S14",
+        "V04_S15",
+        "V04_S16",
+        "V04_S17",
+        "V04_S19",
+        "V04_S20",
+        "V04_S21",
+        "V04_S22",
+        "V04_S23",
+        "V04_S25",
+        "V04_S26",
+        "V04_S27",
+        "V04_S28",
+        "V05_S03",
+        "V05_S04",
+        "V05_S05",
+        "V05_S07",
+        "V05_S08",
+        "V05_S09",
+        "V05_S10",
+        "V05_S11",
+        "V05_S13",
+        "V05_S14",
+        "V05_S15",
+        "V05_S17",
+        "V05_S19",
+        "V05_S21",
+        "V05_S23",
+        "V05_S24",
+        "R1_S01",
+        "R1_S03",
+        "R1_S04",
+        "R2_S01",
+        "R2_S03",
+        "R2_S04",
+        "R3_S01",
+        "R3_S03",
+        "R3_S04",
+        "R3_S07",
+        "R3_S08",
+        "R3_S09",
+        "R3_S10",
+        "R3_S11",
+        "R3_S13",
+        "R3_S14",
+        "R4_S01",
+        "R4_S03",
+        "R4_S04",
+        "R5_S03",
+        "R6_S03",
+        "R6_S04",
+        "V05_S29",
+        "V05_S30"
+      ],
+      "scene_count": 143,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_mc",
+          "file": "assets/characters/char_mc.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mc",
+          "file": "assets/characters/char_mc.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_mc",
+          "file": "assets/characters/char_mc.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_medical_clerk",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "军医局文书"
+      ],
+      "scenes": [
+        "R3_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_milkboy",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "送奶童"
+      ],
+      "scenes": [
+        "R6_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_moran",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_moran",
+        "中年绅士",
+        "塞巴斯蒂安·莫兰",
+        "塞巴斯蒂安·莫兰上校",
+        "莫兰上校"
+      ],
+      "scenes": [
+        "V01_S05",
+        "V01_S13",
+        "V01_S20",
+        "V01_S24",
+        "V02_S08",
+        "V02_S11",
+        "V02_S20",
+        "V02_S24",
+        "V02_S30",
+        "V02_S34",
+        "V03_S03",
+        "V03_S08",
+        "V03_S14",
+        "V03_S20",
+        "V03_S24",
+        "V03_S26",
+        "V04_S04",
+        "V04_S07",
+        "V04_S11",
+        "V04_S14",
+        "V04_S21",
+        "V04_S25",
+        "V05_S05",
+        "V05_S06",
+        "V05_S08",
+        "V05_S14",
+        "V05_S18",
+        "V05_S22"
+      ],
+      "scene_count": 28,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_moran",
+          "file": "assets/characters/char_moran.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_moran",
+          "file": "assets/characters/char_moran.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_moran",
+          "file": "assets/characters/char_moran.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_moran_lookout",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_moriarty",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "朱迪丝·莫里亚蒂"
+      ],
+      "scenes": [
+        "V03_S16",
+        "V03_S24"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_moriarty",
+          "file": "assets/characters/char_moriarty.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_mycroft",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_mycroft",
+        "迈克罗夫特",
+        "迈克罗夫特·福尔摩斯"
+      ],
+      "scenes": [
+        "V01_S08",
+        "V01_S23",
+        "V02_S04",
+        "V02_S12",
+        "V02_S19",
+        "V02_S31",
+        "V03_S01",
+        "V03_S09",
+        "V03_S15",
+        "V03_S29",
+        "V03_S30",
+        "V03_S35",
+        "V04_S03",
+        "V04_S06",
+        "V04_S15",
+        "V04_S24",
+        "V05_S03",
+        "V05_S12",
+        "V05_S16",
+        "V05_S20",
+        "R3_S01",
+        "R3_S07",
+        "R3_S10",
+        "V05_S30"
+      ],
+      "scene_count": 24,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_mycroft",
+          "file": "assets/characters/char_mycroft.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mycroft",
+          "file": "assets/characters/char_mycroft.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_mycroft",
+          "file": "assets/characters/char_mycroft.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_north_watchman",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R2_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_npc_clerk",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "夜班机要书吏"
+      ],
+      "scenes": [
+        "V04_S24"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_clerk",
+          "file": "assets/characters/char_npc_clerk.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_npc_clerk",
+          "file": "assets/characters/char_npc_clerk.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_npc_harold",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_npc_harold",
+        "老哈罗德"
+      ],
+      "scenes": [
+        "V01_S01",
+        "V01_S05",
+        "V01_S09",
+        "V01_S19",
+        "V01_S24",
+        "V02_S08",
+        "V02_S20",
+        "V02_S26",
+        "V02_S32",
+        "V03_S11",
+        "V03_S28",
+        "V04_S07",
+        "V04_S19"
+      ],
+      "scene_count": 13,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_npc_martha",
+      "id_fields": [
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "玛莎"
+      ],
+      "scenes": [
+        "V02_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_npc_martha",
+          "file": "assets/characters/char_npc_martha.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_npc_vance",
+      "id_fields": [
+        "actor_id",
+        "meta.cast",
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "char_npc_vance",
+        "伊芙琳·万斯",
+        "灰衣女郎"
+      ],
+      "scenes": [
+        "V01_S04",
+        "V01_S07",
+        "V01_S13",
+        "V01_S18",
+        "V01_S20",
+        "V02_S05",
+        "V02_S17",
+        "V02_S24",
+        "V02_S28",
+        "V02_S30",
+        "V02_S33",
+        "V03_S10",
+        "V03_S28",
+        "V03_S34",
+        "V04_S02",
+        "V04_S09",
+        "V04_S12",
+        "V04_S18",
+        "V04_S19",
+        "V04_S27",
+        "V05_S10",
+        "V05_S18",
+        "V05_S22"
+      ],
+      "scene_count": 23,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/opening-blockout-maps-5ebf",
+          "mesh_id": "char_npc_vance",
+          "file": "assets/characters/char_npc_vance.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_vance",
+          "file": "assets/characters/char_npc_vance.glb",
+          "match": "exact"
+        },
+        {
+          "branch": "cursor/v03-v05-blockout-maps-7476",
+          "mesh_id": "char_npc_vance",
+          "file": "assets/characters/char_npc_vance.glb",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "speaker_id": "char_opera_steward",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_pier_clerk",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "登船书记员"
+      ],
+      "scenes": [
+        "R3_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_port_clerk",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_porter",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "搬运领班"
+      ],
+      "scenes": [
+        "R3_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_registrar",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_rival_official",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S03"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_shadow",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "灰呢帽客"
+      ],
+      "scenes": [
+        "R3_S13",
+        "R3_S14"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_tea_sentry",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "茶棚暗哨"
+      ],
+      "scenes": [
+        "R3_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_vance_agent",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "char_weighmaster",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R3_S04"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "checker",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S07"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "coachman",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09",
+        "R6_S10",
+        "R6_S11"
+      ],
+      "scene_count": 3,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "customs_inspector",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "customs_officer",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "dock_lookout",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "ferryman",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "first_mate",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "french_inspector",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S11"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "french_merchant",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "hans",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "harold",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S07"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_harold",
+          "file": "assets/characters/char_npc_harold.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "hudson",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "哈德森太太"
+      ],
+      "scenes": [
+        "R3_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_npc_hudson",
+          "file": "assets/characters/char_npc_hudson.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "irene",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S06",
+        "R4_S07",
+        "R4_S08",
+        "R4_S09",
+        "R4_S10",
+        "R4_S11",
+        "R4_S13",
+        "R4_S14"
+      ],
+      "scene_count": 8,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_irene",
+          "file": "assets/characters/char_irene.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "joan",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "琼·华生"
+      ],
+      "scenes": [
+        "R3_S06"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_joan",
+          "file": "assets/characters/char_joan.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "keeper",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "meg",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "梅格"
+      ],
+      "scenes": [
+        "R3_S06",
+        "R4_S06",
+        "R4_S07",
+        "R4_S08",
+        "R4_S09",
+        "R4_S10",
+        "R4_S11",
+        "R4_S13",
+        "R4_S14",
+        "R6_S06",
+        "R6_S07",
+        "R6_S08",
+        "R6_S09",
+        "R6_S10",
+        "R6_S11",
+        "R6_S13"
+      ],
+      "scene_count": 16,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mc",
+          "file": "assets/characters/char_mc.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "mole",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "moran",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S06",
+        "R6_S07"
+      ],
+      "scene_count": 2,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_moran",
+          "file": "assets/characters/char_moran.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "mycroft",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S06",
+        "R6_S08",
+        "R6_S11",
+        "R6_S13"
+      ],
+      "scene_count": 4,
+      "placeholder_mesh": true,
+      "meshes": [
+        {
+          "branch": "cursor/route-blockout-maps-f723",
+          "mesh_id": "char_mycroft",
+          "file": "assets/characters/char_mycroft.glb",
+          "match": "route_speaker_map",
+          "map_source": "tools/route_places.py SPEAKERS"
+        }
+      ]
+    },
+    {
+      "speaker_id": "narrator",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [
+        "旁白"
+      ],
+      "scenes": [
+        "V01_S09",
+        "V01_S15",
+        "V01_S16",
+        "V01_S17",
+        "V01_S18",
+        "V01_S19",
+        "V01_S21",
+        "V01_S22",
+        "V01_S24",
+        "V01_S25",
+        "V02_S06",
+        "V02_S13",
+        "V02_S14",
+        "V02_S15",
+        "V02_S16",
+        "V02_S17",
+        "V02_S19",
+        "V02_S20",
+        "V02_S21",
+        "V02_S22",
+        "V02_S23",
+        "V02_S24",
+        "V02_S25",
+        "V02_S26",
+        "V02_S27",
+        "V02_S28",
+        "V02_S29",
+        "V02_S30",
+        "V02_S31",
+        "V02_S32",
+        "V02_S35",
+        "V02_S36",
+        "V03_S01",
+        "V03_S02",
+        "V03_S03",
+        "V03_S04",
+        "V03_S05",
+        "V03_S07",
+        "V03_S09",
+        "V03_S10",
+        "V03_S21",
+        "R4_S06",
+        "R4_S07",
+        "R4_S08",
+        "R4_S09",
+        "R4_S10",
+        "R4_S11",
+        "R4_S13",
+        "R4_S14"
+      ],
+      "scene_count": 49,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "npc_conductor",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "npc_envoy",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S14"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "porter",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S08"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "receiver",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R6_S09"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "steward",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S10"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "ticket_conductor",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    },
+    {
+      "speaker_id": "ticket_sentry",
+      "id_fields": [
+        "speaker_id"
+      ],
+      "speaker_labels": [],
+      "scenes": [
+        "R4_S13"
+      ],
+      "scene_count": 1,
+      "placeholder_mesh": false,
+      "meshes": []
+    }
+  ],
+  "speaker_labels_without_id": [
+    {
+      "speaker_label": "BARTON",
+      "scenes": [
+        "R2_S24"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "CHARLOTTE",
+      "scenes": [
+        "R1_S24",
+        "R1_S27",
+        "R1_S28",
+        "R1_S29",
+        "R1_S30",
+        "R1_S32",
+        "R1_S33"
+      ],
+      "scene_count": 7
+    },
+    {
+      "speaker_label": "IRENE",
+      "scenes": [
+        "R4_S24",
+        "R4_S27",
+        "R4_S29",
+        "R4_S33"
+      ],
+      "scene_count": 4
+    },
+    {
+      "speaker_label": "JOAN",
+      "scenes": [
+        "R3_S24",
+        "R3_S27",
+        "R3_S29"
+      ],
+      "scene_count": 3
+    },
+    {
+      "speaker_label": "JUDITH",
+      "scenes": [
+        "R2_S24",
+        "R2_S27",
+        "R2_S28",
+        "R2_S29",
+        "R2_S30",
+        "R2_S32"
+      ],
+      "scene_count": 6
+    },
+    {
+      "speaker_label": "LECLERC",
+      "scenes": [
+        "R3_S24"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "MEG",
+      "scenes": [
+        "R1_S24",
+        "R1_S27",
+        "R1_S28",
+        "R1_S29",
+        "R1_S30",
+        "R1_S32",
+        "R1_S33",
+        "R2_S24",
+        "R2_S27",
+        "R2_S28",
+        "R2_S29",
+        "R2_S30",
+        "R2_S32",
+        "R3_S24",
+        "R3_S27",
+        "R3_S29",
+        "R4_S24",
+        "R4_S27",
+        "R4_S29",
+        "R4_S33",
+        "R6_S24",
+        "R6_S27",
+        "R6_S29"
+      ],
+      "scene_count": 23
+    },
+    {
+      "speaker_label": "MYCROFT",
+      "scenes": [
+        "R6_S24",
+        "R6_S27",
+        "R6_S29"
+      ],
+      "scene_count": 3
+    },
+    {
+      "speaker_label": "NARRATOR",
+      "scenes": [
+        "R1_S32",
+        "R1_S33",
+        "R4_S33"
+      ],
+      "scene_count": 3
+    },
+    {
+      "speaker_label": "NPC_AUDITOR_CLERK",
+      "scenes": [
+        "R1_S33"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_BARGE_MASTER",
+      "scenes": [
+        "R1_S30"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_BELL_RINGER",
+      "scenes": [
+        "R1_S32",
+        "R1_S33"
+      ],
+      "scene_count": 2
+    },
+    {
+      "speaker_label": "NPC_BOATMAN",
+      "scenes": [
+        "R2_S27"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_BOAT_WATCH",
+      "scenes": [
+        "R2_S32"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_BRIDGE_AGENT",
+      "scenes": [
+        "R4_S27"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_CELLAR_PRINTER",
+      "scenes": [
+        "R4_S33"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_CLUB_BOATMAN",
+      "scenes": [
+        "R6_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_COAL_WATCH",
+      "scenes": [
+        "R6_S27"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_COURIER_RUNNER",
+      "scenes": [
+        "R1_S32"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_DOCK_WATCHMAN",
+      "scenes": [
+        "R2_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_DUNKIRK_GUARD",
+      "scenes": [
+        "R3_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_LOCK_BOATMAN",
+      "scenes": [
+        "R1_S28"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_LOCK_KEEPER",
+      "scenes": [
+        "R1_S27"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_MAIL_COURIER",
+      "scenes": [
+        "R3_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_PORT_MATE",
+      "scenes": [
+        "R3_S27"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_RIVER_CONSTABLE",
+      "scenes": [
+        "R2_S32"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_SCALE_CLERK",
+      "scenes": [
+        "R1_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_SCARRED_AGENT",
+      "scenes": [
+        "R4_S29"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_TYPESET_SPY",
+      "scenes": [
+        "R4_S33"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "NPC_WINCH_BROKER",
+      "scenes": [
+        "R2_S30"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "PORTER",
+      "scenes": [
+        "R1_S24",
+        "R4_S24"
+      ],
+      "scene_count": 2
+    },
+    {
+      "speaker_label": "VANCE",
+      "scenes": [
+        "R2_S28",
+        "R2_S29",
+        "R2_S30"
+      ],
+      "scene_count": 3
+    },
+    {
+      "speaker_label": "WAITER",
+      "scenes": [
+        "R6_S24"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "narrator",
+      "scenes": [
+        "V03_S14"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "旁白",
+      "scenes": [
+        "V01_S01",
+        "V01_S02",
+        "V01_S03",
+        "V01_S04",
+        "V01_S05",
+        "V01_S06",
+        "V01_S07",
+        "V01_S08",
+        "V01_S10",
+        "V01_S11",
+        "V01_S12",
+        "V01_S13",
+        "V01_S14",
+        "V01_S20",
+        "V01_S23",
+        "V01_S26",
+        "V02_S01",
+        "V02_S02",
+        "V02_S03",
+        "V02_S04",
+        "V02_S05",
+        "V02_S07",
+        "V02_S08",
+        "V02_S09",
+        "V02_S10",
+        "V02_S11",
+        "V02_S12",
+        "V02_S18",
+        "V02_S34",
+        "V03_S15",
+        "V03_S16",
+        "V03_S17"
+      ],
+      "scene_count": 32
+    },
+    {
+      "speaker_label": "梅格",
+      "scenes": [
+        "V03_S17"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "艾琳",
+      "scenes": [
+        "V03_S17"
+      ],
+      "scene_count": 1
+    },
+    {
+      "speaker_label": "雷斯垂德",
+      "scenes": [
+        "V03_S17"
+      ],
+      "scene_count": 1
+    }
+  ]
+}
