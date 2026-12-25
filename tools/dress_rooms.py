@@ -1449,10 +1449,18 @@ def add_hall_right_wall(scene: Scene, mats: dict) -> None:
         0.04, 2.70, 0.16, 0.15, 0.045, (brick,), [], extras,
     )
     # Right reveal of the hall doorway faces away from the key and reads as a black band.
-    add_box(scene, "passage_east_door_reveal", (0.05, 2.20, 0.22), (0.845, 1.12, -7.50), 0, brick, extras)
+    # Keep that reveal behind the jamb face so its side does not show as a seam.
+    add_box(scene, "passage_east_door_reveal", (0.05, 2.20, 0.18), (0.845, 1.12, -7.51), 0, brick, extras)
     _course_face(
-        scene, "passage_east_door_reveal_brick", True, 0.815, -7.50, 0.22,
+        scene, "passage_east_door_reveal_brick", True, 0.815, -7.51, 0.18,
         0.04, 2.16, 0.16, 0.14, 0.03, (brick,), [], extras,
+    )
+    # Yard brick starts just past the jamb, with a depth step between the frame and the courses.
+    # Close only that seam so the frame meets the brick. The swung leaf stays in front.
+    add_box(
+        scene, "back_door_jamb_r_seam", (0.046, 2.20, 0.078),
+        (0.899, 1.10, -7.372), 0, mats["brick"],
+        {"part": "wall", "dressed_trim": True, "module_id": "wall_yard_back_r"},
     )
     # The right jamb's inner face is the black strip beside the frame. Light only that return
     # so the wood frame and the brick beside it read. The swung leaf stays where it is.
