@@ -12,6 +12,7 @@ Some route files store the choice id in `option_id`. The runtime `choice_id` cop
 
 - `manifest.json` — entry scene, converted scene paths, location aliases
 - `locations.json` — script `location_id` values and the aliases `whitechapel` and `221b`
+- `order.json` — play order of converted scenes inside each volume and each route
 - `flags.json` — flags and items written by converted choices
 - `gaps.json` — missing ledger rows, unnamed next scenes, or missing source scenes
 - `scenes/<scene_id>.json` — one released scene
@@ -57,6 +58,16 @@ Some V03 nodes have no `type`. Runtime `type` is then taken from `box_type`, or 
 A node with `end_type` `scene_end` ends the scene.
 
 `next_scene_id` is set only when `ending_anchor` explicitly continues into one scene with `衔接` or `指向`. A scene id mentioned only as an earlier reference is not a next scene. If `next_scene_id` is null, do not invent the next scene. See `gaps.json`.
+
+## Play order
+
+`order.json` lists converted scenes inside each volume and each route. It does not change scene `next_scene_id`.
+
+- If the converted scene `next_scene_id` names the following scene in that order, the link `basis` is `script`.
+- If the scene does not state that next scene, and the project timeline places both scenes, the link `basis` is `timeline`.
+- If the timeline does not place one of the scenes, or the timeline list is not a play sequence, the link `basis` is `scene_file`. That order comes from the converted scene time or scene id. It is not a script link.
+
+A script link is used only when the converted scene itself names the next scene.
 
 ## Locations
 
