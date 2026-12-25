@@ -20,7 +20,8 @@
       "char_mycroft"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格·凯恩入静室后摘下黑丝绒面纱女帽，露出暗赤铜色长发，离室前显式复戴女帽压实长发；全程戴黑色羊皮长手套遮掩右腕内侧旧疤。迈克罗夫特·福尔摩斯室内脱帽，深灰礼帽与长柄黑伞并排搁在靠椅边。"
+    "hat_state_log": "梅格·凯恩入静室后摘下黑丝绒面纱女帽，露出暗赤铜色长发，离室前显式复戴女帽压实长发；全程戴黑色羊皮长手套遮掩右腕内侧旧疤。迈克罗夫特·福尔摩斯室内脱帽，深灰礼帽与长柄黑伞并排搁在靠椅边。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -706,10 +707,12 @@
     {
       "node_id": "V02_S04_C1",
       "prompt": "静室里静得只剩他拇指蹭过怀表搭扣的细响。我垂眼盯着茶盘边沿那圈凉透的茶渍，决定先抛出哪块真假参半的投名状：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S04_C1_OPT1",
           "text": "递出半真半假的南岸驳船税单话头，把白厅视线引向码头断供与老哈罗德外围。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -718,11 +721,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_A1"
+          "next_node_id": "V02_S04_C1_A1",
+          "source_text": "递出半真半假的南岸驳船税单话头，把白厅视线引向码头断供与老哈罗德外围。"
         },
         {
           "choice_id": "V02_S04_C1_OPT2",
           "text": "含糊点出苏格兰场有人私下倒腾旧案抄本，将赤字账头往警局内鬼那儿推半寸。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -731,11 +736,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_B1"
+          "next_node_id": "V02_S04_C1_B1",
+          "source_text": "含糊点出苏格兰场有人私下倒腾旧案抄本，将赤字账头往警局内鬼那儿推半寸。"
         },
         {
           "choice_id": "V02_S04_C1_OPT3",
           "text": "咬死自己只懂替药铺跑腿送茶，装傻把贝克街与歌剧院一并推成贵人们的体面风波。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -744,17 +751,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_C1"
+          "next_node_id": "V02_S04_C1_C1",
+          "source_text": "咬死自己只懂替药铺跑腿送茶，装傻把贝克街与歌剧院一并推成贵人们的体面风波。"
         }
       ]
     },
     {
       "node_id": "V02_S04_C2",
       "prompt": "静室窗外传来一声沉闷的马车轮响。我指尖隔着黑羊皮轻抵腕疤，反手挑起最后一句试探：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S04_C2_OPT1",
           "text": "借“那位讲算术的大人物”轻敲一句，反手试探迈克罗夫特对莫里亚蒂沙龙的容忍红线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -763,11 +773,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_A1"
+          "next_node_id": "V02_S04_C2_A1",
+          "source_text": "借“那位讲算术的大人物”轻敲一句，反手试探迈克罗夫特对莫里亚蒂沙龙的容忍红线。"
         },
         {
           "choice_id": "V02_S04_C2_OPT2",
           "text": "反问白厅若真急着平账止损，会不会先拿贝克街二百二十一号开刀。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -776,11 +788,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_B1"
+          "next_node_id": "V02_S04_C2_B1",
+          "source_text": "反问白厅若真急着平账止损，会不会先拿贝克街二百二十一号开刀。"
         },
         {
           "choice_id": "V02_S04_C2_OPT3",
           "text": "不碰高层红线，转而低头讨要一张电报局放行口子，换几日喘息周转。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -789,7 +803,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_C1"
+          "next_node_id": "V02_S04_C2_C1",
+          "source_text": "不碰高层红线，转而低头讨要一张电报局放行口子，换几日喘息周转。"
         }
       ]
     }
@@ -965,10 +980,12 @@
       "node_id": "V02_S04_C1",
       "type": "choice",
       "prompt": "静室里静得只剩他拇指蹭过怀表搭扣的细响。我垂眼盯着茶盘边沿那圈凉透的茶渍，决定先抛出哪块真假参半的投名状：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S04_C1_OPT1",
           "text": "递出半真半假的南岸驳船税单话头，把白厅视线引向码头断供与老哈罗德外围。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -977,11 +994,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_A1"
+          "next_node_id": "V02_S04_C1_A1",
+          "source_text": "递出半真半假的南岸驳船税单话头，把白厅视线引向码头断供与老哈罗德外围。"
         },
         {
           "choice_id": "V02_S04_C1_OPT2",
           "text": "含糊点出苏格兰场有人私下倒腾旧案抄本，将赤字账头往警局内鬼那儿推半寸。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -990,11 +1009,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_B1"
+          "next_node_id": "V02_S04_C1_B1",
+          "source_text": "含糊点出苏格兰场有人私下倒腾旧案抄本，将赤字账头往警局内鬼那儿推半寸。"
         },
         {
           "choice_id": "V02_S04_C1_OPT3",
           "text": "咬死自己只懂替药铺跑腿送茶，装傻把贝克街与歌剧院一并推成贵人们的体面风波。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1003,7 +1024,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C1_C1"
+          "next_node_id": "V02_S04_C1_C1",
+          "source_text": "咬死自己只懂替药铺跑腿送茶，装傻把贝克街与歌剧院一并推成贵人们的体面风波。"
         }
       ]
     },
@@ -1219,10 +1241,12 @@
       "node_id": "V02_S04_C2",
       "type": "choice",
       "prompt": "静室窗外传来一声沉闷的马车轮响。我指尖隔着黑羊皮轻抵腕疤，反手挑起最后一句试探：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S04_C2_OPT1",
           "text": "借“那位讲算术的大人物”轻敲一句，反手试探迈克罗夫特对莫里亚蒂沙龙的容忍红线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1231,11 +1255,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_A1"
+          "next_node_id": "V02_S04_C2_A1",
+          "source_text": "借“那位讲算术的大人物”轻敲一句，反手试探迈克罗夫特对莫里亚蒂沙龙的容忍红线。"
         },
         {
           "choice_id": "V02_S04_C2_OPT2",
           "text": "反问白厅若真急着平账止损，会不会先拿贝克街二百二十一号开刀。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1244,11 +1270,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_B1"
+          "next_node_id": "V02_S04_C2_B1",
+          "source_text": "反问白厅若真急着平账止损，会不会先拿贝克街二百二十一号开刀。"
         },
         {
           "choice_id": "V02_S04_C2_OPT3",
           "text": "不碰高层红线，转而低头讨要一张电报局放行口子，换几日喘息周转。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1257,7 +1285,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S04_C2_C1"
+          "next_node_id": "V02_S04_C2_C1",
+          "source_text": "不碰高层红线，转而低头讨要一张电报局放行口子，换几日喘息周转。"
         }
       ]
     },

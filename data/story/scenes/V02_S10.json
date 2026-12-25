@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格入偏厅后摘下深灰旧羊毛圆帽搁于针线篮旁露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕旧疤，离室前复戴并压严红发；克拉拉在室内佩戴蕾丝束带闺秀软帽；雷斯垂德折返门廊摘警用硬檐圆顶帽、习惯性摩挲大衣第二颗铜扣。"
+    "hat_state_log": "梅格入偏厅后摘下深灰旧羊毛圆帽搁于针线篮旁露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕旧疤，离室前复戴并压严红发；克拉拉在室内佩戴蕾丝束带闺秀软帽；雷斯垂德折返门廊摘警用硬檐圆顶帽、习惯性摩挲大衣第二颗铜扣。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -757,10 +758,12 @@
     {
       "node_id": "V02_S10_C1",
       "prompt": "靴声逼近偏厅的门板，肥皂蜡模和关联抄单还在绿灯下。我立刻定下藏匿去处：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S10_C1_OPT1",
           "text": "把肥皂蜡模塞进冬日羊毛披肩的厚褶里，关联抄单压到针线篮底布下。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -769,11 +772,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_A1"
+          "next_node_id": "V02_S10_C1_A1",
+          "source_text": "把肥皂蜡模塞进冬日羊毛披肩的厚褶里，关联抄单压到针线篮底布下。"
         },
         {
           "choice_id": "V02_S10_C1_OPT2",
           "text": "将肥皂蜡模塞回黑漆座钟的暗格里，抄单折进旧圣经的书脊深处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -782,11 +787,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_B1"
+          "next_node_id": "V02_S10_C1_B1",
+          "source_text": "将肥皂蜡模塞回黑漆座钟的暗格里，抄单折进旧圣经的书脊深处。"
         },
         {
           "choice_id": "V02_S10_C1_OPT3",
           "text": "让克拉拉把蜡模攥进围裙暗袋，我顺手把抄单滑进黑羊皮手套的袖口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -795,17 +802,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_C1"
+          "next_node_id": "V02_S10_C1_C1",
+          "source_text": "让克拉拉把蜡模攥进围裙暗袋，我顺手把抄单滑进黑羊皮手套的袖口。"
         }
       ]
     },
     {
       "node_id": "V02_S10_C2",
       "prompt": "雷斯垂德狐疑地扫视着我们两人。我稳住了呼吸，决定怎么打发这位警长：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S10_C2_OPT1",
           "text": "演足本分的送货姑娘，报出羊毛披肩工钱与浆洗香皂的来历。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -814,11 +824,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_A1"
+          "next_node_id": "V02_S10_C2_A1",
+          "source_text": "演足本分的送货姑娘，报出羊毛披肩工钱与浆洗香皂的来历。"
         },
         {
           "choice_id": "V02_S10_C2_OPT2",
           "text": "轻碰克拉拉的手背，退半步把圆谎的机会留给她自己应对。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -827,11 +839,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_B1"
+          "next_node_id": "V02_S10_C2_B1",
+          "source_text": "轻碰克拉拉的手背，退半步把圆谎的机会留给她自己应对。"
         },
         {
           "choice_id": "V02_S10_C2_OPT3",
           "text": "捧两句他的办案体面，提醒急信误不得、别叫格雷格森抢先。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -840,7 +854,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_C1"
+          "next_node_id": "V02_S10_C2_C1",
+          "source_text": "捧两句他的办案体面，提醒急信误不得、别叫格雷格森抢先。"
         }
       ]
     }
@@ -1065,10 +1080,12 @@
       "node_id": "V02_S10_C1",
       "type": "choice",
       "prompt": "靴声逼近偏厅的门板，肥皂蜡模和关联抄单还在绿灯下。我立刻定下藏匿去处：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S10_C1_OPT1",
           "text": "把肥皂蜡模塞进冬日羊毛披肩的厚褶里，关联抄单压到针线篮底布下。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1077,11 +1094,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_A1"
+          "next_node_id": "V02_S10_C1_A1",
+          "source_text": "把肥皂蜡模塞进冬日羊毛披肩的厚褶里，关联抄单压到针线篮底布下。"
         },
         {
           "choice_id": "V02_S10_C1_OPT2",
           "text": "将肥皂蜡模塞回黑漆座钟的暗格里，抄单折进旧圣经的书脊深处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1090,11 +1109,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_B1"
+          "next_node_id": "V02_S10_C1_B1",
+          "source_text": "将肥皂蜡模塞回黑漆座钟的暗格里，抄单折进旧圣经的书脊深处。"
         },
         {
           "choice_id": "V02_S10_C1_OPT3",
           "text": "让克拉拉把蜡模攥进围裙暗袋，我顺手把抄单滑进黑羊皮手套的袖口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1103,7 +1124,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C1_C1"
+          "next_node_id": "V02_S10_C1_C1",
+          "source_text": "让克拉拉把蜡模攥进围裙暗袋，我顺手把抄单滑进黑羊皮手套的袖口。"
         }
       ]
     },
@@ -1303,10 +1325,12 @@
       "node_id": "V02_S10_C2",
       "type": "choice",
       "prompt": "雷斯垂德狐疑地扫视着我们两人。我稳住了呼吸，决定怎么打发这位警长：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S10_C2_OPT1",
           "text": "演足本分的送货姑娘，报出羊毛披肩工钱与浆洗香皂的来历。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1315,11 +1339,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_A1"
+          "next_node_id": "V02_S10_C2_A1",
+          "source_text": "演足本分的送货姑娘，报出羊毛披肩工钱与浆洗香皂的来历。"
         },
         {
           "choice_id": "V02_S10_C2_OPT2",
           "text": "轻碰克拉拉的手背，退半步把圆谎的机会留给她自己应对。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1328,11 +1354,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_B1"
+          "next_node_id": "V02_S10_C2_B1",
+          "source_text": "轻碰克拉拉的手背，退半步把圆谎的机会留给她自己应对。"
         },
         {
           "choice_id": "V02_S10_C2_OPT3",
           "text": "捧两句他的办案体面，提醒急信误不得、别叫格雷格森抢先。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1341,7 +1369,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S10_C2_C1"
+          "next_node_id": "V02_S10_C2_C1",
+          "source_text": "捧两句他的办案体面，提醒急信误不得、别叫格雷格森抢先。"
         }
       ]
     },

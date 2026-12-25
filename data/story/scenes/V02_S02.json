@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格入偏厅后合门摘下深灰旧羊毛圆帽搁于针线篮旁，露暗赤铜长发；离室前显式复戴深灰旧羊毛圆帽并压严红发；全程佩戴黑羊皮长手套遮蔽右腕旧疤。克拉拉全室佩戴蕾丝束带闺秀软帽。雷斯垂德返宅于门廊摘警用硬檐圆顶帽、手抚大衣第二颗铜扣。"
+    "hat_state_log": "梅格入偏厅后合门摘下深灰旧羊毛圆帽搁于针线篮旁，露暗赤铜长发；离室前显式复戴深灰旧羊毛圆帽并压严红发；全程佩戴黑羊皮长手套遮蔽右腕旧疤。克拉拉全室佩戴蕾丝束带闺秀软帽。雷斯垂德返宅于门廊摘警用硬檐圆顶帽、手抚大衣第二颗铜扣。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -746,10 +747,12 @@
     {
       "node_id": "V02_S02_C1",
       "prompt": "壁炉煤块轻轻一爆，偏厅静得能听见廊外雪水顺着排水管往下滴。我按住黑羊皮手套里的右腕旧疤，挑了句话头先往克拉拉耳边送：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S02_C1_OPT1",
           "text": "指明抵押催函与克勒肯维尔巡逻缺口的日期暗合，劝她别替父亲蒙在鼓里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -758,11 +761,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_A1"
+          "next_node_id": "V02_S02_C1_A1",
+          "source_text": "指明抵押催函与克勒肯维尔巡逻缺口的日期暗合，劝她别替父亲蒙在鼓里。"
         },
         {
           "choice_id": "V02_S02_C1_OPT2",
           "text": "借冻疮药膏和针线账打掩护，轻声问起平日谁替警长收拢杂账与备用钥匙。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -771,11 +776,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_B1"
+          "next_node_id": "V02_S02_C1_B1",
+          "source_text": "借冻疮药膏和针线账打掩护，轻声问起平日谁替警长收拢杂账与备用钥匙。"
         },
         {
           "choice_id": "V02_S02_C1_OPT3",
           "text": "提起城西茶馆里听来的风声，说有人正盘算拿警长千金的婚事去抵人情债。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -784,17 +791,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_C1"
+          "next_node_id": "V02_S02_C1_C1",
+          "source_text": "提起城西茶馆里听来的风声，说有人正盘算拿警长千金的婚事去抵人情债。"
         }
       ]
     },
     {
       "node_id": "V02_S02_C2",
       "prompt": "二楼隐约传来水盆晃动的声音，留给我说话的工夫顶多两分钟。我放轻嗓音，只在克拉拉面前推开下一级台阶：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S02_C2_OPT1",
           "text": "不催她开柜，只请她为自己记清书房档案柜备用铁钥匙放在何处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -803,11 +813,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_A1"
+          "next_node_id": "V02_S02_C2_A1",
+          "source_text": "不催她开柜，只请她为自己记清书房档案柜备用铁钥匙放在何处。"
         },
         {
           "choice_id": "V02_S02_C2_OPT2",
           "text": "答应今晚绝不动那封催函，只约定下周三再悄悄核一次钥匙位置。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -821,11 +833,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_B1"
+          "next_node_id": "V02_S02_C2_B1",
+          "source_text": "答应今晚绝不动那封催函，只约定下周三再悄悄核一次钥匙位置。"
         },
         {
           "choice_id": "V02_S02_C2_OPT3",
           "text": "告诉她唯有看清克勒肯维尔旧档，才不至于在周日被父亲蒙着双眼打发走。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -839,7 +853,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_C1"
+          "next_node_id": "V02_S02_C2_C1",
+          "source_text": "告诉她唯有看清克勒肯维尔旧档，才不至于在周日被父亲蒙着双眼打发走。"
         }
       ]
     }
@@ -989,10 +1004,12 @@
       "node_id": "V02_S02_C1",
       "type": "choice",
       "prompt": "壁炉煤块轻轻一爆，偏厅静得能听见廊外雪水顺着排水管往下滴。我按住黑羊皮手套里的右腕旧疤，挑了句话头先往克拉拉耳边送：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S02_C1_OPT1",
           "text": "指明抵押催函与克勒肯维尔巡逻缺口的日期暗合，劝她别替父亲蒙在鼓里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1001,11 +1018,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_A1"
+          "next_node_id": "V02_S02_C1_A1",
+          "source_text": "指明抵押催函与克勒肯维尔巡逻缺口的日期暗合，劝她别替父亲蒙在鼓里。"
         },
         {
           "choice_id": "V02_S02_C1_OPT2",
           "text": "借冻疮药膏和针线账打掩护，轻声问起平日谁替警长收拢杂账与备用钥匙。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1014,11 +1033,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_B1"
+          "next_node_id": "V02_S02_C1_B1",
+          "source_text": "借冻疮药膏和针线账打掩护，轻声问起平日谁替警长收拢杂账与备用钥匙。"
         },
         {
           "choice_id": "V02_S02_C1_OPT3",
           "text": "提起城西茶馆里听来的风声，说有人正盘算拿警长千金的婚事去抵人情债。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1027,7 +1048,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C1_C1"
+          "next_node_id": "V02_S02_C1_C1",
+          "source_text": "提起城西茶馆里听来的风声，说有人正盘算拿警长千金的婚事去抵人情债。"
         }
       ]
     },
@@ -1367,10 +1389,12 @@
       "node_id": "V02_S02_C2",
       "type": "choice",
       "prompt": "二楼隐约传来水盆晃动的声音，留给我说话的工夫顶多两分钟。我放轻嗓音，只在克拉拉面前推开下一级台阶：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S02_C2_OPT1",
           "text": "不催她开柜，只请她为自己记清书房档案柜备用铁钥匙放在何处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1379,11 +1403,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_A1"
+          "next_node_id": "V02_S02_C2_A1",
+          "source_text": "不催她开柜，只请她为自己记清书房档案柜备用铁钥匙放在何处。"
         },
         {
           "choice_id": "V02_S02_C2_OPT2",
           "text": "答应今晚绝不动那封催函，只约定下周三再悄悄核一次钥匙位置。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1397,11 +1423,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_B1"
+          "next_node_id": "V02_S02_C2_B1",
+          "source_text": "答应今晚绝不动那封催函，只约定下周三再悄悄核一次钥匙位置。"
         },
         {
           "choice_id": "V02_S02_C2_OPT3",
           "text": "告诉她唯有看清克勒肯维尔旧档，才不至于在周日被父亲蒙着双眼打发走。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1415,7 +1443,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S02_C2_C1"
+          "next_node_id": "V02_S02_C2_C1",
+          "source_text": "告诉她唯有看清克勒肯维尔旧档，才不至于在周日被父亲蒙着双眼打发走。"
         }
       ]
     },

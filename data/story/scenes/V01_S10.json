@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格全程戴黑丝绒面纱女帽与黑羊皮手套严遮红发与右腕旧疤；克拉拉戴蕾丝束带闺秀软帽并绞手帕流苏；雷斯垂德室内摘帽夹臂弯，喝茶必放两块方糖并摩挲大衣第二颗铜扣与黑皮记事本。"
+    "hat_state_log": "梅格全程戴黑丝绒面纱女帽与黑羊皮手套严遮红发与右腕旧疤；克拉拉戴蕾丝束带闺秀软帽并绞手帕流苏；雷斯垂德室内摘帽夹臂弯，喝茶必放两块方糖并摩挲大衣第二颗铜扣与黑皮记事本。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -615,10 +616,12 @@
     {
       "node_id": "V01_S10_C1",
       "prompt": "雷斯垂德正等着我捧他的场。我该怎么接这句关于格雷厄姆勋爵与仕途的话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S10_C1_OPT1",
           "text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -627,11 +630,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_A1"
+          "next_node_id": "V01_S10_C1_A1",
+          "source_text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。"
         },
         {
           "choice_id": "V01_S10_C1_OPT2",
           "text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -640,11 +645,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_B1"
+          "next_node_id": "V01_S10_C1_B1",
+          "source_text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。"
         },
         {
           "choice_id": "V01_S10_C1_OPT3",
           "text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -653,17 +660,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_C1"
+          "next_node_id": "V01_S10_C1_C1",
+          "source_text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。"
         }
       ]
     },
     {
       "node_id": "V01_S10_C2",
       "prompt": "雷斯垂德随时会抱着旧卷宗下楼。我要怎么对付手里捏着把柄的克拉拉？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S10_C2_OPT1",
           "text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -672,11 +682,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_A1"
+          "next_node_id": "V01_S10_C2_A1",
+          "source_text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。"
         },
         {
           "choice_id": "V01_S10_C2_OPT2",
           "text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -685,11 +697,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_B1"
+          "next_node_id": "V01_S10_C2_B1",
+          "source_text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。"
         },
         {
           "choice_id": "V01_S10_C2_OPT3",
           "text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -698,7 +712,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_C1"
+          "next_node_id": "V01_S10_C2_C1",
+          "source_text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。"
         }
       ]
     }
@@ -835,10 +850,12 @@
       "node_id": "V01_S10_C1",
       "type": "choice",
       "prompt": "雷斯垂德正等着我捧他的场。我该怎么接这句关于格雷厄姆勋爵与仕途的话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S10_C1_OPT1",
           "text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -847,11 +864,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_A1"
+          "next_node_id": "V01_S10_C1_A1",
+          "source_text": "顺着他的官腔夸他会打算，说这桩体面婚事两全其美。"
         },
         {
           "choice_id": "V01_S10_C1_OPT2",
           "text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -860,11 +879,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_B1"
+          "next_node_id": "V01_S10_C1_B1",
+          "source_text": "装作天真好奇，软声多问一句格雷厄姆勋爵和他的旧交情。"
         },
         {
           "choice_id": "V01_S10_C1_OPT3",
           "text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -873,7 +894,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C1_C1"
+          "next_node_id": "V01_S10_C1_C1",
+          "source_text": "把话头轻巧挪开，温言夸赞克拉拉小姐性情沉稳、顾全大局。"
         }
       ]
     },
@@ -1076,10 +1098,12 @@
       "node_id": "V01_S10_C2",
       "type": "choice",
       "prompt": "雷斯垂德随时会抱着旧卷宗下楼。我要怎么对付手里捏着把柄的克拉拉？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S10_C2_OPT1",
           "text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1088,11 +1112,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_A1"
+          "next_node_id": "V01_S10_C2_A1",
+          "source_text": "笑着提醒她，南岸当铺的票据要是落进勋爵手里，父亲只会先保自己。"
         },
         {
           "choice_id": "V01_S10_C2_OPT2",
           "text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1101,11 +1127,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_B1"
+          "next_node_id": "V01_S10_C2_B1",
+          "source_text": "压低声音开条件，替她瞒住当铺字据，换她留意档案室的换班表。"
         },
         {
           "choice_id": "V01_S10_C2_OPT3",
           "text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1114,7 +1142,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S10_C2_C1"
+          "next_node_id": "V01_S10_C2_C1",
+          "source_text": "软中带硬戳破父亲的算盘，问她还要替这个卖女儿还债的人守多久规矩。"
         }
       ]
     },

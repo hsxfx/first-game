@@ -21,7 +21,8 @@
       "char_npc_harold"
     ],
     "bgm_id": "BGM_southbank_clinic_gaslight",
-    "hat_state_log": "梅格入室后摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发、离室步入夜雾前复戴压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；琼·华生室内穿沾石炭酸味白围裙不戴帽；老哈罗德进门摘旧深褐鸭舌帽攥手里，出门前复戴。"
+    "hat_state_log": "梅格入室后摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发、离室步入夜雾前复戴压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；琼·华生室内穿沾石炭酸味白围裙不戴帽；老哈罗德进门摘旧深褐鸭舌帽攥手里，出门前复戴。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -847,10 +848,12 @@
     {
       "node_id": "V02_S26_C1",
       "prompt": "那半张蓝黑墨水编号的码头收条就摊在铁盘边上，老哈罗德眼看要漏嘴。你打算怎么处置这张收条：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S26_C1_OPT1",
           "text": "趁华生侧身擦汗，借递干净纱布把收条顺进大衣夹层里藏好。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -859,11 +862,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_A1"
+          "next_node_id": "V02_S26_C1_A1",
+          "source_text": "趁华生侧身擦汗，借递干净纱布把收条顺进大衣夹层里藏好。"
         },
         {
           "choice_id": "V02_S26_C1_OPT2",
           "text": "直接把收条摊到煤气灯下给华生看清编号，拉她看清这桩事的水有多深。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -872,11 +877,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_B1"
+          "next_node_id": "V02_S26_C1_B1",
+          "source_text": "直接把收条摊到煤气灯下给华生看清编号，拉她看清这桩事的水有多深。"
         },
         {
           "choice_id": "V02_S26_C1_OPT3",
           "text": "使眼色放老哈罗德抢先咬定，那是水手欠白教堂药钱的赊账旧条。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -885,17 +892,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_C1"
+          "next_node_id": "V02_S26_C1_C1",
+          "source_text": "使眼色放老哈罗德抢先咬定，那是水手欠白教堂药钱的赊账旧条。"
         }
       ]
     },
     {
       "node_id": "V02_S26_C2",
       "prompt": "华生正盯死你，非要你解释白教堂药房为何频频卷入南岸伤员。怎么接住这记追问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S26_C2_OPT1",
           "text": "推给廉价鸦片酊生意，说穷水手买不起正经药才往白教堂钻。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -904,11 +914,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_A1"
+          "next_node_id": "V02_S26_C2_A1",
+          "source_text": "推给廉价鸦片酊生意，说穷水手买不起正经药才往白教堂钻。"
         },
         {
           "choice_id": "V02_S26_C2_OPT2",
           "text": "半遮半掩点出南岸有叼雪茄的军汉在收网，药房只是被逼在夹缝里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -917,11 +929,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_B1"
+          "next_node_id": "V02_S26_C2_B1",
+          "source_text": "半遮半掩点出南岸有叼雪茄的军汉在收网，药房只是被逼在夹缝里。"
         },
         {
           "choice_id": "V02_S26_C2_OPT3",
           "text": "收起玩笑求华生先别上报苏格兰场，把伤员记录压三天保命。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -930,7 +944,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_C1"
+          "next_node_id": "V02_S26_C2_C1",
+          "source_text": "收起玩笑求华生先别上报苏格兰场，把伤员记录压三天保命。"
         }
       ]
     }
@@ -1131,10 +1146,12 @@
       "node_id": "V02_S26_C1",
       "type": "choice",
       "prompt": "那半张蓝黑墨水编号的码头收条就摊在铁盘边上，老哈罗德眼看要漏嘴。你打算怎么处置这张收条：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S26_C1_OPT1",
           "text": "趁华生侧身擦汗，借递干净纱布把收条顺进大衣夹层里藏好。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1143,11 +1160,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_A1"
+          "next_node_id": "V02_S26_C1_A1",
+          "source_text": "趁华生侧身擦汗，借递干净纱布把收条顺进大衣夹层里藏好。"
         },
         {
           "choice_id": "V02_S26_C1_OPT2",
           "text": "直接把收条摊到煤气灯下给华生看清编号，拉她看清这桩事的水有多深。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1156,11 +1175,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_B1"
+          "next_node_id": "V02_S26_C1_B1",
+          "source_text": "直接把收条摊到煤气灯下给华生看清编号，拉她看清这桩事的水有多深。"
         },
         {
           "choice_id": "V02_S26_C1_OPT3",
           "text": "使眼色放老哈罗德抢先咬定，那是水手欠白教堂药钱的赊账旧条。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1169,7 +1190,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C1_C1"
+          "next_node_id": "V02_S26_C1_C1",
+          "source_text": "使眼色放老哈罗德抢先咬定，那是水手欠白教堂药钱的赊账旧条。"
         }
       ]
     },
@@ -1437,10 +1459,12 @@
       "node_id": "V02_S26_C2",
       "type": "choice",
       "prompt": "华生正盯死你，非要你解释白教堂药房为何频频卷入南岸伤员。怎么接住这记追问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S26_C2_OPT1",
           "text": "推给廉价鸦片酊生意，说穷水手买不起正经药才往白教堂钻。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1449,11 +1473,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_A1"
+          "next_node_id": "V02_S26_C2_A1",
+          "source_text": "推给廉价鸦片酊生意，说穷水手买不起正经药才往白教堂钻。"
         },
         {
           "choice_id": "V02_S26_C2_OPT2",
           "text": "半遮半掩点出南岸有叼雪茄的军汉在收网，药房只是被逼在夹缝里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1462,11 +1488,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_B1"
+          "next_node_id": "V02_S26_C2_B1",
+          "source_text": "半遮半掩点出南岸有叼雪茄的军汉在收网，药房只是被逼在夹缝里。"
         },
         {
           "choice_id": "V02_S26_C2_OPT3",
           "text": "收起玩笑求华生先别上报苏格兰场，把伤员记录压三天保命。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1475,7 +1503,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S26_C2_C1"
+          "next_node_id": "V02_S26_C2_C1",
+          "source_text": "收起玩笑求华生先别上报苏格兰场，把伤员记录压三天保命。"
         }
       ]
     },

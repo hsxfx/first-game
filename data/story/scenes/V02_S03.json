@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格以西区黑丝绒面纱女帽伪装入剧院，进入化妆室闭门后显式摘帽露暗赤铜长发，离室前显式复戴压发；全程黑羊皮长手套遮右腕旧疤。艾琳室内未戴帽，酒红黑羽宽檐帽搁在木架上，指间把玩银柄小剪与空心藏刃银戒。"
+    "hat_state_log": "梅格以西区黑丝绒面纱女帽伪装入剧院，进入化妆室闭门后显式摘帽露暗赤铜长发，离室前显式复戴压发；全程黑羊皮长手套遮右腕旧疤。艾琳室内未戴帽，酒红黑羽宽檐帽搁在木架上，指间把玩银柄小剪与空心藏刃银戒。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -739,72 +740,86 @@
     {
       "node_id": "V02_S03_C1",
       "prompt": "面对艾琳的逼问与侧门外德语口音盯梢人，梅格决定如何处理手里的假船期消息：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S03_C1_A",
           "text": "高价卖出改过钟点的多佛假船期单，调虎离山引开盯梢人",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_sell_fake_ferry": true,
             "v02_s03_item_fake_ferry_ledger": true
           },
-          "next_node_id": "V02_S03_C1_A1"
+          "next_node_id": "V02_S03_C1_A1",
+          "source_text": "高价卖出改过钟点的多佛假船期单，调虎离山引开盯梢人"
         },
         {
           "choice_id": "V02_S03_C1_B",
           "text": "只吐露侧门传话脚夫的长相，假船期单扣留怀中备用",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_keep_ferry_card": true,
             "v02_s03_warn_surrey_route": true
           },
-          "next_node_id": "V02_S03_C1_B1"
+          "next_node_id": "V02_S03_C1_B1",
+          "source_text": "只吐露侧门传话脚夫的长相，假船期单扣留怀中备用"
         },
         {
           "choice_id": "V02_S03_C1_C",
           "text": "装作不知多佛航线，主动提议戴面纱帽从侧门替她诱敌",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_feign_ignorance_bait": true,
             "v02_s03_ask_side_door_key": true
           },
-          "next_node_id": "V02_S03_C1_C1"
+          "next_node_id": "V02_S03_C1_C1",
+          "source_text": "装作不知多佛航线，主动提议戴面纱帽从侧门替她诱敌"
         }
       ]
     },
     {
       "node_id": "V02_S03_C2",
       "prompt": "艾琳脸色一沉，护住了底片夹，梅格决定今晚拿什么作为共生与退路的筹码：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S03_C2_A",
           "text": "直接索要波西米亚相片底片的副本筹码，绑定双方生死",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_demand_plate_copy": true,
             "v02_s03_item_plate_copy_promise": true
           },
-          "next_node_id": "V02_S03_C2_A1"
+          "next_node_id": "V02_S03_C2_A1",
+          "source_text": "直接索要波西米亚相片底片的副本筹码，绑定双方生死"
         },
         {
           "choice_id": "V02_S03_C2_B",
           "text": "转口追问萨里郡邮路虚实，提出派东区女工替她看守乡邮",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_probe_surrey_postmark": true,
             "v02_s03_flag_surrey_tension": true
           },
-          "next_node_id": "V02_S03_C2_B1"
+          "next_node_id": "V02_S03_C2_B1",
+          "source_text": "转口追问萨里郡邮路虚实，提出派东区女工替她看守乡邮"
         },
         {
           "choice_id": "V02_S03_C2_C",
           "text": "见好就收，索取足秤金镑定金与歌剧院后台夜间通行牌",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_take_gold_bond": true,
             "v02_s03_item_opera_pass": true
           },
-          "next_node_id": "V02_S03_C2_C1"
+          "next_node_id": "V02_S03_C2_C1",
+          "source_text": "见好就收，索取足秤金镑定金与歌剧院后台夜间通行牌"
         }
       ]
     }
@@ -1006,36 +1021,43 @@
       "node_id": "V02_S03_C1",
       "type": "choice",
       "prompt": "面对艾琳的逼问与侧门外德语口音盯梢人，梅格决定如何处理手里的假船期消息：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S03_C1_A",
           "text": "高价卖出改过钟点的多佛假船期单，调虎离山引开盯梢人",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_sell_fake_ferry": true,
             "v02_s03_item_fake_ferry_ledger": true
           },
-          "next_node_id": "V02_S03_C1_A1"
+          "next_node_id": "V02_S03_C1_A1",
+          "source_text": "高价卖出改过钟点的多佛假船期单，调虎离山引开盯梢人"
         },
         {
           "choice_id": "V02_S03_C1_B",
           "text": "只吐露侧门传话脚夫的长相，假船期单扣留怀中备用",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_keep_ferry_card": true,
             "v02_s03_warn_surrey_route": true
           },
-          "next_node_id": "V02_S03_C1_B1"
+          "next_node_id": "V02_S03_C1_B1",
+          "source_text": "只吐露侧门传话脚夫的长相，假船期单扣留怀中备用"
         },
         {
           "choice_id": "V02_S03_C1_C",
           "text": "装作不知多佛航线，主动提议戴面纱帽从侧门替她诱敌",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_feign_ignorance_bait": true,
             "v02_s03_ask_side_door_key": true
           },
-          "next_node_id": "V02_S03_C1_C1"
+          "next_node_id": "V02_S03_C1_C1",
+          "source_text": "装作不知多佛航线，主动提议戴面纱帽从侧门替她诱敌"
         }
       ]
     },
@@ -1261,36 +1283,43 @@
       "node_id": "V02_S03_C2",
       "type": "choice",
       "prompt": "艾琳脸色一沉，护住了底片夹，梅格决定今晚拿什么作为共生与退路的筹码：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S03_C2_A",
           "text": "直接索要波西米亚相片底片的副本筹码，绑定双方生死",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_demand_plate_copy": true,
             "v02_s03_item_plate_copy_promise": true
           },
-          "next_node_id": "V02_S03_C2_A1"
+          "next_node_id": "V02_S03_C2_A1",
+          "source_text": "直接索要波西米亚相片底片的副本筹码，绑定双方生死"
         },
         {
           "choice_id": "V02_S03_C2_B",
           "text": "转口追问萨里郡邮路虚实，提出派东区女工替她看守乡邮",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_probe_surrey_postmark": true,
             "v02_s03_flag_surrey_tension": true
           },
-          "next_node_id": "V02_S03_C2_B1"
+          "next_node_id": "V02_S03_C2_B1",
+          "source_text": "转口追问萨里郡邮路虚实，提出派东区女工替她看守乡邮"
         },
         {
           "choice_id": "V02_S03_C2_C",
           "text": "见好就收，索取足秤金镑定金与歌剧院后台夜间通行牌",
+          "text_field": "text",
           "conditions": {},
           "effects": {
             "v02_s03_take_gold_bond": true,
             "v02_s03_item_opera_pass": true
           },
-          "next_node_id": "V02_S03_C2_C1"
+          "next_node_id": "V02_S03_C2_C1",
+          "source_text": "见好就收，索取足秤金镑定金与歌剧院后台夜间通行牌"
         }
       ]
     },

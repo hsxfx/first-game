@@ -21,7 +21,8 @@
       "char_npc_harold"
     ],
     "bgm_id": "BGM_southbank_barge_fog",
-    "hat_state_log": "梅格室外戴深灰旧羊毛圆帽压严暗赤铜长发，入货仓暖灯核单时摘帽露暗赤铜长发，出门踏入雾栈前复戴深灰旧羊毛圆帽；右腕全程扣严黑羊皮长手套遮酸蚀旧疤；莫兰室外戴殖民地猎帽、入仓摘帽挂木桩、出门复戴；老哈罗德裹破呢帽进仓后摘帽搓手、出门复戴。"
+    "hat_state_log": "梅格室外戴深灰旧羊毛圆帽压严暗赤铜长发，入货仓暖灯核单时摘帽露暗赤铜长发，出门踏入雾栈前复戴深灰旧羊毛圆帽；右腕全程扣严黑羊皮长手套遮酸蚀旧疤；莫兰室外戴殖民地猎帽、入仓摘帽挂木桩、出门复戴；老哈罗德裹破呢帽进仓后摘帽搓手、出门复戴。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -875,10 +876,12 @@
     {
       "node_id": "V02_S20_C1",
       "prompt": "莫兰的马鞭柄正挑着老哈罗德的袖口，再让他吐下去非漏出华生诊所和黑蜡残片不可。怎么把话头接过来：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S20_C1_OPT1",
           "text": "抢话装傻，把晕倒的搬运工说成偷喝劣质药酒的醉鬼，替老头圆场。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -887,11 +890,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_A1"
+          "next_node_id": "V02_S20_C1_A1",
+          "source_text": "抢话装傻，把晕倒的搬运工说成偷喝劣质药酒的醉鬼，替老头圆场。"
         },
         {
           "choice_id": "V02_S20_C1_OPT2",
           "text": "顺着他的疑心，把氯仿缺口和昏迷脚夫推给雾栈夜班与查税巡丁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -900,11 +905,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_B1"
+          "next_node_id": "V02_S20_C1_B1",
+          "source_text": "顺着他的疑心，把氯仿缺口和昏迷脚夫推给雾栈夜班与查税巡丁。"
         },
         {
           "choice_id": "V02_S20_C1_OPT3",
           "text": "主动凑近查验 157 号黑蜡封，拿蜡质发脆反咬船运交接漏了风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -913,17 +920,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_C1"
+          "next_node_id": "V02_S20_C1_C1",
+          "source_text": "主动凑近查验 157 号黑蜡封，拿蜡质发脆反咬船运交接漏了风。"
         }
       ]
     },
     {
       "node_id": "V02_S20_C2",
       "prompt": "趁莫兰侧身看门外铁钩的动静，暗箱里的东西正敞在眼前。你打算怎么留后手：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S20_C2_OPT1",
           "text": "借老哈罗德挡视线，把贴错旧签的生物碱样本瓶滑进大衣暗袋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -932,11 +942,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_A1"
+          "next_node_id": "V02_S20_C2_A1",
+          "source_text": "借老哈罗德挡视线，把贴错旧签的生物碱样本瓶滑进大衣暗袋。"
         },
         {
           "choice_id": "V02_S20_C2_OPT2",
           "text": "不动瓶子，用指甲压着炭笔屑暗记驳船联单上的船名与卸货码。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -945,11 +957,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_B1"
+          "next_node_id": "V02_S20_C2_B1",
+          "source_text": "不动瓶子，用指甲压着炭笔屑暗记驳船联单上的船名与卸货码。"
         },
         {
           "choice_id": "V02_S20_C2_OPT3",
           "text": "规矩合盖，故意用黑羊皮手套在封蜡上压平一记干净指痕撇清干系。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -958,7 +972,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_C1"
+          "next_node_id": "V02_S20_C2_C1",
+          "source_text": "规矩合盖，故意用黑羊皮手套在封蜡上压平一记干净指痕撇清干系。"
         }
       ]
     }
@@ -1159,10 +1174,12 @@
       "node_id": "V02_S20_C1",
       "type": "choice",
       "prompt": "莫兰的马鞭柄正挑着老哈罗德的袖口，再让他吐下去非漏出华生诊所和黑蜡残片不可。怎么把话头接过来：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S20_C1_OPT1",
           "text": "抢话装傻，把晕倒的搬运工说成偷喝劣质药酒的醉鬼，替老头圆场。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1171,11 +1188,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_A1"
+          "next_node_id": "V02_S20_C1_A1",
+          "source_text": "抢话装傻，把晕倒的搬运工说成偷喝劣质药酒的醉鬼，替老头圆场。"
         },
         {
           "choice_id": "V02_S20_C1_OPT2",
           "text": "顺着他的疑心，把氯仿缺口和昏迷脚夫推给雾栈夜班与查税巡丁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1184,11 +1203,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_B1"
+          "next_node_id": "V02_S20_C1_B1",
+          "source_text": "顺着他的疑心，把氯仿缺口和昏迷脚夫推给雾栈夜班与查税巡丁。"
         },
         {
           "choice_id": "V02_S20_C1_OPT3",
           "text": "主动凑近查验 157 号黑蜡封，拿蜡质发脆反咬船运交接漏了风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1197,7 +1218,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C1_C1"
+          "next_node_id": "V02_S20_C1_C1",
+          "source_text": "主动凑近查验 157 号黑蜡封，拿蜡质发脆反咬船运交接漏了风。"
         }
       ]
     },
@@ -1478,10 +1500,12 @@
       "node_id": "V02_S20_C2",
       "type": "choice",
       "prompt": "趁莫兰侧身看门外铁钩的动静，暗箱里的东西正敞在眼前。你打算怎么留后手：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S20_C2_OPT1",
           "text": "借老哈罗德挡视线，把贴错旧签的生物碱样本瓶滑进大衣暗袋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1490,11 +1514,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_A1"
+          "next_node_id": "V02_S20_C2_A1",
+          "source_text": "借老哈罗德挡视线，把贴错旧签的生物碱样本瓶滑进大衣暗袋。"
         },
         {
           "choice_id": "V02_S20_C2_OPT2",
           "text": "不动瓶子，用指甲压着炭笔屑暗记驳船联单上的船名与卸货码。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1503,11 +1529,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_B1"
+          "next_node_id": "V02_S20_C2_B1",
+          "source_text": "不动瓶子，用指甲压着炭笔屑暗记驳船联单上的船名与卸货码。"
         },
         {
           "choice_id": "V02_S20_C2_OPT3",
           "text": "规矩合盖，故意用黑羊皮手套在封蜡上压平一记干净指痕撇清干系。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1516,7 +1544,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S20_C2_C1"
+          "next_node_id": "V02_S20_C2_C1",
+          "source_text": "规矩合盖，故意用黑羊皮手套在封蜡上压平一记干净指痕撇清干系。"
         }
       ]
     },

@@ -21,7 +21,8 @@
       "char_moran"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格入封闭旧账房后于煤气灯下显式摘下深灰旧羊毛圆帽露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕旧疤，离室前复戴圆帽压紧长发；朱迪丝在封闭室内戴精致小丝绒礼帽并于落座后轻解帽针搁置案旁；莫兰靠窗摘帽握怀表压阵。"
+    "hat_state_log": "梅格入封闭旧账房后于煤气灯下显式摘下深灰旧羊毛圆帽露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕旧疤，离室前复戴圆帽压紧长发；朱迪丝在封闭室内戴精致小丝绒礼帽并于落座后轻解帽针搁置案旁；莫兰靠窗摘帽握怀表压阵。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -634,10 +635,12 @@
     {
       "node_id": "V02_S11_C1",
       "prompt": "煤气灯芯轻轻嘶鸣，莫兰的黄铜怀表走针声清清楚楚落进耳朵里。我得先定下对这份假关税核销单的接招路数：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S11_C1_OPT1",
           "text": "接下苏格兰场流转袋那一路，借警署熟路顺水推舟，先把差事稳在手里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -646,11 +649,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_A1"
+          "next_node_id": "V02_S11_C1_A1",
+          "source_text": "接下苏格兰场流转袋那一路，借警署熟路顺水推舟，先把差事稳在手里。"
         },
         {
           "choice_id": "V02_S11_C1_OPT2",
           "text": "挑白厅流转袋那一路，反过来试探朱迪丝敢不敢真去碰迈克罗夫特的线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -659,11 +664,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_B1"
+          "next_node_id": "V02_S11_C1_B1",
+          "source_text": "挑白厅流转袋那一路，反过来试探朱迪丝敢不敢真去碰迈克罗夫特的线。"
         },
         {
           "choice_id": "V02_S11_C1_OPT3",
           "text": "暂时不肯盲接哪边袋子，先挑明极光号货单里的破绽，逼朱迪丝交底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -672,17 +679,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_C1"
+          "next_node_id": "V02_S11_C1_C1",
+          "source_text": "暂时不肯盲接哪边袋子，先挑明极光号货单里的破绽，逼朱迪丝交底。"
         }
       ]
     },
     {
       "node_id": "V02_S11_C2",
       "prompt": "朱迪丝指尖搭上胸前暗银怀表链，莫兰压住窗台静待收场。趁这最后几秒，我得反手立下自己的交易条件：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S11_C2_OPT1",
           "text": "要莫兰在圣诞前夜前替白教堂药房挡住暗巷巡哨与黑道耳目，换我放心跑腿。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -691,11 +701,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_A1"
+          "next_node_id": "V02_S11_C2_A1",
+          "source_text": "要莫兰在圣诞前夜前替白教堂药房挡住暗巷巡哨与黑道耳目，换我放心跑腿。"
         },
         {
           "choice_id": "V02_S11_C2_OPT2",
           "text": "逼朱迪丝交出一枚不记名的南岸驳船夜渡通行火漆印，替自己备妥退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -704,11 +716,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_B1"
+          "next_node_id": "V02_S11_C2_B1",
+          "source_text": "逼朱迪丝交出一枚不记名的南岸驳船夜渡通行火漆印，替自己备妥退路。"
         },
         {
           "choice_id": "V02_S11_C2_OPT3",
           "text": "要求保留一份亲笔校核过的假单副本留底，双方各捏半张纸互相牵制。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -717,7 +731,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_C1"
+          "next_node_id": "V02_S11_C2_C1",
+          "source_text": "要求保留一份亲笔校核过的假单副本留底，双方各捏半张纸互相牵制。"
         }
       ]
     }
@@ -893,10 +908,12 @@
       "node_id": "V02_S11_C1",
       "type": "choice",
       "prompt": "煤气灯芯轻轻嘶鸣，莫兰的黄铜怀表走针声清清楚楚落进耳朵里。我得先定下对这份假关税核销单的接招路数：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S11_C1_OPT1",
           "text": "接下苏格兰场流转袋那一路，借警署熟路顺水推舟，先把差事稳在手里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -905,11 +922,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_A1"
+          "next_node_id": "V02_S11_C1_A1",
+          "source_text": "接下苏格兰场流转袋那一路，借警署熟路顺水推舟，先把差事稳在手里。"
         },
         {
           "choice_id": "V02_S11_C1_OPT2",
           "text": "挑白厅流转袋那一路，反过来试探朱迪丝敢不敢真去碰迈克罗夫特的线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -918,11 +937,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_B1"
+          "next_node_id": "V02_S11_C1_B1",
+          "source_text": "挑白厅流转袋那一路，反过来试探朱迪丝敢不敢真去碰迈克罗夫特的线。"
         },
         {
           "choice_id": "V02_S11_C1_OPT3",
           "text": "暂时不肯盲接哪边袋子，先挑明极光号货单里的破绽，逼朱迪丝交底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -931,7 +952,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C1_C1"
+          "next_node_id": "V02_S11_C1_C1",
+          "source_text": "暂时不肯盲接哪边袋子，先挑明极光号货单里的破绽，逼朱迪丝交底。"
         }
       ]
     },
@@ -1108,10 +1130,12 @@
       "node_id": "V02_S11_C2",
       "type": "choice",
       "prompt": "朱迪丝指尖搭上胸前暗银怀表链，莫兰压住窗台静待收场。趁这最后几秒，我得反手立下自己的交易条件：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S11_C2_OPT1",
           "text": "要莫兰在圣诞前夜前替白教堂药房挡住暗巷巡哨与黑道耳目，换我放心跑腿。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1120,11 +1144,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_A1"
+          "next_node_id": "V02_S11_C2_A1",
+          "source_text": "要莫兰在圣诞前夜前替白教堂药房挡住暗巷巡哨与黑道耳目，换我放心跑腿。"
         },
         {
           "choice_id": "V02_S11_C2_OPT2",
           "text": "逼朱迪丝交出一枚不记名的南岸驳船夜渡通行火漆印，替自己备妥退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1133,11 +1159,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_B1"
+          "next_node_id": "V02_S11_C2_B1",
+          "source_text": "逼朱迪丝交出一枚不记名的南岸驳船夜渡通行火漆印，替自己备妥退路。"
         },
         {
           "choice_id": "V02_S11_C2_OPT3",
           "text": "要求保留一份亲笔校核过的假单副本留底，双方各捏半张纸互相牵制。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1146,7 +1174,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S11_C2_C1"
+          "next_node_id": "V02_S11_C2_C1",
+          "source_text": "要求保留一份亲笔校核过的假单副本留底，双方各捏半张纸互相牵制。"
         }
       ]
     },

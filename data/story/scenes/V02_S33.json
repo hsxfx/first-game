@@ -9,15 +9,16 @@
   "entry_node_id": "V02_S33_N01",
   "next_scene_id": null,
   "ending_anchor": "V02_S33_END",
-  "location_id": null,
+  "location_id": "LOC_royal_opera_backstage",
   "meta": {
-    "time": null,
-    "location": null,
-    "location_id": null,
-    "bg_asset_id": null,
+    "time": "1882年2月2日（星期四）21:15–22:10",
+    "location": "皇家歌剧院后台化妆间（室内）",
+    "location_id": "LOC_royal_opera_backstage",
+    "bg_asset_id": "BG_ROYAL_OPERA_BACKSTAGE_V1",
     "cast": null,
     "bgm_id": null,
-    "hat_state_log": null
+    "hat_state_log": null,
+    "location_source": "scene"
   },
   "tooltips": [
     {
@@ -707,10 +708,12 @@
     {
       "node_id": "V02_S33_C1",
       "prompt": "万斯的目光冷飕飕扫过我的鞋尖和黑羊皮手套。桌角还摊着多佛潮汐表与假唱谱暗格，我该怎么接这一招？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S33_C1_A",
           "text": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -720,11 +723,13 @@
             }
           ],
           "next_node_id": "V02_S33_C1_A1",
-          "label": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子"
+          "label": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子",
+          "source_text": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子"
         },
         {
           "choice_id": "V02_S33_C1_B",
           "text": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -734,11 +739,13 @@
             }
           ],
           "next_node_id": "V02_S33_C1_B1",
-          "label": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额"
+          "label": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额",
+          "source_text": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额"
         },
         {
           "choice_id": "V02_S33_C1_C",
           "text": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -748,17 +755,20 @@
             }
           ],
           "next_node_id": "V02_S33_C1_C1",
-          "label": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线"
+          "label": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线",
+          "source_text": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线"
         }
       ]
     },
     {
       "node_id": "V02_S33_C2",
       "prompt": "化妆台上摆着假唱谱夹层里抽出的半页变调谱、带萨里郡邮戳边的红封蜡，还有一截褪色的红丝绒幕布边。我该拿哪样作最后一件信物？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S33_C2_A",
           "text": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -768,11 +778,13 @@
             }
           ],
           "next_node_id": "V02_S33_C2_A1",
-          "label": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默"
+          "label": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默",
+          "source_text": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默"
         },
         {
           "choice_id": "V02_S33_C2_B",
           "text": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -782,11 +794,13 @@
             }
           ],
           "next_node_id": "V02_S33_C2_B1",
-          "label": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约"
+          "label": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约",
+          "source_text": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约"
         },
         {
           "choice_id": "V02_S33_C2_C",
           "text": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -796,7 +810,8 @@
             }
           ],
           "next_node_id": "V02_S33_C2_C1",
-          "label": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离"
+          "label": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离",
+          "source_text": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离"
         }
       ]
     }
@@ -962,10 +977,12 @@
       "node_id": "V02_S33_C1",
       "type": "choice",
       "prompt": "万斯的目光冷飕飕扫过我的鞋尖和黑羊皮手套。桌角还摊着多佛潮汐表与假唱谱暗格，我该怎么接这一招？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S33_C1_A",
           "text": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -975,11 +992,13 @@
             }
           ],
           "next_node_id": "V02_S33_C1_A1",
-          "label": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子"
+          "label": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子",
+          "source_text": "装乖抱紧针线盒，拿管事打盹搪塞过去，反手递个软钉子"
         },
         {
           "choice_id": "V02_S33_C1_B",
           "text": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -989,11 +1008,13 @@
             }
           ],
           "next_node_id": "V02_S33_C1_B1",
-          "label": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额"
+          "label": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额",
+          "source_text": "假装理线凑近桌边，眼尖戳破潮汐表星期五的船期差额"
         },
         {
           "choice_id": "V02_S33_C1_C",
           "text": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1003,7 +1024,8 @@
             }
           ],
           "next_node_id": "V02_S33_C1_C1",
-          "label": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线"
+          "label": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线",
+          "source_text": "压低嗓子点破后巷那辆双灯黑马车，借波西米亚尾随客转移视线"
         }
       ]
     },
@@ -1297,10 +1319,12 @@
       "node_id": "V02_S33_C2",
       "type": "choice",
       "prompt": "化妆台上摆着假唱谱夹层里抽出的半页变调谱、带萨里郡邮戳边的红封蜡，还有一截褪色的红丝绒幕布边。我该拿哪样作最后一件信物？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S33_C2_A",
           "text": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1310,11 +1334,13 @@
             }
           ],
           "next_node_id": "V02_S33_C2_A1",
-          "label": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默"
+          "label": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默",
+          "source_text": "要半页假唱谱变调页，约定戏班唱错第三句便各自静默"
         },
         {
           "choice_id": "V02_S33_C2_B",
           "text": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1324,11 +1350,13 @@
             }
           ],
           "next_node_id": "V02_S33_C2_B1",
-          "label": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约"
+          "label": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约",
+          "source_text": "扣住那块带邮戳边的旧封蜡，硬气讨个互保死约"
         },
         {
           "choice_id": "V02_S33_C2_C",
           "text": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1338,7 +1366,8 @@
             }
           ],
           "next_node_id": "V02_S33_C2_C1",
-          "label": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离"
+          "label": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离",
+          "source_text": "挑一截褪色红丝绒幕布边，约定戏院钟响三声分头撤离"
         }
       ]
     },

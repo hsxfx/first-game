@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内场景，朱迪丝暗紫黑纱贵妇礼帽搁在茶几旁乌木帽架上，低髻工整；伊芙琳·万斯摘帽置门边，黑发利落盘成低髻；塞巴斯蒂安·莫兰进门时将猎装软帽挟在左肘下，离席前戴回。"
+    "hat_state_log": "室内场景，朱迪丝暗紫黑纱贵妇礼帽搁在茶几旁乌木帽架上，低髻工整；伊芙琳·万斯摘帽置门边，黑发利落盘成低髻；塞巴斯蒂安·莫兰进门时将猎装软帽挟在左肘下，离席前戴回。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -713,10 +714,12 @@
     {
       "node_id": "V01_S20_C1",
       "prompt": "伊芙琳把账册边角推齐，等着我点头签下那道清除口令。茶水还温着，我得先定下对凯恩丫头的第一步处置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S20_C1_OPT1",
           "text": "先压下清除口令，命伊芙琳把南岸货仓签押与氯仿经手人逐笔复核。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -725,11 +728,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_A1"
+          "next_node_id": "V01_S20_C1_A1",
+          "source_text": "先压下清除口令，命伊芙琳把南岸货仓签押与氯仿经手人逐笔复核。"
         },
         {
           "choice_id": "V01_S20_C1_OPT2",
           "text": "顺着她闯门廊递帖的举动，借机观察贝克街对 157 号火漆的后续动作。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -738,11 +743,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_B1"
+          "next_node_id": "V01_S20_C1_B1",
+          "source_text": "顺着她闯门廊递帖的举动，借机观察贝克街对 157 号火漆的后续动作。"
         },
         {
           "choice_id": "V01_S20_C1_OPT3",
           "text": "当面点破伊芙琳的急躁，要求先查清东区药行背后谁在替梅格兜底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -751,17 +758,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_C1"
+          "next_node_id": "V01_S20_C1_C1",
+          "source_text": "当面点破伊芙琳的急躁，要求先查清东区药行背后谁在替梅格兜底。"
         }
       ]
     },
     {
       "node_id": "V01_S20_C2",
       "prompt": "白厅、贝克街与南岸三股压力同时逼近。我该怎样给莫兰和伊芙琳派下这一轮实务指令：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S20_C2_OPT1",
           "text": "命莫兰退到远距高处只盯不打，放梅格继续在贝克街与南岸之间来回走动。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -770,11 +780,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_A1"
+          "next_node_id": "V01_S20_C2_A1",
+          "source_text": "命莫兰退到远距高处只盯不打，放梅格继续在贝克街与南岸之间来回走动。"
         },
         {
           "choice_id": "V01_S20_C2_OPT2",
           "text": "让伊芙琳放出一份改动过日期的南岸假抄本，试出苏格兰场哪一环在漏风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -783,11 +795,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_B1"
+          "next_node_id": "V01_S20_C2_B1",
+          "source_text": "让伊芙琳放出一份改动过日期的南岸假抄本，试出苏格兰场哪一环在漏风。"
         },
         {
           "choice_id": "V01_S20_C2_OPT3",
           "text": "加派外围信使盯紧帕尔迈尔街的白厅来信，暂缓与梅格发生正面照面。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -796,7 +810,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_C1"
+          "next_node_id": "V01_S20_C2_C1",
+          "source_text": "加派外围信使盯紧帕尔迈尔街的白厅来信，暂缓与梅格发生正面照面。"
         }
       ]
     }
@@ -959,10 +974,12 @@
       "node_id": "V01_S20_C1",
       "type": "choice",
       "prompt": "伊芙琳把账册边角推齐，等着我点头签下那道清除口令。茶水还温着，我得先定下对凯恩丫头的第一步处置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S20_C1_OPT1",
           "text": "先压下清除口令，命伊芙琳把南岸货仓签押与氯仿经手人逐笔复核。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -971,11 +988,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_A1"
+          "next_node_id": "V01_S20_C1_A1",
+          "source_text": "先压下清除口令，命伊芙琳把南岸货仓签押与氯仿经手人逐笔复核。"
         },
         {
           "choice_id": "V01_S20_C1_OPT2",
           "text": "顺着她闯门廊递帖的举动，借机观察贝克街对 157 号火漆的后续动作。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -984,11 +1003,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_B1"
+          "next_node_id": "V01_S20_C1_B1",
+          "source_text": "顺着她闯门廊递帖的举动，借机观察贝克街对 157 号火漆的后续动作。"
         },
         {
           "choice_id": "V01_S20_C1_OPT3",
           "text": "当面点破伊芙琳的急躁，要求先查清东区药行背后谁在替梅格兜底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -997,7 +1018,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C1_C1"
+          "next_node_id": "V01_S20_C1_C1",
+          "source_text": "当面点破伊芙琳的急躁，要求先查清东区药行背后谁在替梅格兜底。"
         }
       ]
     },
@@ -1291,10 +1313,12 @@
       "node_id": "V01_S20_C2",
       "type": "choice",
       "prompt": "白厅、贝克街与南岸三股压力同时逼近。我该怎样给莫兰和伊芙琳派下这一轮实务指令：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S20_C2_OPT1",
           "text": "命莫兰退到远距高处只盯不打，放梅格继续在贝克街与南岸之间来回走动。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1303,11 +1327,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_A1"
+          "next_node_id": "V01_S20_C2_A1",
+          "source_text": "命莫兰退到远距高处只盯不打，放梅格继续在贝克街与南岸之间来回走动。"
         },
         {
           "choice_id": "V01_S20_C2_OPT2",
           "text": "让伊芙琳放出一份改动过日期的南岸假抄本，试出苏格兰场哪一环在漏风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1316,11 +1342,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_B1"
+          "next_node_id": "V01_S20_C2_B1",
+          "source_text": "让伊芙琳放出一份改动过日期的南岸假抄本，试出苏格兰场哪一环在漏风。"
         },
         {
           "choice_id": "V01_S20_C2_OPT3",
           "text": "加派外围信使盯紧帕尔迈尔街的白厅来信，暂缓与梅格发生正面照面。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1329,7 +1357,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S20_C2_C1"
+          "next_node_id": "V01_S20_C2_C1",
+          "source_text": "加派外围信使盯紧帕尔迈尔街的白厅来信，暂缓与梅格发生正面照面。"
         }
       ]
     },

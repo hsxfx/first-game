@@ -20,7 +20,8 @@
       "char_joan"
     ],
     "bgm_id": null,
-    "hat_state_log": "湿冷雨夜，梅格全程压低旧毛呢帽檐严遮赤铜红发（apothecary_hatted_petite），仅在换药露右腕酸蚀疤时拉松黑羊皮手套一角，绝不摘帽；华生室内已摘深绿圆帽挂于墙钉（clinic_coat_unhatted），0 穿帮。"
+    "hat_state_log": "湿冷雨夜，梅格全程压低旧毛呢帽檐严遮赤铜红发（apothecary_hatted_petite），仅在换药露右腕酸蚀疤时拉松黑羊皮手套一角，绝不摘帽；华生室内已摘深绿圆帽挂于墙钉（clinic_coat_unhatted），0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -782,10 +783,12 @@
     {
       "node_id": "V01_S12_C1",
       "prompt": "华生医生已把温水盆和石炭酸棉球端到矮凳边，眼神直盯着我右腕的黑羊皮手套。我怎么接这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S12_C1_OPT1",
           "text": "乖乖拉松右手腕一角露旧疤，趁她低头看伤时偷瞄桌角的火漆急信。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -794,11 +797,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_A1"
+          "next_node_id": "V01_S12_C1_A1",
+          "source_text": "乖乖拉松右手腕一角露旧疤，趁她低头看伤时偷瞄桌角的火漆急信。"
         },
         {
           "choice_id": "V01_S12_C1_OPT2",
           "text": "往后缩了缩胳膊打哈哈，说只是小擦伤，讨两盒药膏回去自己抹。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -807,11 +812,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_B1"
+          "next_node_id": "V01_S12_C1_B1",
+          "source_text": "往后缩了缩胳膊打哈哈，说只是小擦伤，讨两盒药膏回去自己抹。"
         },
         {
           "choice_id": "V01_S12_C1_OPT3",
           "text": "先盯着她压在左肩锁骨下的右手，软声问一句是不是雨夜旧伤又犯了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -820,17 +827,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_C1"
+          "next_node_id": "V01_S12_C1_C1",
+          "source_text": "先盯着她压在左肩锁骨下的右手，软声问一句是不是雨夜旧伤又犯了。"
         }
       ]
     },
     {
       "node_id": "V01_S12_C2",
       "prompt": "华生医生盯着我的眼睛逼问第三支药管的猫腻，我手里刚接过她给的小药罐。我打算怎么回敬：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S12_C2_OPT1",
           "text": "装可怜把锅全甩给老哈罗德掺甘草灰，顺便怯生生问一句补签单是不是诊所经费紧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -839,11 +849,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_A1"
+          "next_node_id": "V01_S12_C2_A1",
+          "source_text": "装可怜把锅全甩给老哈罗德掺甘草灰，顺便怯生生问一句补签单是不是诊所经费紧。"
         },
         {
           "choice_id": "V01_S12_C2_OPT2",
           "text": "不接药管的话茬，直接点出桌角的阿富汗退伍军医协会火漆和空着的补签单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -852,11 +864,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_B1"
+          "next_node_id": "V01_S12_C2_B1",
+          "source_text": "不接药管的话茬，直接点出桌角的阿富汗退伍军医协会火漆和空着的补签单。"
         },
         {
           "choice_id": "V01_S12_C2_OPT3",
           "text": "半真半假承认蜡封动过，笑眯眯反问她现在更担心夏洛蒂还是信里那位老友。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -865,7 +879,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_C1"
+          "next_node_id": "V01_S12_C2_C1",
+          "source_text": "半真半假承认蜡封动过，笑眯眯反问她现在更担心夏洛蒂还是信里那位老友。"
         }
       ]
     }
@@ -1002,10 +1017,12 @@
       "node_id": "V01_S12_C1",
       "type": "choice",
       "prompt": "华生医生已把温水盆和石炭酸棉球端到矮凳边，眼神直盯着我右腕的黑羊皮手套。我怎么接这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S12_C1_OPT1",
           "text": "乖乖拉松右手腕一角露旧疤，趁她低头看伤时偷瞄桌角的火漆急信。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1014,11 +1031,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_A1"
+          "next_node_id": "V01_S12_C1_A1",
+          "source_text": "乖乖拉松右手腕一角露旧疤，趁她低头看伤时偷瞄桌角的火漆急信。"
         },
         {
           "choice_id": "V01_S12_C1_OPT2",
           "text": "往后缩了缩胳膊打哈哈，说只是小擦伤，讨两盒药膏回去自己抹。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1027,11 +1046,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_B1"
+          "next_node_id": "V01_S12_C1_B1",
+          "source_text": "往后缩了缩胳膊打哈哈，说只是小擦伤，讨两盒药膏回去自己抹。"
         },
         {
           "choice_id": "V01_S12_C1_OPT3",
           "text": "先盯着她压在左肩锁骨下的右手，软声问一句是不是雨夜旧伤又犯了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1040,7 +1061,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C1_C1"
+          "next_node_id": "V01_S12_C1_C1",
+          "source_text": "先盯着她压在左肩锁骨下的右手，软声问一句是不是雨夜旧伤又犯了。"
         }
       ]
     },
@@ -1334,10 +1356,12 @@
       "node_id": "V01_S12_C2",
       "type": "choice",
       "prompt": "华生医生盯着我的眼睛逼问第三支药管的猫腻，我手里刚接过她给的小药罐。我打算怎么回敬：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S12_C2_OPT1",
           "text": "装可怜把锅全甩给老哈罗德掺甘草灰，顺便怯生生问一句补签单是不是诊所经费紧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1346,11 +1370,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_A1"
+          "next_node_id": "V01_S12_C2_A1",
+          "source_text": "装可怜把锅全甩给老哈罗德掺甘草灰，顺便怯生生问一句补签单是不是诊所经费紧。"
         },
         {
           "choice_id": "V01_S12_C2_OPT2",
           "text": "不接药管的话茬，直接点出桌角的阿富汗退伍军医协会火漆和空着的补签单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1359,11 +1385,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_B1"
+          "next_node_id": "V01_S12_C2_B1",
+          "source_text": "不接药管的话茬，直接点出桌角的阿富汗退伍军医协会火漆和空着的补签单。"
         },
         {
           "choice_id": "V01_S12_C2_OPT3",
           "text": "半真半假承认蜡封动过，笑眯眯反问她现在更担心夏洛蒂还是信里那位老友。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1372,7 +1400,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S12_C2_C1"
+          "next_node_id": "V01_S12_C2_C1",
+          "source_text": "半真半假承认蜡封动过，笑眯眯反问她现在更担心夏洛蒂还是信里那位老友。"
         }
       ]
     },

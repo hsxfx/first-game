@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": "BGM_lestrade_red_dossier",
-    "hat_state_log": "梅格入室摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发、离室前复戴压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；克拉拉室内佩戴蕾丝束带闺秀软帽；雷斯垂德室内不戴礼帽。"
+    "hat_state_log": "梅格入室摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发、离室前复戴压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；克拉拉室内佩戴蕾丝束带闺秀软帽；雷斯垂德室内不戴礼帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -779,10 +780,12 @@
     {
       "node_id": "V02_S29_C1",
       "prompt": "雷斯垂德拎着烛台逼问锁舌的划痕和偏厅的药膏味，克拉拉端着茶壶的手指轻轻收紧了。我该怎么帮她稳住阵脚：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S29_C1_OPT1",
           "text": "顺着家务的由头轻描淡写推给新来打扫的笨手女仆，把划痕说成掸灰时撞歪了铜刷。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -791,11 +794,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_A1"
+          "next_node_id": "V02_S29_C1_A1",
+          "source_text": "顺着家务的由头轻描淡写推给新来打扫的笨手女仆，把划痕说成掸灰时撞歪了铜刷。"
         },
         {
           "choice_id": "V02_S29_C1_OPT2",
           "text": "主动掏出西区药铺的印章收据摊在桌上，用体面的价钱堵住他对刺鼻药膏味的疑心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -804,11 +809,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_B1"
+          "next_node_id": "V02_S29_C1_B1",
+          "source_text": "主动掏出西区药铺的印章收据摊在桌上，用体面的价钱堵住他对刺鼻药膏味的疑心。"
         },
         {
           "choice_id": "V02_S29_C1_OPT3",
           "text": "朝克拉拉递了个眼神，借冷茶垢岔开话头，引雷斯垂德把火气撒向家中的待客规矩。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -817,17 +824,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_C1"
+          "next_node_id": "V02_S29_C1_C1",
+          "source_text": "朝克拉拉递了个眼神，借冷茶垢岔开话头，引雷斯垂德把火气撒向家中的待客规矩。"
         }
       ]
     },
     {
       "node_id": "V02_S29_C2",
       "prompt": "雷斯垂德正攥着灰皮照会低声咒骂，嘴上没把门，离漏出白厅盯死的具体码头泊位只差临门一脚。我该怎么顺势撬开他的嘴：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S29_C2_OPT1",
           "text": "故意拿格雷格森抢功劳激他，顺嘴套出白厅照会里点名的南岸码头编号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -836,11 +846,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_A1"
+          "next_node_id": "V02_S29_C2_A1",
+          "source_text": "故意拿格雷格森抢功劳激他，顺嘴套出白厅照会里点名的南岸码头编号。"
         },
         {
           "choice_id": "V02_S29_C2_OPT2",
           "text": "借着收拾药油纸包和冷茶盏的机会贴近桌沿，偷瞄红封皮副页与照会边角。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -849,11 +861,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_B1"
+          "next_node_id": "V02_S29_C2_B1",
+          "source_text": "借着收拾药油纸包和冷茶盏的机会贴近桌沿，偷瞄红封皮副页与照会边角。"
         },
         {
           "choice_id": "V02_S29_C2_OPT3",
           "text": "见雷斯垂德火气正盛，立刻见好就收保底撤离，绝不连累克拉拉冒半点险。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -862,7 +876,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_C1"
+          "next_node_id": "V02_S29_C2_C1",
+          "source_text": "见雷斯垂德火气正盛，立刻见好就收保底撤离，绝不连累克拉拉冒半点险。"
         }
       ]
     }
@@ -1104,10 +1119,12 @@
       "node_id": "V02_S29_C1",
       "type": "choice",
       "prompt": "雷斯垂德拎着烛台逼问锁舌的划痕和偏厅的药膏味，克拉拉端着茶壶的手指轻轻收紧了。我该怎么帮她稳住阵脚：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S29_C1_OPT1",
           "text": "顺着家务的由头轻描淡写推给新来打扫的笨手女仆，把划痕说成掸灰时撞歪了铜刷。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1116,11 +1133,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_A1"
+          "next_node_id": "V02_S29_C1_A1",
+          "source_text": "顺着家务的由头轻描淡写推给新来打扫的笨手女仆，把划痕说成掸灰时撞歪了铜刷。"
         },
         {
           "choice_id": "V02_S29_C1_OPT2",
           "text": "主动掏出西区药铺的印章收据摊在桌上，用体面的价钱堵住他对刺鼻药膏味的疑心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1129,11 +1148,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_B1"
+          "next_node_id": "V02_S29_C1_B1",
+          "source_text": "主动掏出西区药铺的印章收据摊在桌上，用体面的价钱堵住他对刺鼻药膏味的疑心。"
         },
         {
           "choice_id": "V02_S29_C1_OPT3",
           "text": "朝克拉拉递了个眼神，借冷茶垢岔开话头，引雷斯垂德把火气撒向家中的待客规矩。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1142,7 +1163,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C1_C1"
+          "next_node_id": "V02_S29_C1_C1",
+          "source_text": "朝克拉拉递了个眼神，借冷茶垢岔开话头，引雷斯垂德把火气撒向家中的待客规矩。"
         }
       ]
     },
@@ -1371,10 +1393,12 @@
       "node_id": "V02_S29_C2",
       "type": "choice",
       "prompt": "雷斯垂德正攥着灰皮照会低声咒骂，嘴上没把门，离漏出白厅盯死的具体码头泊位只差临门一脚。我该怎么顺势撬开他的嘴：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S29_C2_OPT1",
           "text": "故意拿格雷格森抢功劳激他，顺嘴套出白厅照会里点名的南岸码头编号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1383,11 +1407,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_A1"
+          "next_node_id": "V02_S29_C2_A1",
+          "source_text": "故意拿格雷格森抢功劳激他，顺嘴套出白厅照会里点名的南岸码头编号。"
         },
         {
           "choice_id": "V02_S29_C2_OPT2",
           "text": "借着收拾药油纸包和冷茶盏的机会贴近桌沿，偷瞄红封皮副页与照会边角。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1396,11 +1422,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_B1"
+          "next_node_id": "V02_S29_C2_B1",
+          "source_text": "借着收拾药油纸包和冷茶盏的机会贴近桌沿，偷瞄红封皮副页与照会边角。"
         },
         {
           "choice_id": "V02_S29_C2_OPT3",
           "text": "见雷斯垂德火气正盛，立刻见好就收保底撤离，绝不连累克拉拉冒半点险。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1409,7 +1437,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S29_C2_C1"
+          "next_node_id": "V02_S29_C2_C1",
+          "source_text": "见雷斯垂德火气正盛，立刻见好就收保底撤离，绝不连累克拉拉冒半点险。"
         }
       ]
     },

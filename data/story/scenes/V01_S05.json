@@ -21,7 +21,8 @@
       "char_npc_harold"
     ],
     "bgm_id": null,
-    "hat_state_log": "全程户外与茶棚公共场合，梅格始终戴深灰旧毛呢帽严遮红发（apothecary_hatted_petite），莫兰戴猎装软帽（hunter_soft_hat），老哈罗德戴鸭舌帽（apothecary_cap），0 穿帮。"
+    "hat_state_log": "全程户外与茶棚公共场合，梅格始终戴深灰旧毛呢帽严遮红发（apothecary_hatted_petite），莫兰戴猎装软帽（hunter_soft_hat），老哈罗德戴鸭舌帽（apothecary_cap），0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -766,10 +767,12 @@
     {
       "node_id": "V01_S05_C1",
       "prompt": "这男人闻着像常碰铁家伙的退伍军官，眼神又毒又冷。怎么接他这句盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S05_C1_OPT1",
           "text": "缩着肩膀装乖，拿白教堂送药跑腿的由头把眼神岔开。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -778,11 +781,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_A1"
+          "next_node_id": "V01_S05_C1_A1",
+          "source_text": "缩着肩膀装乖，拿白教堂送药跑腿的由头把眼神岔开。"
         },
         {
           "choice_id": "V01_S05_C1_OPT2",
           "text": "顺着街坊口风装爱听闲话的丫头，反嘴试探他干嘛盯巷口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -791,11 +796,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_B1"
+          "next_node_id": "V01_S05_C1_B1",
+          "source_text": "顺着街坊口风装爱听闲话的丫头，反嘴试探他干嘛盯巷口。"
         },
         {
           "choice_id": "V01_S05_C1_OPT3",
           "text": "压低帽檐报出药房跑腿收账的差事，顺手把话甩向码头货价。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -804,17 +811,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_C1"
+          "next_node_id": "V01_S05_C1_C1",
+          "source_text": "压低帽檐报出药房跑腿收账的差事，顺手把话甩向码头货价。"
         }
       ]
     },
     {
       "node_id": "V01_S05_C2",
       "prompt": "帽檐要是掀翻露出红发就全完了，北仓那句风声也已经套到手。怎么脱身：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S05_C2_OPT1",
           "text": "手背一歪碰翻半杯粗茶，借着收拾水渍缩身退到门帘边。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -823,11 +833,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_A1"
+          "next_node_id": "V01_S05_C2_A1",
+          "source_text": "手背一歪碰翻半杯粗茶，借着收拾水渍缩身退到门帘边。"
         },
         {
           "choice_id": "V01_S05_C2_OPT2",
           "text": "软绵绵回一句带刺的俏皮话，趁巡警晃灯笼换岗溜进雾墙。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -836,11 +848,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_B1"
+          "next_node_id": "V01_S05_C2_B1",
+          "source_text": "软绵绵回一句带刺的俏皮话，趁巡警晃灯笼换岗溜进雾墙。"
         },
         {
           "choice_id": "V01_S05_C2_OPT3",
           "text": "丢下两枚便士装慌张怕挨骂，临走前嘴滑提句反方向货栈。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -849,7 +863,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_C1"
+          "next_node_id": "V01_S05_C2_C1",
+          "source_text": "丢下两枚便士装慌张怕挨骂，临走前嘴滑提句反方向货栈。"
         }
       ]
     }
@@ -1009,10 +1024,12 @@
       "node_id": "V01_S05_C1",
       "type": "choice",
       "prompt": "这男人闻着像常碰铁家伙的退伍军官，眼神又毒又冷。怎么接他这句盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S05_C1_OPT1",
           "text": "缩着肩膀装乖，拿白教堂送药跑腿的由头把眼神岔开。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1021,11 +1038,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_A1"
+          "next_node_id": "V01_S05_C1_A1",
+          "source_text": "缩着肩膀装乖，拿白教堂送药跑腿的由头把眼神岔开。"
         },
         {
           "choice_id": "V01_S05_C1_OPT2",
           "text": "顺着街坊口风装爱听闲话的丫头，反嘴试探他干嘛盯巷口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1034,11 +1053,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_B1"
+          "next_node_id": "V01_S05_C1_B1",
+          "source_text": "顺着街坊口风装爱听闲话的丫头，反嘴试探他干嘛盯巷口。"
         },
         {
           "choice_id": "V01_S05_C1_OPT3",
           "text": "压低帽檐报出药房跑腿收账的差事，顺手把话甩向码头货价。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1047,7 +1068,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C1_C1"
+          "next_node_id": "V01_S05_C1_C1",
+          "source_text": "压低帽檐报出药房跑腿收账的差事，顺手把话甩向码头货价。"
         }
       ]
     },
@@ -1315,10 +1337,12 @@
       "node_id": "V01_S05_C2",
       "type": "choice",
       "prompt": "帽檐要是掀翻露出红发就全完了，北仓那句风声也已经套到手。怎么脱身：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S05_C2_OPT1",
           "text": "手背一歪碰翻半杯粗茶，借着收拾水渍缩身退到门帘边。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1327,11 +1351,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_A1"
+          "next_node_id": "V01_S05_C2_A1",
+          "source_text": "手背一歪碰翻半杯粗茶，借着收拾水渍缩身退到门帘边。"
         },
         {
           "choice_id": "V01_S05_C2_OPT2",
           "text": "软绵绵回一句带刺的俏皮话，趁巡警晃灯笼换岗溜进雾墙。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1340,11 +1366,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_B1"
+          "next_node_id": "V01_S05_C2_B1",
+          "source_text": "软绵绵回一句带刺的俏皮话，趁巡警晃灯笼换岗溜进雾墙。"
         },
         {
           "choice_id": "V01_S05_C2_OPT3",
           "text": "丢下两枚便士装慌张怕挨骂，临走前嘴滑提句反方向货栈。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1353,7 +1381,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S05_C2_C1"
+          "next_node_id": "V01_S05_C2_C1",
+          "source_text": "丢下两枚便士装慌张怕挨骂，临走前嘴滑提句反方向货栈。"
         }
       ]
     },

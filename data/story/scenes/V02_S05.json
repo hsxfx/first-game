@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格入室后摘下黑丝绒面纱女帽露暗赤铜长发，离室前显式复戴压发，全程佩戴黑羊皮长手套遮盖右腕旧疤；伊芙琳·万斯室内盘低髻、领口别磨徽旧铜针；朱迪丝作为偏厅主人全程佩戴暗紫黑纱贵妇帽。"
+    "hat_state_log": "梅格入室后摘下黑丝绒面纱女帽露暗赤铜长发，离室前显式复戴压发，全程佩戴黑羊皮长手套遮盖右腕旧疤；伊芙琳·万斯室内盘低髻、领口别磨徽旧铜针；朱迪丝作为偏厅主人全程佩戴暗紫黑纱贵妇帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -676,10 +677,12 @@
     {
       "node_id": "V02_S05_C1",
       "prompt": "伊芙琳捏紧磨徽旧铜针，目光冷冷锁住我低垂的双眼。我得先定下回应她的分寸：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S05_C1_OPT1",
           "text": "当面指明副账里船期折耗抄错一位数，反客为主争得核账资格。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -688,11 +691,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_A1"
+          "next_node_id": "V02_S05_C1_A1",
+          "source_text": "当面指明副账里船期折耗抄错一位数，反客为主争得核账资格。"
         },
         {
           "choice_id": "V02_S05_C1_OPT2",
           "text": "顺势把错漏推给码头报数人，替伊芙琳留出体面，暗示自己守口如瓶。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -701,11 +706,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_B1"
+          "next_node_id": "V02_S05_C1_B1",
+          "source_text": "顺势把错漏推给码头报数人，替伊芙琳留出体面，暗示自己守口如瓶。"
         },
         {
           "choice_id": "V02_S05_C1_OPT3",
           "text": "暂且不提副账笔误，转而点出 157 号火漆里掺了异常松脂，直逼失窃货源。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -714,17 +721,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_C1"
+          "next_node_id": "V02_S05_C1_C1",
+          "source_text": "暂且不提副账笔误，转而点出 157 号火漆里掺了异常松脂，直逼失窃货源。"
         }
       ]
     },
     {
       "node_id": "V02_S05_C2",
       "prompt": "壁炉白煤轻轻爆开一颗火星，朱迪丝捻着暗银怀表搭扣等我落子。我得选定自己在她眼里的第一层筹码位置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S05_C2_OPT1",
           "text": "乖巧认下“小算盘”的差事，主动接过阿格拉药粉暗账，换取偏厅通行口令。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -733,11 +743,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_A1"
+          "next_node_id": "V02_S05_C2_A1",
+          "source_text": "乖巧认下“小算盘”的差事，主动接过阿格拉药粉暗账，换取偏厅通行口令。"
         },
         {
           "choice_id": "V02_S05_C2_OPT2",
           "text": "不肯自贬也不怕沉河，反问替她补平暗账后，谁来替我挡白教堂和警署的冷风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -746,11 +758,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_B1"
+          "next_node_id": "V02_S05_C2_B1",
+          "source_text": "不肯自贬也不怕沉河，反问替她补平暗账后，谁来替我挡白教堂和警署的冷风。"
         },
         {
           "choice_id": "V02_S05_C2_OPT3",
           "text": "暂不揽下整本死账，只报出氯仿与阿格拉药粉混装的挥发损耗率，做不可替代的药理顾问。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -759,7 +773,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_C1"
+          "next_node_id": "V02_S05_C2_C1",
+          "source_text": "暂不揽下整本死账，只报出氯仿与阿格拉药粉混装的挥发损耗率，做不可替代的药理顾问。"
         }
       ]
     }
@@ -922,10 +937,12 @@
       "node_id": "V02_S05_C1",
       "type": "choice",
       "prompt": "伊芙琳捏紧磨徽旧铜针，目光冷冷锁住我低垂的双眼。我得先定下回应她的分寸：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S05_C1_OPT1",
           "text": "当面指明副账里船期折耗抄错一位数，反客为主争得核账资格。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -934,11 +951,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_A1"
+          "next_node_id": "V02_S05_C1_A1",
+          "source_text": "当面指明副账里船期折耗抄错一位数，反客为主争得核账资格。"
         },
         {
           "choice_id": "V02_S05_C1_OPT2",
           "text": "顺势把错漏推给码头报数人，替伊芙琳留出体面，暗示自己守口如瓶。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -947,11 +966,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_B1"
+          "next_node_id": "V02_S05_C1_B1",
+          "source_text": "顺势把错漏推给码头报数人，替伊芙琳留出体面，暗示自己守口如瓶。"
         },
         {
           "choice_id": "V02_S05_C1_OPT3",
           "text": "暂且不提副账笔误，转而点出 157 号火漆里掺了异常松脂，直逼失窃货源。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -960,7 +981,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C1_C1"
+          "next_node_id": "V02_S05_C1_C1",
+          "source_text": "暂且不提副账笔误，转而点出 157 号火漆里掺了异常松脂，直逼失窃货源。"
         }
       ]
     },
@@ -1189,10 +1211,12 @@
       "node_id": "V02_S05_C2",
       "type": "choice",
       "prompt": "壁炉白煤轻轻爆开一颗火星，朱迪丝捻着暗银怀表搭扣等我落子。我得选定自己在她眼里的第一层筹码位置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S05_C2_OPT1",
           "text": "乖巧认下“小算盘”的差事，主动接过阿格拉药粉暗账，换取偏厅通行口令。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1201,11 +1225,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_A1"
+          "next_node_id": "V02_S05_C2_A1",
+          "source_text": "乖巧认下“小算盘”的差事，主动接过阿格拉药粉暗账，换取偏厅通行口令。"
         },
         {
           "choice_id": "V02_S05_C2_OPT2",
           "text": "不肯自贬也不怕沉河，反问替她补平暗账后，谁来替我挡白教堂和警署的冷风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1214,11 +1240,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_B1"
+          "next_node_id": "V02_S05_C2_B1",
+          "source_text": "不肯自贬也不怕沉河，反问替她补平暗账后，谁来替我挡白教堂和警署的冷风。"
         },
         {
           "choice_id": "V02_S05_C2_OPT3",
           "text": "暂不揽下整本死账，只报出氯仿与阿格拉药粉混装的挥发损耗率，做不可替代的药理顾问。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1227,7 +1255,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S05_C2_C1"
+          "next_node_id": "V02_S05_C2_C1",
+          "source_text": "暂不揽下整本死账，只报出氯仿与阿格拉药粉混装的挥发损耗率，做不可替代的药理顾问。"
         }
       ]
     },

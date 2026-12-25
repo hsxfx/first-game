@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进门反锁后摘下旧毛呢帽露出暗赤铜长发，出门前重新戴帽压发，全程黑羊皮手套遮右腕酸蚀旧疤；艾琳在室内卸帽，黑羽酒红宽檐礼帽搁在衣架边。"
+    "hat_state_log": "梅格进门反锁后摘下旧毛呢帽露出暗赤铜长发，出门前重新戴帽压发，全程黑羊皮手套遮右腕酸蚀旧疤；艾琳在室内卸帽，黑羽酒红宽檐礼帽搁在衣架边。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -602,10 +603,12 @@
     {
       "node_id": "V01_S17_C1",
       "prompt": "艾琳一眼戳穿我的东区破绽，又把三条铁规拍在桌面上。怎么接话才能稳稳借到暗网：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S17_C1_OPT1",
           "text": "爽快认下三条铁规，顺势提上礼拜帮她挡人那笔旧情，讨一套像样的西区行头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -614,11 +617,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_A1"
+          "next_node_id": "V01_S17_C1_A1",
+          "source_text": "爽快认下三条铁规，顺势提上礼拜帮她挡人那笔旧情，讨一套像样的西区行头。"
         },
         {
           "choice_id": "V01_S17_C1_OPT2",
           "text": "先把足秤先令推上梳妆台示诚意，装乖请教怎么改口音、怎么跟女工搭上话。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -627,11 +632,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_B1"
+          "next_node_id": "V01_S17_C1_B1",
+          "source_text": "先把足秤先令推上梳妆台示诚意，装乖请教怎么改口音、怎么跟女工搭上话。"
         },
         {
           "choice_id": "V01_S17_C1_OPT3",
           "text": "反问她后台最近安不安全，承诺顺带替她盯紧波西米亚生面孔，换两家共用眼线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -640,17 +647,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_C1"
+          "next_node_id": "V01_S17_C1_C1",
+          "source_text": "反问她后台最近安不安全，承诺顺带替她盯紧波西米亚生面孔，换两家共用眼线。"
         }
       ]
     },
     {
       "node_id": "V01_S17_C2",
       "prompt": "艾琳收光笑意划出冷硬红线，银剪刃口就停在桌沿。开演铃快响了，怎么收住这一局：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S17_C2_OPT1",
           "text": "立刻缩手装傻，把萨里郡天气圆回药草返潮的话题上，打消她的戒心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -659,11 +669,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_A1"
+          "next_node_id": "V01_S17_C2_A1",
+          "source_text": "立刻缩手装傻，把萨里郡天气圆回药草返潮的话题上，打消她的戒心。"
         },
         {
           "choice_id": "V01_S17_C2_OPT2",
           "text": "坦然迎上目光，当面立誓绝不打听她城外的私事，用明确边界换回信任。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -672,11 +684,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_B1"
+          "next_node_id": "V01_S17_C2_B1",
+          "source_text": "坦然迎上目光，当面立誓绝不打听她城外的私事，用明确边界换回信任。"
         },
         {
           "choice_id": "V01_S17_C2_OPT3",
           "text": "轻笑半声退开半步，顺口提醒她波西米亚人鼻子比巡警尖，别自己漏了线头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -685,7 +699,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_C1"
+          "next_node_id": "V01_S17_C2_C1",
+          "source_text": "轻笑半声退开半步，顺口提醒她波西米亚人鼻子比巡警尖，别自己漏了线头。"
         }
       ]
     }
@@ -823,10 +838,12 @@
       "node_id": "V01_S17_C1",
       "type": "choice",
       "prompt": "艾琳一眼戳穿我的东区破绽，又把三条铁规拍在桌面上。怎么接话才能稳稳借到暗网：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S17_C1_OPT1",
           "text": "爽快认下三条铁规，顺势提上礼拜帮她挡人那笔旧情，讨一套像样的西区行头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -835,11 +852,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_A1"
+          "next_node_id": "V01_S17_C1_A1",
+          "source_text": "爽快认下三条铁规，顺势提上礼拜帮她挡人那笔旧情，讨一套像样的西区行头。"
         },
         {
           "choice_id": "V01_S17_C1_OPT2",
           "text": "先把足秤先令推上梳妆台示诚意，装乖请教怎么改口音、怎么跟女工搭上话。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -848,11 +867,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_B1"
+          "next_node_id": "V01_S17_C1_B1",
+          "source_text": "先把足秤先令推上梳妆台示诚意，装乖请教怎么改口音、怎么跟女工搭上话。"
         },
         {
           "choice_id": "V01_S17_C1_OPT3",
           "text": "反问她后台最近安不安全，承诺顺带替她盯紧波西米亚生面孔，换两家共用眼线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -861,7 +882,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C1_C1"
+          "next_node_id": "V01_S17_C1_C1",
+          "source_text": "反问她后台最近安不安全，承诺顺带替她盯紧波西米亚生面孔，换两家共用眼线。"
         }
       ]
     },
@@ -1090,10 +1112,12 @@
       "node_id": "V01_S17_C2",
       "type": "choice",
       "prompt": "艾琳收光笑意划出冷硬红线，银剪刃口就停在桌沿。开演铃快响了，怎么收住这一局：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S17_C2_OPT1",
           "text": "立刻缩手装傻，把萨里郡天气圆回药草返潮的话题上，打消她的戒心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1102,11 +1126,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_A1"
+          "next_node_id": "V01_S17_C2_A1",
+          "source_text": "立刻缩手装傻，把萨里郡天气圆回药草返潮的话题上，打消她的戒心。"
         },
         {
           "choice_id": "V01_S17_C2_OPT2",
           "text": "坦然迎上目光，当面立誓绝不打听她城外的私事，用明确边界换回信任。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1115,11 +1141,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_B1"
+          "next_node_id": "V01_S17_C2_B1",
+          "source_text": "坦然迎上目光，当面立誓绝不打听她城外的私事，用明确边界换回信任。"
         },
         {
           "choice_id": "V01_S17_C2_OPT3",
           "text": "轻笑半声退开半步，顺口提醒她波西米亚人鼻子比巡警尖，别自己漏了线头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1128,7 +1156,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S17_C2_C1"
+          "next_node_id": "V01_S17_C2_C1",
+          "source_text": "轻笑半声退开半步，顺口提醒她波西米亚人鼻子比巡警尖，别自己漏了线头。"
         }
       ]
     },

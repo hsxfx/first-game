@@ -20,7 +20,8 @@
       "char_mycroft"
     ],
     "bgm_id": null,
-    "hat_state_log": "入室后梅格摘下深灰旧羊毛圆帽捧于怀中露暗赤铜长发（mc_indoor_hat_off），全程黑羊皮长手套遮右腕酸蚀旧疤；离室前显式复戴深灰旧羊毛圆帽压严暗赤铜长发（mc_indoor_hat_on）。迈克罗夫特室内脱帽坐于冷茶边（mycroft_diogenes_unhatted）。"
+    "hat_state_log": "入室后梅格摘下深灰旧羊毛圆帽捧于怀中露暗赤铜长发（mc_indoor_hat_off），全程黑羊皮长手套遮右腕酸蚀旧疤；离室前显式复戴深灰旧羊毛圆帽压严暗赤铜长发（mc_indoor_hat_on）。迈克罗夫特室内脱帽坐于冷茶边（mycroft_diogenes_unhatted）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -784,10 +785,12 @@
     {
       "node_id": "V02_S31_C1",
       "prompt": "面对迈克罗夫特开出的“暂缓清查药房”筹码，我该怎么接这条去留借条？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S31_C1_OPT_A",
           "text": "顺势应下南下德文郡，把药房免查落成白厅便条",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -797,11 +800,13 @@
             }
           ],
           "next_node_id": "V02_S31_C1_A1",
-          "label": "顺势应下南下德文郡，把药房免查落成白厅便条"
+          "label": "顺势应下南下德文郡，把药房免查落成白厅便条",
+          "source_text": "顺势应下南下德文郡，把药房免查落成白厅便条"
         },
         {
           "choice_id": "V02_S31_C1_OPT_B",
           "text": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -811,11 +816,13 @@
             }
           ],
           "next_node_id": "V02_S31_C1_B1",
-          "label": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙"
+          "label": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙",
+          "source_text": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙"
         },
         {
           "choice_id": "V02_S31_C1_OPT_C",
           "text": "不急着站队，先把旧税和氯仿缺口拆开重新算价",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -825,7 +832,8 @@
             }
           ],
           "next_node_id": "V02_S31_C1_C1",
-          "label": "不急着站队，先把旧税和氯仿缺口拆开重新算价"
+          "label": "不急着站队，先把旧税和氯仿缺口拆开重新算价",
+          "source_text": "不急着站队，先把旧税和氯仿缺口拆开重新算价"
         }
       ],
       "choice_group_id": "V02_S31_C1"
@@ -833,10 +841,12 @@
     {
       "node_id": "V02_S31_C2",
       "prompt": "离室之前，面对桌上压着的德文郡密电和白厅规矩，我该顺手捞点什么防身？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S31_C2_OPT_A",
           "text": "只默记电报日期与汇票尾号，不碰纸页留清白口供",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -846,11 +856,13 @@
             }
           ],
           "next_node_id": "V02_S31_C2_A1",
-          "label": "只默记电报日期与汇票尾号，不碰纸页留清白口供"
+          "label": "只默记电报日期与汇票尾号，不碰纸页留清白口供",
+          "source_text": "只默记电报日期与汇票尾号，不碰纸页留清白口供"
         },
         {
           "choice_id": "V02_S31_C2_OPT_B",
           "text": "开口讨一张帕尔迈尔街的夜间免查通行条",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -860,11 +872,13 @@
             }
           ],
           "next_node_id": "V02_S31_C2_B1",
-          "label": "开口讨一张帕尔迈尔街的夜间免查通行条"
+          "label": "开口讨一张帕尔迈尔街的夜间免查通行条",
+          "source_text": "开口讨一张帕尔迈尔街的夜间免查通行条"
         },
         {
           "choice_id": "V02_S31_C2_OPT_C",
           "text": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -874,7 +888,8 @@
             }
           ],
           "next_node_id": "V02_S31_C2_C1",
-          "label": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报"
+          "label": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报",
+          "source_text": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报"
         }
       ],
       "choice_group_id": "V02_S31_C2"
@@ -1065,10 +1080,12 @@
       "node_id": "V02_S31_C1",
       "type": "choice",
       "prompt": "面对迈克罗夫特开出的“暂缓清查药房”筹码，我该怎么接这条去留借条？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S31_C1_OPT_A",
           "text": "顺势应下南下德文郡，把药房免查落成白厅便条",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1078,11 +1095,13 @@
             }
           ],
           "next_node_id": "V02_S31_C1_A1",
-          "label": "顺势应下南下德文郡，把药房免查落成白厅便条"
+          "label": "顺势应下南下德文郡，把药房免查落成白厅便条",
+          "source_text": "顺势应下南下德文郡，把药房免查落成白厅便条"
         },
         {
           "choice_id": "V02_S31_C1_OPT_B",
           "text": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1092,11 +1111,13 @@
             }
           ],
           "next_node_id": "V02_S31_C1_B1",
-          "label": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙"
+          "label": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙",
+          "source_text": "装乖哭穷拒走，请缨留在伦敦盯莫里亚蒂沙龙"
         },
         {
           "choice_id": "V02_S31_C1_OPT_C",
           "text": "不急着站队，先把旧税和氯仿缺口拆开重新算价",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1106,7 +1127,8 @@
             }
           ],
           "next_node_id": "V02_S31_C1_C1",
-          "label": "不急着站队，先把旧税和氯仿缺口拆开重新算价"
+          "label": "不急着站队，先把旧税和氯仿缺口拆开重新算价",
+          "source_text": "不急着站队，先把旧税和氯仿缺口拆开重新算价"
         }
       ],
       "choice_group_id": "V02_S31_C1"
@@ -1375,10 +1397,12 @@
       "node_id": "V02_S31_C2",
       "type": "choice",
       "prompt": "离室之前，面对桌上压着的德文郡密电和白厅规矩，我该顺手捞点什么防身？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S31_C2_OPT_A",
           "text": "只默记电报日期与汇票尾号，不碰纸页留清白口供",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1388,11 +1412,13 @@
             }
           ],
           "next_node_id": "V02_S31_C2_A1",
-          "label": "只默记电报日期与汇票尾号，不碰纸页留清白口供"
+          "label": "只默记电报日期与汇票尾号，不碰纸页留清白口供",
+          "source_text": "只默记电报日期与汇票尾号，不碰纸页留清白口供"
         },
         {
           "choice_id": "V02_S31_C2_OPT_B",
           "text": "开口讨一张帕尔迈尔街的夜间免查通行条",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1402,11 +1428,13 @@
             }
           ],
           "next_node_id": "V02_S31_C2_B1",
-          "label": "开口讨一张帕尔迈尔街的夜间免查通行条"
+          "label": "开口讨一张帕尔迈尔街的夜间免查通行条",
+          "source_text": "开口讨一张帕尔迈尔街的夜间免查通行条"
         },
         {
           "choice_id": "V02_S31_C2_OPT_C",
           "text": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1416,7 +1444,8 @@
             }
           ],
           "next_node_id": "V02_S31_C2_C1",
-          "label": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报"
+          "label": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报",
+          "source_text": "借替夏洛蒂传话，反探白厅扣下了哪封巴斯克维尔电报"
         }
       ],
       "choice_group_id": "V02_S31_C2"

@@ -20,7 +20,8 @@
       "char_npc_harold"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内药炉边梅格摘帽（darkroom_hatless_petite），老哈罗德戴鸭舌帽；V01_S01_M2 出门前梅格显式戴上旧毛呢帽（apothecary_hatted_petite）严遮红发，0 穿帮。"
+    "hat_state_log": "室内药炉边梅格摘帽（darkroom_hatless_petite），老哈罗德戴鸭舌帽；V01_S01_M2 出门前梅格显式戴上旧毛呢帽（apothecary_hatted_petite）严遮红发，0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -852,10 +853,12 @@
     {
       "node_id": "V01_S01_C1",
       "prompt": "老头子又怕惹祸又想趁机吞钱，这会儿正等着我服软呢。怎么接他这话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S01_C1_OPT1",
           "text": "先装乖服软哄住他，顺嘴套出码头断货到底是谁干的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -864,11 +867,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_A1"
+          "next_node_id": "V01_S01_C1_A1",
+          "source_text": "先装乖服软哄住他，顺嘴套出码头断货到底是谁干的。"
         },
         {
           "choice_id": "V01_S01_C1_OPT2",
           "text": "收起笑脸直接翻脸，拿他屋里那些见不得光的货反将他一军。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -877,11 +882,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_B1"
+          "next_node_id": "V01_S01_C1_B1",
+          "source_text": "收起笑脸直接翻脸，拿他屋里那些见不得光的货反将他一军。"
         },
         {
           "choice_id": "V01_S01_C1_OPT3",
           "text": "不急不恼，拿贝克街那位小姐只认我这张脸来压他一头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -890,17 +897,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_C1"
+          "next_node_id": "V01_S01_C1_C1",
+          "source_text": "不急不恼，拿贝克街那位小姐只认我这张脸来压他一头。"
         }
       ]
     },
     {
       "node_id": "V01_S01_C2",
       "prompt": "第三支药管还敞着口，趁老头子在前头骂街，这管货打算怎么处理：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S01_C2_OPT1",
           "text": "倒掉甘草灰，掺点自己备的苦奎宁粉，盖住味儿顺便吊着她。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -909,11 +919,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_A1"
+          "next_node_id": "V01_S01_C2_A1",
+          "source_text": "倒掉甘草灰，掺点自己备的苦奎宁粉，盖住味儿顺便吊着她。"
         },
         {
           "choice_id": "V01_S01_C2_OPT2",
           "text": "清掉甘草灰，从老头暗格里偷补一点真货，先让贝克街尝到甜头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -922,11 +934,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_B1"
+          "next_node_id": "V01_S01_C2_B1",
+          "source_text": "清掉甘草灰，从老头暗格里偷补一点真货，先让贝克街尝到甜头。"
         },
         {
           "choice_id": "V01_S01_C2_OPT3",
           "text": "照他说的原样封蜡，顺手从暗格里刮走半管真货留进自己口袋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -940,7 +954,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_C1"
+          "next_node_id": "V01_S01_C2_C1",
+          "source_text": "照他说的原样封蜡，顺手从暗格里刮走半管真货留进自己口袋。"
         }
       ]
     }
@@ -1142,10 +1157,12 @@
       "node_id": "V01_S01_C1",
       "type": "choice",
       "prompt": "老头子又怕惹祸又想趁机吞钱，这会儿正等着我服软呢。怎么接他这话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S01_C1_OPT1",
           "text": "先装乖服软哄住他，顺嘴套出码头断货到底是谁干的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1154,11 +1171,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_A1"
+          "next_node_id": "V01_S01_C1_A1",
+          "source_text": "先装乖服软哄住他，顺嘴套出码头断货到底是谁干的。"
         },
         {
           "choice_id": "V01_S01_C1_OPT2",
           "text": "收起笑脸直接翻脸，拿他屋里那些见不得光的货反将他一军。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1167,11 +1186,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_B1"
+          "next_node_id": "V01_S01_C1_B1",
+          "source_text": "收起笑脸直接翻脸，拿他屋里那些见不得光的货反将他一军。"
         },
         {
           "choice_id": "V01_S01_C1_OPT3",
           "text": "不急不恼，拿贝克街那位小姐只认我这张脸来压他一头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1180,7 +1201,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C1_C1"
+          "next_node_id": "V01_S01_C1_C1",
+          "source_text": "不急不恼，拿贝克街那位小姐只认我这张脸来压他一头。"
         }
       ]
     },
@@ -1604,10 +1626,12 @@
       "node_id": "V01_S01_C2",
       "type": "choice",
       "prompt": "第三支药管还敞着口，趁老头子在前头骂街，这管货打算怎么处理：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S01_C2_OPT1",
           "text": "倒掉甘草灰，掺点自己备的苦奎宁粉，盖住味儿顺便吊着她。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1616,11 +1640,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_A1"
+          "next_node_id": "V01_S01_C2_A1",
+          "source_text": "倒掉甘草灰，掺点自己备的苦奎宁粉，盖住味儿顺便吊着她。"
         },
         {
           "choice_id": "V01_S01_C2_OPT2",
           "text": "清掉甘草灰，从老头暗格里偷补一点真货，先让贝克街尝到甜头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1629,11 +1655,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_B1"
+          "next_node_id": "V01_S01_C2_B1",
+          "source_text": "清掉甘草灰，从老头暗格里偷补一点真货，先让贝克街尝到甜头。"
         },
         {
           "choice_id": "V01_S01_C2_OPT3",
           "text": "照他说的原样封蜡，顺手从暗格里刮走半管真货留进自己口袋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1647,7 +1675,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S01_C2_C1"
+          "next_node_id": "V01_S01_C2_C1",
+          "source_text": "照他说的原样封蜡，顺手从暗格里刮走半管真货留进自己口袋。"
         }
       ]
     },

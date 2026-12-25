@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": "BGM_moriarty_salon_abacus",
-    "hat_state_log": "梅格以西区「阿什沃斯小姐」假面赴约，入室后摘下黑丝绒面纱女帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，离席出门前复戴黑丝绒面纱女帽压严红发；朱迪丝与伊芙琳·万斯在室内均未戴帽（礼帽搁乌木帽架）。"
+    "hat_state_log": "梅格以西区「阿什沃斯小姐」假面赴约，入室后摘下黑丝绒面纱女帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，离席出门前复戴黑丝绒面纱女帽压严红发；朱迪丝与伊芙琳·万斯在室内均未戴帽（礼帽搁乌木帽架）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -667,10 +668,12 @@
     {
       "node_id": "V02_S17_C1",
       "prompt": "朱迪丝指尖搭着黑檀算盘珠子没动，万斯翻开铁胆墨水账本盯着我。面对那处被点破的日期落差，我该怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S17_C1_OPT1",
           "text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -679,11 +682,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_A1"
+          "next_node_id": "V02_S17_C1_A1",
+          "source_text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。"
         },
         {
           "choice_id": "V02_S17_C1_OPT2",
           "text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -692,11 +697,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_B1"
+          "next_node_id": "V02_S17_C1_B1",
+          "source_text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。"
         },
         {
           "choice_id": "V02_S17_C1_OPT3",
           "text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -705,17 +712,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_C1"
+          "next_node_id": "V02_S17_C1_C1",
+          "source_text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。"
         }
       ]
     },
     {
       "node_id": "V02_S17_C2",
       "prompt": "朱迪丝松了口，准我开一个进入深水区的价码。万斯的眼睛还盯着我的黑羊皮手套，我该讨要哪样回报：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S17_C2_OPT1",
           "text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -724,11 +734,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_A1"
+          "next_node_id": "V02_S17_C2_A1",
+          "source_text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。"
         },
         {
           "choice_id": "V02_S17_C2_OPT2",
           "text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -737,11 +749,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_B1"
+          "next_node_id": "V02_S17_C2_B1",
+          "source_text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。"
         },
         {
           "choice_id": "V02_S17_C2_OPT3",
           "text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -750,7 +764,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_C1"
+          "next_node_id": "V02_S17_C2_C1",
+          "source_text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。"
         }
       ]
     }
@@ -940,10 +955,12 @@
       "node_id": "V02_S17_C1",
       "type": "choice",
       "prompt": "朱迪丝指尖搭着黑檀算盘珠子没动，万斯翻开铁胆墨水账本盯着我。面对那处被点破的日期落差，我该怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S17_C1_OPT1",
           "text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -952,11 +969,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_A1"
+          "next_node_id": "V02_S17_C1_A1",
+          "source_text": "把锅推给南岸码头文书圣诞前酒醉误期，咬定自己只是照着烂摊子补写日期。"
         },
         {
           "choice_id": "V02_S17_C1_OPT2",
           "text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -965,11 +984,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_B1"
+          "next_node_id": "V02_S17_C1_B1",
+          "source_text": "爽快认下是自己故意多留的安全余量，免得白厅顺着圣诞前夜查到活档。"
         },
         {
           "choice_id": "V02_S17_C1_OPT3",
           "text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -978,7 +999,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C1_C1"
+          "next_node_id": "V02_S17_C1_C1",
+          "source_text": "反手请万斯复核苏格兰场交接簿，笑称自己只管调包邮袋，漏字得查沙龙外围。"
         }
       ]
     },
@@ -1181,10 +1203,12 @@
       "node_id": "V02_S17_C2",
       "type": "choice",
       "prompt": "朱迪丝松了口，准我开一个进入深水区的价码。万斯的眼睛还盯着我的黑羊皮手套，我该讨要哪样回报：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S17_C2_OPT1",
           "text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1193,11 +1217,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_A1"
+          "next_node_id": "V02_S17_C2_A1",
+          "source_text": "讨要南岸核心货仓的夜间通行牌，方便自己直接进出驳船账房。"
         },
         {
           "choice_id": "V02_S17_C2_OPT2",
           "text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1206,11 +1232,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_B1"
+          "next_node_id": "V02_S17_C2_B1",
+          "source_text": "讨要一笔不记名的金镑津贴，先把手头的退路和线人打点宽裕。"
         },
         {
           "choice_id": "V02_S17_C2_OPT3",
           "text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1219,7 +1247,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S17_C2_C1"
+          "next_node_id": "V02_S17_C2_C1",
+          "source_text": "讨要苏格兰场内部暗桩的核对短名单，好提前避开警署里的熟面孔。"
         }
       ]
     },

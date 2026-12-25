@@ -20,7 +20,8 @@
       "char_joan"
     ],
     "bgm_id": "BGM_clinic_carbolic_winter",
-    "hat_state_log": "梅格入室后摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤（递药瓶与按压纱布时绝不摘手套，用防石炭酸刺激作合理挡箭牌），出门前复戴深灰旧羊毛圆帽压严红发；琼在室内未戴帽，军医旧羊毛开衫袖口卷起。"
+    "hat_state_log": "梅格入室后摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤（递药瓶与按压纱布时绝不摘手套，用防石炭酸刺激作合理挡箭牌），出门前复戴深灰旧羊毛圆帽压严红发；琼在室内未戴帽，军医旧羊毛开衫袖口卷起。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -638,10 +639,12 @@
     {
       "node_id": "V02_S15_C1",
       "prompt": "琼背身在药柜前翻找药瓶，还没瞥见托盘边滑出来的 157 号黑蜡封残片。我该怎么处置它：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S15_C1_OPT1",
           "text": "趁她没回头，隔着黑羊皮手套把残片顺进大衣内袋藏好。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -650,11 +653,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_A1"
+          "next_node_id": "V02_S15_C1_A1",
+          "source_text": "趁她没回头，隔着黑羊皮手套把残片顺进大衣内袋藏好。"
         },
         {
           "choice_id": "V02_S15_C1_OPT2",
           "text": "直接捏起残片举到灯光下，等琼转身时亮给她瞧瞧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -663,11 +668,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_B1"
+          "next_node_id": "V02_S15_C1_B1",
+          "source_text": "直接捏起残片举到灯光下，等琼转身时亮给她瞧瞧。"
         },
         {
           "choice_id": "V02_S15_C1_OPT3",
           "text": "顺手拨进搪瓷托盘底层的干纱布下盖住，假装专心按着病人衣领。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -676,17 +683,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_C1"
+          "next_node_id": "V02_S15_C1_C1",
+          "source_text": "顺手拨进搪瓷托盘底层的干纱布下盖住，假装专心按着病人衣领。"
         }
       ]
     },
     {
       "node_id": "V02_S15_C2",
       "prompt": "琼握着钢笔停在未署名的急诊附页前，语气罕见地露出一丝动摇。我该怎么引导她写这份记录：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S15_C2_OPT1",
           "text": "软声替她算现实账，劝她把“氯仿”抹掉，只写冬夜着凉和酗酒晕厥。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -695,11 +705,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_A1"
+          "next_node_id": "V02_S15_C2_A1",
+          "source_text": "软声替她算现实账，劝她把“氯仿”抹掉，只写冬夜着凉和酗酒晕厥。"
         },
         {
           "choice_id": "V02_S15_C2_OPT2",
           "text": "故意激她一句，催她照实写清氯仿来源与栈桥隐患，看她敢不敢硬碰。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -708,11 +720,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_B1"
+          "next_node_id": "V02_S15_C2_B1",
+          "source_text": "故意激她一句，催她照实写清氯仿来源与栈桥隐患，看她敢不敢硬碰。"
         },
         {
           "choice_id": "V02_S15_C2_OPT3",
           "text": "轻敲她桌角的《斯特兰德杂志》校样，提醒她顾全连载名声与暗页留底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -721,7 +735,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_C1"
+          "next_node_id": "V02_S15_C2_C1",
+          "source_text": "轻敲她桌角的《斯特兰德杂志》校样，提醒她顾全连载名声与暗页留底。"
         }
       ]
     }
@@ -846,10 +861,12 @@
       "node_id": "V02_S15_C1",
       "type": "choice",
       "prompt": "琼背身在药柜前翻找药瓶，还没瞥见托盘边滑出来的 157 号黑蜡封残片。我该怎么处置它：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S15_C1_OPT1",
           "text": "趁她没回头，隔着黑羊皮手套把残片顺进大衣内袋藏好。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -858,11 +875,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_A1"
+          "next_node_id": "V02_S15_C1_A1",
+          "source_text": "趁她没回头，隔着黑羊皮手套把残片顺进大衣内袋藏好。"
         },
         {
           "choice_id": "V02_S15_C1_OPT2",
           "text": "直接捏起残片举到灯光下，等琼转身时亮给她瞧瞧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -871,11 +890,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_B1"
+          "next_node_id": "V02_S15_C1_B1",
+          "source_text": "直接捏起残片举到灯光下，等琼转身时亮给她瞧瞧。"
         },
         {
           "choice_id": "V02_S15_C1_OPT3",
           "text": "顺手拨进搪瓷托盘底层的干纱布下盖住，假装专心按着病人衣领。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -884,7 +905,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C1_C1"
+          "next_node_id": "V02_S15_C1_C1",
+          "source_text": "顺手拨进搪瓷托盘底层的干纱布下盖住，假装专心按着病人衣领。"
         }
       ]
     },
@@ -1113,10 +1135,12 @@
       "node_id": "V02_S15_C2",
       "type": "choice",
       "prompt": "琼握着钢笔停在未署名的急诊附页前，语气罕见地露出一丝动摇。我该怎么引导她写这份记录：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S15_C2_OPT1",
           "text": "软声替她算现实账，劝她把“氯仿”抹掉，只写冬夜着凉和酗酒晕厥。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1125,11 +1149,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_A1"
+          "next_node_id": "V02_S15_C2_A1",
+          "source_text": "软声替她算现实账，劝她把“氯仿”抹掉，只写冬夜着凉和酗酒晕厥。"
         },
         {
           "choice_id": "V02_S15_C2_OPT2",
           "text": "故意激她一句，催她照实写清氯仿来源与栈桥隐患，看她敢不敢硬碰。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1138,11 +1164,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_B1"
+          "next_node_id": "V02_S15_C2_B1",
+          "source_text": "故意激她一句，催她照实写清氯仿来源与栈桥隐患，看她敢不敢硬碰。"
         },
         {
           "choice_id": "V02_S15_C2_OPT3",
           "text": "轻敲她桌角的《斯特兰德杂志》校样，提醒她顾全连载名声与暗页留底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1151,7 +1179,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S15_C2_C1"
+          "next_node_id": "V02_S15_C2_C1",
+          "source_text": "轻敲她桌角的《斯特兰德杂志》校样，提醒她顾全连载名声与暗页留底。"
         }
       ]
     },

@@ -20,7 +20,8 @@
       "char_mycroft"
     ],
     "bgm_id": "BGM_diogenes_cold_tea",
-    "hat_state_log": "梅格入室前摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；迈克罗夫特礼帽搁门边铜架。"
+    "hat_state_log": "梅格入室前摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；迈克罗夫特礼帽搁门边铜架。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -666,10 +667,12 @@
     {
       "node_id": "V02_S19_C1",
       "prompt": "迈克罗夫特点破了“极光号”单据异常与东区汇款。怎么回这句话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S19_C1_OPT1",
           "text": "把锅往白厅关税署小文书身上甩，称圣诞节前账房慌乱抄串了行。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -678,11 +681,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_A1"
+          "next_node_id": "V02_S19_C1_A1",
+          "source_text": "把锅往白厅关税署小文书身上甩，称圣诞节前账房慌乱抄串了行。"
         },
         {
           "choice_id": "V02_S19_C1_OPT2",
           "text": "半遮半掩递个方向，暗示真漏风的是泰晤士南岸夜里停靠的驳船。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -691,11 +696,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_B1"
+          "next_node_id": "V02_S19_C1_B1",
+          "source_text": "半遮半掩递个方向，暗示真漏风的是泰晤士南岸夜里停靠的驳船。"
         },
         {
           "choice_id": "V02_S19_C1_OPT3",
           "text": "死咬药房学徒身份装糊涂，把跨海汇款推给老哈罗德买香料的老账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -704,17 +711,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_C1"
+          "next_node_id": "V02_S19_C1_C1",
+          "source_text": "死咬药房学徒身份装糊涂，把跨海汇款推给老哈罗德买香料的老账。"
         }
       ]
     },
     {
       "node_id": "V02_S19_C2",
       "prompt": "迈克罗夫特把无抬头便笺推到我面前，开出白厅耳目的双向交易。我打算怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S19_C2_OPT1",
           "text": "痛快接下白厅耳目差事，收好便笺暗戳，先把暗账经费与护身伞攥到手。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -723,11 +733,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_A1"
+          "next_node_id": "V02_S19_C2_A1",
+          "source_text": "痛快接下白厅耳目差事，收好便笺暗戳，先把暗账经费与护身伞攥到手。"
         },
         {
           "choice_id": "V02_S19_C2_OPT2",
           "text": "借机抬价，要求白厅先压下克勒肯维尔旧案风声并撤掉白教堂外围盯梢。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -736,11 +748,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_B1"
+          "next_node_id": "V02_S19_C2_B1",
+          "source_text": "借机抬价，要求白厅先压下克勒肯维尔旧案风声并撤掉白教堂外围盯梢。"
         },
         {
           "choice_id": "V02_S19_C2_OPT3",
           "text": "不接死约也不硬拒，留半句活话，说要先摸清南岸驳船新船期再回信。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -749,7 +763,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_C1"
+          "next_node_id": "V02_S19_C2_C1",
+          "source_text": "不接死约也不硬拒，留半句活话，说要先摸清南岸驳船新船期再回信。"
         }
       ]
     }
@@ -887,10 +902,12 @@
       "node_id": "V02_S19_C1",
       "type": "choice",
       "prompt": "迈克罗夫特点破了“极光号”单据异常与东区汇款。怎么回这句话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S19_C1_OPT1",
           "text": "把锅往白厅关税署小文书身上甩，称圣诞节前账房慌乱抄串了行。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -899,11 +916,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_A1"
+          "next_node_id": "V02_S19_C1_A1",
+          "source_text": "把锅往白厅关税署小文书身上甩，称圣诞节前账房慌乱抄串了行。"
         },
         {
           "choice_id": "V02_S19_C1_OPT2",
           "text": "半遮半掩递个方向，暗示真漏风的是泰晤士南岸夜里停靠的驳船。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -912,11 +931,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_B1"
+          "next_node_id": "V02_S19_C1_B1",
+          "source_text": "半遮半掩递个方向，暗示真漏风的是泰晤士南岸夜里停靠的驳船。"
         },
         {
           "choice_id": "V02_S19_C1_OPT3",
           "text": "死咬药房学徒身份装糊涂，把跨海汇款推给老哈罗德买香料的老账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -925,7 +946,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C1_C1"
+          "next_node_id": "V02_S19_C1_C1",
+          "source_text": "死咬药房学徒身份装糊涂，把跨海汇款推给老哈罗德买香料的老账。"
         }
       ]
     },
@@ -1141,10 +1163,12 @@
       "node_id": "V02_S19_C2",
       "type": "choice",
       "prompt": "迈克罗夫特把无抬头便笺推到我面前，开出白厅耳目的双向交易。我打算怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S19_C2_OPT1",
           "text": "痛快接下白厅耳目差事，收好便笺暗戳，先把暗账经费与护身伞攥到手。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1153,11 +1177,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_A1"
+          "next_node_id": "V02_S19_C2_A1",
+          "source_text": "痛快接下白厅耳目差事，收好便笺暗戳，先把暗账经费与护身伞攥到手。"
         },
         {
           "choice_id": "V02_S19_C2_OPT2",
           "text": "借机抬价，要求白厅先压下克勒肯维尔旧案风声并撤掉白教堂外围盯梢。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1166,11 +1192,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_B1"
+          "next_node_id": "V02_S19_C2_B1",
+          "source_text": "借机抬价，要求白厅先压下克勒肯维尔旧案风声并撤掉白教堂外围盯梢。"
         },
         {
           "choice_id": "V02_S19_C2_OPT3",
           "text": "不接死约也不硬拒，留半句活话，说要先摸清南岸驳船新船期再回信。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1179,7 +1207,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S19_C2_C1"
+          "next_node_id": "V02_S19_C2_C1",
+          "source_text": "不接死约也不硬拒，留半句活话，说要先摸清南岸驳船新船期再回信。"
         }
       ]
     },

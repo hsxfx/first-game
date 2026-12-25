@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进门在侧厅暖意前摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发，离开前重新戴帽压发，全程右腕黑羊皮长手套遮酸蚀旧疤；克拉拉全程佩戴蕾丝束带闺秀软帽；雷斯垂德在府邸室内未戴圆顶礼帽，起身时摩挲马甲第二颗铜扣并挟黑皮记事本。"
+    "hat_state_log": "梅格进门在侧厅暖意前摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发，离开前重新戴帽压发，全程右腕黑羊皮长手套遮酸蚀旧疤；克拉拉全程佩戴蕾丝束带闺秀软帽；雷斯垂德在府邸室内未戴圆顶礼帽，起身时摩挲马甲第二颗铜扣并挟黑皮记事本。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -685,10 +686,12 @@
     {
       "node_id": "V01_S16_C1",
       "prompt": "克拉拉眼里盛满委屈，客厅里的鼾声又匀又沉。趁这短暂独处，怎么撬开她的口风，问出挂钟后的黄铜备用钥匙与苏格兰场档案室换班规律：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S16_C1_OPT1",
           "text": "放软声音替她理好浅蓝缎带，顺势哄问挂钟后的备用钥匙与档案室换班钟点。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -697,11 +700,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_A1"
+          "next_node_id": "V01_S16_C1_A1",
+          "source_text": "放软声音替她理好浅蓝缎带，顺势哄问挂钟后的备用钥匙与档案室换班钟点。"
         },
         {
           "choice_id": "V01_S16_C1_OPT2",
           "text": "轻点格雷厄姆勋爵的算盘，吓她再不留张保命底牌就真要被送去做摆件。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -710,11 +715,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_B1"
+          "next_node_id": "V01_S16_C1_B1",
+          "source_text": "轻点格雷厄姆勋爵的算盘，吓她再不留张保命底牌就真要被送去做摆件。"
         },
         {
           "choice_id": "V01_S16_C1_OPT3",
           "text": "搬出格雷格森盯着死警案的风声，试探码头抄本和克勒肯维尔巡逻班表的去处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -723,17 +730,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_C1"
+          "next_node_id": "V01_S16_C1_C1",
+          "source_text": "搬出格雷格森盯着死警案的风声，试探码头抄本和克勒肯维尔巡逻班表的去处。"
         }
       ]
     },
     {
       "node_id": "V01_S16_C2",
       "prompt": "雷斯垂德就站在三步之外，目光扫过挂钟与我手里的药膏盒。怎么递个台阶，看克拉拉敢不敢替我打掩护：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S16_C2_OPT1",
           "text": "朝挂钟抬了抬眼皮，递出“挂钟报时走慢了”的话头，把舞台让给克拉拉。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -742,11 +752,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_A1"
+          "next_node_id": "V01_S16_C2_A1",
+          "source_text": "朝挂钟抬了抬眼皮，递出“挂钟报时走慢了”的话头，把舞台让给克拉拉。"
         },
         {
           "choice_id": "V01_S16_C2_OPT2",
           "text": "举起浅蓝缎带迎着长窗光亮，笑称在替克拉拉挑礼服配色，引开他的视线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -755,11 +767,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_B1"
+          "next_node_id": "V01_S16_C2_B1",
+          "source_text": "举起浅蓝缎带迎着长窗光亮，笑称在替克拉拉挑礼服配色，引开他的视线。"
         },
         {
           "choice_id": "V01_S16_C2_OPT3",
           "text": "轻声问候午睡可安好，顺口提起该端两块方糖的热红茶，催他挪步回客厅。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -768,7 +782,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_C1"
+          "next_node_id": "V01_S16_C2_C1",
+          "source_text": "轻声问候午睡可安好，顺口提起该端两块方糖的热红茶，催他挪步回客厅。"
         }
       ]
     }
@@ -893,10 +908,12 @@
       "node_id": "V01_S16_C1",
       "type": "choice",
       "prompt": "克拉拉眼里盛满委屈，客厅里的鼾声又匀又沉。趁这短暂独处，怎么撬开她的口风，问出挂钟后的黄铜备用钥匙与苏格兰场档案室换班规律：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S16_C1_OPT1",
           "text": "放软声音替她理好浅蓝缎带，顺势哄问挂钟后的备用钥匙与档案室换班钟点。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -905,11 +922,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_A1"
+          "next_node_id": "V01_S16_C1_A1",
+          "source_text": "放软声音替她理好浅蓝缎带，顺势哄问挂钟后的备用钥匙与档案室换班钟点。"
         },
         {
           "choice_id": "V01_S16_C1_OPT2",
           "text": "轻点格雷厄姆勋爵的算盘，吓她再不留张保命底牌就真要被送去做摆件。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -918,11 +937,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_B1"
+          "next_node_id": "V01_S16_C1_B1",
+          "source_text": "轻点格雷厄姆勋爵的算盘，吓她再不留张保命底牌就真要被送去做摆件。"
         },
         {
           "choice_id": "V01_S16_C1_OPT3",
           "text": "搬出格雷格森盯着死警案的风声，试探码头抄本和克勒肯维尔巡逻班表的去处。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -931,7 +952,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C1_C1"
+          "next_node_id": "V01_S16_C1_C1",
+          "source_text": "搬出格雷格森盯着死警案的风声，试探码头抄本和克勒肯维尔巡逻班表的去处。"
         }
       ]
     },
@@ -1171,10 +1193,12 @@
       "node_id": "V01_S16_C2",
       "type": "choice",
       "prompt": "雷斯垂德就站在三步之外，目光扫过挂钟与我手里的药膏盒。怎么递个台阶，看克拉拉敢不敢替我打掩护：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S16_C2_OPT1",
           "text": "朝挂钟抬了抬眼皮，递出“挂钟报时走慢了”的话头，把舞台让给克拉拉。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1183,11 +1207,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_A1"
+          "next_node_id": "V01_S16_C2_A1",
+          "source_text": "朝挂钟抬了抬眼皮，递出“挂钟报时走慢了”的话头，把舞台让给克拉拉。"
         },
         {
           "choice_id": "V01_S16_C2_OPT2",
           "text": "举起浅蓝缎带迎着长窗光亮，笑称在替克拉拉挑礼服配色，引开他的视线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1196,11 +1222,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_B1"
+          "next_node_id": "V01_S16_C2_B1",
+          "source_text": "举起浅蓝缎带迎着长窗光亮，笑称在替克拉拉挑礼服配色，引开他的视线。"
         },
         {
           "choice_id": "V01_S16_C2_OPT3",
           "text": "轻声问候午睡可安好，顺口提起该端两块方糖的热红茶，催他挪步回客厅。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1209,7 +1237,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S16_C2_C1"
+          "next_node_id": "V01_S16_C2_C1",
+          "source_text": "轻声问候午睡可安好，顺口提起该端两块方糖的热红茶，催他挪步回客厅。"
         }
       ]
     },

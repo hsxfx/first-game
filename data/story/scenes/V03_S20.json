@@ -1,0 +1,1482 @@
+{
+  "scene_id": "V03_S20",
+  "title": "雾锁锡矿",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": null,
+  "entry_node_id": "N01",
+  "next_scene_id": null,
+  "ending_anchor": null,
+  "location_id": "LOC_DARTMOOR_TIN_MINE",
+  "meta": {
+    "time": "1882-02-25 23:40",
+    "location": "德文郡·格林彭泥沼废弃锡矿井口",
+    "location_id": "LOC_DARTMOOR_TIN_MINE",
+    "bg_asset_id": "BG_DARTMOOR_TIN_MINE_FOG_V1",
+    "cast": [
+      "char_mc",
+      "char_charlotte",
+      "char_moran"
+    ],
+    "bgm_id": "BGM_MOOR_AMBUSH_CLIMAX",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "id": "TT_V03_S20_01",
+      "term": "白磷膏诱饵",
+      "category": "物证",
+      "description": "涂抹在破布与铁桶盖上的粗制白磷油脂，潮湿夜雾中散发幽绿冷光与腥臭烟气，用来制造猎犬或提灯的假目标，牵制对手视线与站位。",
+      "unlock_node_id": "N05"
+    },
+    {
+      "id": "TT_V03_S20_02",
+      "term": "风偏气枪",
+      "category": "器物",
+      "description": "经精密改造的高压气动长枪，靠新换皮碗维持高压气密，击发时只发闷钝金属轻咔而不见火光，在浓雾远距伏击中极难凭枪焰定位。",
+      "unlock_node_id": "N09"
+    },
+    {
+      "id": "TT_V03_S20_03",
+      "term": "暗记铜扣",
+      "category": "线索",
+      "description": "印度旧式军服黄铜大衣扣，背面留枪油残迹与苦雪茄味，边缘有新挫细毛刺，正面斜刻数字「167」与折角星号，将达特穆尔伏击直接牵回伦敦幕后网络。",
+      "unlock_node_id": "N41"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "N01",
+      "type": "narration",
+      "text": "一八八二年二月二十五日夜，格林彭泥沼的雾压到矿口石梁上，伸手看不清五步外的碎石。夏洛蒂压低了猎鹿帽檐，前面废弃锡矿井口黑漆漆地敞着，地窖里扫出的那点磷渣正顺着泥浆味往里引路。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "",
+      "box_type": "narration",
+      "next_node_id": "N02"
+    },
+    {
+      "node_id": "N02",
+      "type": "action",
+      "text": "我把深檐礼帽往下按低，帽檐扣紧湿冷的眉骨，连一缕红发都没往外露。右腕黑羊皮手套里的酸蚀疤被潮气闷得发痒，我五指攥住冰凉的矿车锈铁轨，不敢松劲。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N03"
+    },
+    {
+      "node_id": "N03",
+      "type": "dialogue",
+      "text": "停下，梅格。井栏东侧石缝里有幽绿反光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N04"
+    },
+    {
+      "node_id": "N04",
+      "type": "dialogue",
+      "text": "瞧见了。斯台普顿放出来吊人胃口的那坨磷粉猎犬诱饵，搁在铁桶盖上冒烟呢。闻着一股臭鱼烂虾的味儿，大侦探，你可别凑上去闻。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N05"
+    },
+    {
+      "node_id": "N05",
+      "type": "dialogue",
+      "text": "少贫嘴。这不是活犬，是涂了白磷膏的破布团。风从西北矿渣坡刮下来，他故意把这东西摆在井口迎风面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N06"
+    },
+    {
+      "node_id": "N06",
+      "type": "thought",
+      "text": "迎风面摆磷光，背风坡蹲枪手。上回在泥沼暗洼里，我偏开莫兰那支双管猎枪，又把退出来的空弹壳塞进泥里藏了证据，那老军官记仇着呢。今晚这雾厚得能拧出水，他准在坡顶听声辨位。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "N07"
+    },
+    {
+      "node_id": "N07",
+      "type": "action",
+      "text": "西北方向半山腰忽然响起一声闷钝的金属轻咔，紧接着一发铅弹擦过井口木架，削飞半掌宽的腐朽松木屑。雾里没见火光，只有铅弹钻进花岗岩缝里的尖啸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N08"
+    },
+    {
+      "node_id": "N08",
+      "type": "dialogue",
+      "text": "趴低！大侦探，你大衣摆快飘成靶子了！",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N09"
+    },
+    {
+      "node_id": "N09",
+      "type": "dialogue",
+      "text": "气枪。皮碗压得很足，射程超过三百码。铅弹擦着我耳廓边飞过去的，落点偏东两步——他在找我的身高。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N10"
+    },
+    {
+      "node_id": "N10",
+      "type": "dialogue",
+      "text": "哎哟，您还真忙着给人量准头啊。快缩到矿车槽后头来，那木板厚，挡得住铅丸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N11"
+    },
+    {
+      "node_id": "N11",
+      "type": "dialogue",
+      "text": "放手。里头飘出来的煤油味比井口浓得多，照下午那张旧矿图看，斯台普顿多半把账册藏在竖井旁边的干坑道里了。我得趁雾浓钻进去。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N12"
+    },
+    {
+      "node_id": "N12",
+      "type": "dialogue",
+      "text": "夏洛蒂！那井口横梁烂了一半，你这时候往里冲，莫兰连风向都不用算，对着黑窟窿口盲打都能把你腿打断。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N13"
+    },
+    {
+      "node_id": "N13",
+      "type": "dialogue",
+      "text": "他看不见我进了洞。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N14"
+    },
+    {
+      "node_id": "N14",
+      "type": "dialogue",
+      "text": "他是看不见，可你皮鞋踩在锡渣堆上咯吱响呢！坡上那位老炮手在荒野里熬惯了夜，耳朵比猎犬还灵。再往前挪一步，我就真拽你后领子了啊。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N15"
+    },
+    {
+      "node_id": "N15",
+      "type": "action",
+      "text": "隔着黑羊皮手套，我死拽住她湿透的大衣肘部，把人硬扯回花岗岩矮墙背后。坡顶又落下一颗空响，铅弹叮地击中东边那只铁桶，幽绿的磷粉溅了一地，在黑泥上烧出刺鼻白烟。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N16"
+    },
+    {
+      "node_id": "N16",
+      "type": "dialogue",
+      "text": "打偏了？不对，他在封我进矿道的右路。梅格，别拽我袖子，想办法搅乱他的瞄准线。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "C01"
+    },
+    {
+      "node_id": "N18A",
+      "type": "action",
+      "text": "我捡起半截烂木条，挑着西边那团沾满白磷膏的破布，顺着西北风口甩进泥沟。绿光滚出去七八步远，在草墩上晃了两下，活像有人提着低灯贴地爬。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N19A"
+    },
+    {
+      "node_id": "N19A",
+      "type": "dialogue",
+      "text": "数三下，大侦探，看那位老上校上不上钩。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N20A"
+    },
+    {
+      "node_id": "N20A",
+      "type": "dialogue",
+      "text": "风把磷烟吹歪了。够用，他的枪口得跟着偏十五度。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N21"
+    },
+    {
+      "node_id": "N18B",
+      "type": "action",
+      "text": "我伏低身子，用黑手套兜起一大把干锡渣和卵石，贴着石墙根滑进南侧排水暗沟。碎石哗啦啦滚过空心陶管，在浓雾里被放大成重靴踩滑的动静。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N19B"
+    },
+    {
+      "node_id": "N19B",
+      "type": "dialogue",
+      "text": "听着没，比你那双硬底鞋响多了。让他猜去吧，哪头才是咱俩。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N20B"
+    },
+    {
+      "node_id": "N20B",
+      "type": "dialogue",
+      "text": "回声落在空矿槽东壁。算你机灵，至少能骗出他一发压膛气。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N21"
+    },
+    {
+      "node_id": "N18C",
+      "type": "action",
+      "text": "我摸到地上一截断铁钩，顺手朝北边矿车滑轮狠狠甩过去。铁钩磕上生锈铸铁轮缘，啪地擦出一串短促橙红火星，转眼被雾水吃干净。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N19C"
+    },
+    {
+      "node_id": "N19C",
+      "type": "dialogue",
+      "text": "黑漆漆的雾里露这点火星子，够他琢磨半天是不是有人擦洋火看路了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N20C"
+    },
+    {
+      "node_id": "N20C",
+      "type": "dialogue",
+      "text": "滑轮震动声传得太远，他肯定会先补一枪封位。屏住呼吸。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N21"
+    },
+    {
+      "node_id": "N21",
+      "type": "narration",
+      "text": "不到两息，高坡上再次炸开闷响，铅弹狠狠凿进我们引开的空位，溅起一蓬湿泥。莫兰的枪声比刚才偏了足足半丈，却停顿得异常久。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "",
+      "box_type": "narration",
+      "next_node_id": "N22"
+    },
+    {
+      "node_id": "N22",
+      "type": "dialogue",
+      "text": "省省吧，小丫头。那点下三滥的虚招骗得了新兵，骗不过蹲过夜哨的。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N22B"
+    },
+    {
+      "node_id": "N22B",
+      "type": "dialogue",
+      "text": "嘿，没骗过您，刚才那发铅弹怎么打到泥沟里去了？坡上风大，您眼神怕是被雾水糊住了吧。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N22C"
+    },
+    {
+      "node_id": "N22C",
+      "type": "dialogue",
+      "text": "嘴皮子倒利索。风偏了半格，打偏算我失手。下回我直接对着你喘气声压扳机。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N23"
+    },
+    {
+      "node_id": "N23",
+      "type": "thought",
+      "text": "这嗓音哑得像砂纸蹭生铁，从高坡左翼斜着滚下来。他换位置了，距离比刚才近了少说五十步，正借着雾气一点点往下压。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "N24"
+    },
+    {
+      "node_id": "N24",
+      "type": "dialogue",
+      "text": "塞巴斯蒂安·莫兰。你在巴格特俱乐部输牌也没这么沉不住气。三百码内不留退路，今晚你接了死差事？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N25"
+    },
+    {
+      "node_id": "N25",
+      "type": "dialogue",
+      "text": "福尔摩斯小姐，少替伦敦那帮体面人操心。牌桌上的输赢归我，荒原上的账归雇主。我今晚找的不是你，是躲在你大衣后面的那个红毛。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N26"
+    },
+    {
+      "node_id": "N26",
+      "type": "dialogue",
+      "text": "哟，莫兰上校还惦记着我呢？深更半夜蹲在泥坑上吹冷风，小心把两条老腿冻硬了。我戴着帽子呢，您眼力再好，隔着五步雾也瞧不见我头发什么色儿呀。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N27"
+    },
+    {
+      "node_id": "N27",
+      "type": "dialogue",
+      "text": "上周夜里在泥沼洼地，偏开我猎枪管、顺手把空弹壳藏进湿泥里的那双手，戴的也是黑羊皮手套。丫头，别装傻了。伦敦东区跑药房的丫头，哪有你这身不怕挨枪子的滑头劲儿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N28"
+    },
+    {
+      "node_id": "N28",
+      "type": "dialogue",
+      "text": "梅格？上周夜里你跟我说那颗弹壳是被雾水冲进泥沟的。你把它藏哪儿了？",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N29"
+    },
+    {
+      "node_id": "N29",
+      "type": "dialogue",
+      "text": "这不忙着保命么，大侦探，回头再跟你算细账。上校，您话这么多，是皮碗漏气了，还是斯台普顿没把工钱结清？挑拨离间的把戏，可比您那气枪响多了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N30"
+    },
+    {
+      "node_id": "N30",
+      "type": "dialogue",
+      "text": "斯台普顿那条疯狗管不着我。我只问一句，你既替她挡枪，又帮我瞒了那颗弹壳——红毛丫头，你到底站哪一边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N31"
+    },
+    {
+      "node_id": "N31",
+      "type": "dialogue",
+      "text": "别答他，梅格。他在套你的话，顺便拖时间换气筒。耳朵贴低点，听北面。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N32"
+    },
+    {
+      "node_id": "N32",
+      "type": "thought",
+      "text": "西北风停了半拍，泥沼远路隐隐传来马蹄踩过碎石板的闷响，杂着尖细的铜哨音。不是斯台普顿的人，是郡里的巡警闻着地窖磷火赶过来了。再拖三十息，坡顶那位就得撤。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "C02"
+    },
+    {
+      "node_id": "N33A",
+      "type": "dialogue",
+      "text": "我站我自己这边呀，上校。东区讨饭吃的，谁给得起活路就跟谁做买卖。您那弹壳我顺手揣了，是不想警局提前闻见味道，省得断了我的财路。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N34A"
+    },
+    {
+      "node_id": "N34A",
+      "type": "dialogue",
+      "text": "哼，挺老实的算盘。可惜你选的这艘破船，漏水比你想的快。等回伦敦，教授会替你重新估价。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N35"
+    },
+    {
+      "node_id": "N33B",
+      "type": "dialogue",
+      "text": "上校别往心里去呀，上周夜里是您枪口抖得厉害，我好心替您抬了一把。至于弹壳嘛，留着当个念想，免得您回伦敦吹牛说百发百中，连个跑腿的都打不着。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N34B"
+    },
+    {
+      "node_id": "N34B",
+      "type": "dialogue",
+      "text": "嘴够欠的。下回在伦敦碰见，我不用气枪，直接拿火药送你上路。到时候看你还能往哪儿躲。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N35"
+    },
+    {
+      "node_id": "N33C",
+      "type": "dialogue",
+      "text": "我还操心站哪边呢，您还是先担心回程票吧。格林彭电报站今晚八点就截了私线，伦敦那边压根没人等着给您收尾。马蹄声听见没，巡警可不认军官勋章。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N34C"
+    },
+    {
+      "node_id": "N34C",
+      "type": "dialogue",
+      "text": "吓唬谁呢，电报断了也有船。你倒挺会借别人的势。不过今晚这趟，确实没必要耗在这儿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N35"
+    },
+    {
+      "node_id": "N35",
+      "type": "narration",
+      "text": "一声急促的铜哨刺破湿雾，紧接着北面泥路上响起杂乱马蹄与呼喝，提灯的微弱黄晕在半里外摇晃。矿渣高坡上的呼吸声往后缩了半尺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "",
+      "box_type": "narration",
+      "next_node_id": "N36"
+    },
+    {
+      "node_id": "N36",
+      "type": "dialogue",
+      "text": "算你们走运。郡里那帮蠢货来得挺快。……接稳了，小丫头，教授托我给大侦探留的回礼。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue",
+      "next_node_id": "N37"
+    },
+    {
+      "node_id": "N37",
+      "type": "action",
+      "text": "一道细小的硬物划破浓雾，当啷磕在矿口湿漉漉的花岗岩石板上，滚了两圈停在我靴尖旁边。坡顶传来干草压断的轻响，等我抬眼望去，除了灰白雾墙再没半点人影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N38"
+    },
+    {
+      "node_id": "N38",
+      "type": "dialogue",
+      "text": "别追，马匹上不去北坡碎石滩。把地上那东西捡起来，戴好手套别蹭掉油印。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N39"
+    },
+    {
+      "node_id": "N39",
+      "type": "action",
+      "text": "我弯腰隔着黑羊皮手套拈起那枚硬物。是颗分量沉实的军用黄铜大衣扣，背面沾着没擦干的枪油，还隐约带着股苦雪茄味，正面被刻刀深深凿出一条歪斜的暗记。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N40"
+    },
+    {
+      "node_id": "N40",
+      "type": "dialogue",
+      "text": "还挺讲究，临走还掉粒扣子做记号。夏洛蒂，这玩意儿刻的是个数字？看着像东区当铺压铁匣用的暗码。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N41"
+    },
+    {
+      "node_id": "N41",
+      "type": "dialogue",
+      "text": "借着东边那点磷光凑近点看。……黄铜底座是印度旧式军服料子，边缘留着新挫的细毛刺，绝非达特穆尔乡下作坊的货色。底下一行斜刻着三个数字，一六七，外圈压着半个折角星号。一五七、一六三、一六七，又是紧挨着的素数编号。莫兰今晚根本懒得替斯台普顿卖命，他是专程过来把线头甩回伦敦的。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N42"
+    },
+    {
+      "node_id": "N42",
+      "type": "dialogue",
+      "text": "哎哟，合着咱们折腾半宿，光替人家收了张请柬？莫兰连巡警赶来的钟点都掐得死死的，我看这趟回伦敦，您可得把贝克街的门栓多插两道了。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N43"
+    },
+    {
+      "node_id": "N43",
+      "type": "dialogue",
+      "text": "不算白踩。没那颗铜扣，咱们还以为整件事止步于这片泥沼。巡警的灯快照过石桥了，别让他们在这儿拦住盘问。把磷粉沾过的地方踢平，上周弹壳的事，回火车上你慢慢交代。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N44"
+    },
+    {
+      "node_id": "N44",
+      "type": "dialogue",
+      "text": "行吧行吧，听大侦探的。走西边那条拉矿小道，贴着篱笆墙绕去车站，刚好赶上十二点半返伦敦的蒸汽夜车。要是晚了，明早可就只剩二等货厢蹲着咯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N44B"
+    },
+    {
+      "node_id": "N44B",
+      "type": "dialogue",
+      "text": "到了帕丁顿，天一亮我就去核对这颗铜扣的军需底档和一六七的汇兑底单。你回贝克街楼下等我，别半道上又偷偷溜去当铺。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N44C"
+    },
+    {
+      "node_id": "N44C",
+      "type": "dialogue",
+      "text": "瞧您说的，我这双黑手套都让泥浆腌透了，哪还有空逛当铺呀。真要溜，我也得先讨顿热乎早饭吃。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "N45"
+    },
+    {
+      "node_id": "N45",
+      "type": "action",
+      "text": "我把那枚暗记铜扣滑进大衣内兜，指尖顺手扶正湿透的深檐礼帽。身后矿口那摊磷光渐渐被黑雾吞平，马蹄与哨音在石桥那头越逼越近。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "action",
+      "next_node_id": "N46"
+    },
+    {
+      "node_id": "N46",
+      "type": "dialogue",
+      "text": "跟紧点，梅格。赶在白厅明早开库前，我得把一六七这个号查穿。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue",
+      "next_node_id": "N47"
+    },
+    {
+      "node_id": "N47",
+      "type": "dialogue",
+      "text": "知道啦，路滑着呢，您自己先留神脚下，可别摔进泥塘里害我背不动。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "source_type": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "C01",
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "C01_A",
+          "text": "挑起带泥的磷粉破布，顺风甩进西侧水沟引开枪口",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "decoy_phosphorus_tossed": true
+          },
+          "next_node_id": "N18A",
+          "source_text": "挑起带泥的磷粉破布，顺风甩进西侧水沟引开枪口"
+        },
+        {
+          "choice_id": "C01_B",
+          "text": "扫落一捧碎石进干排水沟，借回声把枪手骗向南坡",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "gravel_echo_feint": true
+          },
+          "next_node_id": "N18B",
+          "source_text": "扫落一捧碎石进干排水沟，借回声把枪手骗向南坡"
+        },
+        {
+          "choice_id": "C01_C",
+          "text": "拿铁钩刮擦矿车铁轨滑轮迸出火星，伪装成暗灯露头",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "rail_spark_feint": true
+          },
+          "next_node_id": "N18C",
+          "source_text": "拿铁钩刮擦矿车铁轨滑轮迸出火星，伪装成暗灯露头"
+        }
+      ],
+      "source_options_field": "choices"
+    },
+    {
+      "node_id": "C02",
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "C02_A",
+          "text": "打哈哈扮财迷，暗示自己谁也不帮、只认手里的筹码",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "played_mercenary_to_moran": true
+          },
+          "next_node_id": "N33A",
+          "source_text": "打哈哈扮财迷，暗示自己谁也不帮、只认手里的筹码"
+        },
+        {
+          "choice_id": "C02_B",
+          "text": "拿上周偏枪那桩旧账笑话他准头退步，激他露出退路",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "mocked_moran_miss": true
+          },
+          "next_node_id": "N33B",
+          "source_text": "拿上周偏枪那桩旧账笑话他准头退步，激他露出退路"
+        },
+        {
+          "choice_id": "C02_C",
+          "text": "虚晃一枪说伦敦电报局已断了线，催他赶紧算自己的命",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "bluffed_london_wire_to_moran": true
+          },
+          "next_node_id": "N33C",
+          "source_text": "虚晃一枪说伦敦电报局已断了线，催他赶紧算自己的命"
+        }
+      ],
+      "source_options_field": "choices"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "N01",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "N02",
+      "text": "一八八二年二月二十五日夜，格林彭泥沼的雾压到矿口石梁上，伸手看不清五步外的碎石。夏洛蒂压低了猎鹿帽檐，前面废弃锡矿井口黑漆漆地敞着，地窖里扫出的那点磷渣正顺着泥浆味往里引路。",
+      "speaker_label": null,
+      "speaker_id": "",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "N02",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N03",
+      "text": "我把深檐礼帽往下按低，帽檐扣紧湿冷的眉骨，连一缕红发都没往外露。右腕黑羊皮手套里的酸蚀疤被潮气闷得发痒，我五指攥住冰凉的矿车锈铁轨，不敢松劲。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N03",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N04",
+      "text": "停下，梅格。井栏东侧石缝里有幽绿反光。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N04",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N05",
+      "text": "瞧见了。斯台普顿放出来吊人胃口的那坨磷粉猎犬诱饵，搁在铁桶盖上冒烟呢。闻着一股臭鱼烂虾的味儿，大侦探，你可别凑上去闻。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N05",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N06",
+      "text": "少贫嘴。这不是活犬，是涂了白磷膏的破布团。风从西北矿渣坡刮下来，他故意把这东西摆在井口迎风面。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N06",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "N07",
+      "text": "迎风面摆磷光，背风坡蹲枪手。上回在泥沼暗洼里，我偏开莫兰那支双管猎枪，又把退出来的空弹壳塞进泥里藏了证据，那老军官记仇着呢。今晚这雾厚得能拧出水，他准在坡顶听声辨位。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "N07",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N08",
+      "text": "西北方向半山腰忽然响起一声闷钝的金属轻咔，紧接着一发铅弹擦过井口木架，削飞半掌宽的腐朽松木屑。雾里没见火光，只有铅弹钻进花岗岩缝里的尖啸。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N08",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N09",
+      "text": "趴低！大侦探，你大衣摆快飘成靶子了！",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N09",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N10",
+      "text": "气枪。皮碗压得很足，射程超过三百码。铅弹擦着我耳廓边飞过去的，落点偏东两步——他在找我的身高。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N10",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N11",
+      "text": "哎哟，您还真忙着给人量准头啊。快缩到矿车槽后头来，那木板厚，挡得住铅丸。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N11",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N12",
+      "text": "放手。里头飘出来的煤油味比井口浓得多，照下午那张旧矿图看，斯台普顿多半把账册藏在竖井旁边的干坑道里了。我得趁雾浓钻进去。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N12",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N13",
+      "text": "夏洛蒂！那井口横梁烂了一半，你这时候往里冲，莫兰连风向都不用算，对着黑窟窿口盲打都能把你腿打断。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N13",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N14",
+      "text": "他看不见我进了洞。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N14",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N15",
+      "text": "他是看不见，可你皮鞋踩在锡渣堆上咯吱响呢！坡上那位老炮手在荒野里熬惯了夜，耳朵比猎犬还灵。再往前挪一步，我就真拽你后领子了啊。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N15",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N16",
+      "text": "隔着黑羊皮手套，我死拽住她湿透的大衣肘部，把人硬扯回花岗岩矮墙背后。坡顶又落下一颗空响，铅弹叮地击中东边那只铁桶，幽绿的磷粉溅了一地，在黑泥上烧出刺鼻白烟。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N16",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "C01",
+      "text": "打偏了？不对，他在封我进矿道的右路。梅格，别拽我袖子，想办法搅乱他的瞄准线。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "C01",
+      "type": "choice",
+      "source_type": null,
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "C01_A",
+          "text": "挑起带泥的磷粉破布，顺风甩进西侧水沟引开枪口",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "decoy_phosphorus_tossed": true
+          },
+          "next_node_id": "N18A",
+          "source_text": "挑起带泥的磷粉破布，顺风甩进西侧水沟引开枪口"
+        },
+        {
+          "choice_id": "C01_B",
+          "text": "扫落一捧碎石进干排水沟，借回声把枪手骗向南坡",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "gravel_echo_feint": true
+          },
+          "next_node_id": "N18B",
+          "source_text": "扫落一捧碎石进干排水沟，借回声把枪手骗向南坡"
+        },
+        {
+          "choice_id": "C01_C",
+          "text": "拿铁钩刮擦矿车铁轨滑轮迸出火星，伪装成暗灯露头",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "rail_spark_feint": true
+          },
+          "next_node_id": "N18C",
+          "source_text": "拿铁钩刮擦矿车铁轨滑轮迸出火星，伪装成暗灯露头"
+        }
+      ]
+    },
+    {
+      "node_id": "N18A",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N19A",
+      "text": "我捡起半截烂木条，挑着西边那团沾满白磷膏的破布，顺着西北风口甩进泥沟。绿光滚出去七八步远，在草墩上晃了两下，活像有人提着低灯贴地爬。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N19A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N20A",
+      "text": "数三下，大侦探，看那位老上校上不上钩。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N20A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N21",
+      "text": "风把磷烟吹歪了。够用，他的枪口得跟着偏十五度。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N18B",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N19B",
+      "text": "我伏低身子，用黑手套兜起一大把干锡渣和卵石，贴着石墙根滑进南侧排水暗沟。碎石哗啦啦滚过空心陶管，在浓雾里被放大成重靴踩滑的动静。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N19B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N20B",
+      "text": "听着没，比你那双硬底鞋响多了。让他猜去吧，哪头才是咱俩。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N20B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N21",
+      "text": "回声落在空矿槽东壁。算你机灵，至少能骗出他一发压膛气。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N18C",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N19C",
+      "text": "我摸到地上一截断铁钩，顺手朝北边矿车滑轮狠狠甩过去。铁钩磕上生锈铸铁轮缘，啪地擦出一串短促橙红火星，转眼被雾水吃干净。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N19C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N20C",
+      "text": "黑漆漆的雾里露这点火星子，够他琢磨半天是不是有人擦洋火看路了。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N20C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N21",
+      "text": "滑轮震动声传得太远，他肯定会先补一枪封位。屏住呼吸。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N21",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "N22",
+      "text": "不到两息，高坡上再次炸开闷响，铅弹狠狠凿进我们引开的空位，溅起一蓬湿泥。莫兰的枪声比刚才偏了足足半丈，却停顿得异常久。",
+      "speaker_label": null,
+      "speaker_id": "",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "N22",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N22B",
+      "text": "省省吧，小丫头。那点下三滥的虚招骗得了新兵，骗不过蹲过夜哨的。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N22B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N22C",
+      "text": "嘿，没骗过您，刚才那发铅弹怎么打到泥沟里去了？坡上风大，您眼神怕是被雾水糊住了吧。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N22C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N23",
+      "text": "嘴皮子倒利索。风偏了半格，打偏算我失手。下回我直接对着你喘气声压扳机。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N23",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "N24",
+      "text": "这嗓音哑得像砂纸蹭生铁，从高坡左翼斜着滚下来。他换位置了，距离比刚才近了少说五十步，正借着雾气一点点往下压。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "N24",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N25",
+      "text": "塞巴斯蒂安·莫兰。你在巴格特俱乐部输牌也没这么沉不住气。三百码内不留退路，今晚你接了死差事？",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N25",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N26",
+      "text": "福尔摩斯小姐，少替伦敦那帮体面人操心。牌桌上的输赢归我，荒原上的账归雇主。我今晚找的不是你，是躲在你大衣后面的那个红毛。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N26",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N27",
+      "text": "哟，莫兰上校还惦记着我呢？深更半夜蹲在泥坑上吹冷风，小心把两条老腿冻硬了。我戴着帽子呢，您眼力再好，隔着五步雾也瞧不见我头发什么色儿呀。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N27",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N28",
+      "text": "上周夜里在泥沼洼地，偏开我猎枪管、顺手把空弹壳藏进湿泥里的那双手，戴的也是黑羊皮手套。丫头，别装傻了。伦敦东区跑药房的丫头，哪有你这身不怕挨枪子的滑头劲儿。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N28",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N29",
+      "text": "梅格？上周夜里你跟我说那颗弹壳是被雾水冲进泥沟的。你把它藏哪儿了？",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N29",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N30",
+      "text": "这不忙着保命么，大侦探，回头再跟你算细账。上校，您话这么多，是皮碗漏气了，还是斯台普顿没把工钱结清？挑拨离间的把戏，可比您那气枪响多了。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N30",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N31",
+      "text": "斯台普顿那条疯狗管不着我。我只问一句，你既替她挡枪，又帮我瞒了那颗弹壳——红毛丫头，你到底站哪一边。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N31",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N32",
+      "text": "别答他，梅格。他在套你的话，顺便拖时间换气筒。耳朵贴低点，听北面。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N32",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "C02",
+      "text": "西北风停了半拍，泥沼远路隐隐传来马蹄踩过碎石板的闷响，杂着尖细的铜哨音。不是斯台普顿的人，是郡里的巡警闻着地窖磷火赶过来了。再拖三十息，坡顶那位就得撤。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "C02",
+      "type": "choice",
+      "source_type": null,
+      "prompt": null,
+      "prompt_field": null,
+      "options": [
+        {
+          "choice_id": "C02_A",
+          "text": "打哈哈扮财迷，暗示自己谁也不帮、只认手里的筹码",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "played_mercenary_to_moran": true
+          },
+          "next_node_id": "N33A",
+          "source_text": "打哈哈扮财迷，暗示自己谁也不帮、只认手里的筹码"
+        },
+        {
+          "choice_id": "C02_B",
+          "text": "拿上周偏枪那桩旧账笑话他准头退步，激他露出退路",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "mocked_moran_miss": true
+          },
+          "next_node_id": "N33B",
+          "source_text": "拿上周偏枪那桩旧账笑话他准头退步，激他露出退路"
+        },
+        {
+          "choice_id": "C02_C",
+          "text": "虚晃一枪说伦敦电报局已断了线，催他赶紧算自己的命",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "bluffed_london_wire_to_moran": true
+          },
+          "next_node_id": "N33C",
+          "source_text": "虚晃一枪说伦敦电报局已断了线，催他赶紧算自己的命"
+        }
+      ]
+    },
+    {
+      "node_id": "N33A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N34A",
+      "text": "我站我自己这边呀，上校。东区讨饭吃的，谁给得起活路就跟谁做买卖。您那弹壳我顺手揣了，是不想警局提前闻见味道，省得断了我的财路。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N34A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N35",
+      "text": "哼，挺老实的算盘。可惜你选的这艘破船，漏水比你想的快。等回伦敦，教授会替你重新估价。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N33B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N34B",
+      "text": "上校别往心里去呀，上周夜里是您枪口抖得厉害，我好心替您抬了一把。至于弹壳嘛，留着当个念想，免得您回伦敦吹牛说百发百中，连个跑腿的都打不着。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N34B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N35",
+      "text": "嘴够欠的。下回在伦敦碰见，我不用气枪，直接拿火药送你上路。到时候看你还能往哪儿躲。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N33C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N34C",
+      "text": "我还操心站哪边呢，您还是先担心回程票吧。格林彭电报站今晚八点就截了私线，伦敦那边压根没人等着给您收尾。马蹄声听见没，巡警可不认军官勋章。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N34C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N35",
+      "text": "吓唬谁呢，电报断了也有船。你倒挺会借别人的势。不过今晚这趟，确实没必要耗在这儿。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N35",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "N36",
+      "text": "一声急促的铜哨刺破湿雾，紧接着北面泥路上响起杂乱马蹄与呼喝，提灯的微弱黄晕在半里外摇晃。矿渣高坡上的呼吸声往后缩了半尺。",
+      "speaker_label": null,
+      "speaker_id": "",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "N36",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N37",
+      "text": "算你们走运。郡里那帮蠢货来得挺快。……接稳了，小丫头，教授托我给大侦探留的回礼。",
+      "speaker_label": null,
+      "speaker_id": "char_moran",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N37",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N38",
+      "text": "一道细小的硬物划破浓雾，当啷磕在矿口湿漉漉的花岗岩石板上，滚了两圈停在我靴尖旁边。坡顶传来干草压断的轻响，等我抬眼望去，除了灰白雾墙再没半点人影。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N38",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N39",
+      "text": "别追，马匹上不去北坡碎石滩。把地上那东西捡起来，戴好手套别蹭掉油印。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N39",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N40",
+      "text": "我弯腰隔着黑羊皮手套拈起那枚硬物。是颗分量沉实的军用黄铜大衣扣，背面沾着没擦干的枪油，还隐约带着股苦雪茄味，正面被刻刀深深凿出一条歪斜的暗记。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N40",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N41",
+      "text": "还挺讲究，临走还掉粒扣子做记号。夏洛蒂，这玩意儿刻的是个数字？看着像东区当铺压铁匣用的暗码。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N41",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N42",
+      "text": "借着东边那点磷光凑近点看。……黄铜底座是印度旧式军服料子，边缘留着新挫的细毛刺，绝非达特穆尔乡下作坊的货色。底下一行斜刻着三个数字，一六七，外圈压着半个折角星号。一五七、一六三、一六七，又是紧挨着的素数编号。莫兰今晚根本懒得替斯台普顿卖命，他是专程过来把线头甩回伦敦的。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N42",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N43",
+      "text": "哎哟，合着咱们折腾半宿，光替人家收了张请柬？莫兰连巡警赶来的钟点都掐得死死的，我看这趟回伦敦，您可得把贝克街的门栓多插两道了。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N43",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N44",
+      "text": "不算白踩。没那颗铜扣，咱们还以为整件事止步于这片泥沼。巡警的灯快照过石桥了，别让他们在这儿拦住盘问。把磷粉沾过的地方踢平，上周弹壳的事，回火车上你慢慢交代。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N44",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N44B",
+      "text": "行吧行吧，听大侦探的。走西边那条拉矿小道，贴着篱笆墙绕去车站，刚好赶上十二点半返伦敦的蒸汽夜车。要是晚了，明早可就只剩二等货厢蹲着咯。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N44B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N44C",
+      "text": "到了帕丁顿，天一亮我就去核对这颗铜扣的军需底档和一六七的汇兑底单。你回贝克街楼下等我，别半道上又偷偷溜去当铺。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N44C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N45",
+      "text": "瞧您说的，我这双黑手套都让泥浆腌透了，哪还有空逛当铺呀。真要溜，我也得先讨顿热乎早饭吃。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N45",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "N46",
+      "text": "我把那枚暗记铜扣滑进大衣内兜，指尖顺手扶正湿透的深檐礼帽。身后矿口那摊磷光渐渐被黑雾吞平，马蹄与哨音在石桥那头越逼越近。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "action"
+    },
+    {
+      "node_id": "N46",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "N47",
+      "text": "跟紧点，梅格。赶在白厅明早开库前，我得把一六七这个号查穿。",
+      "speaker_label": null,
+      "speaker_id": "char_charlotte",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "N47",
+      "type": "dialogue",
+      "source_type": null,
+      "end_type": "scene_end",
+      "text": "知道啦，路滑着呢，您自己先留神脚下，可别摔进泥塘里害我背不动。",
+      "speaker_label": null,
+      "speaker_id": "char_mc",
+      "box_type": "dialogue"
+    }
+  ]
+}

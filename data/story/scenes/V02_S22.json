@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": "BGM_opera_dover_wager",
-    "hat_state_log": "梅格·凯恩以西区「阿什沃斯小姐」黑丝绒面纱女帽假面入后台，入化妆室插栓后显式摘帽露暗赤铜长发；离室出门前在穿衣镜前复戴黑丝绒面纱女帽并压严红发。右腕全程扣严黑羊皮长手套遮酸蚀旧疤。艾琳·艾德勒室内未戴帽，酒红羽帽搁梳妆台旁帽架。"
+    "hat_state_log": "梅格·凯恩以西区「阿什沃斯小姐」黑丝绒面纱女帽假面入后台，入化妆室插栓后显式摘帽露暗赤铜长发；离室出门前在穿衣镜前复戴黑丝绒面纱女帽并压严红发。右腕全程扣严黑羊皮长手套遮酸蚀旧疤。艾琳·艾德勒室内未戴帽，酒红羽帽搁梳妆台旁帽架。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -641,10 +642,12 @@
     {
       "node_id": "V02_S22_C1",
       "prompt": "艾琳将两张多佛港蒸汽渡轮船票与半张焦边萨里地契推到灯下，正式开出结盟条件。怎么回应她的开价：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S22_C1_OPT1",
           "text": "爽快应下替她放出假诱饵，顺口把波西米亚盯梢人的行踪接过来。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -653,11 +656,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_A1"
+          "next_node_id": "V02_S22_C1_A1",
+          "source_text": "爽快应下替她放出假诱饵，顺口把波西米亚盯梢人的行踪接过来。"
         },
         {
           "choice_id": "V02_S22_C1_OPT2",
           "text": "按住桌沿不松口，先讨西区贵胄底片母版的暗藏口令与开启线索。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -666,11 +671,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_B1"
+          "next_node_id": "V02_S22_C1_B1",
+          "source_text": "按住桌沿不松口，先讨西区贵胄底片母版的暗藏口令与开启线索。"
         },
         {
           "choice_id": "V02_S22_C1_OPT3",
           "text": "提议借苏格兰场的巡查视线搅浑水，替多佛水路抢出离港空当。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -679,17 +686,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_C1"
+          "next_node_id": "V02_S22_C1_C1",
+          "source_text": "提议借苏格兰场的巡查视线搅浑水，替多佛水路抢出离港空当。"
         }
       ]
     },
     {
       "node_id": "V02_S22_C2",
       "prompt": "第三幕开场前的钟声将近，最后要把哪一样保命筹码敲死在手里：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S22_C2_OPT1",
           "text": "接过多佛港暗线联络口令，留一条随时能一同撤过海峡的退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -698,11 +708,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_A1"
+          "next_node_id": "V02_S22_C2_A1",
+          "source_text": "接过多佛港暗线联络口令，留一条随时能一同撤过海峡的退路。"
         },
         {
           "choice_id": "V02_S22_C2_OPT2",
           "text": "盯住那半张未烧完的萨里地契，要求拍板留一份副本握在自己掌心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -711,11 +723,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_B1"
+          "next_node_id": "V02_S22_C2_B1",
+          "source_text": "盯住那半张未烧完的萨里地契，要求拍板留一份副本握在自己掌心。"
         },
         {
           "choice_id": "V02_S22_C2_OPT3",
           "text": "定下互为不在场作证的死约，谁若先卖人就一块把底牌掀给西区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -724,7 +738,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_C1"
+          "next_node_id": "V02_S22_C2_C1",
+          "source_text": "定下互为不在场作证的死约，谁若先卖人就一块把底牌掀给西区。"
         }
       ]
     }
@@ -901,10 +916,12 @@
       "node_id": "V02_S22_C1",
       "type": "choice",
       "prompt": "艾琳将两张多佛港蒸汽渡轮船票与半张焦边萨里地契推到灯下，正式开出结盟条件。怎么回应她的开价：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S22_C1_OPT1",
           "text": "爽快应下替她放出假诱饵，顺口把波西米亚盯梢人的行踪接过来。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -913,11 +930,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_A1"
+          "next_node_id": "V02_S22_C1_A1",
+          "source_text": "爽快应下替她放出假诱饵，顺口把波西米亚盯梢人的行踪接过来。"
         },
         {
           "choice_id": "V02_S22_C1_OPT2",
           "text": "按住桌沿不松口，先讨西区贵胄底片母版的暗藏口令与开启线索。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -926,11 +945,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_B1"
+          "next_node_id": "V02_S22_C1_B1",
+          "source_text": "按住桌沿不松口，先讨西区贵胄底片母版的暗藏口令与开启线索。"
         },
         {
           "choice_id": "V02_S22_C1_OPT3",
           "text": "提议借苏格兰场的巡查视线搅浑水，替多佛水路抢出离港空当。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -939,7 +960,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C1_C1"
+          "next_node_id": "V02_S22_C1_C1",
+          "source_text": "提议借苏格兰场的巡查视线搅浑水，替多佛水路抢出离港空当。"
         }
       ]
     },
@@ -1129,10 +1151,12 @@
       "node_id": "V02_S22_C2",
       "type": "choice",
       "prompt": "第三幕开场前的钟声将近，最后要把哪一样保命筹码敲死在手里：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S22_C2_OPT1",
           "text": "接过多佛港暗线联络口令，留一条随时能一同撤过海峡的退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1141,11 +1165,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_A1"
+          "next_node_id": "V02_S22_C2_A1",
+          "source_text": "接过多佛港暗线联络口令，留一条随时能一同撤过海峡的退路。"
         },
         {
           "choice_id": "V02_S22_C2_OPT2",
           "text": "盯住那半张未烧完的萨里地契，要求拍板留一份副本握在自己掌心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1154,11 +1180,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_B1"
+          "next_node_id": "V02_S22_C2_B1",
+          "source_text": "盯住那半张未烧完的萨里地契，要求拍板留一份副本握在自己掌心。"
         },
         {
           "choice_id": "V02_S22_C2_OPT3",
           "text": "定下互为不在场作证的死约，谁若先卖人就一块把底牌掀给西区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1167,7 +1195,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S22_C2_C1"
+          "next_node_id": "V02_S22_C2_C1",
+          "source_text": "定下互为不在场作证的死约，谁若先卖人就一块把底牌掀给西区。"
         }
       ]
     },

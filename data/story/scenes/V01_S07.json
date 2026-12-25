@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": null,
-    "hat_state_log": "全程室外雾天：梅格戴旧毛呢帽严遮红发（apothecary_hatted_petite），朱迪丝戴素雅暗色女帽（dark_hat_cloak），伊芙琳戴深灰硬檐小礼帽（grey_suit_hatted），无任何室外摘帽穿帮。"
+    "hat_state_log": "全程室外雾天：梅格戴旧毛呢帽严遮红发（apothecary_hatted_petite），朱迪丝戴素雅暗色女帽（dark_hat_cloak），伊芙琳戴深灰硬檐小礼帽（grey_suit_hatted），无任何室外摘帽穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -727,10 +728,12 @@
     {
       "node_id": "V01_S07_C1",
       "prompt": "这位女学者一眼看穿了页边算式的来路，手还按在书脊上。我该怎么应付她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S07_C1_OPT1",
           "text": "继续装傻卖乖，把锅甩给眼神不好的瞎老头，顺势观察她的怀表。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -739,11 +742,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_A1"
+          "next_node_id": "V01_S07_C1_A1",
+          "source_text": "继续装傻卖乖，把锅甩给眼神不好的瞎老头，顺势观察她的怀表。"
         },
         {
           "choice_id": "V01_S07_C1_OPT2",
           "text": "顺着她的话头皮一下，点出码头扣损耗的土算盘，逗她多看我两眼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -752,11 +757,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_B1"
+          "next_node_id": "V01_S07_C1_B1",
+          "source_text": "顺着她的话头皮一下，点出码头扣损耗的土算盘，逗她多看我两眼。"
         },
         {
           "choice_id": "V01_S07_C1_OPT3",
           "text": "干脆摆出贪财跑腿的嘴脸，当场讨价还价问她肯出几先令买册子。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -765,17 +772,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_C1"
+          "next_node_id": "V01_S07_C1_C1",
+          "source_text": "干脆摆出贪财跑腿的嘴脸，当场讨价还价问她肯出几先令买册子。"
         }
       ]
     },
     {
       "node_id": "V01_S07_C2",
       "prompt": "伊芙琳正冷眼盯着我手里的纸条和旧刊，莫里亚蒂小姐也丢出了试探的线头。怎么回这一步：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S07_C2_OPT1",
           "text": "老实交出字条记下暗号，趁她们翻页时把撕下的算式边角藏进袖口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -789,11 +799,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_A1"
+          "next_node_id": "V01_S07_C2_A1",
+          "source_text": "老实交出字条记下暗号，趁她们翻页时把撕下的算式边角藏进袖口。"
         },
         {
           "choice_id": "V01_S07_C2_OPT2",
           "text": "故意把三号驳船的靠岸日子说错一天，试探伊芙琳有多敏锐。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -802,11 +814,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_B1"
+          "next_node_id": "V01_S07_C2_B1",
+          "source_text": "故意把三号驳船的靠岸日子说错一天，试探伊芙琳有多敏锐。"
         },
         {
           "choice_id": "V01_S07_C2_OPT3",
           "text": "顺势笑问她们留个能找着人的记号，把日后递账单的门缝先撬开。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -820,7 +834,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_C1"
+          "next_node_id": "V01_S07_C2_C1",
+          "source_text": "顺势笑问她们留个能找着人的记号，把日后递账单的门缝先撬开。"
         }
       ]
     }
@@ -1009,10 +1024,12 @@
       "node_id": "V01_S07_C1",
       "type": "choice",
       "prompt": "这位女学者一眼看穿了页边算式的来路，手还按在书脊上。我该怎么应付她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S07_C1_OPT1",
           "text": "继续装傻卖乖，把锅甩给眼神不好的瞎老头，顺势观察她的怀表。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1021,11 +1038,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_A1"
+          "next_node_id": "V01_S07_C1_A1",
+          "source_text": "继续装傻卖乖，把锅甩给眼神不好的瞎老头，顺势观察她的怀表。"
         },
         {
           "choice_id": "V01_S07_C1_OPT2",
           "text": "顺着她的话头皮一下，点出码头扣损耗的土算盘，逗她多看我两眼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1034,11 +1053,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_B1"
+          "next_node_id": "V01_S07_C1_B1",
+          "source_text": "顺着她的话头皮一下，点出码头扣损耗的土算盘，逗她多看我两眼。"
         },
         {
           "choice_id": "V01_S07_C1_OPT3",
           "text": "干脆摆出贪财跑腿的嘴脸，当场讨价还价问她肯出几先令买册子。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1047,7 +1068,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C1_C1"
+          "next_node_id": "V01_S07_C1_C1",
+          "source_text": "干脆摆出贪财跑腿的嘴脸，当场讨价还价问她肯出几先令买册子。"
         }
       ]
     },
@@ -1341,10 +1363,12 @@
       "node_id": "V01_S07_C2",
       "type": "choice",
       "prompt": "伊芙琳正冷眼盯着我手里的纸条和旧刊，莫里亚蒂小姐也丢出了试探的线头。怎么回这一步：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S07_C2_OPT1",
           "text": "老实交出字条记下暗号，趁她们翻页时把撕下的算式边角藏进袖口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1358,11 +1382,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_A1"
+          "next_node_id": "V01_S07_C2_A1",
+          "source_text": "老实交出字条记下暗号，趁她们翻页时把撕下的算式边角藏进袖口。"
         },
         {
           "choice_id": "V01_S07_C2_OPT2",
           "text": "故意把三号驳船的靠岸日子说错一天，试探伊芙琳有多敏锐。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1371,11 +1397,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_B1"
+          "next_node_id": "V01_S07_C2_B1",
+          "source_text": "故意把三号驳船的靠岸日子说错一天，试探伊芙琳有多敏锐。"
         },
         {
           "choice_id": "V01_S07_C2_OPT3",
           "text": "顺势笑问她们留个能找着人的记号，把日后递账单的门缝先撬开。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1389,7 +1417,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S07_C2_C1"
+          "next_node_id": "V01_S07_C2_C1",
+          "source_text": "顺势笑问她们留个能找着人的记号，把日后递账单的门缝先撬开。"
         }
       ]
     },

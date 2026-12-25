@@ -21,7 +21,8 @@
       "char_moran"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格·凯恩在药房室内显式摘下深灰旧羊毛圆帽露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕酸蚀旧疤；离屋前显式复戴深灰旧羊毛圆帽压严红发。莫兰上校入室后摘下宽檐毡帽搭在臂弯，袖口带着冷冽枪油味与印度雪茄灰。老哈罗德在室内戴着沾药灰的旧深褐鸭舌帽。"
+    "hat_state_log": "梅格·凯恩在药房室内显式摘下深灰旧羊毛圆帽露出暗赤铜长发，全程佩戴黑羊皮长手套遮掩右腕酸蚀旧疤；离屋前显式复戴深灰旧羊毛圆帽压严红发。莫兰上校入室后摘下宽檐毡帽搭在臂弯，袖口带着冷冽枪油味与印度雪茄灰。老哈罗德在室内戴着沾药灰的旧深褐鸭舌帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -794,10 +795,12 @@
     {
       "node_id": "V02_S08_C1",
       "prompt": "莫兰上校把马鞭柄横压在旧账簿上，老哈罗德缩在炉边不敢作声。后屋灯光昏暗，我得立刻挑个法子接住这第一轮试探。",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S08_C1_OPT1",
           "text": "拿冬夜温差挥发和劣质软木塞替损耗打圆场，顺势把157号批次说成普通熬膏耗材。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -806,11 +809,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_A1"
+          "next_node_id": "V02_S08_C1_A1",
+          "source_text": "拿冬夜温差挥发和劣质软木塞替损耗打圆场，顺势把157号批次说成普通熬膏耗材。"
         },
         {
           "choice_id": "V02_S08_C1_OPT2",
           "text": "装乖递出外账假册，轻飘飘把经手记录推回老哈罗德的进货签字。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -819,11 +824,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_B1"
+          "next_node_id": "V02_S08_C1_B1",
+          "source_text": "装乖递出外账假册，轻飘飘把经手记录推回老哈罗德的进货签字。"
         },
         {
           "choice_id": "V02_S08_C1_OPT3",
           "text": "反问上校怎么对东区黑蜡封这么上心，试探他背后是不是西区牌桌上的新买主。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -832,17 +839,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_C1"
+          "next_node_id": "V02_S08_C1_C1",
+          "source_text": "反问上校怎么对东区黑蜡封这么上心，试探他背后是不是西区牌桌上的新买主。"
         }
       ]
     },
     {
       "node_id": "V02_S08_C2",
       "prompt": "莫兰的手已经按在了暗门铁环上，老哈罗德吓得腿脚发软。门外雪风呼啸，我必须当场逼他停手。",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S08_C2_OPT1",
           "text": "抢步拧开柜底坛盖散出刺鼻粗制酸液与劣质奎宁气味，拿“刚熬坏一锅毒料”唬退他搜暗仓。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -851,11 +861,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_A1"
+          "next_node_id": "V02_S08_C2_A1",
+          "source_text": "抢步拧开柜底坛盖散出刺鼻粗制酸液与劣质奎宁气味，拿“刚熬坏一锅毒料”唬退他搜暗仓。"
         },
         {
           "choice_id": "V02_S08_C2_OPT2",
           "text": "从明屉抽出一张只记普通鸦片膏赊欠的废页应付差事，换他放下马鞭退一步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -864,11 +876,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_B1"
+          "next_node_id": "V02_S08_C2_B1",
+          "source_text": "从明屉抽出一张只记普通鸦片膏赊欠的废页应付差事，换他放下马鞭退一步。"
         },
         {
           "choice_id": "V02_S08_C2_OPT3",
           "text": "半笑半冷地提一句“今晚巡警换班刚过巷口”，拿苏格兰场查封风险逼他见好就收。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -877,7 +891,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_C1"
+          "next_node_id": "V02_S08_C2_C1",
+          "source_text": "半笑半冷地提一句“今晚巡警换班刚过巷口”，拿苏格兰场查封风险逼他见好就收。"
         }
       ]
     }
@@ -1066,10 +1081,12 @@
       "node_id": "V02_S08_C1",
       "type": "choice",
       "prompt": "莫兰上校把马鞭柄横压在旧账簿上，老哈罗德缩在炉边不敢作声。后屋灯光昏暗，我得立刻挑个法子接住这第一轮试探。",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S08_C1_OPT1",
           "text": "拿冬夜温差挥发和劣质软木塞替损耗打圆场，顺势把157号批次说成普通熬膏耗材。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1078,11 +1095,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_A1"
+          "next_node_id": "V02_S08_C1_A1",
+          "source_text": "拿冬夜温差挥发和劣质软木塞替损耗打圆场，顺势把157号批次说成普通熬膏耗材。"
         },
         {
           "choice_id": "V02_S08_C1_OPT2",
           "text": "装乖递出外账假册，轻飘飘把经手记录推回老哈罗德的进货签字。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1091,11 +1110,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_B1"
+          "next_node_id": "V02_S08_C1_B1",
+          "source_text": "装乖递出外账假册，轻飘飘把经手记录推回老哈罗德的进货签字。"
         },
         {
           "choice_id": "V02_S08_C1_OPT3",
           "text": "反问上校怎么对东区黑蜡封这么上心，试探他背后是不是西区牌桌上的新买主。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1104,7 +1125,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C1_C1"
+          "next_node_id": "V02_S08_C1_C1",
+          "source_text": "反问上校怎么对东区黑蜡封这么上心，试探他背后是不是西区牌桌上的新买主。"
         }
       ]
     },
@@ -1343,10 +1365,12 @@
       "node_id": "V02_S08_C2",
       "type": "choice",
       "prompt": "莫兰的手已经按在了暗门铁环上，老哈罗德吓得腿脚发软。门外雪风呼啸，我必须当场逼他停手。",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S08_C2_OPT1",
           "text": "抢步拧开柜底坛盖散出刺鼻粗制酸液与劣质奎宁气味，拿“刚熬坏一锅毒料”唬退他搜暗仓。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1355,11 +1379,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_A1"
+          "next_node_id": "V02_S08_C2_A1",
+          "source_text": "抢步拧开柜底坛盖散出刺鼻粗制酸液与劣质奎宁气味，拿“刚熬坏一锅毒料”唬退他搜暗仓。"
         },
         {
           "choice_id": "V02_S08_C2_OPT2",
           "text": "从明屉抽出一张只记普通鸦片膏赊欠的废页应付差事，换他放下马鞭退一步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1368,11 +1394,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_B1"
+          "next_node_id": "V02_S08_C2_B1",
+          "source_text": "从明屉抽出一张只记普通鸦片膏赊欠的废页应付差事，换他放下马鞭退一步。"
         },
         {
           "choice_id": "V02_S08_C2_OPT3",
           "text": "半笑半冷地提一句“今晚巡警换班刚过巷口”，拿苏格兰场查封风险逼他见好就收。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1381,7 +1409,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S08_C2_C1"
+          "next_node_id": "V02_S08_C2_C1",
+          "source_text": "半笑半冷地提一句“今晚巡警换班刚过巷口”，拿苏格兰场查封风险逼他见好就收。"
         }
       ]
     },

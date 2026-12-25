@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": "BGM_opera_decoy_intermission",
-    "hat_state_log": "梅格·凯恩入化妆间落栓后摘下黑丝绒面纱女帽挂于衣钩，露出暗赤铜色长发；离室前复戴黑丝绒面纱女帽严遮红发。右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤（并将代号纸片藏入腕口内侧）。艾琳·艾德勒室内不戴帽，披深红丝绒披肩。"
+    "hat_state_log": "梅格·凯恩入化妆间落栓后摘下黑丝绒面纱女帽挂于衣钩，露出暗赤铜色长发；离室前复戴黑丝绒面纱女帽严遮红发。右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤（并将代号纸片藏入腕口内侧）。艾琳·艾德勒室内不戴帽，披深红丝绒披肩。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -669,10 +670,12 @@
     {
       "node_id": "V02_S27_C1",
       "prompt": "两名波西米亚灰呢客买通领班堵住正门马车道，幕间换装暗号将近，你要采用哪套声东击西方案：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S27_C1_OPT1",
           "text": "亲自披上深灰女低音替身斗篷，压低帽檐充作诱饵，将两名灰呢客引向西区马车行。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -681,11 +684,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_A1"
+          "next_node_id": "V02_S27_C1_A1",
+          "source_text": "亲自披上深灰女低音替身斗篷，压低帽檐充作诱饵，将两名灰呢客引向西区马车行。"
         },
         {
           "choice_id": "V02_S27_C1_OPT2",
           "text": "借舞台道具工把假信封送出侧门，诱使灰呢客自己咬钩追向西区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -694,11 +699,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_B1"
+          "next_node_id": "V02_S27_C1_B1",
+          "source_text": "借舞台道具工把假信封送出侧门，诱使灰呢客自己咬钩追向西区。"
         },
         {
           "choice_id": "V02_S27_C1_OPT3",
           "text": "设法把灰呢客和收钱的领班一并引向巡警岗亭，借公差替后台清路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -707,17 +714,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_C1"
+          "next_node_id": "V02_S27_C1_C1",
+          "source_text": "设法把灰呢客和收钱的领班一并引向巡警岗亭，借公差替后台清路。"
         }
       ]
     },
     {
       "node_id": "V02_S27_C2",
       "prompt": "艾琳交出从萨里回信里截下的中转站缩写代号「M-B.W.4」，你要如何表态：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S27_C2_OPT1",
           "text": "顺势逼她把多佛港撤离口令的下半句交出来对账，别光甩个空代号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -726,11 +736,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_A1"
+          "next_node_id": "V02_S27_C2_A1",
+          "source_text": "顺势逼她把多佛港撤离口令的下半句交出来对账，别光甩个空代号。"
         },
         {
           "choice_id": "V02_S27_C2_OPT2",
           "text": "拿手里掌握的一条南岸货船出港日期来换这份代号的来源细节。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -739,11 +751,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_B1"
+          "next_node_id": "V02_S27_C2_B1",
+          "source_text": "拿手里掌握的一条南岸货船出港日期来换这份代号的来源细节。"
         },
         {
           "choice_id": "V02_S27_C2_OPT3",
           "text": "先收下代号不急着验真，留到日后摸清底细再和艾琳清算这笔账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -752,7 +766,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_C1"
+          "next_node_id": "V02_S27_C2_C1",
+          "source_text": "先收下代号不急着验真，留到日后摸清底细再和艾琳清算这笔账。"
         }
       ]
     }
@@ -942,10 +957,12 @@
       "node_id": "V02_S27_C1",
       "type": "choice",
       "prompt": "两名波西米亚灰呢客买通领班堵住正门马车道，幕间换装暗号将近，你要采用哪套声东击西方案：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S27_C1_OPT1",
           "text": "亲自披上深灰女低音替身斗篷，压低帽檐充作诱饵，将两名灰呢客引向西区马车行。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -954,11 +971,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_A1"
+          "next_node_id": "V02_S27_C1_A1",
+          "source_text": "亲自披上深灰女低音替身斗篷，压低帽檐充作诱饵，将两名灰呢客引向西区马车行。"
         },
         {
           "choice_id": "V02_S27_C1_OPT2",
           "text": "借舞台道具工把假信封送出侧门，诱使灰呢客自己咬钩追向西区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -967,11 +986,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_B1"
+          "next_node_id": "V02_S27_C1_B1",
+          "source_text": "借舞台道具工把假信封送出侧门，诱使灰呢客自己咬钩追向西区。"
         },
         {
           "choice_id": "V02_S27_C1_OPT3",
           "text": "设法把灰呢客和收钱的领班一并引向巡警岗亭，借公差替后台清路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -980,7 +1001,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C1_C1"
+          "next_node_id": "V02_S27_C1_C1",
+          "source_text": "设法把灰呢客和收钱的领班一并引向巡警岗亭，借公差替后台清路。"
         }
       ]
     },
@@ -1196,10 +1218,12 @@
       "node_id": "V02_S27_C2",
       "type": "choice",
       "prompt": "艾琳交出从萨里回信里截下的中转站缩写代号「M-B.W.4」，你要如何表态：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S27_C2_OPT1",
           "text": "顺势逼她把多佛港撤离口令的下半句交出来对账，别光甩个空代号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1208,11 +1232,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_A1"
+          "next_node_id": "V02_S27_C2_A1",
+          "source_text": "顺势逼她把多佛港撤离口令的下半句交出来对账，别光甩个空代号。"
         },
         {
           "choice_id": "V02_S27_C2_OPT2",
           "text": "拿手里掌握的一条南岸货船出港日期来换这份代号的来源细节。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1221,11 +1247,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_B1"
+          "next_node_id": "V02_S27_C2_B1",
+          "source_text": "拿手里掌握的一条南岸货船出港日期来换这份代号的来源细节。"
         },
         {
           "choice_id": "V02_S27_C2_OPT3",
           "text": "先收下代号不急着验真，留到日后摸清底细再和艾琳清算这笔账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1234,7 +1262,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S27_C2_C1"
+          "next_node_id": "V02_S27_C2_C1",
+          "source_text": "先收下代号不急着验真，留到日后摸清底细再和艾琳清算这笔账。"
         }
       ]
     },

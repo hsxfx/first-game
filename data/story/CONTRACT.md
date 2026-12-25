@@ -34,6 +34,14 @@ Speaker label:
 
 A choice option keeps its `choice_id`, `conditions`, `effects`, and `next_node_id`. If the script option also has `label`, that string is copied too. Apply `effects` when the player picks that option.
 
+Choice wording:
+- Prompt is the node `prompt` when that field exists. Some V03 choice nodes store the prompt in `text`; `prompt_field` records which field was used.
+- Option display text is `text` when that field exists. Some V03 options store the wording only in `label`; `text_field` records which field was used.
+- Some V03 choice nodes store options in `choices` rather than `options`. The runtime file always exposes them as `options`, copied from that source field.
+- If a choice node has neither `prompt` nor `text`, `prompt` is null and `gaps.json` records it. Do not invent a prompt.
+
+Some V03 nodes have no `type`. Runtime `type` is then taken from `box_type`, or set to `choice` when the node has choices. `source_type` is null on those nodes.
+
 `conditions` is copied as written. It is usually a list, and in `V02_S03` it is an empty object.
 
 `effects` is copied as written. Most effects are a list of objects: a flag effect sets `flag_id` to `value`, and an item effect keeps the script `item_id` plus `action` or `state`. `V02_S03` stores effects as an object of flag ids to values. Apply each key as that flag write. Do not rewrite that object into a list.
@@ -51,7 +59,9 @@ Use the script ids:
 - Whitechapel opening: `LOC_whitechapel_apothecary` (alias `whitechapel`)
 - 221B opening: `LOC_baker_street_221b` (alias `221b`)
 
-`LOC_baker_street_221b_night` is a different script id. It is not the `221b` alias.
+`LOC_baker_street_221b_night` and `LOC_BAKER_ST_221B` are different script ids. They are not the `221b` alias.
+
+Some released scenes store `location_id` on the scene object instead of `meta`. `locations.json` still uses that script id. Those scenes are listed in `gaps.json`.
 
 Each location lists the converted scenes that use it, with that scene's own `location`, `time`, and `bg_asset_id`.
 

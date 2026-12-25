@@ -21,7 +21,8 @@
       "char_joan"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格·凯恩经赫德森太太通报入室后，显式摘下深灰旧羊毛圆帽露出暗赤铜长发，双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤；离室前显式复戴深灰旧羊毛圆帽并压严红发。夏洛蒂·福尔摩斯在室内未戴外出帽（深灰猎鹿帽搁于扶手椅旁）。琼·华生在室内未戴外出帽（深绿圆帽挂于门边衣架）。"
+    "hat_state_log": "梅格·凯恩经赫德森太太通报入室后，显式摘下深灰旧羊毛圆帽露出暗赤铜长发，双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤；离室前显式复戴深灰旧羊毛圆帽并压严红发。夏洛蒂·福尔摩斯在室内未戴外出帽（深灰猎鹿帽搁于扶手椅旁）。琼·华生在室内未戴外出帽（深绿圆帽挂于门边衣架）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -654,10 +655,12 @@
     {
       "node_id": "V02_S01_C1",
       "prompt": "夏洛蒂的目光正死盯在我脸上，琼也在一旁停下了擦拭铜扣的绒布。屋里炉火滋滋作响，我该怎么接这句话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S01_C1_OPT1",
           "text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -666,11 +669,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_A1"
+          "next_node_id": "V02_S01_C1_A1",
+          "source_text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。"
         },
         {
           "choice_id": "V02_S01_C1_OPT2",
           "text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -679,11 +684,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_B1"
+          "next_node_id": "V02_S01_C1_B1",
+          "source_text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。"
         },
         {
           "choice_id": "V02_S01_C1_OPT3",
           "text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -692,17 +699,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_C1"
+          "next_node_id": "V02_S01_C1_C1",
+          "source_text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。"
         }
       ]
     },
     {
       "node_id": "V02_S01_C2",
       "prompt": "琼合着药箱等我开口，夏洛蒂也斜靠回扶手椅旁静静看戏。我攥着帽檐，决定这么回应军医的追问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S01_C2_OPT1",
           "text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -711,11 +721,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_A1"
+          "next_node_id": "V02_S01_C2_A1",
+          "source_text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。"
         },
         {
           "choice_id": "V02_S01_C2_OPT2",
           "text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -724,11 +736,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_B1"
+          "next_node_id": "V02_S01_C2_B1",
+          "source_text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。"
         },
         {
           "choice_id": "V02_S01_C2_OPT3",
           "text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -737,7 +751,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_C1"
+          "next_node_id": "V02_S01_C2_C1",
+          "source_text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。"
         }
       ]
     }
@@ -926,10 +941,12 @@
       "node_id": "V02_S01_C1",
       "type": "choice",
       "prompt": "夏洛蒂的目光正死盯在我脸上，琼也在一旁停下了擦拭铜扣的绒布。屋里炉火滋滋作响，我该怎么接这句话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S01_C1_OPT1",
           "text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -938,11 +955,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_A1"
+          "next_node_id": "V02_S01_C1_A1",
+          "source_text": "顺水推舟递出歌剧院后巷碎火漆与深夜马车的外围线索，替自己换一条进221B的新门路。"
         },
         {
           "choice_id": "V02_S01_C1_OPT2",
           "text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -951,11 +970,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_B1"
+          "next_node_id": "V02_S01_C1_B1",
+          "source_text": "装糊涂说只闻出了廉价松脂味，先咬紧牙关催讨上月烟丝与药材的现银账款。"
         },
         {
           "choice_id": "V02_S01_C1_OPT3",
           "text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -964,7 +985,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C1_C1"
+          "next_node_id": "V02_S01_C1_C1",
+          "source_text": "笑着把话头引向壁炉边那只见底的7%药瓶，试探福尔摩斯小姐有多缺东区的货。"
         }
       ]
     },
@@ -1164,10 +1186,12 @@
       "node_id": "V02_S01_C2",
       "type": "choice",
       "prompt": "琼合着药箱等我开口，夏洛蒂也斜靠回扶手椅旁静静看戏。我攥着帽檐，决定这么回应军医的追问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S01_C2_OPT1",
           "text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1176,11 +1200,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_A1"
+          "next_node_id": "V02_S01_C2_A1",
+          "source_text": "轻声承认微苦奎宁能压住过快脉象，直戳琼宁可犯规矩也怕夏洛蒂熬垮的软肋。"
         },
         {
           "choice_id": "V02_S01_C2_OPT2",
           "text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1189,11 +1215,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_B1"
+          "next_node_id": "V02_S01_C2_B1",
+          "source_text": "主动留下一处西区洗衣房女工的暗线联络口风，把自己塑造成有用又撇清老哈罗德的中间人。"
         },
         {
           "choice_id": "V02_S01_C2_OPT3",
           "text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1202,7 +1230,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S01_C2_C1"
+          "next_node_id": "V02_S01_C2_C1",
+          "source_text": "把配料责任全推回老哈罗德的进货账本，趁着大雪封路先锁住脱身退路。"
         }
       ]
     },

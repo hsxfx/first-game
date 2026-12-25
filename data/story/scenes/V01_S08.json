@@ -21,7 +21,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "全程室外雨雾：梅格戴旧毛呢帽严遮红发（apothecary_hatted_petite），迈克罗夫特戴深灰礼帽执黑伞（pall_mall_tophat_umbrella），夏洛蒂戴深灰猎鹿帽（street_deerstalker），0 摘帽穿帮。"
+    "hat_state_log": "全程室外雨雾：梅格戴旧毛呢帽严遮红发（apothecary_hatted_petite），迈克罗夫特戴深灰礼帽执黑伞（pall_mall_tophat_umbrella），夏洛蒂戴深灰猎鹿帽（street_deerstalker），0 摘帽穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -822,10 +823,12 @@
     {
       "node_id": "V01_S08_C1",
       "prompt": "迈克罗夫特根本没问我叫什么，只盯着电报回执和袖口上的气味开口。这会儿怎么接他的话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S08_C1_OPT1",
           "text": "装乖认下是药房沾的止咳膏味，把电报推给乡下亲戚报平安。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -834,11 +837,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_A1"
+          "next_node_id": "V01_S08_C1_A1",
+          "source_text": "装乖认下是药房沾的止咳膏味，把电报推给乡下亲戚报平安。"
         },
         {
           "choice_id": "V01_S08_C1_OPT2",
           "text": "把回执折进手套里，笑嘻嘻借福尔摩斯小姐的名头挡一挡。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -847,11 +852,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_B1"
+          "next_node_id": "V01_S08_C1_B1",
+          "source_text": "把回执折进手套里，笑嘻嘻借福尔摩斯小姐的名头挡一挡。"
         },
         {
           "choice_id": "V01_S08_C1_OPT3",
           "text": "收起笑脸冷淡顶回半句，试探他到底管不管街面闲事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -860,17 +867,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_C1"
+          "next_node_id": "V01_S08_C1_C1",
+          "source_text": "收起笑脸冷淡顶回半句，试探他到底管不管街面闲事。"
         }
       ]
     },
     {
       "node_id": "V01_S08_C2",
       "prompt": "他把话说得客气极了，可意思明摆着就是别在帕尔默街露头。临走前怎么留话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S08_C2_OPT1",
           "text": "乖巧行礼谢过提醒，转头把湿回执塞进排水沟里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -879,11 +889,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_A1"
+          "next_node_id": "V01_S08_C2_A1",
+          "source_text": "乖巧行礼谢过提醒，转头把湿回执塞进排水沟里。"
         },
         {
           "choice_id": "V01_S08_C2_OPT2",
           "text": "趁他要过街，偏头压低声音撩一句贝克街那位小姐。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -892,11 +904,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_B1"
+          "next_node_id": "V01_S08_C2_B1",
+          "source_text": "趁他要过街，偏头压低声音撩一句贝克街那位小姐。"
         },
         {
           "choice_id": "V01_S08_C2_OPT3",
           "text": "顺话头问一句贝克街的信算不算留底，摸摸他盯得多紧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -905,7 +919,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_C1"
+          "next_node_id": "V01_S08_C2_C1",
+          "source_text": "顺话头问一句贝克街的信算不算留底，摸摸他盯得多紧。"
         }
       ]
     }
@@ -1172,10 +1187,12 @@
       "node_id": "V01_S08_C1",
       "type": "choice",
       "prompt": "迈克罗夫特根本没问我叫什么，只盯着电报回执和袖口上的气味开口。这会儿怎么接他的话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S08_C1_OPT1",
           "text": "装乖认下是药房沾的止咳膏味，把电报推给乡下亲戚报平安。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1184,11 +1201,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_A1"
+          "next_node_id": "V01_S08_C1_A1",
+          "source_text": "装乖认下是药房沾的止咳膏味，把电报推给乡下亲戚报平安。"
         },
         {
           "choice_id": "V01_S08_C1_OPT2",
           "text": "把回执折进手套里，笑嘻嘻借福尔摩斯小姐的名头挡一挡。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1197,11 +1216,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_B1"
+          "next_node_id": "V01_S08_C1_B1",
+          "source_text": "把回执折进手套里，笑嘻嘻借福尔摩斯小姐的名头挡一挡。"
         },
         {
           "choice_id": "V01_S08_C1_OPT3",
           "text": "收起笑脸冷淡顶回半句，试探他到底管不管街面闲事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1210,7 +1231,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C1_C1"
+          "next_node_id": "V01_S08_C1_C1",
+          "source_text": "收起笑脸冷淡顶回半句，试探他到底管不管街面闲事。"
         }
       ]
     },
@@ -1501,10 +1523,12 @@
       "node_id": "V01_S08_C2",
       "type": "choice",
       "prompt": "他把话说得客气极了，可意思明摆着就是别在帕尔默街露头。临走前怎么留话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S08_C2_OPT1",
           "text": "乖巧行礼谢过提醒，转头把湿回执塞进排水沟里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1513,11 +1537,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_A1"
+          "next_node_id": "V01_S08_C2_A1",
+          "source_text": "乖巧行礼谢过提醒，转头把湿回执塞进排水沟里。"
         },
         {
           "choice_id": "V01_S08_C2_OPT2",
           "text": "趁他要过街，偏头压低声音撩一句贝克街那位小姐。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1526,11 +1552,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_B1"
+          "next_node_id": "V01_S08_C2_B1",
+          "source_text": "趁他要过街，偏头压低声音撩一句贝克街那位小姐。"
         },
         {
           "choice_id": "V01_S08_C2_OPT3",
           "text": "顺话头问一句贝克街的信算不算留底，摸摸他盯得多紧。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1539,7 +1567,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S08_C2_C1"
+          "next_node_id": "V01_S08_C2_C1",
+          "source_text": "顺话头问一句贝克街的信算不算留底，摸摸他盯得多紧。"
         }
       ]
     },

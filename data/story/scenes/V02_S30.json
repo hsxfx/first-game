@@ -20,7 +20,8 @@
       "char_npc_vance"
     ],
     "bgm_id": "BGM_southbank_tavern_snow",
-    "hat_state_log": "莫兰进二楼暗间室内摘下沾雪泥的殖民地猎帽搁桌角，推门上外廊吹风前扣回帽檐；伊芙琳·万斯室内摘深色毡帽置椅背，离席前戴回。"
+    "hat_state_log": "莫兰进二楼暗间室内摘下沾雪泥的殖民地猎帽搁桌角，推门上外廊吹风前扣回帽檐；伊芙琳·万斯室内摘深色毡帽置椅背，离席前戴回。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -860,10 +861,12 @@
     {
       "node_id": "V02_S30_C1",
       "prompt": "伊芙琳把梅格二十五天来的四处行踪全摆上了桌，眼看就要逼我越过朱迪丝的二月初三限期提前清人。我把雪茄按在锡盘边沿，该怎么压住她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S30_C1_OPT1",
           "text": "亮出教授封背面的算式压死她，绳子松紧归朱迪丝管，轮不到手下越权。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -872,11 +875,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_A1"
+          "next_node_id": "V02_S30_C1_A1",
+          "source_text": "亮出教授封背面的算式压死她，绳子松紧归朱迪丝管，轮不到手下越权。"
         },
         {
           "choice_id": "V02_S30_C1_OPT2",
           "text": "冷笑嘲讽她神经太紧，一个红发小丫头翻不了天，不值当急着见血。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -885,11 +890,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_B1"
+          "next_node_id": "V02_S30_C1_B1",
+          "source_text": "冷笑嘲讽她神经太紧，一个红发小丫头翻不了天，不值当急着见血。"
         },
         {
           "choice_id": "V02_S30_C1_OPT3",
           "text": "暂缓动手，但当场定下二月限期：换船后再敢越界半步，我亲自收网。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -898,17 +905,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_C1"
+          "next_node_id": "V02_S30_C1_C1",
+          "source_text": "暂缓动手，但当场定下二月限期：换船后再敢越界半步，我亲自收网。"
         }
       ]
     },
     {
       "node_id": "V02_S30_C2",
       "prompt": "南岸六个老手只够攥成一把尖刀，二月初三换船夜，重兵该押在哪个点位：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S30_C2_OPT1",
           "text": "重兵压死贝克街 221B 对街阁楼，盯紧梅格和夏洛蒂什么时候碰头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -917,11 +927,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_A1"
+          "next_node_id": "V02_S30_C2_A1",
+          "source_text": "重兵压死贝克街 221B 对街阁楼，盯紧梅格和夏洛蒂什么时候碰头。"
         },
         {
           "choice_id": "V02_S30_C2_OPT2",
           "text": "重兵卡住皇家歌剧院后台暗巷，截住西区那条消息外泄的口子。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -930,11 +942,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_B1"
+          "next_node_id": "V02_S30_C2_B1",
+          "source_text": "重兵卡住皇家歌剧院后台暗巷，截住西区那条消息外泄的口子。"
         },
         {
           "choice_id": "V02_S30_C2_OPT3",
           "text": "重兵锁死白教堂药房后门，从源头卡住她的落脚点和旧药单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -943,7 +957,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_C1"
+          "next_node_id": "V02_S30_C2_C1",
+          "source_text": "重兵锁死白教堂药房后门，从源头卡住她的落脚点和旧药单。"
         }
       ]
     }
@@ -1172,10 +1187,12 @@
       "node_id": "V02_S30_C1",
       "type": "choice",
       "prompt": "伊芙琳把梅格二十五天来的四处行踪全摆上了桌，眼看就要逼我越过朱迪丝的二月初三限期提前清人。我把雪茄按在锡盘边沿，该怎么压住她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S30_C1_OPT1",
           "text": "亮出教授封背面的算式压死她，绳子松紧归朱迪丝管，轮不到手下越权。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1184,11 +1201,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_A1"
+          "next_node_id": "V02_S30_C1_A1",
+          "source_text": "亮出教授封背面的算式压死她，绳子松紧归朱迪丝管，轮不到手下越权。"
         },
         {
           "choice_id": "V02_S30_C1_OPT2",
           "text": "冷笑嘲讽她神经太紧，一个红发小丫头翻不了天，不值当急着见血。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1197,11 +1216,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_B1"
+          "next_node_id": "V02_S30_C1_B1",
+          "source_text": "冷笑嘲讽她神经太紧，一个红发小丫头翻不了天，不值当急着见血。"
         },
         {
           "choice_id": "V02_S30_C1_OPT3",
           "text": "暂缓动手，但当场定下二月限期：换船后再敢越界半步，我亲自收网。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1210,7 +1231,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C1_C1"
+          "next_node_id": "V02_S30_C1_C1",
+          "source_text": "暂缓动手，但当场定下二月限期：换船后再敢越界半步，我亲自收网。"
         }
       ]
     },
@@ -1489,10 +1511,12 @@
       "node_id": "V02_S30_C2",
       "type": "choice",
       "prompt": "南岸六个老手只够攥成一把尖刀，二月初三换船夜，重兵该押在哪个点位：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S30_C2_OPT1",
           "text": "重兵压死贝克街 221B 对街阁楼，盯紧梅格和夏洛蒂什么时候碰头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1501,11 +1525,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_A1"
+          "next_node_id": "V02_S30_C2_A1",
+          "source_text": "重兵压死贝克街 221B 对街阁楼，盯紧梅格和夏洛蒂什么时候碰头。"
         },
         {
           "choice_id": "V02_S30_C2_OPT2",
           "text": "重兵卡住皇家歌剧院后台暗巷，截住西区那条消息外泄的口子。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1514,11 +1540,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_B1"
+          "next_node_id": "V02_S30_C2_B1",
+          "source_text": "重兵卡住皇家歌剧院后台暗巷，截住西区那条消息外泄的口子。"
         },
         {
           "choice_id": "V02_S30_C2_OPT3",
           "text": "重兵锁死白教堂药房后门，从源头卡住她的落脚点和旧药单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1527,7 +1555,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S30_C2_C1"
+          "next_node_id": "V02_S30_C2_C1",
+          "source_text": "重兵锁死白教堂药房后门，从源头卡住她的落脚点和旧药单。"
         }
       ]
     },

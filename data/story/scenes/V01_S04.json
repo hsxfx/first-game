@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格全程压低深灰旧毛呢帽严遮红发（apothecary_hatted_petite），0 摘帽穿帮；伊芙琳·万斯戴素净深灰硬檐小礼帽（clerk_hatted）；艾琳·艾德勒后台卸妆摘帽（opera_backstage_hatless）。"
+    "hat_state_log": "梅格全程压低深灰旧毛呢帽严遮红发（apothecary_hatted_petite），0 摘帽穿帮；伊芙琳·万斯戴素净深灰硬檐小礼帽（clerk_hatted）；艾琳·艾德勒后台卸妆摘帽（opera_backstage_hatless）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -752,10 +753,12 @@
     {
       "node_id": "V01_S04_C1",
       "prompt": "这位管账的小姐盯得死紧，话里还带出了一笔没平的旧账。我该怎么应付她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S04_C1_OPT1",
           "text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -764,11 +767,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_A1"
+          "next_node_id": "V01_S04_C1_A1",
+          "source_text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。"
         },
         {
           "choice_id": "V01_S04_C1_OPT2",
           "text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -777,11 +782,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_B1"
+          "next_node_id": "V01_S04_C1_B1",
+          "source_text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。"
         },
         {
           "choice_id": "V01_S04_C1_OPT3",
           "text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -795,17 +802,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_C1"
+          "next_node_id": "V01_S04_C1_C1",
+          "source_text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。"
         }
       ]
     },
     {
       "node_id": "V01_S04_C2",
       "prompt": "她嘴上叫着小红雀，剪刀尖却不声不响对准了我手背。这会儿该怎么接她的话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S04_C2_OPT1",
           "text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -819,11 +829,13 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_A1"
+          "next_node_id": "V01_S04_C2_A1",
+          "source_text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。"
         },
         {
           "choice_id": "V01_S04_C2_OPT2",
           "text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -842,11 +854,13 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_B1"
+          "next_node_id": "V01_S04_C2_B1",
+          "source_text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。"
         },
         {
           "choice_id": "V01_S04_C2_OPT3",
           "text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -860,7 +874,8 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_C1"
+          "next_node_id": "V01_S04_C2_C1",
+          "source_text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。"
         }
       ]
     }
@@ -997,10 +1012,12 @@
       "node_id": "V01_S04_C1",
       "type": "choice",
       "prompt": "这位管账的小姐盯得死紧，话里还带出了一笔没平的旧账。我该怎么应付她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S04_C1_OPT1",
           "text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1009,11 +1026,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_A1"
+          "next_node_id": "V01_S04_C1_A1",
+          "source_text": "顺着她挑刺的账目数儿赔不是，装乖套两句是谁在卡剧院的款。"
         },
         {
           "choice_id": "V01_S04_C1_OPT2",
           "text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1022,11 +1041,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_B1"
+          "next_node_id": "V01_S04_C1_B1",
+          "source_text": "拿艾德勒小姐晚上唱戏的嗓子当挡箭牌，催她赶紧放人进去。"
         },
         {
           "choice_id": "V01_S04_C1_OPT3",
           "text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1040,7 +1061,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S04_C1_C1"
+          "next_node_id": "V01_S04_C1_C1",
+          "source_text": "故意装作鞋滑扶一下桌沿，借机瞄清她账册页角夹着的批注和红蜡印。"
         }
       ]
     },
@@ -1334,10 +1356,12 @@
       "node_id": "V01_S04_C2",
       "type": "choice",
       "prompt": "她嘴上叫着小红雀，剪刀尖却不声不响对准了我手背。这会儿该怎么接她的话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S04_C2_OPT1",
           "text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1351,11 +1375,13 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_A1"
+          "next_node_id": "V01_S04_C2_A1",
+          "source_text": "装作不识货只卖个乖巧人情，讨一张往后进后台的通行条。"
         },
         {
           "choice_id": "V01_S04_C2_OPT2",
           "text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1374,11 +1400,13 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_B1"
+          "next_node_id": "V01_S04_C2_B1",
+          "source_text": "点破波西米亚红蜡与松香的来头，爽快讨一套西区女帽和旧戏服当跑腿费。"
         },
         {
           "choice_id": "V01_S04_C2_OPT3",
           "text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1392,7 +1420,8 @@
               "action": "deliver_to_irene"
             }
           ],
-          "next_node_id": "V01_S04_C2_C1"
+          "next_node_id": "V01_S04_C2_C1",
+          "source_text": "半开玩笑提一句贝克街那边也在打听西区风声，试探她肯出什么价码。"
         }
       ]
     },

@@ -1,0 +1,1272 @@
+{
+  "scene_id": "V03_S27",
+  "title": "白厅红封与冷火炉：克拉拉的档案室双面账",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S27_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S27_N38：1882年3月3日20:10，梅格戴严黑丝绒面纱女帽与黑羊皮长手套，收走南岸氯仿赤字附页离开雷宅侧廊，冷火炉依旧未生火，白厅红封问责仍悬在书房桌案上。",
+  "location_id": "LOC_LESTRADE_STUDY",
+  "meta": {
+    "time": "1882年3月3日（星期五）19:15–20:10",
+    "location": "伦敦·雷斯垂德府邸书房与侧廊",
+    "location_id": "LOC_LESTRADE_STUDY",
+    "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1",
+    "cast": [
+      "char_mc",
+      "char_clara",
+      "char_lestrade"
+    ],
+    "bgm_id": "BGM_SCOTLAND_YARD_INTRIGUE",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S27_01",
+      "term": "白厅红封问责信",
+      "category": "公文线索",
+      "unlock_node_id": "V03_S27_N04",
+      "short_def": "来自白厅内务部的紧急问责函，封口使用硬质红蜡火漆，限期核查一八八一年冬克勒肯维尔巡逻空窗旧档与交接副联。",
+      "protagonist_note": "这封红封把雷斯垂德架在火上烤，也给了克拉拉第一次跟我讲条件的机会。"
+    },
+    {
+      "tooltip_id": "TT_V03_S27_02",
+      "term": "南岸氯仿赤字附页",
+      "category": "核心物证",
+      "unlock_node_id": "V03_S27_N22",
+      "short_def": "克拉拉私自誊抄的南岸货栈收发副册附页，记录上月十四磅氯仿赤字缺口，签收处盖有作废骑缝章。",
+      "protagonist_note": "作废骑缝章加代领药材行，正好跟我先前追过的南岸毒账严丝合缝对上了。"
+    },
+    {
+      "tooltip_id": "TT_V03_S27_03",
+      "term": "旧铜别针",
+      "category": "人物细节",
+      "unlock_node_id": "V03_S27_N08",
+      "short_def": "克拉拉贴身藏在素色羊毛裙领口褶皱里的旧铜别针，在交接暗件或下定决心时会无声按住。",
+      "protagonist_note": "她不再像以前那样只顾着发抖了，摁着这枚旧别针说话时，眼里头多出一股硬劲。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S27_N01",
+      "type": "narration",
+      "text": "一八八二年三月三日，星期五，晚上七点十五分。雷斯垂德府邸书房外头的侧廊冷得发潮，铸铁火炉封着冷灰，没点半点煤块。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S27_N02"
+    },
+    {
+      "node_id": "V03_S27_N02",
+      "type": "action",
+      "text": "我扶稳头顶那顶黑丝绒面纱女帽，指尖把黑羊皮长手套的腕扣再往里紧了一格。帽纱压到下巴，暗赤铜长发与右腕那道酸蚀旧疤全藏得严严实实。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N03"
+    },
+    {
+      "node_id": "V03_S27_N03",
+      "type": "thought",
+      "text": "今晚顶着西区阿什沃斯小姐的名头上雷宅，原本只想探探白厅问话的虚实。门廊的湿冷煤味还没散，书房门缝底下漏出的灯光晃得挺急。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S27_N04"
+    },
+    {
+      "node_id": "V03_S27_N04",
+      "type": "action",
+      "text": "橡木门敞着半扇。雷斯垂德警长刚解下警用圆顶硬檐帽搁在茶几边，右手大拇指摩挲着制服前襟的铜扣。桌心摊着封拆开的硬纸信，边角沾了碎裂的白厅红封火漆，底下压着一叠克勒肯维尔巡逻值班表。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N05"
+    },
+    {
+      "node_id": "V03_S27_N05",
+      "type": "dialogue",
+      "text": "「阿什沃斯小姐，让您久等了。警署周五晚上还发急件，内务部坐暖屋里挑刺，硬要查去年冬天的旧编号，连口热饭都不叫人安生吃。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N06"
+    },
+    {
+      "node_id": "V03_S27_N06",
+      "type": "dialogue",
+      "text": "「警长太客气了。我顺路给克拉拉带了两盒西区的红茶，赶上您忙公务，站门边讨杯茶喝就成，哪敢耽误您核对卷宗呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N07"
+    },
+    {
+      "node_id": "V03_S27_N07",
+      "type": "dialogue",
+      "text": "「克拉拉，还愣在帘子外头干什么？快替阿什沃斯小姐添壶热茶。你瞧瞧这桌上的乱账，格雷格森天天在局长跟前嚼舌根，白厅红封一下来，合着全苏格兰场就我一个人办差了。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N08"
+    },
+    {
+      "node_id": "V03_S27_N08",
+      "type": "action",
+      "text": "克拉拉端着银茶盘转进来，居家只束了低髻，没戴外出帽。经过书桌边时，她左手小指顺着衣襟往里压了压，领口褶子里藏了枚旧铜别针。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N09"
+    },
+    {
+      "node_id": "V03_S27_N09",
+      "type": "dialogue",
+      "text": "「父亲，茶水刚烧开。阿什沃斯小姐坐车过来吹了风，先在侧廊帘子边暖暖手吧，书房的墨水味重，我怕熏着客人。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N10"
+    },
+    {
+      "node_id": "V03_S27_N10",
+      "type": "thought",
+      "text": "桌面上那张巡逻表被红笔圈出了两处空白，旁边写着克勒肯维尔街区和四点零五分。白厅追查的果然是那段巡逻空窗的旧档。克拉拉放茶壶时抬了眼皮，飞快瞥了侧廊冷火炉那边一眼。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S27_N11"
+    },
+    {
+      "node_id": "V03_S27_N11",
+      "type": "dialogue",
+      "text": "「别提了，那晚值班的巡警说去东口避雨，生生空了二十分钟。白厅的问责单非要我对出原始交接签收号，找不着经手人，下个月的调令就卡死在半道上了。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N12"
+    },
+    {
+      "node_id": "V03_S27_N12",
+      "type": "dialogue",
+      "text": "「父亲您慢慢查，我把这壶温掉的茶水端去外头换盏新的。阿什沃斯小姐，劳您移步门廊帮我掀一下绒帘吧，我两只手端着托盘不方便。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N13"
+    },
+    {
+      "node_id": "V03_S27_N13",
+      "type": "thought",
+      "text": "克拉拉这借口搭得够巧，偏偏雷斯垂德正烦躁着，要是现在就甩脸子撵人，我连侧廊都踏不出去。得先顺着他的脾气给句台阶，好叫他乖乖留在书桌前核编号。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S27_C1"
+    },
+    {
+      "node_id": "V03_S27_C1_A_1",
+      "type": "dialogue",
+      "text": "「警长您太辛苦啦。满苏格兰场谁不知道克勒肯维尔那片最难管，换作格雷格森去值夜班，说不定连门都找不着北呢。白厅也是挑着能干的人使唤，您先查着编号，我陪克拉拉去外头把茶兑热就来。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_A_2"
+    },
+    {
+      "node_id": "V03_S27_C1_A_2",
+      "type": "dialogue",
+      "text": "「还是阿什沃斯小姐懂规矩、明事理。那帮光会写简报的年轻小子，哪晓得雨夜巡街的苦处。去吧去吧，我这儿对着灯再翻半本底册，十分钟准能理出头绪。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_A_3"
+    },
+    {
+      "node_id": "V03_S27_C1_A_3",
+      "type": "dialogue",
+      "text": "「那父亲先歇口气，茶凉了别急着喝，我这就去换。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N18"
+    },
+    {
+      "node_id": "V03_S27_C1_B_1",
+      "type": "dialogue",
+      "text": "「白厅的红封火漆确实沉甸甸的，我从前在乡下听家父提过，沾上这印子的公文，最怕下头抄漏了交接副联。警长您手头那页旧表，缺的怕是夜班书记官签收的那半联吧。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_B_2"
+    },
+    {
+      "node_id": "V03_S27_C1_B_2",
+      "type": "dialogue",
+      "text": "「小姐眼力倒尖……咳，也没什么打紧的，不过是警署归档的老毛病，副联准是夹进旧箱子底层了。您别站在风口听我唠叨，克拉拉，快领阿什沃斯小姐去侧廊避避。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_B_3"
+    },
+    {
+      "node_id": "V03_S27_C1_B_3",
+      "type": "dialogue",
+      "text": "「哎哟，那我就不讨人嫌啦，省得您找着急了还要分心招呼客。克拉拉，咱们外头候着。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N18"
+    },
+    {
+      "node_id": "V03_S27_C1_C_1",
+      "type": "dialogue",
+      "text": "「警长您别客套啦，公事要紧。您桌边那叠红封信我连碰都不敢碰，这就替克拉拉把门帘掀着，等您理清了克勒肯维尔那几行数字，咱们再坐下喝热茶。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_C_2"
+    },
+    {
+      "node_id": "V03_S27_C1_C_2",
+      "type": "dialogue",
+      "text": "「好，好，那我就不送两步了。克拉拉，别拿太烫的壶嘴朝向客人，去廊下多添两块干炭……算了，今晚先凑合着吧，我这儿离不了人。」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C1_C_3"
+    },
+    {
+      "node_id": "V03_S27_C1_C_3",
+      "type": "dialogue",
+      "text": "「知道了父亲，我这就带小姐过去，不会耽误您核对。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N18"
+    },
+    {
+      "node_id": "V03_S27_N18",
+      "type": "action",
+      "text": "厚重的深绿绒帘在身后落下，书房里的油灯光被裁成细细一线。侧廊尽头立着那座没生火的冷火炉，壁灯拧得极暗，窗外雾气顺着玻璃缝往里钻。屋里头传来纸页翻动和警长来回踱步的皮靴声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N19"
+    },
+    {
+      "node_id": "V03_S27_N19",
+      "type": "dialogue",
+      "text": "「他那叠底册至少要翻一刻钟。梅格，别靠炉边太近，灰冷得透骨头。我刚才在茶盘底下压了样东西，你别急着声张。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N20"
+    },
+    {
+      "node_id": "V03_S27_N20",
+      "type": "dialogue",
+      "text": "「哎呀，这声梅格叫得可真干脆，连门帘后头的老爷都不怕听见呀。让我瞧瞧，克拉拉小姐大晚上冒着冷气约我过来，在茶盘底下给我藏什么宝贝呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N21"
+    },
+    {
+      "node_id": "V03_S27_N21",
+      "type": "action",
+      "text": "克拉拉退进暗影里，轻轻抬起银茶壶，从垫底的蕾丝餐巾夹层抽出一张折得方正的米黄抄纸。她的手指没像往常那样发抖，另一只手按在纸页右上角，指腹贴着领口那枚旧铜别针停了一停。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N22"
+    },
+    {
+      "node_id": "V03_S27_N22",
+      "type": "dialogue",
+      "text": "「这是我昨天下午趁档案室老书记下楼取煤，照着南岸货栈的收发副册一笔一笔抄出来的。上个月运进伦敦南岸的氯仿少了整整十四磅，签收人栏写着药材行代领，旁边盖的是作废骑缝章。这页附账跟外面传的那本毒账对得上号。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N23"
+    },
+    {
+      "node_id": "V03_S27_N23",
+      "type": "thought",
+      "text": "十四磅氯仿的赤字缺口，作废骑缝章，还有南岸货栈的记账路数。这张附页要是落到格雷格森或者白厅手里，顺着藤就能摸到我之前查过的那本毒账和克勒肯维尔空窗。她挑这时候把这页纸翻出来，可算捏准了我的软肋。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S27_N24"
+    },
+    {
+      "node_id": "V03_S27_N24",
+      "type": "dialogue",
+      "text": "「算你手脚利落，抄得真整齐。给我吧，搁你这儿万一叫令尊翻着，回头又要连累你挨吓。我带回去替你藏严实点，省得夜长梦多。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N25"
+    },
+    {
+      "node_id": "V03_S27_N25",
+      "type": "dialogue",
+      "text": "「梅格，先别急着往手套里收。前两回你要钥匙、要值班表，我都二话不说递到你手上。今天这张南岸氯仿的附页，我不能就这么白给你了。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N26"
+    },
+    {
+      "node_id": "V03_S27_N26",
+      "type": "dialogue",
+      "text": "「哦？小绵羊今儿长出硬牙齿来啦。怎么着，怕我转手卖了你？说听听吧，这回想跟我要点什么实在好处。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N27"
+    },
+    {
+      "node_id": "V03_S27_N27",
+      "type": "dialogue",
+      "text": "「你瞧见书房桌上那道白厅红封了。我父亲确实爱慕虚荣，遇事总想推给下属，可他到底姓雷斯垂德，这宅子、这份俸禄全系在他那身制服上。他要是真因为克勒肯维尔旧档进了问责庭，明天我就得被亲戚扫地出门。我不要你替他升官，我就想听你给句准话，替他留条体面退路，别叫他身败名裂。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N28"
+    },
+    {
+      "node_id": "V03_S27_N28",
+      "type": "thought",
+      "text": "这话倒实在得很。以前她躲在角落只会发抖求饶，如今看着父亲头顶压着白厅红封，反倒学会算自己的退路账了。她把手指压在米黄抄纸上不肯松劲，我要是拿空话糊弄她，今晚别想把这页附账揣出大门。",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought",
+      "next_node_id": "V03_S27_C2"
+    },
+    {
+      "node_id": "V03_S27_C2_A_1",
+      "type": "dialogue",
+      "text": "「行吧，难得你肯跟我讲实在条件。这页纸交给我，回头我会替令尊留份干净的结案草稿，把克勒肯维尔和南岸氯仿的烂账全推到货栈书记官头上。白厅要的只是个交代，令尊拿着病退函体面卸任，你这宅子也安稳。成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_A_2"
+    },
+    {
+      "node_id": "V03_S27_C2_A_2",
+      "type": "dialogue",
+      "text": "「只要你别让警署的人半夜敲我们家的门，也别把他的名字扯进毒账里，这页纸现在就是你的。往后白厅那边要再有调档动静，我先给你送信。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_A_3"
+    },
+    {
+      "node_id": "V03_S27_C2_A_3",
+      "type": "dialogue",
+      "text": "「痛快。不过丑话说在前头，病退函的时机由我定，可别叫老爷急着跟格雷格森硬顶。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N34"
+    },
+    {
+      "node_id": "V03_S27_C2_B_1",
+      "type": "dialogue",
+      "text": "「空口承诺最不值钱，你也晓得我不爱画大饼。这样，这页氯仿赤字的原抄本归我收着，我明早托报童把那晚格雷格森漏签的值班副单抄一份塞进你信箱。真到了白厅问责那天，令尊手里也有张反咬一口的底牌，总不会光着身子挨板子。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_B_2"
+    },
+    {
+      "node_id": "V03_S27_C2_B_2",
+      "type": "dialogue",
+      "text": "「有这张副单压着格雷格森，父亲起码能拖到夏季换防。行，我信你这一回。记得别叫报童走正门，塞进后巷收煤灰那个小木箱里。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_B_3"
+    },
+    {
+      "node_id": "V03_S27_C2_B_3",
+      "type": "dialogue",
+      "text": "「学聪明啦，连藏信的暗口都替我想周全了。收稳当点，明早九点前准送到。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N34"
+    },
+    {
+      "node_id": "V03_S27_C2_C_1",
+      "type": "dialogue",
+      "text": "「克拉拉，咱们明人不说暗话。我压着克勒肯维尔旧档不往外捅，令尊这顶帽子就能戴得稳稳当当。可白厅那帮人胃口大得很，光靠一次交易保不了他一辈子。不如咱们立个双面账，往后每个月南岸药材货单但凡有异常，你替我誊一份送出来，我替你把老爷那点黑底烂在箱子里。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_C_2"
+    },
+    {
+      "node_id": "V03_S27_C2_C_2",
+      "type": "dialogue",
+      "text": "「你这是要我一直替你盯档案室。……也罢，只要你说话算话，让父亲平平安安领完这几年的俸禄，我替你记这本双面账。不过梅格，往后有事别再瞒着我，让我自己猜最难受。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_C2_C_3"
+    },
+    {
+      "node_id": "V03_S27_C2_C_3",
+      "type": "dialogue",
+      "text": "「行啊，只要你不手软，我哪会撇下这么好用的帮手呢。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N34"
+    },
+    {
+      "node_id": "V03_S27_N34",
+      "type": "action",
+      "text": "书房里的皮靴声陡然停在门边，黄铜扣子磕在橡木桌沿上发出清脆一响。克拉拉松开手指，把米黄抄纸滑进我摊开的黑羊皮掌心，自己顺势把领口那枚旧铜别针按严实，端起了新烫好的茶杯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S27_N35"
+    },
+    {
+      "node_id": "V03_S27_N35",
+      "type": "dialogue",
+      "text": "「克拉拉，茶好了没有？这页旧档边角少了行红字备注，我记得去年明明压在最底下。阿什沃斯小姐还没走吧？」",
+      "speaker_label": "char_lestrade",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N36"
+    },
+    {
+      "node_id": "V03_S27_N36",
+      "type": "dialogue",
+      "text": "「来了父亲，茶刚滤净呢，我这就给您端进去。阿什沃斯小姐怕耽误您忙，正说明天白天再来拜访呢。」",
+      "speaker_label": "char_clara",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N37"
+    },
+    {
+      "node_id": "V03_S27_N37",
+      "type": "dialogue",
+      "text": "「警长您留步，别送出来了。两盒红茶搁门廊柜子上，克拉拉替我收好便是。您慢慢核对那张白厅急件，夜里风凉，早点歇着呀。」",
+      "speaker_label": "char_mc",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S27_N38"
+    },
+    {
+      "node_id": "V03_S27_N38",
+      "type": "narration",
+      "text": "晚上八点十分，我把那页南岸氯仿赤字附页贴着内衬收进暗袋，隔着黑羊皮长手套压了压黑丝绒面纱女帽。身后侧廊那座冷火炉仍旧没生火，绒帘子轻轻落下来，隔开了书房里那盏越晃越急的油灯。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S27_C1",
+      "prompt": "雷斯垂德手里攥着红封火漆信，克拉拉已经端起茶盘等在帘边。我该怎么稳住书房这头，替侧廊腾出说话的空当：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S27_C1_A",
+          "text": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_flatter_yard_record",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_A_1",
+          "label": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。",
+          "source_text": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。"
+        },
+        {
+          "choice_id": "V03_S27_C1_B",
+          "text": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_probe_red_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_B_1",
+          "label": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。",
+          "source_text": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。"
+        },
+        {
+          "choice_id": "V03_S27_C1_C",
+          "text": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_defer_to_clara_tea",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_C_1",
+          "label": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。",
+          "source_text": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。"
+        }
+      ],
+      "choice_group": "V03_S27_C1"
+    },
+    {
+      "node_id": "V03_S27_C2",
+      "prompt": "克拉拉的指尖稳稳按住氯仿赤字附页，书房里的脚步声忽然放慢。我该怎么给这笔保证定价：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S27_C2_A",
+          "text": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_pledge_retirement_letter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_A_1",
+          "label": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。",
+          "source_text": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。"
+        },
+        {
+          "choice_id": "V03_S27_C2_B",
+          "text": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_swap_copy_keep_original",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_B_1",
+          "label": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。",
+          "source_text": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。"
+        },
+        {
+          "choice_id": "V03_S27_C2_C",
+          "text": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_tie_both_to_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_C_1",
+          "label": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。",
+          "source_text": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。"
+        }
+      ],
+      "choice_group": "V03_S27_C2"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S27_N01",
+      "type": "narration",
+      "next_node_id": "V03_S27_N02",
+      "text": "一八八二年三月三日，星期五，晚上七点十五分。雷斯垂德府邸书房外头的侧廊冷得发潮，铸铁火炉封着冷灰，没点半点煤块。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S27_N02",
+      "type": "action",
+      "next_node_id": "V03_S27_N03",
+      "text": "我扶稳头顶那顶黑丝绒面纱女帽，指尖把黑羊皮长手套的腕扣再往里紧了一格。帽纱压到下巴，暗赤铜长发与右腕那道酸蚀旧疤全藏得严严实实。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N03",
+      "type": "thought",
+      "next_node_id": "V03_S27_N04",
+      "text": "今晚顶着西区阿什沃斯小姐的名头上雷宅，原本只想探探白厅问话的虚实。门廊的湿冷煤味还没散，书房门缝底下漏出的灯光晃得挺急。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S27_N04",
+      "type": "action",
+      "next_node_id": "V03_S27_N05",
+      "text": "橡木门敞着半扇。雷斯垂德警长刚解下警用圆顶硬檐帽搁在茶几边，右手大拇指摩挲着制服前襟的铜扣。桌心摊着封拆开的硬纸信，边角沾了碎裂的白厅红封火漆，底下压着一叠克勒肯维尔巡逻值班表。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N06",
+      "text": "「阿什沃斯小姐，让您久等了。警署周五晚上还发急件，内务部坐暖屋里挑刺，硬要查去年冬天的旧编号，连口热饭都不叫人安生吃。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N07",
+      "text": "「警长太客气了。我顺路给克拉拉带了两盒西区的红茶，赶上您忙公务，站门边讨杯茶喝就成，哪敢耽误您核对卷宗呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N08",
+      "text": "「克拉拉，还愣在帘子外头干什么？快替阿什沃斯小姐添壶热茶。你瞧瞧这桌上的乱账，格雷格森天天在局长跟前嚼舌根，白厅红封一下来，合着全苏格兰场就我一个人办差了。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N08",
+      "type": "action",
+      "next_node_id": "V03_S27_N09",
+      "text": "克拉拉端着银茶盘转进来，居家只束了低髻，没戴外出帽。经过书桌边时，她左手小指顺着衣襟往里压了压，领口褶子里藏了枚旧铜别针。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N10",
+      "text": "「父亲，茶水刚烧开。阿什沃斯小姐坐车过来吹了风，先在侧廊帘子边暖暖手吧，书房的墨水味重，我怕熏着客人。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N10",
+      "type": "thought",
+      "next_node_id": "V03_S27_N11",
+      "text": "桌面上那张巡逻表被红笔圈出了两处空白，旁边写着克勒肯维尔街区和四点零五分。白厅追查的果然是那段巡逻空窗的旧档。克拉拉放茶壶时抬了眼皮，飞快瞥了侧廊冷火炉那边一眼。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S27_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N12",
+      "text": "「别提了，那晚值班的巡警说去东口避雨，生生空了二十分钟。白厅的问责单非要我对出原始交接签收号，找不着经手人，下个月的调令就卡死在半道上了。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N13",
+      "text": "「父亲您慢慢查，我把这壶温掉的茶水端去外头换盏新的。阿什沃斯小姐，劳您移步门廊帮我掀一下绒帘吧，我两只手端着托盘不方便。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N13",
+      "type": "thought",
+      "next_node_id": "V03_S27_C1",
+      "text": "克拉拉这借口搭得够巧，偏偏雷斯垂德正烦躁着，要是现在就甩脸子撵人，我连侧廊都踏不出去。得先顺着他的脾气给句台阶，好叫他乖乖留在书桌前核编号。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S27_C1",
+      "type": "choice",
+      "prompt": "雷斯垂德手里攥着红封火漆信，克拉拉已经端起茶盘等在帘边。我该怎么稳住书房这头，替侧廊腾出说话的空当：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S27_C1_A",
+          "text": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_flatter_yard_record",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_A_1",
+          "label": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。",
+          "source_text": "顺着他的虚荣捧他在苏格兰场扛大梁的苦劳，主动退到侧廊候茶。"
+        },
+        {
+          "choice_id": "V03_S27_C1_B",
+          "text": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_probe_red_seal",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_B_1",
+          "label": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。",
+          "source_text": "故意提一句白厅红封火漆份量重，试探他手头到底缺哪一张签收单。"
+        },
+        {
+          "choice_id": "V03_S27_C1_C",
+          "text": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c1_defer_to_clara_tea",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C1_C_1",
+          "label": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。",
+          "source_text": "主动帮克拉拉掀开厚绒帘，催父亲别分心，先顾好自己的体面和公文。"
+        }
+      ],
+      "choice_group": "V03_S27_C1"
+    },
+    {
+      "node_id": "V03_S27_C1_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_A_2",
+      "text": "「警长您太辛苦啦。满苏格兰场谁不知道克勒肯维尔那片最难管，换作格雷格森去值夜班，说不定连门都找不着北呢。白厅也是挑着能干的人使唤，您先查着编号，我陪克拉拉去外头把茶兑热就来。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_A_3",
+      "text": "「还是阿什沃斯小姐懂规矩、明事理。那帮光会写简报的年轻小子，哪晓得雨夜巡街的苦处。去吧去吧，我这儿对着灯再翻半本底册，十分钟准能理出头绪。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N18",
+      "text": "「那父亲先歇口气，茶凉了别急着喝，我这就去换。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_B_2",
+      "text": "「白厅的红封火漆确实沉甸甸的，我从前在乡下听家父提过，沾上这印子的公文，最怕下头抄漏了交接副联。警长您手头那页旧表，缺的怕是夜班书记官签收的那半联吧。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_B_3",
+      "text": "「小姐眼力倒尖……咳，也没什么打紧的，不过是警署归档的老毛病，副联准是夹进旧箱子底层了。您别站在风口听我唠叨，克拉拉，快领阿什沃斯小姐去侧廊避避。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N18",
+      "text": "「哎哟，那我就不讨人嫌啦，省得您找着急了还要分心招呼客。克拉拉，咱们外头候着。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_C_2",
+      "text": "「警长您别客套啦，公事要紧。您桌边那叠红封信我连碰都不敢碰，这就替克拉拉把门帘掀着，等您理清了克勒肯维尔那几行数字，咱们再坐下喝热茶。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C1_C_3",
+      "text": "「好，好，那我就不送两步了。克拉拉，别拿太烫的壶嘴朝向客人，去廊下多添两块干炭……算了，今晚先凑合着吧，我这儿离不了人。」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C1_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N18",
+      "text": "「知道了父亲，我这就带小姐过去，不会耽误您核对。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N18",
+      "type": "action",
+      "next_node_id": "V03_S27_N19",
+      "text": "厚重的深绿绒帘在身后落下，书房里的油灯光被裁成细细一线。侧廊尽头立着那座没生火的冷火炉，壁灯拧得极暗，窗外雾气顺着玻璃缝往里钻。屋里头传来纸页翻动和警长来回踱步的皮靴声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N19",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N20",
+      "text": "「他那叠底册至少要翻一刻钟。梅格，别靠炉边太近，灰冷得透骨头。我刚才在茶盘底下压了样东西，你别急着声张。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N20",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N21",
+      "text": "「哎呀，这声梅格叫得可真干脆，连门帘后头的老爷都不怕听见呀。让我瞧瞧，克拉拉小姐大晚上冒着冷气约我过来，在茶盘底下给我藏什么宝贝呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N21",
+      "type": "action",
+      "next_node_id": "V03_S27_N22",
+      "text": "克拉拉退进暗影里，轻轻抬起银茶壶，从垫底的蕾丝餐巾夹层抽出一张折得方正的米黄抄纸。她的手指没像往常那样发抖，另一只手按在纸页右上角，指腹贴着领口那枚旧铜别针停了一停。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N22",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N23",
+      "text": "「这是我昨天下午趁档案室老书记下楼取煤，照着南岸货栈的收发副册一笔一笔抄出来的。上个月运进伦敦南岸的氯仿少了整整十四磅，签收人栏写着药材行代领，旁边盖的是作废骑缝章。这页附账跟外面传的那本毒账对得上号。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N23",
+      "type": "thought",
+      "next_node_id": "V03_S27_N24",
+      "text": "十四磅氯仿的赤字缺口，作废骑缝章，还有南岸货栈的记账路数。这张附页要是落到格雷格森或者白厅手里，顺着藤就能摸到我之前查过的那本毒账和克勒肯维尔空窗。她挑这时候把这页纸翻出来，可算捏准了我的软肋。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S27_N24",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N25",
+      "text": "「算你手脚利落，抄得真整齐。给我吧，搁你这儿万一叫令尊翻着，回头又要连累你挨吓。我带回去替你藏严实点，省得夜长梦多。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N25",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N26",
+      "text": "「梅格，先别急着往手套里收。前两回你要钥匙、要值班表，我都二话不说递到你手上。今天这张南岸氯仿的附页，我不能就这么白给你了。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N26",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N27",
+      "text": "「哦？小绵羊今儿长出硬牙齿来啦。怎么着，怕我转手卖了你？说听听吧，这回想跟我要点什么实在好处。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N27",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N28",
+      "text": "「你瞧见书房桌上那道白厅红封了。我父亲确实爱慕虚荣，遇事总想推给下属，可他到底姓雷斯垂德，这宅子、这份俸禄全系在他那身制服上。他要是真因为克勒肯维尔旧档进了问责庭，明天我就得被亲戚扫地出门。我不要你替他升官，我就想听你给句准话，替他留条体面退路，别叫他身败名裂。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N28",
+      "type": "thought",
+      "next_node_id": "V03_S27_C2",
+      "text": "这话倒实在得很。以前她躲在角落只会发抖求饶，如今看着父亲头顶压着白厅红封，反倒学会算自己的退路账了。她把手指压在米黄抄纸上不肯松劲，我要是拿空话糊弄她，今晚别想把这页附账揣出大门。",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S27_C2",
+      "type": "choice",
+      "prompt": "克拉拉的指尖稳稳按住氯仿赤字附页，书房里的脚步声忽然放慢。我该怎么给这笔保证定价：",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S27_C2_A",
+          "text": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_pledge_retirement_letter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_A_1",
+          "label": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。",
+          "source_text": "答应留一份只指认南岸货栈书记官的干净结案草稿，保她父亲体面退职。"
+        },
+        {
+          "choice_id": "V03_S27_C2_B",
+          "text": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_swap_copy_keep_original",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_B_1",
+          "label": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。",
+          "source_text": "答应把压着格雷格森的空窗值班副单留她防身，换走她手里这份原抄本。"
+        },
+        {
+          "choice_id": "V03_S27_C2_C",
+          "text": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s27_c2_tie_both_to_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S27_C2_C_1",
+          "label": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。",
+          "source_text": "挑明两家现在拴在一条绳上，立约让她按月誊送南岸异常货单换旧档封口。"
+        }
+      ],
+      "choice_group": "V03_S27_C2"
+    },
+    {
+      "node_id": "V03_S27_C2_A_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_A_2",
+      "text": "「行吧，难得你肯跟我讲实在条件。这页纸交给我，回头我会替令尊留份干净的结案草稿，把克勒肯维尔和南岸氯仿的烂账全推到货栈书记官头上。白厅要的只是个交代，令尊拿着病退函体面卸任，你这宅子也安稳。成不成？」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_A_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_A_3",
+      "text": "「只要你别让警署的人半夜敲我们家的门，也别把他的名字扯进毒账里，这页纸现在就是你的。往后白厅那边要再有调档动静，我先给你送信。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_A_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N34",
+      "text": "「痛快。不过丑话说在前头，病退函的时机由我定，可别叫老爷急着跟格雷格森硬顶。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_B_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_B_2",
+      "text": "「空口承诺最不值钱，你也晓得我不爱画大饼。这样，这页氯仿赤字的原抄本归我收着，我明早托报童把那晚格雷格森漏签的值班副单抄一份塞进你信箱。真到了白厅问责那天，令尊手里也有张反咬一口的底牌，总不会光着身子挨板子。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_B_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_B_3",
+      "text": "「有这张副单压着格雷格森，父亲起码能拖到夏季换防。行，我信你这一回。记得别叫报童走正门，塞进后巷收煤灰那个小木箱里。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_B_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N34",
+      "text": "「学聪明啦，连藏信的暗口都替我想周全了。收稳当点，明早九点前准送到。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_C_1",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_C_2",
+      "text": "「克拉拉，咱们明人不说暗话。我压着克勒肯维尔旧档不往外捅，令尊这顶帽子就能戴得稳稳当当。可白厅那帮人胃口大得很，光靠一次交易保不了他一辈子。不如咱们立个双面账，往后每个月南岸药材货单但凡有异常，你替我誊一份送出来，我替你把老爷那点黑底烂在箱子里。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_C_2",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_C2_C_3",
+      "text": "「你这是要我一直替你盯档案室。……也罢，只要你说话算话，让父亲平平安安领完这几年的俸禄，我替你记这本双面账。不过梅格，往后有事别再瞒着我，让我自己猜最难受。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_C2_C_3",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N34",
+      "text": "「行啊，只要你不手软，我哪会撇下这么好用的帮手呢。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N34",
+      "type": "action",
+      "next_node_id": "V03_S27_N35",
+      "text": "书房里的皮靴声陡然停在门边，黄铜扣子磕在橡木桌沿上发出清脆一响。克拉拉松开手指，把米黄抄纸滑进我摊开的黑羊皮掌心，自己顺势把领口那枚旧铜别针按严实，端起了新烫好的茶杯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S27_N35",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N36",
+      "text": "「克拉拉，茶好了没有？这页旧档边角少了行红字备注，我记得去年明明压在最底下。阿什沃斯小姐还没走吧？」",
+      "speaker_label": "char_lestrade",
+      "speaker_id": "char_lestrade",
+      "speaker": "char_lestrade",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N36",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N37",
+      "text": "「来了父亲，茶刚滤净呢，我这就给您端进去。阿什沃斯小姐怕耽误您忙，正说明天白天再来拜访呢。」",
+      "speaker_label": "char_clara",
+      "speaker_id": "char_clara",
+      "speaker": "char_clara",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N37",
+      "type": "dialogue",
+      "next_node_id": "V03_S27_N38",
+      "text": "「警长您留步，别送出来了。两盒红茶搁门廊柜子上，克拉拉替我收好便是。您慢慢核对那张白厅急件，夜里风凉，早点歇着呀。」",
+      "speaker_label": "char_mc",
+      "speaker_id": "char_mc",
+      "speaker": "char_mc",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S27_N38",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "晚上八点十分，我把那页南岸氯仿赤字附页贴着内衬收进暗袋，隔着黑羊皮长手套压了压黑丝绒面纱女帽。身后侧廊那座冷火炉仍旧没生火，绒帘子轻轻落下来，隔开了书房里那盏越晃越急的油灯。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

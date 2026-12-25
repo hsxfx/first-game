@@ -21,7 +21,8 @@
       "char_npc_harold"
     ],
     "bgm_id": null,
-    "hat_state_log": "室外浓雾夜场，梅格全程佩戴深灰炭绿旧羊毛圆帽死压暗赤铜色长发，严禁摘帽；双手全程戴黑色羊皮长手套遮掩右腕酸蚀旧疤。老哈罗德全程戴沾药灰的旧深褐鸭舌帽。莫兰戴深色压檐帽立于木桩阴影边。"
+    "hat_state_log": "室外浓雾夜场，梅格全程佩戴深灰炭绿旧羊毛圆帽死压暗赤铜色长发，严禁摘帽；双手全程戴黑色羊皮长手套遮掩右腕酸蚀旧疤。老哈罗德全程戴沾药灰的旧深褐鸭舌帽。莫兰戴深色压檐帽立于木桩阴影边。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -699,10 +700,12 @@
     {
       "node_id": "V01_S24_C1",
       "prompt": "莫兰指背翻着银币，堵在货棚暗巷口盯住了我。硬拼只会白送性命，眼下怎么应付他这句盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S24_C1_OPT1",
           "text": "缩着肩膀装怯弱，把夜访推给老哈罗德欠了货款、拉自己来认船抵账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -711,11 +714,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_A1"
+          "next_node_id": "V01_S24_C1_A1",
+          "source_text": "缩着肩膀装怯弱，把夜访推给老哈罗德欠了货款、拉自己来认船抵账。"
         },
         {
           "choice_id": "V01_S24_C1_OPT2",
           "text": "稳住嗓音装傻反问，直接试探那艘深吃水驳船和 157 号封箱的去向。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -724,11 +729,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_B1"
+          "next_node_id": "V01_S24_C1_B1",
+          "source_text": "稳住嗓音装傻反问，直接试探那艘深吃水驳船和 157 号封箱的去向。"
         },
         {
           "choice_id": "V01_S24_C1_OPT3",
           "text": "暗掐老哈罗德袖口示意他打翻提筐制造响动，借机往木箱旁退开半步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -737,17 +744,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_C1"
+          "next_node_id": "V01_S24_C1_C1",
+          "source_text": "暗掐老哈罗德袖口示意他打翻提筐制造响动，借机往木箱旁退开半步。"
         }
       ]
     },
     {
       "node_id": "V01_S24_C2",
       "prompt": "莫兰攥紧银币敲打木桩，放出最后一句冷硬警告。雾里退路敞开一线，怎么接下这局：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S24_C2_OPT1",
           "text": "垂眼乖巧应承不再凑南岸，临走软声打趣他这身枪油味在雾里太好认了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -756,11 +766,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_A1"
+          "next_node_id": "V01_S24_C2_A1",
+          "source_text": "垂眼乖巧应承不再凑南岸，临走软声打趣他这身枪油味在雾里太好认了。"
         },
         {
           "choice_id": "V01_S24_C2_OPT2",
           "text": "轻声抛出一句氯仿缺口早晚惹来巡警，提醒他动铁的动静未必压得住。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -769,11 +781,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_B1"
+          "next_node_id": "V01_S24_C2_B1",
+          "source_text": "轻声抛出一句氯仿缺口早晚惹来巡警，提醒他动铁的动静未必压得住。"
         },
         {
           "choice_id": "V01_S24_C2_OPT3",
           "text": "一句狠话不接，趁驳船拉响雾笛的一瞬拽着老哈罗德侧身退进货棚窄巷。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -782,7 +796,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_C1"
+          "next_node_id": "V01_S24_C2_C1",
+          "source_text": "一句狠话不接，趁驳船拉响雾笛的一瞬拽着老哈罗德侧身退进货棚窄巷。"
         }
       ]
     }
@@ -970,10 +985,12 @@
       "node_id": "V01_S24_C1",
       "type": "choice",
       "prompt": "莫兰指背翻着银币，堵在货棚暗巷口盯住了我。硬拼只会白送性命，眼下怎么应付他这句盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S24_C1_OPT1",
           "text": "缩着肩膀装怯弱，把夜访推给老哈罗德欠了货款、拉自己来认船抵账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -982,11 +999,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_A1"
+          "next_node_id": "V01_S24_C1_A1",
+          "source_text": "缩着肩膀装怯弱，把夜访推给老哈罗德欠了货款、拉自己来认船抵账。"
         },
         {
           "choice_id": "V01_S24_C1_OPT2",
           "text": "稳住嗓音装傻反问，直接试探那艘深吃水驳船和 157 号封箱的去向。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -995,11 +1014,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_B1"
+          "next_node_id": "V01_S24_C1_B1",
+          "source_text": "稳住嗓音装傻反问，直接试探那艘深吃水驳船和 157 号封箱的去向。"
         },
         {
           "choice_id": "V01_S24_C1_OPT3",
           "text": "暗掐老哈罗德袖口示意他打翻提筐制造响动，借机往木箱旁退开半步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1008,7 +1029,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C1_C1"
+          "next_node_id": "V01_S24_C1_C1",
+          "source_text": "暗掐老哈罗德袖口示意他打翻提筐制造响动，借机往木箱旁退开半步。"
         }
       ]
     },
@@ -1250,10 +1272,12 @@
       "node_id": "V01_S24_C2",
       "type": "choice",
       "prompt": "莫兰攥紧银币敲打木桩，放出最后一句冷硬警告。雾里退路敞开一线，怎么接下这局：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S24_C2_OPT1",
           "text": "垂眼乖巧应承不再凑南岸，临走软声打趣他这身枪油味在雾里太好认了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1262,11 +1286,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_A1"
+          "next_node_id": "V01_S24_C2_A1",
+          "source_text": "垂眼乖巧应承不再凑南岸，临走软声打趣他这身枪油味在雾里太好认了。"
         },
         {
           "choice_id": "V01_S24_C2_OPT2",
           "text": "轻声抛出一句氯仿缺口早晚惹来巡警，提醒他动铁的动静未必压得住。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1275,11 +1301,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_B1"
+          "next_node_id": "V01_S24_C2_B1",
+          "source_text": "轻声抛出一句氯仿缺口早晚惹来巡警，提醒他动铁的动静未必压得住。"
         },
         {
           "choice_id": "V01_S24_C2_OPT3",
           "text": "一句狠话不接，趁驳船拉响雾笛的一瞬拽着老哈罗德侧身退进货棚窄巷。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1288,7 +1316,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S24_C2_C1"
+          "next_node_id": "V01_S24_C2_C1",
+          "source_text": "一句狠话不接，趁驳船拉响雾笛的一瞬拽着老哈罗德侧身退进货棚窄巷。"
         }
       ]
     },

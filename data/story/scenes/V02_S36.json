@@ -20,7 +20,8 @@
       "char_joan"
     ],
     "bgm_id": null,
-    "hat_state_log": "全程室内深夜，两人均不戴外出帽；夏洛蒂深灰猎鹿帽搁于行囊旁，琼深绿圆帽挂门后衣架。"
+    "hat_state_log": "全程室内深夜，两人均不戴外出帽；夏洛蒂深灰猎鹿帽搁于行囊旁，琼深绿圆帽挂门后衣架。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -616,10 +617,12 @@
     {
       "node_id": "V02_S36_C1",
       "prompt": "帕丁顿早班车明早发车，迈克罗夫特反常地没有拦截，素数编号却恰好跳向德文郡。你如何定性这趟达特穆尔之行？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S36_C1_A",
           "text": "按实局准备，带齐全套化验箱去荒原掘根",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -629,11 +632,13 @@
             }
           ],
           "next_node_id": "V02_S36_N015A",
-          "label": "按实局准备，带齐全套化验箱去荒原掘根"
+          "label": "按实局准备，带齐全套化验箱去荒原掘根",
+          "source_text": "按实局准备，带齐全套化验箱去荒原掘根"
         },
         {
           "choice_id": "V02_S36_C1_B",
           "text": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -643,11 +648,13 @@
             }
           ],
           "next_node_id": "V02_S36_N015B",
-          "label": "判定为调虎离山，高调西行逼伦敦暗手现形"
+          "label": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "source_text": "判定为调虎离山，高调西行逼伦敦暗手现形"
         },
         {
           "choice_id": "V02_S36_C1_C",
           "text": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -657,17 +664,20 @@
             }
           ],
           "next_node_id": "V02_S36_N015C",
-          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实"
+          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "source_text": "双轨留后手，伦敦布好空城灯火再南下验虚实"
         }
       ]
     },
     {
       "node_id": "V02_S36_C2",
       "prompt": "面对尚未掌握铁证却极度危险的梅格·凯恩，启程前你决定如何处置这颗棋子？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S36_C2_A",
           "text": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -677,11 +687,13 @@
             }
           ],
           "next_node_id": "V02_S36_N023A",
-          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅"
+          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "source_text": "把她留在伦敦，派报童盯紧白教堂与雷宅"
         },
         {
           "choice_id": "V02_S36_C2_B",
           "text": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -691,11 +703,13 @@
             }
           ],
           "next_node_id": "V02_S36_N023B",
-          "label": "放半截消息作饵，干脆诱她一同南下沼泽"
+          "label": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "source_text": "放半截消息作饵，干脆诱她一同南下沼泽"
         },
         {
           "choice_id": "V02_S36_C2_C",
           "text": "临行断掉联系与药管，逼她背后的主子露面",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -705,7 +719,8 @@
             }
           ],
           "next_node_id": "V02_S36_N023C",
-          "label": "临行断掉联系与药管，逼她背后的主子露面"
+          "label": "临行断掉联系与药管，逼她背后的主子露面",
+          "source_text": "临行断掉联系与药管，逼她背后的主子露面"
         }
       ]
     }
@@ -895,10 +910,12 @@
       "node_id": "V02_S36_C1",
       "type": "choice",
       "prompt": "帕丁顿早班车明早发车，迈克罗夫特反常地没有拦截，素数编号却恰好跳向德文郡。你如何定性这趟达特穆尔之行？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S36_C1_A",
           "text": "按实局准备，带齐全套化验箱去荒原掘根",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -908,11 +925,13 @@
             }
           ],
           "next_node_id": "V02_S36_N015A",
-          "label": "按实局准备，带齐全套化验箱去荒原掘根"
+          "label": "按实局准备，带齐全套化验箱去荒原掘根",
+          "source_text": "按实局准备，带齐全套化验箱去荒原掘根"
         },
         {
           "choice_id": "V02_S36_C1_B",
           "text": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -922,11 +941,13 @@
             }
           ],
           "next_node_id": "V02_S36_N015B",
-          "label": "判定为调虎离山，高调西行逼伦敦暗手现形"
+          "label": "判定为调虎离山，高调西行逼伦敦暗手现形",
+          "source_text": "判定为调虎离山，高调西行逼伦敦暗手现形"
         },
         {
           "choice_id": "V02_S36_C1_C",
           "text": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -936,7 +957,8 @@
             }
           ],
           "next_node_id": "V02_S36_N015C",
-          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实"
+          "label": "双轨留后手，伦敦布好空城灯火再南下验虚实",
+          "source_text": "双轨留后手，伦敦布好空城灯火再南下验虚实"
         }
       ]
     },
@@ -1100,10 +1122,12 @@
       "node_id": "V02_S36_C2",
       "type": "choice",
       "prompt": "面对尚未掌握铁证却极度危险的梅格·凯恩，启程前你决定如何处置这颗棋子？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S36_C2_A",
           "text": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1113,11 +1137,13 @@
             }
           ],
           "next_node_id": "V02_S36_N023A",
-          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅"
+          "label": "把她留在伦敦，派报童盯紧白教堂与雷宅",
+          "source_text": "把她留在伦敦，派报童盯紧白教堂与雷宅"
         },
         {
           "choice_id": "V02_S36_C2_B",
           "text": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1127,11 +1153,13 @@
             }
           ],
           "next_node_id": "V02_S36_N023B",
-          "label": "放半截消息作饵，干脆诱她一同南下沼泽"
+          "label": "放半截消息作饵，干脆诱她一同南下沼泽",
+          "source_text": "放半截消息作饵，干脆诱她一同南下沼泽"
         },
         {
           "choice_id": "V02_S36_C2_C",
           "text": "临行断掉联系与药管，逼她背后的主子露面",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1141,7 +1169,8 @@
             }
           ],
           "next_node_id": "V02_S36_N023C",
-          "label": "临行断掉联系与药管，逼她背后的主子露面"
+          "label": "临行断掉联系与药管，逼她背后的主子露面",
+          "source_text": "临行断掉联系与药管，逼她背后的主子露面"
         }
       ]
     },

@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "室外及后院廊下梅格全程戴深灰炭绿旧羊毛圆帽严遮红发（apothecary_hatted_petite），黑羊皮长手套遮盖右腕旧疤；克拉拉在家规下戴蕾丝束带软帽（lace_bonnet_obedient）；雷斯垂德归家后将警用硬檐圆顶礼帽扣在门厅木架上。0 穿帮。"
+    "hat_state_log": "室外及后院廊下梅格全程戴深灰炭绿旧羊毛圆帽严遮红发（apothecary_hatted_petite），黑羊皮长手套遮盖右腕旧疤；克拉拉在家规下戴蕾丝束带软帽（lace_bonnet_obedient）；雷斯垂德归家后将警用硬檐圆顶礼帽扣在门厅木架上。0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -769,10 +770,12 @@
     {
       "node_id": "V01_S03_C1",
       "prompt": "克拉拉把门缝挡得死紧，手腕却还捏着那张红字催款单。趁她伸手接纸，怎么试探她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S03_C1_OPT1",
           "text": "低眉顺眼递收据，顺嘴提醒她催款单折角露在外面了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -781,11 +784,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_A1"
+          "next_node_id": "V01_S03_C1_A1",
+          "source_text": "低眉顺眼递收据，顺嘴提醒她催款单折角露在外面了。"
         },
         {
           "choice_id": "V01_S03_C1_OPT2",
           "text": "装作嘴快，笑眯眯提一句在誊写铺听人嚼舌根说西区债主催亲事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -794,11 +799,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_B1"
+          "next_node_id": "V01_S03_C1_B1",
+          "source_text": "装作嘴快，笑眯眯提一句在誊写铺听人嚼舌根说西区债主催亲事。"
         },
         {
           "choice_id": "V01_S03_C1_OPT3",
           "text": "指着收据背面的蓝黑墨水编号，直接问是不是警局二楼档案室漏抄的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -807,17 +814,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_C1"
+          "next_node_id": "V01_S03_C1_C1",
+          "source_text": "指着收据背面的蓝黑墨水编号，直接问是不是警局二楼档案室漏抄的。"
         }
       ]
     },
     {
       "node_id": "V01_S03_C2",
       "prompt": "死警警徽丢了的消息就在这儿，雷斯垂德被催得正急。临走前怎么留这个钩子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S03_C2_OPT1",
           "text": "装傻打听那枚失窃警徽，顺嘴留话万一拾荒的捡到了可以往这儿送。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -826,11 +836,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_A1"
+          "next_node_id": "V01_S03_C2_A1",
+          "source_text": "装傻打听那枚失窃警徽，顺嘴留话万一拾荒的捡到了可以往这儿送。"
         },
         {
           "choice_id": "V01_S03_C2_OPT2",
           "text": "压低嗓子递个生意话头，说东区有手脚干净的抄书匠能替小姐理账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -839,11 +851,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_B1"
+          "next_node_id": "V01_S03_C2_B1",
+          "source_text": "压低嗓子递个生意话头，说东区有手脚干净的抄书匠能替小姐理账。"
         },
         {
           "choice_id": "V01_S03_C2_OPT3",
           "text": "把随身多余的旧黄铜药房别针压在收据角上，装乖说是替她夹账本用的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -857,7 +871,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_C1"
+          "next_node_id": "V01_S03_C2_C1",
+          "source_text": "把随身多余的旧黄铜药房别针压在收据角上，装乖说是替她夹账本用的。"
         }
       ]
     }
@@ -1033,10 +1048,12 @@
       "node_id": "V01_S03_C1",
       "type": "choice",
       "prompt": "克拉拉把门缝挡得死紧，手腕却还捏着那张红字催款单。趁她伸手接纸，怎么试探她：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S03_C1_OPT1",
           "text": "低眉顺眼递收据，顺嘴提醒她催款单折角露在外面了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1045,11 +1062,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_A1"
+          "next_node_id": "V01_S03_C1_A1",
+          "source_text": "低眉顺眼递收据，顺嘴提醒她催款单折角露在外面了。"
         },
         {
           "choice_id": "V01_S03_C1_OPT2",
           "text": "装作嘴快，笑眯眯提一句在誊写铺听人嚼舌根说西区债主催亲事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1058,11 +1077,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_B1"
+          "next_node_id": "V01_S03_C1_B1",
+          "source_text": "装作嘴快，笑眯眯提一句在誊写铺听人嚼舌根说西区债主催亲事。"
         },
         {
           "choice_id": "V01_S03_C1_OPT3",
           "text": "指着收据背面的蓝黑墨水编号，直接问是不是警局二楼档案室漏抄的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1071,7 +1092,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C1_C1"
+          "next_node_id": "V01_S03_C1_C1",
+          "source_text": "指着收据背面的蓝黑墨水编号，直接问是不是警局二楼档案室漏抄的。"
         }
       ]
     },
@@ -1339,10 +1361,12 @@
       "node_id": "V01_S03_C2",
       "type": "choice",
       "prompt": "死警警徽丢了的消息就在这儿，雷斯垂德被催得正急。临走前怎么留这个钩子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S03_C2_OPT1",
           "text": "装傻打听那枚失窃警徽，顺嘴留话万一拾荒的捡到了可以往这儿送。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1351,11 +1375,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_A1"
+          "next_node_id": "V01_S03_C2_A1",
+          "source_text": "装傻打听那枚失窃警徽，顺嘴留话万一拾荒的捡到了可以往这儿送。"
         },
         {
           "choice_id": "V01_S03_C2_OPT2",
           "text": "压低嗓子递个生意话头，说东区有手脚干净的抄书匠能替小姐理账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1364,11 +1390,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_B1"
+          "next_node_id": "V01_S03_C2_B1",
+          "source_text": "压低嗓子递个生意话头，说东区有手脚干净的抄书匠能替小姐理账。"
         },
         {
           "choice_id": "V01_S03_C2_OPT3",
           "text": "把随身多余的旧黄铜药房别针压在收据角上，装乖说是替她夹账本用的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1382,7 +1410,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S03_C2_C1"
+          "next_node_id": "V01_S03_C2_C1",
+          "source_text": "把随身多余的旧黄铜药房别针压在收据角上，装乖说是替她夹账本用的。"
         }
       ]
     },

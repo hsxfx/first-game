@@ -21,7 +21,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内场：夏洛蒂与琼均无帽（home_robe / home_cardigan）；梅格短时上门全程佩戴旧毛呢帽严遮红发（apothecary_hatted_petite），仅在 V01_S06_N020 接受包扎时褪下右手手套并略微退开右袖口，结束前 V01_S06_N040 戴回手套、压稳帽檐，0 穿帮。"
+    "hat_state_log": "室内场：夏洛蒂与琼均无帽（home_robe / home_cardigan）；梅格短时上门全程佩戴旧毛呢帽严遮红发（apothecary_hatted_petite），仅在 V01_S06_N020 接受包扎时褪下右手手套并略微退开右袖口，结束前 V01_S06_N040 戴回手套、压稳帽檐，0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -898,10 +899,12 @@
     {
       "node_id": "V01_S06_C1",
       "prompt": "琼一眼看穿了腕上的酸蚀旧疤，正等着我交代。壁炉光晃得人发烫，我该怎么接她这话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S06_C1_OPT1",
           "text": "装乖垂眼，推说是打翻了洗瓶子的酸水留下的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -910,11 +913,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_A1"
+          "next_node_id": "V01_S06_C1_A1",
+          "source_text": "装乖垂眼，推说是打翻了洗瓶子的酸水留下的。"
         },
         {
           "choice_id": "V01_S06_C1_OPT2",
           "text": "不退不躲，反过来轻点她按着左肩锁骨的小动作，试探她的旧伤。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -923,11 +928,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_B1"
+          "next_node_id": "V01_S06_C1_B1",
+          "source_text": "不退不躲，反过来轻点她按着左肩锁骨的小动作，试探她的旧伤。"
         },
         {
           "choice_id": "V01_S06_C1_OPT3",
           "text": "弯眼笑笑认下半句，承认碰过烈药，顺势反问她敢不敢追查到底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -936,17 +943,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_C1"
+          "next_node_id": "V01_S06_C1_C1",
+          "source_text": "弯眼笑笑认下半句，承认碰过烈药，顺势反问她敢不敢追查到底。"
         }
       ]
     },
     {
       "node_id": "V01_S06_C2",
       "prompt": "琼的称呼一下退回了冷硬的姓氏，桌角的手稿和纸条正摊着。该怎么圆场：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S06_C2_OPT1",
           "text": "笑眯眯夸她字迹工整，顺嘴问那绯红斗篷是不是新故事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -965,11 +975,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_A1"
+          "next_node_id": "V01_S06_C2_A1",
+          "source_text": "笑眯眯夸她字迹工整，顺嘴问那绯红斗篷是不是新故事。"
         },
         {
           "choice_id": "V01_S06_C2_OPT2",
           "text": "假装无意念出稿纸边划掉的字，戳她把血色抹得太干净。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -988,11 +1000,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_B1"
+          "next_node_id": "V01_S06_C2_B1",
+          "source_text": "假装无意念出稿纸边划掉的字，戳她把血色抹得太干净。"
         },
         {
           "choice_id": "V01_S06_C2_OPT3",
           "text": "压低声音提醒她披红斗篷的人不止一个，顺势谈个条件。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1011,7 +1025,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_C1"
+          "next_node_id": "V01_S06_C2_C1",
+          "source_text": "压低声音提醒她披红斗篷的人不止一个，顺势谈个条件。"
         }
       ]
     }
@@ -1330,10 +1345,12 @@
       "node_id": "V01_S06_C1",
       "type": "choice",
       "prompt": "琼一眼看穿了腕上的酸蚀旧疤，正等着我交代。壁炉光晃得人发烫，我该怎么接她这话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S06_C1_OPT1",
           "text": "装乖垂眼，推说是打翻了洗瓶子的酸水留下的。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1342,11 +1359,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_A1"
+          "next_node_id": "V01_S06_C1_A1",
+          "source_text": "装乖垂眼，推说是打翻了洗瓶子的酸水留下的。"
         },
         {
           "choice_id": "V01_S06_C1_OPT2",
           "text": "不退不躲，反过来轻点她按着左肩锁骨的小动作，试探她的旧伤。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1355,11 +1374,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_B1"
+          "next_node_id": "V01_S06_C1_B1",
+          "source_text": "不退不躲，反过来轻点她按着左肩锁骨的小动作，试探她的旧伤。"
         },
         {
           "choice_id": "V01_S06_C1_OPT3",
           "text": "弯眼笑笑认下半句，承认碰过烈药，顺势反问她敢不敢追查到底。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1368,7 +1389,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C1_C1"
+          "next_node_id": "V01_S06_C1_C1",
+          "source_text": "弯眼笑笑认下半句，承认碰过烈药，顺势反问她敢不敢追查到底。"
         }
       ]
     },
@@ -1610,10 +1632,12 @@
       "node_id": "V01_S06_C2",
       "type": "choice",
       "prompt": "琼的称呼一下退回了冷硬的姓氏，桌角的手稿和纸条正摊着。该怎么圆场：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S06_C2_OPT1",
           "text": "笑眯眯夸她字迹工整，顺嘴问那绯红斗篷是不是新故事。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1632,11 +1656,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_A1"
+          "next_node_id": "V01_S06_C2_A1",
+          "source_text": "笑眯眯夸她字迹工整，顺嘴问那绯红斗篷是不是新故事。"
         },
         {
           "choice_id": "V01_S06_C2_OPT2",
           "text": "假装无意念出稿纸边划掉的字，戳她把血色抹得太干净。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1655,11 +1681,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_B1"
+          "next_node_id": "V01_S06_C2_B1",
+          "source_text": "假装无意念出稿纸边划掉的字，戳她把血色抹得太干净。"
         },
         {
           "choice_id": "V01_S06_C2_OPT3",
           "text": "压低声音提醒她披红斗篷的人不止一个，顺势谈个条件。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1678,7 +1706,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S06_C2_C1"
+          "next_node_id": "V01_S06_C2_C1",
+          "source_text": "压低声音提醒她披红斗篷的人不止一个，顺势谈个条件。"
         }
       ]
     },

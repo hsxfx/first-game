@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进屋试装前摘下深灰旧羊毛圆帽，露暗赤铜长发；右腕全程扣严黑羊皮长手套遮酸蚀旧疤；出门前首次戴上黑丝绒面纱女帽压严赤铜长发。艾琳在室内未戴礼帽，黑羽酒红宽檐礼帽搁在木架上。"
+    "hat_state_log": "梅格进屋试装前摘下深灰旧羊毛圆帽，露暗赤铜长发；右腕全程扣严黑羊皮长手套遮酸蚀旧疤；出门前首次戴上黑丝绒面纱女帽压严赤铜长发。艾琳在室内未戴礼帽，黑羽酒红宽檐礼帽搁在木架上。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -616,10 +617,12 @@
     {
       "node_id": "V01_S21_C1",
       "prompt": "艾琳盯上了我的黑羊皮长手套，我可不能让酸蚀旧疤露出来。怎么打发她的疑心：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S21_C1_OPT1",
           "text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -628,11 +631,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_A1"
+          "next_node_id": "V01_S21_C1_A1",
+          "source_text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。"
         },
         {
           "choice_id": "V01_S21_C1_OPT2",
           "text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -641,11 +646,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_B1"
+          "next_node_id": "V01_S21_C1_B1",
+          "source_text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。"
         },
         {
           "choice_id": "V01_S21_C1_OPT3",
           "text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -654,17 +661,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_C1"
+          "next_node_id": "V01_S21_C1_C1",
+          "source_text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。"
         }
       ]
     },
     {
       "node_id": "V01_S21_C2",
       "prompt": "艾琳板起脸拿名伶的架势磨我的口音和步态。第二遍试炼，我该端出哪一副西区派头：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S21_C2_OPT1",
           "text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -673,11 +683,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_A1"
+          "next_node_id": "V01_S21_C2_A1",
+          "source_text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。"
         },
         {
           "choice_id": "V01_S21_C2_OPT2",
           "text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -686,11 +698,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_B1"
+          "next_node_id": "V01_S21_C2_B1",
+          "source_text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。"
         },
         {
           "choice_id": "V01_S21_C2_OPT3",
           "text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -699,7 +713,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_C1"
+          "next_node_id": "V01_S21_C2_C1",
+          "source_text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。"
         }
       ]
     }
@@ -837,10 +852,12 @@
       "node_id": "V01_S21_C1",
       "type": "choice",
       "prompt": "艾琳盯上了我的黑羊皮长手套，我可不能让酸蚀旧疤露出来。怎么打发她的疑心：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S21_C1_OPT1",
           "text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -849,11 +866,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_A1"
+          "next_node_id": "V01_S21_C1_A1",
+          "source_text": "顺嘴哄她说是白教堂冬天手背冻裂难看，戴黑皮手套既保暖又压得住气场。"
         },
         {
           "choice_id": "V01_S21_C1_OPT2",
           "text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -862,11 +881,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_B1"
+          "next_node_id": "V01_S21_C1_B1",
+          "source_text": "抬起右手晃了晃，笑称干过药房活的人指尖粗糙，遮严实才像体面孤女。"
         },
         {
           "choice_id": "V01_S21_C1_OPT3",
           "text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -875,7 +896,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C1_C1"
+          "next_node_id": "V01_S21_C1_C1",
+          "source_text": "反将一军，打趣艾琳左手那枚空心银戒，说俩人各自留点防身底牌才公平。"
         }
       ]
     },
@@ -1078,10 +1100,12 @@
       "node_id": "V01_S21_C2",
       "type": "choice",
       "prompt": "艾琳板起脸拿名伶的架势磨我的口音和步态。第二遍试炼，我该端出哪一副西区派头：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S21_C2_OPT1",
           "text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1090,11 +1114,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_A1"
+          "next_node_id": "V01_S21_C2_A1",
+          "source_text": "照她教的压低胸腔尾音，报出「阿什沃斯小姐」的假名，冷淡又骄矜地重念一遍。"
         },
         {
           "choice_id": "V01_S21_C2_OPT2",
           "text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1103,11 +1129,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_B1"
+          "next_node_id": "V01_S21_C2_B1",
+          "source_text": "换一副柔弱孤女的怯生生腔调，声细如蚊却字字咬清，让人不忍心盘问。"
         },
         {
           "choice_id": "V01_S21_C2_OPT3",
           "text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1116,7 +1144,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S21_C2_C1"
+          "next_node_id": "V01_S21_C2_C1",
+          "source_text": "故意学着艾琳刚才挑尾音的舞台腔反逗她一遍，顺势问清波西米亚客的站位。"
         }
       ]
     },

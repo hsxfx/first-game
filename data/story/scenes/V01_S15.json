@@ -21,7 +21,8 @@
       "char_joan"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进门后在起居室脱下深灰炭绿旧羊毛圆帽，露出暗赤铜长发，出门前显式重新戴帽压发，全程戴黑羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂室内未戴猎鹿帽（帽搁在扶手椅旁触手可及处），琼室内未戴外出圆帽。"
+    "hat_state_log": "梅格进门后在起居室脱下深灰炭绿旧羊毛圆帽，露出暗赤铜长发，出门前显式重新戴帽压发，全程戴黑羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂室内未戴猎鹿帽（帽搁在扶手椅旁触手可及处），琼室内未戴外出圆帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -685,10 +686,12 @@
     {
       "node_id": "V01_S15_C1",
       "prompt": "夏洛蒂直接拎出上一批第三支空管敲打奎宁苦味，琼还在旁边盯着我的手套。先怎么接这记暗枪：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S15_C1_OPT1",
           "text": "垂眼示弱装作听不懂药理，把锅推给白教堂药房受潮，只说自己是个照单抓药的学徒。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -697,11 +700,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_A1"
+          "next_node_id": "V01_S15_C1_A1",
+          "source_text": "垂眼示弱装作听不懂药理，把锅推给白教堂药房受潮，只说自己是个照单抓药的学徒。"
         },
         {
           "choice_id": "V01_S15_C1_OPT2",
           "text": "笑嘻嘻顶回半句，说苦味能拖慢瘾头发作，正好帮华生医生盯着您少抽两口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -710,11 +715,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_B1"
+          "next_node_id": "V01_S15_C1_B1",
+          "source_text": "笑嘻嘻顶回半句，说苦味能拖慢瘾头发作，正好帮华生医生盯着您少抽两口。"
         },
         {
           "choice_id": "V01_S15_C1_OPT3",
           "text": "干脆承认蜡封是我补按的，顺嘴反问她既然嫌苦，怎么还是把三支都抽见底了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -723,17 +730,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_C1"
+          "next_node_id": "V01_S15_C1_C1",
+          "source_text": "干脆承认蜡封是我补按的，顺嘴反问她既然嫌苦，怎么还是把三支都抽见底了。"
         }
       ]
     },
     {
       "node_id": "V01_S15_C2",
       "prompt": "夏洛蒂故意摊开半掩的「157」素数草稿盯住我的眼睛，琼的手也搭在了药箱铜扣上。怎么接这回合：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S15_C2_OPT1",
           "text": "装作不耐烦地移开视线，撇嘴说自己只认得金镑和先令，哪看得懂西区老爷的涂鸦。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -742,11 +752,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_A1"
+          "next_node_id": "V01_S15_C2_A1",
+          "source_text": "装作不耐烦地移开视线，撇嘴说自己只认得金镑和先令，哪看得懂西区老爷的涂鸦。"
         },
         {
           "choice_id": "V01_S15_C2_OPT2",
           "text": "歪头故意凑趣猜成药材磅数或门牌号，装傻把夏洛蒂气得说不出话。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -755,11 +767,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_B1"
+          "next_node_id": "V01_S15_C2_B1",
+          "source_text": "歪头故意凑趣猜成药材磅数或门牌号，装傻把夏洛蒂气得说不出话。"
         },
         {
           "choice_id": "V01_S15_C2_OPT3",
           "text": "轻飘飘反问这数像不像码头货仓的封箱编号，只给半句风声不吐来历。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -768,7 +782,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_C1"
+          "next_node_id": "V01_S15_C2_C1",
+          "source_text": "轻飘飘反问这数像不像码头货仓的封箱编号，只给半句风声不吐来历。"
         }
       ]
     }
@@ -893,10 +908,12 @@
       "node_id": "V01_S15_C1",
       "type": "choice",
       "prompt": "夏洛蒂直接拎出上一批第三支空管敲打奎宁苦味，琼还在旁边盯着我的手套。先怎么接这记暗枪：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S15_C1_OPT1",
           "text": "垂眼示弱装作听不懂药理，把锅推给白教堂药房受潮，只说自己是个照单抓药的学徒。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -905,11 +922,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_A1"
+          "next_node_id": "V01_S15_C1_A1",
+          "source_text": "垂眼示弱装作听不懂药理，把锅推给白教堂药房受潮，只说自己是个照单抓药的学徒。"
         },
         {
           "choice_id": "V01_S15_C1_OPT2",
           "text": "笑嘻嘻顶回半句，说苦味能拖慢瘾头发作，正好帮华生医生盯着您少抽两口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -918,11 +937,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_B1"
+          "next_node_id": "V01_S15_C1_B1",
+          "source_text": "笑嘻嘻顶回半句，说苦味能拖慢瘾头发作，正好帮华生医生盯着您少抽两口。"
         },
         {
           "choice_id": "V01_S15_C1_OPT3",
           "text": "干脆承认蜡封是我补按的，顺嘴反问她既然嫌苦，怎么还是把三支都抽见底了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -931,7 +952,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C1_C1"
+          "next_node_id": "V01_S15_C1_C1",
+          "source_text": "干脆承认蜡封是我补按的，顺嘴反问她既然嫌苦，怎么还是把三支都抽见底了。"
         }
       ]
     },
@@ -1171,10 +1193,12 @@
       "node_id": "V01_S15_C2",
       "type": "choice",
       "prompt": "夏洛蒂故意摊开半掩的「157」素数草稿盯住我的眼睛，琼的手也搭在了药箱铜扣上。怎么接这回合：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S15_C2_OPT1",
           "text": "装作不耐烦地移开视线，撇嘴说自己只认得金镑和先令，哪看得懂西区老爷的涂鸦。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1183,11 +1207,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_A1"
+          "next_node_id": "V01_S15_C2_A1",
+          "source_text": "装作不耐烦地移开视线，撇嘴说自己只认得金镑和先令，哪看得懂西区老爷的涂鸦。"
         },
         {
           "choice_id": "V01_S15_C2_OPT2",
           "text": "歪头故意凑趣猜成药材磅数或门牌号，装傻把夏洛蒂气得说不出话。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1196,11 +1222,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_B1"
+          "next_node_id": "V01_S15_C2_B1",
+          "source_text": "歪头故意凑趣猜成药材磅数或门牌号，装傻把夏洛蒂气得说不出话。"
         },
         {
           "choice_id": "V01_S15_C2_OPT3",
           "text": "轻飘飘反问这数像不像码头货仓的封箱编号，只给半句风声不吐来历。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1209,7 +1237,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S15_C2_C1"
+          "next_node_id": "V01_S15_C2_C1",
+          "source_text": "轻飘飘反问这数像不像码头货仓的封箱编号，只给半句风声不吐来历。"
         }
       ]
     },

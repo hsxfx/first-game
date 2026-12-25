@@ -21,7 +21,8 @@
       "char_moran"
     ],
     "bgm_id": null,
-    "hat_state_log": "户外浓雾环境下，梅格全程压低深灰旧圆帽严遮红发并戴黑羊皮手套；伊芙琳·万斯戴素净深灰硬檐小礼帽、领口别无徽记旧铜针；莫兰上校戴猎装软帽。0 穿帮。"
+    "hat_state_log": "户外浓雾环境下，梅格全程压低深灰旧圆帽严遮红发并戴黑羊皮手套；伊芙琳·万斯戴素净深灰硬檐小礼帽、领口别无徽记旧铜针；莫兰上校戴猎装软帽。0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -699,10 +700,12 @@
     {
       "node_id": "V01_S13_C1",
       "prompt": "莫兰的手还卡在我肩后，伊芙琳盯着我怀里的旧货单。我怎么先稳住局面：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S13_C1_OPT1",
           "text": "立刻缩肩发抖，举起旧货单装作替老哈罗德跑腿的胆小丫头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -711,11 +714,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_A1"
+          "next_node_id": "V01_S13_C1_A1",
+          "source_text": "立刻缩肩发抖，举起旧货单装作替老哈罗德跑腿的胆小丫头。"
         },
         {
           "choice_id": "V01_S13_C1_OPT2",
           "text": "顺着莫兰的话承认右腕受过冻伤，先报出老哈罗德的名号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -724,11 +729,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_B1"
+          "next_node_id": "V01_S13_C1_B1",
+          "source_text": "顺着莫兰的话承认右腕受过冻伤，先报出老哈罗德的名号。"
         },
         {
           "choice_id": "V01_S13_C1_OPT3",
           "text": "借着讨饶低头，余光斜扫铁桌边压着账册的火漆封泥。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -737,17 +744,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_C1"
+          "next_node_id": "V01_S13_C1_C1",
+          "source_text": "借着讨饶低头，余光斜扫铁桌边压着账册的火漆封泥。"
         }
       ]
     },
     {
       "node_id": "V01_S13_C2",
       "prompt": "伊芙琳松了口风，可莫兰的视线还像枪口一样锁在我背心上。临走前最后一句，我怎么收口：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S13_C2_OPT1",
           "text": "磕磕绊绊地赌咒发誓，保证今晚绝不往南岸迈出半步，也不提半个字。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -756,11 +766,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_A1"
+          "next_node_id": "V01_S13_C2_A1",
+          "source_text": "磕磕绊绊地赌咒发誓，保证今晚绝不往南岸迈出半步，也不提半个字。"
         },
         {
           "choice_id": "V01_S13_C2_OPT2",
           "text": "顺势替老哈罗德讨一句口信，问贵东家什么时候肯恢复正常供货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -769,11 +781,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_B1"
+          "next_node_id": "V01_S13_C2_B1",
+          "source_text": "顺势替老哈罗德讨一句口信，问贵东家什么时候肯恢复正常供货。"
         },
         {
           "choice_id": "V01_S13_C2_OPT3",
           "text": "故意提醒他们那位工头刚才脸色发青，说不定早就起了私心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -782,7 +796,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_C1"
+          "next_node_id": "V01_S13_C2_C1",
+          "source_text": "故意提醒他们那位工头刚才脸色发青，说不定早就起了私心。"
         }
       ]
     }
@@ -1010,10 +1025,12 @@
       "node_id": "V01_S13_C1",
       "type": "choice",
       "prompt": "莫兰的手还卡在我肩后，伊芙琳盯着我怀里的旧货单。我怎么先稳住局面：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S13_C1_OPT1",
           "text": "立刻缩肩发抖，举起旧货单装作替老哈罗德跑腿的胆小丫头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1022,11 +1039,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_A1"
+          "next_node_id": "V01_S13_C1_A1",
+          "source_text": "立刻缩肩发抖，举起旧货单装作替老哈罗德跑腿的胆小丫头。"
         },
         {
           "choice_id": "V01_S13_C1_OPT2",
           "text": "顺着莫兰的话承认右腕受过冻伤，先报出老哈罗德的名号。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1035,11 +1054,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_B1"
+          "next_node_id": "V01_S13_C1_B1",
+          "source_text": "顺着莫兰的话承认右腕受过冻伤，先报出老哈罗德的名号。"
         },
         {
           "choice_id": "V01_S13_C1_OPT3",
           "text": "借着讨饶低头，余光斜扫铁桌边压着账册的火漆封泥。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1048,7 +1069,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C1_C1"
+          "next_node_id": "V01_S13_C1_C1",
+          "source_text": "借着讨饶低头，余光斜扫铁桌边压着账册的火漆封泥。"
         }
       ]
     },
@@ -1303,10 +1325,12 @@
       "node_id": "V01_S13_C2",
       "type": "choice",
       "prompt": "伊芙琳松了口风，可莫兰的视线还像枪口一样锁在我背心上。临走前最后一句，我怎么收口：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S13_C2_OPT1",
           "text": "磕磕绊绊地赌咒发誓，保证今晚绝不往南岸迈出半步，也不提半个字。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1315,11 +1339,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_A1"
+          "next_node_id": "V01_S13_C2_A1",
+          "source_text": "磕磕绊绊地赌咒发誓，保证今晚绝不往南岸迈出半步，也不提半个字。"
         },
         {
           "choice_id": "V01_S13_C2_OPT2",
           "text": "顺势替老哈罗德讨一句口信，问贵东家什么时候肯恢复正常供货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1328,11 +1354,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_B1"
+          "next_node_id": "V01_S13_C2_B1",
+          "source_text": "顺势替老哈罗德讨一句口信，问贵东家什么时候肯恢复正常供货。"
         },
         {
           "choice_id": "V01_S13_C2_OPT3",
           "text": "故意提醒他们那位工头刚才脸色发青，说不定早就起了私心。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1341,7 +1369,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S13_C2_C1"
+          "next_node_id": "V01_S13_C2_C1",
+          "source_text": "故意提醒他们那位工头刚才脸色发青，说不定早就起了私心。"
         }
       ]
     },

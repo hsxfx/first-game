@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格以送戏服杂役身份潜入，全程压低旧帽檐遮红发（apothecary_hatted_petite）；艾琳后台卸妆已摘下黑羽酒红宽檐礼帽置于帽架，手持银柄小剪刀修剪花茎、左手无名指戴空心银戒（backstage_unhatted）。"
+    "hat_state_log": "梅格以送戏服杂役身份潜入，全程压低旧帽檐遮红发（apothecary_hatted_petite）；艾琳后台卸妆已摘下黑羽酒红宽檐礼帽置于帽架，手持银柄小剪刀修剪花茎、左手无名指戴空心银戒（backstage_unhatted）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -656,10 +657,12 @@
     {
       "node_id": "V01_S11_C1",
       "prompt": "刚打照面就被她识破了伪装，连白教堂的鞋底灰都没逃过她的眼。怎么接她这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S11_C1_OPT1",
           "text": "干脆摊牌：侧门有俩生面孔盯着你，我能帮你甩掉尾巴。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -668,11 +671,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_A1"
+          "next_node_id": "V01_S11_C1_A1",
+          "source_text": "干脆摊牌：侧门有俩生面孔盯着你，我能帮你甩掉尾巴。"
         },
         {
           "choice_id": "V01_S11_C1_OPT2",
           "text": "厚脸皮讨小费，顺带戳破波西米亚花篮里的试探。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -681,11 +686,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_B1"
+          "next_node_id": "V01_S11_C1_B1",
+          "source_text": "厚脸皮讨小费，顺带戳破波西米亚花篮里的试探。"
         },
         {
           "choice_id": "V01_S11_C1_OPT3",
           "text": "借着挂戏服靠近镜台，先夸她卸妆更利落再绕到侧门。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -694,17 +701,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_C1"
+          "next_node_id": "V01_S11_C1_C1",
+          "source_text": "借着挂戏服靠近镜台，先夸她卸妆更利落再绕到侧门。"
         }
       ]
     },
     {
       "node_id": "V01_S11_C2",
       "prompt": "走廊外隐约传来管弦乐队调音的动静，离第二幕开场只剩几分钟。这笔交易怎么收口：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S11_C2_OPT1",
           "text": "守住按次付费规矩，绝不多问半句抽屉和私人去向。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -713,11 +723,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_A1"
+          "next_node_id": "V01_S11_C2_A1",
+          "source_text": "守住按次付费规矩，绝不多问半句抽屉和私人去向。"
         },
         {
           "choice_id": "V01_S11_C2_OPT2",
           "text": "故意扫一眼半掩的抽屉，递半句不痛不痒的试探。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -726,11 +738,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_B1"
+          "next_node_id": "V01_S11_C2_B1",
+          "source_text": "故意扫一眼半掩的抽屉，递半句不痛不痒的试探。"
         },
         {
           "choice_id": "V01_S11_C2_OPT3",
           "text": "拿今晚放风当人情，要求免掉头一趟车夫线费用。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -739,7 +753,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_C1"
+          "next_node_id": "V01_S11_C2_C1",
+          "source_text": "拿今晚放风当人情，要求免掉头一趟车夫线费用。"
         }
       ]
     }
@@ -876,10 +891,12 @@
       "node_id": "V01_S11_C1",
       "type": "choice",
       "prompt": "刚打照面就被她识破了伪装，连白教堂的鞋底灰都没逃过她的眼。怎么接她这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S11_C1_OPT1",
           "text": "干脆摊牌：侧门有俩生面孔盯着你，我能帮你甩掉尾巴。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -888,11 +905,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_A1"
+          "next_node_id": "V01_S11_C1_A1",
+          "source_text": "干脆摊牌：侧门有俩生面孔盯着你，我能帮你甩掉尾巴。"
         },
         {
           "choice_id": "V01_S11_C1_OPT2",
           "text": "厚脸皮讨小费，顺带戳破波西米亚花篮里的试探。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -901,11 +920,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_B1"
+          "next_node_id": "V01_S11_C1_B1",
+          "source_text": "厚脸皮讨小费，顺带戳破波西米亚花篮里的试探。"
         },
         {
           "choice_id": "V01_S11_C1_OPT3",
           "text": "借着挂戏服靠近镜台，先夸她卸妆更利落再绕到侧门。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -914,7 +935,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C1_C1"
+          "next_node_id": "V01_S11_C1_C1",
+          "source_text": "借着挂戏服靠近镜台，先夸她卸妆更利落再绕到侧门。"
         }
       ]
     },
@@ -1156,10 +1178,12 @@
       "node_id": "V01_S11_C2",
       "type": "choice",
       "prompt": "走廊外隐约传来管弦乐队调音的动静，离第二幕开场只剩几分钟。这笔交易怎么收口：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S11_C2_OPT1",
           "text": "守住按次付费规矩，绝不多问半句抽屉和私人去向。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1168,11 +1192,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_A1"
+          "next_node_id": "V01_S11_C2_A1",
+          "source_text": "守住按次付费规矩，绝不多问半句抽屉和私人去向。"
         },
         {
           "choice_id": "V01_S11_C2_OPT2",
           "text": "故意扫一眼半掩的抽屉，递半句不痛不痒的试探。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1181,11 +1207,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_B1"
+          "next_node_id": "V01_S11_C2_B1",
+          "source_text": "故意扫一眼半掩的抽屉，递半句不痛不痒的试探。"
         },
         {
           "choice_id": "V01_S11_C2_OPT3",
           "text": "拿今晚放风当人情，要求免掉头一趟车夫线费用。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1194,7 +1222,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S11_C2_C1"
+          "next_node_id": "V01_S11_C2_C1",
+          "source_text": "拿今晚放风当人情，要求免掉头一趟车夫线费用。"
         }
       ]
     },

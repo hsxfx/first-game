@@ -20,7 +20,8 @@
       "char_npc_martha"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内深夜，艾琳已摘下黑羽酒红剧场宽檐帽并搁在玄关帽架上，散着或松挽长发；梳妆台与茶几上放置银柄小剪与空心藏刃银戒。"
+    "hat_state_log": "室内深夜，艾琳已摘下黑羽酒红剧场宽檐帽并搁在玄关帽架上，散着或松挽长发；梳妆台与茶几上放置银柄小剪与空心藏刃银戒。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -814,10 +815,12 @@
     {
       "node_id": "V02_S06_C1",
       "prompt": "萨里郡退回的挂号信封蜡有动过的痕迹，巷口又多出一名打听别墅作息的可疑马夫。面对暗柜里的波西米亚王室底片和这封退信，今晚先怎么处置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S06_C1_OPT1",
           "text": "趁夜把真正的玻璃底片从起居室暗柜移走，换进备好的银行保管箱夹层线路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -831,11 +834,13 @@
               "state": "moved_to_vault_queue"
             }
           ],
-          "next_node_id": "V02_S06_C1_A1"
+          "next_node_id": "V02_S06_C1_A1",
+          "source_text": "趁夜把真正的玻璃底片从起居室暗柜移走，换进备好的银行保管箱夹层线路。"
         },
         {
           "choice_id": "V02_S06_C1_OPT2",
           "text": "真底片留在原处不动，另封一袋空白玻璃片盖上假蜡印放进抽屉钓鱼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -844,11 +849,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C1_B1"
+          "next_node_id": "V02_S06_C1_B1",
+          "source_text": "真底片留在原处不动，另封一袋空白玻璃片盖上假蜡印放进抽屉钓鱼。"
         },
         {
           "choice_id": "V02_S06_C1_OPT3",
           "text": "当场拿火钳烧掉萨里郡退信的牛皮外封，切断乡下地址线索，只留下内页信笺。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -857,17 +864,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C1_C1"
+          "next_node_id": "V02_S06_C1_C1",
+          "source_text": "当场拿火钳烧掉萨里郡退信的牛皮外封，切断乡下地址线索，只留下内页信笺。"
         }
       ]
     },
     {
       "node_id": "V02_S06_C2",
       "prompt": "一边是巷口打听作息的可疑“马夫”，一边是卡着点递字条的白教堂小裁缝（凯恩小姐）。明天的试探棋局怎么落子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S06_C2_OPT1",
           "text": "借街口报摊放出一趟假出门时间，主动设局试探那个“马夫”会不会上钩跟梢。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -876,11 +886,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_A1"
+          "next_node_id": "V02_S06_C2_A1",
+          "source_text": "借街口报摊放出一趟假出门时间，主动设局试探那个“马夫”会不会上钩跟梢。"
         },
         {
           "choice_id": "V02_S06_C2_OPT2",
           "text": "托相熟车夫给白教堂小裁缝回张短笺，邀她明晚黄昏过来“补蕾丝”，当面探她虚实。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -889,11 +901,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_B1"
+          "next_node_id": "V02_S06_C2_B1",
+          "source_text": "托相熟车夫给白教堂小裁缝回张短笺，邀她明晚黄昏过来“补蕾丝”，当面探她虚实。"
         },
         {
           "choice_id": "V02_S06_C2_OPT3",
           "text": "今晚谁也不回话，只让玛莎锁好门廊拉铃，按兵不动等那个“马夫”先沉不住气。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -902,7 +916,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_C1"
+          "next_node_id": "V02_S06_C2_C1",
+          "source_text": "今晚谁也不回话，只让玛莎锁好门廊拉铃，按兵不动等那个“马夫”先沉不住气。"
         }
       ]
     }
@@ -1131,10 +1146,12 @@
       "node_id": "V02_S06_C1",
       "type": "choice",
       "prompt": "萨里郡退回的挂号信封蜡有动过的痕迹，巷口又多出一名打听别墅作息的可疑马夫。面对暗柜里的波西米亚王室底片和这封退信，今晚先怎么处置：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S06_C1_OPT1",
           "text": "趁夜把真正的玻璃底片从起居室暗柜移走，换进备好的银行保管箱夹层线路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1148,11 +1165,13 @@
               "state": "moved_to_vault_queue"
             }
           ],
-          "next_node_id": "V02_S06_C1_A1"
+          "next_node_id": "V02_S06_C1_A1",
+          "source_text": "趁夜把真正的玻璃底片从起居室暗柜移走，换进备好的银行保管箱夹层线路。"
         },
         {
           "choice_id": "V02_S06_C1_OPT2",
           "text": "真底片留在原处不动，另封一袋空白玻璃片盖上假蜡印放进抽屉钓鱼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1161,11 +1180,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C1_B1"
+          "next_node_id": "V02_S06_C1_B1",
+          "source_text": "真底片留在原处不动，另封一袋空白玻璃片盖上假蜡印放进抽屉钓鱼。"
         },
         {
           "choice_id": "V02_S06_C1_OPT3",
           "text": "当场拿火钳烧掉萨里郡退信的牛皮外封，切断乡下地址线索，只留下内页信笺。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1174,7 +1195,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C1_C1"
+          "next_node_id": "V02_S06_C1_C1",
+          "source_text": "当场拿火钳烧掉萨里郡退信的牛皮外封，切断乡下地址线索，只留下内页信笺。"
         }
       ]
     },
@@ -1429,10 +1451,12 @@
       "node_id": "V02_S06_C2",
       "type": "choice",
       "prompt": "一边是巷口打听作息的可疑“马夫”，一边是卡着点递字条的白教堂小裁缝（凯恩小姐）。明天的试探棋局怎么落子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S06_C2_OPT1",
           "text": "借街口报摊放出一趟假出门时间，主动设局试探那个“马夫”会不会上钩跟梢。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1441,11 +1465,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_A1"
+          "next_node_id": "V02_S06_C2_A1",
+          "source_text": "借街口报摊放出一趟假出门时间，主动设局试探那个“马夫”会不会上钩跟梢。"
         },
         {
           "choice_id": "V02_S06_C2_OPT2",
           "text": "托相熟车夫给白教堂小裁缝回张短笺，邀她明晚黄昏过来“补蕾丝”，当面探她虚实。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1454,11 +1480,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_B1"
+          "next_node_id": "V02_S06_C2_B1",
+          "source_text": "托相熟车夫给白教堂小裁缝回张短笺，邀她明晚黄昏过来“补蕾丝”，当面探她虚实。"
         },
         {
           "choice_id": "V02_S06_C2_OPT3",
           "text": "今晚谁也不回话，只让玛莎锁好门廊拉铃，按兵不动等那个“马夫”先沉不住气。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1467,7 +1495,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S06_C2_C1"
+          "next_node_id": "V02_S06_C2_C1",
+          "source_text": "今晚谁也不回话，只让玛莎锁好门廊拉铃，按兵不动等那个“马夫”先沉不住气。"
         }
       ]
     },

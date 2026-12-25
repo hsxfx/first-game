@@ -20,7 +20,8 @@
       "char_npc_harold"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进门在药炉暖意前摘下旧毛呢帽露出暗赤铜长发，离开前重新戴帽压发，全程右腕黑羊皮手套遮酸蚀旧疤；老哈罗德在药炉前摘下旧深褐鸭舌帽擦汗，干咳、敲黄铜小天平、咬硬币。"
+    "hat_state_log": "梅格进门在药炉暖意前摘下旧毛呢帽露出暗赤铜长发，离开前重新戴帽压发，全程右腕黑羊皮手套遮酸蚀旧疤；老哈罗德在药炉前摘下旧深褐鸭舌帽擦汗，干咳、敲黄铜小天平、咬硬币。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -662,10 +663,12 @@
     {
       "node_id": "V01_S09_C1",
       "prompt": "老哈罗德拿死警号外和收留旧账双管齐下，摆明了要多吃两成回扣。先怎么接他的招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S09_C1_OPT1",
           "text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -674,11 +677,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_A1"
+          "next_node_id": "V01_S09_C1_A1",
+          "source_text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。"
         },
         {
           "choice_id": "V01_S09_C1_OPT2",
           "text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -687,11 +692,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_B1"
+          "next_node_id": "V01_S09_C1_B1",
+          "source_text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。"
         },
         {
           "choice_id": "V01_S09_C1_OPT3",
           "text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -700,17 +707,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_C1"
+          "next_node_id": "V01_S09_C1_C1",
+          "source_text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。"
         }
       ]
     },
     {
       "node_id": "V01_S09_C2",
       "prompt": "老哈罗德软了骨头，药房规矩今晚该由我来写了。怎么捏住他的命脉：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S09_C2_OPT1",
           "text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -719,11 +729,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_A1"
+          "next_node_id": "V01_S09_C2_A1",
+          "source_text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。"
         },
         {
           "choice_id": "V01_S09_C2_OPT2",
           "text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -732,11 +744,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_B1"
+          "next_node_id": "V01_S09_C2_B1",
+          "source_text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。"
         },
         {
           "choice_id": "V01_S09_C2_OPT3",
           "text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -745,7 +759,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_C1"
+          "next_node_id": "V01_S09_C2_C1",
+          "source_text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。"
         }
       ]
     }
@@ -870,10 +885,12 @@
       "node_id": "V01_S09_C1",
       "type": "choice",
       "prompt": "老哈罗德拿死警号外和收留旧账双管齐下，摆明了要多吃两成回扣。先怎么接他的招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S09_C1_OPT1",
           "text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -882,11 +899,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_A1"
+          "next_node_id": "V01_S09_C1_A1",
+          "source_text": "先装小示弱把金镑推上天平盘，软声套话看他到底还想咬多深。"
         },
         {
           "choice_id": "V01_S09_C1_OPT2",
           "text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -895,11 +914,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_B1"
+          "next_node_id": "V01_S09_C1_B1",
+          "source_text": "顺着旧账笑嘻嘻反问去年那批漏税原浆，先点他一回软肋。"
         },
         {
           "choice_id": "V01_S09_C1_OPT3",
           "text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -908,7 +929,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C1_C1"
+          "next_node_id": "V01_S09_C1_C1",
+          "source_text": "不绕旧账圈子，直接把夏洛蒂留下的传话口谕摆到明面上。"
         }
       ]
     },
@@ -1161,10 +1183,12 @@
       "node_id": "V01_S09_C2",
       "type": "choice",
       "prompt": "老哈罗德软了骨头，药房规矩今晚该由我来写了。怎么捏住他的命脉：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S09_C2_OPT1",
           "text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1173,11 +1197,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_A1"
+          "next_node_id": "V01_S09_C2_A1",
+          "source_text": "重定分成：贝克街生意我七他三，配比单和回扣账本归我审定。"
         },
         {
           "choice_id": "V01_S09_C2_OPT2",
           "text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1186,11 +1212,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_B1"
+          "next_node_id": "V01_S09_C2_B1",
+          "source_text": "直接要走阁楼暗梯的铜钥匙，把七成原浆锁进自己手里。"
         },
         {
           "choice_id": "V01_S09_C2_OPT3",
           "text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1199,7 +1227,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S09_C2_C1"
+          "next_node_id": "V01_S09_C2_C1",
+          "source_text": "给他留面子不改分成，但立规矩：不许绕过我接触贝克街，也不许再扣工钱。"
         }
       ]
     },

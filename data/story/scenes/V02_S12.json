@@ -20,7 +20,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "迈克罗夫特·福尔摩斯在静室内未戴礼帽，高领礼服扣至最顶，深灰礼帽与长柄黑伞搁在靠椅边；夏洛蒂·福尔摩斯冒雪推门入室后随手脱下深灰猎鹿帽甩在扶手椅扶手上抖落雪水，离室前重新抓起猎鹿帽出门。"
+    "hat_state_log": "迈克罗夫特·福尔摩斯在静室内未戴礼帽，高领礼服扣至最顶，深灰礼帽与长柄黑伞搁在靠椅边；夏洛蒂·福尔摩斯冒雪推门入室后随手脱下深灰猎鹿帽甩在扶手椅扶手上抖落雪水，离室前重新抓起猎鹿帽出门。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -776,10 +777,12 @@
     {
       "node_id": "V02_S12_C1",
       "prompt": "煤气灯芯轻轻爆了一朵灯花。夏洛蒂直勾勾盯着我按在税单上的手指，等着我为那个红发姑娘定调。我需要决定此刻对夏洛蒂露出哪一面底牌：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S12_C1_OPT1",
           "text": "冷淡划清白厅边界，警告夏洛蒂别再插手东区药房那条外围闲杂线头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -788,11 +791,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_A1"
+          "next_node_id": "V02_S12_C1_A1",
+          "source_text": "冷淡划清白厅边界，警告夏洛蒂别再插手东区药房那条外围闲杂线头。"
         },
         {
           "choice_id": "V02_S12_C1_OPT2",
           "text": "顺手推过去一页南岸阿格拉货船关税异动，借大案引开她对梅格的执念。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -801,11 +806,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_B1"
+          "next_node_id": "V02_S12_C1_B1",
+          "source_text": "顺手推过去一页南岸阿格拉货船关税异动，借大案引开她对梅格的执念。"
         },
         {
           "choice_id": "V02_S12_C1_OPT3",
           "text": "把梅格贬作随时可清扫的廉价杂音，借此试探夏洛蒂到底护她几分。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -814,17 +821,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_C1"
+          "next_node_id": "V02_S12_C1_C1",
+          "source_text": "把梅格贬作随时可清扫的廉价杂音，借此试探夏洛蒂到底护她几分。"
         }
       ]
     },
     {
       "node_id": "V02_S12_C2",
       "prompt": "静室窗玻璃上结了一层薄霜，街外远处的马车铃声被积雪压得发闷。我指腹抵住怀表合拢的搭扣，决定在圣诞钟声敲响前如何处置那枚红发暗子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S12_C2_OPT1",
           "text": "继续放长绳索，暂缓截留她的外围电报，纵她去咬南岸船坞毒账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -833,11 +843,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_A1"
+          "next_node_id": "V02_S12_C2_A1",
+          "source_text": "继续放长绳索，暂缓截留她的外围电报，纵她去咬南岸船坞毒账。"
         },
         {
           "choice_id": "V02_S12_C2_OPT2",
           "text": "圣诞钟声前提前收网，暗中通知苏格兰场与外围耳目盯紧她的退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -846,11 +858,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_B1"
+          "next_node_id": "V02_S12_C2_B1",
+          "source_text": "圣诞钟声前提前收网，暗中通知苏格兰场与外围耳目盯紧她的退路。"
         },
         {
           "choice_id": "V02_S12_C2_OPT3",
           "text": "明面不动声色，另派一名白厅书吏同时暗盯夏洛蒂与南岸阿格拉码头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -859,7 +873,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_C1"
+          "next_node_id": "V02_S12_C2_C1",
+          "source_text": "明面不动声色，另派一名白厅书吏同时暗盯夏洛蒂与南岸阿格拉码头。"
         }
       ]
     }
@@ -1074,10 +1089,12 @@
       "node_id": "V02_S12_C1",
       "type": "choice",
       "prompt": "煤气灯芯轻轻爆了一朵灯花。夏洛蒂直勾勾盯着我按在税单上的手指，等着我为那个红发姑娘定调。我需要决定此刻对夏洛蒂露出哪一面底牌：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S12_C1_OPT1",
           "text": "冷淡划清白厅边界，警告夏洛蒂别再插手东区药房那条外围闲杂线头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1086,11 +1103,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_A1"
+          "next_node_id": "V02_S12_C1_A1",
+          "source_text": "冷淡划清白厅边界，警告夏洛蒂别再插手东区药房那条外围闲杂线头。"
         },
         {
           "choice_id": "V02_S12_C1_OPT2",
           "text": "顺手推过去一页南岸阿格拉货船关税异动，借大案引开她对梅格的执念。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1099,11 +1118,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_B1"
+          "next_node_id": "V02_S12_C1_B1",
+          "source_text": "顺手推过去一页南岸阿格拉货船关税异动，借大案引开她对梅格的执念。"
         },
         {
           "choice_id": "V02_S12_C1_OPT3",
           "text": "把梅格贬作随时可清扫的廉价杂音，借此试探夏洛蒂到底护她几分。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1112,7 +1133,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C1_C1"
+          "next_node_id": "V02_S12_C1_C1",
+          "source_text": "把梅格贬作随时可清扫的廉价杂音，借此试探夏洛蒂到底护她几分。"
         }
       ]
     },
@@ -1354,10 +1376,12 @@
       "node_id": "V02_S12_C2",
       "type": "choice",
       "prompt": "静室窗玻璃上结了一层薄霜，街外远处的马车铃声被积雪压得发闷。我指腹抵住怀表合拢的搭扣，决定在圣诞钟声敲响前如何处置那枚红发暗子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S12_C2_OPT1",
           "text": "继续放长绳索，暂缓截留她的外围电报，纵她去咬南岸船坞毒账。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1366,11 +1390,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_A1"
+          "next_node_id": "V02_S12_C2_A1",
+          "source_text": "继续放长绳索，暂缓截留她的外围电报，纵她去咬南岸船坞毒账。"
         },
         {
           "choice_id": "V02_S12_C2_OPT2",
           "text": "圣诞钟声前提前收网，暗中通知苏格兰场与外围耳目盯紧她的退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1379,11 +1405,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_B1"
+          "next_node_id": "V02_S12_C2_B1",
+          "source_text": "圣诞钟声前提前收网，暗中通知苏格兰场与外围耳目盯紧她的退路。"
         },
         {
           "choice_id": "V02_S12_C2_OPT3",
           "text": "明面不动声色，另派一名白厅书吏同时暗盯夏洛蒂与南岸阿格拉码头。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1392,7 +1420,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S12_C2_C1"
+          "next_node_id": "V02_S12_C2_C1",
+          "source_text": "明面不动声色，另派一名白厅书吏同时暗盯夏洛蒂与南岸阿格拉码头。"
         }
       ]
     },

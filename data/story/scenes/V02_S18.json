@@ -20,7 +20,8 @@
       "char_lestrade"
     ],
     "bgm_id": "BGM_clara_frost_midnight",
-    "hat_state_log": "深夜室内场景：克拉拉未戴外出礼帽，长发松挽并戴素白蕾丝束带软帽；雷斯垂德半夜醉醒索水，披深褐睡袍与警用毛呢外衣，未戴警帽。"
+    "hat_state_log": "深夜室内场景：克拉拉未戴外出礼帽，长发松挽并戴素白蕾丝束带软帽；雷斯垂德半夜醉醒索水，披深褐睡袍与警用毛呢外衣，未戴警帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -647,10 +648,12 @@
     {
       "node_id": "V02_S18_C1",
       "prompt": "父亲攥着茶杯堵在门边，追问白教堂送药姑娘为何频繁登门。我该怎么接话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S18_C1_OPT1",
           "text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -659,11 +662,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_A1"
+          "next_node_id": "V02_S18_C1_A1",
+          "source_text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。"
         },
         {
           "choice_id": "V02_S18_C1_OPT2",
           "text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -672,11 +677,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_B1"
+          "next_node_id": "V02_S18_C1_B1",
+          "source_text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。"
         },
         {
           "choice_id": "V02_S18_C1_OPT3",
           "text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -685,17 +692,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_C1"
+          "next_node_id": "V02_S18_C1_C1",
+          "source_text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。"
         }
       ]
     },
     {
       "node_id": "V02_S18_C2",
       "prompt": "离新年前夜只剩两天。摊在眼前的旧卷抄本与第二把黄铜钥匙，我该先怎么处置？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S18_C2_OPT1",
           "text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -704,11 +714,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_A1"
+          "next_node_id": "V02_S18_C2_A1",
+          "source_text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。"
         },
         {
           "choice_id": "V02_S18_C2_OPT2",
           "text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -717,11 +729,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_B1"
+          "next_node_id": "V02_S18_C2_B1",
+          "source_text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。"
         },
         {
           "choice_id": "V02_S18_C2_OPT3",
           "text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -730,7 +744,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_C1"
+          "next_node_id": "V02_S18_C2_C1",
+          "source_text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。"
         }
       ]
     }
@@ -945,10 +960,12 @@
       "node_id": "V02_S18_C1",
       "type": "choice",
       "prompt": "父亲攥着茶杯堵在门边，追问白教堂送药姑娘为何频繁登门。我该怎么接话？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S18_C1_OPT1",
           "text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -957,11 +974,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_A1"
+          "next_node_id": "V02_S18_C1_A1",
+          "source_text": "提教区慈善缝补和冬日药包，说自己只是替家里省几先令零碎开销。"
         },
         {
           "choice_id": "V02_S18_C1_OPT2",
           "text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -970,11 +989,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_B1"
+          "next_node_id": "V02_S18_C1_B1",
+          "source_text": "顺嘴提起前日城西讨债人敲过前门，反问父亲是不是他认错了送药的人。"
         },
         {
           "choice_id": "V02_S18_C1_OPT3",
           "text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -983,7 +1004,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C1_C1"
+          "next_node_id": "V02_S18_C1_C1",
+          "source_text": "捂着腮帮说这几天牙疼睡不着，再把话题轻轻拨回平安夜前那张错签的核销单。"
         }
       ]
     },
@@ -1235,10 +1257,12 @@
       "node_id": "V02_S18_C2",
       "type": "choice",
       "prompt": "离新年前夜只剩两天。摊在眼前的旧卷抄本与第二把黄铜钥匙，我该先怎么处置？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S18_C2_OPT1",
           "text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1247,11 +1271,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_A1"
+          "next_node_id": "V02_S18_C2_A1",
+          "source_text": "把东区码头旧卷抄本折进玫瑰木针线匣的假底，上头压满蓝丝线轴做掩护。"
         },
         {
           "choice_id": "V02_S18_C2_OPT2",
           "text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1260,11 +1286,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_B1"
+          "next_node_id": "V02_S18_C2_B1",
+          "source_text": "连夜把抄本和克勒肯维尔夜岗日期封进棕色麻布药包，备好滴蜡随时递给梅格。"
         },
         {
           "choice_id": "V02_S18_C2_OPT3",
           "text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1273,7 +1301,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S18_C2_C1"
+          "next_node_id": "V02_S18_C2_C1",
+          "source_text": "擦净第二把黄铜钥匙上的黑灰，穿进黑缎带贴身藏好，先握住书房的暗锁。"
         }
       ]
     },

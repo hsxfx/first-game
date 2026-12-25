@@ -20,7 +20,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内深夜场次，琼·华生摘下深绿维多利亚圆帽搁在门边衣架上，坐在书案前改稿；夏洛蒂·福尔摩斯自里间走出时未戴外出帽，深灰猎鹿帽随手放在沙发扶手触手可及处，长黑发松散垂落肩侧。"
+    "hat_state_log": "室内深夜场次，琼·华生摘下深绿维多利亚圆帽搁在门边衣架上，坐在书案前改稿；夏洛蒂·福尔摩斯自里间走出时未戴外出帽，深灰猎鹿帽随手放在沙发扶手触手可及处，长黑发松散垂落肩侧。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -678,10 +679,12 @@
     {
       "node_id": "V01_S26_C1",
       "prompt": "夏洛蒂的食指在椅背扶手上轻轻敲了两下，节奏快了些。我把黑皮药箱拉近膝前，决定先就这批含奎宁反应的药管表态：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S26_C1_OPT1",
           "text": "把剩下的药管全数锁进黑皮药箱，要求夏洛蒂今夜当面保证不再碰凯恩小姐的货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -690,11 +693,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_A1"
+          "next_node_id": "V01_S26_C1_A1",
+          "source_text": "把剩下的药管全数锁进黑皮药箱，要求夏洛蒂今夜当面保证不再碰凯恩小姐的货。"
         },
         {
           "choice_id": "V01_S26_C1_OPT2",
           "text": "留半支残液准备明早送南岸诊所复核，只要求她把红发姑娘拦在二百二十一号门廊外。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -703,11 +708,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_B1"
+          "next_node_id": "V01_S26_C1_B1",
+          "source_text": "留半支残液准备明早送南岸诊所复核，只要求她把红发姑娘拦在二百二十一号门廊外。"
         },
         {
           "choice_id": "V01_S26_C1_OPT3",
           "text": "提议明天一早连同老哈罗德的黑药铺一起向雷斯垂德警长报备，别再独自兜着风险。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -716,17 +723,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_C1"
+          "next_node_id": "V01_S26_C1_C1",
+          "source_text": "提议明天一早连同老哈罗德的黑药铺一起向雷斯垂德警长报备，别再独自兜着风险。"
         }
       ]
     },
     {
       "node_id": "V01_S26_C2",
       "prompt": "离杂志社截稿只剩两天，窗外湿冷的雾气正往屋缝里钻。我盯着稿纸边缘那道细墨线，得先定下这第一篇探案稿的处理方式：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S26_C2_OPT1",
           "text": "彻底删去砖拱巷焦布片与红发姑娘的影迹，只保留体面破案逻辑护住夏洛蒂。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -735,11 +745,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_A1"
+          "next_node_id": "V01_S26_C2_A1",
+          "source_text": "彻底删去砖拱巷焦布片与红发姑娘的影迹，只保留体面破案逻辑护住夏洛蒂。"
         },
         {
           "choice_id": "V01_S26_C2_OPT2",
           "text": "在稿件结尾隐晦埋下警徽血污与药行异常的暗记，替日后真要翻案留个活口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -748,11 +760,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_B1"
+          "next_node_id": "V01_S26_C2_B1",
+          "source_text": "在稿件结尾隐晦埋下警徽血污与药行异常的暗记，替日后真要翻案留个活口。"
         },
         {
           "choice_id": "V01_S26_C2_OPT3",
           "text": "暂缓寄出这篇探案稿，今晚先把阿富汗旧信封口收好，再整理近两周脉象原档。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -761,7 +775,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_C1"
+          "next_node_id": "V01_S26_C2_C1",
+          "source_text": "暂缓寄出这篇探案稿，今晚先把阿富汗旧信封口收好，再整理近两周脉象原档。"
         }
       ]
     }
@@ -924,10 +939,12 @@
       "node_id": "V01_S26_C1",
       "type": "choice",
       "prompt": "夏洛蒂的食指在椅背扶手上轻轻敲了两下，节奏快了些。我把黑皮药箱拉近膝前，决定先就这批含奎宁反应的药管表态：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S26_C1_OPT1",
           "text": "把剩下的药管全数锁进黑皮药箱，要求夏洛蒂今夜当面保证不再碰凯恩小姐的货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -936,11 +953,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_A1"
+          "next_node_id": "V01_S26_C1_A1",
+          "source_text": "把剩下的药管全数锁进黑皮药箱，要求夏洛蒂今夜当面保证不再碰凯恩小姐的货。"
         },
         {
           "choice_id": "V01_S26_C1_OPT2",
           "text": "留半支残液准备明早送南岸诊所复核，只要求她把红发姑娘拦在二百二十一号门廊外。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -949,11 +968,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_B1"
+          "next_node_id": "V01_S26_C1_B1",
+          "source_text": "留半支残液准备明早送南岸诊所复核，只要求她把红发姑娘拦在二百二十一号门廊外。"
         },
         {
           "choice_id": "V01_S26_C1_OPT3",
           "text": "提议明天一早连同老哈罗德的黑药铺一起向雷斯垂德警长报备，别再独自兜着风险。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -962,7 +983,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C1_C1"
+          "next_node_id": "V01_S26_C1_C1",
+          "source_text": "提议明天一早连同老哈罗德的黑药铺一起向雷斯垂德警长报备，别再独自兜着风险。"
         }
       ]
     },
@@ -1217,10 +1239,12 @@
       "node_id": "V01_S26_C2",
       "type": "choice",
       "prompt": "离杂志社截稿只剩两天，窗外湿冷的雾气正往屋缝里钻。我盯着稿纸边缘那道细墨线，得先定下这第一篇探案稿的处理方式：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S26_C2_OPT1",
           "text": "彻底删去砖拱巷焦布片与红发姑娘的影迹，只保留体面破案逻辑护住夏洛蒂。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1229,11 +1253,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_A1"
+          "next_node_id": "V01_S26_C2_A1",
+          "source_text": "彻底删去砖拱巷焦布片与红发姑娘的影迹，只保留体面破案逻辑护住夏洛蒂。"
         },
         {
           "choice_id": "V01_S26_C2_OPT2",
           "text": "在稿件结尾隐晦埋下警徽血污与药行异常的暗记，替日后真要翻案留个活口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1242,11 +1268,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_B1"
+          "next_node_id": "V01_S26_C2_B1",
+          "source_text": "在稿件结尾隐晦埋下警徽血污与药行异常的暗记，替日后真要翻案留个活口。"
         },
         {
           "choice_id": "V01_S26_C2_OPT3",
           "text": "暂缓寄出这篇探案稿，今晚先把阿富汗旧信封口收好，再整理近两周脉象原档。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1255,7 +1283,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S26_C2_C1"
+          "next_node_id": "V01_S26_C2_C1",
+          "source_text": "暂缓寄出这篇探案稿，今晚先把阿富汗旧信封口收好，再整理近两周脉象原档。"
         }
       ]
     },

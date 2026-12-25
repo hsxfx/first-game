@@ -1,0 +1,1541 @@
+{
+  "scene_id": "V03_S15",
+  "title": "V03_S15｜半张红火漆与旧账匣：第欧根尼俱乐部侧厅的暗盘验真",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S15_N001",
+  "next_scene_id": null,
+  "ending_anchor": "1882年2月20日（星期一）16:10，梅格与克拉拉退出第欧根尼俱乐部外侧静室；梅格已于离室前复戴黑丝绒面纱女帽压严暗赤铜长发，全程黑羊皮手套遮右腕旧疤。迈克罗夫特将上周药价单与半张红火漆封皮一并锁入空账匣，提醒雷斯垂德更换铁柜锁，并将德文郡埃克塞特电报延误轻描淡写定性为冬雨断线。",
+  "location_id": "LOC_diogenes_side_room",
+  "meta": {
+    "time": "1882年2月20日（星期一）15:20–16:15",
+    "location": "第欧根尼俱乐部外侧静室（室内）",
+    "location_id": "LOC_diogenes_side_room",
+    "bg_asset_id": "BG_DIOGENES_SIDE_ROOM_V1",
+    "cast": [
+      "char_mc",
+      "char_mycroft",
+      "char_clara"
+    ],
+    "bgm_id": null,
+    "hat_state_log": "入静室后梅格摘下黑丝绒面纱女帽露暗赤铜长发，帽置扶手；离室前显式复戴压严暗赤铜长发；全程戴黑羊皮手套遮右腕旧疤。",
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S15_01",
+      "term": "红火漆案卷封皮",
+      "category": "道具线索",
+      "unlock_node_id": "V03_S15_N005",
+      "short_def": "苏格兰场东头档案房用于封存未结案抄本的暗红火漆封皮，现已撕裂，只剩半截被迈克罗夫特摆在空账匣旁。",
+      "protagonist_note": "这半张破纸哪是什么失窃铁证，分明是他拿来敲打雷斯垂德家父女、顺便试探我手伸多长的饵。"
+    },
+    {
+      "tooltip_id": "TT_V03_S15_02",
+      "term": "帕尔默街药价单",
+      "category": "暗约凭证",
+      "unlock_node_id": "V03_S15_N020",
+      "short_def": "梅格上周二傍晚递交至第欧根尼俱乐部后巷门房的东区海运药价单，内含奎宁与樟脑货期，部分南岸船期被刻意模糊。",
+      "protagonist_note": "白厅最爱听真话里掺点小差错，真全交出去了，下回我连讨价还价的筹码都留不住。"
+    },
+    {
+      "tooltip_id": "TT_V03_S15_03",
+      "term": "埃克塞特电报延误条",
+      "category": "情报线索",
+      "unlock_node_id": "V03_S15_N031",
+      "short_def": "雨天送入静室的窄纸回执，标注西线电报受阻、埃克塞特发往伦敦的急电延误，折射出德文郡与伦敦之间的信息真空。",
+      "protagonist_note": "冬雨断线是真，迈克罗夫特借这段空窗期收紧伦敦铁柜也是真。西边那位暂时顾不上这里，咱们得自己盯紧。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S15_N001",
+      "type": "narration",
+      "text": "一八八二年二月二十日，星期一下午三点二十分。帕尔默街外落着冷雨，第欧根尼俱乐部经后巷侧门引荐的外侧访客静室里，厚窗帘把马车轮声隔成闷响。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "narration",
+      "next_node_id": "V03_S15_N002"
+    },
+    {
+      "node_id": "V03_S15_N002",
+      "type": "action",
+      "text": "侍者替我掩上橡木门后，我摘下黑丝绒面纱女帽，把垂在肩头的暗赤铜长发拨到耳后，将帽檐搁在膝侧的扶手上。黑羊皮手套稳稳裹着我的双腕，右腕那道旧疤藏在皮料底下，一丝也没有露出来。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N003"
+    },
+    {
+      "node_id": "V03_S15_N003",
+      "type": "action",
+      "text": "克拉拉戴着蕾丝束带闺秀软帽坐在斜对面扶手椅上，浅灰呢子裙摆熨得极平。听见门闩轻响，她抬眼望我，唇角挤出极浅的笑，双手仍规矩交叠在膝头。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N004"
+    },
+    {
+      "node_id": "V03_S15_N004",
+      "type": "dialogue",
+      "text": "「三点二十分，两位倒是踩着同一个钟点进门。请坐，凯恩小姐。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N005"
+    },
+    {
+      "node_id": "V03_S15_N005",
+      "type": "action",
+      "text": "迈克罗夫特陷在宽大的皮面椅里，指间端着一盏早已放凉的红茶。他没有起身，只顺手把茶盘往桌子边缘推开了些，露出一只空了底的木头账匣，和半张边缘被撕裂的红火漆案卷封皮。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N006"
+    },
+    {
+      "node_id": "V03_S15_N006",
+      "type": "thought",
+      "text": "传话时说要核对东区药材税单与警务拨款，桌上却只摆着空账匣和半张红火漆封皮。茶早凉了，他多半在这儿枯坐许久，专等我们俩撞个正着。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_N007"
+    },
+    {
+      "node_id": "V03_S15_N007",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生叫我来，我哪敢耽搁。只是这茶瞧着早凉透了，您也不让侍者换一盏热的？」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N008"
+    },
+    {
+      "node_id": "V03_S15_N008",
+      "type": "dialogue",
+      "text": "「茶凉了正好，省得烫手，也省得有人借着吹气拖延时间。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N009"
+    },
+    {
+      "node_id": "V03_S15_N009",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生，父亲上午还在问起内务部这季度的文书经费。他叮嘱我，若是您有需要核对的旧单据，我先替他记下回去转呈。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N010"
+    },
+    {
+      "node_id": "V03_S15_N010",
+      "type": "dialogue",
+      "text": "「雷斯垂德警长倒是勤勉。可惜今天要核的这笔账，不在他递上来的正册里。雷斯垂德小姐，这半张红火漆封皮，你瞧着眼熟吗？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N011"
+    },
+    {
+      "node_id": "V03_S15_N011",
+      "type": "action",
+      "text": "克拉拉垂眼盯住那片暗红蜡痕。她的肩头绷紧了一瞬，很快又顺着呼吸放平，指尖轻轻按住膝上的手帕，没有立刻伸手去碰桌面。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N012"
+    },
+    {
+      "node_id": "V03_S15_N012",
+      "type": "dialogue",
+      "text": "「像是警署东头旧档房用的封蜡。家里书房偶尔也会有退回来的旧纸箱，我平时帮忙整理，不敢乱拆。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N013"
+    },
+    {
+      "node_id": "V03_S15_N013",
+      "type": "dialogue",
+      "text": "「雷斯垂德警长书房里那把备用铁匙，向来只归他自己收管。昨儿夜里巡值房报上来，三号铁柜旁多了一撮蓝黑碎蜡。雷斯垂德小姐，听说你近来常替你父亲抄清册？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N014"
+    },
+    {
+      "node_id": "V03_S15_N014",
+      "type": "thought",
+      "text": "他话锋扫得真慢，偏偏每一下都蹭在骨节上。克拉拉那头要是硬说自己从没碰过封皮，白厅只要调来值夜书吏的簿子就能戳穿她。我得赶紧把这张红蜡皮从苏格兰场那只柜子里摘出来。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_N015"
+    },
+    {
+      "node_id": "V03_S15_N015",
+      "type": "dialogue",
+      "text": "「您说笑了，福尔摩斯先生。我只替父亲誊过明面上的采买名录，铁柜封卷从不敢碰。昨晚父亲早早歇下了，我也在房里核家用账，没听见书房有动静。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N016"
+    },
+    {
+      "node_id": "V03_S15_N016",
+      "type": "dialogue",
+      "text": "「是吗。那只空账匣原本该压着一份南岸码头的转运副本，如今里头干干净净，只剩这半张撕破的红封皮。凯恩小姐，你在旁听着，也觉得这是鼠雀搬家？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_C1"
+    },
+    {
+      "node_id": "V03_S15_N017A",
+      "type": "dialogue",
+      "text": "「警署档案房人手杂，新书吏拿错旧封皮糊箱子再寻常不过。雷斯垂德小姐连铁柜钥匙在哪儿都不知道，您把这半张破纸算她头上，未免太抬举咱们了。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N018A"
+    },
+    {
+      "node_id": "V03_S15_N018A",
+      "type": "dialogue",
+      "text": "「新书吏手滑，倒还能连骑缝印都蹭掉一半。凯恩小姐，你替她开脱的动作可比苏格兰场的巡警利索多了。行吧，书吏的错处我自会让人去查。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N019A"
+    },
+    {
+      "node_id": "V03_S15_N019A",
+      "type": "dialogue",
+      "text": "「谢谢您肯听一句实话，福尔摩斯先生。书吏房的规矩，回头我提醒父亲留个心眼。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N020"
+    },
+    {
+      "node_id": "V03_S15_N017B",
+      "type": "dialogue",
+      "text": "「别吓唬人家小姐呀。前些天我铺子收旧公文纸包樟脑，瞧见几张褪色红蜡皮挺厚实，顺手抽来垫秤盘。要是废纸堆混了半截，那也是收纸摊的账。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N018B"
+    },
+    {
+      "node_id": "V03_S15_N018B",
+      "type": "dialogue",
+      "text": "「收旧纸的摊子能收到三号铁柜的封皮，东区的生意倒是通天。凯恩小姐，你这句挡箭牌竖得太早了些，倒替我把两件事连成了一串。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N019B"
+    },
+    {
+      "node_id": "V03_S15_N019B",
+      "type": "dialogue",
+      "text": "「我父亲向来仔细，绝不会把铁柜纸页当废纸卖出去，多半是底下杂役收混了。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N020"
+    },
+    {
+      "node_id": "V03_S15_N017C",
+      "type": "dialogue",
+      "text": "「我倒有个笨问题。真有贼半夜撬柜子扯破火漆，哪有闲心把空木匣里外擦得这么光亮？匣底连点灰印都没留，倒像送来白厅前被人特意清过。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N018C"
+    },
+    {
+      "node_id": "V03_S15_N018C",
+      "type": "dialogue",
+      "text": "「好眼睛。只可惜这只匣子是我叫侍从用绒布掸过的，省得弄脏各位的袖口。凯恩小姐，把水搅浑的本事不错，只是别指望靠一句反问就把账抹平。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N019C"
+    },
+    {
+      "node_id": "V03_S15_N019C",
+      "type": "dialogue",
+      "text": "「不论谁经手，这封皮确实不在我这儿。您要查证，调档案房借阅底簿一核便知。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N020"
+    },
+    {
+      "node_id": "V03_S15_N020",
+      "type": "action",
+      "text": "迈克罗夫特没有急着接话。他慢条斯理地从茶盘底下抽出一张折过两次的粗纸，平摊在红火漆封皮旁边。那正是我上周二傍晚交进后巷门房的东区海运药价单。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N021"
+    },
+    {
+      "node_id": "V03_S15_N021",
+      "type": "dialogue",
+      "text": "「红火漆的事先搁这儿。咱们谈谈上周二傍晚，你托人递进帕尔默街的这张药价单。凯恩小姐，白厅从来不白吃别人的东西，可我也最讨厌账目里掺沙子。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N022"
+    },
+    {
+      "node_id": "V03_S15_N022",
+      "type": "thought",
+      "text": "来了。上周那张单子我特意把几样海运奎宁的船期改岔了一点，本想着留个活口。现在他把纸拍在克拉拉眼皮子底下，就是要看我心虚还是稳得住。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_N023"
+    },
+    {
+      "node_id": "V03_S15_N023",
+      "type": "dialogue",
+      "text": "「阁下这话可就冤枉我了。东区码头一天一个价，船晚点半日，樟脑就得跟着涨。您要是觉得这价钱不合心意，下回我让伙计照着市集牌子抄，保证一个字都不乱动。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N024"
+    },
+    {
+      "node_id": "V03_S15_N024",
+      "type": "dialogue",
+      "text": "「市集牌子谁都能看，用不着劳烦凯恩小姐顶着冷风往后巷跑。你上回写了三家药栈的货期，有两家账面清白，唯独南岸码头挂名的那批货，压根没进过海关总署的仓。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N025"
+    },
+    {
+      "node_id": "V03_S15_N025",
+      "type": "action",
+      "text": "克拉拉听见“南岸码头”四个字，指尖在手帕上收拢了一下。她没有插嘴，只偏过头安静看着茶盘边那张折叠的药价单，神色比刚进门时沉静了许多。",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N026"
+    },
+    {
+      "node_id": "V03_S15_N026",
+      "type": "dialogue",
+      "text": "「走私货要是都规规矩矩进海关的仓，那还叫什么暗盘呀。您要我盯的那几条货线本来就见不得光，我把风声递过来，您挑着信、挑着用便罢。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N027"
+    },
+    {
+      "node_id": "V03_S15_N027",
+      "type": "dialogue",
+      "text": "「嘴皮子倒是利落。只是这回伦敦不太平，谁都想在风口上多留一手，内阁没那么多耐心陪你猜哑谜。雷斯垂德小姐，你听出来了吗？苏格兰场的卷宗和南岸的货单，有时候其实装在同一个信封里。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N028"
+    },
+    {
+      "node_id": "V03_S15_N028",
+      "type": "dialogue",
+      "text": "「福尔摩斯先生说笑了。我只管家里的一茶一饭，哪懂码头上的风声。只是父亲常说，公文走漏多半出在交接时辰不对，倒不如先查查外头转手的邮路。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N029"
+    },
+    {
+      "node_id": "V03_S15_N029",
+      "type": "thought",
+      "text": "这姑娘接得真稳，半句没露怯，还顺手把话往外头的邮路上拨开了一点。她今天这副外柔内韧的劲头，比上周在茶室发抖的时候强多了。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_N030"
+    },
+    {
+      "node_id": "V03_S15_N030",
+      "type": "action",
+      "text": "静室的门被极轻地叩了两下。侍者端着一只小银盘走进来，上面放着一张边缘微潮的窄纸条。迈克罗夫特接过扫了一眼，没立刻烧掉，反倒随手压在了空账匣的一角。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N031"
+    },
+    {
+      "node_id": "V03_S15_N031",
+      "type": "thought",
+      "text": "迈克罗夫特把湿透的窄纸回执压上账匣角，邮戳朝向我们这边。「埃克塞特邮局」几字虽被雨水晕开半边，底下红戳「线阻延误」却刺眼得很。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_N032"
+    },
+    {
+      "node_id": "V03_S15_N032",
+      "type": "dialogue",
+      "text": "「雨天路滑，西边的电报线又断了一段。连埃克塞特发出来的急电都要绕道半日，伦敦这边的人心自然就更浮了。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N033"
+    },
+    {
+      "node_id": "V03_S15_N033",
+      "type": "dialogue",
+      "text": "「西边电报断了线，您却请咱们来看凉茶和破匣子。福尔摩斯先生，您手里紧攥着埃克塞特那张湿条子，真只为这半张火漆？」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N034"
+    },
+    {
+      "node_id": "V03_S15_N034",
+      "type": "dialogue",
+      "text": "「我关心的是伦敦能不能按时收拢账目。德文郡的雨再大，自有当地的巡警和有兴致的人去淋。只要伦敦的铁柜别再自己长脚，内阁就能把损耗压在账面以内。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N035"
+    },
+    {
+      "node_id": "V03_S15_N035",
+      "type": "thought",
+      "text": "他嘴上说得云淡风轻，把德文郡那位和华生都撂在雨里不管，实则电报刚延误他就立刻叫人盯住苏格兰场。我得趁这股风还没合拢，从他嘴里撬出白厅对西边延误的真态度。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "next_node_id": "V03_S15_C2"
+    },
+    {
+      "node_id": "V03_S15_N036A",
+      "type": "dialogue",
+      "text": "「南岸货进哪间仓，明早十点我让人送真单子来。买卖有来有往，您也交个底：埃克塞特延误这么久，白厅是按兵不动，还是另发了暗令？」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N037A"
+    },
+    {
+      "node_id": "V03_S15_N037A",
+      "type": "dialogue",
+      "text": "「算盘打得挺响。冬雨断线正好瞧清楚谁在等消息、谁急着趁乱伸手。真单子明早送来，别再掺沙子。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N038A"
+    },
+    {
+      "node_id": "V03_S15_N038A",
+      "type": "dialogue",
+      "text": "「只要先生心里有数，苏格兰场绝不误事。我父亲今晚值夜，我会请他把要紧簿子锁牢。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N039"
+    },
+    {
+      "node_id": "V03_S15_N036B",
+      "type": "dialogue",
+      "text": "「先生别拿电报压我。我就是个守药秤的小铺主，倒是您把那张湿纸条压得死紧，西边没回音，您比我急吧？」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N037B"
+    },
+    {
+      "node_id": "V03_S15_N037B",
+      "type": "dialogue",
+      "text": "「少装糊涂，凯恩小姐。我从不替妹妹在达特穆尔的脾气操心，内务部自有法子善后。放你们走，是因为我倒想看看，她离京这几天，伦敦有哪几只手急着替南岸递线。药房与雷宅外头，今晚都有人盯着。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N038B"
+    },
+    {
+      "node_id": "V03_S15_N038B",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐一向稳重。伦敦这边的门户，我和父亲自会看严实。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N039"
+    },
+    {
+      "node_id": "V03_S15_N036C",
+      "type": "dialogue",
+      "text": "「南岸药价单是我递的，账目有差错冲我铺子算。放雷斯垂德小姐回去，下周东区码头的新风声，我多替您跑两趟抵账，这买卖划算吧？」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N037C"
+    },
+    {
+      "node_id": "V03_S15_N037C",
+      "type": "dialogue",
+      "text": "「替旁人兜底还能顺手谈买卖，倒像东区商人的做派。行，担保我记下了，下周二傍晚账再对不上，连带这笔一块清算。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N038C"
+    },
+    {
+      "node_id": "V03_S15_N038C",
+      "type": "dialogue",
+      "text": "「谢谢你替我解围，凯恩小姐。福尔摩斯先生，往后核对旧档的差事我照旧经手，绝不连累外人。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N039"
+    },
+    {
+      "node_id": "V03_S15_N039",
+      "type": "action",
+      "text": "迈克罗夫特抬手看了一眼怀表，盖上表盖时发出一声清脆的轻响。他将茶盘底下的药价单重新折好，和那半张红火漆封皮一并推进了空账匣里，随手落了铜扣。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N040"
+    },
+    {
+      "node_id": "V03_S15_N040",
+      "type": "dialogue",
+      "text": "「好了，今天先谈到这儿。三点五十五分，我的车还在外头等着去内务部。雷斯垂德小姐，回去替我问候雷斯垂德警长，提醒他铁柜的锁该换一把新的了。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N041"
+    },
+    {
+      "node_id": "V03_S15_N041",
+      "type": "dialogue",
+      "text": "「至于凯恩小姐，白厅没工夫管谁雨夜递条子，越了线的账本我只认签字的人。下周二傍晚前，把东区风声理干净，送到后巷门房。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N042"
+    },
+    {
+      "node_id": "V03_S15_N042",
+      "type": "dialogue",
+      "text": "「记下了，福尔摩斯先生。那我先告辞，不打扰您办公。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N043"
+    },
+    {
+      "node_id": "V03_S15_N043",
+      "type": "action",
+      "text": "我跟着起身，先拾起搁在扶手上的黑丝绒面纱女帽，稳稳戴回发顶，理顺帽沿把暗赤铜长发严严实实压进阴影里。黑羊皮手套扣紧袖口，半点右腕旧疤也没叫这屋里的灯火照见。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N044"
+    },
+    {
+      "node_id": "V03_S15_N044",
+      "type": "dialogue",
+      "text": "「告辞了，福尔摩斯先生。下回您再叫我来对账，记得让侍者提前换盏热茶，这凉水喝多了容易胃寒。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N045"
+    },
+    {
+      "node_id": "V03_S15_N045",
+      "type": "action",
+      "text": "我和克拉拉一前一后退出了外侧静室，橡木门在身后缓缓合拢。走廊尽头的窗格正渗进午后灰暗的雨光，克拉拉放慢半步，趁着侍者走远，朝我轻轻颔首。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S15_N046"
+    },
+    {
+      "node_id": "V03_S15_N046",
+      "type": "dialogue",
+      "text": "「刚才谢谢你，凯恩小姐。他已经点到书房黑漆座钟那把备用铁匙了，今晚回去我得先核一遍底簿，绝不能叫他摸到你的线头。」",
+      "speaker_label": "克拉拉",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N047"
+    },
+    {
+      "node_id": "V03_S15_N047",
+      "type": "dialogue",
+      "text": "「小声点，街角站着人。回去别碰铁柜，你爹一换锁，明早警署必有暗哨。先稳住，真账本趁天亮前挪走。」",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S15_N048"
+    },
+    {
+      "node_id": "V03_S15_N048",
+      "type": "thought",
+      "text": "四点十分，冷雨敲在面纱上。巷口那辆没挂灯的黑马车一直没动，我按紧袖口，必须在警署换锁前把那本真账挪出雷宅。",
+      "speaker_label": "我",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S15_C1",
+      "prompt": "迈克罗夫特把目光移向我，桌上的空账匣和红火漆封皮就摆在两步之外。我该如何替克拉拉圆过红火漆的来路？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S15_C1_A",
+          "text": "「警署换箱子哪天不出岔子呀，八成是哪个新来的书吏手滑贴错了。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_blame_clerk_error",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017A",
+          "label": "把锅甩给警署书吏换箱贴错封条",
+          "source_text": "「警署换箱子哪天不出岔子呀，八成是哪个新来的书吏手滑贴错了。」"
+        },
+        {
+          "choice_id": "V03_S15_C1_B",
+          "text": "「哎呀，那半张红蜡皮瞧着眼熟，兴许是我上周收旧纸包药样时夹过去的。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_claim_medicine_wrap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017B",
+          "label": "顺着药价单说是我借去垫药样残页",
+          "source_text": "「哎呀，那半张红蜡皮瞧着眼熟，兴许是我上周收旧纸包药样时夹过去的。」"
+        },
+        {
+          "choice_id": "V03_S15_C1_C",
+          "text": "「封皮撕成这样，匣子却擦得挺净。先生不如先查查自家谁来领过钥匙？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_redirect_empty_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017C",
+          "label": "反指空账匣，怀疑白厅内部早有人动过",
+          "source_text": "「封皮撕成这样，匣子却擦得挺净。先生不如先查查自家谁来领过钥匙？」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S15_C2",
+      "prompt": "那张标着埃克塞特延误的窄纸条就压在空账匣角上。我该怎么顺势探出白厅对德文郡电报延误的底牌？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S15_C2_A",
+          "text": "「明早我给您补一份真船期，换阁下透个底：西边线断了，白厅打不打算增派人手？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_trade_exeter_intel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036A",
+          "label": "拿东区新船期换一句白厅的准话",
+          "source_text": "「明早我给您补一份真船期，换阁下透个底：西边线断了，白厅打不打算增派人手？」"
+        },
+        {
+          "choice_id": "V03_S15_C2_B",
+          "text": "「我一个卖药的哪懂电报线呀，只是看您连凉茶都不换，还以为西边出大事了呢。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_play_dumb_price",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036B",
+          "label": "装乖咬死只管药价，反套他为何紧盯西边",
+          "source_text": "「我一个卖药的哪懂电报线呀，只是看您连凉茶都不换，还以为西边出大事了呢。」"
+        },
+        {
+          "choice_id": "V03_S15_C2_C",
+          "text": "「雷斯垂德小姐我替她保着。您要是对账目和电报都不放心，干脆把账算在我头上。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_split_liability",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036C",
+          "label": "当面替克拉拉签担保，把白厅疑心揽回己身",
+          "source_text": "「雷斯垂德小姐我替她保着。您要是对账目和电报都不放心，干脆把账算在我头上。」"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S15_N001",
+      "type": "narration",
+      "next_node_id": "V03_S15_N002",
+      "text": "一八八二年二月二十日，星期一下午三点二十分。帕尔默街外落着冷雨，第欧根尼俱乐部经后巷侧门引荐的外侧访客静室里，厚窗帘把马车轮声隔成闷响。",
+      "speaker_label": "旁白",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S15_N002",
+      "type": "action",
+      "next_node_id": "V03_S15_N003",
+      "text": "侍者替我掩上橡木门后，我摘下黑丝绒面纱女帽，把垂在肩头的暗赤铜长发拨到耳后，将帽檐搁在膝侧的扶手上。黑羊皮手套稳稳裹着我的双腕，右腕那道旧疤藏在皮料底下，一丝也没有露出来。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N003",
+      "type": "action",
+      "next_node_id": "V03_S15_N004",
+      "text": "克拉拉戴着蕾丝束带闺秀软帽坐在斜对面扶手椅上，浅灰呢子裙摆熨得极平。听见门闩轻响，她抬眼望我，唇角挤出极浅的笑，双手仍规矩交叠在膝头。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N004",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N005",
+      "text": "「三点二十分，两位倒是踩着同一个钟点进门。请坐，凯恩小姐。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N005",
+      "type": "action",
+      "next_node_id": "V03_S15_N006",
+      "text": "迈克罗夫特陷在宽大的皮面椅里，指间端着一盏早已放凉的红茶。他没有起身，只顺手把茶盘往桌子边缘推开了些，露出一只空了底的木头账匣，和半张边缘被撕裂的红火漆案卷封皮。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N006",
+      "type": "thought",
+      "next_node_id": "V03_S15_N007",
+      "text": "传话时说要核对东区药材税单与警务拨款，桌上却只摆着空账匣和半张红火漆封皮。茶早凉了，他多半在这儿枯坐许久，专等我们俩撞个正着。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_N007",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N008",
+      "text": "「福尔摩斯先生叫我来，我哪敢耽搁。只是这茶瞧着早凉透了，您也不让侍者换一盏热的？」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N008",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N009",
+      "text": "「茶凉了正好，省得烫手，也省得有人借着吹气拖延时间。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N009",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N010",
+      "text": "「福尔摩斯先生，父亲上午还在问起内务部这季度的文书经费。他叮嘱我，若是您有需要核对的旧单据，我先替他记下回去转呈。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N010",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N011",
+      "text": "「雷斯垂德警长倒是勤勉。可惜今天要核的这笔账，不在他递上来的正册里。雷斯垂德小姐，这半张红火漆封皮，你瞧着眼熟吗？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N011",
+      "type": "action",
+      "next_node_id": "V03_S15_N012",
+      "text": "克拉拉垂眼盯住那片暗红蜡痕。她的肩头绷紧了一瞬，很快又顺着呼吸放平，指尖轻轻按住膝上的手帕，没有立刻伸手去碰桌面。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N012",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N013",
+      "text": "「像是警署东头旧档房用的封蜡。家里书房偶尔也会有退回来的旧纸箱，我平时帮忙整理，不敢乱拆。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N013",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N014",
+      "text": "「雷斯垂德警长书房里那把备用铁匙，向来只归他自己收管。昨儿夜里巡值房报上来，三号铁柜旁多了一撮蓝黑碎蜡。雷斯垂德小姐，听说你近来常替你父亲抄清册？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N014",
+      "type": "thought",
+      "next_node_id": "V03_S15_N015",
+      "text": "他话锋扫得真慢，偏偏每一下都蹭在骨节上。克拉拉那头要是硬说自己从没碰过封皮，白厅只要调来值夜书吏的簿子就能戳穿她。我得赶紧把这张红蜡皮从苏格兰场那只柜子里摘出来。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_N015",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N016",
+      "text": "「您说笑了，福尔摩斯先生。我只替父亲誊过明面上的采买名录，铁柜封卷从不敢碰。昨晚父亲早早歇下了，我也在房里核家用账，没听见书房有动静。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N016",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_C1",
+      "text": "「是吗。那只空账匣原本该压着一份南岸码头的转运副本，如今里头干干净净，只剩这半张撕破的红封皮。凯恩小姐，你在旁听着，也觉得这是鼠雀搬家？」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_C1",
+      "type": "choice",
+      "prompt": "迈克罗夫特把目光移向我，桌上的空账匣和红火漆封皮就摆在两步之外。我该如何替克拉拉圆过红火漆的来路？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S15_C1_A",
+          "text": "「警署换箱子哪天不出岔子呀，八成是哪个新来的书吏手滑贴错了。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_blame_clerk_error",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017A",
+          "label": "把锅甩给警署书吏换箱贴错封条",
+          "source_text": "「警署换箱子哪天不出岔子呀，八成是哪个新来的书吏手滑贴错了。」"
+        },
+        {
+          "choice_id": "V03_S15_C1_B",
+          "text": "「哎呀，那半张红蜡皮瞧着眼熟，兴许是我上周收旧纸包药样时夹过去的。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_claim_medicine_wrap",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017B",
+          "label": "顺着药价单说是我借去垫药样残页",
+          "source_text": "「哎呀，那半张红蜡皮瞧着眼熟，兴许是我上周收旧纸包药样时夹过去的。」"
+        },
+        {
+          "choice_id": "V03_S15_C1_C",
+          "text": "「封皮撕成这样，匣子却擦得挺净。先生不如先查查自家谁来领过钥匙？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c1_redirect_empty_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N017C",
+          "label": "反指空账匣，怀疑白厅内部早有人动过",
+          "source_text": "「封皮撕成这样，匣子却擦得挺净。先生不如先查查自家谁来领过钥匙？」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S15_N017A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N018A",
+      "text": "「警署档案房人手杂，新书吏拿错旧封皮糊箱子再寻常不过。雷斯垂德小姐连铁柜钥匙在哪儿都不知道，您把这半张破纸算她头上，未免太抬举咱们了。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N018A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N019A",
+      "text": "「新书吏手滑，倒还能连骑缝印都蹭掉一半。凯恩小姐，你替她开脱的动作可比苏格兰场的巡警利索多了。行吧，书吏的错处我自会让人去查。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N019A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N020",
+      "text": "「谢谢您肯听一句实话，福尔摩斯先生。书吏房的规矩，回头我提醒父亲留个心眼。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N017B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N018B",
+      "text": "「别吓唬人家小姐呀。前些天我铺子收旧公文纸包樟脑，瞧见几张褪色红蜡皮挺厚实，顺手抽来垫秤盘。要是废纸堆混了半截，那也是收纸摊的账。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N018B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N019B",
+      "text": "「收旧纸的摊子能收到三号铁柜的封皮，东区的生意倒是通天。凯恩小姐，你这句挡箭牌竖得太早了些，倒替我把两件事连成了一串。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N019B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N020",
+      "text": "「我父亲向来仔细，绝不会把铁柜纸页当废纸卖出去，多半是底下杂役收混了。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N017C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N018C",
+      "text": "「我倒有个笨问题。真有贼半夜撬柜子扯破火漆，哪有闲心把空木匣里外擦得这么光亮？匣底连点灰印都没留，倒像送来白厅前被人特意清过。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N018C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N019C",
+      "text": "「好眼睛。只可惜这只匣子是我叫侍从用绒布掸过的，省得弄脏各位的袖口。凯恩小姐，把水搅浑的本事不错，只是别指望靠一句反问就把账抹平。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N019C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N020",
+      "text": "「不论谁经手，这封皮确实不在我这儿。您要查证，调档案房借阅底簿一核便知。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N020",
+      "type": "action",
+      "next_node_id": "V03_S15_N021",
+      "text": "迈克罗夫特没有急着接话。他慢条斯理地从茶盘底下抽出一张折过两次的粗纸，平摊在红火漆封皮旁边。那正是我上周二傍晚交进后巷门房的东区海运药价单。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N021",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N022",
+      "text": "「红火漆的事先搁这儿。咱们谈谈上周二傍晚，你托人递进帕尔默街的这张药价单。凯恩小姐，白厅从来不白吃别人的东西，可我也最讨厌账目里掺沙子。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N022",
+      "type": "thought",
+      "next_node_id": "V03_S15_N023",
+      "text": "来了。上周那张单子我特意把几样海运奎宁的船期改岔了一点，本想着留个活口。现在他把纸拍在克拉拉眼皮子底下，就是要看我心虚还是稳得住。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_N023",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N024",
+      "text": "「阁下这话可就冤枉我了。东区码头一天一个价，船晚点半日，樟脑就得跟着涨。您要是觉得这价钱不合心意，下回我让伙计照着市集牌子抄，保证一个字都不乱动。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N024",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N025",
+      "text": "「市集牌子谁都能看，用不着劳烦凯恩小姐顶着冷风往后巷跑。你上回写了三家药栈的货期，有两家账面清白，唯独南岸码头挂名的那批货，压根没进过海关总署的仓。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N025",
+      "type": "action",
+      "next_node_id": "V03_S15_N026",
+      "text": "克拉拉听见“南岸码头”四个字，指尖在手帕上收拢了一下。她没有插嘴，只偏过头安静看着茶盘边那张折叠的药价单，神色比刚进门时沉静了许多。",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N026",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N027",
+      "text": "「走私货要是都规规矩矩进海关的仓，那还叫什么暗盘呀。您要我盯的那几条货线本来就见不得光，我把风声递过来，您挑着信、挑着用便罢。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N027",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N028",
+      "text": "「嘴皮子倒是利落。只是这回伦敦不太平，谁都想在风口上多留一手，内阁没那么多耐心陪你猜哑谜。雷斯垂德小姐，你听出来了吗？苏格兰场的卷宗和南岸的货单，有时候其实装在同一个信封里。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N028",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N029",
+      "text": "「福尔摩斯先生说笑了。我只管家里的一茶一饭，哪懂码头上的风声。只是父亲常说，公文走漏多半出在交接时辰不对，倒不如先查查外头转手的邮路。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N029",
+      "type": "thought",
+      "next_node_id": "V03_S15_N030",
+      "text": "这姑娘接得真稳，半句没露怯，还顺手把话往外头的邮路上拨开了一点。她今天这副外柔内韧的劲头，比上周在茶室发抖的时候强多了。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_N030",
+      "type": "action",
+      "next_node_id": "V03_S15_N031",
+      "text": "静室的门被极轻地叩了两下。侍者端着一只小银盘走进来，上面放着一张边缘微潮的窄纸条。迈克罗夫特接过扫了一眼，没立刻烧掉，反倒随手压在了空账匣的一角。",
+      "speaker_label": "旁白",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N031",
+      "type": "thought",
+      "next_node_id": "V03_S15_N032",
+      "text": "迈克罗夫特把湿透的窄纸回执压上账匣角，邮戳朝向我们这边。「埃克塞特邮局」几字虽被雨水晕开半边，底下红戳「线阻延误」却刺眼得很。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_N032",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N033",
+      "text": "「雨天路滑，西边的电报线又断了一段。连埃克塞特发出来的急电都要绕道半日，伦敦这边的人心自然就更浮了。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N033",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N034",
+      "text": "「西边电报断了线，您却请咱们来看凉茶和破匣子。福尔摩斯先生，您手里紧攥着埃克塞特那张湿条子，真只为这半张火漆？」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N034",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N035",
+      "text": "「我关心的是伦敦能不能按时收拢账目。德文郡的雨再大，自有当地的巡警和有兴致的人去淋。只要伦敦的铁柜别再自己长脚，内阁就能把损耗压在账面以内。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N035",
+      "type": "thought",
+      "next_node_id": "V03_S15_C2",
+      "text": "他嘴上说得云淡风轻，把德文郡那位和华生都撂在雨里不管，实则电报刚延误他就立刻叫人盯住苏格兰场。我得趁这股风还没合拢，从他嘴里撬出白厅对西边延误的真态度。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S15_C2",
+      "type": "choice",
+      "prompt": "那张标着埃克塞特延误的窄纸条就压在空账匣角上。我该怎么顺势探出白厅对德文郡电报延误的底牌？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S15_C2_A",
+          "text": "「明早我给您补一份真船期，换阁下透个底：西边线断了，白厅打不打算增派人手？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_trade_exeter_intel",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036A",
+          "label": "拿东区新船期换一句白厅的准话",
+          "source_text": "「明早我给您补一份真船期，换阁下透个底：西边线断了，白厅打不打算增派人手？」"
+        },
+        {
+          "choice_id": "V03_S15_C2_B",
+          "text": "「我一个卖药的哪懂电报线呀，只是看您连凉茶都不换，还以为西边出大事了呢。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_play_dumb_price",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036B",
+          "label": "装乖咬死只管药价，反套他为何紧盯西边",
+          "source_text": "「我一个卖药的哪懂电报线呀，只是看您连凉茶都不换，还以为西边出大事了呢。」"
+        },
+        {
+          "choice_id": "V03_S15_C2_C",
+          "text": "「雷斯垂德小姐我替她保着。您要是对账目和电报都不放心，干脆把账算在我头上。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s15_c2_split_liability",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S15_N036C",
+          "label": "当面替克拉拉签担保，把白厅疑心揽回己身",
+          "source_text": "「雷斯垂德小姐我替她保着。您要是对账目和电报都不放心，干脆把账算在我头上。」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S15_N036A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N037A",
+      "text": "「南岸货进哪间仓，明早十点我让人送真单子来。买卖有来有往，您也交个底：埃克塞特延误这么久，白厅是按兵不动，还是另发了暗令？」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N037A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N038A",
+      "text": "「算盘打得挺响。冬雨断线正好瞧清楚谁在等消息、谁急着趁乱伸手。真单子明早送来，别再掺沙子。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N038A",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N039",
+      "text": "「只要先生心里有数，苏格兰场绝不误事。我父亲今晚值夜，我会请他把要紧簿子锁牢。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N036B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N037B",
+      "text": "「先生别拿电报压我。我就是个守药秤的小铺主，倒是您把那张湿纸条压得死紧，西边没回音，您比我急吧？」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N037B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N038B",
+      "text": "「少装糊涂，凯恩小姐。我从不替妹妹在达特穆尔的脾气操心，内务部自有法子善后。放你们走，是因为我倒想看看，她离京这几天，伦敦有哪几只手急着替南岸递线。药房与雷宅外头，今晚都有人盯着。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N038B",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N039",
+      "text": "「福尔摩斯小姐一向稳重。伦敦这边的门户，我和父亲自会看严实。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N036C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N037C",
+      "text": "「南岸药价单是我递的，账目有差错冲我铺子算。放雷斯垂德小姐回去，下周东区码头的新风声，我多替您跑两趟抵账，这买卖划算吧？」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N037C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N038C",
+      "text": "「替旁人兜底还能顺手谈买卖，倒像东区商人的做派。行，担保我记下了，下周二傍晚账再对不上，连带这笔一块清算。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N038C",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N039",
+      "text": "「谢谢你替我解围，凯恩小姐。福尔摩斯先生，往后核对旧档的差事我照旧经手，绝不连累外人。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N039",
+      "type": "action",
+      "next_node_id": "V03_S15_N040",
+      "text": "迈克罗夫特抬手看了一眼怀表，盖上表盖时发出一声清脆的轻响。他将茶盘底下的药价单重新折好，和那半张红火漆封皮一并推进了空账匣里，随手落了铜扣。",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N040",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N041",
+      "text": "「好了，今天先谈到这儿。三点五十五分，我的车还在外头等着去内务部。雷斯垂德小姐，回去替我问候雷斯垂德警长，提醒他铁柜的锁该换一把新的了。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N041",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N042",
+      "text": "「至于凯恩小姐，白厅没工夫管谁雨夜递条子，越了线的账本我只认签字的人。下周二傍晚前，把东区风声理干净，送到后巷门房。」",
+      "speaker_label": "迈克罗夫特",
+      "speaker_id": "char_mycroft",
+      "speaker": "迈克罗夫特",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N042",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N043",
+      "text": "「记下了，福尔摩斯先生。那我先告辞，不打扰您办公。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N043",
+      "type": "action",
+      "next_node_id": "V03_S15_N044",
+      "text": "我跟着起身，先拾起搁在扶手上的黑丝绒面纱女帽，稳稳戴回发顶，理顺帽沿把暗赤铜长发严严实实压进阴影里。黑羊皮手套扣紧袖口，半点右腕旧疤也没叫这屋里的灯火照见。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N044",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N045",
+      "text": "「告辞了，福尔摩斯先生。下回您再叫我来对账，记得让侍者提前换盏热茶，这凉水喝多了容易胃寒。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N045",
+      "type": "action",
+      "next_node_id": "V03_S15_N046",
+      "text": "我和克拉拉一前一后退出了外侧静室，橡木门在身后缓缓合拢。走廊尽头的窗格正渗进午后灰暗的雨光，克拉拉放慢半步，趁着侍者走远，朝我轻轻颔首。",
+      "speaker_label": "旁白",
+      "speaker_id": null,
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S15_N046",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N047",
+      "text": "「刚才谢谢你，凯恩小姐。他已经点到书房黑漆座钟那把备用铁匙了，今晚回去我得先核一遍底簿，绝不能叫他摸到你的线头。」",
+      "speaker_label": "克拉拉",
+      "speaker_id": "char_clara",
+      "speaker": "克拉拉",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N047",
+      "type": "dialogue",
+      "next_node_id": "V03_S15_N048",
+      "text": "「小声点，街角站着人。回去别碰铁柜，你爹一换锁，明早警署必有暗哨。先稳住，真账本趁天亮前挪走。」",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S15_N048",
+      "type": "thought",
+      "end_type": "scene_end",
+      "text": "四点十分，冷雨敲在面纱上。巷口那辆没挂灯的黑马车一直没动，我按紧袖口，必须在警署换锁前把那本真账挪出雷宅。",
+      "speaker_label": "我",
+      "speaker_id": "char_mc",
+      "speaker": "我",
+      "box_type": "thought"
+    }
+  ]
+}

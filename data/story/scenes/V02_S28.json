@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": "BGM_moriarty_abacus_snow",
-    "hat_state_log": "梅格入室摘下黑丝绒面纱帽露出暗赤铜色长发，离室前复戴严遮红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；朱迪丝与伊芙琳·万斯室内均不戴帽，礼帽搁门边乌木帽架。"
+    "hat_state_log": "梅格入室摘下黑丝绒面纱帽露出暗赤铜色长发，离室前复戴严遮红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；朱迪丝与伊芙琳·万斯室内均不戴帽，礼帽搁门边乌木帽架。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -809,10 +810,12 @@
     {
       "node_id": "V02_S28_C1",
       "prompt": "南岸分销册翻开在桌心，三处红墨水问号刺得人眼疼。我得立刻稳住气场，选一种法子拆掉万斯的质询：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S28_C1_OPT1",
           "text": "咬死是码头新来的临时抄写员抄错日期，顺势把错推给港口交接班。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -821,11 +824,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_A1"
+          "next_node_id": "V02_S28_C1_A1",
+          "source_text": "咬死是码头新来的临时抄写员抄错日期，顺势把错推给港口交接班。"
         },
         {
           "choice_id": "V02_S28_C1_OPT2",
           "text": "拿一月寒潮受潮和药粉结晶变质作由头，解释氯仿与损耗的数字落差。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -834,11 +839,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_B1"
+          "next_node_id": "V02_S28_C1_B1",
+          "source_text": "拿一月寒潮受潮和药粉结晶变质作由头，解释氯仿与损耗的数字落差。"
         },
         {
           "choice_id": "V02_S28_C1_OPT3",
           "text": "反手盯住万斯自己那本分销册的页码缺口，笑眯眯反问她是不是漏记了转船费。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -847,17 +854,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_C1"
+          "next_node_id": "V02_S28_C1_C1",
+          "source_text": "反手盯住万斯自己那本分销册的页码缺口，笑眯眯反问她是不是漏记了转船费。"
         }
       ]
     },
     {
       "node_id": "V02_S28_C2",
       "prompt": "朱迪丝指尖还搭在黑檀算珠上，万斯拿好钢笔等着记笔记。这份「抵押」我打算递哪一块：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S28_C2_OPT1",
           "text": "喂给她们半真半假的贝克街消息：说夏洛蒂近日收到了西行德文郡的加急信，正准备离京。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -866,11 +876,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_A1"
+          "next_node_id": "V02_S28_C2_A1",
+          "source_text": "喂给她们半真半假的贝克街消息：说夏洛蒂近日收到了西行德文郡的加急信，正准备离京。"
         },
         {
           "choice_id": "V02_S28_C2_OPT2",
           "text": "卖出一份苏格兰场下周准备调整的旧巡夜表，换取即时可核验的信任。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -879,11 +891,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_B1"
+          "next_node_id": "V02_S28_C2_B1",
+          "source_text": "卖出一份苏格兰场下周准备调整的旧巡夜表，换取即时可核验的信任。"
         },
         {
           "choice_id": "V02_S28_C2_OPT3",
           "text": "另辟蹊径，献上南岸水手酒馆里关于白厅暗探盯梢驳船的一条实打实线报。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -892,7 +906,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_C1"
+          "next_node_id": "V02_S28_C2_C1",
+          "source_text": "另辟蹊径，献上南岸水手酒馆里关于白厅暗探盯梢驳船的一条实打实线报。"
         }
       ]
     }
@@ -1082,10 +1097,12 @@
       "node_id": "V02_S28_C1",
       "type": "choice",
       "prompt": "南岸分销册翻开在桌心，三处红墨水问号刺得人眼疼。我得立刻稳住气场，选一种法子拆掉万斯的质询：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S28_C1_OPT1",
           "text": "咬死是码头新来的临时抄写员抄错日期，顺势把错推给港口交接班。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1094,11 +1111,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_A1"
+          "next_node_id": "V02_S28_C1_A1",
+          "source_text": "咬死是码头新来的临时抄写员抄错日期，顺势把错推给港口交接班。"
         },
         {
           "choice_id": "V02_S28_C1_OPT2",
           "text": "拿一月寒潮受潮和药粉结晶变质作由头，解释氯仿与损耗的数字落差。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1107,11 +1126,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_B1"
+          "next_node_id": "V02_S28_C1_B1",
+          "source_text": "拿一月寒潮受潮和药粉结晶变质作由头，解释氯仿与损耗的数字落差。"
         },
         {
           "choice_id": "V02_S28_C1_OPT3",
           "text": "反手盯住万斯自己那本分销册的页码缺口，笑眯眯反问她是不是漏记了转船费。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1120,7 +1141,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C1_C1"
+          "next_node_id": "V02_S28_C1_C1",
+          "source_text": "反手盯住万斯自己那本分销册的页码缺口，笑眯眯反问她是不是漏记了转船费。"
         }
       ]
     },
@@ -1414,10 +1436,12 @@
       "node_id": "V02_S28_C2",
       "type": "choice",
       "prompt": "朱迪丝指尖还搭在黑檀算珠上，万斯拿好钢笔等着记笔记。这份「抵押」我打算递哪一块：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S28_C2_OPT1",
           "text": "喂给她们半真半假的贝克街消息：说夏洛蒂近日收到了西行德文郡的加急信，正准备离京。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1426,11 +1450,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_A1"
+          "next_node_id": "V02_S28_C2_A1",
+          "source_text": "喂给她们半真半假的贝克街消息：说夏洛蒂近日收到了西行德文郡的加急信，正准备离京。"
         },
         {
           "choice_id": "V02_S28_C2_OPT2",
           "text": "卖出一份苏格兰场下周准备调整的旧巡夜表，换取即时可核验的信任。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1439,11 +1465,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_B1"
+          "next_node_id": "V02_S28_C2_B1",
+          "source_text": "卖出一份苏格兰场下周准备调整的旧巡夜表，换取即时可核验的信任。"
         },
         {
           "choice_id": "V02_S28_C2_OPT3",
           "text": "另辟蹊径，献上南岸水手酒馆里关于白厅暗探盯梢驳船的一条实打实线报。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1452,7 +1480,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S28_C2_C1"
+          "next_node_id": "V02_S28_C2_C1",
+          "source_text": "另辟蹊径，献上南岸水手酒馆里关于白厅暗探盯梢驳船的一条实打实线报。"
         }
       ]
     },

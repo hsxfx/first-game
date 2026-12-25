@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "室内深夜，夏洛蒂已摘深灰猎鹿帽搁在扶手边、黑长发微散；琼室内未戴帽；雷斯垂德进门时拎着湿警帽，离开时戴回。"
+    "hat_state_log": "室内深夜，夏洛蒂已摘深灰猎鹿帽搁在扶手边、黑长发微散；琼室内未戴帽；雷斯垂德进门时拎着湿警帽，离开时戴回。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -758,10 +759,12 @@
     {
       "node_id": "V01_S14_C1",
       "prompt": "雷斯垂德急着靠这两件零碎物证交差，嘴上还在撑面子。我该怎么从他嘴里再撬出砖拱巷的实情：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S14_C1_OPT1",
           "text": "盯住他靴尖上的红泥，逼他交代布片究竟卡在巡警倒地处的哪道砖缝。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -770,11 +773,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_A1"
+          "next_node_id": "V01_S14_C1_A1",
+          "source_text": "盯住他靴尖上的红泥，逼他交代布片究竟卡在巡警倒地处的哪道砖缝。"
         },
         {
           "choice_id": "V01_S14_C1_OPT2",
           "text": "冷嘲苏格兰场两周结案的官话，用焦酸味戳破初检报告的糊弄。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -783,11 +788,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_B1"
+          "next_node_id": "V01_S14_C1_B1",
+          "source_text": "冷嘲苏格兰场两周结案的官话，用焦酸味戳破初检报告的糊弄。"
         },
         {
           "choice_id": "V01_S14_C1_OPT3",
           "text": "不动声色收下半枚火漆，打发他回去排查东区带酸味的浸料作坊。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -796,17 +803,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_C1"
+          "next_node_id": "V01_S14_C1_C1",
+          "source_text": "不动声色收下半枚火漆，打发他回去排查东区带酸味的浸料作坊。"
         }
       ]
     },
     {
       "node_id": "V01_S14_C2",
       "prompt": "第三支药管还躺在灯影里，琼挡在桌角死守底线。今夜我该把这股躁动按向哪一边：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S14_C2_OPT1",
           "text": "先把第三支药管锁进铁匣不拆封，只将焦布片和“157”抄进素数草稿。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -815,11 +825,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_A1"
+          "next_node_id": "V01_S14_C2_A1",
+          "source_text": "先把第三支药管锁进铁匣不拆封，只将焦布片和“157”抄进素数草稿。"
         },
         {
           "choice_id": "V01_S14_C2_OPT2",
           "text": "当着琼的面挑开软蜡封，用酒精灯试一试药管底层的酸气和配比。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -828,11 +840,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_B1"
+          "next_node_id": "V01_S14_C2_B1",
+          "source_text": "当着琼的面挑开软蜡封，用酒精灯试一试药管底层的酸气和配比。"
         },
         {
           "choice_id": "V01_S14_C2_OPT3",
           "text": "写条子让贝克街小分队明早盯死老哈罗德后巷，专门找那个红发姑娘。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -841,7 +855,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_C1"
+          "next_node_id": "V01_S14_C2_C1",
+          "source_text": "写条子让贝克街小分队明早盯死老哈罗德后巷，专门找那个红发姑娘。"
         }
       ]
     }
@@ -1017,10 +1032,12 @@
       "node_id": "V01_S14_C1",
       "type": "choice",
       "prompt": "雷斯垂德急着靠这两件零碎物证交差，嘴上还在撑面子。我该怎么从他嘴里再撬出砖拱巷的实情：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S14_C1_OPT1",
           "text": "盯住他靴尖上的红泥，逼他交代布片究竟卡在巡警倒地处的哪道砖缝。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1029,11 +1046,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_A1"
+          "next_node_id": "V01_S14_C1_A1",
+          "source_text": "盯住他靴尖上的红泥，逼他交代布片究竟卡在巡警倒地处的哪道砖缝。"
         },
         {
           "choice_id": "V01_S14_C1_OPT2",
           "text": "冷嘲苏格兰场两周结案的官话，用焦酸味戳破初检报告的糊弄。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1042,11 +1061,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_B1"
+          "next_node_id": "V01_S14_C1_B1",
+          "source_text": "冷嘲苏格兰场两周结案的官话，用焦酸味戳破初检报告的糊弄。"
         },
         {
           "choice_id": "V01_S14_C1_OPT3",
           "text": "不动声色收下半枚火漆，打发他回去排查东区带酸味的浸料作坊。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1055,7 +1076,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C1_C1"
+          "next_node_id": "V01_S14_C1_C1",
+          "source_text": "不动声色收下半枚火漆，打发他回去排查东区带酸味的浸料作坊。"
         }
       ]
     },
@@ -1385,10 +1407,12 @@
       "node_id": "V01_S14_C2",
       "type": "choice",
       "prompt": "第三支药管还躺在灯影里，琼挡在桌角死守底线。今夜我该把这股躁动按向哪一边：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S14_C2_OPT1",
           "text": "先把第三支药管锁进铁匣不拆封，只将焦布片和“157”抄进素数草稿。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1397,11 +1421,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_A1"
+          "next_node_id": "V01_S14_C2_A1",
+          "source_text": "先把第三支药管锁进铁匣不拆封，只将焦布片和“157”抄进素数草稿。"
         },
         {
           "choice_id": "V01_S14_C2_OPT2",
           "text": "当着琼的面挑开软蜡封，用酒精灯试一试药管底层的酸气和配比。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1410,11 +1436,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_B1"
+          "next_node_id": "V01_S14_C2_B1",
+          "source_text": "当着琼的面挑开软蜡封，用酒精灯试一试药管底层的酸气和配比。"
         },
         {
           "choice_id": "V01_S14_C2_OPT3",
           "text": "写条子让贝克街小分队明早盯死老哈罗德后巷，专门找那个红发姑娘。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1423,7 +1451,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S14_C2_C1"
+          "next_node_id": "V01_S14_C2_C1",
+          "source_text": "写条子让贝克街小分队明早盯死老哈罗德后巷，专门找那个红发姑娘。"
         }
       ]
     },

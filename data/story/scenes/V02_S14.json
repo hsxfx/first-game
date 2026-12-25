@@ -20,7 +20,8 @@
       "char_irene"
     ],
     "bgm_id": "BGM_opera_christmas_eve_shadow",
-    "hat_state_log": "梅格·凯恩在后巷门廊室外佩戴黑丝绒面纱女帽压严暗赤铜长发；进入东侧缝衣间室内后显式摘下黑丝绒面纱女帽露出暗赤铜长发，出门前在穿衣镜旁复戴黑丝绒面纱女帽并压严红发。右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤。艾琳·艾德勒在室内未戴礼帽（酒红黑羽礼帽搁木架上），临走前扣帽披大衣。"
+    "hat_state_log": "梅格·凯恩在后巷门廊室外佩戴黑丝绒面纱女帽压严暗赤铜长发；进入东侧缝衣间室内后显式摘下黑丝绒面纱女帽露出暗赤铜长发，出门前在穿衣镜旁复戴黑丝绒面纱女帽并压严红发。右腕全程扣严黑羊皮长手套遮掩酸蚀旧疤。艾琳·艾德勒在室内未戴礼帽（酒红黑羽礼帽搁木架上），临走前扣帽披大衣。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -599,10 +600,12 @@
     {
       "node_id": "V02_S14_C1",
       "prompt": "牛皮纸邮包上那半枚「萨里」邮戳就露在眼皮底下，艾琳正等着我先开条件。我该怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S14_C1_OPT1",
           "text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -611,11 +614,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_A1"
+          "next_node_id": "V02_S14_C1_A1",
+          "source_text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。"
         },
         {
           "choice_id": "V02_S14_C1_OPT2",
           "text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -624,11 +629,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_B1"
+          "next_node_id": "V02_S14_C1_B1",
+          "source_text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。"
         },
         {
           "choice_id": "V02_S14_C1_OPT3",
           "text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -637,17 +644,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_C1"
+          "next_node_id": "V02_S14_C1_C1",
+          "source_text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。"
         }
       ]
     },
     {
       "node_id": "V02_S14_C2",
       "prompt": "后巷窗外灰呢大衣盯梢人已经逼近，老汤姆刚刚咳出暗号。该走哪条路脱身：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S14_C2_OPT1",
           "text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -656,11 +666,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_A1"
+          "next_node_id": "V02_S14_C2_A1",
+          "source_text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。"
         },
         {
           "choice_id": "V02_S14_C2_OPT2",
           "text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -669,11 +681,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_B1"
+          "next_node_id": "V02_S14_C2_B1",
+          "source_text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。"
         },
         {
           "choice_id": "V02_S14_C2_OPT3",
           "text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -682,7 +696,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_C1"
+          "next_node_id": "V02_S14_C2_C1",
+          "source_text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。"
         }
       ]
     }
@@ -820,10 +835,12 @@
       "node_id": "V02_S14_C1",
       "type": "choice",
       "prompt": "牛皮纸邮包上那半枚「萨里」邮戳就露在眼皮底下，艾琳正等着我先开条件。我该怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S14_C1_OPT1",
           "text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -832,11 +849,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_A1"
+          "next_node_id": "V02_S14_C1_A1",
+          "source_text": "提出底片副本拆成两半各执一份，互留后手才算公道买卖。"
         },
         {
           "choice_id": "V02_S14_C1_OPT2",
           "text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -845,11 +864,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_B1"
+          "next_node_id": "V02_S14_C1_B1",
+          "source_text": "装作随口一问，点破牛皮纸边角那半枚「萨里」邮戳试她底线。"
         },
         {
           "choice_id": "V02_S14_C1_OPT3",
           "text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -858,7 +879,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C1_C1"
+          "next_node_id": "V02_S14_C1_C1",
+          "source_text": "拿东区煤驳子假航期单作筹码，换借西区车夫网与过海峡暗路。"
         }
       ]
     },
@@ -1048,10 +1070,12 @@
       "node_id": "V02_S14_C2",
       "type": "choice",
       "prompt": "后巷窗外灰呢大衣盯梢人已经逼近，老汤姆刚刚咳出暗号。该走哪条路脱身：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S14_C2_OPT1",
           "text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1060,11 +1084,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_A1"
+          "next_node_id": "V02_S14_C2_A1",
+          "source_text": "让老汤姆赶空篷马车在前街兜圈引开盯梢，趁乱混进换景人流。"
         },
         {
           "choice_id": "V02_S14_C2_OPT2",
           "text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1073,11 +1099,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_B1"
+          "next_node_id": "V02_S14_C2_B1",
+          "source_text": "指着透冷风的熨板铁环，试探是否通着旧煤窖暗梯绕去东侧街口。"
         },
         {
           "choice_id": "V02_S14_C2_OPT3",
           "text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1086,7 +1114,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S14_C2_C1"
+          "next_node_id": "V02_S14_C2_C1",
+          "source_text": "我大摇大摆端着西区小姐架子走门廊引开视线，艾琳反锁从二楼天桥撤。"
         }
       ]
     },

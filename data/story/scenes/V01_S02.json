@@ -21,7 +21,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格以东区送货女工身份短暂上门，全程压低旧毛呢帽严遮红发（apothecary_hatted_petite），符合维多利亚工薪女性短时办事可不脱帽且刻意隐藏身份的规矩；夏洛蒂与琼在室内均未戴帽，0 穿帮。"
+    "hat_state_log": "梅格以东区送货女工身份短暂上门，全程压低旧毛呢帽严遮红发（apothecary_hatted_petite），符合维多利亚工薪女性短时办事可不脱帽且刻意隐藏身份的规矩；夏洛蒂与琼在室内均未戴帽，0 穿帮。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -747,10 +748,12 @@
     {
       "node_id": "V01_S02_C1",
       "prompt": "华生医生铁了心要赶人，可三支药管必须亲手交到夏洛蒂手上。怎么绕过她这道门：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S02_C1_OPT1",
           "text": "缩着肩膀装可怜，说空手回去要挨老哈罗德一顿狠打。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -759,11 +762,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_A1"
+          "next_node_id": "V01_S02_C1_A1",
+          "source_text": "缩着肩膀装可怜，说空手回去要挨老哈罗德一顿狠打。"
         },
         {
           "choice_id": "V01_S02_C1_OPT2",
           "text": "故意把嗓门抬高半度，提一嘴刚到的货和克勒肯维尔的早报。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -772,11 +777,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_B1"
+          "next_node_id": "V01_S02_C1_B1",
+          "source_text": "故意把嗓门抬高半度，提一嘴刚到的货和克勒肯维尔的早报。"
         },
         {
           "choice_id": "V01_S02_C1_OPT3",
           "text": "压低声音直戳她痛处：要是我把货带走，楼上那位能折腾到中午。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -785,17 +792,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_C1"
+          "next_node_id": "V01_S02_C1_C1",
+          "source_text": "压低声音直戳她痛处：要是我把货带走，楼上那位能折腾到中午。"
         }
       ]
     },
     {
       "node_id": "V01_S02_C2",
       "prompt": "夏洛蒂把蜡封和鞋底红灰一块儿拎出来了，明显是在试我的底。这一招怎么接：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S02_C2_OPT1",
           "text": "嬉皮笑脸装傻顶回去，问她是不是闲坏了拿我当凶手练手。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -804,11 +814,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_A1"
+          "next_node_id": "V01_S02_C2_A1",
+          "source_text": "嬉皮笑脸装傻顶回去，问她是不是闲坏了拿我当凶手练手。"
         },
         {
           "choice_id": "V01_S02_C2_OPT2",
           "text": "大方认下路过克勒肯维尔，顺势把她往砖拱巷那桩死警案上引。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -817,11 +829,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_B1"
+          "next_node_id": "V01_S02_C2_B1",
+          "source_text": "大方认下路过克勒肯维尔，顺势把她往砖拱巷那桩死警案上引。"
         },
         {
           "choice_id": "V01_S02_C2_OPT3",
           "text": "不接鞋底的话茬，反过来激她当场拆开第三支药管验货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -830,7 +844,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_C1"
+          "next_node_id": "V01_S02_C2_C1",
+          "source_text": "不接鞋底的话茬，反过来激她当场拆开第三支药管验货。"
         }
       ]
     }
@@ -954,10 +969,12 @@
       "node_id": "V01_S02_C1",
       "type": "choice",
       "prompt": "华生医生铁了心要赶人，可三支药管必须亲手交到夏洛蒂手上。怎么绕过她这道门：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S02_C1_OPT1",
           "text": "缩着肩膀装可怜，说空手回去要挨老哈罗德一顿狠打。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -966,11 +983,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_A1"
+          "next_node_id": "V01_S02_C1_A1",
+          "source_text": "缩着肩膀装可怜，说空手回去要挨老哈罗德一顿狠打。"
         },
         {
           "choice_id": "V01_S02_C1_OPT2",
           "text": "故意把嗓门抬高半度，提一嘴刚到的货和克勒肯维尔的早报。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -979,11 +998,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_B1"
+          "next_node_id": "V01_S02_C1_B1",
+          "source_text": "故意把嗓门抬高半度，提一嘴刚到的货和克勒肯维尔的早报。"
         },
         {
           "choice_id": "V01_S02_C1_OPT3",
           "text": "压低声音直戳她痛处：要是我把货带走，楼上那位能折腾到中午。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -992,7 +1013,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C1_C1"
+          "next_node_id": "V01_S02_C1_C1",
+          "source_text": "压低声音直戳她痛处：要是我把货带走，楼上那位能折腾到中午。"
         }
       ]
     },
@@ -1312,10 +1334,12 @@
       "node_id": "V01_S02_C2",
       "type": "choice",
       "prompt": "夏洛蒂把蜡封和鞋底红灰一块儿拎出来了，明显是在试我的底。这一招怎么接：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S02_C2_OPT1",
           "text": "嬉皮笑脸装傻顶回去，问她是不是闲坏了拿我当凶手练手。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1324,11 +1348,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_A1"
+          "next_node_id": "V01_S02_C2_A1",
+          "source_text": "嬉皮笑脸装傻顶回去，问她是不是闲坏了拿我当凶手练手。"
         },
         {
           "choice_id": "V01_S02_C2_OPT2",
           "text": "大方认下路过克勒肯维尔，顺势把她往砖拱巷那桩死警案上引。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1337,11 +1363,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_B1"
+          "next_node_id": "V01_S02_C2_B1",
+          "source_text": "大方认下路过克勒肯维尔，顺势把她往砖拱巷那桩死警案上引。"
         },
         {
           "choice_id": "V01_S02_C2_OPT3",
           "text": "不接鞋底的话茬，反过来激她当场拆开第三支药管验货。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1350,7 +1378,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S02_C2_C1"
+          "next_node_id": "V01_S02_C2_C1",
+          "source_text": "不接鞋底的话茬，反过来激她当场拆开第三支药管验货。"
         }
       ]
     },

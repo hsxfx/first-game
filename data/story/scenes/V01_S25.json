@@ -22,7 +22,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格进门后在起居室脱下深灰炭绿旧羊毛圆帽，露出暗赤铜长发，出门前显式重新戴帽压发，全程戴黑羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂室内未戴猎鹿帽（帽搁在扶手椅旁触手可及处），琼室内未戴外出圆帽，雷斯垂德警长进门后将警用硬檐圆顶礼帽夹在左臂弯下。"
+    "hat_state_log": "梅格进门后在起居室脱下深灰炭绿旧羊毛圆帽，露出暗赤铜长发，出门前显式重新戴帽压发，全程戴黑羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂室内未戴猎鹿帽（帽搁在扶手椅旁触手可及处），琼室内未戴外出圆帽，雷斯垂德警长进门后将警用硬檐圆顶礼帽夹在左臂弯下。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -764,10 +765,12 @@
     {
       "node_id": "V01_S25_C1",
       "prompt": "雷斯垂德当众认出我给克拉拉送过丝带，夏洛蒂已经嗅出这层不对劲，琼又在盯着我的药管和手腕。先怎么回话把这关糊弄过去：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S25_C1_OPT1",
           "text": "乖乖垂眼装作贴补家用的跑腿丫头，说东区哪有闲工夫挑客人，给几个便士就跑一趟。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -776,11 +779,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_A1"
+          "next_node_id": "V01_S25_C1_A1",
+          "source_text": "乖乖垂眼装作贴补家用的跑腿丫头，说东区哪有闲工夫挑客人，给几个便士就跑一趟。"
         },
         {
           "choice_id": "V01_S25_C1_OPT2",
           "text": "笑着夸雷斯垂德疼女儿、夸克拉拉小姐心善，借警长这把官面大伞挡掉夏洛蒂的冷眼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -789,11 +794,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_B1"
+          "next_node_id": "V01_S25_C1_B1",
+          "source_text": "笑着夸雷斯垂德疼女儿、夸克拉拉小姐心善，借警长这把官面大伞挡掉夏洛蒂的冷眼。"
         },
         {
           "choice_id": "V01_S25_C1_OPT3",
           "text": "软中带刺地顶夏洛蒂半句，笑她连穷丫头白天多赚几个铜板都要记在账本上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -802,17 +809,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_C1"
+          "next_node_id": "V01_S25_C1_C1",
+          "source_text": "软中带刺地顶夏洛蒂半句，笑她连穷丫头白天多赚几个铜板都要记在账本上。"
         }
       ]
     },
     {
       "node_id": "V01_S25_C2",
       "prompt": "夏洛蒂把焦酸布片举在壁炉灯光下点名问我，琼的目光往我黑羊皮手套上扫了一眼，雷斯垂德还抓着记事本等着记线索。怎么把水搅浑：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S25_C2_OPT1",
           "text": "顺嘴往南岸制革作坊和染布池子扯，说那儿天天泼大桶酸水，粗呢围裙烂了没人管。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -821,11 +831,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_A1"
+          "next_node_id": "V01_S25_C2_A1",
+          "source_text": "顺嘴往南岸制革作坊和染布池子扯，说那儿天天泼大桶酸水，粗呢围裙烂了没人管。"
         },
         {
           "choice_id": "V01_S25_C2_OPT2",
           "text": "撇嘴装傻笑成煤油灯炸了或者补锅匠烧破衣角，把这桩惊天线索贬成街头烂碎布。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -834,11 +846,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_B1"
+          "next_node_id": "V01_S25_C2_B1",
+          "source_text": "撇嘴装傻笑成煤油灯炸了或者补锅匠烧破衣角，把这桩惊天线索贬成街头烂碎布。"
         },
         {
           "choice_id": "V01_S25_C2_OPT3",
           "text": "装作想起码头闲话，提一嘴夜班巡警最近常查劣质灯油和走私货，催警长换个方向查。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -847,7 +861,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_C1"
+          "next_node_id": "V01_S25_C2_C1",
+          "source_text": "装作想起码头闲话，提一嘴夜班巡警最近常查劣质灯油和走私货，催警长换个方向查。"
         }
       ]
     }
@@ -985,10 +1000,12 @@
       "node_id": "V01_S25_C1",
       "type": "choice",
       "prompt": "雷斯垂德当众认出我给克拉拉送过丝带，夏洛蒂已经嗅出这层不对劲，琼又在盯着我的药管和手腕。先怎么回话把这关糊弄过去：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S25_C1_OPT1",
           "text": "乖乖垂眼装作贴补家用的跑腿丫头，说东区哪有闲工夫挑客人，给几个便士就跑一趟。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -997,11 +1014,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_A1"
+          "next_node_id": "V01_S25_C1_A1",
+          "source_text": "乖乖垂眼装作贴补家用的跑腿丫头，说东区哪有闲工夫挑客人，给几个便士就跑一趟。"
         },
         {
           "choice_id": "V01_S25_C1_OPT2",
           "text": "笑着夸雷斯垂德疼女儿、夸克拉拉小姐心善，借警长这把官面大伞挡掉夏洛蒂的冷眼。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1010,11 +1029,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_B1"
+          "next_node_id": "V01_S25_C1_B1",
+          "source_text": "笑着夸雷斯垂德疼女儿、夸克拉拉小姐心善，借警长这把官面大伞挡掉夏洛蒂的冷眼。"
         },
         {
           "choice_id": "V01_S25_C1_OPT3",
           "text": "软中带刺地顶夏洛蒂半句，笑她连穷丫头白天多赚几个铜板都要记在账本上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1023,7 +1044,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C1_C1"
+          "next_node_id": "V01_S25_C1_C1",
+          "source_text": "软中带刺地顶夏洛蒂半句，笑她连穷丫头白天多赚几个铜板都要记在账本上。"
         }
       ]
     },
@@ -1302,10 +1324,12 @@
       "node_id": "V01_S25_C2",
       "type": "choice",
       "prompt": "夏洛蒂把焦酸布片举在壁炉灯光下点名问我，琼的目光往我黑羊皮手套上扫了一眼，雷斯垂德还抓着记事本等着记线索。怎么把水搅浑：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S25_C2_OPT1",
           "text": "顺嘴往南岸制革作坊和染布池子扯，说那儿天天泼大桶酸水，粗呢围裙烂了没人管。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1314,11 +1338,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_A1"
+          "next_node_id": "V01_S25_C2_A1",
+          "source_text": "顺嘴往南岸制革作坊和染布池子扯，说那儿天天泼大桶酸水，粗呢围裙烂了没人管。"
         },
         {
           "choice_id": "V01_S25_C2_OPT2",
           "text": "撇嘴装傻笑成煤油灯炸了或者补锅匠烧破衣角，把这桩惊天线索贬成街头烂碎布。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1327,11 +1353,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_B1"
+          "next_node_id": "V01_S25_C2_B1",
+          "source_text": "撇嘴装傻笑成煤油灯炸了或者补锅匠烧破衣角，把这桩惊天线索贬成街头烂碎布。"
         },
         {
           "choice_id": "V01_S25_C2_OPT3",
           "text": "装作想起码头闲话，提一嘴夜班巡警最近常查劣质灯油和走私货，催警长换个方向查。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1340,7 +1368,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S25_C2_C1"
+          "next_node_id": "V01_S25_C2_C1",
+          "source_text": "装作想起码头闲话，提一嘴夜班巡警最近常查劣质灯油和走私货，催警长换个方向查。"
         }
       ]
     },

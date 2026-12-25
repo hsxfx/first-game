@@ -21,7 +21,8 @@
       "char_npc_vance"
     ],
     "bgm_id": "BGM_moriarty_abacus_snow",
-    "hat_state_log": "深夜沙龙内室，朱迪丝与万斯未戴帽（两顶女士礼帽搁乌木帽架）；莫兰进门时将带雪泥的殖民地猎帽搁门边铜架，离室前重新取回扣顶出门。"
+    "hat_state_log": "深夜沙龙内室，朱迪丝与万斯未戴帽（两顶女士礼帽搁乌木帽架）；莫兰进门时将带雪泥的殖民地猎帽搁门边铜架，离室前重新取回扣顶出门。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -765,10 +766,12 @@
     {
       "node_id": "V02_S24_C1",
       "prompt": "莫兰手指一停，把指背翻着的银币攥进掌心，只等我点头就去清掉白教堂药房线；伊芙琳守着复式总账等我定夺。我先怎么回应莫兰：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S24_C1_OPT1",
           "text": "冷声斥责莫兰沉不住气，南岸暗箱刚入库就动白教堂等于打草惊蛇。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -777,11 +780,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_A1"
+          "next_node_id": "V02_S24_C1_A1",
+          "source_text": "冷声斥责莫兰沉不住气，南岸暗箱刚入库就动白教堂等于打草惊蛇。"
         },
         {
           "choice_id": "V02_S24_C1_OPT2",
           "text": "暂缓动枪，准莫兰派暗哨远距离盯紧白教堂药房线，只记去向不许露脸。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -790,11 +795,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_B1"
+          "next_node_id": "V02_S24_C1_B1",
+          "source_text": "暂缓动枪，准莫兰派暗哨远距离盯紧白教堂药房线，只记去向不许露脸。"
         },
         {
           "choice_id": "V02_S24_C1_OPT3",
           "text": "先不驳回莫兰，转头拿白教堂折损率反考伊芙琳的账面余量。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -803,17 +810,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_C1"
+          "next_node_id": "V02_S24_C1_C1",
+          "source_text": "先不驳回莫兰，转头拿白教堂折损率反考伊芙琳的账面余量。"
         }
       ]
     },
     {
       "node_id": "V02_S24_C2",
       "prompt": "离二月德文郡那桩传闻里的庄园委托只剩三周左右。蓝墨方格纸摊在我手边，该为那个红发丫头和南岸线敲定哪一条路：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S24_C2_OPT1",
           "text": "把红发丫头留在可控变量栏里，继续喂她半真半假的单子试她深浅。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -822,11 +832,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_A1"
+          "next_node_id": "V02_S24_C2_A1",
+          "source_text": "把红发丫头留在可控变量栏里，继续喂她半真半假的单子试她深浅。"
         },
         {
           "choice_id": "V02_S24_C2_OPT2",
           "text": "把这枚会动脑子的饵放进二月达特穆尔的大局里，让她替我牵制贝克街。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -835,11 +847,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_B1"
+          "next_node_id": "V02_S24_C2_B1",
+          "source_text": "把这枚会动脑子的饵放进二月达特穆尔的大局里，让她替我牵制贝克街。"
         },
         {
           "choice_id": "V02_S24_C2_OPT3",
           "text": "先收紧南岸三号泊位与验货暗码，二月前不再让外人碰任何核心账页。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -848,7 +862,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_C1"
+          "next_node_id": "V02_S24_C2_C1",
+          "source_text": "先收紧南岸三号泊位与验货暗码，二月前不再让外人碰任何核心账页。"
         }
       ]
     }
@@ -1064,10 +1079,12 @@
       "node_id": "V02_S24_C1",
       "type": "choice",
       "prompt": "莫兰手指一停，把指背翻着的银币攥进掌心，只等我点头就去清掉白教堂药房线；伊芙琳守着复式总账等我定夺。我先怎么回应莫兰：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S24_C1_OPT1",
           "text": "冷声斥责莫兰沉不住气，南岸暗箱刚入库就动白教堂等于打草惊蛇。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1076,11 +1093,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_A1"
+          "next_node_id": "V02_S24_C1_A1",
+          "source_text": "冷声斥责莫兰沉不住气，南岸暗箱刚入库就动白教堂等于打草惊蛇。"
         },
         {
           "choice_id": "V02_S24_C1_OPT2",
           "text": "暂缓动枪，准莫兰派暗哨远距离盯紧白教堂药房线，只记去向不许露脸。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1089,11 +1108,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_B1"
+          "next_node_id": "V02_S24_C1_B1",
+          "source_text": "暂缓动枪，准莫兰派暗哨远距离盯紧白教堂药房线，只记去向不许露脸。"
         },
         {
           "choice_id": "V02_S24_C1_OPT3",
           "text": "先不驳回莫兰，转头拿白教堂折损率反考伊芙琳的账面余量。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1102,7 +1123,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C1_C1"
+          "next_node_id": "V02_S24_C1_C1",
+          "source_text": "先不驳回莫兰，转头拿白教堂折损率反考伊芙琳的账面余量。"
         }
       ]
     },
@@ -1329,10 +1351,12 @@
       "node_id": "V02_S24_C2",
       "type": "choice",
       "prompt": "离二月德文郡那桩传闻里的庄园委托只剩三周左右。蓝墨方格纸摊在我手边，该为那个红发丫头和南岸线敲定哪一条路：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S24_C2_OPT1",
           "text": "把红发丫头留在可控变量栏里，继续喂她半真半假的单子试她深浅。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1341,11 +1365,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_A1"
+          "next_node_id": "V02_S24_C2_A1",
+          "source_text": "把红发丫头留在可控变量栏里，继续喂她半真半假的单子试她深浅。"
         },
         {
           "choice_id": "V02_S24_C2_OPT2",
           "text": "把这枚会动脑子的饵放进二月达特穆尔的大局里，让她替我牵制贝克街。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1354,11 +1380,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_B1"
+          "next_node_id": "V02_S24_C2_B1",
+          "source_text": "把这枚会动脑子的饵放进二月达特穆尔的大局里，让她替我牵制贝克街。"
         },
         {
           "choice_id": "V02_S24_C2_OPT3",
           "text": "先收紧南岸三号泊位与验货暗码，二月前不再让外人碰任何核心账页。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1367,7 +1395,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S24_C2_C1"
+          "next_node_id": "V02_S24_C2_C1",
+          "source_text": "先收紧南岸三号泊位与验货暗码，二月前不再让外人碰任何核心账页。"
         }
       ]
     },

@@ -21,7 +21,8 @@
       "char_joan"
     ],
     "bgm_id": "BGM_221b_snowstorm_deduction",
-    "hat_state_log": "梅格入室摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；夏洛蒂与琼在室内均未戴帽。"
+    "hat_state_log": "梅格入室摘下深灰旧羊毛圆帽露暗赤铜长发，右腕全程扣严黑羊皮长手套遮酸蚀旧疤，出门前复戴深灰旧羊毛圆帽压严红发；夏洛蒂与琼在室内均未戴帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -597,10 +598,12 @@
     {
       "node_id": "V02_S21_C1",
       "prompt": "夏洛蒂把火漆拓片与巡逻缺口排成一线，正顺藤摸瓜逼向白教堂老哈罗德药房。我该怎么接话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S21_C1_OPT1",
           "text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -609,11 +612,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_A1"
+          "next_node_id": "V02_S21_C1_A1",
+          "source_text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。"
         },
         {
           "choice_id": "V02_S21_C1_OPT2",
           "text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -622,11 +627,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_B1"
+          "next_node_id": "V02_S21_C1_B1",
+          "source_text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。"
         },
         {
           "choice_id": "V02_S21_C1_OPT3",
           "text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -635,17 +642,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_C1"
+          "next_node_id": "V02_S21_C1_C1",
+          "source_text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。"
         }
       ]
     },
     {
       "node_id": "V02_S21_C2",
       "prompt": "夏洛蒂已认出这批烟丝经我亲手调配，琼又正对着反扣的杂志稿心神不宁。交付烟盒收尾前，我该怎么落这最后一子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S21_C2_OPT1",
           "text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -654,11 +664,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_A1"
+          "next_node_id": "V02_S21_C2_A1",
+          "source_text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。"
         },
         {
           "choice_id": "V02_S21_C2_OPT2",
           "text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -667,11 +679,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_B1"
+          "next_node_id": "V02_S21_C2_B1",
+          "source_text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。"
         },
         {
           "choice_id": "V02_S21_C2_OPT3",
           "text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -680,7 +694,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_C1"
+          "next_node_id": "V02_S21_C2_C1",
+          "source_text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。"
         }
       ]
     }
@@ -831,10 +846,12 @@
       "node_id": "V02_S21_C1",
       "type": "choice",
       "prompt": "夏洛蒂把火漆拓片与巡逻缺口排成一线，正顺藤摸瓜逼向白教堂老哈罗德药房。我该怎么接话：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S21_C1_OPT1",
           "text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -843,11 +860,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_A1"
+          "next_node_id": "V02_S21_C1_A1",
+          "source_text": "顺着她的话头轻描淡写往东区码头中间人那边引，替老哈罗德留条退路。"
         },
         {
           "choice_id": "V02_S21_C1_OPT2",
           "text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -856,11 +875,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_B1"
+          "next_node_id": "V02_S21_C1_B1",
+          "source_text": "故意漏出半句极光号退潮时的停靠差值，诱她去核对南岸旧船坞。"
         },
         {
           "choice_id": "V02_S21_C1_OPT3",
           "text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -869,7 +890,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C1_C1"
+          "next_node_id": "V02_S21_C1_C1",
+          "source_text": "干脆装傻耍滑，咬定自己只是个拿几便士跑腿钱的小学徒，哪懂船图账目。"
         }
       ]
     },
@@ -1046,10 +1068,12 @@
       "node_id": "V02_S21_C2",
       "type": "choice",
       "prompt": "夏洛蒂已认出这批烟丝经我亲手调配，琼又正对着反扣的杂志稿心神不宁。交付烟盒收尾前，我该怎么落这最后一子：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S21_C2_OPT1",
           "text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1058,11 +1082,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_A1"
+          "next_node_id": "V02_S21_C2_A1",
+          "source_text": "趁递接茶杯的空当压低声音，悄悄提醒琼别把极光号的名字写进新连载稿里。"
         },
         {
           "choice_id": "V02_S21_C2_OPT2",
           "text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1071,11 +1097,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_B1"
+          "next_node_id": "V02_S21_C2_B1",
+          "source_text": "笑着夸她桌上的《斯特兰德杂志》草稿写得体面干净，看她躲不躲那道未干红墨水。"
         },
         {
           "choice_id": "V02_S21_C2_OPT3",
           "text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1084,7 +1112,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S21_C2_C1"
+          "next_node_id": "V02_S21_C2_C1",
+          "source_text": "故意留出缺秤的半盒烟丝，笑称暴风雪封路纯料紧缺，趁机攥紧下周见面的主动权。"
         }
       ]
     },

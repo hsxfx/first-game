@@ -1,0 +1,1480 @@
+{
+  "scene_id": "V03_S06",
+  "title": "幕间 B｜荒原雨灯与未寄出的军医手记：琼·华生的第一次动摇",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_joan",
+  "entry_node_id": "V03_S06_N01",
+  "next_scene_id": null,
+  "ending_anchor": "V03_S06_END_03",
+  "location_id": "LOC_baskerville_guest_room",
+  "meta": {
+    "time": "1882年2月13日（星期一）22:20–23:15",
+    "location": "巴斯克维尔庄园二楼客房油灯书案前（室内）",
+    "location_id": "LOC_baskerville_guest_room",
+    "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1",
+    "cast": [
+      "char_joan",
+      "char_charlotte"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "scene"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S06_CHLOROFORM",
+      "glossary_id": "TT_V03_S06_CHLOROFORM",
+      "term": "氯仿沉淀",
+      "category": "医学物证",
+      "unlock_node_id": "V03_S06_N02",
+      "short_def": "提纯不精或存放不当的氯仿原液在瓶口及底层析出的褐黄色渣滓，带有刺鼻酸甜苦味。",
+      "protagonist_note": "南岸诊所的三瓶氯仿亏空抄页上提过这异常沉淀，可德文郡庄园偏厅的矮药瓶里居然也有同一种味道。两处账目不可能平白撞在一起。"
+    },
+    {
+      "tooltip_id": "TT_V03_S06_STRAND",
+      "glossary_id": "TT_V03_S06_STRAND",
+      "term": "《斯特兰德杂志》",
+      "category": "时代出版",
+      "unlock_node_id": "V03_S06_N13",
+      "short_def": "伦敦畅销月刊，惯常刊载福尔摩斯探案连载，偏重体面叙事与读者追捧的奇案节奏。",
+      "protagonist_note": "夏洛蒂让我按老规矩把荒原的事写得体面点。可杂志要的是销路和传奇，病历要的是实话，这两样越来越难兼顾了。"
+    },
+    {
+      "tooltip_id": "TT_V03_S06_BADGE",
+      "glossary_id": "TT_V03_S06_BADGE",
+      "term": "军医黄铜旧怀表",
+      "category": "人物旧物",
+      "unlock_node_id": "V03_S06_M1_12",
+      "short_def": "琼·华生随身保留的阿富汗野战医院旧怀表，表壳留有当年战地磕碰的凹痕。",
+      "protagonist_note": "我在野战医院发过誓不伪造伤情和死因。把这枚旧怀表压在稿纸边上，就是提醒自己别在荒原的雨夜里丢了底线。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S06_N01",
+      "type": "narration",
+      "text": "外衣挂在门后滴着雨水，我顺手把旅行帽搁上衣架，坐在巴斯克维尔庄园客房的油灯书案前核对抄页。二月十三日夜里十点二十，暴雨砸得铅框窗嗡嗡作响。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S06_N02"
+    },
+    {
+      "node_id": "V03_S06_N02",
+      "type": "thought",
+      "text": "桌角摊着三样东西：未封口的退伍军医信、南岸诊所三瓶氯仿亏空抄页，还有压在稿纸边那枚阿富汗野战医院带回来的黄铜旧怀表。白天庄园偏厅那只矮药瓶里混着焦苦味的氯仿底味，到现在还赖在指缝里散不掉。",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought",
+      "next_node_id": "V03_S06_N03"
+    },
+    {
+      "node_id": "V03_S06_N03",
+      "type": "action",
+      "text": "门轴咯吱一响，一股湿泥和泥炭水腥气灌进屋来。夏洛蒂把湿透的深灰猎鹿帽随手甩在门边矮凳上，扶着门框站着，风衣下摆滴着黑水，发梢贴在颊边，袖口沾满沼泽芦苇碎屑。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S06_N04"
+    },
+    {
+      "node_id": "V03_S06_N04",
+      "type": "dialogue",
+      "text": "「门关上。风把灯焰吹歪了。你这一身泥是从格林彭沼泽一路走回来的？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N05"
+    },
+    {
+      "node_id": "V03_S06_N05",
+      "type": "dialogue",
+      "text": "「别喊人，也别叫管事端热水。壁炉火压小点。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N06"
+    },
+    {
+      "node_id": "V03_S06_N06",
+      "type": "dialogue",
+      "text": "「鞋脱下来。德文郡二月的雨水透骨头，你再站在地毯上发抖，明天高烧别找我开方子。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N07"
+    },
+    {
+      "node_id": "V03_S06_N07",
+      "type": "dialogue",
+      "text": "「鞋底粘着黄泥，留着明天还要对照脚印。你桌上摊的什么？《斯特兰德》的底稿还没誊完？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N08"
+    },
+    {
+      "node_id": "V03_S06_N08",
+      "type": "dialogue",
+      "text": "「先说正事。八点钟你说去庄园北坡看雾向，怎么满袖口都是格林彭沼泽的芦苇屑和黄泥？你摸黑钻进哪处废屋去了，里头见着谁了？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N09"
+    },
+    {
+      "node_id": "V03_S06_N09",
+      "type": "dialogue",
+      "text": "「只是顺着沼泽边那间旧石屋躲了阵风，谁也没见着。风太大，油灯熄了，里头只剩一堆冷灰和半截麻绳。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N10"
+    },
+    {
+      "node_id": "V03_S06_N10",
+      "type": "dialogue",
+      "text": "「夏洛蒂，你在我面前敷衍过不止一回，但今晚这借口太糙了。你左肘袖管内侧洇出一条细直暗血痕，衣领还蹭着新油漆味。石屋里根本没粉刷过。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N11"
+    },
+    {
+      "node_id": "V03_S06_N11",
+      "type": "dialogue",
+      "text": "「你看错了吧。那是煤油味。明早写稿子的时候，照老规矩记就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N12"
+    },
+    {
+      "node_id": "V03_S06_N12",
+      "type": "dialogue",
+      "text": "「什么叫老规矩？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N13"
+    },
+    {
+      "node_id": "V03_S06_N13",
+      "type": "dialogue",
+      "text": "「《斯特兰德杂志》读者要看的无非是这些：猎犬嚎叫、迷雾追逐、乡绅惊恐。写得体面点，把不该露头的人和瓶瓶罐罐都摘出去。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_N14"
+    },
+    {
+      "node_id": "V03_S06_N14",
+      "type": "thought",
+      "text": "她伸手想把灯芯拨暗，指尖沾着泥点，却没碰到黄铜旋钮就缩了回去。我盯着她发青的手背，湿冷的暴雨夜里，左肩旧弹片伤隐隐发酸，右手不自觉按上了锁骨下方。",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought",
+      "next_node_id": "V03_S06_C1"
+    },
+    {
+      "node_id": "V03_S06_C1A_01",
+      "type": "dialogue",
+      "text": "「你先看看这页抄单。南岸诊所上个月在老哈罗德的单子上少了三瓶氯仿原液，沉淀记录瞒不住内行。前几天在庄园偏厅那只矮药瓶里，咱们俩都闻到了同一种酸甜发苦的劣质氯仿底味。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1A_02"
+    },
+    {
+      "node_id": "V03_S06_C1A_02",
+      "type": "dialogue",
+      "text": "「偏厅药瓶归庄园管事锁着，南岸诊所在伦敦。隔着两百英里，你现在把两笔没法呈堂的账硬凑在一块儿写进底稿，打算拿什么给谁交差？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1A_03"
+    },
+    {
+      "node_id": "V03_S06_C1A_03",
+      "type": "dialogue",
+      "text": "「瓶口留着褐黄色氯仿沉淀，封蜡上压痕又新又匀。我在野战医院配过麻药，提纯不净才会析出这种渣滓。你告诉我，石屋里到底有没有人碰过这类药？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1A_04"
+    },
+    {
+      "node_id": "V03_S06_C1A_04",
+      "type": "dialogue",
+      "text": "「把那页抄单收起来。你管好你的听诊器和稿纸，药柜账目轮不到你替伦敦卫生官查。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_01"
+    },
+    {
+      "node_id": "V03_S06_C1B_01",
+      "type": "dialogue",
+      "text": "「话晚两分钟说。干毛巾拿着，湿风衣脱掉搭椅背上。你手背冻得发紫，左肘袖管还粘着血痂，别跟我耍倔。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1B_02"
+    },
+    {
+      "node_id": "V03_S06_C1B_02",
+      "type": "dialogue",
+      "text": "「小擦伤，碰着石墙棱子了。没伤到筋骨，用不着拿绷带裹得像战地伤员。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1B_03"
+    },
+    {
+      "node_id": "V03_S06_C1B_03",
+      "type": "dialogue",
+      "text": "「我缝过不少伤口，石墙刮出来的是锯齿口，你袖口里渗的是利器划破后的暗血。夏洛蒂，你在沼泽里和人动过手？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1B_04"
+    },
+    {
+      "node_id": "V03_S06_C1B_04",
+      "type": "dialogue",
+      "text": "「别查伤口了，琼。我没死，也没残，这案子明天照样能收网。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_01"
+    },
+    {
+      "node_id": "V03_S06_C1C_01",
+      "type": "dialogue",
+      "text": "「账册先合上吧。你让我摘出去的‘不该露头的人’，说的是那个总戴黑羊皮手套的红发姑娘？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1C_02"
+    },
+    {
+      "node_id": "V03_S06_C1C_02",
+      "type": "dialogue",
+      "text": "「提她干什么？她不过是来帮个杂务、跑跑腿的。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1C_03"
+    },
+    {
+      "node_id": "V03_S06_C1C_03",
+      "type": "dialogue",
+      "text": "「普通送药丫头会从进门到出门牢牢扣着黑羊皮手套遮住右腕、连端茶避力都处处提防？况且你药管封口里掺进的奎宁苦味，老哈罗德那双粗手根本封不出那种齐整蜡口。她绝不是普通的白教堂跑腿。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C1C_04"
+    },
+    {
+      "node_id": "V03_S06_C1C_04",
+      "type": "dialogue",
+      "text": "「看得很细，华生医生。可惜你只抓到半截线头，别急着替我下结论。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_01"
+    },
+    {
+      "node_id": "V03_S06_M1_01",
+      "type": "action",
+      "text": "屋里静了几秒，窗外雨点急砸在玻璃上。夏洛蒂把沾泥的风衣甩到椅背上，带出一股极淡的苦艾药气，拎起冷茶壶倒了半杯白水，没喝，只盯着水面浮着的灯影。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S06_M1_02"
+    },
+    {
+      "node_id": "V03_S06_M1_02",
+      "type": "dialogue",
+      "text": "「你刚搬进贝克街那年，说过一句实话：做医生得对得起病历，做侦探得对得起事实。如今你倒要我动笔，把药味、石屋伤痕和伦敦牵出来的线头，全揉进体面文章里抹干净？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_03"
+    },
+    {
+      "node_id": "V03_S06_M1_03",
+      "type": "dialogue",
+      "text": "「事实不拿来给报社读者当茶点配！全德文郡都在传恶犬咬人，要是明天见报说庄园药柜失窃、有人暗地调配麻醉剂，亨利爵士还能睡得着？苏格兰场只会派一帮蠢货踩烂泥地，把真正该抓的线头全惊跑。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_04"
+    },
+    {
+      "node_id": "V03_S06_M1_04",
+      "type": "dialogue",
+      "text": "「怕惊跑线头，也该先告诉我实情！当年在阿富汗签过执业誓词，后来在贝克街陪你硬熬犯瘾的夜，哪一回我退过半步？你瞒着外人可以，瞒着同屋共事的人，这叫算计。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_05"
+    },
+    {
+      "node_id": "V03_S06_M1_05",
+      "type": "dialogue",
+      "text": "「别跟我谈什么知不知道。牵扯太多对你没好处。琼，你信不过我？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_06"
+    },
+    {
+      "node_id": "V03_S06_M1_06",
+      "type": "dialogue",
+      "text": "「我信你破案的脑子，从没疑过你算计步数的准头。可今晚你一身泥回来，嘴里没半句真话，只急着叫我修账本。夏洛蒂，我越来越看不懂你站在哪一边了。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_07"
+    },
+    {
+      "node_id": "V03_S06_M1_07",
+      "type": "dialogue",
+      "text": "「站在能把人按住的一边。你以为伦敦街头靠几张体面名片就能抓人？有些事得等证据落袋再抖出来。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_08"
+    },
+    {
+      "node_id": "V03_S06_M1_08",
+      "type": "dialogue",
+      "text": "「包括白教堂那个红发姑娘？她也是你留着钓线的活探针？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_09"
+    },
+    {
+      "node_id": "V03_S06_M1_09",
+      "type": "dialogue",
+      "text": "「闭嘴，琼。今晚别再提她。梅格的事我自己处理，你别往里掺和。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_10"
+    },
+    {
+      "node_id": "V03_S06_M1_10",
+      "type": "dialogue",
+      "text": "「你护着她。我替你瞒着烟膏的事，替你压过南岸诊所的急诊附页、在《斯特兰德》稿子里划掉细墨线，如今到了荒原上，连我多问一句梅格的来历，你都要叫我闭嘴？」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_11"
+    },
+    {
+      "node_id": "V03_S06_M1_11",
+      "type": "dialogue",
+      "text": "「我没护谁！我只是懒得跟不懂规矩的人废话。你看看桌上那封没寄出的信，你是写给伦敦哪个老同僚的？打算把德文郡这点事连带南岸诊所的氯仿账，一起寄回去讨个清白？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_12"
+    },
+    {
+      "node_id": "V03_S06_M1_12",
+      "type": "action",
+      "text": "她指尖敲在未封口的牛皮纸信封上，压在旁边的黄铜旧怀表滑出一点边角，表壳磕出的旧凹痕映着油灯光。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S06_M1_13"
+    },
+    {
+      "node_id": "V03_S06_M1_13",
+      "type": "dialogue",
+      "text": "「手拿开！那是写给军医署旧同事的私信，只提了荒原寒湿和麻醉品保存条件，没写你的名字，也没写梅格。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_14"
+    },
+    {
+      "node_id": "V03_S06_M1_14",
+      "type": "dialogue",
+      "text": "「没写名字又怎样？只要邮戳盖上德文郡，白厅或哪路盯梢的人顺着摸过来，谁也摘不干净。你自己掂量。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_M1_15"
+    },
+    {
+      "node_id": "V03_S06_M1_15",
+      "type": "thought",
+      "text": "我盯着她冷峻的侧脸，屋里没雾也没犬吠，油灯芯把她的影子拉得细长。我攥紧手里的信封边角，指尖发凉——比起沼泽里那条传得神乎其神的恶犬，我更怕她真替那个戴黑羊皮手套的红发姑娘遮住了什么。",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought",
+      "next_node_id": "V03_S06_M1_16"
+    },
+    {
+      "node_id": "V03_S06_M1_16",
+      "type": "dialogue",
+      "text": "「明早八点驿站邮车就走。这信寄不寄，氯仿抄页毁不毁，你自己掂量。我要回隔壁睡两小时，明早还要去查泥坑边的脚印。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2"
+    },
+    {
+      "node_id": "V03_S06_C2A_01",
+      "type": "dialogue",
+      "text": "「你睡吧。公开给《斯特兰德》看的账册我按体面法子写，但氯仿沉淀和药柜缺口，我要另誊一份锁进行医箱夹层里。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2A_02"
+    },
+    {
+      "node_id": "V03_S06_C2A_02",
+      "type": "dialogue",
+      "text": "「防着我？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2A_03"
+    },
+    {
+      "node_id": "V03_S06_C2A_03",
+      "type": "dialogue",
+      "text": "「防着日后真出了人命，连一份像样的原始记录都掏不出来。这规矩我在坎大哈学到的，改不了。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2A_04"
+    },
+    {
+      "node_id": "V03_S06_C2A_04",
+      "type": "dialogue",
+      "text": "「随你便。只要别让锁头松了，落进不相干的人手里就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_END_01"
+    },
+    {
+      "node_id": "V03_S06_C2B_01",
+      "type": "dialogue",
+      "text": "「信今晚不寄。我折好压在这盏油灯底座下，等庄园这摊事彻底掀开再说。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2B_02"
+    },
+    {
+      "node_id": "V03_S06_C2B_02",
+      "type": "dialogue",
+      "text": "「聪明了一回。明天邮车走后，你不会后悔？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2B_03"
+    },
+    {
+      "node_id": "V03_S06_C2B_03",
+      "type": "dialogue",
+      "text": "「可能会。可我现在更怕你和那个红发姑娘惹出的麻烦失了控，连累无辜人。留着信，至少提醒我自己还没瞎。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2B_04"
+    },
+    {
+      "node_id": "V03_S06_C2B_04",
+      "type": "dialogue",
+      "text": "「提醒你自己倒也无妨。灯别熬太晚。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_END_01"
+    },
+    {
+      "node_id": "V03_S06_C2C_01",
+      "type": "dialogue",
+      "text": "「《斯特兰德》那边我不会写死恶犬的鬼话，但也暂不点名梅格和南岸诊所。只在手记末尾提一句‘荒原湿冷，药柜异味待复验’。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2C_02"
+    },
+    {
+      "node_id": "V03_S06_C2C_02",
+      "type": "dialogue",
+      "text": "「既不戳破，也不肯替我彻底遮过去。琼，你这笔法越来越像伦敦那帮老奸巨猾的律师了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2C_03"
+    },
+    {
+      "node_id": "V03_S06_C2C_03",
+      "type": "dialogue",
+      "text": "「我是医生，不是律师。留这一笔，是给自己的良心留条缝。」",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_C2C_04"
+    },
+    {
+      "node_id": "V03_S06_C2C_04",
+      "type": "dialogue",
+      "text": "「行吧。缝别扯太大就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S06_END_01"
+    },
+    {
+      "node_id": "V03_S06_END_01",
+      "type": "action",
+      "text": "夏洛蒂抓起椅背上的湿风衣，在门口停了停，终究没回头，轻手带上房门。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action",
+      "next_node_id": "V03_S06_END_02"
+    },
+    {
+      "node_id": "V03_S06_END_02",
+      "type": "thought",
+      "text": "屋里又只剩我一个人和桌案上跳动的油灯。我伸手把那枚黄铜旧怀表挪正，压住《斯特兰德》稿纸边角，顺手合上了未封口的军医信。",
+      "speaker_label": "琼·华生",
+      "speaker_label_field": "speaker",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought",
+      "next_node_id": "V03_S06_END_03"
+    },
+    {
+      "node_id": "V03_S06_END_03",
+      "type": "narration",
+      "text": "怀表表盘指向十一点一刻。窗外暴雨敲得铅框窗直响，离明早八点驿站邮车发车，只剩不到九个钟头。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S06_C1",
+      "prompt": "夏洛蒂拒绝交代沼泽石屋的实情，只催我按体面笔法记账。我该先开口抓哪一头？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S06_C1_A",
+          "text": "摊开南岸诊所氯仿缺口抄页，追问药柜异常",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_confront_chloroform_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1A_01",
+          "label": "摊开南岸诊所氯仿缺口抄页，追问药柜异常",
+          "source_text": "摊开南岸诊所氯仿缺口抄页，追问药柜异常"
+        },
+        {
+          "choice_id": "V03_S06_C1_B",
+          "text": "递干毛巾逼她换下泥衣，再冷声追问伤处",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_tend_wound_before_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1B_01",
+          "label": "递干毛巾逼她换下泥衣，再冷声追问伤处",
+          "source_text": "递干毛巾逼她换下泥衣，再冷声追问伤处"
+        },
+        {
+          "choice_id": "V03_S06_C1_C",
+          "text": "合上杂志底稿，点破她在替红发姑娘遮掩",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_accuse_covering_meg",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1C_01",
+          "label": "合上杂志底稿，点破她在替红发姑娘遮掩",
+          "source_text": "合上杂志底稿，点破她在替红发姑娘遮掩"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S06_C2",
+      "prompt": "夏洛蒂把选择权扔回桌上。油灯芯爆出一声轻响，我必须决定今晚怎么处置这份真实记录与未寄出的信。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S06_C2_A",
+          "text": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_hide_true_notes_in_kit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2A_01",
+          "label": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层",
+          "source_text": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层"
+        },
+        {
+          "choice_id": "V03_S06_C2_B",
+          "text": "把未寄出的军医信折好压在油灯底座下，先不寄出",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_defer_mailing_doctor_letter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2B_01",
+          "label": "把未寄出的军医信折好压在油灯底座下，先不寄出",
+          "source_text": "把未寄出的军医信折好压在油灯底座下，先不寄出"
+        },
+        {
+          "choice_id": "V03_S06_C2_C",
+          "text": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_leave_coded_medical_doubt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2C_01",
+          "label": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白",
+          "source_text": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S06_N01",
+      "type": "narration",
+      "next_node_id": "V03_S06_N02",
+      "text": "外衣挂在门后滴着雨水，我顺手把旅行帽搁上衣架，坐在巴斯克维尔庄园客房的油灯书案前核对抄页。二月十三日夜里十点二十，暴雨砸得铅框窗嗡嗡作响。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S06_N02",
+      "type": "thought",
+      "next_node_id": "V03_S06_N03",
+      "text": "桌角摊着三样东西：未封口的退伍军医信、南岸诊所三瓶氯仿亏空抄页，还有压在稿纸边那枚阿富汗野战医院带回来的黄铜旧怀表。白天庄园偏厅那只矮药瓶里混着焦苦味的氯仿底味，到现在还赖在指缝里散不掉。",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S06_N03",
+      "type": "action",
+      "next_node_id": "V03_S06_N04",
+      "text": "门轴咯吱一响，一股湿泥和泥炭水腥气灌进屋来。夏洛蒂把湿透的深灰猎鹿帽随手甩在门边矮凳上，扶着门框站着，风衣下摆滴着黑水，发梢贴在颊边，袖口沾满沼泽芦苇碎屑。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S06_N04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N05",
+      "text": "「门关上。风把灯焰吹歪了。你这一身泥是从格林彭沼泽一路走回来的？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N05",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N06",
+      "text": "「别喊人，也别叫管事端热水。壁炉火压小点。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N06",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N07",
+      "text": "「鞋脱下来。德文郡二月的雨水透骨头，你再站在地毯上发抖，明天高烧别找我开方子。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N07",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N08",
+      "text": "「鞋底粘着黄泥，留着明天还要对照脚印。你桌上摊的什么？《斯特兰德》的底稿还没誊完？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N08",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N09",
+      "text": "「先说正事。八点钟你说去庄园北坡看雾向，怎么满袖口都是格林彭沼泽的芦苇屑和黄泥？你摸黑钻进哪处废屋去了，里头见着谁了？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N09",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N10",
+      "text": "「只是顺着沼泽边那间旧石屋躲了阵风，谁也没见着。风太大，油灯熄了，里头只剩一堆冷灰和半截麻绳。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N10",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N11",
+      "text": "「夏洛蒂，你在我面前敷衍过不止一回，但今晚这借口太糙了。你左肘袖管内侧洇出一条细直暗血痕，衣领还蹭着新油漆味。石屋里根本没粉刷过。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N11",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N12",
+      "text": "「你看错了吧。那是煤油味。明早写稿子的时候，照老规矩记就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N12",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N13",
+      "text": "「什么叫老规矩？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N13",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_N14",
+      "text": "「《斯特兰德杂志》读者要看的无非是这些：猎犬嚎叫、迷雾追逐、乡绅惊恐。写得体面点，把不该露头的人和瓶瓶罐罐都摘出去。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_N14",
+      "type": "thought",
+      "next_node_id": "V03_S06_C1",
+      "text": "她伸手想把灯芯拨暗，指尖沾着泥点，却没碰到黄铜旋钮就缩了回去。我盯着她发青的手背，湿冷的暴雨夜里，左肩旧弹片伤隐隐发酸，右手不自觉按上了锁骨下方。",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S06_C1",
+      "type": "choice",
+      "prompt": "夏洛蒂拒绝交代沼泽石屋的实情，只催我按体面笔法记账。我该先开口抓哪一头？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S06_C1_A",
+          "text": "摊开南岸诊所氯仿缺口抄页，追问药柜异常",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_confront_chloroform_ledger",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1A_01",
+          "label": "摊开南岸诊所氯仿缺口抄页，追问药柜异常",
+          "source_text": "摊开南岸诊所氯仿缺口抄页，追问药柜异常"
+        },
+        {
+          "choice_id": "V03_S06_C1_B",
+          "text": "递干毛巾逼她换下泥衣，再冷声追问伤处",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_tend_wound_before_probe",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1B_01",
+          "label": "递干毛巾逼她换下泥衣，再冷声追问伤处",
+          "source_text": "递干毛巾逼她换下泥衣，再冷声追问伤处"
+        },
+        {
+          "choice_id": "V03_S06_C1_C",
+          "text": "合上杂志底稿，点破她在替红发姑娘遮掩",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_accuse_covering_meg",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C1C_01",
+          "label": "合上杂志底稿，点破她在替红发姑娘遮掩",
+          "source_text": "合上杂志底稿，点破她在替红发姑娘遮掩"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S06_C1A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1A_02",
+      "text": "「你先看看这页抄单。南岸诊所上个月在老哈罗德的单子上少了三瓶氯仿原液，沉淀记录瞒不住内行。前几天在庄园偏厅那只矮药瓶里，咱们俩都闻到了同一种酸甜发苦的劣质氯仿底味。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1A_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1A_03",
+      "text": "「偏厅药瓶归庄园管事锁着，南岸诊所在伦敦。隔着两百英里，你现在把两笔没法呈堂的账硬凑在一块儿写进底稿，打算拿什么给谁交差？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1A_04",
+      "text": "「瓶口留着褐黄色氯仿沉淀，封蜡上压痕又新又匀。我在野战医院配过麻药，提纯不净才会析出这种渣滓。你告诉我，石屋里到底有没有人碰过这类药？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_01",
+      "text": "「把那页抄单收起来。你管好你的听诊器和稿纸，药柜账目轮不到你替伦敦卫生官查。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1B_02",
+      "text": "「话晚两分钟说。干毛巾拿着，湿风衣脱掉搭椅背上。你手背冻得发紫，左肘袖管还粘着血痂，别跟我耍倔。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1B_03",
+      "text": "「小擦伤，碰着石墙棱子了。没伤到筋骨，用不着拿绷带裹得像战地伤员。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1B_04",
+      "text": "「我缝过不少伤口，石墙刮出来的是锯齿口，你袖口里渗的是利器划破后的暗血。夏洛蒂，你在沼泽里和人动过手？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_01",
+      "text": "「别查伤口了，琼。我没死，也没残，这案子明天照样能收网。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1C_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1C_02",
+      "text": "「账册先合上吧。你让我摘出去的‘不该露头的人’，说的是那个总戴黑羊皮手套的红发姑娘？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1C_03",
+      "text": "「提她干什么？她不过是来帮个杂务、跑跑腿的。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C1C_04",
+      "text": "「普通送药丫头会从进门到出门牢牢扣着黑羊皮手套遮住右腕、连端茶避力都处处提防？况且你药管封口里掺进的奎宁苦味，老哈罗德那双粗手根本封不出那种齐整蜡口。她绝不是普通的白教堂跑腿。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C1C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_01",
+      "text": "「看得很细，华生医生。可惜你只抓到半截线头，别急着替我下结论。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_01",
+      "type": "action",
+      "next_node_id": "V03_S06_M1_02",
+      "text": "屋里静了几秒，窗外雨点急砸在玻璃上。夏洛蒂把沾泥的风衣甩到椅背上，带出一股极淡的苦艾药气，拎起冷茶壶倒了半杯白水，没喝，只盯着水面浮着的灯影。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S06_M1_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_03",
+      "text": "「你刚搬进贝克街那年，说过一句实话：做医生得对得起病历，做侦探得对得起事实。如今你倒要我动笔，把药味、石屋伤痕和伦敦牵出来的线头，全揉进体面文章里抹干净？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_04",
+      "text": "「事实不拿来给报社读者当茶点配！全德文郡都在传恶犬咬人，要是明天见报说庄园药柜失窃、有人暗地调配麻醉剂，亨利爵士还能睡得着？苏格兰场只会派一帮蠢货踩烂泥地，把真正该抓的线头全惊跑。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_05",
+      "text": "「怕惊跑线头，也该先告诉我实情！当年在阿富汗签过执业誓词，后来在贝克街陪你硬熬犯瘾的夜，哪一回我退过半步？你瞒着外人可以，瞒着同屋共事的人，这叫算计。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_05",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_06",
+      "text": "「别跟我谈什么知不知道。牵扯太多对你没好处。琼，你信不过我？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_06",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_07",
+      "text": "「我信你破案的脑子，从没疑过你算计步数的准头。可今晚你一身泥回来，嘴里没半句真话，只急着叫我修账本。夏洛蒂，我越来越看不懂你站在哪一边了。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_07",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_08",
+      "text": "「站在能把人按住的一边。你以为伦敦街头靠几张体面名片就能抓人？有些事得等证据落袋再抖出来。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_08",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_09",
+      "text": "「包括白教堂那个红发姑娘？她也是你留着钓线的活探针？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_09",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_10",
+      "text": "「闭嘴，琼。今晚别再提她。梅格的事我自己处理，你别往里掺和。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_10",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_11",
+      "text": "「你护着她。我替你瞒着烟膏的事，替你压过南岸诊所的急诊附页、在《斯特兰德》稿子里划掉细墨线，如今到了荒原上，连我多问一句梅格的来历，你都要叫我闭嘴？」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_11",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_12",
+      "text": "「我没护谁！我只是懒得跟不懂规矩的人废话。你看看桌上那封没寄出的信，你是写给伦敦哪个老同僚的？打算把德文郡这点事连带南岸诊所的氯仿账，一起寄回去讨个清白？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_12",
+      "type": "action",
+      "next_node_id": "V03_S06_M1_13",
+      "text": "她指尖敲在未封口的牛皮纸信封上，压在旁边的黄铜旧怀表滑出一点边角，表壳磕出的旧凹痕映着油灯光。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S06_M1_13",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_14",
+      "text": "「手拿开！那是写给军医署旧同事的私信，只提了荒原寒湿和麻醉品保存条件，没写你的名字，也没写梅格。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_14",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_M1_15",
+      "text": "「没写名字又怎样？只要邮戳盖上德文郡，白厅或哪路盯梢的人顺着摸过来，谁也摘不干净。你自己掂量。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_M1_15",
+      "type": "thought",
+      "next_node_id": "V03_S06_M1_16",
+      "text": "我盯着她冷峻的侧脸，屋里没雾也没犬吠，油灯芯把她的影子拉得细长。我攥紧手里的信封边角，指尖发凉——比起沼泽里那条传得神乎其神的恶犬，我更怕她真替那个戴黑羊皮手套的红发姑娘遮住了什么。",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S06_M1_16",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2",
+      "text": "「明早八点驿站邮车就走。这信寄不寄，氯仿抄页毁不毁，你自己掂量。我要回隔壁睡两小时，明早还要去查泥坑边的脚印。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂把选择权扔回桌上。油灯芯爆出一声轻响，我必须决定今晚怎么处置这份真实记录与未寄出的信。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "V03_S06_C2_A",
+          "text": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_hide_true_notes_in_kit",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2A_01",
+          "label": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层",
+          "source_text": "将氯仿缺口与药柜异常另誊一页，锁进行医箱夹层"
+        },
+        {
+          "choice_id": "V03_S06_C2_B",
+          "text": "把未寄出的军医信折好压在油灯底座下，先不寄出",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_defer_mailing_doctor_letter",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2B_01",
+          "label": "把未寄出的军医信折好压在油灯底座下，先不寄出",
+          "source_text": "把未寄出的军医信折好压在油灯底座下，先不寄出"
+        },
+        {
+          "choice_id": "V03_S06_C2_C",
+          "text": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白",
+          "text_field": "text",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s06_leave_coded_medical_doubt",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S06_C2C_01",
+          "label": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白",
+          "source_text": "只在公开手记里留一笔含混药味疑点，不戳破也不洗白"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S06_C2A_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2A_02",
+      "text": "「你睡吧。公开给《斯特兰德》看的账册我按体面法子写，但氯仿沉淀和药柜缺口，我要另誊一份锁进行医箱夹层里。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2A_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2A_03",
+      "text": "「防着我？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2A_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2A_04",
+      "text": "「防着日后真出了人命，连一份像样的原始记录都掏不出来。这规矩我在坎大哈学到的，改不了。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2A_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_END_01",
+      "text": "「随你便。只要别让锁头松了，落进不相干的人手里就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2B_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2B_02",
+      "text": "「信今晚不寄。我折好压在这盏油灯底座下，等庄园这摊事彻底掀开再说。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2B_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2B_03",
+      "text": "「聪明了一回。明天邮车走后，你不会后悔？」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2B_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2B_04",
+      "text": "「可能会。可我现在更怕你和那个红发姑娘惹出的麻烦失了控，连累无辜人。留着信，至少提醒我自己还没瞎。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2B_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_END_01",
+      "text": "「提醒你自己倒也无妨。灯别熬太晚。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2C_01",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2C_02",
+      "text": "「《斯特兰德》那边我不会写死恶犬的鬼话，但也暂不点名梅格和南岸诊所。只在手记末尾提一句‘荒原湿冷，药柜异味待复验’。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2C_02",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2C_03",
+      "text": "「既不戳破，也不肯替我彻底遮过去。琼，你这笔法越来越像伦敦那帮老奸巨猾的律师了。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2C_03",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_C2C_04",
+      "text": "「我是医生，不是律师。留这一笔，是给自己的良心留条缝。」",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_C2C_04",
+      "type": "dialogue",
+      "next_node_id": "V03_S06_END_01",
+      "text": "「行吧。缝别扯太大就行。」",
+      "speaker_label": "夏洛蒂",
+      "speaker_id": "char_charlotte",
+      "speaker": "夏洛蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S06_END_01",
+      "type": "action",
+      "next_node_id": "V03_S06_END_02",
+      "text": "夏洛蒂抓起椅背上的湿风衣，在门口停了停，终究没回头，轻手带上房门。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S06_END_02",
+      "type": "thought",
+      "next_node_id": "V03_S06_END_03",
+      "text": "屋里又只剩我一个人和桌案上跳动的油灯。我伸手把那枚黄铜旧怀表挪正，压住《斯特兰德》稿纸边角，顺手合上了未封口的军医信。",
+      "speaker_label": "琼·华生",
+      "speaker_id": "char_joan",
+      "speaker": "琼·华生",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S06_END_03",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "怀表表盘指向十一点一刻。窗外暴雨敲得铅框窗直响，离明早八点驿站邮车发车，只剩不到九个钟头。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "speaker": null,
+      "box_type": "narration"
+    }
+  ]
+}

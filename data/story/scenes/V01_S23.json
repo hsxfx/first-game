@@ -20,7 +20,8 @@
       "char_mycroft"
     ],
     "bgm_id": null,
-    "hat_state_log": "入室前与离室后（室外）：梅格戴黑丝绒面纱帽严遮暗赤铜长发（mourning_wool_veiled）；静室室内脱帽露暗赤铜长发（mourning_wool_unhatted），全程黑羊皮长手套遮右腕旧疤；迈克罗夫特室内脱帽坐于冷茶边（diogenes_parlor_unhatted）。"
+    "hat_state_log": "入室前与离室后（室外）：梅格戴黑丝绒面纱帽严遮暗赤铜长发（mourning_wool_veiled）；静室室内脱帽露暗赤铜长发（mourning_wool_unhatted），全程黑羊皮长手套遮右腕旧疤；迈克罗夫特室内脱帽坐于冷茶边（diogenes_parlor_unhatted）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -670,10 +671,12 @@
     {
       "node_id": "V01_S23_C1",
       "prompt": "迈克罗夫特拿东区三家药行的税单摘要和袖口药味敲打我，显然在试探老哈罗德背后的底细。这会儿怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S23_C1_OPT1",
           "text": "装作委屈抱怨老哈罗德抠门，把药味和烂账都推回旧雇主头上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -682,11 +685,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_A1"
+          "next_node_id": "V01_S23_C1_A1",
+          "source_text": "装作委屈抱怨老哈罗德抠门，把药味和烂账都推回旧雇主头上。"
         },
         {
           "choice_id": "V01_S23_C1_OPT2",
           "text": "顺着黑呢裙子装乖扮无辜，说换体面衣裳只是怕被西区门房赶出来。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -695,11 +700,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_B1"
+          "next_node_id": "V01_S23_C1_B1",
+          "source_text": "顺着黑呢裙子装乖扮无辜，说换体面衣裳只是怕被西区门房赶出来。"
         },
         {
           "choice_id": "V01_S23_C1_OPT3",
           "text": "弯起眼睛软中带刺地顶回去，打听第欧根尼怎么管起了东区小税单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -708,17 +715,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_C1"
+          "next_node_id": "V01_S23_C1_C1",
+          "source_text": "弯起眼睛软中带刺地顶回去，打听第欧根尼怎么管起了东区小税单。"
         }
       ]
     },
     {
       "node_id": "V01_S23_C2",
       "prompt": "迈克罗夫特拇指停在怀表卡扣上，显然耐心快见底了。面对他追问贝克街、歌剧院与南岸的往返缘由，我该怎么四两拨千斤：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S23_C2_OPT1",
           "text": "乖乖扯出贝克街小姐的名头，装作只是顺路替体面客人跑腿糊口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -727,11 +737,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_A1"
+          "next_node_id": "V01_S23_C2_A1",
+          "source_text": "乖乖扯出贝克街小姐的名头，装作只是顺路替体面客人跑腿糊口。"
         },
         {
           "choice_id": "V01_S23_C2_OPT2",
           "text": "把歌剧院和南岸拆成两笔寻常小买卖，笑着装穷求大老爷别挡财路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -740,11 +752,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_B1"
+          "next_node_id": "V01_S23_C2_B1",
+          "source_text": "把歌剧院和南岸拆成两笔寻常小买卖，笑着装穷求大老爷别挡财路。"
         },
         {
           "choice_id": "V01_S23_C2_OPT3",
           "text": "收敛笑意冷淡划出边界，反问他要不要顺手替东区发一份合法牌照。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -753,7 +767,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_C1"
+          "next_node_id": "V01_S23_C2_C1",
+          "source_text": "收敛笑意冷淡划出边界，反问他要不要顺手替东区发一份合法牌照。"
         }
       ]
     }
@@ -916,10 +931,12 @@
       "node_id": "V01_S23_C1",
       "type": "choice",
       "prompt": "迈克罗夫特拿东区三家药行的税单摘要和袖口药味敲打我，显然在试探老哈罗德背后的底细。这会儿怎么接招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S23_C1_OPT1",
           "text": "装作委屈抱怨老哈罗德抠门，把药味和烂账都推回旧雇主头上。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -928,11 +945,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_A1"
+          "next_node_id": "V01_S23_C1_A1",
+          "source_text": "装作委屈抱怨老哈罗德抠门，把药味和烂账都推回旧雇主头上。"
         },
         {
           "choice_id": "V01_S23_C1_OPT2",
           "text": "顺着黑呢裙子装乖扮无辜，说换体面衣裳只是怕被西区门房赶出来。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -941,11 +960,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_B1"
+          "next_node_id": "V01_S23_C1_B1",
+          "source_text": "顺着黑呢裙子装乖扮无辜，说换体面衣裳只是怕被西区门房赶出来。"
         },
         {
           "choice_id": "V01_S23_C1_OPT3",
           "text": "弯起眼睛软中带刺地顶回去，打听第欧根尼怎么管起了东区小税单。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -954,7 +975,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C1_C1"
+          "next_node_id": "V01_S23_C1_C1",
+          "source_text": "弯起眼睛软中带刺地顶回去，打听第欧根尼怎么管起了东区小税单。"
         }
       ]
     },
@@ -1193,10 +1215,12 @@
       "node_id": "V01_S23_C2",
       "type": "choice",
       "prompt": "迈克罗夫特拇指停在怀表卡扣上，显然耐心快见底了。面对他追问贝克街、歌剧院与南岸的往返缘由，我该怎么四两拨千斤：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S23_C2_OPT1",
           "text": "乖乖扯出贝克街小姐的名头，装作只是顺路替体面客人跑腿糊口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1205,11 +1229,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_A1"
+          "next_node_id": "V01_S23_C2_A1",
+          "source_text": "乖乖扯出贝克街小姐的名头，装作只是顺路替体面客人跑腿糊口。"
         },
         {
           "choice_id": "V01_S23_C2_OPT2",
           "text": "把歌剧院和南岸拆成两笔寻常小买卖，笑着装穷求大老爷别挡财路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1218,11 +1244,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_B1"
+          "next_node_id": "V01_S23_C2_B1",
+          "source_text": "把歌剧院和南岸拆成两笔寻常小买卖，笑着装穷求大老爷别挡财路。"
         },
         {
           "choice_id": "V01_S23_C2_OPT3",
           "text": "收敛笑意冷淡划出边界，反问他要不要顺手替东区发一份合法牌照。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1231,7 +1259,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S23_C2_C1"
+          "next_node_id": "V01_S23_C2_C1",
+          "source_text": "收敛笑意冷淡划出边界，反问他要不要顺手替东区发一份合法牌照。"
         }
       ]
     },

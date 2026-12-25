@@ -5,7 +5,7 @@
   },
   "notes": {
     "whitechapel": "Alias for the opening Whitechapel pharmacy location id used by V01_S01.",
-    "221b": "Alias for the opening Baker Street visit location id used by V01_S02. LOC_baker_street_221b_night is a separate script id and is not this alias."
+    "221b": "Alias for the opening Baker Street visit location id used by V01_S02. LOC_baker_street_221b_night and LOC_BAKER_ST_221B are separate script ids and are not this alias."
   },
   "locations": {
     "LOC_whitechapel_apothecary": {
@@ -22,6 +22,12 @@
           "location": "白教堂老哈罗德后巷药房（室内）",
           "time": "1881-11-05 21:10–22:00",
           "bg_asset_id": "BG_whitechapel_apothecary_interior"
+        },
+        {
+          "scene_id": "V03_S11",
+          "location": "白教堂老哈罗德药房后院配药室（室内）",
+          "time": "1882年2月16日（星期四）20:15–21:10",
+          "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1"
         }
       ]
     },
@@ -108,6 +114,12 @@
           "scene_id": "V02_S27",
           "location": "皇家歌剧院后台化妆间与侧廊（室内）",
           "time": "1882年1月21日（星期六）21:40–22:35",
+          "bg_asset_id": "BG_ROYAL_OPERA_BACKSTAGE_V1"
+        },
+        {
+          "scene_id": "V02_S33",
+          "location": "皇家歌剧院后台化妆间（室内）",
+          "time": "1882年2月2日（星期四）21:15–22:10",
           "bg_asset_id": "BG_ROYAL_OPERA_BACKSTAGE_V1"
         }
       ]
@@ -342,6 +354,18 @@
           "location": "雷斯垂德府邸偏厅与书房（室内）",
           "time": "1882年1月26日（星期四）19:00–19:55",
           "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1"
+        },
+        {
+          "scene_id": "V03_S05",
+          "location": "雷斯垂德府邸书房与偏厅（室内）",
+          "time": "1882年2月12日（星期日）18:30–19:25",
+          "bg_asset_id": "BG_LESTRADE_STUDY_NIGHT_V1"
+        },
+        {
+          "scene_id": "V03_S12",
+          "location": "雷斯垂德府邸二楼书房与走廊（室内）",
+          "time": "1882年2月17日（星期五）23:10–23:55",
+          "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1"
         }
       ]
     },
@@ -501,6 +525,315 @@
           "location": "泰晤士南岸夜诊所配药间（室内）",
           "time": "1882年1月31日（星期二）20:40–21:35",
           "bg_asset_id": "BG_SOUTHBANK_CLINIC_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_paddington_station_platform": {
+      "location_id": "LOC_paddington_station_platform",
+      "appearances": [
+        {
+          "scene_id": "V03_S01",
+          "location": "帕丁顿车站头等月台与南下包厢门廊（室外/半露天月台）",
+          "time": "1882年2月8日（星期三）09:10–10:05",
+          "bg_asset_id": "BG_PADDINGTON_STATION_FOG_V1"
+        }
+      ]
+    },
+    "LOC_baskerville_hall_parlor": {
+      "location_id": "LOC_baskerville_hall_parlor",
+      "appearances": [
+        {
+          "scene_id": "V03_S02",
+          "location": "巴斯克维尔庄园石壁炉偏厅（室内）",
+          "time": "1882年2月9日（星期四）19:30–20:25",
+          "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1"
+        },
+        {
+          "scene_id": "V03_S18",
+          "location": "巴斯克维尔庄园客厅壁炉旁（室内）",
+          "time": "1882年2月23日（星期四）23:10–23:55",
+          "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1"
+        }
+      ]
+    },
+    "LOC_grimpen_mire_wall": {
+      "location_id": "LOC_grimpen_mire_wall",
+      "appearances": [
+        {
+          "scene_id": "V03_S03",
+          "location": "格林彭泥潭外缘矮石墙与废羊圈（室外）",
+          "time": "1882年2月10日（星期五）21:35–21:55",
+          "bg_asset_id": "BG_DARTMOOR_MOOR_FOG_V1"
+        }
+      ]
+    },
+    "LOC_moriarty_salon": {
+      "location_id": "LOC_moriarty_salon",
+      "appearances": [
+        {
+          "scene_id": "V03_S04",
+          "location": "莫里亚蒂梅费尔数学沙龙内室（室内）",
+          "time": "1882年2月11日（星期六）19:45–20:40",
+          "bg_asset_id": "BG_MORIARTY_SALON_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_baskerville_guest_room": {
+      "location_id": "LOC_baskerville_guest_room",
+      "appearances": [
+        {
+          "scene_id": "V03_S06",
+          "location": "巴斯克维尔庄园二楼客房油灯书案前（室内）",
+          "time": "1882年2月13日（星期一）22:20–23:15",
+          "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1"
+        }
+      ]
+    },
+    "LOC_merripit_conservatory": {
+      "location_id": "LOC_merripit_conservatory",
+      "appearances": [
+        {
+          "scene_id": "V03_S07",
+          "location": "梅里皮特之家玻璃暖房与荒原沼泽小径（半公开室内）",
+          "time": "1882年2月13日（星期一）14:20–15:15",
+          "bg_asset_id": "BG_MERRIPIT_CONSERVATORY_V1"
+        }
+      ]
+    },
+    "LOC_black_tor_hut": {
+      "location_id": "LOC_black_tor_hut",
+      "appearances": [
+        {
+          "scene_id": "V03_S08",
+          "location": "达特穆尔黑石高地废石屋（室外转半掩石棚）",
+          "time": "1882年2月14日（星期二）22:10–23:05",
+          "bg_asset_id": "BG_BLACK_TOR_HUT_V1"
+        }
+      ]
+    },
+    "LOC_diogenes_annex": {
+      "location_id": "LOC_diogenes_annex",
+      "appearances": [
+        {
+          "scene_id": "V03_S09",
+          "location": "第欧根尼俱乐部后巷门房与外侧静室（室外转室内）",
+          "time": "1882年2月14日（星期二）17:40–18:35",
+          "bg_asset_id": "BG_DIOGENES_ANNEX_V1"
+        }
+      ]
+    },
+    "LOC_anchor_bell_backroom": {
+      "location_id": "LOC_anchor_bell_backroom",
+      "appearances": [
+        {
+          "scene_id": "V03_S10",
+          "location": "泰晤士南岸旧锚铃酒馆二楼暗室（室内）",
+          "time": "1882年2月15日（星期三）21:00–21:55",
+          "bg_asset_id": "BG_ANCHOR_BELL_TAVERN_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_baskerville_backyard_gate": {
+      "location_id": "LOC_baskerville_backyard_gate",
+      "appearances": [
+        {
+          "scene_id": "V03_S13",
+          "location": "巴斯克维尔庄园后院排水沟与旧铁门（室外）",
+          "time": "1882年2月18日（星期六）16:10–17:05",
+          "bg_asset_id": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1"
+        }
+      ]
+    },
+    "LOC_grimpen_mire_trail": {
+      "location_id": "LOC_grimpen_mire_trail",
+      "appearances": [
+        {
+          "scene_id": "V03_S14",
+          "location": "格林彭泥潭荒原石径岔口（室外）",
+          "time": "1882年2月19日（星期日）20:40–21:35",
+          "bg_asset_id": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1"
+        }
+      ]
+    },
+    "LOC_diogenes_side_room": {
+      "location_id": "LOC_diogenes_side_room",
+      "appearances": [
+        {
+          "scene_id": "V03_S15",
+          "location": "第欧根尼俱乐部外侧静室（室内）",
+          "time": "1882年2月20日（星期一）15:20–16:15",
+          "bg_asset_id": "BG_DIOGENES_SIDE_ROOM_V1"
+        }
+      ]
+    },
+    "LOC_mayfair_underground_salon": {
+      "location_id": "LOC_mayfair_underground_salon",
+      "appearances": [
+        {
+          "scene_id": "V03_S16",
+          "location": "梅费尔地下密室拍卖厅（室内）",
+          "time": "1882年2月21日（星期二）21:30–22:25",
+          "bg_asset_id": "BG_MAYFAIR_AUCTION_VAULT_V1"
+        }
+      ]
+    },
+    "LOC_southbank_barge_wharf": {
+      "location_id": "LOC_southbank_barge_wharf",
+      "appearances": [
+        {
+          "scene_id": "V03_S17",
+          "location": "泰晤士南岸驳船码头 157 号泊位（室外）",
+          "time": "1882年2月22日（星期三）19:45–20:40",
+          "bg_asset_id": "BG_SOUTHBANK_WHARF_FOG_V1"
+        }
+      ]
+    },
+    "LOC_BASKERVILLE_CELLAR": {
+      "location_id": "LOC_BASKERVILLE_CELLAR",
+      "appearances": [
+        {
+          "scene_id": "V03_S19",
+          "location": "德文郡·巴斯克维尔庄园仆人通道与温室地窖",
+          "time": "1882-02-24 22:15",
+          "bg_asset_id": "BG_BASKERVILLE_HALL_PARLOR_V1"
+        }
+      ]
+    },
+    "LOC_DARTMOOR_TIN_MINE": {
+      "location_id": "LOC_DARTMOOR_TIN_MINE",
+      "appearances": [
+        {
+          "scene_id": "V03_S20",
+          "location": "德文郡·格林彭泥沼废弃锡矿井口",
+          "time": "1882-02-25 23:40",
+          "bg_asset_id": "BG_DARTMOOR_TIN_MINE_FOG_V1"
+        }
+      ]
+    },
+    "LOC_SCOTLAND_YARD_ARCHIVE": {
+      "location_id": "LOC_SCOTLAND_YARD_ARCHIVE",
+      "appearances": [
+        {
+          "scene_id": "V03_S21",
+          "location": "伦敦·苏格兰场地下证物档案室",
+          "time": "1882-02-26 18:35",
+          "bg_asset_id": "BG_SCOTLAND_YARD_ARCHIVE_V1"
+        }
+      ]
+    },
+    "LOC_MAYFAIR_SALON_STUDY": {
+      "location_id": "LOC_MAYFAIR_SALON_STUDY",
+      "appearances": [
+        {
+          "scene_id": "V03_S24",
+          "location": "伦敦·梅菲尔沙龙午夜密室",
+          "time": "1882-03-01 00:30",
+          "bg_asset_id": "BG_MAYFAIR_AUCTION_VAULT_V1"
+        },
+        {
+          "scene_id": "V03_S34",
+          "location": "伦敦·梅费尔沙龙内室（室内）",
+          "time": "1882-03-14 20:20–21:15",
+          "bg_asset_id": "BG_MAYFAIR_SALON_STUDY_V1"
+        }
+      ]
+    },
+    "LOC_PRINCETOWN_POST": {
+      "location_id": "LOC_PRINCETOWN_POST",
+      "appearances": [
+        {
+          "scene_id": "V03_S25",
+          "location": "德文郡·普林斯顿荒原石桥与小镇邮电所",
+          "time": "1882-03-02 16:40–17:35",
+          "bg_asset_id": "BG_PRINCETOWN_POST_FOG_V1"
+        }
+      ]
+    },
+    "LOC_GRIMPEN_CAUSEWAY": {
+      "location_id": "LOC_GRIMPEN_CAUSEWAY",
+      "appearances": [
+        {
+          "scene_id": "V03_S26",
+          "location": "格林彭泥潭外缘废石堤与猎人暗哨（室外）",
+          "time": "1882年3月4日（星期六）21:20–22:15",
+          "bg_asset_id": "BG_GRIMPEN_MIRE_FOG_TRAIL_V1"
+        }
+      ]
+    },
+    "LOC_LESTRADE_STUDY": {
+      "location_id": "LOC_LESTRADE_STUDY",
+      "appearances": [
+        {
+          "scene_id": "V03_S27",
+          "location": "伦敦·雷斯垂德府邸书房与侧廊",
+          "time": "1882年3月3日（星期五）19:15–20:10",
+          "bg_asset_id": "BG_LESTRADE_PARLOR_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_WHITECHAPEL_BACKROOM": {
+      "location_id": "LOC_WHITECHAPEL_BACKROOM",
+      "appearances": [
+        {
+          "scene_id": "V03_S28",
+          "location": "伦敦·白教堂老哈罗德药房后库（室内）",
+          "time": "1882年3月5日（星期日）22:00–22:55",
+          "bg_asset_id": "BG_WHITECHAPEL_APOTHECARY_V1"
+        }
+      ]
+    },
+    "LOC_DIOGENES_BACK_CORRIDOR": {
+      "location_id": "LOC_DIOGENES_BACK_CORRIDOR",
+      "appearances": [
+        {
+          "scene_id": "V03_S29",
+          "location": "伦敦·第欧根尼俱乐部后廊暖阁",
+          "time": "1882年3月7日（星期二）20:30–21:25",
+          "bg_asset_id": "BG_DIOGENES_CORRIDOR_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_DIOGENES_ANNEX": {
+      "location_id": "LOC_DIOGENES_ANNEX",
+      "appearances": [
+        {
+          "scene_id": "V03_S30",
+          "location": "伦敦·第欧根尼俱乐部外侧静室",
+          "time": "1882-03-08 23:10–23:55",
+          "bg_asset_id": "BG_DIOGENES_ANNEX_PARLOR_V1"
+        }
+      ]
+    },
+    "LOC_SOUTHWARK_CUSTOMS_PIER": {
+      "location_id": "LOC_SOUTHWARK_CUSTOMS_PIER",
+      "appearances": [
+        {
+          "scene_id": "V03_S33",
+          "location": "伦敦·南华克海关码头货栈与侧廊",
+          "time": "1882-03-11 21:00–21:55",
+          "bg_asset_id": "BG_SOUTHWARK_CUSTOMS_PIER_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_COVENT_GARDEN_BOX": {
+      "location_id": "LOC_COVENT_GARDEN_BOX",
+      "appearances": [
+        {
+          "scene_id": "V03_S35",
+          "location": "伦敦·皇家歌剧院二楼暗包厢",
+          "time": "1882年3月16日（星期四）19:30–20:25",
+          "bg_asset_id": "BG_COVENT_GARDEN_OPERA_BOX_NIGHT_V1"
+        }
+      ]
+    },
+    "LOC_BAKER_ST_221B": {
+      "location_id": "LOC_BAKER_ST_221B",
+      "appearances": [
+        {
+          "scene_id": "V03_S36",
+          "location": "伦敦·贝克街221B起居室",
+          "time": "1882-03-18 22:45–23:40",
+          "bg_asset_id": "BG_BAKER_ST_221B_PARLOR_NIGHT_V1"
         }
       ]
     }

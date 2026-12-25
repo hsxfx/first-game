@@ -21,7 +21,8 @@
       "char_npc_harold"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格在巷口交代老哈罗德望风时戴深灰炭绿旧毛呢帽压住赤铜长发，进入诊所后室暖灯前摘帽抖雾露出暗赤铜色长发，离开前重新戴帽压发；全程右腕戴黑色羊皮长手套遮酸蚀旧疤，左拇指偶有抵按右腕动作。老哈罗德全程守在诊所外巷口，戴旧深褐鸭舌帽。琼在诊所后室桌前未戴外出圆帽。"
+    "hat_state_log": "梅格在巷口交代老哈罗德望风时戴深灰炭绿旧毛呢帽压住赤铜长发，进入诊所后室暖灯前摘帽抖雾露出暗赤铜色长发，离开前重新戴帽压发；全程右腕戴黑色羊皮长手套遮酸蚀旧疤，左拇指偶有抵按右腕动作。老哈罗德全程守在诊所外巷口，戴旧深褐鸭舌帽。琼在诊所后室桌前未戴外出圆帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -713,10 +714,12 @@
     {
       "node_id": "V01_S19_C1",
       "prompt": "琼沉下脸把笔架摆直，一眼逮住了我往桌角瞟的目光。怎么接她这句警告：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S19_C1_OPT1",
           "text": "垂眼装乖，笑称自己只瞄见了信封上没干透的红火漆，顺势退开一步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -725,11 +728,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_A1"
+          "next_node_id": "V01_S19_C1_A1",
+          "source_text": "垂眼装乖，笑称自己只瞄见了信封上没干透的红火漆，顺势退开一步。"
         },
         {
           "choice_id": "V01_S19_C1_OPT2",
           "text": "坦白瞥见了“生物碱中毒症状核对单”，轻声问她是不是贝克街那位又加重了剂量。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -738,11 +743,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_B1"
+          "next_node_id": "V01_S19_C1_B1",
+          "source_text": "坦白瞥见了“生物碱中毒症状核对单”，轻声问她是不是贝克街那位又加重了剂量。"
         },
         {
           "choice_id": "V01_S19_C1_OPT3",
           "text": "不接信的事，反倒关切她按着左肩锁骨的动作，打趣阴湿夜旧弹片又作痛了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -751,17 +758,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_C1"
+          "next_node_id": "V01_S19_C1_C1",
+          "source_text": "不接信的事，反倒关切她按着左肩锁骨的动作，打趣阴湿夜旧弹片又作痛了。"
         }
       ]
     },
     {
       "node_id": "V01_S19_C2",
       "prompt": "琼把樟脑温筋膏推到桌沿，嘴硬心软地看着我的右腕。这盒药膏怎么收下：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S19_C2_OPT1",
           "text": "乖乖道谢收进大衣内袋，再顺口问一句“您这封信真不打算寄出去吗”。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -770,11 +780,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_A1"
+          "next_node_id": "V01_S19_C2_A1",
+          "source_text": "乖乖道谢收进大衣内袋，再顺口问一句“您这封信真不打算寄出去吗”。"
         },
         {
           "choice_id": "V01_S19_C2_OPT2",
           "text": "摸出两先令硬币放上桌面，笑着说不白拿军医的好意，免得以后还不起人情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -783,11 +795,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_B1"
+          "next_node_id": "V01_S19_C2_B1",
+          "source_text": "摸出两先令硬币放上桌面，笑着说不白拿军医的好意，免得以后还不起人情。"
         },
         {
           "choice_id": "V01_S19_C2_OPT3",
           "text": "嘴上嫌弃味儿冲，还是老老实实接过药膏，临走提醒她夜里别老吹着冷风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -796,7 +810,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_C1"
+          "next_node_id": "V01_S19_C2_C1",
+          "source_text": "嘴上嫌弃味儿冲，还是老老实实接过药膏，临走提醒她夜里别老吹着冷风。"
         }
       ]
     }
@@ -999,10 +1014,12 @@
       "node_id": "V01_S19_C1",
       "type": "choice",
       "prompt": "琼沉下脸把笔架摆直，一眼逮住了我往桌角瞟的目光。怎么接她这句警告：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S19_C1_OPT1",
           "text": "垂眼装乖，笑称自己只瞄见了信封上没干透的红火漆，顺势退开一步。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1011,11 +1028,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_A1"
+          "next_node_id": "V01_S19_C1_A1",
+          "source_text": "垂眼装乖，笑称自己只瞄见了信封上没干透的红火漆，顺势退开一步。"
         },
         {
           "choice_id": "V01_S19_C1_OPT2",
           "text": "坦白瞥见了“生物碱中毒症状核对单”，轻声问她是不是贝克街那位又加重了剂量。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1024,11 +1043,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_B1"
+          "next_node_id": "V01_S19_C1_B1",
+          "source_text": "坦白瞥见了“生物碱中毒症状核对单”，轻声问她是不是贝克街那位又加重了剂量。"
         },
         {
           "choice_id": "V01_S19_C1_OPT3",
           "text": "不接信的事，反倒关切她按着左肩锁骨的动作，打趣阴湿夜旧弹片又作痛了。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1037,7 +1058,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C1_C1"
+          "next_node_id": "V01_S19_C1_C1",
+          "source_text": "不接信的事，反倒关切她按着左肩锁骨的动作，打趣阴湿夜旧弹片又作痛了。"
         }
       ]
     },
@@ -1264,10 +1286,12 @@
       "node_id": "V01_S19_C2",
       "type": "choice",
       "prompt": "琼把樟脑温筋膏推到桌沿，嘴硬心软地看着我的右腕。这盒药膏怎么收下：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S19_C2_OPT1",
           "text": "乖乖道谢收进大衣内袋，再顺口问一句“您这封信真不打算寄出去吗”。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1276,11 +1300,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_A1"
+          "next_node_id": "V01_S19_C2_A1",
+          "source_text": "乖乖道谢收进大衣内袋，再顺口问一句“您这封信真不打算寄出去吗”。"
         },
         {
           "choice_id": "V01_S19_C2_OPT2",
           "text": "摸出两先令硬币放上桌面，笑着说不白拿军医的好意，免得以后还不起人情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1289,11 +1315,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_B1"
+          "next_node_id": "V01_S19_C2_B1",
+          "source_text": "摸出两先令硬币放上桌面，笑着说不白拿军医的好意，免得以后还不起人情。"
         },
         {
           "choice_id": "V01_S19_C2_OPT3",
           "text": "嘴上嫌弃味儿冲，还是老老实实接过药膏，临走提醒她夜里别老吹着冷风。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1302,7 +1330,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S19_C2_C1"
+          "next_node_id": "V01_S19_C2_C1",
+          "source_text": "嘴上嫌弃味儿冲，还是老老实实接过药膏，临走提醒她夜里别老吹着冷风。"
         }
       ]
     },

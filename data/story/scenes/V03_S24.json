@@ -1,0 +1,1354 @@
+{
+  "scene_id": "V03_S24",
+  "title": "午夜密室与残蜡定盘：梅菲尔的双线落子",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": null,
+  "entry_node_id": "V03_S24_N001",
+  "next_scene_id": null,
+  "ending_anchor": null,
+  "location_id": "LOC_MAYFAIR_SALON_STUDY",
+  "meta": {
+    "time": "1882-03-01 00:30",
+    "location": "伦敦·梅菲尔沙龙午夜密室",
+    "location_id": "LOC_MAYFAIR_SALON_STUDY",
+    "bg_asset_id": "BG_MAYFAIR_AUCTION_VAULT_V1",
+    "cast": [
+      "char_moriarty",
+      "char_moran"
+    ],
+    "bgm_id": "BGM_MORIARTY_CHESSBOARD",
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "id": "TIP_V03_S24_01",
+      "term": "格林彭刻字铜扣",
+      "category": "clue",
+      "description": "莫兰从格林彭锡矿井口撤离时故意留下的巴格特俱乐部旧马甲铜扣，背面划有两道斜杠，意在引夏洛蒂顺着西区俱乐部追查。",
+      "unlock_node_id": "V03_S24_N017"
+    },
+    {
+      "id": "TIP_V03_S24_02",
+      "term": "拍卖库松香红蜡",
+      "category": "evidence",
+      "description": "从梅菲尔拍卖库旧封泥堆挑出的半块暗红残蜡，掺有低温防脆松香，印文边缘缺半齿，与沙龙常备火漆明显不符。",
+      "unlock_node_id": "V03_S24_N020"
+    },
+    {
+      "id": "TIP_V03_S24_03",
+      "term": "南岸157号账差",
+      "category": "ledger",
+      "description": "南岸泊位三周出入损耗出现的十七镑八先令缺口，加上被整齐裁去首尾的口供抄件，指向白厅暗中介入修剪外围账目。",
+      "unlock_node_id": "V03_S24_N024"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S24_N001",
+      "type": "narration",
+      "text": "1882年3月1日凌晨零点三十分，伦敦梅菲尔沙龙二楼内侧密室。壁炉里的暗红炭火压着雨夜寒气，厚绒帘幔把街灯隔在外头。绿罩台灯只照亮橡木书桌一角，纸页码得齐整——在这间不许外人踏足的屋里，莫兰向来只称朱迪丝一声「教授」。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S24_N002"
+    },
+    {
+      "node_id": "V03_S24_N002",
+      "type": "action",
+      "text": "塞巴斯蒂安·莫兰推门入室，顺手把深色的压檐帽搁在了门边的衣架上。呢大衣下摆沾着未干的泥点，鞋底带进一阵达特穆尔湿地的寒雾，混合着呛人的印度雪茄味。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N003"
+    },
+    {
+      "node_id": "V03_S24_N003",
+      "type": "dialogue",
+      "text": "「门带上。大衣挂远些，别把德文郡那股泥腥味带到我桌边来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N004"
+    },
+    {
+      "node_id": "V03_S24_N004",
+      "type": "action",
+      "text": "朱迪丝未抬头。她摘下了暗紫黑纱礼帽，发髻仍旧齐整无瑕，指尖捏着定制的蓝黑铁胆墨水笔，正往一份拍卖库残页的边角补记数字，写完便用吸墨纸轻轻地压平。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N005"
+    },
+    {
+      "node_id": "V03_S24_N005",
+      "type": "dialogue",
+      "text": "「教授。二十六号一早我从德文郡撤出来，先绕雷丁歇了两宿甩掉眼线，今晚刚进帕丁顿，换了两趟双轮马车拐进后巷。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N006"
+    },
+    {
+      "node_id": "V03_S24_N006",
+      "type": "dialogue",
+      "text": "「坐。茶冷了就别碰。你前天发回来的密电只写了三个字，说正事——二十五号夜里在格林彭锡矿井口，为什么空枪撤了？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N007"
+    },
+    {
+      "node_id": "V03_S24_N007",
+      "type": "action",
+      "text": "莫兰从鼻腔里嗤了一声，挑了张靠门的硬木椅坐下。一枚银币在他右手指背上来回翻转，食指内侧的厚茧蹭过币边。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N008"
+    },
+    {
+      "node_id": "V03_S24_N008",
+      "type": "dialogue",
+      "text": "「没空枪，偏了半步。二十五号夜里北坡横风大，雾贴着矿渣堆走。我守在石墙背风处，气枪刚重新校过气压与准星，原本吃死了福尔摩斯小姐肩膀旁那块木牌。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N009"
+    },
+    {
+      "node_id": "V03_S24_N009",
+      "type": "dialogue",
+      "text": "「可是扣扳机前两秒，那个穿深灰斗篷的阿什沃思夫人从矿口右侧窜出来，拎着提灯晃了一下。风向乱了，火光一偏，我那发铅弹擦着铁皮箱过去，惊动了山坡下巡逻的看守。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N010"
+    },
+    {
+      "node_id": "V03_S24_N010",
+      "type": "dialogue",
+      "text": "「你在达特穆尔蹲过三天，不会因为一盏提灯就手抖。说清点，那个姓阿什沃思的女人，到底怎么摸到你枪线前头的。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N011"
+    },
+    {
+      "node_id": "V03_S24_N011",
+      "type": "dialogue",
+      "text": "「她早算准了北坡背风口。提灯没朝我照，朝井口那堆湿煤渣甩了半圈，刚好把雾光折成一片白。福尔摩斯小姐本能往左让，我改瞄她膝盖也来不及了。教授，那位白教堂出身的红毛狐狸，站位比伦敦警长老辣得多。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N012"
+    },
+    {
+      "node_id": "V03_S24_N012",
+      "type": "thought",
+      "text": "（提灯晃雾折光，把枪线引偏。她既没替夏洛蒂喊出狙击手位置，也没让莫兰当场毙命。照莫兰刚才交代的站位算，这姑娘是在刻意留活口。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought",
+      "next_node_id": "V03_S24_N013"
+    },
+    {
+      "node_id": "V03_S24_N013",
+      "type": "dialogue",
+      "text": "「德文郡那两批邮件呢。二十二号和二十四号发出的急件，应该早在矿口交火前落到你手里。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N014"
+    },
+    {
+      "node_id": "V03_S24_N014",
+      "type": "dialogue",
+      "text": "「全晚了。埃克塞特中转站压了整整一天半，邮袋送到驿站时火漆倒是完好，里头日期却对不上号。我怀疑有人提前用蒸汽熏过封口，把路线改写了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N015"
+    },
+    {
+      "node_id": "V03_S24_N015",
+      "type": "dialogue",
+      "text": "「二十六号天亮前我搭早班车先撤回来当面复命，临走前在格林彭锡矿井口石缝里，留了样东西。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N016"
+    },
+    {
+      "node_id": "V03_S24_N016",
+      "type": "action",
+      "text": "朱迪丝放下钢笔，指尖轻轻搭上胸前暗银色怀表链。她抬眼看过去，绿罩灯影落在她眉骨下方，冷得没有一丝温度。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N017"
+    },
+    {
+      "node_id": "V03_S24_N017",
+      "type": "dialogue",
+      "text": "「一枚刻字铜扣。就是巴格特俱乐部旧马甲上那种，背面划了两道斜杠。那位大侦探眼神利，看见铜扣多半会顺着伦敦西区摸回来。教授，我留记号是想让她别以为荒原里只有野狗。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1"
+    },
+    {
+      "node_id": "V03_S24_C1_A1",
+      "type": "dialogue",
+      "text": "「都有吧。我在印度打过受伤的虎，让它带点铅味逃进草丛，比急着冲过去挨一爪子稳妥。铜扣一留，福尔摩斯小姐迟早会找上门，省得我们满世界盯她。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_A2"
+    },
+    {
+      "node_id": "V03_S24_C1_A2",
+      "type": "dialogue",
+      "text": "「你倒是会替失手找好听的说法。下回留记号之前先问过我，俱乐部那边我不想白白赔进一条暗桩。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_A3"
+    },
+    {
+      "node_id": "V03_S24_C1_A3",
+      "type": "dialogue",
+      "text": "「明白。巴格特那件旧马甲我回来就烧了，柜台账本也换了新名目，苏格兰场顺着铜扣摸不到我头上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N019"
+    },
+    {
+      "node_id": "V03_S24_C1_B1",
+      "type": "dialogue",
+      "text": "「那丫头胆子肥得很。她要真想让我死在矿坑里，冲山坡下吼一嗓子，巡逻队早把北墙围死了。可她偏偏只晃了一下提灯。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_B2"
+    },
+    {
+      "node_id": "V03_S24_C1_B2",
+      "type": "dialogue",
+      "text": "「既卖好给贝克街，又替你留出撤退的雾隙。两头都攥着一点把柄，往后无论哪一边先翻脸，她手里都有筹码可叫价。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_B3"
+    },
+    {
+      "node_id": "V03_S24_C1_B3",
+      "type": "dialogue",
+      "text": "「白教堂钻出来的野丫头，倒学得挺像西区经纪人。教授，下回撞见她，还要不要直接打膝盖？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N019"
+    },
+    {
+      "node_id": "V03_S24_C1_C1",
+      "type": "dialogue",
+      "text": "「我也琢磨过这个。埃克塞特驿站那个老邮差收了我两镑小费，平时不敢拖延。能让邮袋无声无息迟到三十六个钟头，只可能是白厅那边发了话。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_C2"
+    },
+    {
+      "node_id": "V03_S24_C1_C2",
+      "type": "dialogue",
+      "text": "「电报局二十四小时内都会留底。我早提醒过你，德文郡那两条副线别用明语催件。你没听，迈克罗夫特自然会替你改一改邮期。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C1_C3"
+    },
+    {
+      "node_id": "V03_S24_C1_C3",
+      "type": "dialogue",
+      "text": "「是我大意了。下回往外递消息，直接走泰晤士货船水手口传，绝不再碰帕丁顿电报柜台。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N019"
+    },
+    {
+      "node_id": "V03_S24_N019",
+      "type": "narration",
+      "text": "室内静了片刻，壁炉里的一根干柴轻轻地炸裂。朱迪思拉开书桌左侧的暗屉，取出一只小巧的玻璃皿，推到了绿罩灯光中央。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "next_node_id": "V03_S24_N020"
+    },
+    {
+      "node_id": "V03_S24_N020",
+      "type": "dialogue",
+      "text": "「看一眼吧。前天深夜拍卖库清点时，我在旧封泥堆里挑出这半块红蜡残片。印文边缘缺了半个齿，成色比我们平时用的火漆软得多。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N021"
+    },
+    {
+      "node_id": "V03_S24_N021",
+      "type": "action",
+      "text": "莫兰俯身凑近灯罩，指背的银币停住了。他没伸手碰玻璃皿，只眯眼盯住了那块暗红封蜡，又扫过旁边摊开的那页南岸泊位账册。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N022"
+    },
+    {
+      "node_id": "V03_S24_N022",
+      "type": "dialogue",
+      "text": "「这蜡里掺了松香，低温不容易脆。拍卖库进出都要对印，谁有本事把假蜡混进内库？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N023"
+    },
+    {
+      "node_id": "V03_S24_N023",
+      "type": "dialogue",
+      "text": "「别急着猜内库。我把南岸泊位三周以来的出入损耗重新核了一遍，缺口刚好卡在十七镑八先令。数字太干净，反而说明有人替我们抹平过尾数。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N024"
+    },
+    {
+      "node_id": "V03_S24_N024",
+      "type": "dialogue",
+      "text": "「前些天在帕尔默街的马车上，伊芙琳转呈来一份南岸一百五十七号的口供抄件。头尾被刀片齐刷刷裁去两行，留下的字句刚好咬住外围管事，半点没沾白厅的边。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N025"
+    },
+    {
+      "node_id": "V03_S24_N025",
+      "type": "dialogue",
+      "text": "「裁口供的人是迈克罗夫特？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N026"
+    },
+    {
+      "node_id": "V03_S24_N026",
+      "type": "dialogue",
+      "text": "「那位先生动剪刀从不留毛边。把这几条线并排摊开就能看清，拍卖库的红蜡残片、南岸泊位的账差、达特穆尔延误的邮袋，还有在矿井口偏转枪线的提灯。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N027"
+    },
+    {
+      "node_id": "V03_S24_N027",
+      "type": "thought",
+      "text": "（我算得出迈克罗夫特想保住内阁体面，也算得出夏洛蒂返抵伦敦后必然会顺着铜扣与口供追查南岸。唯有梅格·凯恩，她在我、第欧根尼与贝克街三方之间来回借力，两边都不肯彻底得罪。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought",
+      "next_node_id": "V03_S24_N028"
+    },
+    {
+      "node_id": "V03_S24_N028",
+      "type": "dialogue",
+      "text": "「她心里打什么算盘，我懒得猜。光看留下的痕迹就够了，她一边在白厅眼皮底下裁换数字，一边又在矿坑里替自己留下一条能跟我讨价还价的窄缝。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N029"
+    },
+    {
+      "node_id": "V03_S24_N029",
+      "type": "dialogue",
+      "text": "「福尔摩斯小姐眼下还钉在达特穆尔查邮路，不过等荒原那头收了尾，顶多三五天就得赶回贝克街。教授，那位阿什沃思夫人滑得很，您打算怎么收拾她？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2"
+    },
+    {
+      "node_id": "V03_S24_C2_A1",
+      "type": "dialogue",
+      "text": "「天亮之前，让人把南岸一百五十七号的后门封死。账房里的旧单据全搬到梅菲尔地窖，一张碎纸都别留给她。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_A2"
+    },
+    {
+      "node_id": "V03_S24_C2_A2",
+      "type": "dialogue",
+      "text": "「动作快的话，三点前能清完。要是撞见她雇的那些码头跑腿，用不用顺手按住？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_A3"
+    },
+    {
+      "node_id": "V03_S24_C2_A3",
+      "type": "dialogue",
+      "text": "「别闹出响动，别惊动巡警。让她明早去敲门时，只摸到一把冰冷铜锁和一张白条。断了她的退路，她自然会自己露头来求我开价。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_A4"
+    },
+    {
+      "node_id": "V03_S24_C2_A4",
+      "type": "dialogue",
+      "text": "「行。我就喜欢干干净净收口的活计。白教堂那头的小药铺，我顺便叫两个人守在街角盯着？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N030"
+    },
+    {
+      "node_id": "V03_S24_C2_B1",
+      "type": "dialogue",
+      "text": "「封门太早，反而替迈克罗夫特省了力气。她既然爱在三家之间找平衡，我就再给她添一块砝码。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_B2"
+    },
+    {
+      "node_id": "V03_S24_C2_B2",
+      "type": "dialogue",
+      "text": "「把南岸十七镑八先令的账差，连同这半块红蜡残片的拓样，抄一份投进帕尔默街外围的报信箱。署名留成拍卖库失窃清册。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_B3"
+    },
+    {
+      "node_id": "V03_S24_C2_B3",
+      "type": "dialogue",
+      "text": "「教授，您这是想让第欧根尼自己先怀疑她手脚不干净？迈克罗夫特一旦收紧套索，她只好往咱们这边躲。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_B4"
+    },
+    {
+      "node_id": "V03_S24_C2_B4",
+      "type": "dialogue",
+      "text": "「算对了大半。让她去咬白厅一口，省得我亲自脏手。那十七镑八先令，权当提前付她的过路费。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N030"
+    },
+    {
+      "node_id": "V03_S24_C2_C1",
+      "type": "dialogue",
+      "text": "「南岸一百五十七号先别动。动得越响，越容易让白厅借题发挥。今夜派你手下人守住帕丁顿站出口，盯死德文郡回来的每一班夜车。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_C2"
+    },
+    {
+      "node_id": "V03_S24_C2_C2",
+      "type": "dialogue",
+      "text": "「只盯不拦？要是福尔摩斯小姐和那个红发丫头同乘一辆马车回贝克街，我也不动手？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_C3"
+    },
+    {
+      "node_id": "V03_S24_C2_C3",
+      "type": "dialogue",
+      "text": "「不拦。记下她们先去了哪里、中途停了几分钟、谁先下车。越急着收尾，越容易露出真正护着的那页底账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_C2_C4"
+    },
+    {
+      "node_id": "V03_S24_C2_C4",
+      "type": "dialogue",
+      "text": "「成。我让得力的弟兄守在站台对面茶摊，只要德文郡那边的车一进站，立刻把她们的马车编号和落脚点递回来。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N030"
+    },
+    {
+      "node_id": "V03_S24_N030",
+      "type": "action",
+      "text": "朱迪思捻着怀表链的指尖停住，轻轻一声「咔哒」，暗银色表盖严丝合缝地扣拢。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N031"
+    },
+    {
+      "node_id": "V03_S24_N031",
+      "type": "dialogue",
+      "text": "「伦敦这摊交给你手下可靠的人盯着。你明天歇够了，换上那支双膛猎枪再回一趟达特穆尔，把格林彭泥潭那口尾账给我堵死。去吧，天亮前别让我听见第二桩岔子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N032"
+    },
+    {
+      "node_id": "V03_S24_N032",
+      "type": "dialogue",
+      "text": "「知道了，教授。枪和人都在车里候着，不会耽误您明早喝茶。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S24_N033"
+    },
+    {
+      "node_id": "V03_S24_N033",
+      "type": "action",
+      "text": "莫兰将指背那枚银币收回背心暗袋，起身摘下衣架上的深色压檐帽扣稳，拉开密室厚门，身形没入楼梯阴影。走廊里传来一声轻缓的落锁声。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "action",
+      "next_node_id": "V03_S24_N034"
+    },
+    {
+      "node_id": "V03_S24_N034",
+      "type": "thought",
+      "text": "（达特穆尔的泥潭还能再拖住大侦探几天，等莫兰带着猎枪折返荒原、伦敦这头的线也收紧了，南岸一百五十七号的墨迹就该见底了。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_label_field": "speaker_name",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought",
+      "next_node_id": "V03_S24_N035"
+    },
+    {
+      "node_id": "V03_S24_N035",
+      "type": "narration",
+      "text": "朱迪思拧低半边灯芯，把玻璃皿里的红蜡残片推回暗影。书桌上蓝黑墨迹已经干透，窗外雨雾正压向泰晤士河口，梅菲尔密室重归静寂。",
+      "speaker_label": null,
+      "speaker_label_field": null,
+      "speaker_id": null,
+      "box_type": "narration",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S24_C1",
+      "prompt": "莫兰在格林彭锡矿井口擅自留下刻字铜扣，而两批德文郡邮件又蹊跷延误。朱迪思打算先从哪一处敲打他？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C1_OPT_A",
+          "text": "「你故意留扣子，是想逼她露底，还是替自己留个下回再开枪的借口？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_pressure_moran_button": true
+          },
+          "next_node_id": "V03_S24_C1_A1",
+          "source_text": "「你故意留扣子，是想逼她露底，还是替自己留个下回再开枪的借口？」"
+        },
+        {
+          "choice_id": "C1_OPT_B",
+          "text": "「阿什沃思夫人替福尔摩斯挡了半步，又没让人当场抓你。她要的是两头都欠她一次。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_read_meg_leverage": true
+          },
+          "next_node_id": "V03_S24_C1_B1",
+          "source_text": "「阿什沃思夫人替福尔摩斯挡了半步，又没让人当场抓你。她要的是两头都欠她一次。」"
+        },
+        {
+          "choice_id": "C1_OPT_C",
+          "text": "「邮件延误一天半，矿口风声先漏。莫兰，达特穆尔那条线里有人先看过电报。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_suspect_telegraph_leak": true
+          },
+          "next_node_id": "V03_S24_C1_C1",
+          "source_text": "「邮件延误一天半，矿口风声先漏。莫兰，达特穆尔那条线里有人先看过电报。」"
+        }
+      ],
+      "source_options_field": "choices"
+    },
+    {
+      "node_id": "V03_S24_C2",
+      "prompt": "夏洛蒂尚在达特穆尔追查邮路，但荒原与伦敦两头的账目和枪线已开始汇流。朱迪思必须立刻拍板，该如何处置夹在三方之间的梅格·凯恩。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C2_OPT_A",
+          "text": "「提前剪断她回白教堂和南岸的退路。封掉157号账房，让她在夏洛蒂回来前无处可逃。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_cut_meg_retreat": true
+          },
+          "next_node_id": "V03_S24_C2_A1",
+          "source_text": "「提前剪断她回白教堂和南岸的退路。封掉157号账房，让她在夏洛蒂回来前无处可逃。」"
+        },
+        {
+          "choice_id": "C2_OPT_B",
+          "text": "「放长线。把半块红蜡残片抄一份送进白厅外围信箱，借她的手去咬迈克罗夫特。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_bait_meg_vs_whitehall": true
+          },
+          "next_node_id": "V03_S24_C2_B1",
+          "source_text": "「放长线。把半块红蜡残片抄一份送进白厅外围信箱，借她的手去咬迈克罗夫特。」"
+        },
+        {
+          "choice_id": "C2_OPT_C",
+          "text": "「双线并行。南岸暂且按兵不动，只盯死帕丁顿到贝克街的夜车，等她自己走进框里。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_watch_baker_street_arrival": true
+          },
+          "next_node_id": "V03_S24_C2_C1",
+          "source_text": "「双线并行。南岸暂且按兵不动，只盯死帕丁顿到贝克街的夜车，等她自己走进框里。」"
+        }
+      ],
+      "source_options_field": "choices"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S24_N001",
+      "type": "narration",
+      "next_node_id": "V03_S24_N002",
+      "text": "1882年3月1日凌晨零点三十分，伦敦梅菲尔沙龙二楼内侧密室。壁炉里的暗红炭火压着雨夜寒气，厚绒帘幔把街灯隔在外头。绿罩台灯只照亮橡木书桌一角，纸页码得齐整——在这间不许外人踏足的屋里，莫兰向来只称朱迪丝一声「教授」。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S24_N002",
+      "type": "action",
+      "next_node_id": "V03_S24_N003",
+      "text": "塞巴斯蒂安·莫兰推门入室，顺手把深色的压檐帽搁在了门边的衣架上。呢大衣下摆沾着未干的泥点，鞋底带进一阵达特穆尔湿地的寒雾，混合着呛人的印度雪茄味。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N003",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N004",
+      "text": "「门带上。大衣挂远些，别把德文郡那股泥腥味带到我桌边来。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N004",
+      "type": "action",
+      "next_node_id": "V03_S24_N005",
+      "text": "朱迪丝未抬头。她摘下了暗紫黑纱礼帽，发髻仍旧齐整无瑕，指尖捏着定制的蓝黑铁胆墨水笔，正往一份拍卖库残页的边角补记数字，写完便用吸墨纸轻轻地压平。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N005",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N006",
+      "text": "「教授。二十六号一早我从德文郡撤出来，先绕雷丁歇了两宿甩掉眼线，今晚刚进帕丁顿，换了两趟双轮马车拐进后巷。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N006",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N007",
+      "text": "「坐。茶冷了就别碰。你前天发回来的密电只写了三个字，说正事——二十五号夜里在格林彭锡矿井口，为什么空枪撤了？」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N007",
+      "type": "action",
+      "next_node_id": "V03_S24_N008",
+      "text": "莫兰从鼻腔里嗤了一声，挑了张靠门的硬木椅坐下。一枚银币在他右手指背上来回翻转，食指内侧的厚茧蹭过币边。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N008",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N009",
+      "text": "「没空枪，偏了半步。二十五号夜里北坡横风大，雾贴着矿渣堆走。我守在石墙背风处，气枪刚重新校过气压与准星，原本吃死了福尔摩斯小姐肩膀旁那块木牌。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N009",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N010",
+      "text": "「可是扣扳机前两秒，那个穿深灰斗篷的阿什沃思夫人从矿口右侧窜出来，拎着提灯晃了一下。风向乱了，火光一偏，我那发铅弹擦着铁皮箱过去，惊动了山坡下巡逻的看守。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N010",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N011",
+      "text": "「你在达特穆尔蹲过三天，不会因为一盏提灯就手抖。说清点，那个姓阿什沃思的女人，到底怎么摸到你枪线前头的。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N011",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N012",
+      "text": "「她早算准了北坡背风口。提灯没朝我照，朝井口那堆湿煤渣甩了半圈，刚好把雾光折成一片白。福尔摩斯小姐本能往左让，我改瞄她膝盖也来不及了。教授，那位白教堂出身的红毛狐狸，站位比伦敦警长老辣得多。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N012",
+      "type": "thought",
+      "next_node_id": "V03_S24_N013",
+      "text": "（提灯晃雾折光，把枪线引偏。她既没替夏洛蒂喊出狙击手位置，也没让莫兰当场毙命。照莫兰刚才交代的站位算，这姑娘是在刻意留活口。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S24_N013",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N014",
+      "text": "「德文郡那两批邮件呢。二十二号和二十四号发出的急件，应该早在矿口交火前落到你手里。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N014",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N015",
+      "text": "「全晚了。埃克塞特中转站压了整整一天半，邮袋送到驿站时火漆倒是完好，里头日期却对不上号。我怀疑有人提前用蒸汽熏过封口，把路线改写了。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N015",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N016",
+      "text": "「二十六号天亮前我搭早班车先撤回来当面复命，临走前在格林彭锡矿井口石缝里，留了样东西。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N016",
+      "type": "action",
+      "next_node_id": "V03_S24_N017",
+      "text": "朱迪丝放下钢笔，指尖轻轻搭上胸前暗银色怀表链。她抬眼看过去，绿罩灯影落在她眉骨下方，冷得没有一丝温度。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N017",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1",
+      "text": "「一枚刻字铜扣。就是巴格特俱乐部旧马甲上那种，背面划了两道斜杠。那位大侦探眼神利，看见铜扣多半会顺着伦敦西区摸回来。教授，我留记号是想让她别以为荒原里只有野狗。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1",
+      "type": "choice",
+      "prompt": "莫兰在格林彭锡矿井口擅自留下刻字铜扣，而两批德文郡邮件又蹊跷延误。朱迪思打算先从哪一处敲打他？",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C1_OPT_A",
+          "text": "「你故意留扣子，是想逼她露底，还是替自己留个下回再开枪的借口？」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_pressure_moran_button": true
+          },
+          "next_node_id": "V03_S24_C1_A1",
+          "source_text": "「你故意留扣子，是想逼她露底，还是替自己留个下回再开枪的借口？」"
+        },
+        {
+          "choice_id": "C1_OPT_B",
+          "text": "「阿什沃思夫人替福尔摩斯挡了半步，又没让人当场抓你。她要的是两头都欠她一次。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_read_meg_leverage": true
+          },
+          "next_node_id": "V03_S24_C1_B1",
+          "source_text": "「阿什沃思夫人替福尔摩斯挡了半步，又没让人当场抓你。她要的是两头都欠她一次。」"
+        },
+        {
+          "choice_id": "C1_OPT_C",
+          "text": "「邮件延误一天半，矿口风声先漏。莫兰，达特穆尔那条线里有人先看过电报。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c1_suspect_telegraph_leak": true
+          },
+          "next_node_id": "V03_S24_C1_C1",
+          "source_text": "「邮件延误一天半，矿口风声先漏。莫兰，达特穆尔那条线里有人先看过电报。」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S24_C1_A1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_A2",
+      "text": "「都有吧。我在印度打过受伤的虎，让它带点铅味逃进草丛，比急着冲过去挨一爪子稳妥。铜扣一留，福尔摩斯小姐迟早会找上门，省得我们满世界盯她。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_A2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_A3",
+      "text": "「你倒是会替失手找好听的说法。下回留记号之前先问过我，俱乐部那边我不想白白赔进一条暗桩。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_A3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N019",
+      "text": "「明白。巴格特那件旧马甲我回来就烧了，柜台账本也换了新名目，苏格兰场顺着铜扣摸不到我头上。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_B1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_B2",
+      "text": "「那丫头胆子肥得很。她要真想让我死在矿坑里，冲山坡下吼一嗓子，巡逻队早把北墙围死了。可她偏偏只晃了一下提灯。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_B2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_B3",
+      "text": "「既卖好给贝克街，又替你留出撤退的雾隙。两头都攥着一点把柄，往后无论哪一边先翻脸，她手里都有筹码可叫价。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_B3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N019",
+      "text": "「白教堂钻出来的野丫头，倒学得挺像西区经纪人。教授，下回撞见她，还要不要直接打膝盖？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_C1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_C2",
+      "text": "「我也琢磨过这个。埃克塞特驿站那个老邮差收了我两镑小费，平时不敢拖延。能让邮袋无声无息迟到三十六个钟头，只可能是白厅那边发了话。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_C2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C1_C3",
+      "text": "「电报局二十四小时内都会留底。我早提醒过你，德文郡那两条副线别用明语催件。你没听，迈克罗夫特自然会替你改一改邮期。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C1_C3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N019",
+      "text": "「是我大意了。下回往外递消息，直接走泰晤士货船水手口传，绝不再碰帕丁顿电报柜台。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N019",
+      "type": "narration",
+      "next_node_id": "V03_S24_N020",
+      "text": "室内静了片刻，壁炉里的一根干柴轻轻地炸裂。朱迪思拉开书桌左侧的暗屉，取出一只小巧的玻璃皿，推到了绿罩灯光中央。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S24_N020",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N021",
+      "text": "「看一眼吧。前天深夜拍卖库清点时，我在旧封泥堆里挑出这半块红蜡残片。印文边缘缺了半个齿，成色比我们平时用的火漆软得多。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N021",
+      "type": "action",
+      "next_node_id": "V03_S24_N022",
+      "text": "莫兰俯身凑近灯罩，指背的银币停住了。他没伸手碰玻璃皿，只眯眼盯住了那块暗红封蜡，又扫过旁边摊开的那页南岸泊位账册。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N022",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N023",
+      "text": "「这蜡里掺了松香，低温不容易脆。拍卖库进出都要对印，谁有本事把假蜡混进内库？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N023",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N024",
+      "text": "「别急着猜内库。我把南岸泊位三周以来的出入损耗重新核了一遍，缺口刚好卡在十七镑八先令。数字太干净，反而说明有人替我们抹平过尾数。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N024",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N025",
+      "text": "「前些天在帕尔默街的马车上，伊芙琳转呈来一份南岸一百五十七号的口供抄件。头尾被刀片齐刷刷裁去两行，留下的字句刚好咬住外围管事，半点没沾白厅的边。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N025",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N026",
+      "text": "「裁口供的人是迈克罗夫特？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N026",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N027",
+      "text": "「那位先生动剪刀从不留毛边。把这几条线并排摊开就能看清，拍卖库的红蜡残片、南岸泊位的账差、达特穆尔延误的邮袋，还有在矿井口偏转枪线的提灯。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N027",
+      "type": "thought",
+      "next_node_id": "V03_S24_N028",
+      "text": "（我算得出迈克罗夫特想保住内阁体面，也算得出夏洛蒂返抵伦敦后必然会顺着铜扣与口供追查南岸。唯有梅格·凯恩，她在我、第欧根尼与贝克街三方之间来回借力，两边都不肯彻底得罪。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S24_N028",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N029",
+      "text": "「她心里打什么算盘，我懒得猜。光看留下的痕迹就够了，她一边在白厅眼皮底下裁换数字，一边又在矿坑里替自己留下一条能跟我讨价还价的窄缝。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N029",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2",
+      "text": "「福尔摩斯小姐眼下还钉在达特穆尔查邮路，不过等荒原那头收了尾，顶多三五天就得赶回贝克街。教授，那位阿什沃思夫人滑得很，您打算怎么收拾她？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2",
+      "type": "choice",
+      "prompt": "夏洛蒂尚在达特穆尔追查邮路，但荒原与伦敦两头的账目和枪线已开始汇流。朱迪思必须立刻拍板，该如何处置夹在三方之间的梅格·凯恩。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C2_OPT_A",
+          "text": "「提前剪断她回白教堂和南岸的退路。封掉157号账房，让她在夏洛蒂回来前无处可逃。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_cut_meg_retreat": true
+          },
+          "next_node_id": "V03_S24_C2_A1",
+          "source_text": "「提前剪断她回白教堂和南岸的退路。封掉157号账房，让她在夏洛蒂回来前无处可逃。」"
+        },
+        {
+          "choice_id": "C2_OPT_B",
+          "text": "「放长线。把半块红蜡残片抄一份送进白厅外围信箱，借她的手去咬迈克罗夫特。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_bait_meg_vs_whitehall": true
+          },
+          "next_node_id": "V03_S24_C2_B1",
+          "source_text": "「放长线。把半块红蜡残片抄一份送进白厅外围信箱，借她的手去咬迈克罗夫特。」"
+        },
+        {
+          "choice_id": "C2_OPT_C",
+          "text": "「双线并行。南岸暂且按兵不动，只盯死帕丁顿到贝克街的夜车，等她自己走进框里。」",
+          "text_field": "text",
+          "conditions": [],
+          "effects": {
+            "c2_watch_baker_street_arrival": true
+          },
+          "next_node_id": "V03_S24_C2_C1",
+          "source_text": "「双线并行。南岸暂且按兵不动，只盯死帕丁顿到贝克街的夜车，等她自己走进框里。」"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S24_C2_A1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_A2",
+      "text": "「天亮之前，让人把南岸一百五十七号的后门封死。账房里的旧单据全搬到梅菲尔地窖，一张碎纸都别留给她。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_A2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_A3",
+      "text": "「动作快的话，三点前能清完。要是撞见她雇的那些码头跑腿，用不用顺手按住？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_A3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_A4",
+      "text": "「别闹出响动，别惊动巡警。让她明早去敲门时，只摸到一把冰冷铜锁和一张白条。断了她的退路，她自然会自己露头来求我开价。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_A4",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N030",
+      "text": "「行。我就喜欢干干净净收口的活计。白教堂那头的小药铺，我顺便叫两个人守在街角盯着？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_B1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_B2",
+      "text": "「封门太早，反而替迈克罗夫特省了力气。她既然爱在三家之间找平衡，我就再给她添一块砝码。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_B2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_B3",
+      "text": "「把南岸十七镑八先令的账差，连同这半块红蜡残片的拓样，抄一份投进帕尔默街外围的报信箱。署名留成拍卖库失窃清册。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_B3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_B4",
+      "text": "「教授，您这是想让第欧根尼自己先怀疑她手脚不干净？迈克罗夫特一旦收紧套索，她只好往咱们这边躲。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_B4",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N030",
+      "text": "「算对了大半。让她去咬白厅一口，省得我亲自脏手。那十七镑八先令，权当提前付她的过路费。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_C1",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_C2",
+      "text": "「南岸一百五十七号先别动。动得越响，越容易让白厅借题发挥。今夜派你手下人守住帕丁顿站出口，盯死德文郡回来的每一班夜车。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_C2",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_C3",
+      "text": "「只盯不拦？要是福尔摩斯小姐和那个红发丫头同乘一辆马车回贝克街，我也不动手？」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_C3",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_C2_C4",
+      "text": "「不拦。记下她们先去了哪里、中途停了几分钟、谁先下车。越急着收尾，越容易露出真正护着的那页底账。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_C2_C4",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N030",
+      "text": "「成。我让得力的弟兄守在站台对面茶摊，只要德文郡那边的车一进站，立刻把她们的马车编号和落脚点递回来。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N030",
+      "type": "action",
+      "next_node_id": "V03_S24_N031",
+      "text": "朱迪思捻着怀表链的指尖停住，轻轻一声「咔哒」，暗银色表盖严丝合缝地扣拢。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N031",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N032",
+      "text": "「伦敦这摊交给你手下可靠的人盯着。你明天歇够了，换上那支双膛猎枪再回一趟达特穆尔，把格林彭泥潭那口尾账给我堵死。去吧，天亮前别让我听见第二桩岔子。」",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N032",
+      "type": "dialogue",
+      "next_node_id": "V03_S24_N033",
+      "text": "「知道了，教授。枪和人都在车里候着，不会耽误您明早喝茶。」",
+      "speaker_label": "塞巴斯蒂安·莫兰",
+      "speaker_id": "char_moran",
+      "speaker_name": "塞巴斯蒂安·莫兰",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S24_N033",
+      "type": "action",
+      "next_node_id": "V03_S24_N034",
+      "text": "莫兰将指背那枚银币收回背心暗袋，起身摘下衣架上的深色压檐帽扣稳，拉开密室厚门，身形没入楼梯阴影。走廊里传来一声轻缓的落锁声。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S24_N034",
+      "type": "thought",
+      "next_node_id": "V03_S24_N035",
+      "text": "（达特穆尔的泥潭还能再拖住大侦探几天，等莫兰带着猎枪折返荒原、伦敦这头的线也收紧了，南岸一百五十七号的墨迹就该见底了。）",
+      "speaker_label": "朱迪丝·莫里亚蒂",
+      "speaker_id": "char_moriarty",
+      "speaker_name": "朱迪丝·莫里亚蒂",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S24_N035",
+      "type": "narration",
+      "end_type": "scene_end",
+      "text": "朱迪思拧低半边灯芯，把玻璃皿里的红蜡残片推回暗影。书桌上蓝黑墨迹已经干透，窗外雨雾正压向泰晤士河口，梅菲尔密室重归静寂。",
+      "speaker_label": null,
+      "speaker_id": null,
+      "box_type": "narration"
+    }
+  ]
+}

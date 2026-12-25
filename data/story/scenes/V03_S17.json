@@ -1,0 +1,1424 @@
+{
+  "scene_id": "V03_S17",
+  "title": "石炭酸、断锚与湿透的电报：南岸驳船码头的绝密交接",
+  "volume_id": "V03",
+  "status": "RELEASED",
+  "schema_version": "4.4",
+  "project_code": "FOG_SCARLET_V22",
+  "pov": "first_person_meg",
+  "entry_node_id": "V03_S17_N001",
+  "next_scene_id": null,
+  "ending_anchor": "雷斯垂德提灯收队，艾琳依玩家选择经驳船暗舱、南侧排污铁栅或并肩正门离开157号泊位；梅格保留关键筹码退入南岸雾气，待德文郡夏洛蒂归来后再作清算。",
+  "location_id": "LOC_southbank_barge_wharf",
+  "meta": {
+    "time": "1882年2月22日（星期三）19:45–20:40",
+    "location": "泰晤士南岸驳船码头 157 号泊位（室外）",
+    "location_id": "LOC_southbank_barge_wharf",
+    "bg_asset_id": "BG_SOUTHBANK_WHARF_FOG_V1",
+    "cast": [
+      "char_mc",
+      "char_irene",
+      "char_lestrade"
+    ],
+    "bgm_id": null,
+    "hat_state_log": null,
+    "location_source": "meta"
+  },
+  "tooltips": [
+    {
+      "tooltip_id": "TT_V03_S17_01",
+      "term": "石炭酸",
+      "category": "道具与物证",
+      "unlock_node_id": "V03_S17_N004",
+      "short_def": "维多利亚晚期常用的廉价消毒剂，气味刺鼻辛辣，高浓度液体可腐蚀木板与皮肤，常用于遮盖药剂或血腥气。",
+      "protagonist_note": "这味道我闻着就犯恶心，可关键时刻泼两滴在箱子上，连苏格兰场的猎犬都得退三步。"
+    },
+    {
+      "tooltip_id": "TT_V03_S17_02",
+      "term": "157号铅封火漆",
+      "category": "核心线索",
+      "unlock_node_id": "V03_S17_N022",
+      "short_def": "印有泊位编号157的破损火漆与铅封组合，用于核验南岸驳船码头特定暗账与走私货匣的来源。",
+      "protagonist_note": "半枚火漆比一整本供词还值钱，只要雷斯垂德眼里只盯着这个数字，他就顾不上往阴影里照。"
+    },
+    {
+      "tooltip_id": "TT_V03_S17_03",
+      "term": "萨里郡邮戳底条",
+      "category": "人物关系",
+      "unlock_node_id": "V03_S17_N023",
+      "short_def": "艾琳·艾德勒极力护住的通信残件，盖有萨里郡邮局印章，牵涉其乡下退路与未公开的私密往来。",
+      "protagonist_note": "歌剧院名伶平时笑得再松弛，一提到这个邮戳眼底就发冷。捏住它，比攥着一百张戏票都管用。"
+    }
+  ],
+  "lines": [
+    {
+      "node_id": "V03_S17_N001",
+      "type": "action",
+      "text": "两声尖哨顺着河风劈开雾气，从北侧铁闸一路滚到一百五十七号泊位。我抬手把深灰旧羊毛圆帽的帽檐又往下压低些，顺势拽紧黑羊皮长手套的腕口，把暗赤铜长发和右腕旧疤严严实实捂进湿冷的布料里。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N002"
+    },
+    {
+      "node_id": "V03_S17_N002",
+      "type": "dialogue",
+      "text": "「都把步子放稳！灯罩掀开，顺着木桩缝隙挨个照。正门那帮蠢货被一封破举报信哄去东边仓库了，今晚一百五十七号泊位的货要是漏出去一只箱子，明早你们全都滚回河岸巡街！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N003"
+    },
+    {
+      "node_id": "V03_S17_N003",
+      "type": "thought",
+      "text": "假举报信是我塞进值班室的，足够六个巡警在东仓库吹半夜冷风。算漏的只有雷斯垂德自己提灯摸到了断锚柱旁。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "next_node_id": "V03_S17_N004"
+    },
+    {
+      "node_id": "V03_S17_N004",
+      "type": "action",
+      "text": "黄光贴着湿青石板停在我靴尖前。石炭酸混着河泥味直往鼻腔里钻，我把油布包贴紧肋骨。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N005"
+    },
+    {
+      "node_id": "V03_S17_N005",
+      "type": "dialogue",
+      "text": "「站住！那边的丫头，别往木垛后面缩。大冷天雾这么重，你拎着个破药箱在码头泊位鬼鬼祟祟转悠什么？脸抬起来，让灯照着。」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N006"
+    },
+    {
+      "node_id": "V03_S17_N006",
+      "type": "dialogue",
+      "text": "「警长大人轻点声呀，吓着我手一抖，这瓶石炭酸洒在您靴子上可不好洗。我就是替药铺跑腿送货的，哪晓得今晚官爷们把南岸围成这样。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N007"
+    },
+    {
+      "node_id": "V03_S17_N007",
+      "type": "dialogue",
+      "text": "「少给我打岔，这儿不是白教堂的药铺门口。把油布掀开，我看看你怀里夹的是什么货。前天刚有人在拍卖厅那边放风说今晚走私账册要过驳船，怎么偏偏撞上你？」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N008"
+    },
+    {
+      "node_id": "V03_S17_N008",
+      "type": "thought",
+      "text": "夏洛蒂和琼去德文郡了，他急着趁这空档独吞一桩大案，好压过格雷格森。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "next_node_id": "V03_S17_N009"
+    },
+    {
+      "node_id": "V03_S17_N009",
+      "type": "dialogue",
+      "text": "「官爷瞧好了，里头就两瓶消毒水，外加一张湿了边的港务签收单。您要是连药水味都要查案，那我明早可得跟老板娘说，这趟差事得加两先令的惊吓费。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N010"
+    },
+    {
+      "node_id": "V03_S17_N010",
+      "type": "dialogue",
+      "text": "「嘴倒是利索。少跟我扯先令，这单子上的墨迹都化开了，拿近点。还有，你的帽子压这么低干什么，连眼睛都遮一半，怕我认出你前科？」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N011"
+    },
+    {
+      "node_id": "V03_S17_N011",
+      "type": "dialogue",
+      "text": "「哪能呀，雾水冻耳朵嘛。我这顶旧羊毛帽丑是丑了点，挡风还管用。您要是嫌妨碍查案，我往灯边凑近两步，您仔细瞅瞅这纸上的邮戳和火漆，可别看花了眼。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N012"
+    },
+    {
+      "node_id": "V03_S17_N012",
+      "type": "narration",
+      "text": "头顶旧货栈夹层响起一声轻响，干灰落进水洼。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "narration",
+      "next_node_id": "V03_S17_N013"
+    },
+    {
+      "node_id": "V03_S17_N013",
+      "type": "dialogue",
+      "text": "「谁在上面？别动，灯照过去！刚才夹层那边有动静，是不是还有同伙藏在断锚铁柱后面？」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N014"
+    },
+    {
+      "node_id": "V03_S17_N014",
+      "type": "dialogue",
+      "text": "「警长大人别急着往高处照呀，刚才那是耗子啃绳子呢，南岸货栈的河耗子比您靴筒还肥。您再晃灯，脚底下这截湿木板可要打滑了。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N015"
+    },
+    {
+      "node_id": "V03_S17_N015",
+      "type": "action",
+      "text": "我横跨一步挡住灯束。一点深色裙角贴着锈铁链滑进柱影，靴跟没出声。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N016"
+    },
+    {
+      "node_id": "V03_S17_N016",
+      "type": "dialogue",
+      "text": "「（极低气声）别挡太死，他起疑了。往左挪半步，把那张电报抄件抖给他看，再晚十秒钟我就得从铁柱底下硬钻过去了。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N017"
+    },
+    {
+      "node_id": "V03_S17_N017",
+      "type": "dialogue",
+      "text": "「丫头，你嘀咕什么呢？我问你，刚才你说有单子给我看，怎么揣在怀里半天不掏出来？是不是箱子里真压着见不得人的东西？」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N018"
+    },
+    {
+      "node_id": "V03_S17_N018",
+      "type": "dialogue",
+      "text": "「我这不刚摸出来嘛，您也太心急了。瞧，这是下午刚从车站电报窗口转过来的德文郡过境电报抄件，赶上雾雨，底下半行字都泡糊了。我本来打算送到断锚旁边的货房交差的，哪知顺路撞上您带队。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N019"
+    },
+    {
+      "node_id": "V03_S17_N019",
+      "type": "dialogue",
+      "text": "「德文郡的过境电报？拿来我瞧瞧！福尔摩斯小姐这礼拜正好带着华生医生往那边跑，难不成她盯的线跟南岸一百五十七号泊位撞在一起了？」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N020"
+    },
+    {
+      "node_id": "V03_S17_N020",
+      "type": "thought",
+      "text": "他咬钩了。沾着德文郡邮戳的湿电报足够拽住他的眼珠子。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "next_node_id": "V03_S17_N021"
+    },
+    {
+      "node_id": "V03_S17_N021",
+      "type": "dialogue",
+      "text": "「纸角沾着石炭酸水呢，警长您拿远点看，别熏着嗓子。上头那串港务编号写的是南岸一百五十七，背面还有半个破损火漆印，您瞧着眼不眼熟？」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N022"
+    },
+    {
+      "node_id": "V03_S17_N022",
+      "type": "dialogue",
+      "text": "「一百五十七号暗印，这跟拍卖厅流出来的那批货对得上！好哇，总算让我逮着个真尾巴了。格雷格森天天在局长耳朵边吹牛，这回看他还能说什么。丫头，别光递纸条，把货栈后面那几只箱子也指给我看！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N023"
+    },
+    {
+      "node_id": "V03_S17_N023",
+      "type": "dialogue",
+      "text": "「（暗影里压低声音）你敢把我的账册交给苏格兰场，我那张萨里郡邮戳的回信底条要是顺带漏出去，咱们俩谁也别想在伦敦体面走人。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N024"
+    },
+    {
+      "node_id": "V03_S17_N024",
+      "type": "dialogue",
+      "text": "「哎哟，警长您听错了没？我刚才是咳了一声，石炭酸呛人呀。您要的箱子就在脚边堆着呢，一共三只，只是我一个跑腿的也分不清哪只算真货、哪只算空壳。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N025"
+    },
+    {
+      "node_id": "V03_S17_N025",
+      "type": "dialogue",
+      "text": "「少装糊涂，哪只箱子沉你心里没数？快点挑出来指给我，北闸那边我只给了十五分钟，吹过第三声哨，后头巡警全得围上来！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N026"
+    },
+    {
+      "node_id": "V03_S17_N026",
+      "type": "narration",
+      "text": "我低头扫过脚边三只木箱。左边是泡透石炭酸的空药箱，中间那只压着带毒药水渍的残账册，右边木匣的封条上偏偏粘着半枚一百五十七号铅封火漆。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "narration",
+      "next_node_id": "V03_S17_C1"
+    },
+    {
+      "node_id": "V03_S17_N028_A",
+      "type": "dialogue",
+      "text": "「就是左边这只药箱啦，沉得我一路胳膊发酸。盖子底下压着港务的假货单，味儿冲得很，官爷您搬的时候小心点，别蹭了一手酸水。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N029_A"
+    },
+    {
+      "node_id": "V03_S17_N029_A",
+      "type": "dialogue",
+      "text": "「哼，算你识相。这味儿冲得确实邪门，连底板都蚀穿了，八成是走私违禁药液的空壳。来两个人，把这只箱子封条贴死，直接抬回苏格兰场物证室！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N030_A"
+    },
+    {
+      "node_id": "V03_S17_N030_A",
+      "type": "thought",
+      "text": "先拿一只空药箱把他的胃口填上。他今晚能抢在天亮前交份走私违禁药的卷宗上去，自然懒得再往货栈夹层和驳船暗舱里翻底。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "next_node_id": "V03_S17_N031"
+    },
+    {
+      "node_id": "V03_S17_N028_B",
+      "type": "dialogue",
+      "text": "「中间那几张湿页子归您，警长。上头印着一百五十七号暗记，沾了点发青的药渍，您拿油纸包严实点。只要您把北闸口那两个哨兵撤开一刻钟，这份底单明早就归苏格兰场独一份。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N029_B"
+    },
+    {
+      "node_id": "V03_S17_N029_B",
+      "type": "dialogue",
+      "text": "「你还跟我谈条件？行，真账册页子给我收好，别让格雷格森抢了头功。我这就去北闸把人调往西侧桥头，不过丑话说前头，要是明早查出这页子是假的，我翻遍东区也得把你拎进局子！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N030_B"
+    },
+    {
+      "node_id": "V03_S17_N030_B",
+      "type": "thought",
+      "text": "给他真页子，他才会拼命帮我捂盖子、急着把闲人支开。至于那几张染了毒渍的账纸送进档案室会炸出哪位体面老爷的冷汗，那就是明早苏格兰场自己的头疼事了。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "next_node_id": "V03_S17_N031"
+    },
+    {
+      "node_id": "V03_S17_N028_C",
+      "type": "action",
+      "text": "我装作靴底在青苔上踩滑，身子往前一倾，脚尖顺势把右边那只粘着破损铅封的木匣踹离栈板边缘。木匣擦着铁链咚的一声砸进退潮浅滩，溅起半人高的冷水花。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N029_C"
+    },
+    {
+      "node_id": "V03_S17_N029_C",
+      "type": "dialogue",
+      "text": "「呀，糟了！石头太滑，带铅封的那只滑河里去了！警长快叫弟兄们拿长钩捞呀，再晚两分钟潮水就把它卷进主航道了！」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N030_C"
+    },
+    {
+      "node_id": "V03_S17_N030_C",
+      "type": "dialogue",
+      "text": "「蠢货！毛手毛脚连个木匣都看不住！快，拎灯去栈板底下捞，一百五十七号铅封绝不能冲丢了，捞上来我亲自验！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N031"
+    },
+    {
+      "node_id": "V03_S17_N031",
+      "type": "action",
+      "text": "雷斯垂德低声咒骂着提着牛眼灯往栈板北头走去，靴跟踏过木板的声音很快被河风和哨声吞掉。雾气重新合拢在断锚铁柱四周，只剩远处一团摇晃的暗黄光晕。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N032"
+    },
+    {
+      "node_id": "V03_S17_N032",
+      "type": "dialogue",
+      "text": "「行了，他走远了，你可以把那副快哭出来的小可怜脸收起来了。刚才拿德文郡电报往他脸上糊的时候，你倒是连眼皮都没眨一下。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N033"
+    },
+    {
+      "node_id": "V03_S17_N033",
+      "type": "dialogue",
+      "text": "「哎呀，姐姐这不是平平安安站在铁柱子旁边嘛。我还以为你刚才在夹层上头脚滑，要把我这顶丑帽子连人带货一起卖给苏格兰场呢。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N034"
+    },
+    {
+      "node_id": "V03_S17_N034",
+      "type": "dialogue",
+      "text": "「少贫嘴，梅格。刚才我听见你跟那警长提了一句邮戳，你手里揣着的到底是什么？如果是萨里郡那边的回信底条，现在就拿出来放在我眼前，别逼我动手翻你衣袋。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N035"
+    },
+    {
+      "node_id": "V03_S17_N035",
+      "type": "dialogue",
+      "text": "「别急着收笑呀，姐姐。你那信封上的萨里郡邮戳我确实见过一眼，可今晚我替你把正门六个警哨哄去了东仓库，连雷斯垂德都拿湿电报打发开了，你总不能空着两只手跟我算旧账吧。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N036"
+    },
+    {
+      "node_id": "V03_S17_N036",
+      "type": "dialogue",
+      "text": "「账我认，欠你的那份抽成少不了你一便士。只是雷斯垂德马上要回转了，南岸三个出口里头，你到底打算给我留哪一条活路？话先说死，别再跟我兜圈子。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N037"
+    },
+    {
+      "node_id": "V03_S17_N037",
+      "type": "narration",
+      "text": "远处北闸方向又响起一声急促短哨，驳船铁链随着退潮哗啦撞击栈柱。我按了按帽檐，把手里那份湿透的电报抄件折成窄条，心里飞快盘算着剩下的退路。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "narration",
+      "next_node_id": "V03_S17_C2"
+    },
+    {
+      "node_id": "V03_S17_N039_A",
+      "type": "dialogue",
+      "text": "「栈板右下方停着条煤炭驳船，再过五分钟就解缆放潮。你钻进煤仓夹层，准保稳稳当当顺河飘去西边码头。作为交换，萨里郡那半截邮戳底条得留在我兜里歇两天。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N040_A"
+    },
+    {
+      "node_id": "V03_S17_N040_A",
+      "type": "dialogue",
+      "text": "「你还真一点亏都不肯吃，梅格。行，底条给你搁着，反正上头既没姓名也没门牌。只是你记好了，敢顺着邮戳往乡下派一个生面孔，下次见面我绝不留手。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N041_A"
+    },
+    {
+      "node_id": "V03_S17_N041_A",
+      "type": "action",
+      "text": "她抬手将一片折得方方正正的硬纸角拍在我黑手套掌心，转身便利落地翻过木栏，没入煤炭驳船低矮的黑影里。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N042"
+    },
+    {
+      "node_id": "V03_S17_N039_B",
+      "type": "dialogue",
+      "text": "「别上船，水面风大，牛眼灯一扫准露馅。旧货栈南墙根底下有道排污铁栅，锁扣我早撬松了，顺着窄沟走两百步就能钻回歌剧院货运道。这张湿电报抄件你揣好，真碰上巡警就亮出来搪塞。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N040_B"
+    },
+    {
+      "node_id": "V03_S17_N040_B",
+      "type": "dialogue",
+      "text": "「你倒是肯舍得把手里的护身符往外送。行，这份人情我领下了，电报抄件用完原样退回锚铃酒馆灶台下面。你一个人应付那个爱吹哨子的警长，自己多留个心眼。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N041_B"
+    },
+    {
+      "node_id": "V03_S17_N041_B",
+      "type": "action",
+      "text": "艾琳接过还滴着水的电报抄件贴身藏进斗篷里，朝我极浅地点了点头，随即俯身拨开松动的铁栅，身影很快被旧货栈南侧的雾气抹平。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N042"
+    },
+    {
+      "node_id": "V03_S17_N039_C",
+      "type": "dialogue",
+      "text": "「暗舱和排污沟我都嫌闷得慌。把你那张渡船副票撕一半出来，再披上我的旧羊毛斗篷，低头跟我装一对送药的穷姐妹，咱们直接从正门灯底下走出去。这样谁也不用疑心谁先跑路。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N040_C"
+    },
+    {
+      "node_id": "V03_S17_N040_C",
+      "type": "dialogue",
+      "text": "「真够狠的，连退路都要劈成两半绑在一根绳上。行呀，反正今晚雾大，我陪你赌这一把。要是正门警哨伸手掀你帽子，可别怪我先把你推出去挡枪。」",
+      "speaker_label": "艾琳",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "艾琳",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N041_C"
+    },
+    {
+      "node_id": "V03_S17_N041_C",
+      "type": "action",
+      "text": "她把船票沿虚线干脆利落地撕开，将带日期的半截塞进我戴着黑羊皮手套的手里，顺势接过我递过去的旧斗篷往肩上一裹。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N042"
+    },
+    {
+      "node_id": "V03_S17_N042",
+      "type": "dialogue",
+      "text": "「（远处呼喊）北闸的都给我听着，收队清点证物！那个白教堂送药的丫头呢，人怎么还没走，别站在雾里磨蹭了！」",
+      "speaker_label": "雷斯垂德",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N043"
+    },
+    {
+      "node_id": "V03_S17_N043",
+      "type": "dialogue",
+      "text": "「哎，来了来了，警长您催什么呀。我这就把空瓶子收拾好滚蛋，免得耽误您明早进局长办公室报大功。」",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "dialogue",
+      "next_node_id": "V03_S17_N044"
+    },
+    {
+      "node_id": "V03_S17_N044",
+      "type": "action",
+      "text": "我夹起油布包，指尖按了按帽檐，电报抄件边角已经卷起，石炭酸味还在雾里打转。",
+      "speaker_label": "旁白",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "旁白",
+      "box_type": "action",
+      "next_node_id": "V03_S17_N045"
+    },
+    {
+      "node_id": "V03_S17_N045",
+      "type": "thought",
+      "text": "苏格兰场拿走了账面，艾琳拿走了活路。至于德文郡那位，等她拆开抄件自然会回来找我。",
+      "speaker_label": "梅格",
+      "speaker_label_field": "speaker",
+      "source_type": null,
+      "speaker": "梅格",
+      "box_type": "thought",
+      "end_type": "scene_end"
+    }
+  ],
+  "choices": [
+    {
+      "node_id": "V03_S17_C1",
+      "prompt": "雷斯垂德的牛眼灯压在箱盖上，艾琳藏在断锚铁柱的阴影后屏住呼吸。第三声警哨马上要响，我得立刻决定把哪一只箱子留给苏格兰场。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C1_OPT_A",
+          "text": "把泡透石炭酸的空药箱和假港务单递给雷斯垂德，让他先交差。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_decoy_crate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_A",
+          "label": "把泡透石炭酸的空药箱和假港务单递给雷斯垂德，让他先交差。"
+        },
+        {
+          "choice_id": "C1_OPT_B",
+          "text": "把沾着毒渍的真账册残页留给雷斯垂德，换他撤掉北闸岗哨。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_real_ledger_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_B",
+          "label": "把沾着毒渍的真账册残页留给雷斯垂德，换他撤掉北闸岗哨。"
+        },
+        {
+          "choice_id": "C1_OPT_C",
+          "text": "把粘着一百五十七号破损铅封的木匣踢进浅滩，制造落水假象。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_seal_wax_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_C",
+          "label": "把粘着一百五十七号破损铅封的木匣踢进浅滩，制造落水假象。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S17_C2",
+      "prompt": "雷斯垂德的灯光随时会折返。我必须在十秒内决定，把哪一条退路留给艾琳，又该拿什么筹码捏在自己手里。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C2_OPT_A",
+          "text": "把退潮前的煤炭驳船暗舱留给她，顺手截下萨里郡邮戳底条作抵押。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_barge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_A",
+          "label": "把退潮前的煤炭驳船暗舱留给她，顺手截下萨里郡邮戳底条作抵押。"
+        },
+        {
+          "choice_id": "C2_OPT_B",
+          "text": "指她从南侧排污铁栅摸去歌剧院货运道，把湿电报抄件塞给她护身。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_drainage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_B",
+          "label": "指她从南侧排污铁栅摸去歌剧院货运道，把湿电报抄件塞给她护身。"
+        },
+        {
+          "choice_id": "C2_OPT_C",
+          "text": "逼她把船票撕成两半、披上我的旧斗篷从正门并肩走，两人绑死。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_shared",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_C",
+          "label": "逼她把船票撕成两半、披上我的旧斗篷从正门并肩走，两人绑死。"
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "V03_S17_N001",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N002",
+      "text": "两声尖哨顺着河风劈开雾气，从北侧铁闸一路滚到一百五十七号泊位。我抬手把深灰旧羊毛圆帽的帽檐又往下压低些，顺势拽紧黑羊皮长手套的腕口，把暗赤铜长发和右腕旧疤严严实实捂进湿冷的布料里。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N002",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N003",
+      "text": "「都把步子放稳！灯罩掀开，顺着木桩缝隙挨个照。正门那帮蠢货被一封破举报信哄去东边仓库了，今晚一百五十七号泊位的货要是漏出去一只箱子，明早你们全都滚回河岸巡街！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N003",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S17_N004",
+      "text": "假举报信是我塞进值班室的，足够六个巡警在东仓库吹半夜冷风。算漏的只有雷斯垂德自己提灯摸到了断锚柱旁。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S17_N004",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N005",
+      "text": "黄光贴着湿青石板停在我靴尖前。石炭酸混着河泥味直往鼻腔里钻，我把油布包贴紧肋骨。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N005",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N006",
+      "text": "「站住！那边的丫头，别往木垛后面缩。大冷天雾这么重，你拎着个破药箱在码头泊位鬼鬼祟祟转悠什么？脸抬起来，让灯照着。」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N006",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N007",
+      "text": "「警长大人轻点声呀，吓着我手一抖，这瓶石炭酸洒在您靴子上可不好洗。我就是替药铺跑腿送货的，哪晓得今晚官爷们把南岸围成这样。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N007",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N008",
+      "text": "「少给我打岔，这儿不是白教堂的药铺门口。把油布掀开，我看看你怀里夹的是什么货。前天刚有人在拍卖厅那边放风说今晚走私账册要过驳船，怎么偏偏撞上你？」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N008",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S17_N009",
+      "text": "夏洛蒂和琼去德文郡了，他急着趁这空档独吞一桩大案，好压过格雷格森。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S17_N009",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N010",
+      "text": "「官爷瞧好了，里头就两瓶消毒水，外加一张湿了边的港务签收单。您要是连药水味都要查案，那我明早可得跟老板娘说，这趟差事得加两先令的惊吓费。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N010",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N011",
+      "text": "「嘴倒是利索。少跟我扯先令，这单子上的墨迹都化开了，拿近点。还有，你的帽子压这么低干什么，连眼睛都遮一半，怕我认出你前科？」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N011",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N012",
+      "text": "「哪能呀，雾水冻耳朵嘛。我这顶旧羊毛帽丑是丑了点，挡风还管用。您要是嫌妨碍查案，我往灯边凑近两步，您仔细瞅瞅这纸上的邮戳和火漆，可别看花了眼。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N012",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S17_N013",
+      "text": "头顶旧货栈夹层响起一声轻响，干灰落进水洼。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S17_N013",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N014",
+      "text": "「谁在上面？别动，灯照过去！刚才夹层那边有动静，是不是还有同伙藏在断锚铁柱后面？」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N014",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N015",
+      "text": "「警长大人别急着往高处照呀，刚才那是耗子啃绳子呢，南岸货栈的河耗子比您靴筒还肥。您再晃灯，脚底下这截湿木板可要打滑了。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N015",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N016",
+      "text": "我横跨一步挡住灯束。一点深色裙角贴着锈铁链滑进柱影，靴跟没出声。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N016",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N017",
+      "text": "「（极低气声）别挡太死，他起疑了。往左挪半步，把那张电报抄件抖给他看，再晚十秒钟我就得从铁柱底下硬钻过去了。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N017",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N018",
+      "text": "「丫头，你嘀咕什么呢？我问你，刚才你说有单子给我看，怎么揣在怀里半天不掏出来？是不是箱子里真压着见不得人的东西？」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N018",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N019",
+      "text": "「我这不刚摸出来嘛，您也太心急了。瞧，这是下午刚从车站电报窗口转过来的德文郡过境电报抄件，赶上雾雨，底下半行字都泡糊了。我本来打算送到断锚旁边的货房交差的，哪知顺路撞上您带队。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N019",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N020",
+      "text": "「德文郡的过境电报？拿来我瞧瞧！福尔摩斯小姐这礼拜正好带着华生医生往那边跑，难不成她盯的线跟南岸一百五十七号泊位撞在一起了？」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N020",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S17_N021",
+      "text": "他咬钩了。沾着德文郡邮戳的湿电报足够拽住他的眼珠子。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S17_N021",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N022",
+      "text": "「纸角沾着石炭酸水呢，警长您拿远点看，别熏着嗓子。上头那串港务编号写的是南岸一百五十七，背面还有半个破损火漆印，您瞧着眼不眼熟？」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N022",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N023",
+      "text": "「一百五十七号暗印，这跟拍卖厅流出来的那批货对得上！好哇，总算让我逮着个真尾巴了。格雷格森天天在局长耳朵边吹牛，这回看他还能说什么。丫头，别光递纸条，把货栈后面那几只箱子也指给我看！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N023",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N024",
+      "text": "「（暗影里压低声音）你敢把我的账册交给苏格兰场，我那张萨里郡邮戳的回信底条要是顺带漏出去，咱们俩谁也别想在伦敦体面走人。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N024",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N025",
+      "text": "「哎哟，警长您听错了没？我刚才是咳了一声，石炭酸呛人呀。您要的箱子就在脚边堆着呢，一共三只，只是我一个跑腿的也分不清哪只算真货、哪只算空壳。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N025",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N026",
+      "text": "「少装糊涂，哪只箱子沉你心里没数？快点挑出来指给我，北闸那边我只给了十五分钟，吹过第三声哨，后头巡警全得围上来！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N026",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S17_C1",
+      "text": "我低头扫过脚边三只木箱。左边是泡透石炭酸的空药箱，中间那只压着带毒药水渍的残账册，右边木匣的封条上偏偏粘着半枚一百五十七号铅封火漆。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S17_C1",
+      "type": "choice",
+      "prompt": "雷斯垂德的牛眼灯压在箱盖上，艾琳藏在断锚铁柱的阴影后屏住呼吸。第三声警哨马上要响，我得立刻决定把哪一只箱子留给苏格兰场。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C1_OPT_A",
+          "text": "把泡透石炭酸的空药箱和假港务单递给雷斯垂德，让他先交差。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_decoy_crate",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_A",
+          "label": "把泡透石炭酸的空药箱和假港务单递给雷斯垂德，让他先交差。"
+        },
+        {
+          "choice_id": "C1_OPT_B",
+          "text": "把沾着毒渍的真账册残页留给雷斯垂德，换他撤掉北闸岗哨。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_real_ledger_copy",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_B",
+          "label": "把沾着毒渍的真账册残页留给雷斯垂德，换他撤掉北闸岗哨。"
+        },
+        {
+          "choice_id": "C1_OPT_C",
+          "text": "把粘着一百五十七号破损铅封的木匣踢进浅滩，制造落水假象。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_give_seal_wax_box",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N028_C",
+          "label": "把粘着一百五十七号破损铅封的木匣踢进浅滩，制造落水假象。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S17_N028_A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N029_A",
+      "text": "「就是左边这只药箱啦，沉得我一路胳膊发酸。盖子底下压着港务的假货单，味儿冲得很，官爷您搬的时候小心点，别蹭了一手酸水。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N029_A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N030_A",
+      "text": "「哼，算你识相。这味儿冲得确实邪门，连底板都蚀穿了，八成是走私违禁药液的空壳。来两个人，把这只箱子封条贴死，直接抬回苏格兰场物证室！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N030_A",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S17_N031",
+      "text": "先拿一只空药箱把他的胃口填上。他今晚能抢在天亮前交份走私违禁药的卷宗上去，自然懒得再往货栈夹层和驳船暗舱里翻底。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S17_N028_B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N029_B",
+      "text": "「中间那几张湿页子归您，警长。上头印着一百五十七号暗记，沾了点发青的药渍，您拿油纸包严实点。只要您把北闸口那两个哨兵撤开一刻钟，这份底单明早就归苏格兰场独一份。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N029_B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N030_B",
+      "text": "「你还跟我谈条件？行，真账册页子给我收好，别让格雷格森抢了头功。我这就去北闸把人调往西侧桥头，不过丑话说前头，要是明早查出这页子是假的，我翻遍东区也得把你拎进局子！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N030_B",
+      "type": "thought",
+      "source_type": null,
+      "next_node_id": "V03_S17_N031",
+      "text": "给他真页子，他才会拼命帮我捂盖子、急着把闲人支开。至于那几张染了毒渍的账纸送进档案室会炸出哪位体面老爷的冷汗，那就是明早苏格兰场自己的头疼事了。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    },
+    {
+      "node_id": "V03_S17_N028_C",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N029_C",
+      "text": "我装作靴底在青苔上踩滑，身子往前一倾，脚尖顺势把右边那只粘着破损铅封的木匣踹离栈板边缘。木匣擦着铁链咚的一声砸进退潮浅滩，溅起半人高的冷水花。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N029_C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N030_C",
+      "text": "「呀，糟了！石头太滑，带铅封的那只滑河里去了！警长快叫弟兄们拿长钩捞呀，再晚两分钟潮水就把它卷进主航道了！」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N030_C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N031",
+      "text": "「蠢货！毛手毛脚连个木匣都看不住！快，拎灯去栈板底下捞，一百五十七号铅封绝不能冲丢了，捞上来我亲自验！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N031",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N032",
+      "text": "雷斯垂德低声咒骂着提着牛眼灯往栈板北头走去，靴跟踏过木板的声音很快被河风和哨声吞掉。雾气重新合拢在断锚铁柱四周，只剩远处一团摇晃的暗黄光晕。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N032",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N033",
+      "text": "「行了，他走远了，你可以把那副快哭出来的小可怜脸收起来了。刚才拿德文郡电报往他脸上糊的时候，你倒是连眼皮都没眨一下。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N033",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N034",
+      "text": "「哎呀，姐姐这不是平平安安站在铁柱子旁边嘛。我还以为你刚才在夹层上头脚滑，要把我这顶丑帽子连人带货一起卖给苏格兰场呢。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N034",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N035",
+      "text": "「少贫嘴，梅格。刚才我听见你跟那警长提了一句邮戳，你手里揣着的到底是什么？如果是萨里郡那边的回信底条，现在就拿出来放在我眼前，别逼我动手翻你衣袋。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N035",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N036",
+      "text": "「别急着收笑呀，姐姐。你那信封上的萨里郡邮戳我确实见过一眼，可今晚我替你把正门六个警哨哄去了东仓库，连雷斯垂德都拿湿电报打发开了，你总不能空着两只手跟我算旧账吧。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N036",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N037",
+      "text": "「账我认，欠你的那份抽成少不了你一便士。只是雷斯垂德马上要回转了，南岸三个出口里头，你到底打算给我留哪一条活路？话先说死，别再跟我兜圈子。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N037",
+      "type": "narration",
+      "source_type": null,
+      "next_node_id": "V03_S17_C2",
+      "text": "远处北闸方向又响起一声急促短哨，驳船铁链随着退潮哗啦撞击栈柱。我按了按帽檐，把手里那份湿透的电报抄件折成窄条，心里飞快盘算着剩下的退路。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "narration"
+    },
+    {
+      "node_id": "V03_S17_C2",
+      "type": "choice",
+      "prompt": "雷斯垂德的灯光随时会折返。我必须在十秒内决定，把哪一条退路留给艾琳，又该拿什么筹码捏在自己手里。",
+      "prompt_field": "prompt",
+      "options": [
+        {
+          "choice_id": "C2_OPT_A",
+          "text": "把退潮前的煤炭驳船暗舱留给她，顺手截下萨里郡邮戳底条作抵押。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_barge",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_A",
+          "label": "把退潮前的煤炭驳船暗舱留给她，顺手截下萨里郡邮戳底条作抵押。"
+        },
+        {
+          "choice_id": "C2_OPT_B",
+          "text": "指她从南侧排污铁栅摸去歌剧院货运道，把湿电报抄件塞给她护身。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_drainage",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_B",
+          "label": "指她从南侧排污铁栅摸去歌剧院货运道，把湿电报抄件塞给她护身。"
+        },
+        {
+          "choice_id": "C2_OPT_C",
+          "text": "逼她把船票撕成两半、披上我的旧斗篷从正门并肩走，两人绑死。",
+          "text_field": "label",
+          "conditions": [],
+          "effects": [
+            {
+              "type": "flag",
+              "flag_id": "v03_s17_irene_exit_shared",
+              "value": true
+            }
+          ],
+          "next_node_id": "V03_S17_N039_C",
+          "label": "逼她把船票撕成两半、披上我的旧斗篷从正门并肩走，两人绑死。"
+        }
+      ]
+    },
+    {
+      "node_id": "V03_S17_N039_A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N040_A",
+      "text": "「栈板右下方停着条煤炭驳船，再过五分钟就解缆放潮。你钻进煤仓夹层，准保稳稳当当顺河飘去西边码头。作为交换，萨里郡那半截邮戳底条得留在我兜里歇两天。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N040_A",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N041_A",
+      "text": "「你还真一点亏都不肯吃，梅格。行，底条给你搁着，反正上头既没姓名也没门牌。只是你记好了，敢顺着邮戳往乡下派一个生面孔，下次见面我绝不留手。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N041_A",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N042",
+      "text": "她抬手将一片折得方方正正的硬纸角拍在我黑手套掌心，转身便利落地翻过木栏，没入煤炭驳船低矮的黑影里。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N039_B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N040_B",
+      "text": "「别上船，水面风大，牛眼灯一扫准露馅。旧货栈南墙根底下有道排污铁栅，锁扣我早撬松了，顺着窄沟走两百步就能钻回歌剧院货运道。这张湿电报抄件你揣好，真碰上巡警就亮出来搪塞。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N040_B",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N041_B",
+      "text": "「你倒是肯舍得把手里的护身符往外送。行，这份人情我领下了，电报抄件用完原样退回锚铃酒馆灶台下面。你一个人应付那个爱吹哨子的警长，自己多留个心眼。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N041_B",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N042",
+      "text": "艾琳接过还滴着水的电报抄件贴身藏进斗篷里，朝我极浅地点了点头，随即俯身拨开松动的铁栅，身影很快被旧货栈南侧的雾气抹平。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N039_C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N040_C",
+      "text": "「暗舱和排污沟我都嫌闷得慌。把你那张渡船副票撕一半出来，再披上我的旧羊毛斗篷，低头跟我装一对送药的穷姐妹，咱们直接从正门灯底下走出去。这样谁也不用疑心谁先跑路。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N040_C",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N041_C",
+      "text": "「真够狠的，连退路都要劈成两半绑在一根绳上。行呀，反正今晚雾大，我陪你赌这一把。要是正门警哨伸手掀你帽子，可别怪我先把你推出去挡枪。」",
+      "speaker_label": "艾琳",
+      "speaker": "艾琳",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N041_C",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N042",
+      "text": "她把船票沿虚线干脆利落地撕开，将带日期的半截塞进我戴着黑羊皮手套的手里，顺势接过我递过去的旧斗篷往肩上一裹。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N042",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N043",
+      "text": "「（远处呼喊）北闸的都给我听着，收队清点证物！那个白教堂送药的丫头呢，人怎么还没走，别站在雾里磨蹭了！」",
+      "speaker_label": "雷斯垂德",
+      "speaker": "雷斯垂德",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N043",
+      "type": "dialogue",
+      "source_type": null,
+      "next_node_id": "V03_S17_N044",
+      "text": "「哎，来了来了，警长您催什么呀。我这就把空瓶子收拾好滚蛋，免得耽误您明早进局长办公室报大功。」",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "dialogue"
+    },
+    {
+      "node_id": "V03_S17_N044",
+      "type": "action",
+      "source_type": null,
+      "next_node_id": "V03_S17_N045",
+      "text": "我夹起油布包，指尖按了按帽檐，电报抄件边角已经卷起，石炭酸味还在雾里打转。",
+      "speaker_label": "旁白",
+      "speaker": "旁白",
+      "box_type": "action"
+    },
+    {
+      "node_id": "V03_S17_N045",
+      "type": "thought",
+      "source_type": null,
+      "end_type": "scene_end",
+      "text": "苏格兰场拿走了账面，艾琳拿走了活路。至于德文郡那位，等她拆开抄件自然会回来找我。",
+      "speaker_label": "梅格",
+      "speaker": "梅格",
+      "box_type": "thought"
+    }
+  ]
+}

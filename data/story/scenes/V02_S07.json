@@ -21,7 +21,8 @@
       "char_charlotte"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格·凯恩在别墅门廊外佩戴深灰旧羊毛圆帽压严暗赤铜发髻；经老女仆玛莎引见入客厅后显式摘下深灰旧羊毛圆帽露出暗赤铜发髻，离室前在玄关显式复戴圆帽并压严红发。双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂·福尔摩斯伪装为微跛老教士在巷口与门廊外试探，全程压低旧黑软呢宽檐教士帽遮面。艾琳·艾德勒在室内客厅未戴外出帽（酒红黑羽宽檐帽搁于玄关帽架）。"
+    "hat_state_log": "梅格·凯恩在别墅门廊外佩戴深灰旧羊毛圆帽压严暗赤铜发髻；经老女仆玛莎引见入客厅后显式摘下深灰旧羊毛圆帽露出暗赤铜发髻，离室前在玄关显式复戴圆帽并压严红发。双手全程佩戴黑色羊皮长手套遮掩右腕酸蚀旧疤。夏洛蒂·福尔摩斯伪装为微跛老教士在巷口与门廊外试探，全程压低旧黑软呢宽檐教士帽遮面。艾琳·艾德勒在室内客厅未戴外出帽（酒红黑羽宽檐帽搁于玄关帽架）。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -598,10 +599,12 @@
     {
       "node_id": "V02_S07_C1",
       "prompt": "艾琳指间晃着茶匙，笑着把目光钉在我脸上，摆明了在试探我的来意与眼力。外头那个微跛老教士多半还没走远，我该怎么答？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S07_C1_OPT1",
           "text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -610,11 +613,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_A1"
+          "next_node_id": "V02_S07_C1_A1",
+          "source_text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。"
         },
         {
           "choice_id": "V02_S07_C1_OPT2",
           "text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -623,11 +628,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_B1"
+          "next_node_id": "V02_S07_C1_B1",
+          "source_text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。"
         },
         {
           "choice_id": "V02_S07_C1_OPT3",
           "text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -636,17 +643,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_C1"
+          "next_node_id": "V02_S07_C1_C1",
+          "source_text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。"
         }
       ]
     },
     {
       "node_id": "V02_S07_C2",
       "prompt": "浓烟迅速铺满地毯边缘，门外的呼喊声越发急促。艾琳的注意力刚被壁炉右墙牵走一秒，门廊里的夏洛蒂也正朝这边盯来。我只有这一瞬的机会：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S07_C2_OPT1",
           "text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -655,11 +665,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_A1"
+          "next_node_id": "V02_S07_C2_A1",
+          "source_text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。"
         },
         {
           "choice_id": "V02_S07_C2_OPT2",
           "text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -668,11 +680,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_B1"
+          "next_node_id": "V02_S07_C2_B1",
+          "source_text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。"
         },
         {
           "choice_id": "V02_S07_C2_OPT3",
           "text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -681,7 +695,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_C1"
+          "next_node_id": "V02_S07_C2_C1",
+          "source_text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。"
         }
       ]
     }
@@ -857,10 +872,12 @@
       "node_id": "V02_S07_C1",
       "type": "choice",
       "prompt": "艾琳指间晃着茶匙，笑着把目光钉在我脸上，摆明了在试探我的来意与眼力。外头那个微跛老教士多半还没走远，我该怎么答？",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S07_C1_OPT1",
           "text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -869,11 +886,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_A1"
+          "next_node_id": "V02_S07_C1_A1",
+          "source_text": "压低声音点破门外老教士袖口沾着贝克街干烟丝灰，顺水推舟递个人情。"
         },
         {
           "choice_id": "V02_S07_C1_OPT2",
           "text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -882,11 +901,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_B1"
+          "next_node_id": "V02_S07_C1_B1",
+          "source_text": "装糊涂说雾重只见个好心老人扶马车，把话头绕回蕾丝针脚与工钱账目。"
         },
         {
           "choice_id": "V02_S07_C1_OPT3",
           "text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -895,7 +916,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C1_C1"
+          "next_node_id": "V02_S07_C1_C1",
+          "source_text": "轻笑着反问艾琳为何如此挂心院外生面孔，反手探一探她的戒备底线。"
         }
       ]
     },
@@ -1056,10 +1078,12 @@
       "node_id": "V02_S07_C2",
       "type": "choice",
       "prompt": "浓烟迅速铺满地毯边缘，门外的呼喊声越发急促。艾琳的注意力刚被壁炉右墙牵走一秒，门廊里的夏洛蒂也正朝这边盯来。我只有这一瞬的机会：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S07_C2_OPT1",
           "text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1068,11 +1092,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_A1"
+          "next_node_id": "V02_S07_C2_A1",
+          "source_text": "假装呛咳弯腰捂帕子，暗中死记壁炉右侧暗格护墙板的嵌缝与铜扣位置。"
         },
         {
           "choice_id": "V02_S07_C2_OPT2",
           "text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1081,11 +1107,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_B1"
+          "next_node_id": "V02_S07_C2_B1",
+          "source_text": "抓起茶巾假意冲去门边扇烟，巧妙侧身挡住夏洛蒂往壁炉右墙扫来的视线。"
         },
         {
           "choice_id": "V02_S07_C2_OPT3",
           "text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1094,7 +1122,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S07_C2_C1"
+          "next_node_id": "V02_S07_C2_C1",
+          "source_text": "压低嗓门轻笑点破这烟呛人却无火星，提醒艾琳这是冲她藏物来的烟雾把戏。"
         }
       ]
     },

@@ -21,7 +21,8 @@
       "char_joan"
     ],
     "bgm_id": "BGM_221b_dawn_interrogation",
-    "hat_state_log": "梅格入室后摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发，离室步入晨雾前复戴旧羊毛圆帽压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；夏洛蒂与琼·华生室内均不戴帽。"
+    "hat_state_log": "梅格入室后摘下深灰炭绿旧羊毛圆帽露出暗赤铜色长发，离室步入晨雾前复戴旧羊毛圆帽压严红发；全程右腕戴黑羊皮长手套遮掩酸蚀旧疤；夏洛蒂与琼·华生室内均不戴帽。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -625,10 +626,12 @@
     {
       "node_id": "V02_S25_C1",
       "prompt": "夏洛蒂亮出南岸驳船货棚的混合雪泥样本与「157」号旧氯仿管，直接逼问我靴底泥痕的来路。我该怎么接这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S25_C1_OPT1",
           "text": "咬定是白教堂巷口的劣质煤泥和炉灰，把南岸货棚的脏水轻轻推回东区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -637,11 +640,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_A1"
+          "next_node_id": "V02_S25_C1_A1",
+          "source_text": "咬定是白教堂巷口的劣质煤泥和炉灰，把南岸货棚的脏水轻轻推回东区。"
         },
         {
           "choice_id": "V02_S25_C1_OPT2",
           "text": "干脆认了清晨确实绕道南岸送过一趟急件，省得被她死咬靴印不放。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -650,11 +655,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_B1"
+          "next_node_id": "V02_S25_C1_B1",
+          "source_text": "干脆认了清晨确实绕道南岸送过一趟急件，省得被她死咬靴印不放。"
         },
         {
           "choice_id": "V02_S25_C1_OPT3",
           "text": "笑嘻嘻把话头拐向那支「157」号玻璃管的纸签墨水，反将她一军。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -663,17 +670,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_C1"
+          "next_node_id": "V02_S25_C1_C1",
+          "source_text": "笑嘻嘻把话头拐向那支「157」号玻璃管的纸签墨水，反将她一军。"
         }
       ]
     },
     {
       "node_id": "V02_S25_C2",
       "prompt": "琼紧盯着我的右手手套追问夏洛蒂的剂量与安危，夏洛蒂却捏着滴管等我表态。这第七滴氯仿与药瓶的站位，我该倒向哪一边：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S25_C2_OPT1",
           "text": "站到琼这边劝夏洛蒂收起第七滴氯仿，顺势替自己立个懂分寸的乖巧招牌。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -682,11 +692,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_A1"
+          "next_node_id": "V02_S25_C2_A1",
+          "source_text": "站到琼这边劝夏洛蒂收起第七滴氯仿，顺势替自己立个懂分寸的乖巧招牌。"
         },
         {
           "choice_id": "V02_S25_C2_OPT2",
           "text": "替夏洛蒂打掩护，说这七分溶液剂量勉强稳妥，把琼的担心轻飘飘按下去。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -695,11 +707,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_B1"
+          "next_node_id": "V02_S25_C2_B1",
+          "source_text": "替夏洛蒂打掩护，说这七分溶液剂量勉强稳妥，把琼的担心轻飘飘按下去。"
         },
         {
           "choice_id": "V02_S25_C2_OPT3",
           "text": "借着讨论氯仿配比的空当，漏半句药房账册和「157」流向，换二人给我留条后路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -708,7 +722,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_C1"
+          "next_node_id": "V02_S25_C2_C1",
+          "source_text": "借着讨论氯仿配比的空当，漏半句药房账册和「157」流向，换二人给我留条后路。"
         }
       ]
     }
@@ -859,10 +874,12 @@
       "node_id": "V02_S25_C1",
       "type": "choice",
       "prompt": "夏洛蒂亮出南岸驳船货棚的混合雪泥样本与「157」号旧氯仿管，直接逼问我靴底泥痕的来路。我该怎么接这一招：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S25_C1_OPT1",
           "text": "咬定是白教堂巷口的劣质煤泥和炉灰，把南岸货棚的脏水轻轻推回东区。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -871,11 +888,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_A1"
+          "next_node_id": "V02_S25_C1_A1",
+          "source_text": "咬定是白教堂巷口的劣质煤泥和炉灰，把南岸货棚的脏水轻轻推回东区。"
         },
         {
           "choice_id": "V02_S25_C1_OPT2",
           "text": "干脆认了清晨确实绕道南岸送过一趟急件，省得被她死咬靴印不放。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -884,11 +903,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_B1"
+          "next_node_id": "V02_S25_C1_B1",
+          "source_text": "干脆认了清晨确实绕道南岸送过一趟急件，省得被她死咬靴印不放。"
         },
         {
           "choice_id": "V02_S25_C1_OPT3",
           "text": "笑嘻嘻把话头拐向那支「157」号玻璃管的纸签墨水，反将她一军。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -897,7 +918,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C1_C1"
+          "next_node_id": "V02_S25_C1_C1",
+          "source_text": "笑嘻嘻把话头拐向那支「157」号玻璃管的纸签墨水，反将她一军。"
         }
       ]
     },
@@ -1100,10 +1122,12 @@
       "node_id": "V02_S25_C2",
       "type": "choice",
       "prompt": "琼紧盯着我的右手手套追问夏洛蒂的剂量与安危，夏洛蒂却捏着滴管等我表态。这第七滴氯仿与药瓶的站位，我该倒向哪一边：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V02_S25_C2_OPT1",
           "text": "站到琼这边劝夏洛蒂收起第七滴氯仿，顺势替自己立个懂分寸的乖巧招牌。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1112,11 +1136,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_A1"
+          "next_node_id": "V02_S25_C2_A1",
+          "source_text": "站到琼这边劝夏洛蒂收起第七滴氯仿，顺势替自己立个懂分寸的乖巧招牌。"
         },
         {
           "choice_id": "V02_S25_C2_OPT2",
           "text": "替夏洛蒂打掩护，说这七分溶液剂量勉强稳妥，把琼的担心轻飘飘按下去。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1125,11 +1151,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_B1"
+          "next_node_id": "V02_S25_C2_B1",
+          "source_text": "替夏洛蒂打掩护，说这七分溶液剂量勉强稳妥，把琼的担心轻飘飘按下去。"
         },
         {
           "choice_id": "V02_S25_C2_OPT3",
           "text": "借着讨论氯仿配比的空当，漏半句药房账册和「157」流向，换二人给我留条后路。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1138,7 +1166,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V02_S25_C2_C1"
+          "next_node_id": "V02_S25_C2_C1",
+          "source_text": "借着讨论氯仿配比的空当，漏半句药房账册和「157」流向，换二人给我留条后路。"
         }
       ]
     },

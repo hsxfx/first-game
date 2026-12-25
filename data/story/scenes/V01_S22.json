@@ -21,7 +21,8 @@
       "char_lestrade"
     ],
     "bgm_id": null,
-    "hat_state_log": "梅格自后门踏入室内暖意后摘下深灰炭绿旧羊毛圆帽，露出暗赤铜色长发；离开书房退回夜雾前复戴旧羊毛圆帽压发，全程右腕黑羊皮长手套遮酸蚀旧疤。克拉拉佩戴蕾丝束带闺秀软帽。雷斯垂德返宅未戴圆顶礼帽，手抚马甲第二颗铜扣。"
+    "hat_state_log": "梅格自后门踏入室内暖意后摘下深灰炭绿旧羊毛圆帽，露出暗赤铜色长发；离开书房退回夜雾前复戴旧羊毛圆帽压发，全程右腕黑羊皮长手套遮酸蚀旧疤。克拉拉佩戴蕾丝束带闺秀软帽。雷斯垂德返宅未戴圆顶礼帽，手抚马甲第二颗铜扣。",
+    "location_source": "meta"
   },
   "tooltips": [
     {
@@ -739,10 +740,12 @@
     {
       "node_id": "V01_S22_C1",
       "prompt": "书房木门已经无声推开，暖炉余烬透着暗红。克拉拉捏着汗湿的手帕站在门边发抖，书桌左手底层抽屉的铜锁泛着冷光。怎么稳住场面并撬开抽屉：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S22_C1_OPT1",
           "text": "放柔声音替她垫稳烛台，嘱咐她盯紧外廊，自己用黄铜钥匙轻旋底屉铜锁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -751,11 +754,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_A1"
+          "next_node_id": "V01_S22_C1_A1",
+          "source_text": "放柔声音替她垫稳烛台，嘱咐她盯紧外廊，自己用黄铜钥匙轻旋底屉铜锁。"
         },
         {
           "choice_id": "V01_S22_C1_OPT2",
           "text": "低声逗她别咬破嘴唇，顺手提一句格雷厄姆勋爵的茶会，替她攒出几分硬气。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -764,11 +769,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_B1"
+          "next_node_id": "V01_S22_C1_B1",
+          "source_text": "低声逗她别咬破嘴唇，顺手提一句格雷厄姆勋爵的茶会，替她攒出几分硬气。"
         },
         {
           "choice_id": "V01_S22_C1_OPT3",
           "text": "掏出旧黄铜别针先探锁芯卡簧，再配合备用钥匙开锁，催她伏在门缝听楼梯动静。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -777,17 +784,20 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_C1"
+          "next_node_id": "V01_S22_C1_C1",
+          "source_text": "掏出旧黄铜别针先探锁芯卡簧，再配合备用钥匙开锁，催她伏在门缝听楼梯动静。"
         }
       ]
     },
     {
       "node_id": "V01_S22_C2",
       "prompt": "雷斯垂德沉重的皮靴已经踩上了头两级木梯，咳嗽声隔着门板清晰可闻。原件刚压回底屉，墨水未干的抄页还在手里，怎么脱身并让克拉拉顶住第一波盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S22_C2_OPT1",
           "text": "示意克拉拉端走小烛台迎下楼递热红茶，自己锁好抽屉藏身书柜暗角。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -796,11 +806,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_A1"
+          "next_node_id": "V01_S22_C2_A1",
+          "source_text": "示意克拉拉端走小烛台迎下楼递热红茶，自己锁好抽屉藏身书柜暗角。"
         },
         {
           "choice_id": "V01_S22_C2_OPT2",
           "text": "把钥匙挂回挂钟背板，请克拉拉借“廊窗漏风怕吹凉父亲”拦在楼梯口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -809,11 +821,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_B1"
+          "next_node_id": "V01_S22_C2_B1",
+          "source_text": "把钥匙挂回挂钟背板，请克拉拉借“廊窗漏风怕吹凉父亲”拦在楼梯口。"
         },
         {
           "choice_id": "V01_S22_C2_OPT3",
           "text": "拧开润手药膏遮住墨水气味，低声让克拉拉主动喊住父亲问起晚间汤饮，趁空退向后梯。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -822,7 +836,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_C1"
+          "next_node_id": "V01_S22_C2_C1",
+          "source_text": "拧开润手药膏遮住墨水气味，低声让克拉拉主动喊住父亲问起晚间汤饮，趁空退向后梯。"
         }
       ]
     }
@@ -947,10 +962,12 @@
       "node_id": "V01_S22_C1",
       "type": "choice",
       "prompt": "书房木门已经无声推开，暖炉余烬透着暗红。克拉拉捏着汗湿的手帕站在门边发抖，书桌左手底层抽屉的铜锁泛着冷光。怎么稳住场面并撬开抽屉：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S22_C1_OPT1",
           "text": "放柔声音替她垫稳烛台，嘱咐她盯紧外廊，自己用黄铜钥匙轻旋底屉铜锁。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -959,11 +976,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_A1"
+          "next_node_id": "V01_S22_C1_A1",
+          "source_text": "放柔声音替她垫稳烛台，嘱咐她盯紧外廊，自己用黄铜钥匙轻旋底屉铜锁。"
         },
         {
           "choice_id": "V01_S22_C1_OPT2",
           "text": "低声逗她别咬破嘴唇，顺手提一句格雷厄姆勋爵的茶会，替她攒出几分硬气。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -972,11 +991,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_B1"
+          "next_node_id": "V01_S22_C1_B1",
+          "source_text": "低声逗她别咬破嘴唇，顺手提一句格雷厄姆勋爵的茶会，替她攒出几分硬气。"
         },
         {
           "choice_id": "V01_S22_C1_OPT3",
           "text": "掏出旧黄铜别针先探锁芯卡簧，再配合备用钥匙开锁，催她伏在门缝听楼梯动静。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -985,7 +1006,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C1_C1"
+          "next_node_id": "V01_S22_C1_C1",
+          "source_text": "掏出旧黄铜别针先探锁芯卡簧，再配合备用钥匙开锁，催她伏在门缝听楼梯动静。"
         }
       ]
     },
@@ -1262,10 +1284,12 @@
       "node_id": "V01_S22_C2",
       "type": "choice",
       "prompt": "雷斯垂德沉重的皮靴已经踩上了头两级木梯，咳嗽声隔着门板清晰可闻。原件刚压回底屉，墨水未干的抄页还在手里，怎么脱身并让克拉拉顶住第一波盘问：",
+      "prompt_field": "prompt",
       "options": [
         {
           "choice_id": "V01_S22_C2_OPT1",
           "text": "示意克拉拉端走小烛台迎下楼递热红茶，自己锁好抽屉藏身书柜暗角。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1274,11 +1298,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_A1"
+          "next_node_id": "V01_S22_C2_A1",
+          "source_text": "示意克拉拉端走小烛台迎下楼递热红茶，自己锁好抽屉藏身书柜暗角。"
         },
         {
           "choice_id": "V01_S22_C2_OPT2",
           "text": "把钥匙挂回挂钟背板，请克拉拉借“廊窗漏风怕吹凉父亲”拦在楼梯口。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1287,11 +1313,13 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_B1"
+          "next_node_id": "V01_S22_C2_B1",
+          "source_text": "把钥匙挂回挂钟背板，请克拉拉借“廊窗漏风怕吹凉父亲”拦在楼梯口。"
         },
         {
           "choice_id": "V01_S22_C2_OPT3",
           "text": "拧开润手药膏遮住墨水气味，低声让克拉拉主动喊住父亲问起晚间汤饮，趁空退向后梯。",
+          "text_field": "text",
           "conditions": [],
           "effects": [
             {
@@ -1300,7 +1328,8 @@
               "value": true
             }
           ],
-          "next_node_id": "V01_S22_C2_C1"
+          "next_node_id": "V01_S22_C2_C1",
+          "source_text": "拧开润手药膏遮住墨水气味，低声让克拉拉主动喊住父亲问起晚间汤饮，趁空退向后梯。"
         }
       ]
     },
