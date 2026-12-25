@@ -341,6 +341,329 @@ def old_character_for(speaker):
     return "char_npc_clerk"
 
 
+PERSON_RADIUS = 0.28
+MARKER_PAD = 0.30
+DOOR_GAP = 0.9
+PATH_STEP = 0.1
+
+
+def module_bounds(module):
+    pos = module["position"]
+    if module.get("kind") == "cylinder":
+        radius = module.get("radius", module.get("size", [0.2, 1, 0.2])[0] / 2)
+        height = module.get("height", module.get("size", [0, 1, 0])[1])
+        return (
+            pos[0] - radius,
+            pos[0] + radius,
+            pos[1] - height / 2,
+            pos[1] + height / 2,
+            pos[2] - radius,
+            pos[2] + radius,
+        )
+    sx, sy, sz = module["size"]
+    return (
+        pos[0] - sx / 2,
+        pos[0] + sx / 2,
+        pos[1] - sy / 2,
+        pos[1] + sy / 2,
+        pos[2] - sz / 2,
+        pos[2] + sz / 2,
+    )
+
+
+def blocks_walk(module):
+    role = module.get("role") or ""
+    if role in ("floor", "water"):
+        return False
+    _x0, _x1, y0, y1, _z0, _z1 = module_bounds(module)
+    return y1 > 0.28 and y0 < 1.7
+
+
+def is_movable(module):
+    role = module.get("role") or ""
+    return role in ("prop", "door")
+
+
+def open_dock_shed(modules):
+    """Open the solid dock shed so the left stand is inside a room with a door gap.
+
+    The left stand sits inside the solid shed wall. Props cannot free it.
+    Wall panels stay, and the quay-facing gap is 1.2 m with the leaf parked clear.
+    """
+    opened = []
+    gap = 1.2
+    for module in modules:
+        if module.get("id") != "shed" or module.get("role") != "wall":
+            opened.append(module)
+            continue
+        cx, _cy, cz = module["position"]
+        sx, sy, sz = module["size"]
+        thick = 0.16
+        x0, x1 = cx - sx / 2, cx + sx / 2
+        z0, z1 = cz - sz / 2, cz + sz / 2
+        gap_z0 = 2.0 - gap / 2
+        gap_z1 = 2.0 + gap / 2
+        color = module.get("color", "brick")
+        opened.extend([
+            box("shed_wall_w", [thick, sy, sz], [x0 + thick / 2, sy / 2, cz], color, "wall"),
+            box("shed_wall_n", [sx, sy, thick], [cx, sy / 2, z1 - thick / 2], color, "wall"),
+            box("shed_wall_s", [sx, sy, thick], [cx, sy / 2, z0 + thick / 2], color, "wall"),
+            box("shed_wall_e_s", [thick, sy, max(0.2, gap_z0 - z0)], [x1 - thick / 2, sy / 2, (z0 + gap_z0) / 2], color, "wall"),
+            box("shed_wall_e_n", [thick, sy, max(0.2, z1 - gap_z1)], [x1 - thick / 2, sy / 2, (gap_z1 + z1) / 2], color, "wall"),
+            box("shed_door_leaf", [0.08, 2.0, 0.7], [x1 + 0.7, 1.0, z0 - 0.15], "wood", "door"),
+        ])
+    return opened
+
+
+def is_door_leaf(module):
+    if not is_movable(module):
+        return False
+    mid = module.get("id") or ""
+    if module.get("role") == "door":
+        return True
+    return any(token in mid for token in ("door", "gate", "leaf")) and "wheel" not in mid and "plate" not in mid
+
+
+def overlaps_xz(module, other):
+    ax0, ax1, _ay0, _ay1, az0, az1 = module_bounds(module)
+    bx0, bx1, _by0, _by1, bz0, bz1 = module_bounds(other)
+    return ax0 < bx1 and ax1 > bx0 and az0 < bz1 and az1 > bz0
+
+
+def covers_marker(module, marker, pad=MARKER_PAD):
+    x0, x1, _y0, _y1, z0, z1 = module_bounds(module)
+    px, pz = marker["position"][0], marker["position"][2]
+    return x0 - pad <= px <= x1 + pad and z0 - pad <= pz <= z1 + pad
+
+
+def hits_immovable(module, modules):
+    for other in modules:
+        if other is module or is_movable(other) or not blocks_walk(other):
+            continue
+        if overlaps_xz(module, other):
+            return True
+    return False
+
+
+def map_limits(modules):
+    xs, zs = [], []
+    for module in modules:
+        x0, x1, _y0, _y1, z0, z1 = module_bounds(module)
+        xs.extend((x0, x1))
+        zs.extend((z0, z1))
+    return min(xs), max(xs), min(zs), max(zs)
+
+
+def inside_map(module, limits):
+    minx, maxx, minz, maxz = limits
+    x0, x1, _y0, _y1, z0, z1 = module_bounds(module)
+    return x0 >= minx - 0.05 and x1 <= maxx + 0.05 and z0 >= minz - 0.05 and z1 <= maxz + 0.05
+
+
+def placement_ok(module, modules, markers, limits):
+    if not inside_map(module, limits):
+        return False
+    if hits_immovable(module, modules):
+        return False
+    return not any(covers_marker(module, marker) for marker in markers)
+
+
+def candidate_offsets(max_shift=4.2, step=0.15):
+    offsets = [(0.0, 0.0)]
+    steps = int(max_shift / step)
+    for ring in range(1, steps + 1):
+        dist = ring * step
+        for ix in range(-ring, ring + 1):
+            for iz in range(-ring, ring + 1):
+                if max(abs(ix), abs(iz)) != ring:
+                    continue
+                offsets.append((round(ix * step, 3), round(iz * step, 3)))
+        offsets.append((dist, 0.0))
+    offsets.sort(key=lambda item: item[0] * item[0] + item[1] * item[1])
+    return offsets
+
+
+OFFSETS = candidate_offsets()
+
+
+def blocked_cells(modules, bounds, step, radius, ignore_ids=None):
+    minx, maxx, minz, maxz = bounds
+    nx = int(round((maxx - minx) / step)) + 1
+    nz = int(round((maxz - minz) / step)) + 1
+    blocked = set()
+    ignore_ids = ignore_ids or set()
+    obstacles = []
+    for module in modules:
+        if module.get("id") in ignore_ids or not blocks_walk(module):
+            continue
+        x0, x1, _y0, _y1, z0, z1 = module_bounds(module)
+        obstacles.append((x0 - radius, x1 + radius, z0 - radius, z1 + radius))
+    for ix in range(nx):
+        x = minx + ix * step
+        for iz in range(nz):
+            z = minz + iz * step
+            if any(x0 <= x <= x1 and z0 <= z <= z1 for x0, x1, z0, z1 in obstacles):
+                blocked.add((ix, iz))
+    return blocked, nx, nz
+
+
+def reachable_from(start, blocked, nx, nz):
+    if start is None or start in blocked:
+        return set()
+    seen = {start}
+    queue = [start]
+    while queue:
+        ix, iz = queue.pop()
+        for dx, dz in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            nxt = (ix + dx, iz + dz)
+            if 0 <= nxt[0] < nx and 0 <= nxt[1] < nz and nxt not in seen and nxt not in blocked:
+                seen.add(nxt)
+                queue.append(nxt)
+    return seen
+
+
+def walk_bounds(modules):
+    minx, maxx, minz, maxz = map_limits(modules)
+    return (minx - 0.2, maxx + 0.2, minz - 0.2, maxz + 0.2)
+
+
+def cell_of(x, z, bounds, step=PATH_STEP):
+    minx, _maxx, minz, _maxz = bounds
+    return int(round((x - minx) / step)), int(round((z - minz) / step))
+
+
+def scene_failures(modules, markers, ignore_ids=None):
+    bounds = walk_bounds(modules)
+    blocked, nx, nz = blocked_cells(modules, bounds, PATH_STEP, PERSON_RADIUS, ignore_ids)
+    scenes = {}
+    for marker in markers:
+        scenes.setdefault(marker.get("scene_id"), []).append(marker)
+    failures = []
+    for scene_id, scene_markers in scenes.items():
+        spawn = next((m for m in scene_markers if m.get("kind") == "spawn"), None)
+        if not spawn:
+            failures.append((scene_id, "missing spawn", None))
+            continue
+        start = cell_of(spawn["position"][0], spawn["position"][2], bounds)
+        seen = reachable_from(start, blocked, nx, nz)
+        if start in blocked or not seen:
+            failures.append((scene_id, "spawn blocked", spawn["id"]))
+        for stand in scene_markers:
+            if stand.get("kind") != "stand":
+                continue
+            goal = cell_of(stand["position"][0], stand["position"][2], bounds)
+            if goal in blocked:
+                failures.append((scene_id, "stand blocked", stand["id"]))
+            elif goal not in seen:
+                failures.append((scene_id, "stand unreachable", stand["id"]))
+    return failures
+
+
+def relocate_module(module, modules, markers, limits, improve=False):
+    origin = [module["position"][0], module["position"][1], module["position"][2]]
+    before = len(scene_failures(modules, markers)) if improve else None
+    fallback = None
+    for dx, dz in OFFSETS:
+        module["position"][0] = round(origin[0] + dx, 3)
+        module["position"][2] = round(origin[2] + dz, 3)
+        if not placement_ok(module, modules, markers, limits):
+            continue
+        if fallback is None:
+            fallback = (module["position"][0], module["position"][2])
+        if not improve or len(scene_failures(modules, markers)) < before:
+            return True
+    if fallback is not None and not improve:
+        module["position"][0], module["position"][2] = fallback
+        return True
+    module["position"][0], module["position"][1], module["position"][2] = origin
+    return False
+
+
+def clear_marker_overlaps(modules, markers):
+    limits = map_limits(modules)
+    for module in modules:
+        if not is_movable(module) or not blocks_walk(module):
+            continue
+        if any(covers_marker(module, marker) for marker in markers):
+            relocate_module(module, modules, markers, limits, improve=False)
+
+
+def open_paths(modules, markers):
+    limits = map_limits(modules)
+    for _ in range(48):
+        failures = scene_failures(modules, markers)
+        if not failures:
+            return
+        blocker = None
+        for module in modules:
+            if not is_movable(module) or not blocks_walk(module):
+                continue
+            trial = scene_failures(modules, markers, {module["id"]})
+            if len(trial) < len(failures):
+                blocker = module
+                break
+        if blocker is None:
+            return
+        if not relocate_module(blocker, modules, markers, limits, improve=True):
+            # Park the blocker only when a marker-safe spot exists; otherwise stop.
+            if not relocate_module(blocker, modules, markers, limits, improve=False):
+                return
+            if len(scene_failures(modules, markers)) >= len(failures):
+                return
+
+
+def passage_width(modules, door):
+    """Clear width beside a door leaf, ignoring that leaf."""
+    x0, x1, _y0, _y1, z0, z1 = module_bounds(door)
+    thin_x = (x1 - x0) <= (z1 - z0)
+    # Sample across the long axis of the leaf and measure the open run.
+    if thin_x:
+        axis_vals = [z0 + i * 0.05 for i in range(int((z1 - z0) / 0.05) + 1)]
+        fixed = (x0 + x1) / 2
+    else:
+        axis_vals = [x0 + i * 0.05 for i in range(int((x1 - x0) / 0.05) + 1)]
+        fixed = (z0 + z1) / 2
+    open_run = 0.0
+    best = 0.0
+    for value in axis_vals:
+        x, z = (fixed, value) if thin_x else (value, fixed)
+        blocked = False
+        for module in modules:
+            if module is door or not blocks_walk(module):
+                continue
+            mx0, mx1, _my0, _my1, mz0, mz1 = module_bounds(module)
+            if mx0 <= x <= mx1 and mz0 <= z <= mz1:
+                blocked = True
+                break
+        if blocked:
+            best = max(best, open_run)
+            open_run = 0.0
+        else:
+            open_run += 0.05
+    return max(best, open_run)
+
+
+def open_door_gaps(modules, markers):
+    limits = map_limits(modules)
+    for door in modules:
+        if not is_door_leaf(door) or not blocks_walk(door):
+            continue
+        if passage_width(modules, door) + 1e-6 >= DOOR_GAP:
+            continue
+        relocate_module(door, modules, markers, limits, improve=False)
+
+
+def clear_blocking_props(modules, markers):
+    """Move props and door leaves off spawn and stand points. Walls and markers stay put."""
+    clear_marker_overlaps(modules, markers)
+    open_paths(modules, markers)
+    clear_marker_overlaps(modules, markers)
+    open_door_gaps(modules, markers)
+    clear_marker_overlaps(modules, markers)
+    open_paths(modules, markers)
+    return modules
+
+
 def remap_stands(markers, scene_ids, speakers):
     """Keep marker ids and positions. Point each stand at the named placeholder."""
     for scene_id in scene_ids:
@@ -420,6 +743,8 @@ def main():
     for place in PLACES:
         modules, anchors = template(place["kind"])
         modules = list(modules) + props_for(place["slug"])
+        if place["kind"] == "dock":
+            modules = open_dock_shed(modules)
         prior_path = os.path.join(ROOT, "source", "layouts", f"{place['slug']}.json")
         prior_markers = None
         if os.path.exists(prior_path):
@@ -469,6 +794,7 @@ def main():
         if prior_markers:
             markers = prior_markers
             remap_stands(markers, place["scenes"], speakers)
+        modules = clear_blocking_props(modules, markers)
         layout = {
             "id": place["id"],
             "slug": place["slug"],

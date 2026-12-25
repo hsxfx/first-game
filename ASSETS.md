@@ -22,6 +22,10 @@ Copied from `cursor/opening-blockout-maps-5ebf`. Same original meshes, MIT (`LIC
 | New route maps and location props | Original geometry from `source/layouts`, `tools/route_props.py`, and `tools/build_route_maps.py` | MIT (`LICENSE`) |
 | New character placeholders | Original mannequin geometry in `tools/build_route_maps.py` | MIT (`LICENSE`) |
 | Named route cast placeholders | Original mannequins for converted-scene cast not in the opening set | MIT (`LICENSE`) |
+| `char_shadow` | Original mannequin for speaker `char_shadow` | MIT (`LICENSE`) |
+| `char_npc_umbrella_gent` | Original mannequin for speaker `NPC_UMBRELLA_GENT` | MIT (`LICENSE`) |
+| `char_npc_mole` | Original mannequin for speaker `mole` | MIT (`LICENSE`) |
+| `char_npc_french_tail` | Original mannequin for speaker `NPC_FRENCH_TAIL` | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 
