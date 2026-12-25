@@ -4,15 +4,20 @@
 Fails when a converted scene is missing from the manifest, locations.json,
 order.json, or effects.json, or when a dialogue line or choice text differs
 from the stored scene file. Also fails when the play graph has a gap that
-gaps.json does not record, or when runtime.json disagrees with the catalogs.
+gaps.json does not record, when a choice or goto destination names a scene
+with no scene file and gaps.json does not record that destination, or when
+runtime.json disagrees with the catalogs.
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
+
+SCENE_ID_RE = re.compile(r"^(V\d+_S\d+|R\d+_S\d+)")
 
 STORY = Path(__file__).resolve().parent
 
@@ -305,6 +310,74 @@ def computed_play_gaps(locations: dict, order: dict, runtime: dict, cast: dict) 
     return gaps
 
 
+def named_scene_id(destination) -> str | None:
+    if not isinstance(destination, str) or not destination:
+        return None
+    match = SCENE_ID_RE.match(destination)
+    return match.group(1) if match else None
+
+
+def destination_rows() -> list[dict]:
+    rows: list[dict] = []
+    seen: set[tuple[str, str, str, str]] = set()
+    for scene_id in sorted(scene_file_ids()):
+        scene = load_json(STORY / "scenes" / f"{scene_id}.json")
+        node_ids = {
+            node.get("node_id")
+            for node in scene.get("nodes") or []
+            if isinstance(node, dict) and node.get("node_id")
+        }
+
+        def add(kind: str, owner: str, destination) -> None:
+            key = (kind, scene_id, owner or "", destination if isinstance(destination, str) else "")
+            if key in seen:
+                return
+            seen.add(key)
+            rows.append({
+                "kind": kind,
+                "scene_id": scene_id,
+                "owner": owner,
+                "destination": destination,
+            })
+
+        for choice in scene.get("choices") or []:
+            for option in choice.get("options") or []:
+                if isinstance(option, dict):
+                    add("choice", option.get("choice_id"), option.get("next_node_id"))
+        for node in scene.get("nodes") or []:
+            if not isinstance(node, dict) or node.get("type") == "choice":
+                continue
+            destination = node.get("next_node_id")
+            if not isinstance(destination, str) or destination in node_ids or destination == "END":
+                continue
+            add("goto", node.get("node_id"), destination)
+        for line in scene.get("lines") or []:
+            destination = line.get("next_node_id") if isinstance(line, dict) else None
+            if not isinstance(destination, str) or destination in node_ids or destination == "END":
+                continue
+            add("goto", line.get("node_id"), destination)
+    return rows
+
+
+def computed_missing_destinations() -> list[dict]:
+    scene_ids = scene_file_ids()
+    gaps: list[dict] = []
+    for row in destination_rows():
+        named = named_scene_id(row.get("destination"))
+        if not named or named in scene_ids:
+            continue
+        gaps.append({
+            "kind": "destination_missing_scene",
+            "scene_id": row.get("scene_id"),
+            "owner": row.get("owner"),
+            "destination_kind": row.get("kind"),
+            "destination": row.get("destination"),
+            "named_scene_id": named,
+            "detail": "A choice or goto destination names a scene that has no scene file.",
+        })
+    return gaps
+
+
 def check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failures: list[str]) -> None:
     scene_ids = scene_file_ids()
     runtime_ids = [row.get("scene_id") for row in runtime.get("scenes") or []]
@@ -329,6 +402,11 @@ def check_play_graph(manifest, locations, order, runtime, cast, gaps_doc, failur
         if gap not in recorded:
             failures.append(
                 f"{gap.get('scene_id')}: play gap {gap.get('kind')} is missing from gaps.json"
+            )
+    for gap in computed_missing_destinations():
+        if gap not in recorded:
+            failures.append(
+                f"{gap.get('scene_id')}: destination {gap.get('destination')} names a scene with no scene file and is missing from gaps.json"
             )
 
 
