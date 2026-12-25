@@ -236,7 +236,7 @@ PROPS = {
         box("store_door", [1.1, 1.8, 0.08], [-2.1, 0.95, 2.2], "wood"),
     ],
     "greenwich_flatboat": [
-        box("thwart", [1.6, 0.08, 0.28], [0.0, 0.42, 0.0], "wood"),
+        box("thwart", [0.7, 0.08, 0.28], [-0.55, 0.42, 0.0], "wood"),
         cylinder("oar_port", 0.03, 1.8, [-0.9, 0.5, 0.2], "wood"),
         box("envelope", [0.22, 0.02, 0.3], [0.1, 0.5, 0.1], "paper"),
         box("signal_lamp", [0.12, 0.16, 0.12], [0.8, 1.2, -1.6], "lamp"),
@@ -773,7 +773,7 @@ LANDMARKS = {
         box("rope_wall", [1.4, 1.2, 0.2], [2.2, 0.8, 1.8], "cloth"),
     ],
     "greenwich_flatboat": [
-        box("flatboat_thwart", [1.8, 0.08, 0.3], [0.0, 0.46, -1.2], "wood"),
+        box("flatboat_thwart", [0.7, 0.08, 0.3], [-0.5, 0.46, -1.2], "wood"),
         cylinder("flatboat_oar", 0.035, 2.0, [-0.95, 0.55, 0.4], "wood"),
     ],
     "greenwich_winch_shed": [

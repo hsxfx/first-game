@@ -45,6 +45,7 @@ PALETTE = {
     "water": (0.18, 0.24, 0.28),
     "marker_spawn": (0.20, 0.70, 0.35),
     "marker_stand": (0.85, 0.55, 0.15),
+    "marker_exit": (0.25, 0.55, 0.85),
     "paper": (0.72, 0.68, 0.58),
     "glass": (0.55, 0.62, 0.66),
     "cloth": (0.32, 0.28, 0.26),
@@ -76,7 +77,12 @@ def mesh_for(module):
 
 def add_marker_gizmo(scene, marker):
     kind = marker.get("kind", "stand")
-    color = PALETTE["marker_spawn"] if kind == "spawn" else PALETTE["marker_stand"]
+    if kind == "spawn":
+        color = PALETTE["marker_spawn"]
+    elif kind == "exit":
+        color = PALETTE["marker_exit"]
+    else:
+        color = PALETTE["marker_stand"]
     mat = scene.material(color, f"gizmo_{kind}")
     pos = marker["position"]
     post = transform_mesh(cylinder_mesh(0.06, 0.08, 8), (pos[0], pos[1] + 0.04, pos[2]))
@@ -345,6 +351,8 @@ PERSON_RADIUS = 0.28
 MARKER_PAD = 0.30
 DOOR_GAP = 0.9
 PATH_STEP = 0.1
+TALK_RADIUS = 2.4
+EXIT_GAP = 1.2
 
 
 def module_bounds(module):
@@ -540,6 +548,8 @@ def scene_failures(modules, markers, ignore_ids=None):
         scenes.setdefault(marker.get("scene_id"), []).append(marker)
     failures = []
     for scene_id, scene_markers in scenes.items():
+        if not scene_id:
+            continue
         spawn = next((m for m in scene_markers if m.get("kind") == "spawn"), None)
         if not spawn:
             failures.append((scene_id, "missing spawn", None))
@@ -603,13 +613,27 @@ def open_paths(modules, markers):
                 blocker = module
                 break
         if blocker is None:
+            # Two props can seal a path together, so move the nearest movable and try again.
+            goals = [item[2] for item in failures if item[2]]
+            best = None
+            for module in modules:
+                if not is_movable(module) or not blocks_walk(module):
+                    continue
+                cx, _cy, cz = module["position"]
+                for marker in markers:
+                    if marker.get("id") not in goals:
+                        continue
+                    dist = (cx - marker["position"][0]) ** 2 + (cz - marker["position"][2]) ** 2
+                    if best is None or dist < best[0]:
+                        best = (dist, module)
+            if not best:
+                return
+            blocker = best[1]
+        moved = relocate_module(blocker, modules, markers, limits, improve=True)
+        if not moved:
+            moved = relocate_module(blocker, modules, markers, limits, improve=False)
+        if not moved:
             return
-        if not relocate_module(blocker, modules, markers, limits, improve=True):
-            # Park the blocker only when a marker-safe spot exists; otherwise stop.
-            if not relocate_module(blocker, modules, markers, limits, improve=False):
-                return
-            if len(scene_failures(modules, markers)) >= len(failures):
-                return
 
 
 def passage_width(modules, door):
@@ -651,6 +675,184 @@ def open_door_gaps(modules, markers):
         if passage_width(modules, door) + 1e-6 >= DOOR_GAP:
             continue
         relocate_module(door, modules, markers, limits, improve=False)
+
+
+def stand_distance(position, markers):
+    stands = [marker for marker in markers if marker.get("kind") == "stand"]
+    if not stands:
+        return 99.0
+    return min(
+        ((position[0] - stand["position"][0]) ** 2 + (position[2] - stand["position"][2]) ** 2) ** 0.5
+        for stand in stands
+    )
+
+
+def replace_wall(modules, wall_id, pieces):
+    replaced = []
+    found = False
+    for module in modules:
+        if module.get("id") == wall_id:
+            replaced.extend(pieces)
+            found = True
+        else:
+            replaced.append(module)
+    if not found:
+        raise SystemExit(f"missing wall {wall_id}")
+    return replaced
+
+
+def wall_gap_pieces(wall, axis, center, gap, leaf_id):
+    cx, cy, cz = wall["position"]
+    sx, sy, sz = wall["size"]
+    color = wall.get("color", "plaster")
+    half = gap / 2
+    pieces = []
+    if axis == "x":
+        x0, x1 = cx - sx / 2, cx + sx / 2
+        left = center - half - x0
+        right = x1 - (center + half)
+        if left < 0.2 or right < 0.2:
+            return None
+        pieces.append(box(f"{wall['id']}_a", [left, sy, sz], [x0 + left / 2, cy, cz], color, "wall"))
+        pieces.append(box(f"{wall['id']}_b", [right, sy, sz], [x1 - right / 2, cy, cz], color, "wall"))
+        pieces.append(box(leaf_id, [0.08, min(2.0, sy), 0.7], [cx, min(1.0, sy / 2), cz + (0.55 if cz >= 0 else -0.55)], "wood", "door"))
+        exit_pos = [center, 0.0, cz - 0.42 if cz >= 0 else cz + 0.42]
+    else:
+        z0, z1 = cz - sz / 2, cz + sz / 2
+        near = center - half - z0
+        far = z1 - (center + half)
+        if near < 0.2 or far < 0.2:
+            return None
+        pieces.append(box(f"{wall['id']}_a", [sx, sy, near], [cx, cy, z0 + near / 2], color, "wall"))
+        pieces.append(box(f"{wall['id']}_b", [sx, sy, far], [cx, cy, z1 - far / 2], color, "wall"))
+        pieces.append(box(leaf_id, [0.7, min(2.0, sy), 0.08], [cx + (0.55 if cx >= 0 else -0.55), min(1.0, sy / 2), cz], "wood", "door"))
+        exit_pos = [cx - 0.42 if cx >= 0 else cx + 0.42, 0.0, center]
+    return pieces, exit_pos
+
+
+def open_wall_door(modules, wall_id, axis, markers, leaf_id):
+    wall = next(module for module in modules if module.get("id") == wall_id)
+    cx, _cy, cz = wall["position"]
+    sx, _sy, sz = wall["size"]
+    span0 = (cx - sx / 2) if axis == "x" else (cz - sz / 2)
+    span1 = (cx + sx / 2) if axis == "x" else (cz + sz / 2)
+    best = None
+    center = span0 + 0.2 + EXIT_GAP / 2
+    while center <= span1 - 0.2 - EXIT_GAP / 2 + 1e-6:
+        built = wall_gap_pieces(wall, axis, center, EXIT_GAP, leaf_id)
+        if built:
+            _pieces, exit_pos = built
+            clear = stand_distance(exit_pos, markers)
+            if clear > TALK_RADIUS and (best is None or clear > best[0]):
+                best = (clear, center, built)
+        center += 0.1
+    if not best:
+        return None
+    pieces, exit_pos = best[2]
+    return replace_wall(modules, wall_id, pieces), exit_pos
+
+
+def extend_vehicle_end(modules, end, shift):
+    """Push one vehicle end outward by shift meters. Stands stay where they are."""
+    if shift <= 0:
+        return modules
+    floor = next(module for module in modules if module.get("id") == "floor")
+    wall_id = "wall_b" if end == "rear" else "wall_f"
+    wall = next(module for module in modules if module.get("id") == wall_id)
+    sign = 1 if end == "rear" else -1
+    floor["size"][2] = round(floor["size"][2] + shift, 3)
+    floor["position"][2] = round(floor["position"][2] + sign * shift / 2, 3)
+    for side_id in ("wall_l", "wall_r"):
+        side = next(module for module in modules if module.get("id") == side_id)
+        side["size"][2] = round(side["size"][2] + shift, 3)
+        side["position"][2] = round(side["position"][2] + sign * shift / 2, 3)
+    wall["position"][2] = round(wall["position"][2] + sign * shift, 3)
+    return modules
+
+
+def add_quay_gate(modules, markers):
+    quay = next(module for module in modules if module.get("id") == "quay")
+    qx, _qy, qz = quay["position"]
+    sx, _sy, sz = quay["size"]
+    candidates = []
+    for x in (qx - sx / 2 + 0.35, qx + sx / 2 - 0.35):
+        z = qz - sz / 2 + 0.4
+        while z <= qz + sz / 2 - 0.4:
+            candidates.append([round(x, 3), 0.0, round(z, 3)])
+            z += 0.1
+    for z in (qz - sz / 2 + 0.35, qz + sz / 2 - 0.35):
+        x = qx - sx / 2 + 0.4
+        while x <= qx + sx / 2 - 0.4:
+            candidates.append([round(x, 3), 0.0, round(z, 3)])
+            x += 0.1
+    best = max(candidates, key=lambda pos: stand_distance(pos, markers))
+    if stand_distance(best, markers) <= TALK_RADIUS:
+        raise SystemExit("no quay gate clears stand talk radii")
+    # Gate faces outward. Posts leave a 1.2 m gap along the edge.
+    if abs(best[0] - qx) >= abs(best[2] - qz):
+        post_dx, post_dz = 0.0, EXIT_GAP / 2 + 0.08
+        post_size = [0.16, 2.2, 0.16]
+    else:
+        post_dx, post_dz = EXIT_GAP / 2 + 0.08, 0.0
+        post_size = [0.16, 2.2, 0.16]
+    modules = list(modules)
+    modules.append(box("quay_gate_a", post_size, [best[0] - post_dx, 1.1, best[2] - post_dz], "iron", "wall"))
+    modules.append(box("quay_gate_b", post_size, [best[0] + post_dx, 1.1, best[2] + post_dz], "iron", "wall"))
+    modules.append(box("quay_gate_lintel", [abs(post_dx) * 2 + 0.16, 0.12, abs(post_dz) * 2 + 0.16], [best[0], 2.2, best[2]], "iron", "wall"))
+    modules.append(box("quay_gate_leaf", [0.08, 1.8, 0.7], [best[0] + 0.7, 0.9, best[2] - 0.9], "wood", "door"))
+    return modules, best
+
+
+def place_route_exit(kind, modules, markers, slug):
+    """Open a doorway and return modules plus one exit marker in that doorway."""
+    leaf_id = f"{slug}_door_leaf"
+    exit_pos = None
+    if kind in ("interior", "cellar", "tower"):
+        walls = [("wall_s", "x"), ("wall_e", "z"), ("wall_w", "z"), ("wall_n", "x")]
+        for wall_id, axis in walls:
+            opened = open_wall_door(modules, wall_id, axis, markers, leaf_id)
+            if opened:
+                modules, exit_pos = opened
+                break
+    elif kind == "vehicle":
+        # Prefer the end farther from the stands, then extend it if the cabin is too short.
+        rear = next(module for module in modules if module.get("id") == "wall_b")
+        front = next(module for module in modules if module.get("id") == "wall_f")
+        rear_score = stand_distance([0.0, 0.0, rear["position"][2] - 0.42], markers)
+        front_score = stand_distance([0.0, 0.0, front["position"][2] + 0.42], markers)
+        end = "rear" if rear_score >= front_score else "front"
+        wall_id = "wall_b" if end == "rear" else "wall_f"
+        opened = open_wall_door(modules, wall_id, "x", markers, leaf_id)
+        shift = 0.2
+        while not opened and shift <= 2.4:
+            modules = extend_vehicle_end(modules, end, 0.2)
+            opened = open_wall_door(modules, wall_id, "x", markers, leaf_id)
+            shift += 0.2
+        if not opened:
+            raise SystemExit(f"no vehicle doorway clears talk radii on {slug}")
+        modules, exit_pos = opened
+    elif kind == "dock":
+        modules, exit_pos = add_quay_gate(modules, markers)
+    elif kind in ("alley", "tunnel"):
+        floor = next(module for module in modules if module.get("role") == "floor")
+        z_far = floor["position"][2] + floor["size"][2] / 2 - 0.45
+        z_near = floor["position"][2] - floor["size"][2] / 2 + 0.45
+        choices = [[0.0, 0.0, round(z_far, 3)], [0.0, 0.0, round(z_near, 3)]]
+        exit_pos = max(choices, key=lambda pos: stand_distance(pos, markers))
+        if stand_distance(exit_pos, markers) <= TALK_RADIUS:
+            raise SystemExit(f"no {kind} mouth clears talk radii on {slug}")
+    else:
+        raise SystemExit(f"no exit rule for {kind}")
+    if exit_pos is None:
+        raise SystemExit(f"no doorway clears talk radii on {slug}")
+    marker = {
+        "id": f"exit_{slug}_door",
+        "kind": "exit",
+        "label": f"Doorway exit from {slug}",
+        "position": [round(exit_pos[0], 3), 0.0, round(exit_pos[2], 3)],
+        "yaw": 0,
+    }
+    return modules, marker
 
 
 def clear_blocking_props(modules, markers):
@@ -792,9 +994,19 @@ def main():
                     "yaw": 0,
                 })
         if prior_markers:
-            markers = prior_markers
+            markers = [marker for marker in prior_markers if marker.get("kind") != "exit"]
             remap_stands(markers, place["scenes"], speakers)
-        modules = clear_blocking_props(modules, markers)
+        modules, exit_marker = place_route_exit(place["kind"], modules, markers, place["slug"])
+        markers.append(exit_marker)
+        clearance_markers = list(markers)
+        for scene_id in place["scenes"]:
+            clearance_markers.append({
+                "id": exit_marker["id"],
+                "kind": "stand",
+                "scene_id": scene_id,
+                "position": exit_marker["position"],
+            })
+        modules = clear_blocking_props(modules, clearance_markers)
         layout = {
             "id": place["id"],
             "slug": place["slug"],
@@ -842,7 +1054,7 @@ def main():
             spawn = f"spawn_{sid}_player"
             stands = [{"id": f"stand_{sid}_player_spawn", "marker": spawn, "character": "char_mc"}]
             for marker in next(p for p in layouts if p["slug"] == slug)["markers"]:
-                if marker["scene_id"] == scene_id and marker["kind"] == "stand":
+                if marker.get("scene_id") == scene_id and marker["kind"] == "stand":
                     stands.append({"id": marker["id"], "marker": marker["id"], "character": marker["character_id"]})
             reuse = False
             note = REUSE_NOTES.get(scene_id)
@@ -983,6 +1195,55 @@ def main():
         "license": "MIT",
         "license_file": "assets/licenses/three-LICENSE.txt",
         "editable": False,
+    })
+    route_scenes = {}
+    for staging in scenes_out:
+        if staging.get("reused_opening_map"):
+            continue
+        slug = staging["map"].split("/")[-1][:-4]
+        layout = next(item for item in layouts if item["slug"] == slug)
+        stands = []
+        for marker in layout["markers"]:
+            if marker.get("kind") != "stand" or marker.get("scene_id") != staging["scene_id"]:
+                continue
+            stands.append({
+                "id": marker["id"],
+                "character": marker["character_id"],
+                "mesh": f"assets/characters/{marker['character_id']}.glb",
+            })
+        exits = [marker["id"] for marker in layout["markers"] if marker.get("kind") == "exit"]
+        route_scenes[staging["scene_id"]] = {
+            "map": staging["map"],
+            "spawn": staging["player_spawn"],
+            "stands": stands,
+            "exits": exits,
+        }
+    write_json(os.path.join(ROOT, "data", "maps", "routes.json"), {
+        "stand_talk_radius": TALK_RADIUS,
+        "person_radius": PERSON_RADIUS,
+        "scenes": route_scenes,
+        "reused_map_failures": [
+            {
+                "scene_id": "R1_S03",
+                "map": "assets/maps/whitechapel_apothecary.glb",
+                "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
+            },
+            {
+                "scene_id": "R6_S03",
+                "map": "assets/maps/whitechapel_apothecary.glb",
+                "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
+            },
+            {
+                "scene_id": "R6_S04",
+                "map": "assets/maps/whitechapel_apothecary.glb",
+                "reason": "stand_v01_s01_player_counter is blocked on the reused Whitechapel map",
+            },
+            {
+                "scene_id": "R5_S17",
+                "map": "assets/maps/scotland_yard.glb",
+                "reason": "stand_v01_s03_clara_door is blocked and stand_v01_s03_lestrade_hall is unreachable on the reused Scotland Yard map",
+            },
+        ],
     })
     write_json(os.path.join(ROOT, "assets", "manifest.json"), {
         "project": "FOG_SCARLET_V22 route blockouts",

@@ -12,12 +12,12 @@
       "size": [
         2.4,
         0.08,
-        4.6
+        5.8
       ],
       "position": [
         0,
         -0.04,
-        0
+        0.6
       ],
       "color": "wood",
       "role": "floor"
@@ -28,12 +28,12 @@
       "size": [
         0.08,
         1.8,
-        4.6
+        5.8
       ],
       "position": [
         -1.2,
         0.9,
-        0
+        0.6
       ],
       "color": "wood",
       "role": "wall"
@@ -44,12 +44,12 @@
       "size": [
         0.08,
         1.8,
-        4.6
+        5.8
       ],
       "position": [
         1.2,
         0.9,
-        0
+        0.6
       ],
       "color": "wood",
       "role": "wall"
@@ -71,20 +71,52 @@
       "role": "wall"
     },
     {
-      "id": "wall_b",
+      "id": "wall_b_a",
       "kind": "box",
       "size": [
-        2.4,
+        0.29999999999999993,
         1.1,
         0.08
       ],
       "position": [
-        0,
+        -1.05,
         0.55,
-        2.3
+        3.5
       ],
       "color": "wood",
       "role": "wall"
+    },
+    {
+      "id": "wall_b_b",
+      "kind": "box",
+      "size": [
+        0.9,
+        1.1,
+        0.08
+      ],
+      "position": [
+        0.75,
+        0.55,
+        3.5
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "dover_mail_train_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.1,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.55,
+        4.05
+      ],
+      "color": "wood",
+      "role": "door"
     },
     {
       "id": "seat_l",
@@ -285,6 +317,17 @@
         -1.5
       ],
       "yaw": 180
+    },
+    {
+      "id": "exit_dover_mail_train_door",
+      "kind": "exit",
+      "label": "Doorway exit from dover_mail_train",
+      "position": [
+        -0.3,
+        0.0,
+        3.08
+      ],
+      "yaw": 0
     }
   ]
 }

@@ -12,12 +12,12 @@
       "size": [
         2.4,
         0.08,
-        4.6
+        5.0
       ],
       "position": [
         0,
         -0.04,
-        0
+        -0.2
       ],
       "color": "wood",
       "role": "floor"
@@ -28,12 +28,12 @@
       "size": [
         0.08,
         1.8,
-        4.6
+        5.0
       ],
       "position": [
         -1.2,
         0.9,
-        0
+        -0.2
       ],
       "color": "wood",
       "role": "wall"
@@ -44,31 +44,63 @@
       "size": [
         0.08,
         1.8,
-        4.6
+        5.0
       ],
       "position": [
         1.2,
         0.9,
-        0
+        -0.2
       ],
       "color": "wood",
       "role": "wall"
     },
     {
-      "id": "wall_f",
+      "id": "wall_f_a",
       "kind": "box",
       "size": [
-        2.4,
+        0.29999999999999993,
         1.8,
         0.08
       ],
       "position": [
-        0,
+        -1.05,
         0.9,
-        -2.3
+        -2.7
       ],
       "color": "wood",
       "role": "wall"
+    },
+    {
+      "id": "wall_f_b",
+      "kind": "box",
+      "size": [
+        0.9,
+        1.8,
+        0.08
+      ],
+      "position": [
+        0.75,
+        0.9,
+        -2.7
+      ],
+      "color": "wood",
+      "role": "wall"
+    },
+    {
+      "id": "greenwich_flatboat_door_leaf",
+      "kind": "box",
+      "size": [
+        0.08,
+        1.8,
+        0.7
+      ],
+      "position": [
+        0.0,
+        0.9,
+        -3.25
+      ],
+      "color": "wood",
+      "role": "door"
     },
     {
       "id": "wall_b",
@@ -129,7 +161,7 @@
         0.12
       ],
       "position": [
-        0.0,
+        -0.3,
         1.6,
         -0.3
       ],
@@ -140,14 +172,14 @@
       "id": "thwart",
       "kind": "box",
       "size": [
-        1.6,
+        0.7,
         0.08,
         0.28
       ],
       "position": [
-        0.0,
+        -0.7,
         0.42,
-        -0.3
+        0.0
       ],
       "color": "wood",
       "role": "prop"
@@ -206,12 +238,12 @@
       "id": "flatboat_thwart",
       "kind": "box",
       "size": [
-        1.8,
+        0.7,
         0.08,
         0.3
       ],
       "position": [
-        0.0,
+        -0.5,
         0.46,
         -1.2
       ],
@@ -261,6 +293,17 @@
         0,
         0,
         0.2
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "exit_greenwich_flatboat_door",
+      "kind": "exit",
+      "label": "Doorway exit from greenwich_flatboat",
+      "position": [
+        -0.3,
+        0.0,
+        -2.28
       ],
       "yaw": 0
     }
