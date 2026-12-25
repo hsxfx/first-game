@@ -1157,6 +1157,106 @@
       "id": "char_npc_printer",
       "glb": "assets/characters/char_npc_printer.glb",
       "name": "Printer placeholder"
+    },
+    {
+      "id": "char_clerk_whitehall",
+      "glb": "assets/characters/char_clerk_whitehall.glb",
+      "name": "Whitehall clerk placeholder"
+    },
+    {
+      "id": "char_npc_dock_foreman",
+      "glb": "assets/characters/char_npc_dock_foreman.glb",
+      "name": "Dock foreman placeholder"
+    },
+    {
+      "id": "char_npc_gregson",
+      "glb": "assets/characters/char_npc_gregson.glb",
+      "name": "Gregson placeholder"
+    },
+    {
+      "id": "char_npc_barton",
+      "glb": "assets/characters/char_npc_barton.glb",
+      "name": "Barton placeholder"
+    },
+    {
+      "id": "char_npc_leclerc",
+      "glb": "assets/characters/char_npc_leclerc.glb",
+      "name": "Leclerc placeholder"
+    },
+    {
+      "id": "char_npc_billy",
+      "glb": "assets/characters/char_npc_billy.glb",
+      "name": "Billy placeholder"
+    },
+    {
+      "id": "char_npc_hans",
+      "glb": "assets/characters/char_npc_hans.glb",
+      "name": "Hans placeholder"
+    },
+    {
+      "id": "char_npc_debt_boss",
+      "glb": "assets/characters/char_npc_debt_boss.glb",
+      "name": "Debt boss placeholder"
+    },
+    {
+      "id": "char_npc_martin_hawkes",
+      "glb": "assets/characters/char_npc_martin_hawkes.glb",
+      "name": "Martin Hawkes placeholder"
+    },
+    {
+      "id": "char_npc_hawkins",
+      "glb": "assets/characters/char_npc_hawkins.glb",
+      "name": "Old Hawkins placeholder"
+    },
+    {
+      "id": "char_npc_barnes",
+      "glb": "assets/characters/char_npc_barnes.glb",
+      "name": "Barnes placeholder"
+    },
+    {
+      "id": "char_npc_bell_ringer",
+      "glb": "assets/characters/char_npc_bell_ringer.glb",
+      "name": "Bell ringer placeholder"
+    },
+    {
+      "id": "char_npc_watchmaker",
+      "glb": "assets/characters/char_npc_watchmaker.glb",
+      "name": "Watchmaker placeholder"
+    },
+    {
+      "id": "char_npc_pawnbroker",
+      "glb": "assets/characters/char_npc_pawnbroker.glb",
+      "name": "Pawnbroker placeholder"
+    },
+    {
+      "id": "char_npc_bookseller",
+      "glb": "assets/characters/char_npc_bookseller.glb",
+      "name": "Bookseller placeholder"
+    },
+    {
+      "id": "char_npc_pilot",
+      "glb": "assets/characters/char_npc_pilot.glb",
+      "name": "Pilot placeholder"
+    },
+    {
+      "id": "char_npc_captain",
+      "glb": "assets/characters/char_npc_captain.glb",
+      "name": "Captain placeholder"
+    },
+    {
+      "id": "char_npc_laundress",
+      "glb": "assets/characters/char_npc_laundress.glb",
+      "name": "Laundress placeholder"
+    },
+    {
+      "id": "char_npc_milkboy",
+      "glb": "assets/characters/char_npc_milkboy.glb",
+      "name": "Milk boy placeholder"
+    },
+    {
+      "id": "char_npc_waiter",
+      "glb": "assets/characters/char_npc_waiter.glb",
+      "name": "Waiter placeholder"
     }
   ],
   "scenes": [
@@ -1225,8 +1325,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s04_player",
       "cast": [
-        "char_npc_clerk",
+        "char_npc_billy",
         "char_mc",
+        "char_npc_clerk",
         "char_npc_dockhand"
       ],
       "stands": [
@@ -1238,7 +1339,7 @@
         {
           "id": "stand_r1_s04_char_npc_clerk",
           "marker": "stand_r1_s04_char_npc_clerk",
-          "character": "char_npc_clerk"
+          "character": "char_npc_billy"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1467,7 +1568,7 @@
         "char_mc",
         "char_charlotte",
         "char_joan",
-        "char_npc_shopkeeper"
+        "char_npc_hawkins"
       ],
       "stands": [
         {
@@ -1488,7 +1589,7 @@
         {
           "id": "stand_r1_s13_char_npc_shopkeeper",
           "marker": "stand_r1_s13_char_npc_shopkeeper",
-          "character": "char_npc_shopkeeper"
+          "character": "char_npc_hawkins"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1578,7 +1679,7 @@
         "char_mc",
         "char_charlotte",
         "char_joan",
-        "char_npc_guard",
+        "char_npc_watchmaker",
         "char_npc_clerk"
       ],
       "stands": [
@@ -1600,7 +1701,7 @@
         {
           "id": "stand_r1_s18_char_npc_guard",
           "marker": "stand_r1_s18_char_npc_guard",
-          "character": "char_npc_guard"
+          "character": "char_npc_watchmaker"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1683,7 +1784,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s24_player",
       "cast": [
-        "char_mc"
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -1694,7 +1797,7 @@
         {
           "id": "stand_r1_s24_char_mc_table",
           "marker": "stand_r1_s24_char_mc_table",
-          "character": "char_mc"
+          "character": "char_charlotte"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1707,7 +1810,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s27_player",
       "cast": [
-        "char_mc"
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -1718,7 +1823,7 @@
         {
           "id": "stand_r1_s27_char_mc_table",
           "marker": "stand_r1_s27_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1731,7 +1836,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s28_player",
       "cast": [
-        "char_mc"
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -1742,7 +1849,7 @@
         {
           "id": "stand_r1_s28_char_mc_table",
           "marker": "stand_r1_s28_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1755,7 +1862,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s29_player",
       "cast": [
-        "char_mc"
+        "char_charlotte",
+        "char_mc",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -1766,7 +1875,7 @@
         {
           "id": "stand_r1_s29_char_mc_table",
           "marker": "stand_r1_s29_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_clerk"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1779,7 +1888,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s30_player",
       "cast": [
-        "char_mc"
+        "char_charlotte",
+        "char_mc",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -1790,7 +1901,7 @@
         {
           "id": "stand_r1_s30_char_mc_table",
           "marker": "stand_r1_s30_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1803,7 +1914,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s32_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_charlotte",
+        "char_npc_bell_ringer",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -1814,7 +1928,7 @@
         {
           "id": "stand_r1_s32_char_mc_table",
           "marker": "stand_r1_s32_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_bell_ringer"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -1827,7 +1941,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r1_s33_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_npc_bell_ringer",
+        "char_charlotte",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -1838,7 +1955,7 @@
         {
           "id": "stand_r1_s33_char_mc_table",
           "marker": "stand_r1_s33_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_bell_ringer"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2111,8 +2228,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s09_player",
       "cast": [
-        "char_npc_shopkeeper",
+        "char_npc_laundress",
         "char_mc",
+        "char_npc_shopkeeper",
         "char_npc_clerk"
       ],
       "stands": [
@@ -2124,7 +2242,7 @@
         {
           "id": "stand_r2_s09_char_npc_shopkeeper",
           "marker": "stand_r2_s09_char_npc_shopkeeper",
-          "character": "char_npc_shopkeeper"
+          "character": "char_npc_laundress"
         },
         {
           "id": "stand_r2_s09_char_npc_clerk",
@@ -2269,7 +2387,7 @@
       "cast": [
         "char_judith",
         "char_mc",
-        "char_npc_shopkeeper",
+        "char_npc_pawnbroker",
         "char_npc_clerk"
       ],
       "stands": [
@@ -2286,7 +2404,7 @@
         {
           "id": "stand_r2_s17_char_npc_shopkeeper",
           "marker": "stand_r2_s17_char_npc_shopkeeper",
-          "character": "char_npc_shopkeeper"
+          "character": "char_npc_pawnbroker"
         },
         {
           "id": "stand_r2_s17_char_npc_clerk",
@@ -2415,7 +2533,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s24_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_judith",
+        "char_npc_barton"
       ],
       "stands": [
         {
@@ -2426,7 +2546,7 @@
         {
           "id": "stand_r2_s24_char_mc_table",
           "marker": "stand_r2_s24_char_mc_table",
-          "character": "char_mc"
+          "character": "char_judith"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2439,7 +2559,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s27_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_judith",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -2450,7 +2572,7 @@
         {
           "id": "stand_r2_s27_char_mc_table",
           "marker": "stand_r2_s27_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2463,7 +2585,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s28_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_judith",
+        "char_npc_vance"
       ],
       "stands": [
         {
@@ -2474,7 +2598,7 @@
         {
           "id": "stand_r2_s28_char_mc_table",
           "marker": "stand_r2_s28_char_mc_table",
-          "character": "char_mc"
+          "character": "char_judith"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2487,7 +2611,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s29_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_judith",
+        "char_npc_vance",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -2498,7 +2625,7 @@
         {
           "id": "stand_r2_s29_char_mc_table",
           "marker": "stand_r2_s29_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2511,7 +2638,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s30_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_judith",
+        "char_npc_vance",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -2522,7 +2652,7 @@
         {
           "id": "stand_r2_s30_char_mc_table",
           "marker": "stand_r2_s30_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_clerk"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2535,7 +2665,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r2_s32_player",
       "cast": [
-        "char_mc"
+        "char_judith",
+        "char_mc",
+        "char_npc_guard",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -2546,7 +2679,7 @@
         {
           "id": "stand_r2_s32_char_mc_table",
           "marker": "stand_r2_s32_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_guard"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -2636,7 +2769,7 @@
         "char_mc",
         "char_npc_vance",
         "char_judith",
-        "char_npc_dockhand"
+        "char_npc_dock_foreman"
       ],
       "stands": [
         {
@@ -2657,7 +2790,7 @@
         {
           "id": "stand_r2_s38_char_npc_dockhand",
           "marker": "stand_r2_s38_char_npc_dockhand",
-          "character": "char_npc_dockhand"
+          "character": "char_npc_dock_foreman"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3010,7 +3143,7 @@
         "char_joan",
         "char_npc_clerk",
         "char_npc_guard",
-        "char_npc_dockhand"
+        "char_npc_pilot"
       ],
       "stands": [
         {
@@ -3045,7 +3178,7 @@
       "player_spawn": "spawn_r3_s18_player",
       "cast": [
         "char_mc",
-        "char_npc_dockhand",
+        "char_npc_pilot",
         "char_joan",
         "char_npc_guard"
       ],
@@ -3058,7 +3191,7 @@
         {
           "id": "stand_r3_s18_char_npc_dockhand",
           "marker": "stand_r3_s18_char_npc_dockhand",
-          "character": "char_npc_dockhand"
+          "character": "char_npc_pilot"
         },
         {
           "id": "stand_r3_s18_char_joan",
@@ -3143,7 +3276,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r3_s24_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_joan",
+        "char_npc_leclerc"
       ],
       "stands": [
         {
@@ -3154,7 +3289,7 @@
         {
           "id": "stand_r3_s24_char_mc_table",
           "marker": "stand_r3_s24_char_mc_table",
-          "character": "char_mc"
+          "character": "char_joan"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3167,7 +3302,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r3_s27_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_joan",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -3178,7 +3315,7 @@
         {
           "id": "stand_r3_s27_char_mc_table",
           "marker": "stand_r3_s27_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3191,7 +3328,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r3_s29_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_joan",
+        "char_npc_clerk",
+        "char_npc_guard"
       ],
       "stands": [
         {
@@ -3202,7 +3342,7 @@
         {
           "id": "stand_r3_s29_char_mc_table",
           "marker": "stand_r3_s29_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_clerk"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3353,7 +3493,7 @@
       "cast": [
         "char_irene",
         "char_mc",
-        "char_npc_shopkeeper"
+        "char_npc_bookseller"
       ],
       "stands": [
         {
@@ -3369,7 +3509,7 @@
         {
           "id": "stand_r4_s03_char_npc_shopkeeper",
           "marker": "stand_r4_s03_char_npc_shopkeeper",
-          "character": "char_npc_shopkeeper"
+          "character": "char_npc_bookseller"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3416,7 +3556,7 @@
       "cast": [
         "char_mc",
         "char_irene",
-        "char_npc_clerk"
+        "char_npc_hans"
       ],
       "stands": [
         {
@@ -3432,7 +3572,7 @@
         {
           "id": "stand_r4_s06_char_npc_clerk",
           "marker": "stand_r4_s06_char_npc_clerk",
-          "character": "char_npc_clerk"
+          "character": "char_npc_hans"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3503,7 +3643,8 @@
       "cast": [
         "char_mc",
         "char_irene",
-        "char_npc_clerk"
+        "char_npc_clerk",
+        "char_npc_captain"
       ],
       "stands": [
         {
@@ -3731,7 +3872,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r4_s24_player",
       "cast": [
-        "char_mc"
+        "char_irene",
+        "char_mc",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -3742,7 +3885,7 @@
         {
           "id": "stand_r4_s24_char_mc_table",
           "marker": "stand_r4_s24_char_mc_table",
-          "character": "char_mc"
+          "character": "char_irene"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3755,7 +3898,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r4_s27_player",
       "cast": [
-        "char_mc"
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -3766,7 +3911,7 @@
         {
           "id": "stand_r4_s27_char_mc_table",
           "marker": "stand_r4_s27_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_clerk"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3779,7 +3924,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r4_s29_player",
       "cast": [
-        "char_mc"
+        "char_irene",
+        "char_mc",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -3790,7 +3937,7 @@
         {
           "id": "stand_r4_s29_char_mc_table",
           "marker": "stand_r4_s29_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_clerk"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3803,7 +3950,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r4_s33_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_irene",
+        "char_npc_printer"
       ],
       "stands": [
         {
@@ -3814,7 +3963,7 @@
         {
           "id": "stand_r4_s33_char_mc_table",
           "marker": "stand_r4_s33_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_printer"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -3895,7 +4044,7 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r5_s03_player",
       "cast": [
-        "char_npc_clerk",
+        "char_clerk_whitehall",
         "char_mc",
         "char_clara"
       ],
@@ -3908,7 +4057,7 @@
         {
           "id": "stand_r5_s03_char_npc_clerk",
           "marker": "stand_r5_s03_char_npc_clerk",
-          "character": "char_npc_clerk"
+          "character": "char_clerk_whitehall"
         },
         {
           "id": "stand_r5_s03_char_clara",
@@ -3928,8 +4077,9 @@
       "cast": [
         "char_clara",
         "char_mc",
-        "char_npc_clerk",
-        "char_lestrade"
+        "char_npc_gregson",
+        "char_lestrade",
+        "char_npc_clerk"
       ],
       "stands": [
         {
@@ -3945,7 +4095,7 @@
         {
           "id": "stand_r5_s06_char_npc_clerk",
           "marker": "stand_r5_s06_char_npc_clerk",
-          "character": "char_npc_clerk"
+          "character": "char_npc_gregson"
         },
         {
           "id": "stand_r5_s06_char_lestrade",
@@ -4576,9 +4726,10 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_v01_s09_player_door",
       "cast": [
-        "char_npc_clerk",
+        "char_npc_debt_boss",
         "char_npc_harold",
-        "char_mc"
+        "char_mc",
+        "char_npc_milkboy"
       ],
       "stands": [
         {
@@ -4610,7 +4761,7 @@
       "cast": [
         "char_npc_harold",
         "char_mc",
-        "char_npc_coachman"
+        "char_npc_martin_hawkes"
       ],
       "stands": [
         {
@@ -5031,7 +5182,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r6_s24_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_npc_waiter",
+        "char_mycroft"
       ],
       "stands": [
         {
@@ -5042,7 +5195,7 @@
         {
           "id": "stand_r6_s24_char_mc_table",
           "marker": "stand_r6_s24_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_waiter"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -5055,7 +5208,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r6_s27_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_mycroft",
+        "char_npc_guard"
       ],
       "stands": [
         {
@@ -5066,7 +5221,7 @@
         {
           "id": "stand_r6_s27_char_mc_table",
           "marker": "stand_r6_s27_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_guard"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -5079,7 +5234,9 @@
       "player_character": "char_mc",
       "player_spawn": "spawn_r6_s29_player",
       "cast": [
-        "char_mc"
+        "char_mc",
+        "char_mycroft",
+        "char_npc_dockhand"
       ],
       "stands": [
         {
@@ -5090,7 +5247,7 @@
         {
           "id": "stand_r6_s29_char_mc_table",
           "marker": "stand_r6_s29_char_mc_table",
-          "character": "char_mc"
+          "character": "char_npc_dockhand"
         }
       ],
       "source_note": "Staging only. Script text is not copied into this repository."
@@ -5173,7 +5330,7 @@
       "cast": [
         "char_mycroft",
         "char_mc",
-        "char_npc_coachman",
+        "char_npc_barnes",
         "char_npc_clerk"
       ],
       "stands": [
@@ -5190,7 +5347,7 @@
         {
           "id": "stand_r6_s37_char_npc_coachman",
           "marker": "stand_r6_s37_char_npc_coachman",
-          "character": "char_npc_coachman"
+          "character": "char_npc_barnes"
         },
         {
           "id": "stand_r6_s37_char_npc_clerk",

@@ -20,11 +20,11 @@ These route scenes use the same place as an existing opening map. The mesh is th
 
 The locked Whitechapel cellar is a different room from the shop floor. `R1_S01` and `R1_S06` use `assets/maps/whitechapel_apothecary_cellar.glb`.
 
-Named opening cast placeholders are reused the same way. New figures are generic mannequins for Hudson and for clerks, dockhands, coachmen, guards, shopkeepers, and printers.
+Named opening cast placeholders are reused the same way. Route maps carry simple original props for the place name. Named route figures include the Whitehall clerk, dock foreman, Gregson, and other converted-scene cast who are not the opening leads. Generic mannequins remain for unnamed roles.
 
 ## New maps
 
-98 new blockouts cover the other distinct route places. The full scene-to-map list is `data/route_coverage.json`.
+98 new blockouts cover the other distinct route places. Each one has props that match its location name. The full scene-to-map list is `data/route_coverage.json`. Spawn and stand ids stay the same as the first route pass.
 
 ## What is here
 

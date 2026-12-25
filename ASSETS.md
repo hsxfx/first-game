@@ -19,8 +19,9 @@ Copied from `cursor/opening-blockout-maps-5ebf`. Same original meshes, MIT (`LIC
 
 | Asset | Source | License |
 | --- | --- | --- |
-| New route maps | Original geometry from `source/layouts` and `tools/build_route_maps.py` | MIT (`LICENSE`) |
+| New route maps and location props | Original geometry from `source/layouts`, `tools/route_props.py`, and `tools/build_route_maps.py` | MIT (`LICENSE`) |
 | New character placeholders | Original mannequin geometry in `tools/build_route_maps.py` | MIT (`LICENSE`) |
+| Named route cast placeholders | Original mannequins for converted-scene cast not in the opening set | MIT (`LICENSE`) |
 | OBJ sources | Same original meshes, exported for editing | MIT (`LICENSE`) |
 | Exporter and builder | Original project code | MIT (`LICENSE`) |
 

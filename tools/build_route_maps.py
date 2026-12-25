@@ -21,6 +21,7 @@ from gltf_export import (  # noqa: E402
     transform_mesh,
     write_obj,
 )
+from route_props import props_for  # noqa: E402
 from route_places import (  # noqa: E402
     NEW_CHARACTERS,
     PLACES,
@@ -28,6 +29,7 @@ from route_places import (  # noqa: E402
     REUSE_SCENES,
     REUSED_CAST,
     REUSED_MAPS,
+    SPEAKERS,
     character_for,
 )
 
@@ -43,6 +45,11 @@ PALETTE = {
     "water": (0.18, 0.24, 0.28),
     "marker_spawn": (0.20, 0.70, 0.35),
     "marker_stand": (0.85, 0.55, 0.15),
+    "paper": (0.72, 0.68, 0.58),
+    "glass": (0.55, 0.62, 0.66),
+    "cloth": (0.32, 0.28, 0.26),
+    "slate": (0.22, 0.24, 0.28),
+    "ember": (0.72, 0.32, 0.12),
 }
 
 
@@ -283,6 +290,83 @@ def write_json(path, data):
         fh.write("\n")
 
 
+OLD_SPEAKERS = {
+    "MEG": "char_mc",
+    "meg": "char_mc",
+    "char_mc": "char_mc",
+    "JUDITH": "char_judith",
+    "char_judith": "char_judith",
+    "CHARLOTTE": "char_charlotte",
+    "char_charlotte": "char_charlotte",
+    "JOAN": "char_joan",
+    "joan": "char_joan",
+    "char_joan": "char_joan",
+    "IRENE": "char_irene",
+    "irene": "char_irene",
+    "char_irene": "char_irene",
+    "CLARA": "char_clara",
+    "char_clara": "char_clara",
+    "LESTRADE": "char_lestrade",
+    "MYCROFT": "char_mycroft",
+    "mycroft": "char_mycroft",
+    "char_mycroft": "char_mycroft",
+    "MORAN": "char_moran",
+    "moran": "char_moran",
+    "EVELYN": "char_npc_vance",
+    "VANCE": "char_npc_vance",
+    "OLD_HAROLD": "char_npc_harold",
+    "harold": "char_npc_harold",
+    "char_harold": "char_npc_harold",
+    "hudson": "char_npc_hudson",
+}
+OLD_HINTS = (
+    (("COACH", "CAB", "CARRIAGE", "driver"), "char_npc_coachman"),
+    (("DOCK", "BARGE", "BOAT", "PILOT", "FERRY", "WHARF", "TUG", "LOCK", "SLUICE", "PORT", "PIER"), "char_npc_dockhand"),
+    (("GUARD", "WATCH", "CONSTABLE", "INSPECTOR", "POLICE", "SENTRY", "GENDARME", "PATROL"), "char_npc_guard"),
+    (("SHOP", "PAWN", "BOOK", "STALL", "WATCHMAKER", "LAUNDRESS"), "char_npc_shopkeeper"),
+    (("PRINT", "TYPESET"), "char_npc_printer"),
+    (("OFFICER", "CUSTOMS", "AUDIT", "HOME_OFFICE", "CLERK", "SECRETARY", "COURIER", "REGISTRAR"), "char_npc_clerk"),
+)
+
+
+def old_character_for(speaker):
+    if not speaker:
+        return "char_npc_clerk"
+    if speaker in OLD_SPEAKERS:
+        return OLD_SPEAKERS[speaker]
+    upper = speaker.upper()
+    for hints, char_id in OLD_HINTS:
+        if any(h.upper() in upper for h in hints):
+            return char_id
+    return "char_npc_clerk"
+
+
+def remap_stands(markers, scene_ids, speakers):
+    """Keep marker ids and positions. Point each stand at the named placeholder."""
+    for scene_id in scene_ids:
+        stands = [m for m in markers if m.get("scene_id") == scene_id and m.get("kind") == "stand"]
+        needed = []
+        seen = set()
+        for speaker in speakers.get(scene_id, []):
+            char_id = character_for(speaker)
+            if char_id == "char_mc" or char_id in seen:
+                continue
+            seen.add(char_id)
+            needed.append(char_id)
+        claimed = set()
+        open_stands = []
+        for stand in stands:
+            current = stand.get("character_id")
+            if current in needed and current not in claimed:
+                claimed.add(current)
+                continue
+            open_stands.append(stand)
+        waiting = [char_id for char_id in needed if char_id not in claimed]
+        for stand, char_id in zip(open_stands, waiting):
+            stand["character_id"] = char_id
+            stand["label"] = f"{char_id} stand for {scene_id}"
+
+
 def scene_speakers(scene_id):
     # Story JSON is not on this branch. Speakers are resolved at build time
     # from a sidecar written by the catalog step if present.
@@ -308,8 +392,13 @@ def main():
             ids = []
             for node in scene.get("nodes") or []:
                 sid = node.get("speaker_id")
-                if sid and sid not in ids and sid not in ("NARRATOR", "narrator"):
-                    ids.append(sid)
+                label = node.get("speaker_label")
+                token = sid
+                if not token and isinstance(label, str) and label not in ("NARRATOR", "narrator"):
+                    if label.startswith("NPC_") or label in SPEAKERS or label in ("PORTER", "VANCE"):
+                        token = label
+                if token and token not in ids and token not in ("NARRATOR", "narrator"):
+                    ids.append(token)
             speakers[scene.get("scene_id") or name[:-5]] = ids
         write_json(os.path.join(ROOT, "data", "route_speakers.json"), speakers)
 
@@ -330,6 +419,12 @@ def main():
     layouts = []
     for place in PLACES:
         modules, anchors = template(place["kind"])
+        modules = list(modules) + props_for(place["slug"])
+        prior_path = os.path.join(ROOT, "source", "layouts", f"{place['slug']}.json")
+        prior_markers = None
+        if os.path.exists(prior_path):
+            with open(prior_path, encoding="utf-8") as fh:
+                prior_markers = json.load(fh).get("markers")
         markers = []
         for scene_id in place["scenes"]:
             sid = slug_scene(scene_id)
@@ -371,6 +466,9 @@ def main():
                     "position": anchors["table"],
                     "yaw": 0,
                 })
+        if prior_markers:
+            markers = prior_markers
+            remap_stands(markers, place["scenes"], speakers)
         layout = {
             "id": place["id"],
             "slug": place["slug"],
@@ -519,7 +617,7 @@ def main():
                 f"source/obj/{layout['slug']}.obj",
                 f"source/layouts/{layout['slug']}.json",
             ],
-            "source": "original geometry authored in source/layouts and tools/build_route_maps.py",
+            "source": "original geometry authored in source/layouts, tools/route_props.py, and tools/build_route_maps.py",
             "license": "MIT",
             "license_file": "LICENSE",
             "editable": True,
