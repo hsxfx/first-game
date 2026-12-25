@@ -480,6 +480,24 @@ def log_end_grain_png(size: int = 256) -> bytes:
     return encode_png_rgba(size, size, bytes(rgba))
 
 
+def wrought_iron_png(size: int = 128) -> bytes:
+    """Hammered charcoal iron. No texel is black, so an unlit face cannot drop to luminance 0."""
+    rgba = bytearray(size * size * 4)
+    for y in range(size):
+        for x in range(size):
+            hammer = 0.5 + 0.5 * math.sin(x * 0.37 + y * 0.11) * math.sin(y * 0.29 - x * 0.07)
+            pit = 0.5 + 0.5 * math.sin(x * 1.7 + 0.4) * math.sin(y * 1.9)
+            tone = 0.78 + 0.16 * hammer + 0.06 * pit
+            rgb = (
+                min(255, int(92 * tone + 28)),
+                min(255, int(90 * tone + 26)),
+                min(255, int(86 * tone + 24)),
+            )
+            i = (y * size + x) * 4
+            rgba[i : i + 4] = bytes((rgb[0], rgb[1], rgb[2], 255))
+    return encode_png_rgba(size, size, bytes(rgba))
+
+
 def build_materials(scene: Scene) -> dict[str, int]:
     def maps(folder):
         base = TEX / folder
@@ -525,6 +543,18 @@ def build_materials(scene: Scene) -> dict[str, int]:
     mats["soot"] = scene.material_pbr("soot", (0.16, 0.12, 0.10), roughness=0.95, double_sided=True)
     mats["brass"] = scene.material_pbr("brass", (0.72, 0.55, 0.22), metallic=0.7, roughness=0.35, double_sided=True)
     mats["metal"] = scene.material_pbr("metal", (0.55, 0.55, 0.57), texture=metal[0], normal=metal[1], metallic=0.35, roughness=0.48, double_sided=True)
+    # Parlor grate bars used the dark diamond plate and dropped to unlit black.
+    iron_tex = scene.texture_bytes("parlor-wrought-iron", "wrought_iron", wrought_iron_png(), "image/png")
+    mats["parlor_iron"] = scene.material_pbr(
+        "parlor_iron",
+        (1, 1, 1),
+        texture=iron_tex,
+        metallic=0.08,
+        roughness=0.46,
+        emissive=(0.11, 0.11, 0.12),
+        emissive_texture=iron_tex,
+        double_sided=True,
+    )
     mats["lamp"] = scene.material_pbr("lamp", (0.85, 0.72, 0.42), texture=metal[0], normal=metal[1], metallic=0.2, roughness=0.4, emissive=(0.55, 0.38, 0.12), double_sided=True)
     mats["leather"] = scene.material_pbr("leather", (1, 1, 1), texture=leather[0], normal=leather[1], rough_tex=leather[2], roughness=0.7, double_sided=True)
     mats["paper"] = scene.material_pbr("paper", (0.86, 0.82, 0.72), texture=plaster[0], roughness=0.9, double_sided=True)
@@ -752,6 +782,68 @@ def dress_armchair_upholstery(scene: Scene, holder_name: str, fabric_material: i
 def add_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, pitch=0.0) -> None:
     arrays = box_arrays(*size, tile=1.2)
     positions, normals = transform(arrays[0], arrays[1], position, yaw, pitch)
+    scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
+
+
+def chamfered_box_arrays(sx, sy, sz, chamfer=0.004, tile=1.2):
+    """Box with the long edges cut back, so a bar or post shows a lit iron edge."""
+    hx, hy, hz = sx / 2.0, sy / 2.0, sz / 2.0
+    cut = min(chamfer, hx * 0.38, hz * 0.38, hy * 0.38)
+    ring = (
+        (-hx + cut, hz),
+        (hx - cut, hz),
+        (hx, hz - cut),
+        (hx, -hz + cut),
+        (hx - cut, -hz),
+        (-hx + cut, -hz),
+        (-hx, -hz + cut),
+        (-hx, hz - cut),
+    )
+    positions, normals, uvs, indices = [], [], [], []
+
+    def add_quad(corners, normal, span_u, span_v):
+        base = len(positions) // 3
+        face_uv = ((0.0, 0.0), (span_u / tile, 0.0), (span_u / tile, span_v / tile), (0.0, span_v / tile))
+        for corner, tex in zip(corners, face_uv):
+            positions.extend(corner)
+            normals.extend(normal)
+            uvs.extend(tex)
+        indices.extend((base, base + 1, base + 2, base, base + 2, base + 3))
+
+    for i, (x0, z0) in enumerate(ring):
+        x1, z1 = ring[(i + 1) % len(ring)]
+        dx, dz = x1 - x0, z1 - z0
+        length = math.hypot(dx, dz) or 1.0
+        normal = (-dz / length, 0.0, dx / length)
+        add_quad(
+            ((x0, -hy, z0), (x1, -hy, z1), (x1, hy, z1), (x0, hy, z0)),
+            normal,
+            length,
+            sy,
+        )
+    top = [(x, hy, z) for x, z in ring]
+    bottom = [(x, -hy, z) for x, z in ring]
+    # Caps are fans from the first corner so the octagon stays closed.
+    for cap, normal, sign in ((top, (0.0, 1.0, 0.0), 1.0), (bottom, (0.0, -1.0, 0.0), -1.0)):
+        origin = len(positions) // 3
+        positions.extend(cap[0])
+        normals.extend(normal)
+        uvs.extend((0.5, 0.5))
+        for x, y, z in cap[1:]:
+            positions.extend((x, y, z))
+            normals.extend(normal)
+            uvs.extend((0.5 + x / max(sx, 1e-4), 0.5 + z / max(sz, 1e-4)))
+        for i in range(1, len(cap) - 1):
+            if sign > 0:
+                indices.extend((origin, origin + i, origin + i + 1))
+            else:
+                indices.extend((origin, origin + i + 1, origin + i))
+    return positions, normals, uvs, indices
+
+
+def add_chamfered_box(scene: Scene, name: str, size, position, yaw, material: int, extras=None, chamfer=0.004) -> None:
+    arrays = chamfered_box_arrays(*size, chamfer=chamfer)
+    positions, normals = transform(arrays[0], arrays[1], position, yaw)
     scene.add_mesh(name, positions, normals, arrays[2], arrays[3], material, extras)
 
 
@@ -1548,12 +1640,22 @@ def add_fireplace(scene: Scene, mats: dict, name: str, center, floor_y: float, w
             (cx, y0 + 0.033, (lip_back + lip_front) / 2.0),
         )
     # Iron basket and andirons sit in front of the logs.
-    add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
-    for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
-        add_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, metal, extras)
-        add_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, metal, extras)
-    for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
-        add_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, metal, extras)
+    if name == "parlor_hearth":
+        # Flat boxes read as unlit black slabs. Chamfered wrought iron keeps a visible edge.
+        iron = mats["parlor_iron"]
+        add_chamfered_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, iron, extras, chamfer=0.003)
+        for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
+            add_chamfered_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, iron, extras, chamfer=0.005)
+            add_chamfered_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, iron, extras, chamfer=0.006)
+        for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
+            add_chamfered_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, iron, extras, chamfer=0.003)
+    else:
+        add_box(scene, f"{name}_grate", (half_w * 1.42, 0.016, depth * 0.58), (cx, y0 + 0.045, mid_z + 0.02), yaw, metal, extras)
+        for side, dx in (("l", -half_w * 0.62), ("r", half_w * 0.62)):
+            add_box(scene, f"{name}_andiron_{side}", (0.028, 0.24, 0.028), (cx + dx, y0 + 0.15, front - 0.06), yaw, metal, extras)
+            add_box(scene, f"{name}_finial_{side}", (0.046, 0.03, 0.046), (cx + dx, y0 + 0.28, front - 0.06), yaw, metal, extras)
+        for i, dx in enumerate((-0.16, -0.055, 0.055, 0.16)):
+            add_box(scene, f"{name}_bar_{i}", (0.014, 0.09, 0.014), (cx + dx * (width / 1.42), y0 + 0.085, front - 0.045), yaw, metal, extras)
     # Thick bark logs with pale cut ends, stacked so they fill the opening.
     size = width / 1.42
     log_r = 0.050 * size
